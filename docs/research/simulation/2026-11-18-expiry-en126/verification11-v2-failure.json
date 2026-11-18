@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_RECEIPT_WRITE",
+  "verifier": "verify11_v2.py",
+  "error": "NameError: Path not imported when hashing verifier for the final receipt",
+  "scoring_code_changed": false,
+  "ledger_assertions_passed": 670,
+  "financial_parents": 93106,
+  "failed_after_reruns": true,
+  "final_verifier": "verify11_v3.py"
+}

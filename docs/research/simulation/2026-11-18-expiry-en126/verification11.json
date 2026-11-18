@@ -1,0 +1,76 @@
+{
+ "status": "PASS",
+ "verifier": "verify11_v3.py",
+ "verifier_sha256": "4b4b8d5278a680a1c467fa96cde583db09e30618561aef9a61fc4fd292634f41",
+ "representation_normalized": [
+  {
+   "key": "EN134:0012|NIFTY",
+   "field": "entry_plus1",
+   "reason": "JSON tuple/list representation only"
+  },
+  {
+   "key": "EN135:0012|NIFTY",
+   "field": "entry_plus1",
+   "reason": "JSON tuple/list representation only"
+  },
+  {
+   "key": "EN135:0012|NIFTY",
+   "field": "sell_plus1",
+   "reason": "JSON tuple/list representation only"
+  }
+ ],
+ "frozen_files": 93,
+ "ledgers": 670,
+ "financial_parents": 93106,
+ "fresh_reruns": [
+  "EN126:0001:native_runner|NIFTY",
+  "EN126:0013:one_lot|NIFTY",
+  "EN126:0024|NIFTY",
+  "EN126:0009:native_runner|SENSEX",
+  "EN126:0013:one_lot|SENSEX",
+  "EN126:0016|SENSEX",
+  "EN127:0001:bank_all|NIFTY",
+  "EN127:0013:bank_all|NIFTY",
+  "EN127:0024|NIFTY",
+  "EN128:0001:fixed_checkpoint|NIFTY",
+  "EN128:0009:fixed_checkpoint|NIFTY",
+  "EN128:0016|NIFTY",
+  "EN129:0001:no_put_preference|NIFTY",
+  "EN129:0007:no_put_preference|NIFTY",
+  "EN129:0012|NIFTY",
+  "EN129:0001:no_put_preference|SENSEX",
+  "EN129:0002:no_put_preference|SENSEX",
+  "EN129:0002|SENSEX",
+  "EN130:0001:absolute|NIFTY",
+  "EN130:0007:absolute|NIFTY",
+  "EN130:0012|NIFTY",
+  "EN132:0001:B0_clocks|NIFTY",
+  "EN132:0005:B0_clocks|NIFTY",
+  "EN132:0008|NIFTY",
+  "EN132:0001:B0_clocks|SENSEX",
+  "EN132:0005:B0_clocks|SENSEX",
+  "EN132:0008|SENSEX",
+  "EN133:0001:bank_and_stop|NIFTY",
+  "EN133:0005:bank_and_stop|NIFTY",
+  "EN133:0008|NIFTY",
+  "EN134:0001:early_only|NIFTY",
+  "EN134:0007:early_only|NIFTY",
+  "EN134:0012|NIFTY",
+  "EN135:0001:b0|NIFTY",
+  "EN135:0007:b0|NIFTY",
+  "EN135:0012|NIFTY",
+  "REF:B0|NIFTY",
+  "REF:B2|NIFTY",
+  "REF:EN55_native|NIFTY",
+  "REF:B1|SENSEX",
+  "REF:E032_native|SENSEX",
+  "REF:EN55_native|SENSEX"
+ ],
+ "nomination": {
+  "rederived": 128,
+  "unique_nominations": [],
+  "mismatches": []
+ },
+ "seconds": 140,
+ "limitations": "Same frozen simulator, independent cashflow arithmetic and selection rederivation; all dates studied, no fill/profit qualification."
+}

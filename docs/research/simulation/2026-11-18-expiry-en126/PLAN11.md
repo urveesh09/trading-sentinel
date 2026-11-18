@@ -36,3 +36,15 @@ is studied data. EN131 is implemented and mechanically tested but remains
 source-gated without twenty synchronized packet expiries. No download, live
 broker, paper scheduler, forward-registration or Production change is authorized.
 Precise resolutions/selection and remaining work: IMPL11.md, STATUS11.md.
+
+## Completed outcome
+
+All140 cells implemented, frozen c002d8df and scored once.670 ledgers and42
+sampled fresh reruns verify with independent cashflow/nomination checks. No
+frozen nomination passes. Reports:LESSONS11,ANATOMY11,COMPONENTS11,quarterly11.json
+and all-cell tables. EN131 is market-source-gated. EN135 has disclosed support/
+year-criterion feasibility defects; no post-score threshold relaxation. Final
+verifier:verify11_v3.py; receipt-only failures retained. Rules/P&L unchanged.
+Lossless archive/restore preserves evidence bytes. No runtime/config/migration/
+Production change or deployment; E03.2/EN55 registrations unchanged. Requested
+research is complete; future data and registrations are separate decisions.

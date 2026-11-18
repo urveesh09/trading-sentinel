@@ -1,0 +1,1010 @@
+{
+  "scope": "Post-score description, already-studied data; no new strategy score",
+  "families": {
+    "EN126": {
+      "strongest_descriptive": "EN126:0018|NIFTY",
+      "settings": {
+        "base": "B2",
+        "contract": "LEGACY",
+        "target": 1.0,
+        "hold": 12
+      },
+      "adverse": {
+        "net": 13409.97,
+        "without_best": 9023.2,
+        "without_top2": 6434.5,
+        "worst": -1126.12,
+        "sessions": 197,
+        "trades": 49,
+        "wins": 23,
+        "fees": 2554.03,
+        "by_year": {
+          "2023": -852.28,
+          "2024": 7007.45,
+          "2025": 12799.23,
+          "2026": -5544.43
+        },
+        "closed_drawdown": 5544.43,
+        "losing_days": 24,
+        "unresolved": 0,
+        "calls": 4447.95,
+        "puts": 8962.02,
+        "exit_reasons": {
+          "TIME": 18,
+          "STOP": 17,
+          "TARGET": 9,
+          "STRUCTURE": 1,
+          "TRAIL": 4
+        }
+      },
+      "wallet": {
+        "P": 12416.6,
+        "swept": 7779.98,
+        "wallet": 34636.62,
+        "liq_dd": 3185.52,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": true,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": true,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": 4206.92,
+          "without_top2": 715.75,
+          "years": {
+            "2023": 1544.03,
+            "2024": -799.99,
+            "2025": 5295.6,
+            "2026": -1832.72
+          },
+          "changed_parents": 32,
+          "changed_days": 31
+        },
+        "vs_B0": {
+          "sum": 7569.29,
+          "without_top2": 1919.14,
+          "years": {
+            "2023": -1306.15,
+            "2024": 5390.13,
+            "2025": 7367.01,
+            "2026": -3881.7
+          },
+          "changed_parents": 42,
+          "changed_days": 40
+        },
+        "entry_delay": {
+          "sum": 6612.16,
+          "without_top2": 1303.73,
+          "years": {
+            "2023": -1650.74,
+            "2024": 5269.86,
+            "2025": 5001.86,
+            "2026": -2008.82
+          },
+          "changed_parents": 32,
+          "changed_days": 30
+        },
+        "activation": 49,
+        "score": 715.75
+      },
+      "profitable_cells": 24,
+      "cells": 24,
+      "distinct_ledgers": 24
+    },
+    "EN127": {
+      "strongest_descriptive": "EN127:0024|NIFTY",
+      "settings": {
+        "base": "B2",
+        "net_peak_keep": 0.85,
+        "target": 1.5,
+        "runner_age_cap": 8
+      },
+      "adverse": {
+        "net": 16797.0,
+        "without_best": 9232.32,
+        "without_top2": 6191.03,
+        "worst": -1126.12,
+        "sessions": 197,
+        "trades": 49,
+        "wins": 23,
+        "fees": 2631.5,
+        "by_year": {
+          "2023": -2396.31,
+          "2024": 12442.2,
+          "2025": 10462.82,
+          "2026": -3711.71
+        },
+        "closed_drawdown": 3711.71,
+        "losing_days": 24,
+        "unresolved": 0,
+        "calls": 4871.09,
+        "puts": 11925.91,
+        "exit_reasons": {
+          "TIME": 29,
+          "STOP": 14,
+          "TRAIL": 3,
+          "TARGET_BASE": 3
+        }
+      },
+      "wallet": {
+        "P": 12901.78,
+        "swept": 8042.82,
+        "wallet": 34858.96,
+        "liq_dd": 3319.29,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": false,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": true,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": 7593.95,
+          "without_top2": 4546.27,
+          "years": {
+            "2023": 0.0,
+            "2024": 4634.76,
+            "2025": 2959.19,
+            "2026": 0.0
+          },
+          "changed_parents": 7,
+          "changed_days": 7
+        },
+        "vs_B0": {
+          "sum": 10956.32,
+          "without_top2": 1762.38,
+          "years": {
+            "2023": -2850.18,
+            "2024": 10824.88,
+            "2025": 5030.6,
+            "2026": -2048.98
+          },
+          "changed_parents": 30,
+          "changed_days": 29
+        },
+        "entry_delay": {
+          "sum": 3962.58,
+          "without_top2": -3302.59,
+          "years": {
+            "2023": -2900.47,
+            "2024": 5946.92,
+            "2025": 2983.35,
+            "2026": -2067.22
+          },
+          "changed_parents": 21,
+          "changed_days": 20
+        },
+        "activation": 3,
+        "score": 1762.38
+      },
+      "profitable_cells": 24,
+      "cells": 24,
+      "distinct_ledgers": 20
+    },
+    "EN128": {
+      "strongest_descriptive": "EN128:0001|NIFTY",
+      "settings": {
+        "base": "B0",
+        "checkpoint": 8,
+        "progress": "FUTURES",
+        "margin": 0
+      },
+      "adverse": {
+        "net": 8543.65,
+        "without_best": 5994.58,
+        "without_top2": 3624.02,
+        "worst": -1064.15,
+        "sessions": 197,
+        "trades": 24,
+        "wins": 10,
+        "fees": 1248.6,
+        "by_year": {
+          "2023": 593.97,
+          "2024": 3111.4,
+          "2025": 6711.2,
+          "2026": -1872.92
+        },
+        "closed_drawdown": 2009.53,
+        "losing_days": 13,
+        "unresolved": 0,
+        "calls": 5084.62,
+        "puts": 3459.03,
+        "exit_reasons": {
+          "TIME": 6,
+          "CHECKPOINT11": 6,
+          "STOP": 5,
+          "TARGET": 5,
+          "TRAIL": 2
+        }
+      },
+      "wallet": {
+        "P": 6461.82,
+        "swept": 4498.15,
+        "wallet": 31963.67,
+        "liq_dd": 2631.78,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": true,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": true,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": 2702.97,
+          "without_top2": 406.75,
+          "years": {
+            "2023": 140.1,
+            "2024": 1494.08,
+            "2025": 1278.98,
+            "2026": -210.19
+          },
+          "changed_parents": 25,
+          "changed_days": 22
+        },
+        "vs_B0": {
+          "sum": 2702.97,
+          "without_top2": 406.75,
+          "years": {
+            "2023": 140.1,
+            "2024": 1494.08,
+            "2025": 1278.98,
+            "2026": -210.19
+          },
+          "changed_parents": 25,
+          "changed_days": 22
+        },
+        "entry_delay": {
+          "sum": 661.23,
+          "without_top2": -629.89,
+          "years": {
+            "2023": 517.51,
+            "2024": 676.27,
+            "2025": 198.6,
+            "2026": -731.15
+          },
+          "changed_parents": 18,
+          "changed_days": 18
+        },
+        "activation": 11,
+        "score": 406.75
+      },
+      "profitable_cells": 16,
+      "cells": 16,
+      "distinct_ledgers": 14
+    },
+    "EN129": {
+      "strongest_descriptive": "EN129:0011|NIFTY",
+      "settings": {
+        "calls": "REQUIRE_AGREEMENT",
+        "puts": "VETO_STRONG_OPPOSITION",
+        "end": 870
+      },
+      "adverse": {
+        "net": 15059.27,
+        "without_best": 10672.5,
+        "without_top2": 8083.8,
+        "worst": -1016.1,
+        "sessions": 197,
+        "trades": 36,
+        "wins": 19,
+        "fees": 1892.73,
+        "by_year": {
+          "2023": 427.87,
+          "2024": 4141.83,
+          "2025": 13854.96,
+          "2026": -3365.39
+        },
+        "closed_drawdown": 3365.39,
+        "losing_days": 16,
+        "unresolved": 0,
+        "calls": 6554.69,
+        "puts": 8504.58,
+        "exit_reasons": {
+          "TARGET": 7,
+          "TIME": 17,
+          "STRUCTURE": 1,
+          "STOP": 9,
+          "TRAIL": 2
+        }
+      },
+      "wallet": {
+        "P": 12042.95,
+        "swept": 7280.99,
+        "wallet": 34761.96,
+        "liq_dd": 2565.11,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": true,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": true,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": 5856.22,
+          "without_top2": 2536.97,
+          "years": {
+            "2023": 2824.18,
+            "2024": -3665.61,
+            "2025": 6351.33,
+            "2026": 346.32
+          },
+          "changed_parents": 41,
+          "changed_days": 39
+        },
+        "vs_B0": {
+          "sum": 9218.59,
+          "without_top2": 4514.4,
+          "years": {
+            "2023": -26.0,
+            "2024": 2524.51,
+            "2025": 8422.74,
+            "2026": -1702.66
+          },
+          "changed_parents": 29,
+          "changed_days": 28
+        },
+        "entry_delay": {
+          "sum": 6176.97,
+          "without_top2": 2370.49,
+          "years": {
+            "2023": -588.91,
+            "2024": 634.55,
+            "2025": 6052.99,
+            "2026": 78.34
+          },
+          "changed_parents": 21,
+          "changed_days": 20
+        },
+        "activation": 37,
+        "score": 2536.97
+      },
+      "profitable_cells": 12,
+      "cells": 12,
+      "distinct_ledgers": 12
+    },
+    "EN130": {
+      "strongest_descriptive": "EN130:0011|NIFTY",
+      "settings": {
+        "score": "NET_PER_FRICTION",
+        "horizon": 6,
+        "allocation": "ONE_LOT"
+      },
+      "adverse": {
+        "net": 9288.12,
+        "without_best": 5367.03,
+        "without_top2": 2607.46,
+        "worst": -1444.06,
+        "sessions": 197,
+        "trades": 60,
+        "wins": 25,
+        "fees": 3045.63,
+        "by_year": {
+          "2023": -1356.76,
+          "2024": 5701.46,
+          "2025": 9413.88,
+          "2026": -4470.46
+        },
+        "closed_drawdown": 4470.46,
+        "losing_days": 32,
+        "unresolved": 1,
+        "calls": 7286.01,
+        "puts": 2002.11,
+        "exit_reasons": {
+          "TIME": 25,
+          "STOP": 18,
+          "STRUCTURE": 2,
+          "UNRESOLVED": 1,
+          "TRAIL": 5,
+          "TARGET": 9
+        }
+      },
+      "wallet": {
+        "P": -3807.7,
+        "swept": 150.41,
+        "wallet": 26041.89,
+        "liq_dd": 4170.14,
+        "halted": 89,
+        "first_halt": "2025-02-20"
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": false,
+          "positive_wallet": false,
+          "no_halt": false,
+          "paired": false,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": 85.07,
+          "without_top2": -5164.14,
+          "years": {
+            "2023": 1039.55,
+            "2024": -2105.98,
+            "2025": 1910.25,
+            "2026": -758.75
+          },
+          "changed_parents": 61,
+          "changed_days": 54
+        },
+        "vs_B0": {
+          "sum": 3447.44,
+          "without_top2": -2051.78,
+          "years": {
+            "2023": -1810.63,
+            "2024": 4084.14,
+            "2025": 3981.66,
+            "2026": -2807.73
+          },
+          "changed_parents": 61,
+          "changed_days": 54
+        },
+        "entry_delay": {
+          "sum": 2049.83,
+          "without_top2": -1859.39,
+          "years": {
+            "2023": -1146.5,
+            "2024": 2509.9,
+            "2025": 2494.28,
+            "2026": -1807.85
+          },
+          "changed_parents": 46,
+          "changed_days": 43
+        },
+        "activation": 3,
+        "score": -5164.14
+      },
+      "profitable_cells": 12,
+      "cells": 12,
+      "distinct_ledgers": 2
+    },
+    "EN131": {
+      "status": "SOURCE_GATED"
+    },
+    "EN132": {
+      "strongest_descriptive": "EN132:0006|NIFTY",
+      "settings": {
+        "lookback": 5,
+        "friction_hurdle": 2,
+        "target": 1.0
+      },
+      "adverse": {
+        "net": -44443.44,
+        "without_best": -47019.17,
+        "without_top2": -48808.0,
+        "worst": -1104.46,
+        "sessions": 197,
+        "trades": 259,
+        "wins": 66,
+        "fees": 13158.94,
+        "by_year": {
+          "2023": -9791.84,
+          "2024": -13715.09,
+          "2025": -10496.09,
+          "2026": -10440.42
+        },
+        "closed_drawdown": 45531.27,
+        "losing_days": 158,
+        "unresolved": 0,
+        "calls": -20468.05,
+        "puts": -23975.39,
+        "exit_reasons": {
+          "STOP": 23,
+          "TIME": 189,
+          "STRUCTURE": 43,
+          "TARGET": 4
+        }
+      },
+      "wallet": {
+        "P": -3444.08,
+        "swept": 0.0,
+        "wallet": 26555.92,
+        "liq_dd": 3541.4,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": true,
+          "positive_wallet": false,
+          "no_halt": true,
+          "paired": false,
+          "years": false,
+          "entry_delay": false,
+          "transport": false,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": -46689.26,
+          "without_top2": -51039.33,
+          "years": {
+            "2023": -6512.34,
+            "2024": -13800.89,
+            "2025": -18201.68,
+            "2026": -8174.35
+          },
+          "changed_parents": 311,
+          "changed_days": 196
+        },
+        "vs_B0": {
+          "sum": -50284.12,
+          "without_top2": -54634.19,
+          "years": {
+            "2023": -10245.71,
+            "2024": -15332.41,
+            "2025": -15928.31,
+            "2026": -8777.69
+          },
+          "changed_parents": 283,
+          "changed_days": 196
+        },
+        "entry_delay": {
+          "sum": -37743.97,
+          "without_top2": -41322.04,
+          "years": {
+            "2023": -5948.69,
+            "2024": -9273.66,
+            "2025": -14474.18,
+            "2026": -8047.44
+          },
+          "changed_parents": 246,
+          "changed_days": 187
+        },
+        "activation": 260,
+        "score": -54634.19
+      },
+      "profitable_cells": 0,
+      "cells": 8,
+      "distinct_ledgers": 8
+    },
+    "EN133": {
+      "strongest_descriptive": "EN133:0006|NIFTY",
+      "settings": {
+        "tolerance_atr": 0.5,
+        "confirmation_bars": 1,
+        "second_target": 1.0
+      },
+      "adverse": {
+        "net": 11822.0,
+        "without_best": 9233.3,
+        "without_top2": 6742.97,
+        "worst": -1016.1,
+        "sessions": 197,
+        "trades": 26,
+        "wins": 13,
+        "fees": 1369.75,
+        "by_year": {
+          "2023": 2010.87,
+          "2024": 4455.04,
+          "2025": 8332.54,
+          "2026": -2976.45
+        },
+        "closed_drawdown": 2976.45,
+        "losing_days": 10,
+        "unresolved": 0,
+        "calls": 5197.41,
+        "puts": 6624.59,
+        "exit_reasons": {
+          "TARGET": 7,
+          "TIME": 10,
+          "STOP": 8,
+          "TRAIL": 1
+        }
+      },
+      "wallet": {
+        "P": 10951.71,
+        "swept": 6761.25,
+        "wallet": 34190.46,
+        "liq_dd": 2612.96,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": false,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": true,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": 5981.32,
+          "without_top2": 3488.32,
+          "years": {
+            "2023": 1557.0,
+            "2024": 2837.72,
+            "2025": 2900.32,
+            "2026": -1313.72
+          },
+          "changed_parents": 19,
+          "changed_days": 17
+        },
+        "vs_B0": {
+          "sum": 5981.32,
+          "without_top2": 3488.32,
+          "years": {
+            "2023": 1557.0,
+            "2024": 2837.72,
+            "2025": 2900.32,
+            "2026": -1313.72
+          },
+          "changed_parents": 19,
+          "changed_days": 17
+        },
+        "entry_delay": {
+          "sum": 4340.48,
+          "without_top2": 1378.03,
+          "years": {
+            "2023": 980.5,
+            "2024": 1175.13,
+            "2025": 1944.8,
+            "2026": 240.05
+          },
+          "changed_parents": 13,
+          "changed_days": 13
+        },
+        "activation": 2,
+        "score": 3488.32
+      },
+      "profitable_cells": 8,
+      "cells": 8,
+      "distinct_ledgers": 4
+    },
+    "EN134": {
+      "strongest_descriptive": "EN134:0005|NIFTY",
+      "settings": {
+        "early_fraction": 0.5,
+        "release": 825,
+        "early": "B0"
+      },
+      "adverse": {
+        "net": 5453.44,
+        "without_best": 2904.37,
+        "without_top2": 805.79,
+        "worst": -1005.16,
+        "sessions": 197,
+        "trades": 39,
+        "wins": 17,
+        "fees": 1969.56,
+        "by_year": {
+          "2023": -456.01,
+          "2024": 4142.47,
+          "2025": 4497.47,
+          "2026": -2730.49
+        },
+        "closed_drawdown": 2921.34,
+        "losing_days": 20,
+        "unresolved": 0,
+        "calls": 3328.72,
+        "puts": 2124.72,
+        "exit_reasons": {
+          "STOP": 15,
+          "TIME": 13,
+          "TARGET": 7,
+          "TRAIL": 4
+        }
+      },
+      "wallet": {
+        "P": 3987.37,
+        "swept": 3483.14,
+        "wallet": 30504.23,
+        "liq_dd": 3021.07,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": true,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": false,
+          "years": false,
+          "entry_delay": true,
+          "transport": true,
+          "fixed_components": true
+        },
+        "passed": false,
+        "own": {
+          "sum": -387.24,
+          "without_top2": -2953.68,
+          "years": {
+            "2023": -909.88,
+            "2024": 2525.15,
+            "2025": -934.75,
+            "2026": -1067.76
+          },
+          "changed_parents": 41,
+          "changed_days": 37
+        },
+        "vs_B0": {
+          "sum": -387.24,
+          "without_top2": -2953.68,
+          "years": {
+            "2023": -909.88,
+            "2024": 2525.15,
+            "2025": -934.75,
+            "2026": -1067.76
+          },
+          "changed_parents": 41,
+          "changed_days": 37
+        },
+        "entry_delay": {
+          "sum": 1301.62,
+          "without_top2": -1243.25,
+          "years": {
+            "2023": -120.69,
+            "2024": 2841.66,
+            "2025": -1038.12,
+            "2026": -381.23
+          },
+          "changed_parents": 30,
+          "changed_days": 29
+        },
+        "activation": 41,
+        "score": -2953.68
+      },
+      "profitable_cells": 8,
+      "cells": 12,
+      "distinct_ledgers": 12
+    },
+    "EN135": {
+      "strongest_descriptive": "EN135:0010|NIFTY",
+      "settings": {
+        "shrinkage": 1.0,
+        "history": 60,
+        "instability_penalty": 1
+      },
+      "adverse": {
+        "net": 3769.49,
+        "without_best": 2058.13,
+        "without_top2": 566.42,
+        "worst": -980.68,
+        "sessions": 97,
+        "trades": 13,
+        "wins": 8,
+        "fees": 735.01,
+        "by_year": {
+          "2024": 0.0,
+          "2025": 5432.22,
+          "2026": -1662.73
+        },
+        "closed_drawdown": 1662.73,
+        "losing_days": 5,
+        "unresolved": 0,
+        "calls": 2669.69,
+        "puts": 1099.8,
+        "exit_reasons": {
+          "TIME": 8,
+          "TARGET_BASE": 2,
+          "STOP": 2,
+          "TRAIL": 1
+        }
+      },
+      "wallet": {
+        "P": 3769.49,
+        "swept": 2716.11,
+        "wallet": 31053.38,
+        "liq_dd": 1954.67,
+        "halted": 0,
+        "first_halt": null
+      },
+      "nomination_checks": {
+        "checks": {
+          "support": false,
+          "positive_wallet": true,
+          "no_halt": true,
+          "paired": false,
+          "years": false,
+          "entry_delay": false,
+          "transport": true,
+          "fixed_components": false
+        },
+        "passed": false,
+        "own": {
+          "sum": 0.0,
+          "without_top2": 0.0,
+          "years": {
+            "2024": 0.0,
+            "2025": 0.0,
+            "2026": 0.0
+          },
+          "changed_parents": 0,
+          "changed_days": 0
+        },
+        "vs_B0": {
+          "sum": 0.0,
+          "without_top2": 0.0,
+          "years": {
+            "2024": 0.0,
+            "2025": 0.0,
+            "2026": 0.0
+          },
+          "changed_parents": 0,
+          "changed_days": 0
+        },
+        "entry_delay": {
+          "sum": 0.0,
+          "without_top2": 0.0,
+          "years": {
+            "2024": 0.0,
+            "2025": 0.0,
+            "2026": 0.0
+          },
+          "changed_parents": 0,
+          "changed_days": 0
+        },
+        "activation": 14,
+        "score": 0.0
+      },
+      "profitable_cells": 6,
+      "cells": 12,
+      "distinct_ledgers": 4
+    }
+  },
+  "reentry_actual_extras": [
+    {
+      "day": "2025-08-07",
+      "minute": 861,
+      "direction": 1,
+      "status": "candidate_only",
+      "candidate_net": -708.75,
+      "reference_net": null,
+      "delta": -708.75,
+      "candidate_fees": 49.0,
+      "reference_fees": 0.0,
+      "candidate_exits": [
+        "STOP"
+      ],
+      "reference_exits": []
+    },
+    {
+      "day": "2025-12-30",
+      "minute": 826,
+      "direction": 1,
+      "status": "candidate_only",
+      "candidate_net": -648.53,
+      "reference_net": null,
+      "delta": -648.53,
+      "candidate_fees": 50.53,
+      "reference_fees": 0.0,
+      "candidate_exits": [
+        "TIME"
+      ],
+      "reference_exits": []
+    }
+  ],
+  "reentry_extra_net": -1357.28,
+  "bank_all12_net": 13179.28,
+  "EN133_vs_bank_all12": -1357.28,
+  "EN132_before_fees": -31284.5,
+  "controller_support": {
+    "B0": {
+      "last60": [
+        {
+          "cut": 100,
+          "funded_dates": 8
+        },
+        {
+          "cut": 120,
+          "funded_dates": 7
+        },
+        {
+          "cut": 140,
+          "funded_dates": 7
+        },
+        {
+          "cut": 160,
+          "funded_dates": 8
+        },
+        {
+          "cut": 180,
+          "funded_dates": 8
+        }
+      ],
+      "funded_years_after100": {
+        "2024": 0,
+        "2025": 8,
+        "2026": 4
+      }
+    },
+    "NEAR_B0": {
+      "last60": [
+        {
+          "cut": 100,
+          "funded_dates": 8
+        },
+        {
+          "cut": 120,
+          "funded_dates": 7
+        },
+        {
+          "cut": 140,
+          "funded_dates": 7
+        },
+        {
+          "cut": 160,
+          "funded_dates": 8
+        },
+        {
+          "cut": 180,
+          "funded_dates": 9
+        }
+      ],
+      "funded_years_after100": {
+        "2024": 0,
+        "2025": 8,
+        "2026": 4
+      }
+    },
+    "NEAR_B2": {
+      "last60": [
+        {
+          "cut": 100,
+          "funded_dates": 17
+        },
+        {
+          "cut": 120,
+          "funded_dates": 15
+        },
+        {
+          "cut": 140,
+          "funded_dates": 16
+        },
+        {
+          "cut": 160,
+          "funded_dates": 14
+        },
+        {
+          "cut": 180,
+          "funded_dates": 17
+        }
+      ],
+      "funded_years_after100": {
+        "2024": 0,
+        "2025": 14,
+        "2026": 8
+      }
+    }
+  }
+}

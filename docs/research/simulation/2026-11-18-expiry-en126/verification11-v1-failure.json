@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_RECEIPT_COMPARISON",
+  "verifier": "verify11.py",
+  "key": "EN134:0012|NIFTY",
+  "stage": "entry_plus1 diagnostic full-object equality after base hash/wallet checks",
+  "financial_ledger_identities_passed": 670,
+  "financial_parents_checked": 93106,
+  "score_rerun": false,
+  "policy_change": false
+}

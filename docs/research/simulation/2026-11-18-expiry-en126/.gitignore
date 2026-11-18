@@ -1,0 +1,4 @@
+# Full scored evidence is tracked as a byte-verified gzip archive.
+/anatomy11.json
+/anatomy11.json.tmp
+/anatomy11.restore.tmp

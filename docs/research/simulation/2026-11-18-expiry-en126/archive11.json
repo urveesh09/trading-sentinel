@@ -1,0 +1,10 @@
+{
+  "status": "LOSSLESS_ARCHIVE",
+  "raw_bytes": 396102599,
+  "raw_sha256": "3d514be883e9ad4342f3ab44ef64d98bac4d1ba57f08b90619c1d5def5e6ecd3",
+  "gzip_bytes": 22255987,
+  "gzip_sha256": "db79860aee7b2efbdf73750d707b23dd38a81302b6c592057edc61dd717677e9",
+  "rule_change": false,
+  "score_change": false,
+  "restore": "python archive11.py restore before verify11.py/render11.py on a fresh checkout"
+}

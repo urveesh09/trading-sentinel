@@ -1,3 +1,19 @@
+<!-- EN126_135_RESULTS_SECTION_BEGIN -->
+## November 18 - EN126-EN135 scored once and verified (Dev research only)
+
+Results: docs/research/simulation/2026-11-18-expiry-en126/ANATOMY11.md;
+all cells: ANATOMY11-tables.md; matched components: COMPONENTS11.md and
+components11.json. Freeze/source commit: c002d8dfba2e820d4580004f4011c3e4c8f12d82.
+140 declared variations; 670 applicable configuration ledgers;
+572 unique semantic calculations. Frozen nomination:
+NONE. Development on studied history only, no qualification.
+Verifier PASS: 670 ledgers, independent parent cashflow identities,
+42 sampled fresh reruns, nomination eligibility/ranking/dedup rederived.
+Source/cost/data/coverage and limits: IMPL11.md, STATUS11.md, receipts.
+No runtime/config/migration, broker/acquisition, normal F&O, E03.2/EN55
+registration or Production change. No deployment. Atlas regenerated, unchanged.
+<!-- EN126_135_RESULTS_SECTION_END -->
+
 <!-- EN126_135_FROZEN_SECTION_BEGIN -->
 ## November 18 - EN126-EN135 implemented and frozen, not scored
 

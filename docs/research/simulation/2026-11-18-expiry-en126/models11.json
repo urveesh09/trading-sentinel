@@ -1,0 +1,2557 @@
+{
+ "60": {
+  "2024-12-26": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-01-02": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-01-09": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-01-16": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-01-23": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-01-30": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-02-06": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-02-13": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-02-20": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-02-27": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-03-06": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-03-13": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-03-20": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-03-27": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-04-03": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-04-09": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-04-17": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-04-24": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-04-30": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-05-08": {
+   "id": "b9aeb9b805295b0df540",
+   "cut": 100,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-05-15": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-05-22": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-05-29": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-06-05": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-06-12": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-06-19": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-06-26": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-07-03": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-07-10": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-07-17": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-07-24": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-07-31": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-08-07": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-08-14": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-08-21": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-08-28": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-09-02": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-09-09": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-09-16": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-09-23": {
+   "id": "a11cf4249ae9c9d4edea",
+   "cut": 120,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-09-30": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-10-07": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-10-14": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-10-20": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-10-28": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-11-04": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-11-11": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-11-18": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-11-25": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-12-02": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-12-09": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-12-16": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-12-23": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2025-12-30": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-01-06": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-01-13": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-01-20": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-01-27": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-02-03": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-02-10": {
+   "id": "4e2f62dfab78e810b519",
+   "cut": 140,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-02-17": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-02-24": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-03-02": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-03-10": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-03-17": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-03-24": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-03-30": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-04-07": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-04-13": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-04-21": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-04-28": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-05-05": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-05-12": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-05-19": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-05-26": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-06-02": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-06-09": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-06-16": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-06-23": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-06-30": {
+   "id": "f4272c69091bd2826b80",
+   "cut": 160,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-07-07": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-07-14": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-07-21": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-07-28": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-08-04": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-08-11": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-08-18": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-08-25": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-09-01": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-09-08": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-09-15": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-09-22": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-09-29": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-10-06": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-10-13": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-10-19": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  },
+  "2026-10-27": {
+   "id": "8a655963cc2503500444",
+   "cut": 180,
+   "history": 60,
+   "actions": {}
+  }
+ },
+ "ALL_PRIOR": {
+  "2024-12-26": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-01-02": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-01-09": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-01-16": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-01-23": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-01-30": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-02-06": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-02-13": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-02-20": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-02-27": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-03-06": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-03-13": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-03-20": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-03-27": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-04-03": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-04-09": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-04-17": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-04-24": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-04-30": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-05-08": {
+   "id": "8f553ecfdc9839fafe7d",
+   "cut": 100,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.0361266551724138
+     ],
+     "mean": -0.0361266551724138,
+     "dates": 29,
+     "funded_dates": 24
+    }
+   }
+  },
+  "2025-05-15": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-05-22": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-05-29": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-06-05": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-06-12": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-06-19": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-06-26": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-07-03": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-07-10": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-07-17": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-07-24": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-07-31": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-08-07": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-08-14": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-08-21": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-08-28": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-09-02": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-09-09": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-09-16": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-09-23": {
+   "id": "ad58338ccd39a60a7e63",
+   "cut": 120,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      -0.01890426470588236
+     ],
+     "mean": -0.01890426470588236,
+     "dates": 34,
+     "funded_dates": 27
+    }
+   }
+  },
+  "2025-09-30": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-10-07": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-10-14": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-10-20": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-10-28": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-11-04": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-11-11": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-11-18": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-11-25": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-12-02": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-12-09": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-12-16": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-12-23": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2025-12-30": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-01-06": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-01-13": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-01-20": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-01-27": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-02-03": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-02-10": {
+   "id": "20df95046dcb41740ebc",
+   "cut": 140,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "CONST",
+      0.01950773170731706
+     ],
+     "mean": 0.01950773170731706,
+     "dates": 41,
+     "funded_dates": 34
+    }
+   }
+  },
+  "2026-02-17": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-02-24": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-03-02": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-03-10": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-03-17": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-03-24": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-03-30": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-04-07": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-04-13": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-04-21": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-04-28": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-05-05": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-05-12": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-05-19": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-05-26": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-06-02": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-06-09": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-06-16": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-06-23": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-06-30": {
+   "id": "e14cd3f6adafada862db",
+   "cut": 160,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      1,
+      0.03552571897406122,
+      0.0740088372093023,
+      0.0011366928104575085
+     ],
+     "mean": 0.034471822695035445,
+     "dates": 47,
+     "funded_dates": 38
+    }
+   }
+  },
+  "2026-07-07": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-07-14": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-07-21": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-07-28": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-08-04": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-08-11": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-08-18": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-08-25": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-09-01": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-09-08": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-09-15": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-09-22": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-09-29": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-10-06": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-10-13": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-10-19": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  },
+  "2026-10-27": {
+   "id": "296c0f48b484240e7ac0",
+   "cut": 180,
+   "history": "ALL_PRIOR",
+   "actions": {
+    "B0": {
+     "stump": [
+      "CONST",
+      0.06642785333333331
+     ],
+     "mean": 0.06642785333333331,
+     "dates": 25,
+     "funded_dates": 20
+    },
+    "NEAR_B0": {
+     "stump": [
+      "CONST",
+      0.08668470666666664
+     ],
+     "mean": 0.08668470666666664,
+     "dates": 25,
+     "funded_dates": 21
+    },
+    "NEAR_B2": {
+     "stump": [
+      "STUMP",
+      0,
+      0.6888888888888889,
+      0.0397599746835443,
+      -0.043996725
+     ],
+     "mean": -0.0023817610062893293,
+     "dates": 53,
+     "funded_dates": 44
+    }
+   }
+  }
+ }
+}

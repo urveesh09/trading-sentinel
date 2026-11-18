@@ -1,0 +1,9 @@
+{
+ "status": "PASS",
+ "synthetic_pipeline_families": 9,
+ "duplicate_nomination_test": true,
+ "phase": "Post-freeze independent synthetic verification",
+ "historical_profit_inspected": false,
+ "partial_target_restart_and_fee_identity": true,
+ "test_source_sha256": "21ffaea4f3d1074fc4580f1c647056bb206f062314b87e0012c8a49b4d29e1a9"
+}

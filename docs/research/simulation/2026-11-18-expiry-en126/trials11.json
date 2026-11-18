@@ -1,0 +1,6070 @@
+[
+ {
+  "id": "EN126:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0009",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0010",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0011",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0012",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0017",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0017",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0018",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0018",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0019",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0019",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0020",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0020",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0021",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0021",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0022",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0022",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0023",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0023",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0024",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0024",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0009",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0010",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0011",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0012",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0013",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0013",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0014",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0014",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0015",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0015",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0016",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0016",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0017",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0017",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0018",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0018",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0019",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0019",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0020",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0020",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0021",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0021",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0022",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0022",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0023",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0023",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0024",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0024",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0009",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0010",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0011",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0012",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0013",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0013",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0014",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0014",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0015",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0015",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0016",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0016",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0001",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0002",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0009",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0010",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0011",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0012",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0009",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0010",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0011",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0012",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN131:0001",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0001",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0002",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0002",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0003",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0003",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0004",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0004",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0005",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0005",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0006",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0006",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0007",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0007",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0008",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0008",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0009",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0009",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0010",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0010",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0011",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0011",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0012",
+  "index": "NIFTY",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN131:0012",
+  "index": "SENSEX",
+  "status": "SOURCE_GATED: EN131 needs20 packet expiries"
+ },
+ {
+  "id": "EN132:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0009",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0010",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0011",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0012",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0001",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0001",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0002",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0002",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0003",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0003",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0004",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0004",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0005",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0005",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0006",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0006",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0007",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0007",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0008",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0008",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0009",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0009",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0010",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0010",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0011",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0011",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0012",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0012",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "REF:B0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:B0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "REF:B1",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:B1",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:B2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:B2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "REF:E032_native",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:E032_native",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:EN55_native",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "REF:EN55_native",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0001:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN126:0001:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0001:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0001:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0002:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0002:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0002:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0002:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0003:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0003:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0003:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0003:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0004:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0004:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0004:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0004:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0005:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0005:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0005:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0005:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0005:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0005:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0006:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0006:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0006:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0006:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0006:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0006:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0007:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0007:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0007:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0007:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0007:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0007:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0008:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0008:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0008:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0008:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0008:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0008:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0009:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B1|NIFTY"
+ },
+ {
+  "id": "EN126:0009:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B1|SENSEX"
+ },
+ {
+  "id": "EN126:0009:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0009:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0010:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0010:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0010:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0010:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0011:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0011:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0011:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0011:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0012:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0012:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0012:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0012:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0013:matched_reserve",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0014:matched_reserve",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0015:matched_reserve",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016:native_runner",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0016:matched_reserve",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0017:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN126:0017:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0017:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0017:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0018:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0018:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0018:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0018:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0019:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0019:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0019:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0019:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0020:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0020:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0020:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0020:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0021:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0021:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0021:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0021:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0021:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0021:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0022:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0022:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0022:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0022:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0022:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0022:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0023:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0023:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0023:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0023:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0023:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0023:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0024:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0024:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0024:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0024:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN126:0024:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN126:0024:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0001:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0001|NIFTY"
+ },
+ {
+  "id": "EN127:0001:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0001:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN127:0001:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0001:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0001:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0002:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0001|NIFTY"
+ },
+ {
+  "id": "EN127:0002:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0002:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN127:0002:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0002:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0002:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0003:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003|NIFTY"
+ },
+ {
+  "id": "EN127:0003:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0003:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0003:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0003:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0003:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0004:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003|NIFTY"
+ },
+ {
+  "id": "EN127:0004:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0004:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0004:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0004:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0004:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0005:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0001|NIFTY"
+ },
+ {
+  "id": "EN127:0005:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0005:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN127:0005:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0005:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0001:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0005:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0006:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0001|NIFTY"
+ },
+ {
+  "id": "EN127:0006:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0006:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN127:0006:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0006:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0002:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0006:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0007:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003|NIFTY"
+ },
+ {
+  "id": "EN127:0007:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0007:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0007:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0007:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0003:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0007:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0008:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003|NIFTY"
+ },
+ {
+  "id": "EN127:0008:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0008:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0008:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0008:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0004:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0008:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0009:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0001|NIFTY"
+ },
+ {
+  "id": "EN127:0009:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0009:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN127:0009:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0009:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0001:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0009:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0010:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0001|NIFTY"
+ },
+ {
+  "id": "EN127:0010:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0010:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B0|NIFTY"
+ },
+ {
+  "id": "EN127:0010:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0010:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0002:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0010:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0011:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003|NIFTY"
+ },
+ {
+  "id": "EN127:0011:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0011:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0011:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0011:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0003:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0011:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0012:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003|NIFTY"
+ },
+ {
+  "id": "EN127:0012:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0012:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0003:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0012:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0012:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0004:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0012:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0013:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0017|NIFTY"
+ },
+ {
+  "id": "EN127:0013:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0013:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN127:0013:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0013:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0013:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0014:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0017|NIFTY"
+ },
+ {
+  "id": "EN127:0014:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0014:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN127:0014:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0014:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0014:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0015:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019|NIFTY"
+ },
+ {
+  "id": "EN127:0015:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0015:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0015:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0015:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0015:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0016:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019|NIFTY"
+ },
+ {
+  "id": "EN127:0016:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0016:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0016:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0016:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN127:0016:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0017:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0017|NIFTY"
+ },
+ {
+  "id": "EN127:0017:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0017:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN127:0017:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0017:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0013:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0017:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0018:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0017|NIFTY"
+ },
+ {
+  "id": "EN127:0018:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0018:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN127:0018:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0018:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0014:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0018:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0019:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019|NIFTY"
+ },
+ {
+  "id": "EN127:0019:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0019:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0019:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0019:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0015:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0019:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0020:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019|NIFTY"
+ },
+ {
+  "id": "EN127:0020:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0020:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0020:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0020:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0016:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0020:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0021:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0017|NIFTY"
+ },
+ {
+  "id": "EN127:0021:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0021:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN127:0021:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0021:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0013:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0021:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0022:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0017|NIFTY"
+ },
+ {
+  "id": "EN127:0022:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0022:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "REF:B2|NIFTY"
+ },
+ {
+  "id": "EN127:0022:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0022:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0014:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0022:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0023:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019|NIFTY"
+ },
+ {
+  "id": "EN127:0023:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0023:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0023:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0023:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0015:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0023:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0024:bank_all",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019|NIFTY"
+ },
+ {
+  "id": "EN127:0024:bank_all",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0024:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0019:native_runner|NIFTY"
+ },
+ {
+  "id": "EN127:0024:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN127:0024:price_keep70",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN127:0016:price_keep70|NIFTY"
+ },
+ {
+  "id": "EN127:0024:price_keep70",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0001:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0005:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0001:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0001:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0001:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0001:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0001:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0001:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0001:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0002:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0005:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0002:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0002:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0002:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0002:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0002:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0002:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0002:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0003:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0005:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0003:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0003:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0003:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0003:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0003:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0003:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0003:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0004:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0005:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0004:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0004:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0004:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0004:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0004:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0004:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0004:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0005:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0005:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0005:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0005:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0005:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0005:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0005:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0005:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0006:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0006:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0006:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN128:0005:fixed_extended|NIFTY"
+ },
+ {
+  "id": "EN128:0006:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0006:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0006:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0006:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0006:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0007:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0007:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0007:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN128:0005:fixed_extended|NIFTY"
+ },
+ {
+  "id": "EN128:0007:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0007:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0007:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0007:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0007:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0008:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0006:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0008:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0008:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN128:0005:fixed_extended|NIFTY"
+ },
+ {
+  "id": "EN128:0008:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0008:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0008:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0008:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0008:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0009:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0021:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0009:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0009:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0009:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0009:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0009:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0009:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0009:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0010:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0021:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0010:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0010:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0010:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0010:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0010:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0010:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0010:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0011:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0021:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0011:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0011:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0011:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0011:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0011:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0011:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0011:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0012:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0021:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0012:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0012:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0012:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0012:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0012:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0012:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0012:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0013:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0013:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0013:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0013:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0013:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0013:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0013:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0013:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0014:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0014:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0014:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN128:0013:fixed_extended|NIFTY"
+ },
+ {
+  "id": "EN128:0014:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0014:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0014:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0014:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0014:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0015:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0015:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0015:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN128:0013:fixed_extended|NIFTY"
+ },
+ {
+  "id": "EN128:0015:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0015:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0015:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0015:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0015:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0016:fixed_checkpoint",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN126:0022:one_lot|NIFTY"
+ },
+ {
+  "id": "EN128:0016:fixed_checkpoint",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0016:fixed_extended",
+  "index": "NIFTY",
+  "status": "SCORED_EQUIVALENT",
+  "alias": "EN128:0013:fixed_extended|NIFTY"
+ },
+ {
+  "id": "EN128:0016:fixed_extended",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0016:no_net_check",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0016:no_net_check",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN128:0016:random_assignment",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN128:0016:random_assignment",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0001:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0001:no_put_preference",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0001:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0001:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0002:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0002:no_put_preference",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0002:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0002:one_lot",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0003:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0003:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0003:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0003:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0004:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0004:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0004:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0004:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0005:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0005:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0005:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0005:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0006:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0006:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0006:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0006:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0007:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0007:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0007:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0007:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0008:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0008:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0008:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0008:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0009:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0009:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0009:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0009:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0010:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0010:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0010:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0010:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0011:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0011:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0011:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0011:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0012:no_put_preference",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0012:no_put_preference",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN129:0012:one_lot",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN129:0012:one_lot",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0001:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0001:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0001:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0001:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0001:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0001:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0001:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0001:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0001:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0001:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0002:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0002:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0002:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0002:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0002:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0002:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0002:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0002:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0002:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0002:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0003:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0003:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0003:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0003:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0003:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0003:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0003:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0003:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0003:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0003:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0004:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0004:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0004:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0004:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0004:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0004:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0004:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0004:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0004:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0004:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0005:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0005:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0005:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0005:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0005:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0005:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0005:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0005:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0005:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0005:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0006:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0006:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0006:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0006:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0006:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0006:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0006:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0006:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0006:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0006:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0007:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0007:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0007:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0007:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0007:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0007:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0007:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0007:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0007:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0007:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0008:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0008:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0008:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0008:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0008:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0008:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0008:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0008:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0008:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0008:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0009:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0009:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0009:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0009:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0009:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0009:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0009:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0009:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0009:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0009:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0010:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0010:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0010:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0010:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0010:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0010:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0010:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0010:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0010:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0010:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0011:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0011:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0011:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0011:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0011:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0011:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0011:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0011:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0011:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0011:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0012:legacy",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0012:legacy",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0012:nearest",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0012:nearest",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0012:minfric",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0012:minfric",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0012:absolute",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0012:absolute",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN130:0012:matched_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN130:0012:matched_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN132:0001:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0001:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0002:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0003:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0004:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0005:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0006:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0007:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:random_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:random_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:opposite_side",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:opposite_side",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:futures_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:futures_only",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:B0_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:B0_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:B1_clocks",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN132:0008:B1_clocks",
+  "index": "SENSEX",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0001:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0001:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0001:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0001:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0001:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0001:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0002:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0002:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0002:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0002:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0002:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0002:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0003:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0003:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0003:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0003:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0003:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0003:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0004:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0004:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0004:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0004:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0004:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0004:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0005:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0005:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0005:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0005:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0005:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0005:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0006:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0006:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0006:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0006:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0006:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0006:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0007:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0007:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0007:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0007:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0007:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0007:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0008:bank_and_stop",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0008:bank_and_stop",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0008:immediate_reentry",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0008:immediate_reentry",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN133:0008:native_runner",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN133:0008:native_runner",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0001:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0001:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0001:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0001:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0001:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0001:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0001:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0001:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0002:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0002:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0002:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0002:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0002:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0002:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0002:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0002:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0003:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0003:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0003:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0003:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0003:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0003:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0003:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0003:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0004:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0004:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0004:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0004:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0004:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0004:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0004:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0004:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0005:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0005:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0005:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0005:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0005:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0005:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0005:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0005:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0006:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0006:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0006:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0006:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0006:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0006:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0006:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0006:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0007:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0007:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0007:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0007:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0007:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0007:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0007:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0007:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0008:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0008:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0008:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0008:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0008:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0008:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0008:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0008:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0009:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0009:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0009:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0009:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0009:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0009:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0009:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0009:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0010:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0010:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0010:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0010:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0010:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0010:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0010:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0010:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0011:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0011:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0011:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0011:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0011:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0011:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0011:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0011:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0012:no_reserve",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0012:no_reserve",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0012:greedy_union",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0012:greedy_union",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0012:late_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0012:late_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN134:0012:early_only",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN134:0012:early_only",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0001:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0001:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0001:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0001:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0001:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0001:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0001:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0001:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0001:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0001:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0002:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0002:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0002:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0002:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0002:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0002:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0002:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0002:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0002:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0002:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0003:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0003:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0003:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0003:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0003:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0003:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0003:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0003:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0003:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0003:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0004:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0004:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0004:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0004:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0004:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0004:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0004:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0004:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0004:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0004:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0005:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0005:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0005:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0005:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0005:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0005:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0005:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0005:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0005:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0005:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0006:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0006:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0006:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0006:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0006:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0006:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0006:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0006:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0006:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0006:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0007:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0007:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0007:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0007:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0007:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0007:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0007:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0007:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0007:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0007:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0008:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0008:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0008:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0008:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0008:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0008:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0008:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0008:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0008:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0008:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0009:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0009:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0009:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0009:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0009:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0009:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0009:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0009:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0009:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0009:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0010:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0010:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0010:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0010:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0010:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0010:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0010:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0010:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0010:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0010:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0011:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0011:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0011:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0011:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0011:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0011:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0011:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0011:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0011:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0011:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0012:b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0012:b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0012:near_b0",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0012:near_b0",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0012:near_b2",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0012:near_b2",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0012:unconditional",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0012:unconditional",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ },
+ {
+  "id": "EN135:0012:priority",
+  "index": "NIFTY",
+  "status": "SCORED"
+ },
+ {
+  "id": "EN135:0012:priority",
+  "index": "SENSEX",
+  "status": "DATA_UNAVAILABLE: OI"
+ }
+]
