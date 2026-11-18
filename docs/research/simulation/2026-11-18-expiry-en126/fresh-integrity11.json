@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "files": 79,
+  "data_files": 2,
+  "dates": {
+    "NIFTY": 197,
+    "SENSEX": 63
+  },
+  "freeze_sha256": "92c79a6456f8cfebf0b7615f2a517d9a535dccf6c56ab390e8ed9a00b6870ef9"
+}

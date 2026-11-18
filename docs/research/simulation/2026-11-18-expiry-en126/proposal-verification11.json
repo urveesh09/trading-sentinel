@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "families": 10,
+  "cells": 140,
+  "bar": 128,
+  "packet_gated": 12,
+  "controls_not_included": true,
+  "proposal_only_not_implementation_freeze": true,
+  "spec_sha256": "3ecd741e26519c6bb75354f9e30dfd4839e977cffb86f6351e3a4c00bbd4538e",
+  "spec_hash_encoding": "UTF-8, normalized LF",
+  "handover_files": [
+    "PLAN11.md",
+    "REVIEW11.md",
+    "SOURCES11.md",
+    "README.md",
+    "STATUS11.md"
+  ]
+}

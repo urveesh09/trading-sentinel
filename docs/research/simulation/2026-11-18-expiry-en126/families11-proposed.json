@@ -1,0 +1,1405 @@
+[
+  {
+    "slot": "EN126",
+    "axes": {
+      "base": [
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "contract": [
+        "LEGACY",
+        "NEAREST_SAME_ROOM"
+      ],
+      "target": [
+        1.0,
+        1.5
+      ],
+      "hold": [
+        8,
+        12
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN126:0001",
+        "settings": {
+          "base": "B0",
+          "contract": "LEGACY",
+          "target": 1.0,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0002",
+        "settings": {
+          "base": "B0",
+          "contract": "LEGACY",
+          "target": 1.0,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0003",
+        "settings": {
+          "base": "B0",
+          "contract": "LEGACY",
+          "target": 1.5,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0004",
+        "settings": {
+          "base": "B0",
+          "contract": "LEGACY",
+          "target": 1.5,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0005",
+        "settings": {
+          "base": "B0",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.0,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0006",
+        "settings": {
+          "base": "B0",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.0,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0007",
+        "settings": {
+          "base": "B0",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.5,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0008",
+        "settings": {
+          "base": "B0",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.5,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0009",
+        "settings": {
+          "base": "B1",
+          "contract": "LEGACY",
+          "target": 1.0,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0010",
+        "settings": {
+          "base": "B1",
+          "contract": "LEGACY",
+          "target": 1.0,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0011",
+        "settings": {
+          "base": "B1",
+          "contract": "LEGACY",
+          "target": 1.5,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0012",
+        "settings": {
+          "base": "B1",
+          "contract": "LEGACY",
+          "target": 1.5,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0013",
+        "settings": {
+          "base": "B1",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.0,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0014",
+        "settings": {
+          "base": "B1",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.0,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0015",
+        "settings": {
+          "base": "B1",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.5,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0016",
+        "settings": {
+          "base": "B1",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.5,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0017",
+        "settings": {
+          "base": "B2",
+          "contract": "LEGACY",
+          "target": 1.0,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0018",
+        "settings": {
+          "base": "B2",
+          "contract": "LEGACY",
+          "target": 1.0,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0019",
+        "settings": {
+          "base": "B2",
+          "contract": "LEGACY",
+          "target": 1.5,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0020",
+        "settings": {
+          "base": "B2",
+          "contract": "LEGACY",
+          "target": 1.5,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0021",
+        "settings": {
+          "base": "B2",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.0,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0022",
+        "settings": {
+          "base": "B2",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.0,
+          "hold": 12
+        }
+      },
+      {
+        "id": "EN126:0023",
+        "settings": {
+          "base": "B2",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.5,
+          "hold": 8
+        }
+      },
+      {
+        "id": "EN126:0024",
+        "settings": {
+          "base": "B2",
+          "contract": "NEAREST_SAME_ROOM",
+          "target": 1.5,
+          "hold": 12
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN127",
+    "axes": {
+      "base": [
+        "B0",
+        "B2"
+      ],
+      "net_peak_keep": [
+        0.5,
+        0.7,
+        0.85
+      ],
+      "target": [
+        1.0,
+        1.5
+      ],
+      "runner_age_cap": [
+        4,
+        8
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN127:0001",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.5,
+          "target": 1.0,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0002",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.5,
+          "target": 1.0,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0003",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.5,
+          "target": 1.5,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0004",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.5,
+          "target": 1.5,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0005",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.7,
+          "target": 1.0,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0006",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.7,
+          "target": 1.0,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0007",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.7,
+          "target": 1.5,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0008",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.7,
+          "target": 1.5,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0009",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.85,
+          "target": 1.0,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0010",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.85,
+          "target": 1.0,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0011",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.85,
+          "target": 1.5,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0012",
+        "settings": {
+          "base": "B0",
+          "net_peak_keep": 0.85,
+          "target": 1.5,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0013",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.5,
+          "target": 1.0,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0014",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.5,
+          "target": 1.0,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0015",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.5,
+          "target": 1.5,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0016",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.5,
+          "target": 1.5,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0017",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.7,
+          "target": 1.0,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0018",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.7,
+          "target": 1.0,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0019",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.7,
+          "target": 1.5,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0020",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.7,
+          "target": 1.5,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0021",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.85,
+          "target": 1.0,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0022",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.85,
+          "target": 1.0,
+          "runner_age_cap": 8
+        }
+      },
+      {
+        "id": "EN127:0023",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.85,
+          "target": 1.5,
+          "runner_age_cap": 4
+        }
+      },
+      {
+        "id": "EN127:0024",
+        "settings": {
+          "base": "B2",
+          "net_peak_keep": 0.85,
+          "target": 1.5,
+          "runner_age_cap": 8
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN128",
+    "axes": {
+      "base": [
+        "B0",
+        "B2"
+      ],
+      "checkpoint": [
+        8,
+        12
+      ],
+      "progress": [
+        "FUTURES",
+        "OWN_OPTION"
+      ],
+      "margin": [
+        0,
+        1
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN128:0001",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 8,
+          "progress": "FUTURES",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0002",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 8,
+          "progress": "FUTURES",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0003",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 8,
+          "progress": "OWN_OPTION",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0004",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 8,
+          "progress": "OWN_OPTION",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0005",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 12,
+          "progress": "FUTURES",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0006",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 12,
+          "progress": "FUTURES",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0007",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 12,
+          "progress": "OWN_OPTION",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0008",
+        "settings": {
+          "base": "B0",
+          "checkpoint": 12,
+          "progress": "OWN_OPTION",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0009",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 8,
+          "progress": "FUTURES",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0010",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 8,
+          "progress": "FUTURES",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0011",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 8,
+          "progress": "OWN_OPTION",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0012",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 8,
+          "progress": "OWN_OPTION",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0013",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 12,
+          "progress": "FUTURES",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0014",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 12,
+          "progress": "FUTURES",
+          "margin": 1
+        }
+      },
+      {
+        "id": "EN128:0015",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 12,
+          "progress": "OWN_OPTION",
+          "margin": 0
+        }
+      },
+      {
+        "id": "EN128:0016",
+        "settings": {
+          "base": "B2",
+          "checkpoint": 12,
+          "progress": "OWN_OPTION",
+          "margin": 1
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN129",
+    "axes": {
+      "calls": [
+        "NONE",
+        "VETO_STRONG_OPPOSITION",
+        "REQUIRE_AGREEMENT"
+      ],
+      "puts": [
+        "NONE",
+        "VETO_STRONG_OPPOSITION"
+      ],
+      "end": [
+        870,
+        900
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN129:0001",
+        "settings": {
+          "calls": "NONE",
+          "puts": "NONE",
+          "end": 870
+        }
+      },
+      {
+        "id": "EN129:0002",
+        "settings": {
+          "calls": "NONE",
+          "puts": "NONE",
+          "end": 900
+        }
+      },
+      {
+        "id": "EN129:0003",
+        "settings": {
+          "calls": "NONE",
+          "puts": "VETO_STRONG_OPPOSITION",
+          "end": 870
+        }
+      },
+      {
+        "id": "EN129:0004",
+        "settings": {
+          "calls": "NONE",
+          "puts": "VETO_STRONG_OPPOSITION",
+          "end": 900
+        }
+      },
+      {
+        "id": "EN129:0005",
+        "settings": {
+          "calls": "VETO_STRONG_OPPOSITION",
+          "puts": "NONE",
+          "end": 870
+        }
+      },
+      {
+        "id": "EN129:0006",
+        "settings": {
+          "calls": "VETO_STRONG_OPPOSITION",
+          "puts": "NONE",
+          "end": 900
+        }
+      },
+      {
+        "id": "EN129:0007",
+        "settings": {
+          "calls": "VETO_STRONG_OPPOSITION",
+          "puts": "VETO_STRONG_OPPOSITION",
+          "end": 870
+        }
+      },
+      {
+        "id": "EN129:0008",
+        "settings": {
+          "calls": "VETO_STRONG_OPPOSITION",
+          "puts": "VETO_STRONG_OPPOSITION",
+          "end": 900
+        }
+      },
+      {
+        "id": "EN129:0009",
+        "settings": {
+          "calls": "REQUIRE_AGREEMENT",
+          "puts": "NONE",
+          "end": 870
+        }
+      },
+      {
+        "id": "EN129:0010",
+        "settings": {
+          "calls": "REQUIRE_AGREEMENT",
+          "puts": "NONE",
+          "end": 900
+        }
+      },
+      {
+        "id": "EN129:0011",
+        "settings": {
+          "calls": "REQUIRE_AGREEMENT",
+          "puts": "VETO_STRONG_OPPOSITION",
+          "end": 870
+        }
+      },
+      {
+        "id": "EN129:0012",
+        "settings": {
+          "calls": "REQUIRE_AGREEMENT",
+          "puts": "VETO_STRONG_OPPOSITION",
+          "end": 900
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN130",
+    "axes": {
+      "score": [
+        "NET_PER_RESERVE",
+        "NET_PER_RESERVE_AND_SCENARIO_LOSS",
+        "NET_PER_FRICTION"
+      ],
+      "horizon": [
+        3,
+        6
+      ],
+      "allocation": [
+        "ONE_LOT",
+        "MAX_THREE_WITHIN_ROOM"
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN130:0001",
+        "settings": {
+          "score": "NET_PER_RESERVE",
+          "horizon": 3,
+          "allocation": "ONE_LOT"
+        }
+      },
+      {
+        "id": "EN130:0002",
+        "settings": {
+          "score": "NET_PER_RESERVE",
+          "horizon": 3,
+          "allocation": "MAX_THREE_WITHIN_ROOM"
+        }
+      },
+      {
+        "id": "EN130:0003",
+        "settings": {
+          "score": "NET_PER_RESERVE",
+          "horizon": 6,
+          "allocation": "ONE_LOT"
+        }
+      },
+      {
+        "id": "EN130:0004",
+        "settings": {
+          "score": "NET_PER_RESERVE",
+          "horizon": 6,
+          "allocation": "MAX_THREE_WITHIN_ROOM"
+        }
+      },
+      {
+        "id": "EN130:0005",
+        "settings": {
+          "score": "NET_PER_RESERVE_AND_SCENARIO_LOSS",
+          "horizon": 3,
+          "allocation": "ONE_LOT"
+        }
+      },
+      {
+        "id": "EN130:0006",
+        "settings": {
+          "score": "NET_PER_RESERVE_AND_SCENARIO_LOSS",
+          "horizon": 3,
+          "allocation": "MAX_THREE_WITHIN_ROOM"
+        }
+      },
+      {
+        "id": "EN130:0007",
+        "settings": {
+          "score": "NET_PER_RESERVE_AND_SCENARIO_LOSS",
+          "horizon": 6,
+          "allocation": "ONE_LOT"
+        }
+      },
+      {
+        "id": "EN130:0008",
+        "settings": {
+          "score": "NET_PER_RESERVE_AND_SCENARIO_LOSS",
+          "horizon": 6,
+          "allocation": "MAX_THREE_WITHIN_ROOM"
+        }
+      },
+      {
+        "id": "EN130:0009",
+        "settings": {
+          "score": "NET_PER_FRICTION",
+          "horizon": 3,
+          "allocation": "ONE_LOT"
+        }
+      },
+      {
+        "id": "EN130:0010",
+        "settings": {
+          "score": "NET_PER_FRICTION",
+          "horizon": 3,
+          "allocation": "MAX_THREE_WITHIN_ROOM"
+        }
+      },
+      {
+        "id": "EN130:0011",
+        "settings": {
+          "score": "NET_PER_FRICTION",
+          "horizon": 6,
+          "allocation": "ONE_LOT"
+        }
+      },
+      {
+        "id": "EN130:0012",
+        "settings": {
+          "score": "NET_PER_FRICTION",
+          "horizon": 6,
+          "allocation": "MAX_THREE_WITHIN_ROOM"
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN131",
+    "axes": {
+      "deadline_seconds": [
+        2,
+        5,
+        10
+      ],
+      "ask_cap": [
+        1.02,
+        1.04
+      ],
+      "revalidation": [
+        "UNDERLYING",
+        "UNDERLYING_AND_OPTION"
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN131:0001",
+        "settings": {
+          "deadline_seconds": 2,
+          "ask_cap": 1.02,
+          "revalidation": "UNDERLYING"
+        }
+      },
+      {
+        "id": "EN131:0002",
+        "settings": {
+          "deadline_seconds": 2,
+          "ask_cap": 1.02,
+          "revalidation": "UNDERLYING_AND_OPTION"
+        }
+      },
+      {
+        "id": "EN131:0003",
+        "settings": {
+          "deadline_seconds": 2,
+          "ask_cap": 1.04,
+          "revalidation": "UNDERLYING"
+        }
+      },
+      {
+        "id": "EN131:0004",
+        "settings": {
+          "deadline_seconds": 2,
+          "ask_cap": 1.04,
+          "revalidation": "UNDERLYING_AND_OPTION"
+        }
+      },
+      {
+        "id": "EN131:0005",
+        "settings": {
+          "deadline_seconds": 5,
+          "ask_cap": 1.02,
+          "revalidation": "UNDERLYING"
+        }
+      },
+      {
+        "id": "EN131:0006",
+        "settings": {
+          "deadline_seconds": 5,
+          "ask_cap": 1.02,
+          "revalidation": "UNDERLYING_AND_OPTION"
+        }
+      },
+      {
+        "id": "EN131:0007",
+        "settings": {
+          "deadline_seconds": 5,
+          "ask_cap": 1.04,
+          "revalidation": "UNDERLYING"
+        }
+      },
+      {
+        "id": "EN131:0008",
+        "settings": {
+          "deadline_seconds": 5,
+          "ask_cap": 1.04,
+          "revalidation": "UNDERLYING_AND_OPTION"
+        }
+      },
+      {
+        "id": "EN131:0009",
+        "settings": {
+          "deadline_seconds": 10,
+          "ask_cap": 1.02,
+          "revalidation": "UNDERLYING"
+        }
+      },
+      {
+        "id": "EN131:0010",
+        "settings": {
+          "deadline_seconds": 10,
+          "ask_cap": 1.02,
+          "revalidation": "UNDERLYING_AND_OPTION"
+        }
+      },
+      {
+        "id": "EN131:0011",
+        "settings": {
+          "deadline_seconds": 10,
+          "ask_cap": 1.04,
+          "revalidation": "UNDERLYING"
+        }
+      },
+      {
+        "id": "EN131:0012",
+        "settings": {
+          "deadline_seconds": 10,
+          "ask_cap": 1.04,
+          "revalidation": "UNDERLYING_AND_OPTION"
+        }
+      }
+    ],
+    "evidence": "PACKET_GATED"
+  },
+  {
+    "slot": "EN132",
+    "axes": {
+      "lookback": [
+        3,
+        5
+      ],
+      "friction_hurdle": [
+        2,
+        3
+      ],
+      "target": [
+        0.5,
+        1.0
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN132:0001",
+        "settings": {
+          "lookback": 3,
+          "friction_hurdle": 2,
+          "target": 0.5
+        }
+      },
+      {
+        "id": "EN132:0002",
+        "settings": {
+          "lookback": 3,
+          "friction_hurdle": 2,
+          "target": 1.0
+        }
+      },
+      {
+        "id": "EN132:0003",
+        "settings": {
+          "lookback": 3,
+          "friction_hurdle": 3,
+          "target": 0.5
+        }
+      },
+      {
+        "id": "EN132:0004",
+        "settings": {
+          "lookback": 3,
+          "friction_hurdle": 3,
+          "target": 1.0
+        }
+      },
+      {
+        "id": "EN132:0005",
+        "settings": {
+          "lookback": 5,
+          "friction_hurdle": 2,
+          "target": 0.5
+        }
+      },
+      {
+        "id": "EN132:0006",
+        "settings": {
+          "lookback": 5,
+          "friction_hurdle": 2,
+          "target": 1.0
+        }
+      },
+      {
+        "id": "EN132:0007",
+        "settings": {
+          "lookback": 5,
+          "friction_hurdle": 3,
+          "target": 0.5
+        }
+      },
+      {
+        "id": "EN132:0008",
+        "settings": {
+          "lookback": 5,
+          "friction_hurdle": 3,
+          "target": 1.0
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN133",
+    "axes": {
+      "tolerance_atr": [
+        0.0,
+        0.5
+      ],
+      "confirmation_bars": [
+        1,
+        2
+      ],
+      "second_target": [
+        0.5,
+        1.0
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN133:0001",
+        "settings": {
+          "tolerance_atr": 0.0,
+          "confirmation_bars": 1,
+          "second_target": 0.5
+        }
+      },
+      {
+        "id": "EN133:0002",
+        "settings": {
+          "tolerance_atr": 0.0,
+          "confirmation_bars": 1,
+          "second_target": 1.0
+        }
+      },
+      {
+        "id": "EN133:0003",
+        "settings": {
+          "tolerance_atr": 0.0,
+          "confirmation_bars": 2,
+          "second_target": 0.5
+        }
+      },
+      {
+        "id": "EN133:0004",
+        "settings": {
+          "tolerance_atr": 0.0,
+          "confirmation_bars": 2,
+          "second_target": 1.0
+        }
+      },
+      {
+        "id": "EN133:0005",
+        "settings": {
+          "tolerance_atr": 0.5,
+          "confirmation_bars": 1,
+          "second_target": 0.5
+        }
+      },
+      {
+        "id": "EN133:0006",
+        "settings": {
+          "tolerance_atr": 0.5,
+          "confirmation_bars": 1,
+          "second_target": 1.0
+        }
+      },
+      {
+        "id": "EN133:0007",
+        "settings": {
+          "tolerance_atr": 0.5,
+          "confirmation_bars": 2,
+          "second_target": 0.5
+        }
+      },
+      {
+        "id": "EN133:0008",
+        "settings": {
+          "tolerance_atr": 0.5,
+          "confirmation_bars": 2,
+          "second_target": 1.0
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN134",
+    "axes": {
+      "early_fraction": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "release": [
+        825,
+        840
+      ],
+      "early": [
+        "B0",
+        "EN132_LITERAL"
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN134:0001",
+        "settings": {
+          "early_fraction": 0.25,
+          "release": 825,
+          "early": "B0"
+        }
+      },
+      {
+        "id": "EN134:0002",
+        "settings": {
+          "early_fraction": 0.25,
+          "release": 825,
+          "early": "EN132_LITERAL"
+        }
+      },
+      {
+        "id": "EN134:0003",
+        "settings": {
+          "early_fraction": 0.25,
+          "release": 840,
+          "early": "B0"
+        }
+      },
+      {
+        "id": "EN134:0004",
+        "settings": {
+          "early_fraction": 0.25,
+          "release": 840,
+          "early": "EN132_LITERAL"
+        }
+      },
+      {
+        "id": "EN134:0005",
+        "settings": {
+          "early_fraction": 0.5,
+          "release": 825,
+          "early": "B0"
+        }
+      },
+      {
+        "id": "EN134:0006",
+        "settings": {
+          "early_fraction": 0.5,
+          "release": 825,
+          "early": "EN132_LITERAL"
+        }
+      },
+      {
+        "id": "EN134:0007",
+        "settings": {
+          "early_fraction": 0.5,
+          "release": 840,
+          "early": "B0"
+        }
+      },
+      {
+        "id": "EN134:0008",
+        "settings": {
+          "early_fraction": 0.5,
+          "release": 840,
+          "early": "EN132_LITERAL"
+        }
+      },
+      {
+        "id": "EN134:0009",
+        "settings": {
+          "early_fraction": 0.75,
+          "release": 825,
+          "early": "B0"
+        }
+      },
+      {
+        "id": "EN134:0010",
+        "settings": {
+          "early_fraction": 0.75,
+          "release": 825,
+          "early": "EN132_LITERAL"
+        }
+      },
+      {
+        "id": "EN134:0011",
+        "settings": {
+          "early_fraction": 0.75,
+          "release": 840,
+          "early": "B0"
+        }
+      },
+      {
+        "id": "EN134:0012",
+        "settings": {
+          "early_fraction": 0.75,
+          "release": 840,
+          "early": "EN132_LITERAL"
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  },
+  {
+    "slot": "EN135",
+    "axes": {
+      "shrinkage": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "history": [
+        60,
+        "ALL_PRIOR"
+      ],
+      "instability_penalty": [
+        0,
+        1
+      ]
+    },
+    "cells": [
+      {
+        "id": "EN135:0001",
+        "settings": {
+          "shrinkage": 0.0,
+          "history": 60,
+          "instability_penalty": 0
+        }
+      },
+      {
+        "id": "EN135:0002",
+        "settings": {
+          "shrinkage": 0.0,
+          "history": 60,
+          "instability_penalty": 1
+        }
+      },
+      {
+        "id": "EN135:0003",
+        "settings": {
+          "shrinkage": 0.0,
+          "history": "ALL_PRIOR",
+          "instability_penalty": 0
+        }
+      },
+      {
+        "id": "EN135:0004",
+        "settings": {
+          "shrinkage": 0.0,
+          "history": "ALL_PRIOR",
+          "instability_penalty": 1
+        }
+      },
+      {
+        "id": "EN135:0005",
+        "settings": {
+          "shrinkage": 0.5,
+          "history": 60,
+          "instability_penalty": 0
+        }
+      },
+      {
+        "id": "EN135:0006",
+        "settings": {
+          "shrinkage": 0.5,
+          "history": 60,
+          "instability_penalty": 1
+        }
+      },
+      {
+        "id": "EN135:0007",
+        "settings": {
+          "shrinkage": 0.5,
+          "history": "ALL_PRIOR",
+          "instability_penalty": 0
+        }
+      },
+      {
+        "id": "EN135:0008",
+        "settings": {
+          "shrinkage": 0.5,
+          "history": "ALL_PRIOR",
+          "instability_penalty": 1
+        }
+      },
+      {
+        "id": "EN135:0009",
+        "settings": {
+          "shrinkage": 1.0,
+          "history": 60,
+          "instability_penalty": 0
+        }
+      },
+      {
+        "id": "EN135:0010",
+        "settings": {
+          "shrinkage": 1.0,
+          "history": 60,
+          "instability_penalty": 1
+        }
+      },
+      {
+        "id": "EN135:0011",
+        "settings": {
+          "shrinkage": 1.0,
+          "history": "ALL_PRIOR",
+          "instability_penalty": 0
+        }
+      },
+      {
+        "id": "EN135:0012",
+        "settings": {
+          "shrinkage": 1.0,
+          "history": "ALL_PRIOR",
+          "instability_penalty": 1
+        }
+      }
+    ],
+    "evidence": "BAR_RESEARCH"
+  }
+]

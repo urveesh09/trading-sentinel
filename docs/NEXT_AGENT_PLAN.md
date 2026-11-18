@@ -1,3 +1,31 @@
+<!-- EN126_135_REVIEW_SECTION_BEGIN -->
+## November 18 - Round 10 audited; EN126-EN135 proposed, not scored
+
+Independent review: docs/research/simulation/2026-11-18-expiry-en126/REVIEW11.md.
+Round-10 freeze (79 files, 2 data files) matches; 26 mechanics tests, 525 ledger
+identities, 69 sampled reruns, 14 selections and 8 reference wallets pass.
+Unstressed headline arithmetic reconciles. Synthetic reproductions identify a
+delayed-sale future-price/early-state defect and EN120 switching memory without
+actual book feedback. Correct these in a versioned research successor. Duplicate
+EN115 nominations also require separate mechanism/deployable comparators and
+unique-policy selection. Preserve archived results and registrations.
+
+Banking at eight minutes adds 4,409.49 adverse; bank-all/twelve adds 7,338.60
+against original EN87, including a holding effect. Same-hold twelve-minute
+banking effect is 5,413.60. Longer holding raises measured drawdown. Sixteen
+calls-only OI structural pairs improve but reuse the same opportunities.
+
+Developer proposal: docs/EXPIRY_RESEARCH_EN126_EN135.md. Ten families, 140
+declared variations before controls/dedup (128 bar, 12 packet-gated). Prioritise
+EN126 banking, EN129 asymmetric OI and EN130 contract economics; implement the
+research corrections before another score. All existing sessions remain studied.
+No new strategy implementation/score, runtime/config/migration, acquisition,
+normal F&O, E03.2/EN55 registration or Production change. Atlas regenerated,
+unchanged. Review/proposal local Dev commit only; no push/deployment by this
+review. Exact status/commands/limits: STATUS11.md and receipts in that folder.
+Previous author's COMPONENTS10/README/shared-summary work remains open.
+<!-- EN126_135_REVIEW_SECTION_END -->
+
 <!-- EN111_120_REVIEW_SECTION_BEGIN -->
 ## November 18 - Round9 independently reviewed; EN111-120 proposed, not scored
 

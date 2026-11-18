@@ -1,0 +1,47 @@
+{
+  "status": "REPRODUCED",
+  "delayed_sale": {
+    "recorded_bar": 229,
+    "actual_price_source_bar": 230,
+    "past_tapes_identical": true,
+    "before": {
+      "i": 229,
+      "decision_i": 228,
+      "side": "SELL",
+      "reason": "TIME",
+      "lots": 2,
+      "price": 14.95,
+      "fees": 27.33
+    },
+    "after_future_bar_change": {
+      "i": 229,
+      "decision_i": 228,
+      "side": "SELL",
+      "reason": "TIME",
+      "lots": 2,
+      "price": 29.95,
+      "fees": 31.08
+    },
+    "verdict": "Future-bar price and capacity enter an earlier recorded fill; pending state/cash are not delayed."
+  },
+  "controller": {
+    "log": [
+      [
+        230,
+        "EN111"
+      ],
+      [
+        231,
+        "EN87"
+      ]
+    ],
+    "final_state": {
+      "current": "EN87"
+    },
+    "verdict": "Profile state changes at every potential event. No actual flat/open/fill feedback is supplied; the second switch occurs even if the first admission remains open. Historical impact not rescored."
+  },
+  "nomination_verifier": {
+    "verdict": "verify10 reports nominations, but its PASS expression excludes a nomination-consistency assertion."
+  },
+  "scope": "Synthetic research reproductions only. Archived files and scored policies unchanged."
+}
