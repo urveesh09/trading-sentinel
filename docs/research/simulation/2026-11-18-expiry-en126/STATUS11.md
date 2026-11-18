@@ -1,4 +1,23 @@
-# Review/proposal status
+# Round 11 status — implemented and frozen, no candidate score yet
+
+Owner continuation authorizes implementing/scoring the ten families in Dev.
+The versioned engine, policies, controller, packet admission and all140 cells
+are implemented. Registry:140 cells,452 controls,5 references (597 IDs).
+31 synthetic tests,1371 reference arm-days,9 execution prefixes,9 restarts,
+prior-fit prefixes and sealed-array checks pass (acceptance11.json).
+freeze11.json binds93 source/procedure files,597 registry IDs and2 sealed data
+files (197 NIFTY/63 SENSEX dates). Text hashes normalize checkout line endings.
+Three preparation processes were deliberately stopped during source review;
+one later preparation passed unit/parity but stopped at an incomplete synthetic
+gate fixture. The fixture is corrected. No score marker/results were created.
+IMPL11.md records exact bindings, support, comparison and nomination rules.
+
+Remaining: commit the freeze; score once; independently
+verify; write anatomy/components, final guide/plan pointers and final status.
+EN131 is implemented/tested but no market P&L can be scored without20
+synchronized packet expiries. No data acquisition or Production work is done.
+
+## Earlier independent review (completed)
 
 DONE: round10 audit, claim reconciliation, synthetic defect reproductions,
 primary-source research and EN126–EN135 developer proposal (10 families,

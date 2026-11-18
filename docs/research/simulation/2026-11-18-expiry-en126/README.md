@@ -1,4 +1,24 @@
-# Round 11 — audit and next-family handover
+# Round 11 — implementation and research evidence
+
+Owner continuation:all140 declared variations are implemented, with452 controls
+and5 references.31 mechanics tests and1371 reference arm-days pass; nine
+execution prefixes/restarts and prior-fit checks pass. freeze11.json binds93
+source/procedure files and2 sealed databases. No candidate score yet.
+
+Implementation:IMPL11.md. Use the isolated runtime in REVIEW11.md:
+
+```
+python -B test11.py
+python -B run11.py score
+python -B verify11.py
+python -B render11.py
+```
+
+Paths above are relative to this folder. Score requires the freeze committed
+and refuses any earlier start marker. Never delete a score marker to retry.
+EN131 is developed and tested, but its market score is source-gated.
+
+## Earlier audit/proposal
 
 Start with [REVIEW11.md](REVIEW11.md), then the
 [EN126–EN135 developer specification](../../../EXPIRY_RESEARCH_EN126_EN135.md).

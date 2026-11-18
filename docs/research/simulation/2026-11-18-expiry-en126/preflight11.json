@@ -1,0 +1,2251 @@
+{
+ "scope": "Outcome-blind opportunity/contract/state counts, not trade returns",
+ "families": {
+  "EN126|NIFTY": [
+   {
+    "id": "EN126:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 6
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 6
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 6
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 6
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN126:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 64
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 64
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 64
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 64
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0013",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 17
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0014",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 17
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0015",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 17
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0016",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 17
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN126:0017",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0018",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0019",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0020",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0021",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 20
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0022",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 20
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0023",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 20
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN126:0024",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 20
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   }
+  ],
+  "EN127|NIFTY": [
+   {
+    "id": "EN127:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN127:0013",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0014",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0015",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0016",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0017",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0018",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0019",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0020",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0021",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0022",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0023",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN127:0024",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   }
+  ],
+  "EN128|NIFTY": [
+   {
+    "id": "EN128:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN128:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0013",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0014",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0015",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN128:0016",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   }
+  ],
+  "EN129|NIFTY": [
+   {
+    "id": "EN129:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 77,
+     "affordable": 67,
+     "multi_lot_possible": 64
+    },
+    "signal_dates": 58,
+    "distinct_contract_events": 67
+   },
+   {
+    "id": "EN129:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 104,
+     "affordable": 82,
+     "multi_lot_possible": 79
+    },
+    "signal_dates": 74,
+    "distinct_contract_events": 82
+   },
+   {
+    "id": "EN129:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 64,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 64
+   },
+   {
+    "id": "EN129:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 100,
+     "affordable": 78,
+     "multi_lot_possible": 75
+    },
+    "signal_dates": 72,
+    "distinct_contract_events": 78
+   },
+   {
+    "id": "EN129:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 67,
+     "affordable": 59,
+     "multi_lot_possible": 56
+    },
+    "signal_dates": 51,
+    "distinct_contract_events": 59
+   },
+   {
+    "id": "EN129:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 92,
+     "affordable": 74,
+     "multi_lot_possible": 71
+    },
+    "signal_dates": 68,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN129:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 64,
+     "affordable": 56,
+     "multi_lot_possible": 53
+    },
+    "signal_dates": 48,
+    "distinct_contract_events": 56
+   },
+   {
+    "id": "EN129:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 88,
+     "affordable": 70,
+     "multi_lot_possible": 67
+    },
+    "signal_dates": 64,
+    "distinct_contract_events": 70
+   },
+   {
+    "id": "EN129:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 55,
+     "affordable": 50,
+     "multi_lot_possible": 49
+    },
+    "signal_dates": 41,
+    "distinct_contract_events": 50
+   },
+   {
+    "id": "EN129:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 62,
+     "multi_lot_possible": 61
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 62
+   },
+   {
+    "id": "EN129:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 52,
+     "affordable": 47,
+     "multi_lot_possible": 46
+    },
+    "signal_dates": 38,
+    "distinct_contract_events": 47
+   },
+   {
+    "id": "EN129:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 70,
+     "affordable": 58,
+     "multi_lot_possible": 57
+    },
+    "signal_dates": 52,
+    "distinct_contract_events": 58
+   }
+  ],
+  "EN130|NIFTY": [
+   {
+    "id": "EN130:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 22
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 22
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 22
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 22
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 22
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   },
+   {
+    "id": "EN130:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 74,
+     "affordable": 74,
+     "multi_lot_possible": 22
+    },
+    "signal_dates": 56,
+    "distinct_contract_events": 74
+   }
+  ],
+  "EN131|NIFTY": [
+   {
+    "id": "EN131:0001",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0002",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0003",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0004",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0005",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0006",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0007",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0008",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0009",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0010",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0011",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0012",
+    "status": "SOURCE_GATED"
+   }
+  ],
+  "EN132|NIFTY": [
+   {
+    "id": "EN132:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 392,
+     "affordable": 392,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 392
+   },
+   {
+    "id": "EN132:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 392,
+     "affordable": 392,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 392
+   },
+   {
+    "id": "EN132:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 384,
+     "affordable": 384,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 384
+   },
+   {
+    "id": "EN132:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 384,
+     "affordable": 384,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 384
+   },
+   {
+    "id": "EN132:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 392,
+     "affordable": 392,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 392
+   },
+   {
+    "id": "EN132:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 392,
+     "affordable": 392,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 392
+   },
+   {
+    "id": "EN132:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 389,
+     "affordable": 389,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 389
+   },
+   {
+    "id": "EN132:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 389,
+     "affordable": 389,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 197,
+    "distinct_contract_events": 389
+   }
+  ],
+  "EN133|NIFTY": [
+   {
+    "id": "EN133:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   },
+   {
+    "id": "EN133:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 38,
+     "affordable": 33,
+     "multi_lot_possible": 32
+    },
+    "signal_dates": 27,
+    "distinct_contract_events": 33
+   }
+  ],
+  "EN134|NIFTY": [
+   {
+    "id": "EN134:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 63,
+     "affordable": 45,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 48,
+    "distinct_contract_events": 45
+   },
+   {
+    "id": "EN134:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 411,
+     "affordable": 39,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 196,
+    "distinct_contract_events": 39
+   },
+   {
+    "id": "EN134:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 61,
+     "affordable": 42,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 46,
+    "distinct_contract_events": 42
+   },
+   {
+    "id": "EN134:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 416,
+     "affordable": 31,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 196,
+    "distinct_contract_events": 31
+   },
+   {
+    "id": "EN134:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 63,
+     "affordable": 51,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 48,
+    "distinct_contract_events": 51
+   },
+   {
+    "id": "EN134:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 411,
+     "affordable": 89,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 196,
+    "distinct_contract_events": 89
+   },
+   {
+    "id": "EN134:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 61,
+     "affordable": 49,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 46,
+    "distinct_contract_events": 49
+   },
+   {
+    "id": "EN134:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 416,
+     "affordable": 88,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 196,
+    "distinct_contract_events": 88
+   },
+   {
+    "id": "EN134:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 63,
+     "affordable": 51,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 48,
+    "distinct_contract_events": 51
+   },
+   {
+    "id": "EN134:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 411,
+     "affordable": 252,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 196,
+    "distinct_contract_events": 252
+   },
+   {
+    "id": "EN134:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 61,
+     "affordable": 49,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 46,
+    "distinct_contract_events": 49
+   },
+   {
+    "id": "EN134:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 416,
+     "affordable": 256,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 196,
+    "distinct_contract_events": 256
+   }
+  ],
+  "EN135|NIFTY": [
+   {
+    "id": "EN135:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   },
+   {
+    "id": "EN135:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "eligible_events": 74,
+     "eligible_dates": 56
+    },
+    "signal_dates": 0,
+    "distinct_contract_events": 0
+   }
+  ],
+  "EN126|SENSEX": [
+   {
+    "id": "EN126:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0009",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 9
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0010",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 9
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0011",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 9
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0012",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 9
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0013",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 2
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0014",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 2
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0015",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 2
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0016",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 2
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN126:0017",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0018",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0019",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0020",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0021",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0022",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0023",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN126:0024",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN127|SENSEX": [
+   {
+    "id": "EN127:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0009",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0010",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0011",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0012",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0013",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0014",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0015",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0016",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0017",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0018",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0019",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0020",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0021",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0022",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0023",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN127:0024",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN128|SENSEX": [
+   {
+    "id": "EN128:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0009",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0010",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0011",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0012",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0013",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0014",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0015",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN128:0016",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN129|SENSEX": [
+   {
+    "id": "EN129:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 14,
+     "affordable": 10,
+     "multi_lot_possible": 9
+    },
+    "signal_dates": 9,
+    "distinct_contract_events": 10
+   },
+   {
+    "id": "EN129:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 19,
+     "affordable": 15,
+     "multi_lot_possible": 13
+    },
+    "signal_dates": 12,
+    "distinct_contract_events": 15
+   },
+   {
+    "id": "EN129:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0009",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0010",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0011",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN129:0012",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN130|SENSEX": [
+   {
+    "id": "EN130:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0009",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0010",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0011",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN130:0012",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN131|SENSEX": [
+   {
+    "id": "EN131:0001",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0002",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0003",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0004",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0005",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0006",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0007",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0008",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0009",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0010",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0011",
+    "status": "SOURCE_GATED"
+   },
+   {
+    "id": "EN131:0012",
+    "status": "SOURCE_GATED"
+   }
+  ],
+  "EN132|SENSEX": [
+   {
+    "id": "EN132:0001",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 125,
+     "affordable": 125,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 125
+   },
+   {
+    "id": "EN132:0002",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 125,
+     "affordable": 125,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 125
+   },
+   {
+    "id": "EN132:0003",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 125,
+     "affordable": 125,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 125
+   },
+   {
+    "id": "EN132:0004",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 125,
+     "affordable": 125,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 125
+   },
+   {
+    "id": "EN132:0005",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 124,
+     "affordable": 124,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 124
+   },
+   {
+    "id": "EN132:0006",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 124,
+     "affordable": 124,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 124
+   },
+   {
+    "id": "EN132:0007",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 124,
+     "affordable": 124,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 124
+   },
+   {
+    "id": "EN132:0008",
+    "status": "IDENTIFIED_GEOMETRY",
+    "counts": {
+     "signals": 124,
+     "affordable": 124,
+     "multi_lot_possible": 0
+    },
+    "signal_dates": 63,
+    "distinct_contract_events": 124
+   }
+  ],
+  "EN133|SENSEX": [
+   {
+    "id": "EN133:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN133:0008",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN134|SENSEX": [
+   {
+    "id": "EN134:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0009",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0010",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0011",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN134:0012",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ],
+  "EN135|SENSEX": [
+   {
+    "id": "EN135:0001",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0002",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0003",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0004",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0005",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0006",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0007",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0008",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0009",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0010",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0011",
+    "status": "DATA_UNAVAILABLE"
+   },
+   {
+    "id": "EN135:0012",
+    "status": "DATA_UNAVAILABLE"
+   }
+  ]
+ },
+ "sources": {
+  "NIFTY": {
+   "dates": 197,
+   "oi": true,
+   "packet_expiries": 1,
+   "packet_evidence": "round5b/round10 frozen recorder coverage; no new export or acquisition"
+  },
+  "SENSEX": {
+   "dates": 63,
+   "oi": false,
+   "packet_expiries": 1,
+   "packet_evidence": "round5b/round10 frozen recorder coverage; no new export or acquisition"
+  }
+ },
+ "EN130_ranking": {
+  "EN130:0001": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0002": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0003": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0004": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0005": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0006": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0007": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0008": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0009": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0010": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0011": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  },
+  "EN130:0012": {
+   "n": 74,
+   "different_legacy": 58,
+   "different_nearest": 4
+  }
+ }
+}

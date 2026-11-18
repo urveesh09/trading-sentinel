@@ -1,0 +1,28 @@
+{
+ "status": "PASS",
+ "unit_tests": 31,
+ "parity": [
+  {
+   "index": "NIFTY",
+   "base": "B0",
+   "days": 591,
+   "mismatches": []
+  },
+  {
+   "index": "NIFTY",
+   "base": "B1",
+   "days": 591,
+   "mismatches": []
+  },
+  {
+   "index": "SENSEX",
+   "base": "B1",
+   "days": 189,
+   "mismatches": []
+  }
+ ],
+ "prefix_checks": 9,
+ "restart_checks": 9,
+ "learned_prefix": true,
+ "sealed_arrays": true
+}

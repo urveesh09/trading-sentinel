@@ -1,3 +1,19 @@
+<!-- EN126_135_FROZEN_SECTION_BEGIN -->
+## November 18 - EN126-EN135 implemented and frozen, not scored
+
+Research in docs/research/simulation/2026-11-18-expiry-en126/. IMPL11.md binds
+140 cells,452 controls,5 references. Corrected pending exits and actual-book
+controller feedback, strict full-premium/daily-loss reserve and unique-policy
+nomination checks. EN131 is implemented/tested but packet-source-gated.
+Acceptance: 31 synthetic tests, 1371 reference arm-days,
+9 execution prefixes and 9 restart checks pass.
+Frozen 93 source/procedure files and two sealed data files,197 NIFTY/63
+SENSEX studied expiries. No candidate score yet. Next: one-shot score, fresh
+verification, anatomy/component ledger, honest qualification verdict.
+No runtime/config/migration, broker/acquisition, normal F&O, E03.2/EN55
+registration or Production change. Atlas regenerated, unchanged. Dev only.
+<!-- EN126_135_FROZEN_SECTION_END -->
+
 <!-- EN126_135_REVIEW_SECTION_BEGIN -->
 ## November 18 - Round 10 audited; EN126-EN135 proposed, not scored
 

@@ -24,3 +24,15 @@ explicit limitations; ten non-overlapping family hypotheses with activation
 and support gates; no post-score repair of old nominations. Rollout is Dev
 documentation/research only. Rollback removes this new review/proposal only.
 Production identity is not newly runtime verified.
+
+## Owner continuation: implement and test the families
+
+The owner now authorizes development and scoring of EN126–EN135 in Dev.
+Implement the 140 declared cells and explicit controls in versioned research
+modules here, fix replay contracts, run preflight/mechanics/parity/causal checks,
+commit a source/data/procedure freeze, score once, verify, and publish anatomy,
+component ledger and every outcome. No result is promised. The existing archive
+is studied data. EN131 is implemented and mechanically tested but remains
+source-gated without twenty synchronized packet expiries. No download, live
+broker, paper scheduler, forward-registration or Production change is authorized.
+Precise resolutions/selection and remaining work: IMPL11.md, STATUS11.md.
