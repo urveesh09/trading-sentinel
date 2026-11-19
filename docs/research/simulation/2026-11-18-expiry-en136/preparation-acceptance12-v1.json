@@ -1,0 +1,7 @@
+{
+ "status": "PASS",
+ "unit_tests": 31,
+ "parity_arm_days": 2553,
+ "archived_daily_checks": 2553,
+ "whole_pipeline_before_freeze": true
+}

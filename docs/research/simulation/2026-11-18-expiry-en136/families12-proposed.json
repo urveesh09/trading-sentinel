@@ -1,0 +1,254 @@
+{
+  "schema": "sentinel_research_family_proposal_v1",
+  "status": "PROPOSED_NOT_EXECUTABLE_NOT_FROZEN",
+  "source_head": "b8b0a379f7c5cc6e328d5f4261ce9c04d52f6d6f",
+  "spec": "docs/EXPIRY_RESEARCH_EN136_EN145.md",
+  "families": [
+    {
+      "id": "EN136",
+      "name": "Banking and asymmetric OI interaction",
+      "axes": {
+        "calls": [
+          "AGREE",
+          "VETO"
+        ],
+        "puts": [
+          "NONE",
+          "VETO"
+        ],
+        "hold": [
+          8,
+          12
+        ],
+        "management": [
+          "BANK_ALL_100",
+          "BOUNDED_RUNNER_100"
+        ]
+      },
+      "nominal_cells": 16,
+      "source_contract": "M_OI",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN137",
+      "name": "Fast profit and minute stop",
+      "axes": {
+        "base": [
+          "S",
+          "T"
+        ],
+        "target_pct": [
+          100,
+          150
+        ],
+        "observation": [
+          "MINUTE_CLOSE",
+          "10SECOND_CLOSE",
+          "1SECOND_CLOSE"
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "M_AND_S1",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN138",
+      "name": "Whole-lot funded runner",
+      "axes": {
+        "base": [
+          "S",
+          "T"
+        ],
+        "target_pct": [
+          100,
+          150
+        ],
+        "realized_floor_R": [
+          0,
+          0.25,
+          0.5
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "M_OI_OPTIONAL_S1",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN139",
+      "name": "OI innovation beyond level",
+      "axes": {
+        "innovation_minutes": [
+          3,
+          5
+        ],
+        "condition": [
+          "LEVEL_AND_INCREMENT",
+          "INCREMENT_ONLY"
+        ],
+        "scope": [
+          "CALLS_ONLY",
+          "BOTH",
+          "CALL_AGREE_PUT_VETO"
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "M_OI",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN140",
+      "name": "Near/far long basket",
+      "axes": {
+        "base": [
+          "S",
+          "T"
+        ],
+        "allocation": [
+          "LEGACY_ONLY",
+          "NEAR_ONLY",
+          "MIXED"
+        ],
+        "reserve_ceiling": [
+          1250,
+          2500
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "M_OI",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN141",
+      "name": "Incremental continuation value",
+      "axes": {
+        "base": [
+          "S",
+          "T"
+        ],
+        "continuation_minutes": [
+          1,
+          2,
+          4
+        ],
+        "margin": [
+          "ZERO",
+          "PRIOR_RESIDUAL_MAD"
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "M_OI_TRAINING_SUPPORT",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN142",
+      "name": "Persistent stop confirmation",
+      "axes": {
+        "base": [
+          "S",
+          "T"
+        ],
+        "persistence_seconds": [
+          5,
+          15,
+          30
+        ],
+        "confirmation": [
+          "PREMIUM_ONLY",
+          "PREMIUM_AND_FUTURE"
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "S1_OI",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN143",
+      "name": "Bounded fresh-depth exits",
+      "axes": {
+        "base": [
+          "S",
+          "T"
+        ],
+        "deadline_seconds": [
+          1,
+          2,
+          5
+        ],
+        "bid_walk": [
+          "ONE_TICK",
+          "ONE_PERCENT"
+        ]
+      },
+      "nominal_cells": 12,
+      "source_contract": "PACKETS20_PER_INDEX",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN144",
+      "name": "Supported two-policy controller",
+      "axes": {
+        "window": [
+          "EXPANDING",
+          "LAST120"
+        ],
+        "utility": [
+          "NET_R",
+          "NET_MINUS_HALF_LOSS_R"
+        ],
+        "uncertainty": [
+          "ZERO",
+          "BOOTSTRAP_SD"
+        ],
+        "fallback": [
+          "S",
+          "T"
+        ]
+      },
+      "nominal_cells": 16,
+      "source_contract": "M_OI_ROLLING_SUPPORT",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    },
+    {
+      "id": "EN145",
+      "name": "Direction replacement at veto clocks",
+      "axes": {
+        "opposition_q_multiple": [
+          1,
+          1.5
+        ],
+        "scope": [
+          "ORIGINAL_CALLS",
+          "BOTH"
+        ],
+        "action": [
+          "OPPOSITE_NOW",
+          "OPPOSITE_FUTURE_CONFIRM_2MIN"
+        ]
+      },
+      "nominal_cells": 8,
+      "source_contract": "M_OI",
+      "implemented": false,
+      "scored": false,
+      "controls_in_spec": true
+    }
+  ],
+  "nominal_cells": 124
+}

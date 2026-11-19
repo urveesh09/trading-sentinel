@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "archive": "C:\\Users\\Urveesh\\sentinel-operations\\breeze-history-20261029\\data\\request12-20261119.zip",
+  "sha256": "70badc8c9bf3a7d59849f3f5426af6af938fe26828c1a1b26e9d3f3cd07bf13d",
+  "checksummed_members": 34,
+  "crc_bad": null,
+  "calls": 2384,
+  "priority": {
+    "A": {
+      "cap": 300,
+      "attempts": 93,
+      "reply_rows": 18106,
+      "new_deduplicated_rows": 18072,
+      "statuses": {
+        "ok": 93
+      }
+    },
+    "B": {
+      "cap": 1900,
+      "attempts": 1775,
+      "reply_rows": 367911,
+      "new_deduplicated_rows": 367911,
+      "statuses": {
+        "empty": 20,
+        "failed": 1,
+        "ok": 1754
+      }
+    },
+    "C": {
+      "cap": 2600,
+      "attempts": 516,
+      "reply_rows": 365430,
+      "new_deduplicated_rows": 365057,
+      "statuses": {
+        "ok": 516
+      }
+    }
+  },
+  "db_sha256": "7ffd7fbd967d5fc372cd9dc5d484cca53f0b2f0942c8b37fa1746b49cdb46474",
+  "outcomes_opened": false
+}

@@ -1,0 +1,7056 @@
+{
+ "status": "FROZEN_NOT_SCORED",
+ "files": {
+  "old/round10/IMPL10.md": "c67776405a316f78e429f99ffa384c67117638e8e0ef207e50b8cbf652d1575b",
+  "old/round10/families10-proposed.json": "dbc7663817f52daaf74b7079395229153216ce1afd0e694d3db591fd7ee3b3f5",
+  "old/round10/families10-own.json": "6ce8759c524340b0db443d786b8460643d301cead3c5d5424ebb1028a1bc5050",
+  "old/round10/round10.py": "609a1c5f8693115d5fe924d1abd6576bc7cf6e0b2745877d3b8d10fa9ec61495",
+  "old/round10/lab10.py": "1985a67d6461a7546629d033df640f4e3ef4eff3ae17755cef89c6f36c59b2c5",
+  "old/round10/features10.py": "c70b18d8201007dce65820cb528a419030a59b44d998c33655a709d45abec198",
+  "old/round10/hmm10.py": "2d0d5621f6ea77d6f0f9cbf3d5dce570188826f6a80936ea10069d80f4e0f755",
+  "old/round10/families10.py": "c6942c7175ff0349a04c7d08d101e5cbf9eb2f9dbf1c393f061f55179368d2ac",
+  "old/round10/learn10.py": "89350e8d6a9ca3702ba0eafb550fb4ca77412bcb0c281d6ee7393ec59cbada1c",
+  "old/round10/data10.py": "11668e1880607bbecd36f104f063783eb51510f71b92ca4d3770599c93d8cc02",
+  "old/round10/score10.py": "c8d7ca9f58396dc184125d91aef057ef54dab1daf3e5f32c03f29b63e78a707c",
+  "old/round10/phase10.py": "51bad14dbc8a0bcad93c9648ea3d3ca38763cada9a75f0aded8ad14a80c1194f",
+  "old/round10/test10.py": "2c1870ad97fc175be603ba6b274fa7a445ade25a8a4a98a3a63143718ef554ed",
+  "old/round10/test10_unit.py": "43a658c2089e36210659168dc1464b23acdb2e80a97ff618d8a979cf8ad90440",
+  "old/round10/phase0-10.json": "03be7940cb2f475b0ece9697a68607572d493175a9631a365e7db7c75b4d34a1",
+  "old/round10/PHASE0-10.md": "60b4311880ffaa24f30802d9ccc7ddd576d63b79aea6d4dc6799ff5cba76d738",
+  "old/round10/spec/EXPIRY_RESEARCH_EN111_EN120.md": "0503e66f63cab1dbf2229cd90f047ecbc82477ba1fbcf571ad11e12d8cbfd0d4",
+  "old/round10/round9/round8.py": "043fc011e793b7174a42570c7229c218aff231f894a91c28ebaddb619d240dfa",
+  "old/round10/round9/signals9.py": "d1467c53b77faa3568e0524128add5c77ce00c1ae4a4b7585cde8bf45539c8a3",
+  "old/round10/round9/lab9.py": "60e539549648d79c0b99b815c9ccc65b8fe8116ab4134b60b2cda752c8856686",
+  "old/round10/round9/families9.py": "1809c2a20e39f27ed1a6e3ee455bf90d43264bee4ccd1caec0d26711f7c508ce",
+  "old/round10/round9/score9.py": "474b90e9f373852058bf8cda83ccf159e11b595d7956a8a1c07136537ed196ef",
+  "old/round10/round9/stats9.py": "c58147f659f6ea8b8b47450aba03e432cfb021422e876a832da4b53cd6b86756",
+  "old/round10/round9/search9.py": "c4e9c7d8e6089295df25582ac807422a61a5eb3c716fc0958aa287a9575cc097",
+  "old/round10/round8/PLAN8.md": "0c074530e82234d5e2315d1ef5312576b116a85141ed7dcd1fbf41535d97e716",
+  "old/round10/round8/data8.py": "55d9dd33ede08700fcea86d37787c8f8b8e211bd58dba12686ba03af3a8974d7",
+  "old/round10/round8/lab8.py": "a14d56f5e4a97517b444951d4efb0b6001eac68dd9864cd50ed914356115e7f9",
+  "old/round10/round8/signals8.py": "dd52311ade9bf330f36112c5c7ab373baa69fd5e47464e8a1143138fa8ba0d8e",
+  "old/round10/round8/payoff8.py": "1eff78b4e3de52aa0ed095e75adb2fdf9eeaba9157945ff3971977e4b96fcf85",
+  "old/round10/round8/execution8.py": "0b8c891bf366529fe9ec22c3207070b656d472fba8bebcd77ad0a218919b8f8a",
+  "old/round10/round8/information8.py": "b19887f7a0c83df2de722709845e2af51989b6db4972f6ce42b4f8c1b246db89",
+  "old/round10/round8/forward8.py": "5991fe5c4b6cbf547d15a5ec5c21e559f976fd7a61c02b9122645d4230a78b0f",
+  "old/round10/round8/stats8.py": "4777b9305f72f1b901a7a480929891b72b4b968e9dac3f8657e69ac5c1df0ed7",
+  "old/round10/round8/score8.py": "0a6d8d1eaabaa34e91d42e9379e059b59637cf1defeabb0329cd85c2ea9a7590",
+  "old/round10/round8/test8.py": "671515e7315762e7a59beb9caa0f1e898e3c7c82fbfdf8a3541493f1c48b4bb8",
+  "old/round10/round8/render8.py": "675e2021abedb8c75d8afdce55a54b85e460a76f1f270cc912acb4d28735d747",
+  "old/round10/round8/verify8.py": "dc45d6b7ce0d8cbc9d234bee451de6bdc1a5c3ff25da8bee002153f0d373e898",
+  "old/round10/round8/runner8.py": "99dddfaafbe0bc674f7f87dec37e9ee21e89cb334a3451290ecd4a59592f799e",
+  "old/round10/round8/offline8.py": "8a66753248b55d58dcc4e1ae0aec4a291c25c392740801287835a514e0bce0cf",
+  "old/round10/round8/proposal": "309887d7e45682b7375f8a2d65b078117369c6cabdff336d0d7d034cdcb9151f",
+  "old/round10/round8/round7/PLAN7.md": "dc6294aaae1341b6740cfe22a1204bd9dfed0a543a4a11740098752419c69c73",
+  "old/round10/round8/round7/en_lab7.py": "c11d5173c54cb93ce14f74382f0417cd2a29d2940be1bdb5bccf046538fd060c",
+  "old/round10/round8/round7/prep7.py": "1fdd2818d745163d321f3d17342ed182812fd87bcf02b36fd63509e8f88346d7",
+  "old/round10/round8/round7/fut7.py": "a1add3935b776e3652126cbfeeb14117a6ada94fa791b10e0d5c0f49d5494ed4",
+  "old/round10/round8/round7/n11x.py": "49af99c079cd30fa06371fe468e2493a845cfc81c4fa2feb2628b3f91446f474",
+  "old/round10/round8/round7/frontier7.py": "787fe0c1c0365e35eae7f2699e5d3a1363d500390e3cfd707b30da291d73bd0f",
+  "old/round10/round8/round7/alloc7.py": "a183ee34f2b3f90b5fb9b778aec78cf52430bff5e0488b20cb444d930cd0784d",
+  "old/round10/round8/round7/pk7.py": "4f6d8c2c58c217a90a2881a910c9f3a44e557f8216916d9dea67a0ead2ff4800",
+  "old/round10/round8/round7/check7.py": "6fff0ba5458a94891a680b79445baf08d0963572d34acd992b3b62d092f2f296",
+  "old/round10/round8/round7/score7.py": "876ef8d3f18ee3a609756c7670861c1d244ab3df3dd9a98503784bfeb8aa7226",
+  "old/round10/round8/round7/fwd7.py": "a9bfce7490c2857209115f32a0c8383de9ea5f0b4f7d82c8d972ae2ff9786ec9",
+  "old/round10/round8/round7/n11-days.json": "1dba73f5e1f89e60429073a5cd8c0acae5e536aae86f63b2acc5574b98a94ccc",
+  "old/round10/round8/round7/n11-signals.json": "70fe68eadac3717618411d74e9b3fa3d436029159f47ae690e4ccb32f78ea4f7",
+  "old/round10/round8/round7/facts7.json": "571b59b2b4b3a5116267c311439e11c8c1b12a651de83c057aacfe2bfd9f1255",
+  "old/round10/round8/round7/erratum-en58-v2.json": "ad991a0ebbdcb352bf52a1103d63d896c6f7ea86b88c2c4979f6f0fdaf6b853c",
+  "old/round10/round8/round7/round6/PLAN6.md": "214f60b6f9ebf0b6d18171672f25e5da8b20ffb1ba6ba0021fa58bd626d9f5b1",
+  "old/round10/round8/round7/round6/en_lab6.py": "8097197c79582c4c53c74585a7fb3be66fe25c00b456abf33ad461a5b8431d95",
+  "old/round10/round8/round7/round6/en_ml6.py": "5b06518c9a26363ef931a1a2233ea25c44bfc37dbca7be25fa9fe8d3dd60d6bf",
+  "old/round10/round8/round7/round6/pk6.py": "cf445b10e37652c4ee502c404d72de5d1647a5269660a139f22b5f247e5a6baa",
+  "old/round10/round8/round7/round6/en_score6.py": "f25a20fb1070aa151bd209c0a8df820814959dfce032e070162f95a5809b7463",
+  "old/round10/round8/round7/round6/en_lab4.py": "51fc0b12b9ce6d9fc4e15900e0e2ec3b10374d4c5af56a030bf784e3d57fc3e9",
+  "old/round10/round8/round7/round6/en4_data.py": "3a882f05d4748cb87b3d4a50f1843e50c86b54add4f6c48c88b615decfe9c1ab",
+  "old/round10/round8/round7/round6/en_lab3.py": "609f212b7fba88eeee61dba0de535d63e68a68615dc5b6bc43b17918ac6f2745",
+  "old/round10/round8/round7/round6/en_lab2.py": "c4eb729716ee33ccbe645e9bda8955ecc3c888b2059c345cb458dfaf3bb826cf",
+  "old/round10/round8/round7/round6/en_lab.py": "cbe87626949ea41fb18b8b903e80b686c10fe82e717f47b381065a6842919417",
+  "old/round10/round8/round7/round6/en_base.py": "74a0802cec9a6f9978446bbc765c853bb2af5f15471352572358794c955ed09d",
+  "old/round10/round8/round7/round6/exam2023.py": "2ce9925af6b55319f6c7e18f623aa860e7c3966b264fc73a73f7cdd85a1686d6",
+  "old/round10/round8/round7/round6/exam2023b.py": "4a948734a7076327f13a7087a10d935789343c1da018ec1d53a1af04105ab927",
+  "old/round10/round8/round7/round6/data-binding4.json": "4dba7c99bc3e2b8980ea50e4c56717d63ec61178a517eaab3cdb126275e7f95d",
+  "old/round10/round8/round7/round6/en_lab5.py": "8cff93ba256706ea86381ae3df7bb82377d0bb49b6fc346a19e66e9debf3c767",
+  "old/round10/round8/round7/round6/tr01.py": "5333e398fa2385c3a6e90a6f8e4a7ae1d05e2e70de1fb5f679b5ca8310db676b",
+  "old/round10/round8/round7/round6/r8b_lab.py": "4f18e49907209796eaf7347dc7bc07727ecc51a1dd237a07bff0603d8fa6fc97",
+  "old/round10/round8/round7/round6/e031_lab.py": "b912f74d59c9a7dd63a6ed06483009f75cf0ec08dd161d1fc135f853afc49e56",
+  "old/round10/round8/round7/round6/e03_lab.py": "7cce48426f27e2771179aea72b279edbcc3a63bf2ce9d704d5a10625288f8b38",
+  "old/round10/round8/round7/round6/e02_lab.py": "6d4d29907fe950b954564ba22224a848dfff8fc23fabac199cf9ccc21ae14ba3",
+  "old/round10/round8/round7/round6/data.py": "b9d9895ae45309f4b82d0fe34d0796c421cc4ac90be0e739f98928343ac4d295",
+  "old/round10/round8/round7/round6/expiry_paper.py": "a415adb11b8b402ee09b4fb8991601da323397d91438a14241b36ada3bf3eceb",
+  "old/round10/round8/round7/round6/cost_schedules.py": "b024dd54b340710a260ae681942f1146315beca0d7b22e3d26a88b4d7852b1c6",
+  "old/round10/round8/round7/round6/data-binding.json": "7922af25d4759875eb309a1c43177e639ae9cdce86abd01bbf473c142b5db898",
+  "old/IMPL11.md": "89d38dbffbd47606caf59bc6b52c18b90eaf4a2a5aad325ac3692da19c3f5c05",
+  "old/families11-proposed.json": "89c3fab6420303626118ececb7f9edac2899b751898dae6362a16f1bc8dbc15c",
+  "old/round11.py": "3f7f1d0c6d49033f8c2891cb981bc65b5f235269b71d27ba5e35a27d6d1c8853",
+  "old/families11.py": "aacf688cfc2facfff75b12a0a66d5b65955c34069c31ee712e5ab506037e5f67",
+  "old/policies11.py": "ea60bb0b1aed469485dab46b61f01581ef6f6feb4ca3536eca6f28a9df97e33f",
+  "old/engine11.py": "bad566f12cd9faaef4d587dcc845629b7387d13291c35a9d47ad13f5898f600e",
+  "old/data11.py": "54c7c61a39c3cf32fc31eda50888789fd6202e5731bd521dde9c70af3b7b186c",
+  "old/learn11.py": "0b1b6712ecfe3d56443cec4f9deed2a147feeaf08ffba508b3fbbdc652bf5601",
+  "old/packet11.py": "a6e16b44fc0499b78d78b25a37193c5944a71453fa2f6ca9ac1f77d7600e23f4",
+  "old/run11.py": "df85cfb1197b70dc4270c764b050430e0db87428f850db63afc5c4df9236c2d0",
+  "old/test11.py": "54b70533f5d40b65ac4a59a87dd6ec56de842f7ac5cf5259c6e1fdefcff06b4a",
+  "old/verify11.py": "be3903dbf91959406cf67029889a81f182988a8c4e0cfc9331e5cb2b43559ca5",
+  "old/render11.py": "c545a92f0c27aedf9edf8c4700fd539061ba0c89dac2b9bddf3a4eb0331fe60a",
+  "old/spec": "3ecd741e26519c6bb75354f9e30dfd4839e977cffb86f6351e3a4c00bbd4538e",
+  "IMPL12.md": "5e84d1ed09a51c44feff38027ab2bbd5c7b238b6528925a7b8061fee5417f8e7",
+  "families12-proposed.json": "da91286b93344584e6d9a3927e8379b0f3580e7b3c8718b7b6714fbd758793c4",
+  "round12.py": "af9bb1643cc9beb0bebf652e0d75d439457d572cabacf418f07d39deba30ca09",
+  "families12.py": "f0c21b90c8a52c1b892583b372b9793539feeab27a49640a816cb40941bb0bc8",
+  "policies12.py": "e59d0278cbe4370d012c09861d0ce4d67df85efb498567056027c4471ae2c901",
+  "engine12.py": "3647271f562f94b1683db9a40dba9dd4b6ed480afcab12cd7acdeaee9094f6fe",
+  "data12.py": "15a46f4e8e288699401cfb54395f23e04937d57bd9d6882d822c2cf816b40acd",
+  "basket12.py": "015c9805f7afc36068570825af4b46dc28d358c46aa257d3b690388e1645eb70",
+  "seconds12.py": "fc5bf9f1ddb19e095f1e6b832129df49dc6b5027864a40297357d1325ef977d2",
+  "learn12.py": "d013ce7a66a20c4c262702f12852bc812c31d88ca400f6df6d2b5a3b97174ddc",
+  "packet12.py": "7d3f0c7d407af711476a9d26281bf2ccec813eca46cb6547e2bebd85d4a7d708",
+  "run12.py": "1e6f679aeed912b53c9db7a0cdf0afdd5a2667fbaed12a3209a11befabe92ced",
+  "test12.py": "6298f13502de3fe7cb3ec146cd6ffd9690ecd56239ab0123f958c3d668db965b",
+  "verify12.py": "d7e75b261b19b81fa2d7907ebadfe616c84b59c336d9c1162e0ab29d423eca83",
+  "render12.py": "cc5113cb981b3a1e66cfa8812e83f1fa79899da1159b0f9c2bbb3ceff356a3a7",
+  "spec": "1e92af61461f46e1825fef2bdf70849c41fb0d4a2cf6a20ab2eb35e785d6f380",
+  "old/postscore_streamer": "99e1f5152c5a5c6c692bf6be6f6cb9925ea3d829b45f79eae5ba1562b99f1ebf"
+ },
+ "data": {
+  "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-02-expiry-e02\\_local\\data.sqlite": "ded2fbbb116ad5353f0d95e437dc31668aeb56e052fe5a9d443e7235bde4cb7b",
+  "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-17-expiry-en\\_local\\exam2026.sqlite": "5ba416041cddec916392fc30a3ce2f592bfd8c5bc29a6c99844ae3e80b34cdc0"
+ },
+ "archive_sha": "70badc8c9bf3a7d59849f3f5426af6af938fe26828c1a1b26e9d3f3cd07bf13d",
+ "db_sha": "7ffd7fbd967d5fc372cd9dc5d484cca53f0b2f0942c8b37fa1746b49cdb46474",
+ "arrays": {
+  "NIFTY": "89698efec51759d85aa316378e327f9ca845680aff01d64659bdb252243ac2b4",
+  "SENSEX": "4a0e4a665b0d301265f0be4a375f6dab334a349a7a5eef23ad8cd29c4ceb7b6b"
+ },
+ "registry": [
+  {
+   "id": "EN136:0001",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0001:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0001:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0001:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0001:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0002",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0002:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0002:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0002:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0002:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0003",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0003:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0003:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0003:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0003:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0004",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0004:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0004:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0004:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0004:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0005",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0005:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0005:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0005:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0005:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0006",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0006:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0006:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0006:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0006:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0007",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0007:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0007:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0007:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0007:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0008",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0008:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0008:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0008:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "AGREE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0008:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0009",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0009:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0009:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0009:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0009:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0010",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0010:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0010:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0010:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0010:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0011",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0011:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0011:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0011:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0011:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0012",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0012:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0012:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0012:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0012:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0013",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0013:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0013:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0013:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0013:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0014",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0014:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0014:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0014:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0014:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 8,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0015",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0015:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0015:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0015:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0015:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0016",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0016:no_oi",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0016:bank_all",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BANK_ALL_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0016:calls_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "VETO",
+    "puts": "NONE",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN136:0016:puts_only",
+   "family": "EN136",
+   "settings": {
+    "calls": "NONE",
+    "puts": "VETO",
+    "hold": 12,
+    "management": "BOUNDED_RUNNER_100"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0001",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0001:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0001:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0001:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0002",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "10SECOND_CLOSE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0002:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0002:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0002:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0003",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "1SECOND_CLOSE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0003:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0003:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0003:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0004",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0004:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0004:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0004:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0005",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "10SECOND_CLOSE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0005:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0005:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0005:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0006",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "1SECOND_CLOSE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0006:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0006:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0006:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN137:0007",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0007:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0007:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0007:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0008",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "10SECOND_CLOSE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0008:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0008:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0008:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0009",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "1SECOND_CLOSE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0009:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0009:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0009:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 100,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0010",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0010:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0010:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0010:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0011",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "10SECOND_CLOSE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0011:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0011:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0011:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "10SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0012",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "1SECOND_CLOSE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0012:close_only",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "MINUTE_CLOSE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0012:fast_stop",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": false
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN137:0012:both_fast",
+   "family": "EN137",
+   "settings": {
+    "target_pct": 150,
+    "observation": "1SECOND_CLOSE",
+    "fast_stop": true,
+    "fast_target": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0001",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0001:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0,
+    "bank_all": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0001:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0,
+    "old_half": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0001:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0002",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.25
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0002:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.25,
+    "bank_all": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0002:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.25,
+    "old_half": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0002:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0003",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.5
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0003:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.5,
+    "bank_all": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0003:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.5,
+    "old_half": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0003:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0004",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0004:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0,
+    "bank_all": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0004:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0,
+    "old_half": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0004:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0005",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.25
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0005:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.25,
+    "bank_all": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0005:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.25,
+    "old_half": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0005:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0006",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.5
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0006:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.5,
+    "bank_all": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0006:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.5,
+    "old_half": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0006:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN138:0007",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0007:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0,
+    "bank_all": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0007:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0,
+    "old_half": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0007:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0008",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.25
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0008:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.25,
+    "bank_all": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0008:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.25,
+    "old_half": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0008:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0009",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.5
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0009:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.5,
+    "bank_all": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0009:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0.5,
+    "old_half": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0009:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 100,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0010",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0010:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0,
+    "bank_all": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0010:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0,
+    "old_half": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0010:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0011",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.25
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0011:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.25,
+    "bank_all": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0011:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.25,
+    "old_half": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0011:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0012",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.5
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0012:bank_all",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.5,
+    "bank_all": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0012:old_half",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0.5,
+    "old_half": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN138:0012:no_floor",
+   "family": "EN138",
+   "settings": {
+    "target_pct": 150,
+    "realized_floor_R": 0
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0001",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0001:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0001:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0001:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0001:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0001:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0002",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0002:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0002:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0002:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0002:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0002:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0003",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0003:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0003:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0003:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0003:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0003:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0004",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0004:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0004:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0004:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0004:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0004:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0005",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0005:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0005:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0005:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0005:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0005:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0006",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0006:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0006:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0006:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0006:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0006:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 3,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0007",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0007:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0007:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0007:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0007:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0007:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0008",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0008:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0008:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0008:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0008:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0008:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "BOTH",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0009",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0009:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0009:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0009:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0009:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0009:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "LEVEL_AND_INCREMENT",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0010",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0010:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0010:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0010:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0010:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0010:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALLS_ONLY",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0011",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0011:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0011:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0011:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0011:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0011:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "BOTH",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0012",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0012:level_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEVEL_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0012:price_only",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "PRICE_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0012:lagged",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LAGGED"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0012:random",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN139:0012:leave_trade_strike",
+   "family": "EN139",
+   "settings": {
+    "innovation_minutes": 5,
+    "condition": "INCREMENT_ONLY",
+    "scope": "CALL_AGREE_PUT_VETO",
+    "innovation_control": "LEAVE_TRADE_STRIKE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0001",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0001:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0001:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0001:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0002",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0002:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0002:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0002:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0003",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0003:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0003:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0003:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0004",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0004:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0004:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0004:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0005",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 1250
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0005:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0005:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0005:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 1250,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0006",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 2500
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0006:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0006:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0006:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 2500,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN140:0007",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0007:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0007:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0007:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0008",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0008:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0008:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0008:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0009",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0009:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0009:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0009:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0010",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0010:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0010:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0010:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0011",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 1250
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0011:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0011:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 1250,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0011:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 1250,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0012",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 2500
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0012:legacy_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "LEGACY_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0012:near_only",
+   "family": "EN140",
+   "settings": {
+    "allocation": "NEAR_ONLY",
+    "reserve_ceiling": 2500,
+    "no_reentry": true
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN140:0012:one_child",
+   "family": "EN140",
+   "settings": {
+    "allocation": "MIXED",
+    "reserve_ceiling": 2500,
+    "basket_control": "ONE_CHILD"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0001",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0001:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "EXIT8"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0001:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "HOLD12"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0001:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0001:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "RANDOM"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0002",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0002:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "EXIT8"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0002:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "HOLD12"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0002:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0002:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "RANDOM"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0003",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0003:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "EXIT8"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0003:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "HOLD12"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0003:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0003:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "RANDOM"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0004",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0004:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "EXIT8"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0004:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "HOLD12"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0004:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0004:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "RANDOM"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0005",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0005:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "EXIT8"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0005:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "HOLD12"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0005:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0005:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "RANDOM"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0006",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0006:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "EXIT8"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0006:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "HOLD12"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0006:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0006:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "RANDOM"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN141:0007",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0007:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "EXIT8"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0007:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "HOLD12"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0007:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0007:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "ZERO",
+    "learn_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0008",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0008:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "EXIT8"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0008:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "HOLD12"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0008:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0008:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 1,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0009",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0009:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "EXIT8"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0009:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "HOLD12"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0009:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0009:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "ZERO",
+    "learn_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0010",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0010:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "EXIT8"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0010:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "HOLD12"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0010:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0010:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 2,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0011",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0011:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "EXIT8"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0011:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "HOLD12"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0011:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0011:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "ZERO",
+    "learn_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0012",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0012:exit8",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "EXIT8"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0012:hold12",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "HOLD12"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0012:unconditional",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "UNCONDITIONAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN141:0012:random",
+   "family": "EN141",
+   "settings": {
+    "continuation_minutes": 4,
+    "margin": "PRIOR_RESIDUAL_MAD",
+    "learn_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0001",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0001:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0001:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0001:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0002",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0002:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0002:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0002:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0003",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0003:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0003:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0003:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0004",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0004:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0004:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0004:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0005",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0005:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0005:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0005:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0006",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0006:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0006:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0006:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN142:0007",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0007:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0007:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0007:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0008",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0008:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0008:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0008:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 5,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0009",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0009:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0009:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0009:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0010",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0010:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0010:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0010:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 15,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0011",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0011:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0011:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0011:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0012",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0012:native",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 0,
+    "confirmation": "PREMIUM_AND_FUTURE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0012:instant",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 1,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN142:0012:no_future",
+   "family": "EN142",
+   "settings": {
+    "persistence_seconds": 30,
+    "confirmation": "PREMIUM_ONLY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0001",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 1,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0001:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0002",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 1,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0002:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0003",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 2,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0003:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0004",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 2,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0004:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0005",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 5,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0005:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0006",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 5,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0006:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN143:0007",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 1,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0007:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0008",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 1,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0008:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0009",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 2,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0009:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0010",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 2,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0010:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0011",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 5,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0011:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_TICK"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0012",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 5,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN143:0012:immediate",
+   "family": "EN143",
+   "settings": {
+    "deadline_seconds": 0,
+    "bid_walk": "ONE_PERCENT"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN144:0001",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0001:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0001:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0001:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0001:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0002",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0002:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0002:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0002:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0002:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0003",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0003:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0003:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0003:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0003:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0004",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0004:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0004:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0004:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0004:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0005",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0005:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0005:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0005:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0005:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0006",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0006:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0006:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0006:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0006:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0007",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0007:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0007:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0007:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0007:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0008",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0008:s",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0008:t",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0008:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0008:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "EXPANDING",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0009",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0009:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0009:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0009:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0009:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0010",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0010:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0010:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0010:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0010:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0011",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0011:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0011:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0011:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0011:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0012",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0012:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0012:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0012:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0012:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0013",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0013:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0013:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0013:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0013:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0014",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0014:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0014:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0014:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0014:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "ZERO",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0015",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0015:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0015:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0015:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0015:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "S",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0016",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T"
+   },
+   "base": "S",
+   "kind": "CELL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0016:s",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "S"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0016:t",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "T"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0016:cash",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "CASH"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN144:0016:prior_only",
+   "family": "EN144",
+   "settings": {
+    "window": "LAST120",
+    "utility": "NET_MINUS_HALF_LOSS_R",
+    "uncertainty": "BOOTSTRAP_SD",
+    "fallback": "T",
+    "controller_control": "PRIOR_ONLY"
+   },
+   "base": "S",
+   "kind": "CONTROL",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "EN145:0001",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0001:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0001:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0001:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0001:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0001:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0002",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0002:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0002:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0002:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0002:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0002:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0003",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0003:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0003:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0003:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0003:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0003:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0004",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0004:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0004:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0004:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0004:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0004:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0005",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0005:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0005:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0005:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0005:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0005:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0006",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0006:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0006:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0006:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0006:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0006:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "ORIGINAL_CALLS",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0007",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0007:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0007:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0007:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0007:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0007:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_NOW",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0008",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN"
+   },
+   "base": "T",
+   "kind": "CELL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0008:cash",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "CASH"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0008:original",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0008:opposite",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "OPPOSITE"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0008:random",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "RANDOM"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "EN145:0008:original_same_delay",
+   "family": "EN145",
+   "settings": {
+    "opposition_q_multiple": 1.5,
+    "scope": "BOTH",
+    "action": "OPPOSITE_FUTURE_CONFIRM_2MIN",
+    "side_control": "ORIGINAL_SAME_DELAY"
+   },
+   "base": "T",
+   "kind": "CONTROL",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "REF:S",
+   "family": "REF",
+   "settings": {},
+   "base": "S",
+   "kind": "REFERENCE",
+   "deployable": "REF:S"
+  },
+  {
+   "id": "REF:T",
+   "family": "REF",
+   "settings": {},
+   "base": "T",
+   "kind": "REFERENCE",
+   "deployable": "REF:T"
+  },
+  {
+   "id": "REF:B0",
+   "family": "REF",
+   "settings": {},
+   "base": "B0",
+   "kind": "REFERENCE",
+   "deployable": "REF:B0"
+  },
+  {
+   "id": "REF:B1",
+   "family": "REF",
+   "settings": {},
+   "base": "B1",
+   "kind": "REFERENCE",
+   "deployable": "REF:B1"
+  },
+  {
+   "id": "REF:E032_native",
+   "family": "REF",
+   "settings": {},
+   "base": "E032_native",
+   "kind": "REFERENCE",
+   "deployable": "REF:E032_native"
+  },
+  {
+   "id": "REF:EN55_native",
+   "family": "REF",
+   "settings": {},
+   "base": "EN55_native",
+   "kind": "REFERENCE",
+   "deployable": "REF:EN55_native"
+  }
+ ],
+ "python": "3.11.9",
+ "numpy": "1.26.4",
+ "preflight_sha": "f0f71714f771fef8dbbc460c8082af709d34d0905feb76b048ba75743376ab11",
+ "acceptance_sha": "133c466af7646a3abdc3ce069ba1e64c2b45e652423d81e7d5d5f240784612db",
+ "nomination": "proposal section5, resolved IMPL12; source/support failures cannot nominate"
+}

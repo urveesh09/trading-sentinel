@@ -1,0 +1,4306 @@
+{
+ "source": {
+  "NIFTY": {
+   "dates": 197,
+   "oi_capable": true
+  },
+  "SENSEX": {
+   "dates": 63,
+   "oi_capable": false
+  }
+ },
+ "cells": {
+  "EN136:0001": {
+   "status": "GEOMETRY",
+   "signals": 55,
+   "signal_dates": 41,
+   "affordable_events": 50,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0002": {
+   "status": "GEOMETRY",
+   "signals": 55,
+   "signal_dates": 41,
+   "affordable_events": 50,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0003": {
+   "status": "GEOMETRY",
+   "signals": 55,
+   "signal_dates": 41,
+   "affordable_events": 50,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0004": {
+   "status": "GEOMETRY",
+   "signals": 55,
+   "signal_dates": 41,
+   "affordable_events": 50,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0005": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0006": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0007": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0008": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0009": {
+   "status": "GEOMETRY",
+   "signals": 67,
+   "signal_dates": 51,
+   "affordable_events": 59,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0010": {
+   "status": "GEOMETRY",
+   "signals": 67,
+   "signal_dates": 51,
+   "affordable_events": 59,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0011": {
+   "status": "GEOMETRY",
+   "signals": 67,
+   "signal_dates": 51,
+   "affordable_events": 59,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0012": {
+   "status": "GEOMETRY",
+   "signals": 67,
+   "signal_dates": 51,
+   "affordable_events": 59,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0013": {
+   "status": "GEOMETRY",
+   "signals": 64,
+   "signal_dates": 48,
+   "affordable_events": 56,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0014": {
+   "status": "GEOMETRY",
+   "signals": 64,
+   "signal_dates": 48,
+   "affordable_events": 56,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0015": {
+   "status": "GEOMETRY",
+   "signals": 64,
+   "signal_dates": 48,
+   "affordable_events": 56,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN136:0016": {
+   "status": "GEOMETRY",
+   "signals": 64,
+   "signal_dates": 48,
+   "affordable_events": 56,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN137:0001": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0002": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0003": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0004": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0005": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0006": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0007": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0008": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0009": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0010": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0011": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN137:0012": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN138:0001": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0002": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0003": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0004": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0005": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0006": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0007": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0008": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0009": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0010": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0011": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN138:0012": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0001": {
+   "status": "GEOMETRY",
+   "signals": 54,
+   "signal_dates": 41,
+   "affordable_events": 49,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0002": {
+   "status": "GEOMETRY",
+   "signals": 36,
+   "signal_dates": 26,
+   "affordable_events": 31,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0003": {
+   "status": "GEOMETRY",
+   "signals": 47,
+   "signal_dates": 35,
+   "affordable_events": 42,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0004": {
+   "status": "GEOMETRY",
+   "signals": 73,
+   "signal_dates": 57,
+   "affordable_events": 63,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0005": {
+   "status": "GEOMETRY",
+   "signals": 69,
+   "signal_dates": 55,
+   "affordable_events": 59,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0006": {
+   "status": "GEOMETRY",
+   "signals": 69,
+   "signal_dates": 55,
+   "affordable_events": 59,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0007": {
+   "status": "GEOMETRY",
+   "signals": 55,
+   "signal_dates": 41,
+   "affordable_events": 50,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0008": {
+   "status": "GEOMETRY",
+   "signals": 37,
+   "signal_dates": 26,
+   "affordable_events": 32,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0009": {
+   "status": "GEOMETRY",
+   "signals": 47,
+   "signal_dates": 34,
+   "affordable_events": 42,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0010": {
+   "status": "GEOMETRY",
+   "signals": 74,
+   "signal_dates": 57,
+   "affordable_events": 65,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0011": {
+   "status": "GEOMETRY",
+   "signals": 69,
+   "signal_dates": 54,
+   "affordable_events": 60,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN139:0012": {
+   "status": "GEOMETRY",
+   "signals": 69,
+   "signal_dates": 54,
+   "affordable_events": 60,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0001": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0002": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0003": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 38,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0004": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 38,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0005": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 21,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0006": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 1,
+   "source_dates": 197
+  },
+  "EN140:0007": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0008": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0009": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 52,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0010": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 52,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0011": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 24,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN140:0012": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 1,
+   "source_dates": 197
+  },
+  "EN141:0001": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0002": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0003": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0004": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0005": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0006": {
+   "status": "GEOMETRY",
+   "signals": 38,
+   "signal_dates": 27,
+   "affordable_events": 33,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0007": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0008": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0009": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0010": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0011": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN141:0012": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN142:0001": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0002": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0003": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0004": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0005": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0006": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0007": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0008": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0009": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0010": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0011": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN142:0012": {
+   "status": "GEOMETRY",
+   "signals": 3,
+   "signal_dates": 2,
+   "affordable_events": 3,
+   "baskets": 0,
+   "source_dates": 10
+  },
+  "EN143:0001": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0002": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0003": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0004": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0005": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0006": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0007": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0008": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0009": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0010": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0011": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN143:0012": {
+   "status": "PACKET_GATE: fewer than20 synchronized expiry packet sessions"
+  },
+  "EN144:0001": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0002": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0003": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0004": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0005": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0006": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0007": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0008": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 25
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 18,
+      "T": 28
+     }
+    }
+   ]
+  },
+  "EN144:0009": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0010": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0011": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0012": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0013": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0014": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0015": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN144:0016": {
+   "status": "ROLLING_SUPPORT",
+   "fits": [
+    {
+     "date": "2023-01-25",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-06-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2023-11-02",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-08-08",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2024-12-26",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-05-15",
+     "ready": false,
+     "support": {
+      "S": 0,
+      "T": 0
+     }
+    },
+    {
+     "date": "2025-09-30",
+     "ready": true,
+     "support": {
+      "S": 13,
+      "T": 20
+     }
+    },
+    {
+     "date": "2026-02-17",
+     "ready": true,
+     "support": {
+      "S": 15,
+      "T": 24
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "ready": true,
+     "support": {
+      "S": 16,
+      "T": 24
+     }
+    }
+   ]
+  },
+  "EN145:0001": {
+   "status": "GEOMETRY",
+   "signals": 55,
+   "signal_dates": 39,
+   "affordable_events": 48,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0002": {
+   "status": "GEOMETRY",
+   "signals": 54,
+   "signal_dates": 38,
+   "affordable_events": 48,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0003": {
+   "status": "GEOMETRY",
+   "signals": 56,
+   "signal_dates": 40,
+   "affordable_events": 49,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0004": {
+   "status": "GEOMETRY",
+   "signals": 54,
+   "signal_dates": 38,
+   "affordable_events": 48,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0005": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0006": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0007": {
+   "status": "GEOMETRY",
+   "signals": 53,
+   "signal_dates": 39,
+   "affordable_events": 48,
+   "baskets": 0,
+   "source_dates": 197
+  },
+  "EN145:0008": {
+   "status": "GEOMETRY",
+   "signals": 52,
+   "signal_dates": 38,
+   "affordable_events": 47,
+   "baskets": 0,
+   "source_dates": 197
+  }
+ },
+ "rolling": {
+  "EN141:0001": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0002": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0003": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0004": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0005": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0006": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0007": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0008": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0009": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0010": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0011": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN141:0012": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": null
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": null
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": null
+   }
+  ],
+  "EN144:0001": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0002": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0003": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0004": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0005": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0006": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0007": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0008": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 25
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 18,
+     "T": 28
+    }
+   }
+  ],
+  "EN144:0009": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0010": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0011": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0012": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0013": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0014": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0015": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ],
+  "EN144:0016": [
+   {
+    "date": "2023-01-25",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-06-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2023-11-02",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-03-21",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-08-08",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2024-12-26",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-05-15",
+    "ready": false,
+    "support": {
+     "S": 0,
+     "T": 0
+    }
+   },
+   {
+    "date": "2025-09-30",
+    "ready": true,
+    "support": {
+     "S": 13,
+     "T": 20
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "ready": true,
+    "support": {
+     "S": 15,
+     "T": 24
+    }
+   },
+   {
+    "date": "2026-07-07",
+    "ready": true,
+    "support": {
+     "S": 16,
+     "T": 24
+    }
+   }
+  ]
+ },
+ "model_feasibility": {
+  "EN141:0001": {
+   "first_supported": "2026-07-07",
+   "postfit_dates": 17,
+   "three20_blocks_possible": false
+  },
+  "EN141:0002": {
+   "first_supported": "2026-07-07",
+   "postfit_dates": 17,
+   "three20_blocks_possible": false
+  },
+  "EN141:0003": {
+   "first_supported": "2026-07-07",
+   "postfit_dates": 17,
+   "three20_blocks_possible": false
+  },
+  "EN141:0004": {
+   "first_supported": "2026-07-07",
+   "postfit_dates": 17,
+   "three20_blocks_possible": false
+  },
+  "EN141:0005": {
+   "first_supported": "2026-07-07",
+   "postfit_dates": 17,
+   "three20_blocks_possible": false
+  },
+  "EN141:0006": {
+   "first_supported": "2026-07-07",
+   "postfit_dates": 17,
+   "three20_blocks_possible": false
+  },
+  "EN141:0007": {
+   "first_supported": "2025-09-30",
+   "postfit_dates": 57,
+   "three20_blocks_possible": false
+  },
+  "EN141:0008": {
+   "first_supported": "2025-09-30",
+   "postfit_dates": 57,
+   "three20_blocks_possible": false
+  },
+  "EN141:0009": {
+   "first_supported": "2025-09-30",
+   "postfit_dates": 57,
+   "three20_blocks_possible": false
+  },
+  "EN141:0010": {
+   "first_supported": "2025-09-30",
+   "postfit_dates": 57,
+   "three20_blocks_possible": false
+  },
+  "EN141:0011": {
+   "first_supported": "2025-09-30",
+   "postfit_dates": 57,
+   "three20_blocks_possible": false
+  },
+  "EN141:0012": {
+   "first_supported": "2025-09-30",
+   "postfit_dates": 57,
+   "three20_blocks_possible": false
+  },
+  "EN144:0001": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0002": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0003": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0004": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0005": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0006": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0007": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0008": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0009": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0010": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0011": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0012": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0013": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0014": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0015": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  },
+  "EN144:0016": {
+   "first_supported": "2025-05-29",
+   "postfit_dates": 75,
+   "three20_blocks_possible": true
+  }
+ },
+ "option_seconds": [
+  [
+   "NIFTY",
+   "2026-09-01",
+   23950.0,
+   "PE",
+   11224
+  ],
+  [
+   "NIFTY",
+   "2026-09-22",
+   23500.0,
+   "CE",
+   11236
+  ],
+  [
+   "SENSEX",
+   "2026-10-01",
+   71800.0,
+   "CE",
+   11323
+  ]
+ ],
+ "fine_source_quality": {
+  "NIFTY|2026-08-25": {},
+  "NIFTY|2026-09-01": {
+   "15": {
+    "comparable": 179,
+    "matched": 179,
+    "ratio": 1.0
+   }
+  },
+  "NIFTY|2026-09-08": {},
+  "NIFTY|2026-09-15": {},
+  "NIFTY|2026-09-22": {
+   "22": {
+    "comparable": 176,
+    "matched": 176,
+    "ratio": 1.0
+   }
+  },
+  "NIFTY|2026-09-29": {},
+  "NIFTY|2026-10-06": {},
+  "NIFTY|2026-10-13": {},
+  "NIFTY|2026-10-19": {},
+  "NIFTY|2026-10-27": {}
+ },
+ "prices_or_candidate_pnl_printed": false
+}

@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "documentation and registry validation, not strategy tests or profitability",
+  "family_counts": {
+    "EN136": 16,
+    "EN137": 12,
+    "EN138": 12,
+    "EN139": 12,
+    "EN140": 12,
+    "EN141": 12,
+    "EN142": 12,
+    "EN143": 12,
+    "EN144": 16,
+    "EN145": 8
+  },
+  "nominal_cells": 124,
+  "candidate_cells_unscored": 124,
+  "source_gates": "explicit; no candle-to-depth substitution",
+  "download_attempt_ceiling": 4800,
+  "safety_reserve": 200,
+  "seconds_upper_calls": 2496,
+  "cohort_dates": {
+    "NIFTY": [
+      "2026-11-17",
+      "2026-11-09",
+      "2026-11-03",
+      "2026-10-27",
+      "2026-10-19",
+      "2026-10-13",
+      "2026-10-06",
+      "2026-09-29",
+      "2026-09-22",
+      "2026-09-15",
+      "2026-09-08",
+      "2026-09-01",
+      "2026-08-25"
+    ],
+    "SENSEX": [
+      "2026-11-12",
+      "2026-11-05",
+      "2026-10-29",
+      "2026-10-22",
+      "2026-10-15",
+      "2026-10-08",
+      "2026-10-01",
+      "2026-09-24",
+      "2026-09-17",
+      "2026-09-10",
+      "2026-09-03",
+      "2026-08-27",
+      "2026-08-20"
+    ]
+  },
+  "shared_original_tails": {
+    "docs/SYSTEM_GUIDE.md": "preserved",
+    "docs/NEXT_AGENT_PLAN.md": "preserved",
+    "docs/HANDOVER_CHECKLIST.md": "preserved",
+    "docs/EXPIRY_RESEARCH_EN.md": "preserved"
+  },
+  "readme_links": [
+    "../../../EXPIRY_RESEARCH_EN136_EN145.md",
+    "DATA_REQUEST12.md",
+    "PLAN12.md",
+    "STATUS12.md",
+    "SOURCES12.md"
+  ],
+  "round11_and_dependency_tracked_archives": "unchanged against HEAD",
+  "implementation": false,
+  "downloaded": false,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "doc_sha256": {
+    "DATA_REQUEST12.md": "66ec786b885fcc704ad8ca401484adb1ef0ffd62d9dec66e6f54e9875cd23a14",
+    "PLAN12.md": "af6988208c884386539840b3a8771d2e661ae2a1473010252186d895bbfe6664",
+    "README.md": "bbaff40123b0751225d279be2e238a98ddc0182eb153dbc2e6df87c547aa018b",
+    "SOURCES12.md": "ef852b460f2df6df85e1b9c04b89cca4312fecbdcc793cb2b4f40cbfa191ba8b",
+    "STATUS12.md": "bcd1bf8757098624a844d1ba43a8f731c126262114024363f7149fb8b2be2a8f",
+    "EXPIRY_RESEARCH_EN136_EN145.md": "1e92af61461f46e1825fef2bdf70849c41fb0d4a2cf6a20ab2eb35e785d6f380"
+  }
+}

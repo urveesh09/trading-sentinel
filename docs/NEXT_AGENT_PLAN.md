@@ -1,3 +1,33 @@
+<!-- EN136_145_FROZEN_SECTION_BEGIN -->
+## November19 — EN136–EN145 implemented and frozen, not yet scored
+
+Research only: docs/research/simulation/2026-11-18-expiry-en136/IMPL12.md.
+124 cells,432 controls,6 references.33 tests;2553 predecessor arm-days and2553
+archived daily checks pass; sealed arrays reproduce round11. Final freeze12.json
+binds sources/data/registry/procedure before scoring. Archive CRC/34 checksums
+pass; actual option seconds on2 NIFTY/1 SENSEX dates, SENSEX OI unavailable.
+Original proposal status is superseded by STATUS12.md; source gates stay typed.
+Next: one-shot score, fresh independent verification and full anatomy/lessons.
+No new calls, runtime/config/migration, normal F&O, E03.2/EN55 registration,
+Production edits, push or deployment. Atlas regenerated,315 modules, unchanged.
+<!-- EN136_145_FROZEN_SECTION_END -->
+
+<!-- EN136_145_PROPOSAL_SECTION_BEGIN -->
+## November 18 - EN136–EN145 proposed after round11, not implemented
+
+Developer specification: docs/EXPIRY_RESEARCH_EN136_EN145.md. Ten families,
+124 nominal variations, explicit controls/source/rolling-support gates and
+separate mechanism/forward/production verdicts. Preserve frozen round11:
+no nominee; banking/asymmetric-OI/runner leads remain unproven, recently losing.
+Data priorities for November19: docs/research/simulation/2026-11-18-expiry-en136/DATA_REQUEST12.md.
+Maximum4800 shared Breeze attempts,200 untouched reserve; missing underlying
+minutes, remaining older SENSEX afternoon chains and synchronized seconds at
+actual anchor contracts. A new dated supported target is needed; no calls made.
+Proposal/readme/status/source/validation records in the new en136 folder.
+No research score, implementation, runtime/config/migration, normal F&O,
+E03.2/EN55 registration, Production edit, push or deployment in this task.
+<!-- EN136_145_PROPOSAL_SECTION_END -->
+
 <!-- EN126_135_RESULTS_SECTION_BEGIN -->
 ## November 18 - EN126-EN135 scored once and verified (Dev research only)
 
