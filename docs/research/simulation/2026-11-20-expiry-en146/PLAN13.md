@@ -1,0 +1,47 @@
+# Round12 review and EN146–EN155 successor proposal
+
+November20,2026. Owner requests validation of completed EN136–EN145, then ten
+research-based successor families. Scope: read-only review of frozen research
+and new Dev review/proposal documents. No strategy implementation/score,
+downloads, forward registration, runtime/configuration or Production changes.
+
+Read AGENTS and SYSTEM_GUIDE/SYSTEM_CODE_ATLAS/NEXT_AGENT_PLAN/HANDOVER_CHECKLIST
+on resume. Starting HEAD:d7ec4f5c4aafcbf4579783e0532b9d3a334b1eaf.
+Preserve unrelated dirty/untracked work and all old source/result/start markers.
+
+## Files and acceptance
+
+New folder: review13.py/review13.json, REVIEW13.md, SOURCES13.md, STATUS13.md,
+README.md, families13-proposed.json. Main developer handoff:
+docs/EXPIRY_RESEARCH_EN146_EN155.md. Add marker-delimited proposed-only pointers
+to shared guide/plan/checklist/expiry summary without altering original tails.
+
+Validation: normalized text/raw gzip artifact identities and old source freezes;
+40 mechanics tests; all original/corrected event arithmetic and wallet
+transitions; final counter/nomination rederivation; selected fresh policy and
+supported-fit reruns; source-exclusion reconciliation and claim arithmetic.
+Do not overwrite archived verification receipts; new evidence lives here.
+
+Proposal: exactly ten bounded families, controls, causal availability clocks,
+sources, feasibility/support gates, actual mechanism counters, realistic costs,
+same-funding and continuous-wallet tests, discovery/forward distinction.
+Validate grid arithmetic and local links. Cite primary web research without
+claiming its findings prove an Indian expiry-option edge.
+
+## Rollout, rollback, remaining
+
+Deliver a local Dev review/proposal commit only. With any commit update the
+guide/active plan and immediately verify consistency. Atlas source scope does
+not change for documentation research helpers; verify unchanged, no unnecessary
+runtime edits. Rollback removes only these new review/proposal files and marker
+prefixes. Required work: verification, source research, hypothesis design,
+documentation, structural checks and honest final status. No profit promise.
+
+## Completed
+
+Fresh archived verification passes. An outcome-free execution probe additionally
+reproduces the minute/fine liquidity-aggregation mismatch; this is a new
+qualification blocker, not a change to headline minute-policy P&L. Ten families
+with124 nominal cells and their developer contract are documented. No old
+source/result or new strategy score was changed/run. New evidence and sources
+are retained; structural/commit consistency checks complete the handoff.

@@ -1,0 +1,13 @@
+{
+  "status": "REPRODUCED",
+  "minute_fill_lots": 1,
+  "second_fill_lots": 0,
+  "matched_total_volume": 3900,
+  "lot": 65,
+  "participation": 0.2,
+  "issue": "minute execute ignores active_second12; whole-lot participation resets each second in fine executor",
+  "implication": "fine/close timing comparison mixes execution resolution; match executor/arrival/capacity before attributing gains to speed",
+  "affected": "EN137/EN142 fine-versus-minute contrasts; not the minute-only S/T/EN139 financial ledgers",
+  "no_strategy_scored": true,
+  "source_sha256": "a1aca713777be57d117d8de715627b3d48a714d335497d28e649aae235aa5495"
+}

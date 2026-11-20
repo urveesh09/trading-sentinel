@@ -1,3 +1,18 @@
+<!-- EN146_155_REVIEW_PROPOSAL_SECTION_BEGIN -->
+## November20 - round12 revalidated; EN146-EN155 proposed, not implemented
+
+Independent review and receipts:docs/research/simulation/2026-11-20-expiry-en146/.
+78 archive identities,40 tests,577/80 ledgers,36762 parent cashflows,12 fresh
+policy reruns and8 corrected native-wallet scenario reruns pass. No nominee.
+New execution probe shows minute/fine liquidity-credit aggregation differs;
+EN137/EN142 differences cannot be attributed solely to timing. Fix a versioned
+common executor before another fine-time score. Old archives unchanged.
+Successor:docs/EXPIRY_RESEARCH_EN146_EN155.md;ten families,124 nominal cells,
+causal timing/contract/management/risk studies with bounded controls/source
+and mechanism gates. No implementation, score, acquisition, forward registration,
+runtime/normal F&O/Production/push/deployment change. Atlas scope unchanged.
+<!-- EN146_155_REVIEW_PROPOSAL_SECTION_END -->
+
 <!-- EN136_145_RESULTS_SECTION_BEGIN -->
 ## November20 - EN136-EN145 complete, no nomination (Dev research only)
 

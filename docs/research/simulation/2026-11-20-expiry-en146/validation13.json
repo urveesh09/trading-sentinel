@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "review evidence and proposal structure, not new strategy results",
+  "family_counts": {
+    "EN146": 12,
+    "EN147": 12,
+    "EN148": 12,
+    "EN149": 12,
+    "EN150": 18,
+    "EN151": 8,
+    "EN152": 12,
+    "EN153": 12,
+    "EN154": 12,
+    "EN155": 14
+  },
+  "nominal_cells": 124,
+  "old_round12_unchanged": true,
+  "shared_original_tails_preserved": 4,
+  "readme_links": [
+    "REVIEW13.md",
+    "../../../EXPIRY_RESEARCH_EN146_EN155.md",
+    "review13.json",
+    "execution-probe13.json",
+    "SOURCES13.md"
+  ],
+  "source_and_report_hashes_normalized_lf": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    ".gitignore": "3eb57247503ef8f2aeb7ce4f1309b76ea6e78311af3304e3600b160e71fe1fb4",
+    "execution-probe13.json": "5e1b3fc702f1b7c60d062c7702364151f6cd0ba7cffeb8bcda0c93daed3fbd73",
+    "execution_probe13.py": "a1aca713777be57d117d8de715627b3d48a714d335497d28e649aae235aa5495",
+    "families13-proposed.json": "ccc858256faaacd8af2644884f3cd6b7a266366098af06d4656ba04297b61f67",
+    "PLAN13.md": "d8f884ac3f4fce794b7d6060c595d8cdab6e51982325ef798cc4555eeb6d930d",
+    "README.md": "0704b872e08ae333da4ede30796ae03e8a41566211183bf02efb658fed72f051",
+    "review13-run.log": "cdbe9dde5dd7b505c30fa617f41d241b518157a4d6392d2a4e568a42a5556d5f",
+    "review13.json": "a3f80603a04659926bbfcc75d99a8ef68465af968570d80a0989ba7d826fed65",
+    "REVIEW13.md": "83be65defec628cb28f4b08f6f14094d1745b467dac4912a75379fb25241ed90",
+    "review13.py": "4e1316f8ab0ef942255483dfaca918b40ad20750a6b91203c3bb05c46ee9f0a3",
+    "SOURCES13.md": "1f9c09dcdda82510f857de474deac1c54d8c164b3c8f99f982ecc9d161fb7a64",
+    "STATUS13.md": "5c309565a98b36cda99413baa7027cf563af753b7535ba159ecefbe9e50e33e5",
+    "../../../EXPIRY_RESEARCH_EN146_EN155.md": "60af5f41b3b8610ce12140147ecc3d38b01fd16407e565ec16c6df7c12109005"
+  },
+  "implemented": false,
+  "scored": false,
+  "pushed": false,
+  "deployed": false,
+  "atlas_regenerated_unchanged": 315
+}

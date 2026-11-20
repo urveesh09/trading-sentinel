@@ -1,0 +1,6 @@
+........................................
+----------------------------------------------------------------------
+Ran 40 tests in 5.217s
+
+OK
+{"status": "PASS", "archived_artifact_identities": 78, "unit_tests": 40, "original_ledgers": 577, "postfit_ledgers": 80, "parent_identities": 36762, "fresh_original_reruns": ["EN136:0008", "EN137:0003", "EN138:0002", "EN139:0009", "EN140:0006", "EN141:0007", "EN142:0001", "EN145:0005", "REF:S", "REF:T"], "fresh_postfit_reruns": ["EN144:0001", "EN144:0009"], "native_reference_wallets_rerun": 8, "final_nomination": [], "transport_expected": 44, "transport_eligible": 24, "old_artifacts_unchanged": true, "source_sha256": "4e1316f8ab0ef942255483dfaca918b40ad20750a6b91203c3bb05c46ee9f0a3", "limits": "same-simulator reruns validate reproducibility, not exchange fills or profitable prediction"}
