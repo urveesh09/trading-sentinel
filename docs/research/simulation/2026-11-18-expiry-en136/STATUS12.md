@@ -14,3 +14,7 @@ verify consistency, recover/score, fixed transport, independent verification,
 full anatomy/components/lessons. Original proposal and prior failures preserved.
 No new API calls, runtime/config/migration, Production, normal F&O or E03.2/EN55
 registration changes. No deployment/push. No full runtime-suite claim.
+
+During recovery, pre-result source review found a structurally zero controller
+mechanism counter. V2 separately registers a supported changed-decision count;
+2 additional pure tests pass. No candidate money inspected for this correction.

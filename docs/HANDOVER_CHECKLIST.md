@@ -1,3 +1,14 @@
+<!-- EN136_145_COUNTER_SECTION_BEGIN -->
+## November20 - controller mechanism counter corrected before financial inspection
+
+EVALUATION12_V2.md preserves the source-proven zero-counter defect in the old
+nomination view; evaluate12_v2 counts actual supported changed decisions at the
+same5-decision/20-parent floors. Two pure tests pass. Original policies and
+prior score/evaluation views unchanged. EN145 same-delay controls do not
+isolate direction from timing; no such attribution permitted. Research only,
+no runtime/Production/registration/push/deployment change. Score still running.
+<!-- EN136_145_COUNTER_SECTION_END -->
+
 <!-- EN136_145_RECOVERY_SECTION_BEGIN -->
 ## November20 - EN136–EN145 interrupted-score recovery frozen
 

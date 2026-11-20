@@ -1,0 +1,8 @@
+{
+  "status": "SOURCE_ONLY_PRE_RESULT_COUNTER_CORRECTION",
+  "files": {
+    "EVALUATION12_V2.md": "3b42667dda951c843a3cd96ed168f4da2f4abe5ae29ba47b370b6dd535a91930",
+    "evaluate12_v2.py": "2fd1ee86d5a0682523408ec2a842a990666e34732180b10e4c774bc076d78518",
+    "test_counter12.py": "06511e8c1d035ee2e842e08786f74834220290d5f1cf3a8e972f9e0cee6e84da"
+  }
+}

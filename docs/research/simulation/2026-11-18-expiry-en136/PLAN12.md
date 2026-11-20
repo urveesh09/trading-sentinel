@@ -63,3 +63,6 @@ RECOVERY12.md binds a checkpointed execution recovery and source-only evaluation
 corrections recorded in SELF_AUDIT12.md. Commit the new driver/test contract
 before recovered scoring; preserve original/corrected evaluation populations.
 No old rule/data changes, extra calls, runtime changes or deployment.
+
+Source-only controller mechanism counter correction: EVALUATION12_V2.md; both
+older views preserved. Two pure tests pass. No strategy/threshold changes.
