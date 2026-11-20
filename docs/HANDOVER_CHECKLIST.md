@@ -1,3 +1,21 @@
+<!-- EN136_145_RESULTS_SECTION_BEGIN -->
+## November20 - EN136-EN145 complete, no nomination (Dev research only)
+
+LESSONS12.md and ANATOMY12.md in docs/research/simulation/2026-11-18-expiry-en136/
+record all124 cells,432 controls,6 references;577 original ledgers and80
+supported-fit controller ledgers. Final eligibility:evaluation12-v2.json;NONE.
+40 tests,2553 predecessor/archived daily checks,36762 cashflow identities,
+45 original plus6 supported-fit fresh reruns and70491 shipped-fee checks pass.
+Interrupted-score recovery and source/evaluation/reference corrections retained
+in RECOVERY12/FINAL_AUDIT12. Raw native wallet columns are invalid; corrected
+reference wallets exactly reproduce round11. OI innovation has higher historical
+wallet profit but loses recent money and cuts winning net versus its own base.
+Additional fixed SENSEX transport24/44 dates,one identical trade;November19
+source-excluded. No profitability/forward qualification claimed. No new calls,
+runtime/normal F&O/registration/Production/push/deployment changes. Atlas315,
+unchanged. Final status and verification commands:STATUS12.md/README.md.
+<!-- EN136_145_RESULTS_SECTION_END -->
+
 <!-- EN136_145_COUNTER_SECTION_BEGIN -->
 ## November20 - controller mechanism counter corrected before financial inspection
 

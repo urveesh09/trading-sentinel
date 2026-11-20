@@ -1,0 +1,1 @@
+{"example":"EN136:0001:bank_all|NIFTY","exercise":"removed one known checkpoint to a retained backup; restored exact compressed bytes from public ledger and verified all checkpoint hashes","source_sha256":"09dbf81fb85adfda192dcdb51ec245a38406ca64ce64d67654f34fa886ef4372","status":"PASS"}

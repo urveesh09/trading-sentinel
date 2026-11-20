@@ -1,20 +1,47 @@
-# November20 - recovery source frozen before candidate results
+# Round12 completed November20,2026 - Dev research only
 
-Original implementation/data freeze:fde5939d;124 cells,432 controls,6 references.
-Original execution has a start marker and no completed output/process. Cause
-unknown. Preserve it. RECOVERY12.md binds disclosed deterministic attempt2,
-per-cell atomic checkpoints, original fallback-inclusive controller view plus
-separate supported-fit view, preflight basket gate and expected-date transport.
-All original policies/axes/fees/risk/models/data remain pinned and unchanged.
-38 mechanics/recovery tests pass. Old acceptance2553 parity and archived daily
-checks remains source-bound. No new financial results inspected yet.
+All ten families implemented:124 cells,432 controls,6 references. Source freeze
+fde5939d. Interrupted original attempt preserved; recovery source b82d68b7 and
+pre-result counter correction ab8a7ac1. No tuning/replacement of frozen policies.
+See RECOVERY12, SELF_AUDIT12, EVALUATION12_V2 and FINAL_AUDIT12 for exact history.
 
-recovery-freeze12.json binds five added source/procedure files. Next: commit,
-verify consistency, recover/score, fixed transport, independent verification,
-full anatomy/components/lessons. Original proposal and prior failures preserved.
-No new API calls, runtime/config/migration, Production, normal F&O or E03.2/EN55
-registration changes. No deployment/push. No full runtime-suite claim.
+## Result and evidence
 
-During recovery, pre-result source review found a structurally zero controller
-mechanism counter. V2 separately registers a supported changed-decision count;
-2 additional pure tests pass. No candidate money inspected for this correction.
+No final forward nomination.577 original ledgers,80 separately corrected
+supported-fit controller ledgers;1124 nominal configuration/index trials.
+431 unique literal-fingerprint calculations,146 aliases,499 OI source gates,
+48 packet gates. Do not count repeated controls as independent evidence.
+Final financial interpretation: evaluation12-v2.json; native-reference wallet
+columns corrected in native-reference-wallets12.json, raw originals retained.
+
+Read LESSONS12.md and ANATOMY12.md first. Every available cell/control is in
+ANATOMY12-tables.md; COMPONENTS12.md/components12.json hold matched differences;
+quarterly12.json reconciles all adverse per-year/quarter fees and writeoffs.
+Additional SENSEX transport:24/44 eligible dates,20 documented exclusions,
+one identical trade across native/bank8/bank12. November19 is source-excluded.
+All new SENSEX OI stays unavailable. No new provider request made.
+
+## Verification
+
+40 mechanics/recovery/counter tests; original2553 predecessor arm-days and2553
+archived daily checks. Final verification-recovery12.json:577 original/80
+post-fit ledgers,36762 parent cashflow identities,45 fresh original reruns and
+three post-fit control reruns, independently rederived primary checks.
+verification-postfit-cells12.json adds three fresh corrected candidate reruns.
+post-audit12.json validates final counter/selection,70491 event fees against
+the shipped fee function and four corrected native wallets against archived
+round11. Initial dependency/transport failures are retained with log hashes.
+No full runtime engine suite run; same-simulator reruns are not a second fill
+model. All profits/fills remain research models, not broker cash.
+
+## Status and scope
+
+Local research commits only; the commit containing this status records results.
+No push or deployment. No Production/runtime/configuration/migration, normal
+F&O, recorder, downloader, credentials or E03.2/EN55 registration changed.
+Atlas regenerated with315 modules, unchanged. Original dirty shared-doc tails
+are preserved. Immediate commit consistency receipt is under ignored _local.
+
+Requested work is complete. Qualification/evidence limits remain: studied data,
+weak recent returns, sparse changed decisions, seconds on few funded strikes,
+no20 packet expiry sessions. No strategy or size increase is recommended here.

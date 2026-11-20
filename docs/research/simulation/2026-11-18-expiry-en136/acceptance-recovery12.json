@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "unit_tests": 40,
+  "command": "python -B -m unittest test12 test_recovery12 test_counter12",
+  "log_sha256": "d81debcbe44323c6902adb6bfe8c5b2422d4700d3a0644ae8ccb880fd04f74e2",
+  "full_runtime_suite": false
+}

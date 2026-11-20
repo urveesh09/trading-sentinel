@@ -1,0 +1,1 @@
+{"correction":"transport12_v2.py initializes unavailable S9/q9 as NaN; no valid OI supplied","error":"AttributeError: Tape.S9 absent for NONE/NONE price-only gate","log_sha256":"97c08e2eb5c3b121a5aa5c856859ced81b8fa26b9dc3046cf814011de0f02c22","no_completed_transport_result":true,"source":"recover12.py transport","status":"ADAPTER_FAILURE"}

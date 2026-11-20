@@ -1,0 +1,14 @@
+{
+  "anatomy12.json.gz": {
+    "compressed_sha256": "3688f42fd43fae1677f12ab70430e6d97951b62f543922f917e51fbaf5552cb3",
+    "raw_sha256": "544104ff218dbb01d3e4b93746dd51f36e12ceb29971c21acda13f6c724cee49",
+    "raw_bytes": 103944790,
+    "compressed_bytes": 7619854
+  },
+  "controller-postfit12.json.gz": {
+    "compressed_sha256": "e4d61950040293aada7c1eb47e484804ad1758bf7771c0f6a96514745b97a2e2",
+    "raw_sha256": "9034f2b01f75d17edbe415c5bb91d0580b55cabd0fd5cf611dac50f3c1c6a308",
+    "raw_bytes": 9640281,
+    "compressed_bytes": 555694
+  }
+}

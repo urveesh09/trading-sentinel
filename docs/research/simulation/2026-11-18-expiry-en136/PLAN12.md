@@ -66,3 +66,16 @@ No old rule/data changes, extra calls, runtime changes or deployment.
 
 Source-only controller mechanism counter correction: EVALUATION12_V2.md; both
 older views preserved. Two pure tests pass. No strategy/threshold changes.
+
+## Completed November20
+
+Recovered all124 cells/432 controls/6 references:577 original ledgers and80
+supported-fit controller ledgers. No final nominee. Verification-recovery12,
+verification-postfit-cells12 and post-audit12 pass; native-reference wallet
+correction exactly reproduces archived round11. FINAL_AUDIT12 preserves source
+and dependency defects; no candidate rule tuning. Fixed SENSEX transport24/44
+dates gives one identical trade across three controls. Latest November19 is
+source-excluded. Full anatomy/components/quarterly/lessons and reproducible
+lossless archives delivered. Research complete; no pending scoring/report work.
+Evidence limits (sparse runner/seconds, zero SENSEX OI, packet gate and forward
+qualification) remain, not implementation omissions. Nothing pushed/deployed.
