@@ -1,23 +1,16 @@
-# November19 â€” implemented, final freeze ready; not scored
+# November20 - recovery source frozen before candidate results
 
-The owner authorized development/testing on today's request12 ZIP. All124 cells
-are implemented, with432 controls and6 literal references (562 registry rows).
-No candidate financial score has run. Final source/data freeze:freeze12.json.
-33 synthetic mechanics/integration tests pass.2553 arm-days match the previous
-engine and2553 archived daily returns/fees/admissions match; raw arrays match.
-The ZIP CRC and34 listed member checksums pass;2384 acquisition calls recorded,
-none made here. Actual option seconds cover two NIFTY and one SENSEX date;
-SENSEX OI remains unavailable. Fine-time comparisons require source agreement.
+Original implementation/data freeze:fde5939d;124 cells,432 controls,6 references.
+Original execution has a start marker and no completed output/process. Cause
+unknown. Preserve it. RECOVERY12.md binds disclosed deterministic attempt2,
+per-cell atomic checkpoints, original fallback-inclusive controller view plus
+separate supported-fit view, preflight basket gate and expected-date transport.
+All original policies/axes/fees/risk/models/data remain pinned and unchanged.
+38 mechanics/recovery tests pass. Old acceptance2553 parity and archived daily
+checks remains source-bound. No new financial results inspected yet.
 
-Two unit fixtures were corrected, an optimized-loader dependency was restored,
-and one preparation was stopped for source/comparability review. The first
-uncommitted freeze draft is retained as preparation-freeze12-v1.json. Final
-outcome-blind corrections/support scheduling are documented in IMPL12.md.
-No candidate score marker exists yet. No prior archive, runtime, migration,
-configuration, normal F&O, Production or E03.2/EN55 registration was changed.
-Atlas regenerated:315 modules, no change. No full runtime engine suite run.
-
-Next: commit freeze, verify documentation/source consistency, score once,
-independently verify, score fixed price-only SENSEX transport controls without
-retuning, publish anatomy/components/limitations and exact final commit state.
-The original proposal status/readme are preserved as proposal-* files.
+recovery-freeze12.json binds five added source/procedure files. Next: commit,
+verify consistency, recover/score, fixed transport, independent verification,
+full anatomy/components/lessons. Original proposal and prior failures preserved.
+No new API calls, runtime/config/migration, Production, normal F&O or E03.2/EN55
+registration changes. No deployment/push. No full runtime-suite claim.

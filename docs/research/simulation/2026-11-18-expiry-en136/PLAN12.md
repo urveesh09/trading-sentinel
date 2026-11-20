@@ -55,3 +55,11 @@ preparation corrections. All124 cells now implemented;33 tests,2553 predecessor
 arm-days and2553 archived daily checks pass. Freeze is ready for a local commit.
 Next one-shot score, independent verification, fixed additional SENSEX controls
 and anatomy/components/lessons. No acquisition or Production promotion.
+
+## November20 resume — interrupted score
+
+Original start marker exists without results or a live process. Preserve it.
+RECOVERY12.md binds a checkpointed execution recovery and source-only evaluation
+corrections recorded in SELF_AUDIT12.md. Commit the new driver/test contract
+before recovered scoring; preserve original/corrected evaluation populations.
+No old rule/data changes, extra calls, runtime changes or deployment.

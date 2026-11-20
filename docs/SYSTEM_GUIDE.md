@@ -1,3 +1,16 @@
+<!-- EN136_145_RECOVERY_SECTION_BEGIN -->
+## November20 - EN136–EN145 interrupted-score recovery frozen
+
+The fde5939d original score marker survives without completed results or a live
+process. RECOVERY12.md documents attempt2, checkpointed deterministic recovery,
+original versus supported-fit controller views and stricter transport exclusions.
+Frozen strategies/data/grid unchanged.38 mechanics/recovery tests pass.
+No financial result read before this source/evaluation correction freeze.
+Next: recover original score, corrected evaluation, fixed SENSEX controls,
+independent verification and anatomy. Research only; no extra calls, runtime,
+normal F&O, E03.2/EN55 registration, Production, push or deployment changes.
+<!-- EN136_145_RECOVERY_SECTION_END -->
+
 <!-- EN136_145_FROZEN_SECTION_BEGIN -->
 ## November19 — EN136–EN145 implemented and frozen, not yet scored
 
