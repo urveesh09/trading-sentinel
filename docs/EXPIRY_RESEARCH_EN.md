@@ -1,3 +1,21 @@
+<!-- EN146_160_FINAL_SECTION_BEGIN -->
+## November20 — EN146–EN160 scored and verified, no nomination
+
+Research docs/research/simulation/2026-11-20-expiry-en146/LESSONS13.md,
+ANATOMY13.md,COMPONENTS13.md,VERIFICATION13.md record final behavior.
+162 candidates (120 minute-supported,42 source-gated),392 controls,7 references.
+587 cohort ledgers including108 aliases; studied history only.43 tests,
+2553 predecessor arm-days,587-ledger verification/63 fresh reruns and72-view
+budget-correction verification/5 complete policies pass. Final nominee NONE.
+EN152 saves603.34 and EN159 adds993.42 on one historical trade each; inadequate
+support. EN148 reset-day budget correction and native sweep-verifier rounding
+fix are disclosed separately; frozen sources/raw score retained. Portable full
+archives restore with record hashes. No runtime/config/migration/registrations,
+normal F&O,Production,push or deployment changes. Remaining: fresh evidence,
+synchronized fine-time sources/volume units and constituent packets. This
+final status supersedes the historical frozen/scoring notes below.
+<!-- EN146_160_FINAL_SECTION_END -->
+
 <!-- EN146_160_RISK_AUDIT_SECTION_BEGIN -->
 ## November20 - independent risk-budget dispatcher correction registered
 
