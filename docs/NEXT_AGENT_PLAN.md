@@ -1,3 +1,17 @@
+<!-- EN146_160_FROZEN_SECTION_BEGIN -->
+## November20 - EN146-EN160 implemented/frozen, not scored
+
+Research:docs/research/simulation/2026-11-20-expiry-en146/IMPL13.md and STATUS13.md.
+162 cells,392 controls,7 references;120 M-scored candidates planned,42 fine/stock
+source-gated. Common cumulative fine executor fixes per-second credit reset;
+causal components tested without claiming real fills or historical performance.
+40 tests/120 synthetic family cases and2553 predecessor arm-days pass; source
+arrays reproduce. freeze13.json binds124 sources/data/registry/procedure.
+No candidate score yet. Next: checkpointed score, independent verification,
+anatomy/components/lessons. No acquisition, runtime/config/migration, normal
+F&O, E03.2/EN55 registration, Production, push or deployment changes.
+<!-- EN146_160_FROZEN_SECTION_END -->
+
 <!-- EN146_155_REVIEW_PROPOSAL_SECTION_BEGIN -->
 ## November20 - round12 revalidated; EN146-EN155 proposed, not implemented
 

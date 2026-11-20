@@ -1,26 +1,16 @@
-# Round13 handoff — review complete, families proposed only
+# EN146-EN160 implementation, frozen before score
 
-Start with [REVIEW13.md](REVIEW13.md) and the [developer specification](../../../EXPIRY_RESEARCH_EN146_EN155.md).
-[review13.json](review13.json) records fresh reproduction; the additional
-[execution probe](execution-probe13.json) reproduces a timing/execution mismatch.
-Primary sources and limits:[SOURCES13.md](SOURCES13.md).
+IMPL13.md supersedes proposal-only status; STATUS13.md gives current progress.
+162 cells,392 controls,7 references.40 tests and2553 predecessor arm-days pass.
+Fine/constituent market studies are source-gated; cumulative execution and
+causal prefix components are mechanically tested, not qualified for live fills.
 
-Exactly ten families EN146–EN155,124 nominal variations before controls/dedup.
-No new strategy implementation, freeze, scoring, nominee or profit result.
-Do not treat research references as proof. Existing data remains studied.
+Original review:REVIEW13.md/review13.json; original proposal status/readme
+preserved as proposal-* files. Old validation13.json describes the e3c97558
+review/proposal state, not a new implementation acceptance receipt.
 
-Source/data review scripts are read-only against round12. Run from this folder
-using C:/Users/Urveesh/sentinel-ml-venv/Scripts/python.exe -B:
-
-```
-python -B review13.py
-python -B execution_probe13.py
-```
-
-The original sealed input databases/cache/ZIP must match the archived freeze.
-These commands write receipts here, not into the old research folder. They
-rerun checks, not the old full score. Do not delete or restart score markers.
-
-The next implementation must fix common fine-time execution first, then
-preflight source/geometry/support and freeze its own code/data/evaluation.
-No Production, normal F&O, broker, recorder, acquisition or registration change.
+With pinned sentinel-ml-venv Python -B, run13.py prepare has completed and must
+not overwrite freeze13.json. After committing frozen sources, run13.py score
+executes the checkpointed frozen grid. verify13.py and report13.py follow.
+All existing source/input/registration archives remain untouched. No downloads,
+broker/Telegram/Docker/Production access or external provider calls are needed.

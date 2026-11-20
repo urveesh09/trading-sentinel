@@ -45,3 +45,14 @@ qualification blocker, not a change to headline minute-policy P&L. Ten families
 with124 nominal cells and their developer contract are documented. No old
 source/result or new strategy score was changed/run. New evidence and sources
 are retained; structural/commit consistency checks complete the handoff.
+
+## Owner continuation — implement/test, plus up to five additional families
+
+Owner now authorizes implementation and testing, with five extra family slots
+if useful. Build EN146–EN155 and five narrowly defined additional mechanisms
+EN156–EN160 in versioned research modules. Bind their grids before any new
+candidate outcomes; no adaptive outcome-selected parameter expansion. Preserve
+this proposal/review and every old score. IMPL13.md is the implementation
+contract. Fix cumulative fine execution mechanics first; source-gated fine and
+constituent families cannot acquire invented data. No download, Production,
+live strategy/sizing, broker, scheduler or registration changes are authorized.

@@ -1,0 +1,14 @@
+{
+  "candidate_score_started": false,
+  "initial_mechanics_tests": 40,
+  "initial_failure": "S/T reference wrapper incorrectly applied an outer family template, using hold8 instead of literal hold12",
+  "correction": "Resolve families12 reference Config before obtaining the pinned family11 rule; hooks-off synthetic parity now passes",
+  "final_initial_test_result": "40 passed",
+  "other_pre_freeze_improvements": [
+    "exact ndarray list comparison for prefix tests",
+    "fine executor credits volume only at eligible limit prices and rejects stale receipt",
+    "native reference independent budgets resolve the actual native rule"
+  ],
+  "first_full_preparation_failure": "Legacy NIFTY Tape lacks explicit und field; data13 now binds it from the source cohort key before attachment",
+  "failed_prepare_log_sha256": "a2c1d4686364758aa4766fa99592fce31927fb4d8e0cf6ae7bd216a238fb6c6b"
+}
