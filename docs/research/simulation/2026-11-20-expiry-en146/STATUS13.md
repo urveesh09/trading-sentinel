@@ -19,3 +19,8 @@ No acquisition, runtime/config/migration, Production, normal F&O or E03.2/EN55
 registration changes. No push/deployment. Research helpers are outside atlas
 scope; atlas regeneration verifies no runtime declaration change. The earlier
 proposal/review receipts remain tied to their original e3c97558 commit.
+
+Source-only correction registered before inspecting candidate results:
+SELF_AUDIT13.md/risk-audit-freeze13.json. Independent EN148 day budgets will
+be corrected in a separate retained view; wallets and pass rules unchanged.
+Three budget tests pass.

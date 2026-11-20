@@ -56,3 +56,8 @@ this proposal/review and every old score. IMPL13.md is the implementation
 contract. Fix cumulative fine execution mechanics first; source-gated fine and
 constituent families cannot acquire invented data. No download, Production,
 live strategy/sizing, broker, scheduler or registration changes are authorized.
+
+Source-only correction registered before inspecting candidate results:
+SELF_AUDIT13.md/risk-audit-freeze13.json. Independent EN148 day budgets will
+be corrected in a separate retained view; wallets and pass rules unchanged.
+Three budget tests pass.

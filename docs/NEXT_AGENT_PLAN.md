@@ -1,3 +1,15 @@
+<!-- EN146_160_RISK_AUDIT_SECTION_BEGIN -->
+## November20 - independent risk-budget dispatcher correction registered
+
+SELF_AUDIT13.md records a source-only finding before candidate financial
+inspection: EN148 wallets taper correctly but independent experiments ignored
+its configured day ceiling/static fraction. A separately frozen correction
+preserves raw outputs, wallet paths, all parameters and nomination gates.
+Three pure budget tests pass. Full-ceiling risk-only policies have no independent
+reset-day alpha; report capital-path effects without weakening the old gate.
+Score remains checkpointed; no runtime/Production/registration/push changes.
+<!-- EN146_160_RISK_AUDIT_SECTION_END -->
+
 <!-- EN146_160_FROZEN_SECTION_BEGIN -->
 ## November20 - EN146-EN160 implemented/frozen, not scored
 
