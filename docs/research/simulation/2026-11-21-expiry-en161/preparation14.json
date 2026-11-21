@@ -1,0 +1,14 @@
+{
+  "candidate_financial_outcomes_inspected": false,
+  "failures": [
+    {
+      "stage": "initial real baseline parity",
+      "example": "REF:S NIFTY 2023-06-22 ordinary",
+      "reason": "Direct contract_pick bypassed legacy choose9 dispatcher, choosing nearest instead of the literal baseline contract",
+      "correction": "Route unconstrained selection through original P11.pick; add selector-dispatch regression; rerun entire preparation"
+    }
+  ],
+  "initial_unit_tests": 30,
+  "source_freeze_had_not_been_created": true,
+  "old_frozen_sources_changed": false
+}

@@ -1,3 +1,18 @@
+<!-- EN161_170_IMPLEMENTATION_FREEZE_BEGIN -->
+## November21 — EN161–EN170 implemented and frozen before scoring
+
+New research folder:docs/research/simulation/2026-11-21-expiry-en161/.
+IMPL14.md binds80 cells,250 controls,11 references;31 tests and1962 literal
+S/T/B1 arm-days pass. Raw arrays match prior freeze. Initial selector dispatch
+parity failure was corrected before freeze and recorded. Prefix-cache isolation
+integrated. Main and supplementary freezes bind code/data/guards; no candidate
+financial score yet. Next: guarded checkpointed score, independent cash/fees/
+wallet/marked-equity/model-panel checks and anatomy/components/lessons.
+All sessions exposed; at most2 development nominations, no live qualification.
+No provider acquisition,runtime/normal F&O,configuration/migration,registration,
+Production,push or deployment change. Atlas regenerated,315 modules unchanged.
+<!-- EN161_170_IMPLEMENTATION_FREEZE_END -->
+
 <!-- EN161_170_FAILURE_AUDIT_BEGIN -->
 ## November21 — expiry failure audit complete; ten families proposed
 
