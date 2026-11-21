@@ -1,0 +1,73 @@
+EEEE...
+======================================================================
+ERROR: test_exception_cleans_scope (test14.Cache.test_exception_cleans_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\test14.py", line 23, in test_exception_cleans_scope
+    with P.ephemeral_signal_scope(t):cache[key]=np.array([1]);raise RuntimeError('test')
+  File "C:\Users\Urveesh\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 10, in ephemeral_signal_scope
+    caches=(R.E.L4.M.L.CACHE,R.E.L4.M._DIR)
+                             ^^^^^^^^^^^^^
+AttributeError: module 'en_lab2' has no attribute '_DIR'
+
+======================================================================
+ERROR: test_partial_prefix_future_mutation_no_effect (test14.Cache.test_partial_prefix_future_mutation_no_effect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\test14.py", line 28, in test_partial_prefix_future_mutation_no_effect
+    self.assertEqual(P.direction(a,i,at,a.x[i],a.f[i],a.q[i],'S'),P.direction(b,i,at,b.x[i],b.f[i],b.q[i],'S'))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 26, in direction
+    d=int(signal_for_prefix(p,rule)[-1])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 20, in signal_for_prefix
+    with ephemeral_signal_scope(p):return signals9.e03_dirs(p,rule).copy()
+  File "C:\Users\Urveesh\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 10, in ephemeral_signal_scope
+    caches=(R.E.L4.M.L.CACHE,R.E.L4.M._DIR)
+                             ^^^^^^^^^^^^^
+AttributeError: module 'en_lab2' has no attribute '_DIR'
+
+======================================================================
+ERROR: test_unrelated_cache_preserved (test14.Cache.test_unrelated_cache_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\test14.py", line 19, in test_unrelated_cache_preserved
+    P.signal_for_prefix(t,R.E.L7.E032);self.assertIs(cache.pop(key),sentinel)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 20, in signal_for_prefix
+    with ephemeral_signal_scope(p):return signals9.e03_dirs(p,rule).copy()
+  File "C:\Users\Urveesh\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 10, in ephemeral_signal_scope
+    caches=(R.E.L4.M.L.CACHE,R.E.L4.M._DIR)
+                             ^^^^^^^^^^^^^
+AttributeError: module 'en_lab2' has no attribute '_DIR'
+
+======================================================================
+ERROR: test_wrong_length_stale_signal_evicted (test14.Cache.test_wrong_length_stale_signal_evicted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\test14.py", line 15, in test_wrong_length_stale_signal_evicted
+    a=P.signal_for_prefix(t,r)
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 20, in signal_for_prefix
+    with ephemeral_signal_scope(p):return signals9.e03_dirs(p,rule).copy()
+  File "C:\Users\Urveesh\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\prefix14.py", line 10, in ephemeral_signal_scope
+    caches=(R.E.L4.M.L.CACHE,R.E.L4.M._DIR)
+                             ^^^^^^^^^^^^^
+AttributeError: module 'en_lab2' has no attribute '_DIR'
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.936s
+
+FAILED (errors=4)

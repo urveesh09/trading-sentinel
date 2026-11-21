@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\mechanics14.py", line 85, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\mechanics14.py", line 40, in main
+    assert np.array_equal(signals9.e03_dirs(t,r)[:i+1],signals9.e03_dirs(p,r)),(t.day,i)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('2025-01-02', 330)

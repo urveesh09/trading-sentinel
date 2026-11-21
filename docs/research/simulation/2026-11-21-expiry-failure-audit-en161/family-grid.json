@@ -1,0 +1,193 @@
+{
+  "status": "PROPOSED_NOT_SCORED",
+  "new_history": false,
+  "financial_results": null,
+  "nominal_cells": 80,
+  "families": [
+    {
+      "id": "EN161",
+      "axes": {
+        "trigger_multiple": [
+          2,
+          2.5
+        ],
+        "recovered_fraction": [
+          0.75,
+          1
+        ],
+        "maximum_age": [
+          40,
+          60
+        ]
+      },
+      "cells": 8,
+      "track": "EXIT"
+    },
+    {
+      "id": "EN162",
+      "axes": {
+        "early_budget": [
+          1000,
+          1500,
+          2000
+        ],
+        "late_confirmation": [
+          "NATIVE",
+          "PAYOFF_AGREES"
+        ]
+      },
+      "cells": 6,
+      "track": "SHARED_ALLOCATION"
+    },
+    {
+      "id": "EN163",
+      "axes": {
+        "arm_net_R": [
+          0.5,
+          1
+        ],
+        "floor_net_R": [
+          0,
+          0.25
+        ],
+        "maximum_age": [
+          24,
+          40
+        ]
+      },
+      "cells": 8,
+      "track": "EXIT"
+    },
+    {
+      "id": "EN164",
+      "axes": {
+        "planned_loss": [
+          225,
+          450
+        ],
+        "residual_quantile": [
+          0.75,
+          0.9
+        ],
+        "barrier_padding_ATR": [
+          0,
+          0.25
+        ]
+      },
+      "cells": 8,
+      "track": "RISK"
+    },
+    {
+      "id": "EN165",
+      "axes": {
+        "lookback": [
+          5,
+          10
+        ],
+        "pairs": [
+          3,
+          5
+        ],
+        "agreement": [
+          0.6,
+          0.8
+        ]
+      },
+      "cells": 8,
+      "track": "ENTRY"
+    },
+    {
+      "id": "EN166",
+      "axes": {
+        "approach_noise": [
+          0,
+          0.5
+        ],
+        "premium_confirmation": [
+          1,
+          2
+        ],
+        "hold": [
+          12,
+          24
+        ]
+      },
+      "cells": 8,
+      "track": "ENTRY"
+    },
+    {
+      "id": "EN167",
+      "axes": {
+        "premium_stop": [
+          0.2,
+          0.35,
+          0.5
+        ],
+        "cashout_target": [
+          2,
+          3
+        ],
+        "hold": [
+          12,
+          40
+        ]
+      },
+      "cells": 12,
+      "track": "EXIT_RISK_FRONTIER"
+    },
+    {
+      "id": "EN168",
+      "axes": {
+        "ridge": [
+          10,
+          100
+        ],
+        "continuation_age": [
+          24,
+          40,
+          60
+        ]
+      },
+      "cells": 6,
+      "track": "EXIT_MODEL"
+    },
+    {
+      "id": "EN169",
+      "axes": {
+        "replacement_reserve": [
+          250,
+          500
+        ],
+        "OTM_offset": [
+          1,
+          2
+        ],
+        "hold": [
+          24,
+          40
+        ]
+      },
+      "cells": 8,
+      "track": "REPLACEMENT"
+    },
+    {
+      "id": "EN170",
+      "axes": {
+        "entry_component": [
+          false,
+          true
+        ],
+        "risk_component": [
+          false,
+          true
+        ],
+        "tail_component": [
+          false,
+          true
+        ]
+      },
+      "cells": 8,
+      "track": "COMBINATION"
+    }
+  ]
+}

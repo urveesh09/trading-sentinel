@@ -1,0 +1,24 @@
+{
+  "candidate_cells": 80,
+  "corrected_prefixes": 66,
+  "event_cashflows": 1869,
+  "families": {
+    "EN161": 8,
+    "EN162": 6,
+    "EN163": 8,
+    "EN164": 8,
+    "EN165": 8,
+    "EN166": 8,
+    "EN167": 12,
+    "EN168": 6,
+    "EN169": 8,
+    "EN170": 8
+  },
+  "feature_prefixes": 12,
+  "limitations": "Focused arithmetic and sampled causal controls; not exhaustive code correctness, live execution or profitable strategies.",
+  "parent_cashflows": 900,
+  "prior_financial_results_changed": false,
+  "prior_freeze_valid": true,
+  "source_sha": "5664ec0245a835d73693c4638ad78b1527bc008ae99451a72076fbd9831619ca",
+  "status": "PASS"
+}

@@ -1,3 +1,22 @@
+<!-- EN161_170_FAILURE_AUDIT_BEGIN -->
+## November21 — expiry failure audit complete; ten families proposed
+
+AUDIT.md and FAMILIES_EN161_EN170.md in
+research/simulation/2026-11-21-expiry-failure-audit-en161 explain the evidence.
+Native reset-day replay captured a7x premium cashout; continuous E03.2 was
+halted then, while S/T had no signal and bank all near2x.119/120 supported
+round13 cells have positive adverse wallets, but no qualified replacement.
+New defect: discarded prefix tapes can reuse IDs and retrieve stale signal
+cache arrays. Versioned prefix14 isolation passes66 real-prefix comparisons;
+7 new tests and43 prior regressions pass. Frozen minute P&L remains unchanged.
+Receipt audit checks900 parents/1869 events,1973 Decimal fees and4 fresh
+March28 references. Hindsight opportunity holds expose a horizon mismatch,
+not a profitable predictor. EN161–EN170:80 proposed cells, no new score.
+Separate entry/exit,risk and combination criteria are specified prospectively;
+old gates are not relaxed. No runtime/config/migration/registration,normal
+F&O,Production,provider acquisition,push or deployment changes.
+<!-- EN161_170_FAILURE_AUDIT_END -->
+
 <!-- EN146_160_FINAL_SECTION_BEGIN -->
 ## November20 — EN146–EN160 scored and verified, no nomination
 

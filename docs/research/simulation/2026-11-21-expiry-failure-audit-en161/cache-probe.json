@@ -1,0 +1,1151 @@
+{
+  "conclusion": "Identity-only persistent cache is unsafe for discarded prefix tapes; main retained historical tapes are a different scope. No archived P&L is recomputed here.",
+  "corrected_prefix_checks": [
+    {
+      "cut": 311,
+      "day": "2023-02-02",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 261,
+      "day": "2023-02-09",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 255,
+      "day": "2023-02-16",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 265,
+      "day": "2023-03-02",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 277,
+      "day": "2023-03-16",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 297,
+      "day": "2023-03-16",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 252,
+      "day": "2023-03-29",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 249,
+      "day": "2023-04-27",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 327,
+      "day": "2023-06-15",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 245,
+      "day": "2023-06-22",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 311,
+      "day": "2023-06-22",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 259,
+      "day": "2023-07-27",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 327,
+      "day": "2023-08-17",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 246,
+      "day": "2023-08-31",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 274,
+      "day": "2023-09-07",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 235,
+      "day": "2023-12-07",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 255,
+      "day": "2023-12-14",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 303,
+      "day": "2024-01-11",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 280,
+      "day": "2024-02-22",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 335,
+      "day": "2024-02-29",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 340,
+      "day": "2024-03-28",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 258,
+      "day": "2024-04-04",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 297,
+      "day": "2024-04-25",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 323,
+      "day": "2024-05-09",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 259,
+      "day": "2024-05-23",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 252,
+      "day": "2024-06-20",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 330,
+      "day": "2024-06-27",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 244,
+      "day": "2024-07-18",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 287,
+      "day": "2024-07-18",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 227,
+      "day": "2024-08-08",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 253,
+      "day": "2024-08-14",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 311,
+      "day": "2024-08-22",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 239,
+      "day": "2024-09-05",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 340,
+      "day": "2024-09-12",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 275,
+      "day": "2024-10-31",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 290,
+      "day": "2024-10-31",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 341,
+      "day": "2025-01-02",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 254,
+      "day": "2025-02-06",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 265,
+      "day": "2025-02-13",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 328,
+      "day": "2025-03-06",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 279,
+      "day": "2025-04-17",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 311,
+      "day": "2025-05-22",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 239,
+      "day": "2025-06-12",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 264,
+      "day": "2025-06-12",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 233,
+      "day": "2025-07-03",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 243,
+      "day": "2025-08-07",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 295,
+      "day": "2025-08-07",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 314,
+      "day": "2025-08-21",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 286,
+      "day": "2025-09-02",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 255,
+      "day": "2025-10-14",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 250,
+      "day": "2025-11-11",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 280,
+      "day": "2025-11-11",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 314,
+      "day": "2025-11-25",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 316,
+      "day": "2025-12-09",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 266,
+      "day": "2025-12-16",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 266,
+      "day": "2025-12-30",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 318,
+      "day": "2026-02-17",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 305,
+      "day": "2026-02-24",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 296,
+      "day": "2026-03-02",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 263,
+      "day": "2026-04-07",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 282,
+      "day": "2026-04-21",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 329,
+      "day": "2026-04-21",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 327,
+      "day": "2026-05-26",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 262,
+      "day": "2026-08-04",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 282,
+      "day": "2026-09-01",
+      "equal_to_full_history_prefix": true
+    },
+    {
+      "cut": 304,
+      "day": "2026-09-22",
+      "equal_to_full_history_prefix": true
+    }
+  ],
+  "experiments": 66,
+  "object_id_reuse": 54,
+  "observations": [
+    {
+      "cached_shape": null,
+      "cut": 255,
+      "day": "2023-02-16",
+      "different": true,
+      "error": "IndexError: index 309 is out of bounds for axis 0 with size 256",
+      "fresh_shape": [
+        256
+      ],
+      "prior_owner": {
+        "cut": 311,
+        "day": "2023-02-02"
+      }
+    },
+    {
+      "cached_shape": [
+        262
+      ],
+      "cut": 297,
+      "day": "2023-03-16",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        298
+      ],
+      "prior_owner": {
+        "cut": 261,
+        "day": "2023-02-09"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 252,
+      "day": "2023-03-29",
+      "different": true,
+      "error": "IndexError: index 253 is out of bounds for axis 0 with size 253",
+      "fresh_shape": [
+        253
+      ],
+      "prior_owner": {
+        "cut": 255,
+        "day": "2023-02-16"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 249,
+      "day": "2023-04-27",
+      "different": true,
+      "error": "IndexError: index 263 is out of bounds for axis 0 with size 250",
+      "fresh_shape": [
+        250
+      ],
+      "prior_owner": {
+        "cut": 265,
+        "day": "2023-03-02"
+      }
+    },
+    {
+      "cached_shape": [
+        278
+      ],
+      "cut": 327,
+      "day": "2023-06-15",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        328
+      ],
+      "prior_owner": {
+        "cut": 277,
+        "day": "2023-03-16"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 245,
+      "day": "2023-06-22",
+      "different": true,
+      "error": "IndexError: index 275 is out of bounds for axis 0 with size 246",
+      "fresh_shape": [
+        246
+      ],
+      "prior_owner": {
+        "cut": 297,
+        "day": "2023-03-16"
+      }
+    },
+    {
+      "cached_shape": [
+        253
+      ],
+      "cut": 311,
+      "day": "2023-06-22",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        312
+      ],
+      "prior_owner": {
+        "cut": 252,
+        "day": "2023-03-29"
+      }
+    },
+    {
+      "cached_shape": [
+        250
+      ],
+      "cut": 259,
+      "day": "2023-07-27",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        260
+      ],
+      "prior_owner": {
+        "cut": 249,
+        "day": "2023-04-27"
+      }
+    },
+    {
+      "cached_shape": [
+        328
+      ],
+      "cut": 327,
+      "day": "2023-08-17",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        328
+      ],
+      "prior_owner": {
+        "cut": 327,
+        "day": "2023-06-15"
+      }
+    },
+    {
+      "cached_shape": [
+        246
+      ],
+      "cut": 246,
+      "day": "2023-08-31",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        247
+      ],
+      "prior_owner": {
+        "cut": 245,
+        "day": "2023-06-22"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 274,
+      "day": "2023-09-07",
+      "different": true,
+      "error": "IndexError: index 309 is out of bounds for axis 0 with size 275",
+      "fresh_shape": [
+        275
+      ],
+      "prior_owner": {
+        "cut": 311,
+        "day": "2023-06-22"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 235,
+      "day": "2023-12-07",
+      "different": true,
+      "error": "IndexError: index 257 is out of bounds for axis 0 with size 236",
+      "fresh_shape": [
+        236
+      ],
+      "prior_owner": {
+        "cut": 259,
+        "day": "2023-07-27"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 255,
+      "day": "2023-12-14",
+      "different": true,
+      "error": "IndexError: index 325 is out of bounds for axis 0 with size 256",
+      "fresh_shape": [
+        256
+      ],
+      "prior_owner": {
+        "cut": 327,
+        "day": "2023-08-17"
+      }
+    },
+    {
+      "cached_shape": [
+        247
+      ],
+      "cut": 303,
+      "day": "2024-01-11",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        304
+      ],
+      "prior_owner": {
+        "cut": 246,
+        "day": "2023-08-31"
+      }
+    },
+    {
+      "cached_shape": [
+        275
+      ],
+      "cut": 280,
+      "day": "2024-02-22",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        281
+      ],
+      "prior_owner": {
+        "cut": 274,
+        "day": "2023-09-07"
+      }
+    },
+    {
+      "cached_shape": [
+        236
+      ],
+      "cut": 335,
+      "day": "2024-02-29",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        336
+      ],
+      "prior_owner": {
+        "cut": 235,
+        "day": "2023-12-07"
+      }
+    },
+    {
+      "cached_shape": [
+        256
+      ],
+      "cut": 340,
+      "day": "2024-03-28",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        341
+      ],
+      "prior_owner": {
+        "cut": 255,
+        "day": "2023-12-14"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 258,
+      "day": "2024-04-04",
+      "different": true,
+      "error": "IndexError: index 301 is out of bounds for axis 0 with size 259",
+      "fresh_shape": [
+        259
+      ],
+      "prior_owner": {
+        "cut": 303,
+        "day": "2024-01-11"
+      }
+    },
+    {
+      "cached_shape": [
+        281
+      ],
+      "cut": 297,
+      "day": "2024-04-25",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        298
+      ],
+      "prior_owner": {
+        "cut": 280,
+        "day": "2024-02-22"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 323,
+      "day": "2024-05-09",
+      "different": true,
+      "error": "IndexError: index 333 is out of bounds for axis 0 with size 324",
+      "fresh_shape": [
+        324
+      ],
+      "prior_owner": {
+        "cut": 335,
+        "day": "2024-02-29"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 259,
+      "day": "2024-05-23",
+      "different": true,
+      "error": "IndexError: index 338 is out of bounds for axis 0 with size 260",
+      "fresh_shape": [
+        260
+      ],
+      "prior_owner": {
+        "cut": 340,
+        "day": "2024-03-28"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 252,
+      "day": "2024-06-20",
+      "different": true,
+      "error": "IndexError: index 256 is out of bounds for axis 0 with size 253",
+      "fresh_shape": [
+        253
+      ],
+      "prior_owner": {
+        "cut": 258,
+        "day": "2024-04-04"
+      }
+    },
+    {
+      "cached_shape": [
+        298
+      ],
+      "cut": 330,
+      "day": "2024-06-27",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        331
+      ],
+      "prior_owner": {
+        "cut": 297,
+        "day": "2024-04-25"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 244,
+      "day": "2024-07-18",
+      "different": true,
+      "error": "IndexError: index 321 is out of bounds for axis 0 with size 245",
+      "fresh_shape": [
+        245
+      ],
+      "prior_owner": {
+        "cut": 323,
+        "day": "2024-05-09"
+      }
+    },
+    {
+      "cached_shape": [
+        260
+      ],
+      "cut": 287,
+      "day": "2024-07-18",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        288
+      ],
+      "prior_owner": {
+        "cut": 259,
+        "day": "2024-05-23"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 227,
+      "day": "2024-08-08",
+      "different": true,
+      "error": "IndexError: index 250 is out of bounds for axis 0 with size 228",
+      "fresh_shape": [
+        228
+      ],
+      "prior_owner": {
+        "cut": 252,
+        "day": "2024-06-20"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 253,
+      "day": "2024-08-14",
+      "different": true,
+      "error": "IndexError: index 285 is out of bounds for axis 0 with size 254",
+      "fresh_shape": [
+        254
+      ],
+      "prior_owner": {
+        "cut": 330,
+        "day": "2024-06-27"
+      }
+    },
+    {
+      "cached_shape": [
+        245
+      ],
+      "cut": 311,
+      "day": "2024-08-22",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        312
+      ],
+      "prior_owner": {
+        "cut": 244,
+        "day": "2024-07-18"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 239,
+      "day": "2024-09-05",
+      "different": true,
+      "error": "IndexError: index 242 is out of bounds for axis 0 with size 240",
+      "fresh_shape": [
+        240
+      ],
+      "prior_owner": {
+        "cut": 287,
+        "day": "2024-07-18"
+      }
+    },
+    {
+      "cached_shape": [
+        228
+      ],
+      "cut": 340,
+      "day": "2024-09-12",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        341
+      ],
+      "prior_owner": {
+        "cut": 227,
+        "day": "2024-08-08"
+      }
+    },
+    {
+      "cached_shape": [
+        254
+      ],
+      "cut": 275,
+      "day": "2024-10-31",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        276
+      ],
+      "prior_owner": {
+        "cut": 253,
+        "day": "2024-08-14"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 290,
+      "day": "2024-10-31",
+      "different": true,
+      "error": "IndexError: index 309 is out of bounds for axis 0 with size 291",
+      "fresh_shape": [
+        291
+      ],
+      "prior_owner": {
+        "cut": 311,
+        "day": "2024-08-22"
+      }
+    },
+    {
+      "cached_shape": [
+        240
+      ],
+      "cut": 341,
+      "day": "2025-01-02",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        342
+      ],
+      "prior_owner": {
+        "cut": 239,
+        "day": "2024-09-05"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 254,
+      "day": "2025-02-06",
+      "different": true,
+      "error": "IndexError: index 338 is out of bounds for axis 0 with size 255",
+      "fresh_shape": [
+        255
+      ],
+      "prior_owner": {
+        "cut": 340,
+        "day": "2024-09-12"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 265,
+      "day": "2025-02-13",
+      "different": true,
+      "error": "IndexError: index 273 is out of bounds for axis 0 with size 266",
+      "fresh_shape": [
+        266
+      ],
+      "prior_owner": {
+        "cut": 275,
+        "day": "2024-10-31"
+      }
+    },
+    {
+      "cached_shape": [
+        291
+      ],
+      "cut": 328,
+      "day": "2025-03-06",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        329
+      ],
+      "prior_owner": {
+        "cut": 290,
+        "day": "2024-10-31"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 279,
+      "day": "2025-04-17",
+      "different": true,
+      "error": "IndexError: index 339 is out of bounds for axis 0 with size 280",
+      "fresh_shape": [
+        280
+      ],
+      "prior_owner": {
+        "cut": 341,
+        "day": "2025-01-02"
+      }
+    },
+    {
+      "cached_shape": [
+        255
+      ],
+      "cut": 311,
+      "day": "2025-05-22",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        312
+      ],
+      "prior_owner": {
+        "cut": 254,
+        "day": "2025-02-06"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 264,
+      "day": "2025-06-12",
+      "different": true,
+      "error": "IndexError: index 326 is out of bounds for axis 0 with size 265",
+      "fresh_shape": [
+        265
+      ],
+      "prior_owner": {
+        "cut": 328,
+        "day": "2025-03-06"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 233,
+      "day": "2025-07-03",
+      "different": true,
+      "error": "IndexError: index 263 is out of bounds for axis 0 with size 234",
+      "fresh_shape": [
+        234
+      ],
+      "prior_owner": {
+        "cut": 265,
+        "day": "2025-02-13"
+      }
+    },
+    {
+      "cached_shape": [
+        234
+      ],
+      "cut": 295,
+      "day": "2025-08-07",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        296
+      ],
+      "prior_owner": {
+        "cut": 233,
+        "day": "2025-07-03"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 255,
+      "day": "2025-10-14",
+      "different": true,
+      "error": "IndexError: index 293 is out of bounds for axis 0 with size 256",
+      "fresh_shape": [
+        256
+      ],
+      "prior_owner": {
+        "cut": 295,
+        "day": "2025-08-07"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 250,
+      "day": "2025-11-11",
+      "different": true,
+      "error": "IndexError: index 312 is out of bounds for axis 0 with size 251",
+      "fresh_shape": [
+        251
+      ],
+      "prior_owner": {
+        "cut": 314,
+        "day": "2025-08-21"
+      }
+    },
+    {
+      "cached_shape": [
+        251
+      ],
+      "cut": 314,
+      "day": "2025-11-25",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        315
+      ],
+      "prior_owner": {
+        "cut": 250,
+        "day": "2025-11-11"
+      }
+    },
+    {
+      "cached_shape": [
+        256
+      ],
+      "cut": 316,
+      "day": "2025-12-09",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        317
+      ],
+      "prior_owner": {
+        "cut": 255,
+        "day": "2025-10-14"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 266,
+      "day": "2025-12-16",
+      "different": true,
+      "error": "IndexError: index 312 is out of bounds for axis 0 with size 267",
+      "fresh_shape": [
+        267
+      ],
+      "prior_owner": {
+        "cut": 314,
+        "day": "2025-11-25"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 266,
+      "day": "2025-12-30",
+      "different": true,
+      "error": "IndexError: index 314 is out of bounds for axis 0 with size 267",
+      "fresh_shape": [
+        267
+      ],
+      "prior_owner": {
+        "cut": 316,
+        "day": "2025-12-09"
+      }
+    },
+    {
+      "cached_shape": [
+        267
+      ],
+      "cut": 318,
+      "day": "2026-02-17",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        319
+      ],
+      "prior_owner": {
+        "cut": 266,
+        "day": "2025-12-16"
+      }
+    },
+    {
+      "cached_shape": [
+        267
+      ],
+      "cut": 305,
+      "day": "2026-02-24",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        306
+      ],
+      "prior_owner": {
+        "cut": 266,
+        "day": "2025-12-30"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 263,
+      "day": "2026-04-07",
+      "different": true,
+      "error": "IndexError: index 303 is out of bounds for axis 0 with size 264",
+      "fresh_shape": [
+        264
+      ],
+      "prior_owner": {
+        "cut": 305,
+        "day": "2026-02-24"
+      }
+    },
+    {
+      "cached_shape": [
+        264
+      ],
+      "cut": 329,
+      "day": "2026-04-21",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        330
+      ],
+      "prior_owner": {
+        "cut": 263,
+        "day": "2026-04-07"
+      }
+    },
+    {
+      "cached_shape": null,
+      "cut": 262,
+      "day": "2026-08-04",
+      "different": true,
+      "error": "IndexError: index 280 is out of bounds for axis 0 with size 263",
+      "fresh_shape": [
+        263
+      ],
+      "prior_owner": {
+        "cut": 329,
+        "day": "2026-04-21"
+      }
+    },
+    {
+      "cached_shape": [
+        281
+      ],
+      "cut": 282,
+      "day": "2026-09-01",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        283
+      ],
+      "prior_owner": {
+        "cut": 280,
+        "day": "2025-11-11"
+      }
+    },
+    {
+      "cached_shape": [
+        263
+      ],
+      "cut": 304,
+      "day": "2026-09-22",
+      "different": true,
+      "error": null,
+      "fresh_shape": [
+        305
+      ],
+      "prior_owner": {
+        "cut": 262,
+        "day": "2026-08-04"
+      }
+    }
+  ],
+  "source_sha": "c607691f86f5251c11d23f85c13489a8501dd86f507df8a414c707fa7b7d1b59",
+  "stale_results": 54
+}

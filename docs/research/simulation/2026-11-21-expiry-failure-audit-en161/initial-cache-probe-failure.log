@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\cache_probe14.py", line 26, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-21-expiry-failure-audit-en161\cache_probe14.py", line 15, in main
+    cached=signals9.e03_dirs(p,rule).copy()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-18-expiry-en96\signals9.py", line 188, in e03_dirs
+    return L7.signals7(t, rule)[0].astype(np.int8)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-18-expiry-en71\en_lab7.py", line 111, in signals7
+    dirs, sd, td = L6.signals6(t, rule)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-18-expiry-en56\en_lab6.py", line 338, in signals6
+    return L4.signals(t, rule)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-17-expiry-en\en_lab4.py", line 364, in signals
+    dirs = masked(t, rule, M.directions(t, rule))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-17-expiry-en\en_lab4.py", line 181, in masked
+    if not available(t, int(i), int(out[i])):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-17-expiry-en\en_lab4.py", line 168, in available
+    for k in required(sp, t, i, d):
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-17-expiry-en\en_lab4.py", line 160, in required
+    c = float(t.close[i]); s = sp.step
+              ~~~~~~~^^^
+IndexError: index 309 is out of bounds for axis 0 with size 256
