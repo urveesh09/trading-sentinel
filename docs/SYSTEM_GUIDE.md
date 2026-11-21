@@ -1,3 +1,17 @@
+<!-- EN161_170_PURE_CACHE_BEGIN -->
+## November21 — pure research cache verified, checkpoint preserved
+
+fast14.py memoizes immutable rules by full configuration and read-only signal
+arrays on their owning frozen tapes, never by unowned object IDs. All80
+synthetic receipts and3 completed real NIFTY ledgers match byte-for-byte.
+Original score checkpoint165 completed ledgers/started marker is preserved;
+resume same frozen grid with fast14.py score. Four cache regressions pass.
+MODEL_SCOPE14.md records pre-financial support limits: EN168 cannot reach
+100 states; do not relabel fallback banking as successful learned decisions.
+Original financial policies, data, parameters and pass gates unchanged. No
+Production/runtime/normal F&O,push or deployment changes.
+<!-- EN161_170_PURE_CACHE_END -->
+
 <!-- EN161_170_ACTIVITY_REGISTRATION_BEGIN -->
 ## November21 — actual management-state counter correction registered
 
