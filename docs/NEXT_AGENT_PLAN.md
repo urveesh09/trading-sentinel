@@ -1,3 +1,16 @@
+<!-- EN161_170_ACTIVITY_REGISTRATION_BEGIN -->
+## November21 — actual management-state counter correction registered
+
+Source review during frozen scoring found custom-exit-name activity can omit
+an armed extension closed later by a native stop or a native-exit replacement.
+ACTIVITY14.md/freeze-activity14.json bind a separate metadata-only annotation
+view before financial inspection. Four regressions pass. Original raw score,
+financial policies, execution, parameters and support thresholds are unchanged;
+only actual state activation is measured as the existing contract requires.
+Next: exact frozen163 replay/receipt match, final gate rederivation and reports.
+No runtime,normal F&O,Production,push/deployment changes.
+<!-- EN161_170_ACTIVITY_REGISTRATION_END -->
+
 <!-- EN161_170_IMPLEMENTATION_FREEZE_BEGIN -->
 ## November21 — EN161–EN170 implemented and frozen before scoring
 

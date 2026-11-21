@@ -27,3 +27,5 @@ Update shared guide/plan/checklist on commits and immediately verify consistency
 regenerate atlas (runtime scope remains unchanged). Rollback research only,
 no schema/book migration. Remaining: implement/preflight/test/freeze/score/
 verify/report/commit. No promised positive financial result.
+
+Source-only support counter correction registered before financial inspection: ACTIVITY14.md/freeze-activity14.json. Raw score and financial policies unchanged; separate final annotation view follows. Four counter regressions pass.
