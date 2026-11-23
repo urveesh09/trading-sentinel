@@ -1,3 +1,27 @@
+<!-- EN181_185_SOURCE_FREEZE_BEGIN -->
+## November23 — five extra families independently registered before review
+
+Run:docs/research/simulation/2026-11-23-expiry-en181/README.md.
+45 variations181–185,240 configs/142 signatures,21 new mechanics tests and
+3738 exact prior15 strict-reference arm-days PASS. Data/rules/spec/criteria
+frozen before reading15 financial output. Main15 score completed1128 ledgers;
+its absolute verifier runs separately.125 variations across both rounds.
+185 uses260 covered dates,one index/date/one30000 wallet; priority axis inert
+because main dates do not overlap. Restricted calendar,not full-system coverage.
+
+Source review finds15 strict native clock can time-stop an already-banked
+split runner. Versioned manage16 fixes it; originals immutable. Registered
+reference_audit16 must prove candidate/control books never enter that branch,
+correct REF:N/B1 separately and retain identical candidate checks/nominations.
+Independent gate/support/joint-nomination and fresh canonical-alias audits
+registered before review. At most2 unique DEVELOPMENT nominations overall.
+Next: committed-source check,extra score,all audits,corrected reference view,
+anatomy/components/lessons. No financial success/qualification implied.
+No runtime/config/migration,normal F&O,capital/registration,Production,broker/
+Telegram,Docker,providers/download,push or deployment. Atlas315 unchanged;
+unrelated dirty work preserved. Extra source/results stay separate from15.
+<!-- EN181_185_SOURCE_FREEZE_END -->
+
 <!-- EN171_180_CANONICAL_FIX_BEGIN -->
 ## November23 — late-control cache distinction corrected before its score
 

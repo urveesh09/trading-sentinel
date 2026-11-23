@@ -1,0 +1,1 @@
+{"financial_dated_score":false,"normalized_lots":{"NIFTY":65,"SENSEX":20},"reason":"Normalized source arrays/fees do not include verified dated per-contract lot/tick/fee schedules. No current lot backfilled over history.","status":"UNAVAILABLE"}
