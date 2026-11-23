@@ -1,3 +1,28 @@
+<!-- EN186_200_QUOTE_CORRECTION_BEGIN -->
+## November23 — higher-capital research quote correction registered
+
+Use docs/research/simulation/2026-11-23-expiry-en186-corrected/README.md.
+Original17 source c21e0d72 preserved;its new management accepted thin-bar
+closes/cash anchors. Intentional verified worker stop,exit-1;583 draft records
+and all cache/logs archived with hashes and declared INVALID before P&L review.
+No old partial is reused. This corrects a new research adapter,not Production
+or the unchanged prior15/16 studies. Old root README/status clearly superseded.
+
+Versioned18 strict one-lot quote eligibility,unknown progress(None),all-tranche
+quote check for adds,and separate fresh admission decision mark/peak. Retain
+labelled legacy bar low/close valuation;do not infer executable multi-lot bids.
+Same188 variations/856 configs/615 signatures,allocation/risk/fees/criteria and
+registered stress.45 mechanics tests and1530 prior archived reference arm-days
+PASS;raw-array and DB parity PASS. Complete corrected freeze before scoring.
+
+Next:commit/check,full corrected score,all independent cash/fees/inventory/
+marks/wallet/support/alias and fresh reruns,registered stress,full anatomy/
+components/lessons/portable archives/final commit. All history exposed;no
+qualification. No runtime/normal F&O,live capital/config,Production,Docker,
+broker/Telegram,provider/export,push,deployment or forward registration.
+Atlas315 unchanged;prior sources and unrelated dirty work preserved.
+<!-- EN186_200_QUOTE_CORRECTION_END -->
+
 <!-- EN186_200_IMPLEMENTATION_FREEZE_BEGIN -->
 ## November23 — higher-capital expiry families implemented before score
 

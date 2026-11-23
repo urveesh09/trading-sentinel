@@ -1,3 +1,11 @@
+# Superseded: invalid draft, do not resume this score
+
+Source17 remains preserved. Its new manager accepted thin-bar closes and unknown
+cash-progress anchors. All583 partial records were invalidated before financial
+review. See invalidated17.json and invalid17-partial.zip. Use the separately
+registered ../2026-11-23-expiry-en186-corrected/README.md and source18 instead.
+No runtime/Production change. The following is the original phase record.
+
 # Implemented and prepared for immutable score
 
 41 mechanics tests PASS;1530 immutable reference arm-days match archives.

@@ -1,3 +1,11 @@
+# Superseded: invalid draft, do not resume this score
+
+Source17 remains preserved. Its new manager accepted thin-bar closes and unknown
+cash-progress anchors. All583 partial records were invalidated before financial
+review. See invalidated17.json and invalid17-partial.zip. Use the separately
+registered ../2026-11-23-expiry-en186-corrected/README.md and source18 instead.
+No runtime/Production change. The following is the original phase record.
+
 # EN186–EN200 implementation — registered before financial scoring
 
 188 variations:156 main186–195 plus32 additional196–200.856 configurations
