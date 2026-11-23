@@ -1,0 +1,12 @@
+{
+ "score20": {
+  "files": 294,
+  "sha256": "68ad764a5e211f038335c8d0ca00f86af107f642bf95b17b65fd53394a0c321d",
+  "zip": "ledgers20.zip"
+ },
+ "stress20": {
+  "files": 585,
+  "sha256": "7027d292f56f9aef04aecf9811334800c3f4b2f8b85338fc1a6150361db24f17",
+  "zip": "stress20.zip"
+ }
+}

@@ -1,3 +1,39 @@
+<!-- EN201_210_COMPLETE_BEGIN -->
+## November 24 — EN201–EN210 addition and risk families complete, Dev only
+
+Read `docs/research/simulation/2026-11-23-expiry-en201/LESSONS20.md`, `PHASE0-20.md` and `VERIFICATION20.md`.
+
+**Scope.**
+- Ten owner-authorized families: 79 proposed variations plus 2 pre-registered EN207:r1 cells, 236 configurations with matched controls.
+- One fixed base: the round-18 staged-addition lead EN187:0012.
+- Frozen at `edfa8cb6` and scored once. **Zero development nominees.** All history was already studied (exposed).
+
+**Engine and checks.**
+- `engine20.py` is a hooked copy of the corrected engine18, with every new mechanism OFF by default.
+- 84 complete records reproduce the archived round-18 ledgers exactly.
+- 33 synthetic mechanics tests PASS.
+- Verification rebuilt 294 unique ledger files (62,912 fee events, 308,133 marks, 588 wallets) and reran 64 fresh records byte-identically.
+- Stress panel: 1,098 ledgers PASS. Archives restore exactly.
+
+**Lessons (NIFTY, modeled, adverse fills).**
+1. **Earlier, gain-only additions are the best addition rule found.** EN202:0001 adds at 0.25R with no confirmation: +₹9,048 over no adds (against +₹3,316 for the round-18 lead), continuous wallet +₹9,248, lower drawdown. Breakout or progress confirmation loses money at every arm.
+2. **That lead is not a candidate.** Its wallet halts in Apr 2026, 2026 is negative, and one minute of entry delay erases the benefit.
+3. **ATM additions** (EN206:0002) make +₹7,299, with higher drawdown.
+4. **Headroom sizing** (EN201) removes every wallet halt (the upfront book goes from −₹4,468 to +₹62,899), but it forfeits most of the upside. Wider brakes or constant size earn more per rupee of drawdown. This is a risk choice, not prediction.
+5. **Rules that cut winners:** tranche stops (−₹3,516) and aggregate floors (−₹2,206).
+6. **Rules that never act:** the cost cushion, later cutoffs, retries and the EN210 components. Phase zero, before any money was read, showed only 12 of 37 campaigns ever reach 0.5R of profit, and 2 reach 1R before the +100% target.
+
+**State.**
+- No Production, runtime, normal F&O, capital or config change. Nothing deployed.
+- Committed locally. Not pushed, because pushing would also publish another agent's unpushed commits: the owner's call.
+- Other agents' unstaged doc edits are preserved.
+
+**Next decisions (owner):**
+- measure real paper fill latency, which binds before any sizing or add rule;
+- run a forward or unseen-data test of the two descriptive leads only;
+- decide on NIFTY 2020–22 acquisition through the breeze skill.
+<!-- EN201_210_COMPLETE_END -->
+
 <!-- EN186_200_COMPLETE_BEGIN -->
 ## November 23 — dynamic-risk expiry families complete, Dev only
 
