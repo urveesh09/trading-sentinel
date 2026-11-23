@@ -1,0 +1,1210 @@
+{
+  "EN186|NIFTY": {
+    "dd": 4144.89,
+    "failed": [
+      "drawdown",
+      "no_halt",
+      "recent"
+    ],
+    "halts": 0,
+    "independent": 44774.96,
+    "key": "EN186:0024|NIFTY",
+    "ordinary": 47100.4,
+    "paired": {
+      "changed_days": 35,
+      "changed_parents": 37,
+      "changed_years": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 31014.28,
+      "without_best": 12669.96,
+      "without_top2": 8722.59
+    },
+    "parent_dd": 1977.37,
+    "parent_wallet": 13760.68,
+    "trades": 37,
+    "wallet": 45713.22,
+    "wins": 17,
+    "without_best": 17305.68,
+    "without_top2": 11431.83,
+    "years": {
+      "2023": -74.82,
+      "2024": 37210.6,
+      "2025": 12346.05,
+      "2026": -4706.87
+    }
+  },
+  "EN186|SENSEX": {
+    "dd": 3793.11,
+    "failed": [
+      "drawdown",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 39837.72,
+    "key": "EN186:0027|SENSEX",
+    "ordinary": 19128.85,
+    "paired": {
+      "changed_days": 6,
+      "changed_parents": 6,
+      "changed_years": [
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 33815.21,
+      "without_best": 20095.25,
+      "without_top2": 8399.59
+    },
+    "parent_dd": 820.66,
+    "parent_wallet": 6022.51,
+    "trades": 6,
+    "wallet": 26117.76,
+    "wins": 4,
+    "without_best": 23878.3,
+    "without_top2": 9890.71,
+    "years": {
+      "2025": 33079.68,
+      "2026": 6758.04
+    }
+  },
+  "EN187|NIFTY": {
+    "dd": 4416.97,
+    "failed": [
+      "no_halt",
+      "recent",
+      "static_sizing",
+      "support"
+    ],
+    "halts": 22,
+    "independent": 52958.82,
+    "key": "EN187:0012|NIFTY",
+    "ordinary": 55771.64,
+    "paired": {
+      "changed_days": 9,
+      "changed_parents": 9,
+      "changed_years": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "management_states": 9,
+      "state_days": 9,
+      "state_years": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "sum": 3315.52,
+      "without_best": 2510.74,
+      "without_top2": 1725.28
+    },
+    "parent_dd": 4574.58,
+    "parent_wallet": 49861.09,
+    "trades": 37,
+    "wallet": 54105.2,
+    "wins": 17,
+    "without_best": 16317.37,
+    "without_top2": 9989.95,
+    "years": {
+      "2023": 1550.66,
+      "2024": 47608.64,
+      "2025": 9362.87,
+      "2026": -5563.35
+    }
+  },
+  "EN187|SENSEX": {
+    "dd": 1546.93,
+    "failed": [
+      "delay",
+      "neighbours",
+      "static_sizing",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 14148.49,
+    "key": "EN187:0011|SENSEX",
+    "ordinary": 10742.5,
+    "paired": {
+      "changed_days": 2,
+      "changed_parents": 2,
+      "changed_years": [
+        "2025",
+        "2026"
+      ],
+      "management_states": 2,
+      "state_days": 2,
+      "state_years": [
+        "2025",
+        "2026"
+      ],
+      "sum": 1820.26,
+      "without_best": 602.78,
+      "without_top2": 0.0
+    },
+    "parent_dd": 1546.93,
+    "parent_wallet": 12328.23,
+    "trades": 6,
+    "wallet": 14148.49,
+    "wins": 4,
+    "without_best": 8299.94,
+    "without_top2": 3773.82,
+    "years": {
+      "2025": 11355.96,
+      "2026": 2792.53
+    }
+  },
+  "EN188|NIFTY": {
+    "dd": 4807.75,
+    "failed": [
+      "delay",
+      "no_halt",
+      "paired_without_best",
+      "positive",
+      "static_sizing",
+      "support",
+      "wallet"
+    ],
+    "halts": 146,
+    "independent": 65400.92,
+    "key": "EN188:0005|NIFTY",
+    "ordinary": -1738.9,
+    "paired": {
+      "changed_days": 10,
+      "changed_parents": 10,
+      "changed_years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "management_states": 5,
+      "state_days": 5,
+      "state_years": [
+        "2024",
+        "2025"
+      ],
+      "sum": 19155.84,
+      "without_best": -7170.51,
+      "without_top2": -13560.71
+    },
+    "parent_dd": 4807.75,
+    "parent_wallet": -542.91,
+    "trades": 37,
+    "wallet": -2489.16,
+    "wins": 17,
+    "without_best": 15838.73,
+    "without_top2": 4236.1,
+    "years": {
+      "2023": -574.39,
+      "2024": 64542.9,
+      "2025": 10915.69,
+      "2026": -9483.28
+    }
+  },
+  "EN188|SENSEX": {
+    "dd": 3131.23,
+    "failed": [
+      "support"
+    ],
+    "halts": 0,
+    "independent": 23241.89,
+    "key": "EN188:0005|SENSEX",
+    "ordinary": 24240.71,
+    "paired": {
+      "changed_days": 4,
+      "changed_parents": 4,
+      "changed_years": [
+        "2025",
+        "2026"
+      ],
+      "management_states": 3,
+      "state_days": 3,
+      "state_years": [
+        "2025",
+        "2026"
+      ],
+      "sum": 4515.53,
+      "without_best": 1047.72,
+      "without_top2": -410.88
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 18726.36,
+    "trades": 6,
+    "wallet": 23241.89,
+    "wins": 4,
+    "without_best": 15127.94,
+    "without_top2": 7493.4,
+    "years": {
+      "2025": 17418.2,
+      "2026": 5823.69
+    }
+  },
+  "EN189|NIFTY": {
+    "dd": 4807.75,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired_without_best",
+      "positive",
+      "support",
+      "wallet"
+    ],
+    "halts": 146,
+    "independent": 35040.58,
+    "key": "EN189:0001|NIFTY",
+    "ordinary": 207.35,
+    "paired": {
+      "changed_days": 1,
+      "changed_parents": 1,
+      "changed_years": [
+        "2025"
+      ],
+      "management_states": 1,
+      "state_days": 1,
+      "state_years": [
+        "2025"
+      ],
+      "sum": 2432.81,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 4807.75,
+    "parent_wallet": -542.91,
+    "trades": 37,
+    "wallet": -542.91,
+    "wins": 17,
+    "without_best": 27864.18,
+    "without_top2": 21246.04,
+    "years": {
+      "2023": 1371.86,
+      "2024": 21997.22,
+      "2025": 21154.78,
+      "2026": -9483.28
+    }
+  },
+  "EN189|SENSEX": {
+    "dd": 3131.23,
+    "failed": [
+      "support"
+    ],
+    "halts": 0,
+    "independent": 22359.49,
+    "key": "EN189:0003|SENSEX",
+    "ordinary": 23346.33,
+    "paired": {
+      "changed_days": 4,
+      "changed_parents": 4,
+      "changed_years": [
+        "2025",
+        "2026"
+      ],
+      "management_states": 3,
+      "state_days": 3,
+      "state_years": [
+        "2025",
+        "2026"
+      ],
+      "sum": 3633.13,
+      "without_best": 1014.08,
+      "without_top2": -131.76
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 18726.36,
+    "trades": 6,
+    "wallet": 22359.49,
+    "wins": 4,
+    "without_best": 15094.3,
+    "without_top2": 7840.4,
+    "years": {
+      "2025": 16188.8,
+      "2026": 6170.69
+    }
+  },
+  "EN190|NIFTY": {
+    "dd": 4077.32,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best",
+      "support",
+      "wallet"
+    ],
+    "halts": 22,
+    "independent": 101978.78,
+    "key": "EN190:0004|NIFTY",
+    "ordinary": 59839.36,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 4077.32,
+    "parent_wallet": 33018.98,
+    "trades": 37,
+    "wallet": 33018.98,
+    "wins": 17,
+    "without_best": 28648.68,
+    "without_top2": 16853.77,
+    "years": {
+      "2023": 1371.86,
+      "2024": 91368.23,
+      "2025": 18721.97,
+      "2026": -9483.28
+    }
+  },
+  "EN190|SENSEX": {
+    "dd": 2735.91,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 27226.3,
+    "key": "EN190:0004|SENSEX",
+    "ordinary": 15777.62,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 2735.91,
+    "parent_wallet": 20366.32,
+    "trades": 6,
+    "wallet": 20366.32,
+    "wins": 4,
+    "without_best": 15840.2,
+    "without_top2": 6530.87,
+    "years": {
+      "2025": 22752.41,
+      "2026": 4473.89
+    }
+  },
+  "EN191|NIFTY": {
+    "dd": 4807.75,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best",
+      "positive",
+      "support",
+      "wallet"
+    ],
+    "halts": 146,
+    "independent": 101978.78,
+    "key": "EN191:0003|NIFTY",
+    "ordinary": 207.35,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 4807.75,
+    "parent_wallet": -542.91,
+    "trades": 37,
+    "wallet": -542.91,
+    "wins": 17,
+    "without_best": 28648.68,
+    "without_top2": 16853.77,
+    "years": {
+      "2023": 1371.86,
+      "2024": 91368.23,
+      "2025": 18721.97,
+      "2026": -9483.28
+    }
+  },
+  "EN191|SENSEX": {
+    "dd": 3131.23,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired_without_best",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 27965.27,
+    "key": "EN191:0004|SENSEX",
+    "ordinary": 23543.31,
+    "paired": {
+      "changed_days": 1,
+      "changed_parents": 1,
+      "changed_years": [
+        "2026"
+      ],
+      "management_states": 1,
+      "state_days": 1,
+      "state_years": [
+        "2026"
+      ],
+      "sum": 738.97,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 27226.3,
+    "trades": 6,
+    "wallet": 27965.27,
+    "wins": 4,
+    "without_best": 16579.17,
+    "without_top2": 7269.84,
+    "years": {
+      "2025": 22752.41,
+      "2026": 5212.86
+    }
+  },
+  "EN192|NIFTY": {
+    "dd": 4593.18,
+    "failed": [
+      "delay",
+      "no_halt",
+      "positive",
+      "recent",
+      "static_sizing",
+      "wallet"
+    ],
+    "halts": 139,
+    "independent": 50786.21,
+    "key": "EN192:0001|NIFTY",
+    "ordinary": -637.12,
+    "paired": {
+      "changed_days": 30,
+      "changed_parents": 31,
+      "changed_years": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 4541.13,
+      "without_best": 1385.44,
+      "without_top2": -1615.62
+    },
+    "parent_dd": 4807.75,
+    "parent_wallet": -542.91,
+    "trades": 37,
+    "wallet": -1034.62,
+    "wins": 17,
+    "without_best": 26888.65,
+    "without_top2": 18675.16,
+    "years": {
+      "2023": 482.61,
+      "2024": 40840.76,
+      "2025": 20717.02,
+      "2026": -11254.18
+    }
+  },
+  "EN192|SENSEX": {
+    "dd": 3972.09,
+    "failed": [
+      "delay",
+      "drawdown",
+      "static_sizing",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 31054.59,
+    "key": "EN192:0003|SENSEX",
+    "ordinary": 20511.8,
+    "paired": {
+      "changed_days": 6,
+      "changed_parents": 6,
+      "changed_years": [
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 12328.23,
+      "without_best": 7697.16,
+      "without_top2": 3171.04
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 18726.36,
+    "trades": 6,
+    "wallet": 22794.58,
+    "wins": 4,
+    "without_best": 20352.53,
+    "without_top2": 11075.32,
+    "years": {
+      "2025": 23839.99,
+      "2026": 7214.6
+    }
+  },
+  "EN193|NIFTY": {
+    "dd": 4574.58,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best",
+      "static_sizing",
+      "support",
+      "wallet"
+    ],
+    "halts": 8,
+    "independent": 20537.61,
+    "key": "EN193:0001|NIFTY",
+    "ordinary": 21623.87,
+    "paired": {
+      "changed_days": 2,
+      "changed_parents": 2,
+      "changed_years": [
+        "2024",
+        "2025"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": -1378.61,
+      "without_best": -2372.03,
+      "without_top2": -2372.03
+    },
+    "parent_dd": 4574.58,
+    "parent_wallet": 22134.01,
+    "trades": 35,
+    "wallet": 20755.4,
+    "wins": 16,
+    "without_best": 8955.08,
+    "without_top2": 5912.82,
+    "years": {
+      "2023": 765.2,
+      "2024": 15186.26,
+      "2025": 9339.59,
+      "2026": -4753.44
+    }
+  },
+  "EN193|SENSEX": {
+    "dd": 3131.23,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "static_sizing",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 18726.36,
+    "key": "EN193:0009|SENSEX",
+    "ordinary": 18916.69,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 18726.36,
+    "trades": 6,
+    "wallet": 18726.36,
+    "wins": 4,
+    "without_best": 12550.42,
+    "without_top2": 7149.81,
+    "years": {
+      "2025": 13701.51,
+      "2026": 5024.85
+    }
+  },
+  "EN194|NIFTY": {
+    "dd": 4807.75,
+    "failed": [
+      "no_halt",
+      "paired_without_best",
+      "positive",
+      "recent",
+      "static_sizing",
+      "support",
+      "wallet"
+    ],
+    "halts": 146,
+    "independent": 47222.45,
+    "key": "EN194:0006|NIFTY",
+    "ordinary": 207.35,
+    "paired": {
+      "changed_days": 12,
+      "changed_parents": 12,
+      "changed_years": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 977.37,
+      "without_best": -2976.5,
+      "without_top2": -5261.9
+    },
+    "parent_dd": 4807.75,
+    "parent_wallet": -542.91,
+    "trades": 37,
+    "wallet": -542.91,
+    "wins": 17,
+    "without_best": 23986.61,
+    "without_top2": 14808.14,
+    "years": {
+      "2023": 1371.86,
+      "2024": 35734.54,
+      "2025": 22417.87,
+      "2026": -12301.82
+    }
+  },
+  "EN194|SENSEX": {
+    "dd": 3131.23,
+    "failed": [
+      "paired_without_best",
+      "static_sizing",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 21215.61,
+    "key": "EN194:0005|SENSEX",
+    "ordinary": 18916.69,
+    "paired": {
+      "changed_days": 1,
+      "changed_parents": 1,
+      "changed_years": [
+        "2025"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 2489.25,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 18726.36,
+    "trades": 6,
+    "wallet": 18726.36,
+    "wins": 4,
+    "without_best": 12550.42,
+    "without_top2": 7149.81,
+    "years": {
+      "2025": 16190.76,
+      "2026": 5024.85
+    }
+  },
+  "EN195|NIFTY": {
+    "dd": 13256.4,
+    "failed": [
+      "delay",
+      "drawdown",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 209837.7,
+    "key": "EN195:0008|NIFTY",
+    "ordinary": 127508.76,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 5364.46,
+    "parent_wallet": -4543.79,
+    "trades": 36,
+    "wallet": 112508.33,
+    "wins": 17,
+    "without_best": 53958.13,
+    "without_top2": 30321.11,
+    "years": {
+      "2023": 2632.31,
+      "2024": 182526.05,
+      "2025": 43479.96,
+      "2026": -18800.62
+    }
+  },
+  "EN195|SENSEX": {
+    "dd": 6168.06,
+    "failed": [
+      "delay",
+      "drawdown",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 54653.65,
+    "key": "EN195:0008|SENSEX",
+    "ordinary": 45815.77,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 4938.86,
+    "parent_wallet": -4803.12,
+    "trades": 6,
+    "wallet": 54653.65,
+    "wins": 4,
+    "without_best": 31834.25,
+    "without_top2": 13168.39,
+    "years": {
+      "2025": 45693.62,
+      "2026": 8960.03
+    }
+  },
+  "EN196|NIFTY": {
+    "dd": 1959.03,
+    "failed": [
+      "delay",
+      "neighbours",
+      "static_sizing",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 22823.34,
+    "key": "EN196:0005|NIFTY",
+    "ordinary": 23090.13,
+    "paired": {
+      "changed_days": 2,
+      "changed_parents": 2,
+      "changed_years": [
+        "2023",
+        "2024"
+      ],
+      "management_states": 2,
+      "state_days": 2,
+      "state_years": [
+        "2023",
+        "2024"
+      ],
+      "sum": 683.92,
+      "without_best": 230.35,
+      "without_top2": 0.0
+    },
+    "parent_dd": 1959.03,
+    "parent_wallet": 22139.42,
+    "trades": 32,
+    "wallet": 22823.34,
+    "wins": 13,
+    "without_best": 4526.21,
+    "without_top2": 2146.16,
+    "years": {
+      "2023": 635.36,
+      "2024": 20704.77,
+      "2025": 3254.11,
+      "2026": -1770.9
+    }
+  },
+  "EN196|SENSEX": {
+    "dd": 820.66,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "static_sizing",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 6022.51,
+    "key": "EN196:0001|SENSEX",
+    "ordinary": 4901.79,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 820.66,
+    "parent_wallet": 6022.51,
+    "trades": 6,
+    "wallet": 6022.51,
+    "wins": 4,
+    "without_best": 3730.58,
+    "without_top2": 1491.12,
+    "years": {
+      "2025": 4974.84,
+      "2026": 1047.67
+    }
+  },
+  "EN197|NIFTY": {
+    "dd": 4807.75,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best",
+      "positive",
+      "support",
+      "wallet"
+    ],
+    "halts": 146,
+    "independent": 101978.78,
+    "key": "EN197:0001|NIFTY",
+    "ordinary": 207.35,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 4807.75,
+    "parent_wallet": -542.91,
+    "trades": 37,
+    "wallet": -542.91,
+    "wins": 17,
+    "without_best": 28648.68,
+    "without_top2": 16853.77,
+    "years": {
+      "2023": 1371.86,
+      "2024": 91368.23,
+      "2025": 18721.97,
+      "2026": -9483.28
+    }
+  },
+  "EN197|SENSEX": {
+    "dd": 3131.23,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 27226.3,
+    "key": "EN197:0001|SENSEX",
+    "ordinary": 22796.36,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 3131.23,
+    "parent_wallet": 27226.3,
+    "trades": 6,
+    "wallet": 27226.3,
+    "wins": 4,
+    "without_best": 15840.2,
+    "without_top2": 6530.87,
+    "years": {
+      "2025": 22752.41,
+      "2026": 4473.89
+    }
+  },
+  "EN198|NIFTY": {
+    "dd": 5364.46,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best",
+      "positive",
+      "support",
+      "wallet"
+    ],
+    "halts": 176,
+    "independent": 209837.7,
+    "key": "EN198:0001|NIFTY",
+    "ordinary": -4319.62,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 5364.46,
+    "parent_wallet": -4543.79,
+    "trades": 36,
+    "wallet": -4543.79,
+    "wins": 17,
+    "without_best": 53958.13,
+    "without_top2": 30321.11,
+    "years": {
+      "2023": 2632.31,
+      "2024": 182526.05,
+      "2025": 43479.96,
+      "2026": -18800.62
+    }
+  },
+  "EN198|SENSEX": {
+    "dd": 4938.86,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best",
+      "positive",
+      "support",
+      "wallet"
+    ],
+    "halts": 59,
+    "independent": 54653.65,
+    "key": "EN198:0001|SENSEX",
+    "ordinary": -4635.18,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 4938.86,
+    "parent_wallet": -4803.12,
+    "trades": 6,
+    "wallet": -4803.12,
+    "wins": 4,
+    "without_best": 31834.25,
+    "without_top2": 13168.39,
+    "years": {
+      "2025": 45693.62,
+      "2026": 8960.03
+    }
+  },
+  "EN199|NIFTY": {
+    "dd": 4077.32,
+    "failed": [
+      "delay",
+      "neighbours",
+      "no_halt",
+      "paired",
+      "paired_without_best"
+    ],
+    "halts": 22,
+    "independent": 45903.9,
+    "key": "EN199:0003|NIFTY",
+    "ordinary": 31716.52,
+    "paired": {
+      "changed_days": 34,
+      "changed_parents": 36,
+      "changed_years": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": -42505.37,
+      "without_best": -48761.99,
+      "without_top2": -51535.52
+    },
+    "parent_dd": 5364.46,
+    "parent_wallet": -4543.79,
+    "trades": 37,
+    "wallet": 22263.84,
+    "wins": 17,
+    "without_best": 22668.06,
+    "without_top2": 15491.66,
+    "years": {
+      "2023": 1371.86,
+      "2024": 35634.53,
+      "2025": 18721.97,
+      "2026": -9824.46
+    }
+  },
+  "EN199|SENSEX": {
+    "dd": 3793.11,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "recent",
+      "support"
+    ],
+    "halts": 0,
+    "independent": 27608.81,
+    "key": "EN199:0005|SENSEX",
+    "ordinary": 17065.01,
+    "paired": {
+      "changed_days": 6,
+      "changed_parents": 6,
+      "changed_years": [
+        "2025",
+        "2026"
+      ],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": -10044.93,
+      "without_best": -11233.91,
+      "without_top2": -11480.33
+    },
+    "parent_dd": 4938.86,
+    "parent_wallet": -4803.12,
+    "trades": 6,
+    "wallet": 16621.05,
+    "wins": 4,
+    "without_best": 18943.62,
+    "without_top2": 10819.1,
+    "years": {
+      "2025": 20024.33,
+      "2026": 7584.48
+    }
+  },
+  "EN200|NIFTY": {
+    "dd": 1959.03,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 22139.42,
+    "key": "EN200:0001|NIFTY",
+    "ordinary": 22328.27,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 1959.03,
+    "parent_wallet": 22139.42,
+    "trades": 32,
+    "wallet": 22139.42,
+    "wins": 13,
+    "without_best": 3842.29,
+    "without_top2": 1915.81,
+    "years": {
+      "2023": 405.01,
+      "2024": 20251.2,
+      "2025": 3254.11,
+      "2026": -1770.9
+    }
+  },
+  "EN200|SENSEX": {
+    "dd": 820.66,
+    "failed": [
+      "delay",
+      "neighbours",
+      "paired",
+      "paired_without_best",
+      "support",
+      "wallet"
+    ],
+    "halts": 0,
+    "independent": 6022.51,
+    "key": "EN200:0001|SENSEX",
+    "ordinary": 4901.79,
+    "paired": {
+      "changed_days": 0,
+      "changed_parents": 0,
+      "changed_years": [],
+      "management_states": 0,
+      "state_days": 0,
+      "state_years": [],
+      "sum": 0.0,
+      "without_best": 0.0,
+      "without_top2": 0.0
+    },
+    "parent_dd": 820.66,
+    "parent_wallet": 6022.51,
+    "trades": 6,
+    "wallet": 6022.51,
+    "wins": 4,
+    "without_best": 3730.58,
+    "without_top2": 1491.12,
+    "years": {
+      "2025": 4974.84,
+      "2026": 1047.67
+    }
+  }
+}

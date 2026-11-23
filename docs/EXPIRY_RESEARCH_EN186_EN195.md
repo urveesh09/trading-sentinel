@@ -1,25 +1,35 @@
-# EN186–EN195 — ₹10,000-ceiling expiry research design
+# EN186–EN200 — completed ₹10,000-ceiling research
 
-[Ten families and156 finite variations](research/simulation/2026-11-23-expiry-en186-plan/FAMILIES.md).
-[Capital, cash, inventory, controls and testing protocol](research/simulation/2026-11-23-expiry-en186-plan/PROTOCOL.md).
-[Local findings and primary-source research](research/simulation/2026-11-23-expiry-en186-plan/RESEARCH.md).
-[Status and reproduction](research/simulation/2026-11-23-expiry-en186-plan/README.md).
+Implemented and scored fifteen families:196 registered variations, including
+five extra families and eight additional EN196 capacity permutations. Zero
+frozen-screen nominees. All existing history exposed; no qualification,
+forward activation, runtime capital change, push or deployment.
 
-Owner-authorized new research ceiling₹10,000 per expiry day, shared across all
-campaigns/additions/fees, initial wallet₹30,000. Default allowance also cannot
-exceed one third of opening spendable cash; legacy drawdown brakes retained
-as primary control. Alternatives explicit, never silently enabled in runtime.
+Read [the integrated findings](research/simulation/2026-11-23-expiry-en186-corrected/LESSONS18_19.md),
+[full family anatomy](research/simulation/2026-11-23-expiry-en186-corrected/ANATOMY18.md),
+[all comparisons](research/simulation/2026-11-23-expiry-en186-corrected/COMPONENTS18.md) and
+[verification/reproduction](research/simulation/2026-11-23-expiry-en186-corrected/VERIFICATION18_19.md).
 
-Design/evidence checks complete:8 archived records verified,156 proposed cells,
-0 new strategies implemented/scored. A larger budget does not make old entries
-more predictive. Scope separates static capital scaling from earned additions,
-multi-lot banking, coherent net exits, contract choice, partial de-risking,
-core/wing allocation, profit-funded replacement, state sizing and wallet survival.
+Measured NIFTY addition example:₹54,105.20 continuous adverse net versus
+₹49,861.09 for its matched no-add control;₹3,315.52 independent-session
+increment,₹1,725.28 after removing its two best improvement days. Only nine
+sessions change;2026 worsens and the book eventually halts. Simpler gain-only
+confirmation beats the extra breakout proof. No candidate qualifies.
 
-The₹9,124.96 example was one normalized65-share lot, not the₹30,000 wallet.
-Literal fee reserves can fit4 such lots inside₹2,500 or19 inside₹10,000; that
-is not verified liquidity, a backtest at larger size or a future-profit claim.
+The ₹7.70→₹149.10 move is captured at four normalized lots for₹36,641.45
+modeled net. Seventeen lots model₹155,879.57 on that day,but the large-risk
+continuous book takes₹13,256.40 drawdown and loses₹18,800.62 in2026. Size
+raises opportunity and loss together;wider brakes change survival,not entries.
 
-Original result3ec51d69 and all earlier studies preserved. No Production,
-runtime, normal F&O, capital setting, provider, push or deployment change.
-Implementation must be frozen and independently tested before new scoring.
+Daily research commitment≤₹10,000,shared across all campaigns,fees,pending
+buys and additions. Default≤one third of opening spendable cash;50% new-high
+profit sweep excluded. Full premium is reserved;no stop/unrealized-gain credit.
+45+4 focused tests,1530 archived reference arm-days,all2736 indexed score
+records,2826 stress ledgers and independent financial/support/restart/alias
+audits PASS. Exact counts/limits are in the verification report.
+
+Original17 source/freeze and583 invalid draft records preserved. Separate
+corrected18 source frozen66c9686a;extra8 frozen8a652c5d before main financial
+review. Old15/16 studies and original156-cell proposal preserved. No invalid
+partial result reused. Normalized65/20 lots,minute execution proxies,dated
+contract/fee gaps and one depth expiry limit conclusions. Dev research only.
