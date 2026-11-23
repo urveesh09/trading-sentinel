@@ -1,3 +1,27 @@
+<!-- EN171_180_SOURCE_FREEZE_BEGIN -->
+## November23 — EN171–EN180 implemented and frozen before scoring
+
+Owner authorizes ten families plus up to five additional useful families.
+New run:docs/research/simulation/2026-11-23-expiry-en171/README.md.
+80 nominal cells,434 configurations/380 canonical signatures;39 mechanics
+tests and4329 original reference arm-days PASS. Strict elapsed-time track
+isolated from legacy parity. Native strategy/selector/cost/risk functions
+reused; arrays match prior frozen data. Full rule/source/data/criteria freeze.
+No candidate financial outcomes inspected before this source registration.
+Only one prior exported expiry supports quote179; financially inconclusive,
+no fabricated minute/queue score. Dated-contract costs unavailable; normalized
+lot study explicitly labelled. Original freeze and receipt-only test-history
+correction preserved; no financial code/settings/data changed by correction.
+
+Next: committed-source check, checkpointed score, independent cash/fee/quantity/
+reserve/clock/wallet/marked-DD audit and per-family fresh reruns/reports.
+Extra181–185 need separate pre-score registration if motivated by results.
+All dates exposed; no historical qualification or live promotion promised.
+No runtime/config/migration, normal F&O, capital/registration, Production,
+broker/Telegram,Docker,providers/download,push or deployment change.
+Atlas regenerated,315 runtime modules unchanged. Other dirty work preserved.
+<!-- EN171_180_SOURCE_FREEZE_END -->
+
 <!-- EN171_180_RESEARCH_PLAN_BEGIN -->
 ## November23 — EN171–EN180 researched specification complete, unscored
 
