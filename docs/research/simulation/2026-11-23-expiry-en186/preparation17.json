@@ -1,0 +1,15 @@
+{
+  "status": "PRE_SCORE_DEVELOPMENT",
+  "candidate_financial_runs": 0,
+  "first_test_python_exit": 1,
+  "first_test_wrapper_exit": 0,
+  "first_test_reason": "Positive add fixture rose beyond its executable chase limit; corrected fixture and retained runaway rejection as a negative test",
+  "subsequent_test_exits": [
+    0,
+    0,
+    0
+  ],
+  "development_freeze_sha256": "5d99f679347fe404f75d82bdafbff1ab98f714347ad54fa35d92d40c5e0e6279",
+  "source_commit_not_yet_made": true,
+  "refinement": "Tighten variable sell-fee proceeds assertion and document paise-floor sweep before financial source registration"
+}

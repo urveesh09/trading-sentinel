@@ -1,3 +1,32 @@
+<!-- EN186_200_IMPLEMENTATION_FREEZE_BEGIN -->
+## November23 — higher-capital expiry families implemented before score
+
+Run:docs/research/simulation/2026-11-23-expiry-en186/README.md.
+188 fixed cells (156 planned186–195 plus32 owner-authorized extras196–200),
+856 configs/615 effective signatures.41 mechanics tests and1530 immutable
+parent-reference arm-days PASS. Raw arrays match14;DB bindings match16.
+Source/rules/data/fees/cash/criteria/registered stress panel frozen before
+candidate financial inspection. No new success/profit claim at this phase.
+
+New isolated actual-cash/lot engine:shared max10000 daily purchase commitment,
+opening cash fraction and explicit drawdown controls,paid additions,partial
+cashouts,core/wing inventory,pending reservations,JSON restart,fees per child.
+No stop/unrealized-gain risk credit or recycled paid premium. Negative runaway
+add fixture retained;real variable sell fees covered by proceeds,half-profit
+sweep floored to paise. Early development draft/preparation receipts preserved.
+Extras isolate gain-capped adds,realized/marked guards,volume-throttled size,
+first/second risk earmarks and nearer-contract adds,chosen before new P&L.
+
+Main197NIFTY/63SENSEX;24transport separate;195 secondary260-date restricted
+union,no overlapping covered dates. Dated contracts/exact multi-lot execution
+unavailable;normalized65/20 research only. All held dates exposed,at most2
+future DEVELOPMENT nominees,no automatic qualification or forward registration.
+Next:commit/check,score,independent cash/fee/marks/wallet and selection/alias
+audits,registered stress,anatomy/components/lessons and portable archives.
+No runtime/normal F&O,live capital/config,Production,Docker,broker/Telegram,
+providers/download,push/deployment. Atlas315 unchanged,dirty tails preserved.
+<!-- EN186_200_IMPLEMENTATION_FREEZE_END -->
+
 <!-- EN186_195_10K_DESIGN_BEGIN -->
 ## November23 — owner-authorized10k expiry research design
 
