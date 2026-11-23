@@ -1,3 +1,23 @@
+<!-- EN196_CAP_SUPPLEMENT_BEGIN -->
+## November23 — eight structural EN196 cap permutations registered
+
+Supplement:docs/research/simulation/2026-11-23-expiry-en196-capacity/README.md.
+Before reviewing primary18 financial results,register8 further variants within
+existing owner-authorized EN196 slot:add cap5000/10000,gain permission2x/4x,
+first arm.5R/1R. Shared max10000 and1250 scout unchanged. The original188-cell
+registration/score untouched;196 total variants across15 families,not16families.
+Structural lot arithmetic and rigid2500 add cap motivate this,not observed P&L.
+
+Reuse unchanged corrected18 engine with supported parameters.4 focused tests
+PASS;all45 base tests/source/data constraints retained. Named NO_ADD,FIXED_ADD,
+SMALL_CAP controls,plus stricter same-small-cap financial/DD gate. Freeze before
+supplemental scoring. At most2 unique developmental nominations JOINTLY across
+both registrations;all history exposed,no qualification. Current main score
+continues;next supplemental commit/check,score,audits and integrated report.
+No Production/runtime,normal F&O,live capital/config,broker/Telegram,provider,
+Docker,push,deployment or forward change. Dirty tails/prior sources preserved.
+<!-- EN196_CAP_SUPPLEMENT_END -->
+
 <!-- EN186_200_QUOTE_CORRECTION_BEGIN -->
 ## November23 — higher-capital research quote correction registered
 
