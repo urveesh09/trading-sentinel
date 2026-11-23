@@ -1,0 +1,30 @@
+{
+  "status": "NO_PROMOTION",
+  "formal_development_nomination": [
+    "EN162:0006"
+  ],
+  "equivalent_pass": "EN162:0005",
+  "reason": "Nominee loses to its own early-only and shared controls; all dates exposed.",
+  "retained_questions": [
+    {
+      "id": "EN163:0008",
+      "scope": "NIFTY",
+      "reason": "Larger tail retained, but negative without best day and insufficient activated-state support."
+    },
+    {
+      "id": "EN166:0004",
+      "scope": "SENSEX",
+      "reason": "Six-trade post-score lead; fails NIFTY; needs independent preregistration and fresh evidence."
+    },
+    {
+      "id": "EN162:0006:SHARED",
+      "scope": "NIFTY control",
+      "reason": "Higher adverse continuous profit than S, higher marked drawdown and negative 2026; not candidate-eligible."
+    }
+  ],
+  "runtime_changes": false,
+  "promoted": false,
+  "forward_registration_changed": false,
+  "pushed": false,
+  "deployed": false
+}

@@ -1,3 +1,29 @@
+<!-- EN161_170_FINAL_RESULTS_BEGIN -->
+## November23 — EN161–EN170 development research complete
+
+Supersedes the earlier awaiting-score notes below. All ten families/80 cells,
+250 controls and11 references scored;959 policy/cohort ledgers archived.
+39 tests,1962 original reference arm-days,68 fresh record reruns plus one
+SENSEX lead rerun pass;1906 wallet paths/186984 marks reconcile independently.
+All six verification receipts PASS. Atlas regenerated,315 modules unchanged.
+
+Results:docs/research/simulation/2026-11-21-expiry-en161/LESSONS14.md.
+EN163:0008 captures a modeled19.36x premium tail, but loses without its best
+day. Six-trade SENSEX EN166:0004 is a post-score lead, not qualification.
+Formal nomination EN162:0006 is retained, not recommended: its own controls
+are better. No strategy dominates existing best books. All dates exposed.
+No live promotion, capital/registration/config/migration, normal F&O/runtime,
+Production edit, download, push or deployment. Local Dev research only.
+
+Source freeze0ce9ee3c, metadata correction48001e89, pure cache5d6f553c.
+Final commit is the Git commit containing STATUS14.md/archive. Original
+financial ledger/criteria unchanged; intentional slow-worker pause disclosed.
+README.md/VERIFICATION14.md contain reproduction, limitations and receipts.
+Remaining: genuinely new preregistered evidence, not more same-data selection;
+model context namespace must be registered before future supported training.
+Other agents' dirty work preserved. Research rollback has no live impact.
+<!-- EN161_170_FINAL_RESULTS_END -->
+
 <!-- EN161_170_PURE_CACHE_BEGIN -->
 ## November21 — pure research cache verified, checkpoint preserved
 
