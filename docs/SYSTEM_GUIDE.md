@@ -1,3 +1,38 @@
+<!-- EN171_185_RESULTS_COMPLETE_BEGIN -->
+## November23 — EN171–185 implementation, score and audits complete
+
+125 fixed variations in15 families (80 main plus45 separately registered extra).
+Both frozen before financial review; extras frozen before main results read.
+Source commits b3e3746f,5e1e6a63,c3755060. Results:1728 ledger records including
+aliases;61 tests PASS;4329 legacy/3738 strict reference arm-days;absolute cash,
+fees,reserves,wallet/marked-equity plus independent classification/alias audits
+PASS. Portable archive missing-cache rehearsals PASS. No qualifying nomination.
+
+Start docs/research/simulation/2026-11-23-expiry-en181/LESSONS15_16.md and
+VERIFICATION15_16.md; main/extra anatomy and full component tables saved.
+Lease-only180:0003 NIFTY adverse continuous22689.30 versus matched14271.75;
+three changed parents,paired gain without best=-48.66. SENSEX6022.51 versus
+4158.03 on four changes; recent check fails. Ordinary/adverse threshold paths
+can differ materially; adverse is a stress scenario,not a worst-case bound.
+No promotion from those descriptive figures. Banker-wide tails fail; shared
+covered-date wallet helps but lacks sufficient trades/calendar coverage.
+
+Registered diagnostic strict-runner correction preserves raw15 and proves all
+1104 non-reference records/candidate economics/nominations unchanged; corrected
+six N/B1 diagnostic refs separately. Report-only labels/table escaping explicit.
+EN179 quote finance inconclusive:one expiry cannot meet10-expiry minimum.
+Dated-lot/cost history unavailable; normalized minute research only. All held
+history exposed. No further tuning/new slots hidden after financial inspection.
+
+Implementation/scoring/audits/anatomy/components/lessons/archives/handover done.
+Remaining evidence:fixed prospective comparisons,complete dated contracts and
+session coverage,matched execution,eligible quote exits; no deployment queued.
+No runtime/config/migration,normal F&O,capital/registration,Production,Docker,
+broker/Telegram,provider/download,push or deployment. Atlas315 unchanged.
+Prior archives and unrelated dirty work preserved. Local result commit and
+immediate postcommit consistency are recorded in delivery/_local receipt.
+<!-- EN171_185_RESULTS_COMPLETE_END -->
+
 <!-- EN181_185_SOURCE_FREEZE_BEGIN -->
 ## November23 — five extra families independently registered before review
 

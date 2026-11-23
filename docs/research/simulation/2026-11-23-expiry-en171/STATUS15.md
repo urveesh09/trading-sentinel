@@ -1,20 +1,19 @@
-# Implemented, preflight and source freeze complete
+# EN171–EN180: complete, audited, Dev only
 
-80 nominal cells171–180 with434 configs,381 declared canonical signatures.
-40 tests/4329 reference arm-days PASS. Array parity PASS. Quote input manifests
-verify802 chunks,one expiry;179 financially inconclusive without20 qualified
-exits/10 expiries. Dated-contract financial track unavailable; normalized lots
-and all fees/risk limits explicitly bound. No candidate P&L inspected yet.
+80 fixed variations; 434 configurations including controls/references.
+1128 ledger records; all absolute cash/fees/inventory/reserve,
+chronological wallet and marked-equity audits PASS. Source/rule/data hashes
+match the committed pre-score registration. Joint nominations: none.
 
-Canonical-control correction registered before financial inspection and before
-family176: late-only ALWAYS and DAY_NONNEGATIVE may differ after a first late
-loss. Retain that setting in the canonical key. All42 completed171 ledgers and
-their signatures/hash checks preserved. Original source freeze archived; only
-families15.py/test15.py differ, with no policy/risk/data/gate change.40 tests
-pass; pause was an intentional verified own-worker stop,exit1. Resume checkpoint.
+The full combined suite passes61 tests. Independent support/classification,
+nomination and fresh alias audits pass across both rounds. Financially
+inconclusive cells are retained, not promoted. All held history is exposed;
+normalized contracts/minute execution do not establish future profitability.
 
-Next: correction commit, immediate consistency check, immutable resumed score,
-independent ledger/marked-wallet verification, anatomy/components/lessons.
-Additional181–185,if motivated, separate registration before their scores.
-Prior archives and other agents' dirty work preserved. Dev research only;
-no live strategy/config/capital/registration,Production,push or deployment.
+Implementation, scoring, verification, portable archive, anatomy, per-cell and
+component reports, lessons and documentation complete. Future evidence work
+is separate: dated contracts, complete calendars, forward matched execution
+and enough recorded exits for179. No live changes/push/deployment performed.
+
+Read ../2026-11-23-expiry-en181/LESSONS15_16.md and VERIFICATION15_16.md.
+Original source registrations/score markers and prior studies are preserved.
