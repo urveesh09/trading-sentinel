@@ -1,3 +1,32 @@
+<!-- EN171_180_RESEARCH_PLAN_BEGIN -->
+## November23 — EN171–EN180 researched specification complete, unscored
+
+Owner requested ten next families after557115e7. New specification:
+docs/research/simulation/2026-11-23-expiry-en171-plan/README.md.
+Ten bounded mechanisms/80 variations, exact state transitions/controls,
+primary-source research and stronger nomination/qualification protocol.
+16 old records/six paired contrasts and old verification bindings validated;
+new family enumeration/link/evidence hashes PASS. No new strategy implemented
+or scored. More holding permission, rather than the floor formula alone,
+explains most163 improvement; sixteen positive native TIME exits broaden the
+next continuation question. SENSEX confirmation/strike effects remain small-
+sample hypotheses. Shared wallet gain largely exceeds independent entry gain.
+
+Before implementation/scoring: versioned exact-clock contracts; normalized
+parity plus separately supported dated-lot/cost track; blind state-activity/
+affordability/alias checks; tests/reference parity and source/data freeze.
+No lowered support floors or post-score controls promoted. At most2 unique
+economic candidates; no existing-data claim of reliable qualification.
+179 needs qualified quotes; missing evidence remains unavailable/inconclusive.
+FAMILIES.md/PROTOCOL.md/RESEARCH.md contain the developer handoff.
+
+Only Dev research helpers/docs, no runtime/config/migration/capital, live
+registrations, normal F&O, Production, providers/download, push or deployment.
+Atlas regenerated,315 runtime modules unchanged. Final identity is the commit
+containing validation.json. Other agents' dirty work preserved. Rollback of
+this planning slice has no live effect. Next: implementation, not promotion.
+<!-- EN171_180_RESEARCH_PLAN_END -->
+
 <!-- EN161_170_FINAL_RESULTS_BEGIN -->
 ## November23 — EN161–EN170 development research complete
 

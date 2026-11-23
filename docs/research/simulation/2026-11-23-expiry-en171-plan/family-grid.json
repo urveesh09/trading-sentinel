@@ -1,0 +1,297 @@
+{
+  "status": "PROPOSED_NOT_SCORED",
+  "version": 1,
+  "as_of": "2026-11-23",
+  "prior_commit": "557115e740e3e1afab412164667792014bd4fa6b",
+  "expected_families": 10,
+  "expected_cells": 80,
+  "implementation_frozen": false,
+  "primary_data": "already-studied development evidence only",
+  "families": [
+    {
+      "id": "EN171",
+      "name": "Earn each extension",
+      "track": "EXIT",
+      "primary": "NIFTY",
+      "axes": {
+        "progress_window": [
+          3,
+          5
+        ],
+        "renewal_minutes": [
+          4,
+          8
+        ],
+        "proof": [
+          "PRICE",
+          "JOINT"
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "R14:EN163:0008",
+      "controls": [
+        "UNCHANGED_163",
+        "UNCONDITIONAL_40",
+        "BANK_AT_CHECKPOINT",
+        "PRICE_ONLY",
+        "CASH_ONLY"
+      ]
+    },
+    {
+      "id": "EN172",
+      "name": "Protect gains after confirmed damage",
+      "track": "EXIT",
+      "primary": "NIFTY",
+      "axes": {
+        "peak_keep": [
+          0.25,
+          0.5
+        ],
+        "failure_noise": [
+          1,
+          2
+        ],
+        "confirmations": [
+          1,
+          2
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "R14:EN163:0008",
+      "controls": [
+        "UNCHANGED_163",
+        "UNCONDITIONAL_RATCHET",
+        "STRUCTURE_ONLY",
+        "KEEP_25",
+        "KEEP_50"
+      ]
+    },
+    {
+      "id": "EN173",
+      "name": "Crossing acceptance rather than first touch",
+      "track": "ENTRY",
+      "primary": "SENSEX",
+      "axes": {
+        "deadline_bars": [
+          3,
+          5
+        ],
+        "acceptance": [
+          "CLOSE_HOLD",
+          "RETEST_HOLD"
+        ],
+        "premium_proof": [
+          "MONOTONE_2",
+          "NET_FRICTION_2"
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "R14:EN166:0004",
+      "controls": [
+        "UNCHANGED_166",
+        "SAME_DELAY_RAW",
+        "NO_PREMIUM",
+        "NO_ACCEPTANCE",
+        "MATCHED_RANDOM_SIDE"
+      ]
+    },
+    {
+      "id": "EN174",
+      "name": "Contract response per rupee at identical events",
+      "track": "CONTRACT",
+      "primary": "SENSEX",
+      "axes": {
+        "shock_noise": [
+          2,
+          4
+        ],
+        "objective": [
+          "ABS_NET",
+          "NET_PER_RESERVE"
+        ],
+        "max_otm_steps": [
+          1,
+          2
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "R14:EN166:0004",
+      "controls": [
+        "ORIGINAL_STRIKE",
+        "NEAREST_AFFORDABLE",
+        "CHEAPEST_AFFORDABLE",
+        "RANDOM_AFFORDABLE"
+      ]
+    },
+    {
+      "id": "EN175",
+      "name": "Bounded fresh-intent recovery after a missed entry",
+      "track": "EXECUTION_BAR",
+      "primary": "BOTH",
+      "axes": {
+        "retry_deadline_bars": [
+          1,
+          2
+        ],
+        "max_extra_cost_R": [
+          0.05,
+          0.1
+        ],
+        "retry_proof": [
+          "STRUCTURE",
+          "JOINT"
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "INDEX_SPECIFIC",
+      "controls": [
+        "NO_RETRY",
+        "SAME_RETRY_NO_REVALIDATION",
+        "SAME_REVALIDATION_NO_RETRY",
+        "ENTRY_PLUS_1"
+      ]
+    },
+    {
+      "id": "EN176",
+      "name": "Shared capital without reserved sleeves",
+      "track": "COMBINATION",
+      "primary": "NIFTY",
+      "axes": {
+        "early_banker": [
+          "S",
+          "T"
+        ],
+        "early_size": [
+          "ONE",
+          "NATIVE"
+        ],
+        "late_permission": [
+          "ALWAYS",
+          "DAY_NONNEGATIVE"
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "MATCHED_EARLY_BANKER",
+      "controls": [
+        "EARLY_ONLY",
+        "LATE_ONLY",
+        "R14_SHARED",
+        "RESERVED_162",
+        "MATCHED_SUBMISSION_CAP"
+      ]
+    },
+    {
+      "id": "EN177",
+      "name": "Observable market state chooses bank or continue",
+      "track": "EXIT",
+      "primary": "NIFTY",
+      "axes": {
+        "efficiency_window": [
+          5,
+          10
+        ],
+        "efficiency_threshold": [
+          0.35,
+          0.55
+        ],
+        "state_mode": [
+          "LATCHED",
+          "REVERSIBLE"
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "R14:EN163:0008",
+      "controls": [
+        "UNCHANGED_163",
+        "ALWAYS_BANK",
+        "ALWAYS_CONTINUE",
+        "PRICE_DIRECTION_ONLY",
+        "PERMUTED_STATE"
+      ]
+    },
+    {
+      "id": "EN178",
+      "name": "Exit when favourable index movement fails to pay",
+      "track": "LOSS",
+      "primary": "BOTH",
+      "axes": {
+        "probation_minutes": [
+          3,
+          5
+        ],
+        "favourable_noise": [
+          1,
+          2
+        ],
+        "loss_debt_R": [
+          0.1,
+          0.25
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "INDEX_SPECIFIC",
+      "controls": [
+        "UNCHANGED_BASE",
+        "TIME_ONLY",
+        "LOSS_ONLY",
+        "MOVE_ONLY",
+        "PREMIUM_NATIVE_STOP"
+      ]
+    },
+    {
+      "id": "EN179",
+      "name": "Preserve exit value with bounded marketable orders",
+      "track": "EXECUTION_QUOTE",
+      "primary": "BOTH",
+      "axes": {
+        "giveup_ticks": [
+          1,
+          2
+        ],
+        "deadline_seconds": [
+          1,
+          3
+        ],
+        "scope": [
+          "TARGET_ONLY",
+          "ANY_POSITIVE_DISCRETIONARY"
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "IMMEDIATE_DEPTH_WALK",
+      "controls": [
+        "IMMEDIATE_DEPTH_WALK",
+        "SAME_LATENCY_WALK",
+        "NO_QUEUE_FILL_CREDIT",
+        "NO_CAP_BOUND"
+      ]
+    },
+    {
+      "id": "EN180",
+      "name": "Fixed interactions on the strongest parents",
+      "track": "FACTORIAL",
+      "primary": "BOTH",
+      "axes": {
+        "retry": [
+          false,
+          true
+        ],
+        "renewal": [
+          false,
+          true
+        ],
+        "contract_or_allocation": [
+          false,
+          true
+        ]
+      },
+      "expected_cells": 8,
+      "comparator": "MASK_000",
+      "controls": [
+        "ALL_SINGLE_COMPONENTS",
+        "ALL_LEAVE_ONE_OUT",
+        "R14_STRONG_REFERENCES"
+      ]
+    }
+  ]
+}

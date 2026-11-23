@@ -1,0 +1,24 @@
+{
+  "axes_enumerated": true,
+  "families": 10,
+  "family_grid_sha": "ebe04f7f4c1fcda5f645eb4f4d1ac681aa601d004d73f3a3e35616b53d72d693",
+  "files": {
+    "FAMILIES.md": "5f19a9e76860d7a8ac678890f31cb67566c5a9293f8f4078fed7d5f79178b24c",
+    "PLAN.md": "f9c5b7957140e92072dbe86de98a68a2837e9f252673e2413df82f8010893847",
+    "PROTOCOL.md": "5dd35f1635368d2234a8d13a0611f80b93d0cdc96446c0db7fee1fae9f73176f",
+    "README.md": "a7b73e0ea24bbca102cab84e3d5ed75cf6f318ea4e928bb4ad5b32c470176161",
+    "RESEARCH.md": "f98804511fe3549e4231c5c2dc45226003d2b9e026736e8d9f4240470fe1697d",
+    "evidence.py": "ced590e88d4b40c7dbf21d3f80ff4f61edbd4490678c880cf3620193dfbc3e19",
+    "family-grid.json": "ebe04f7f4c1fcda5f645eb4f4d1ac681aa601d004d73f3a3e35616b53d72d693",
+    "prior-evidence.json": "6502296f24dee4375f185005e04a9c47dbc7748f557d75fd9c210a9e9c15a2ac",
+    "validate_plan.py": "8d7e60d81762c1a683a10b45d021ac31b99f1a309b915b2e3a4b81ae96fa4e3c"
+  },
+  "financial_claim": "prior-result decomposition only",
+  "local_links_checked": 4,
+  "nominal_cells": 80,
+  "prior_receipts_bound": true,
+  "source_sha": "8d7e60d81762c1a683a10b45d021ac31b99f1a309b915b2e3a4b81ae96fa4e3c",
+  "status": "PASS",
+  "strategies_implemented": false,
+  "strategy_scoring_performed": false
+}

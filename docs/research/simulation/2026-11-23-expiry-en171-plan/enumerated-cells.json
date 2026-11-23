@@ -1,0 +1,882 @@
+[
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0001",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 3,
+      "proof": "PRICE",
+      "renewal_minutes": 4
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0002",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 3,
+      "proof": "JOINT",
+      "renewal_minutes": 4
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0003",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 3,
+      "proof": "PRICE",
+      "renewal_minutes": 8
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0004",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 3,
+      "proof": "JOINT",
+      "renewal_minutes": 8
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0005",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 5,
+      "proof": "PRICE",
+      "renewal_minutes": 4
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0006",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 5,
+      "proof": "JOINT",
+      "renewal_minutes": 4
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0007",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 5,
+      "proof": "PRICE",
+      "renewal_minutes": 8
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN171",
+    "id": "EN171:0008",
+    "primary": "NIFTY",
+    "settings": {
+      "progress_window": 5,
+      "proof": "JOINT",
+      "renewal_minutes": 8
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0001",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 1,
+      "failure_noise": 1,
+      "peak_keep": 0.25
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0002",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 2,
+      "failure_noise": 1,
+      "peak_keep": 0.25
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0003",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 1,
+      "failure_noise": 2,
+      "peak_keep": 0.25
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0004",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 2,
+      "failure_noise": 2,
+      "peak_keep": 0.25
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0005",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 1,
+      "failure_noise": 1,
+      "peak_keep": 0.5
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0006",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 2,
+      "failure_noise": 1,
+      "peak_keep": 0.5
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0007",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 1,
+      "failure_noise": 2,
+      "peak_keep": 0.5
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN172",
+    "id": "EN172:0008",
+    "primary": "NIFTY",
+    "settings": {
+      "confirmations": 2,
+      "failure_noise": 2,
+      "peak_keep": 0.5
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0001",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "CLOSE_HOLD",
+      "deadline_bars": 3,
+      "premium_proof": "MONOTONE_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0002",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "CLOSE_HOLD",
+      "deadline_bars": 3,
+      "premium_proof": "NET_FRICTION_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0003",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "RETEST_HOLD",
+      "deadline_bars": 3,
+      "premium_proof": "MONOTONE_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0004",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "RETEST_HOLD",
+      "deadline_bars": 3,
+      "premium_proof": "NET_FRICTION_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0005",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "CLOSE_HOLD",
+      "deadline_bars": 5,
+      "premium_proof": "MONOTONE_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0006",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "CLOSE_HOLD",
+      "deadline_bars": 5,
+      "premium_proof": "NET_FRICTION_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0007",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "RETEST_HOLD",
+      "deadline_bars": 5,
+      "premium_proof": "MONOTONE_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN173",
+    "id": "EN173:0008",
+    "primary": "SENSEX",
+    "settings": {
+      "acceptance": "RETEST_HOLD",
+      "deadline_bars": 5,
+      "premium_proof": "NET_FRICTION_2"
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0001",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 1,
+      "objective": "ABS_NET",
+      "shock_noise": 2
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0002",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 2,
+      "objective": "ABS_NET",
+      "shock_noise": 2
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0003",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 1,
+      "objective": "NET_PER_RESERVE",
+      "shock_noise": 2
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0004",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 2,
+      "objective": "NET_PER_RESERVE",
+      "shock_noise": 2
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0005",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 1,
+      "objective": "ABS_NET",
+      "shock_noise": 4
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0006",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 2,
+      "objective": "ABS_NET",
+      "shock_noise": 4
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0007",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 1,
+      "objective": "NET_PER_RESERVE",
+      "shock_noise": 4
+    }
+  },
+  {
+    "comparator": "R14:EN166:0004",
+    "family": "EN174",
+    "id": "EN174:0008",
+    "primary": "SENSEX",
+    "settings": {
+      "max_otm_steps": 2,
+      "objective": "NET_PER_RESERVE",
+      "shock_noise": 4
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0001",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.05,
+      "retry_deadline_bars": 1,
+      "retry_proof": "STRUCTURE"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0002",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.05,
+      "retry_deadline_bars": 1,
+      "retry_proof": "JOINT"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0003",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.1,
+      "retry_deadline_bars": 1,
+      "retry_proof": "STRUCTURE"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0004",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.1,
+      "retry_deadline_bars": 1,
+      "retry_proof": "JOINT"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0005",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.05,
+      "retry_deadline_bars": 2,
+      "retry_proof": "STRUCTURE"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0006",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.05,
+      "retry_deadline_bars": 2,
+      "retry_proof": "JOINT"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0007",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.1,
+      "retry_deadline_bars": 2,
+      "retry_proof": "STRUCTURE"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN175",
+    "id": "EN175:0008",
+    "primary": "BOTH",
+    "settings": {
+      "max_extra_cost_R": 0.1,
+      "retry_deadline_bars": 2,
+      "retry_proof": "JOINT"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0001",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "S",
+      "early_size": "ONE",
+      "late_permission": "ALWAYS"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0002",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "S",
+      "early_size": "ONE",
+      "late_permission": "DAY_NONNEGATIVE"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0003",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "S",
+      "early_size": "NATIVE",
+      "late_permission": "ALWAYS"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0004",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "S",
+      "early_size": "NATIVE",
+      "late_permission": "DAY_NONNEGATIVE"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0005",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "T",
+      "early_size": "ONE",
+      "late_permission": "ALWAYS"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0006",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "T",
+      "early_size": "ONE",
+      "late_permission": "DAY_NONNEGATIVE"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0007",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "T",
+      "early_size": "NATIVE",
+      "late_permission": "ALWAYS"
+    }
+  },
+  {
+    "comparator": "MATCHED_EARLY_BANKER",
+    "family": "EN176",
+    "id": "EN176:0008",
+    "primary": "NIFTY",
+    "settings": {
+      "early_banker": "T",
+      "early_size": "NATIVE",
+      "late_permission": "DAY_NONNEGATIVE"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0001",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.35,
+      "efficiency_window": 5,
+      "state_mode": "LATCHED"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0002",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.35,
+      "efficiency_window": 5,
+      "state_mode": "REVERSIBLE"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0003",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.55,
+      "efficiency_window": 5,
+      "state_mode": "LATCHED"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0004",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.55,
+      "efficiency_window": 5,
+      "state_mode": "REVERSIBLE"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0005",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.35,
+      "efficiency_window": 10,
+      "state_mode": "LATCHED"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0006",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.35,
+      "efficiency_window": 10,
+      "state_mode": "REVERSIBLE"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0007",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.55,
+      "efficiency_window": 10,
+      "state_mode": "LATCHED"
+    }
+  },
+  {
+    "comparator": "R14:EN163:0008",
+    "family": "EN177",
+    "id": "EN177:0008",
+    "primary": "NIFTY",
+    "settings": {
+      "efficiency_threshold": 0.55,
+      "efficiency_window": 10,
+      "state_mode": "REVERSIBLE"
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0001",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 1,
+      "loss_debt_R": 0.1,
+      "probation_minutes": 3
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0002",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 1,
+      "loss_debt_R": 0.25,
+      "probation_minutes": 3
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0003",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 2,
+      "loss_debt_R": 0.1,
+      "probation_minutes": 3
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0004",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 2,
+      "loss_debt_R": 0.25,
+      "probation_minutes": 3
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0005",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 1,
+      "loss_debt_R": 0.1,
+      "probation_minutes": 5
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0006",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 1,
+      "loss_debt_R": 0.25,
+      "probation_minutes": 5
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0007",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 2,
+      "loss_debt_R": 0.1,
+      "probation_minutes": 5
+    }
+  },
+  {
+    "comparator": "INDEX_SPECIFIC",
+    "family": "EN178",
+    "id": "EN178:0008",
+    "primary": "BOTH",
+    "settings": {
+      "favourable_noise": 2,
+      "loss_debt_R": 0.25,
+      "probation_minutes": 5
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0001",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 1,
+      "giveup_ticks": 1,
+      "scope": "TARGET_ONLY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0002",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 1,
+      "giveup_ticks": 1,
+      "scope": "ANY_POSITIVE_DISCRETIONARY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0003",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 3,
+      "giveup_ticks": 1,
+      "scope": "TARGET_ONLY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0004",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 3,
+      "giveup_ticks": 1,
+      "scope": "ANY_POSITIVE_DISCRETIONARY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0005",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 1,
+      "giveup_ticks": 2,
+      "scope": "TARGET_ONLY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0006",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 1,
+      "giveup_ticks": 2,
+      "scope": "ANY_POSITIVE_DISCRETIONARY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0007",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 3,
+      "giveup_ticks": 2,
+      "scope": "TARGET_ONLY"
+    }
+  },
+  {
+    "comparator": "IMMEDIATE_DEPTH_WALK",
+    "family": "EN179",
+    "id": "EN179:0008",
+    "primary": "BOTH",
+    "settings": {
+      "deadline_seconds": 3,
+      "giveup_ticks": 2,
+      "scope": "ANY_POSITIVE_DISCRETIONARY"
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0001",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": false,
+      "renewal": false,
+      "retry": false
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0002",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": true,
+      "renewal": false,
+      "retry": false
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0003",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": false,
+      "renewal": true,
+      "retry": false
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0004",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": true,
+      "renewal": true,
+      "retry": false
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0005",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": false,
+      "renewal": false,
+      "retry": true
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0006",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": true,
+      "renewal": false,
+      "retry": true
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0007",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": false,
+      "renewal": true,
+      "retry": true
+    }
+  },
+  {
+    "comparator": "MASK_000",
+    "family": "EN180",
+    "id": "EN180:0008",
+    "primary": "BOTH",
+    "settings": {
+      "contract_or_allocation": true,
+      "renewal": true,
+      "retry": true
+    }
+  }
+]
