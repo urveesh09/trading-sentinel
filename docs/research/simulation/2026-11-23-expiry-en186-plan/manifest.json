@@ -1,0 +1,22 @@
+{
+  "cells": 156,
+  "families": 10,
+  "files": {
+    "docs/EXPIRY_RESEARCH_EN186_EN195.md": "6008338e9f53b0b40127c1123e049f41c1f668c9aaeb35fbd2698b8e5f5d8722",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/FAMILIES.md": "d6d0f7cfffe7d60059ca578934b37939edb8dbeb45448892f235288011422a32",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/PLAN.md": "3f3103bbb60634a10f0961dc2bf745946506e81fb0df9bfcf3526c78565cebbd",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/PROTOCOL.md": "9a0565265e94d15360ebf8a22fc978682c8adbefeb159d3082bd24e134410d41",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/README.md": "6de95f538bf368e8de527b5318f97451f784b5eb077c1ee8023987081f3789c7",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/RESEARCH.md": "d7a12d497f56b0406fddd683b8fe217178bf7b6cea7538765c0081dcfbff40f7",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/STATUS.md": "4edae82a3a291cb63f50eeba409d8aae340a07c2bcf077d4f5e58496769c5490",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/configurations.json": "ceaec405a1f7bfd983e818588e812fa4e1090e67c661689d8f0cfac7b57a7cf7",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/evidence.json": "f9af28a85dc1d3749614780ce8402dcbf937b50b27bb88805fafbe811c4e2336",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/evidence.py": "736e8a4f705afe73d4f8b825fe64c475a6f1ed7184cef16331188a1303f2e12a",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/families.json": "ba90d92ab6c0833d44a0ed26eeb4819b65b62a2c5389a7eeb2d04aa4d2fc1b8f",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/validation.json": "a3a16e4cbcbf30f91a13e47e3e202503030616ad90c447401ce58c80c2d9b844"
+  },
+  "links_checked": 8,
+  "phase": "PLAN_ONLY",
+  "status": "PASS",
+  "strategy_score": false
+}

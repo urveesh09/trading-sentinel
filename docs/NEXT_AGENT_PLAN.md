@@ -1,3 +1,38 @@
+<!-- EN186_195_10K_DESIGN_BEGIN -->
+## November23 — owner-authorized10k expiry research design
+
+New plan:docs/research/simulation/2026-11-23-expiry-en186-plan/README.md.
+EN186–195:ten families,156 finite variations,controls/developer contracts.
+Owner raises research daily risk ceiling to10000 on initial30000 wallet.
+This is PLAN ONLY:0 new strategies implemented/scored; no runtime capital edit.
+Default proposal caps at one third opening spendable wallet,also10k ceiling;
+legacy absolute drawdown brakes preserved as primary control.195 explicitly
+compares wider research brakes; never silently changes live risk/halts.
+
+Families separate scale/lot caps,earned additions,partial banking,coherent net
+thresholds,nearer contracts,partial de-risking,bank core/tail wing,realized-profit
+replacement,state allocation and wallet survival. Total day commitment includes
+all paid premiums and fee reserves; no stop/unrealized-gain credit,no recycled
+purchase commitment,no per-leg/per-index second10k budget. True cash/multi-lot
+inventory adapter required; old single-parent engine cannot support adds as-is.
+
+Prior source/8 archived records rechecked,156-cell grid and links PASS. Literal
+7.70 normalized lot reserve fits4/19 lots under2500/10000; capacity not proven.
+The old one-lot cap was deliberate. Larger profit against smaller size alone
+is capital scaling,not proof of improved entries. All old history exposed;
+dated-contract/quote coverage limitations retained. Max2 future development
+nominations,none qualified or registered by this design. Primary-source research
+and acceptance/rollout saved. Evidence helper only,no candidate execution.
+
+Design complete. Remaining:versioned inventory/risk/policy implementation,
+acceptance/parity/preflight,commit actual source/settings/data freeze before
+new score,independent finance/selection audits and anatomy/components/lessons.
+No Production/runtime,normal F&O,capital setting,forward registration,Docker,
+broker/Telegram,provider/download,push or deployment. Atlas315 unchanged.
+Prior studies and unrelated dirty work preserved. Local commit consistency
+checked immediately; identity in delivery and local receipt.
+<!-- EN186_195_10K_DESIGN_END -->
+
 <!-- EN171_185_RESULTS_COMPLETE_BEGIN -->
 ## November23 — EN171–185 implementation, score and audits complete
 

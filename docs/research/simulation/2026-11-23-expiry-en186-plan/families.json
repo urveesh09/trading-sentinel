@@ -1,0 +1,422 @@
+{
+  "authorized_absolute_day_ceiling": 10000,
+  "buy_fee_all_in": true,
+  "closed_loss_admission_guard_fraction": 0.25,
+  "default_cash_fraction_limit": 0.3333333333333333,
+  "default_initial_campaign_cap": 2500,
+  "families": [
+    {
+      "axes": {
+        "day_ceiling": [
+          2500,
+          5000,
+          7500,
+          10000
+        ],
+        "lot_cap": [
+          "ONE",
+          "THREE",
+          "RESERVE_CAPACITY"
+        ],
+        "parent": [
+          "NATIVE",
+          "BANK",
+          "LEASE"
+        ]
+      },
+      "axis_order": [
+        "day_ceiling",
+        "lot_cap",
+        "parent"
+      ],
+      "controls": [
+        "EXACT_OLD_2500",
+        "SAME_CAP_ONE_LOT",
+        "SAME_LOTS_OLD_EXITS",
+        "RISK_MATCHED_SCALE_ONLY"
+      ],
+      "id": "EN186",
+      "learning": "Distinguish inert caps, executable capacity, proportional amplification and improved return per rupee at risk.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same parent, same day ceiling, one-lot control; also exact archived2500 reference",
+      "support": "20 changed funded parent campaigns over2 years; no duplicate/alias inflation",
+      "title": "Capital and lot-limit frontier",
+      "variations": 36
+    },
+    {
+      "axes": {
+        "add_cap": [
+          1250,
+          2500
+        ],
+        "first_arm_R": [
+          0.5,
+          1.0
+        ],
+        "initial_cap": [
+          1250,
+          2500
+        ],
+        "proof": [
+          "PRICE_NET",
+          "PRICE_NET_BREAK"
+        ]
+      },
+      "axis_order": [
+        "initial_cap",
+        "first_arm_R",
+        "add_cap",
+        "proof"
+      ],
+      "controls": [
+        "NO_ADD",
+        "UPFRONT_EQUAL_CEILING",
+        "TIME_MATCHED_ADD",
+        "ONE_MINUTE_LATE_ADD"
+      ],
+      "id": "EN187",
+      "learning": "Whether confirmed additions outperform both small scouts and simply owning more at entry; no averaging down.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same initial entry/management with no adds, plus static-size equal-ceiling control",
+      "support": "10 changed funded activated management states over10 distinct sessions and2 years; lot/capacity feasibility separately",
+      "title": "Earned additions to a surviving winner",
+      "variations": 16
+    },
+    {
+      "axes": {
+        "bank_fraction": [
+          0.3333333333333333,
+          0.5
+        ],
+        "bank_net_R": [
+          1.0,
+          1.5
+        ],
+        "runner_exit": [
+          "LEASE_3_8",
+          "CAP40"
+        ],
+        "runner_floor_R": [
+          0.0,
+          0.25
+        ]
+      },
+      "axis_order": [
+        "bank_fraction",
+        "bank_net_R",
+        "runner_floor_R",
+        "runner_exit"
+      ],
+      "controls": [
+        "BANK_NATIVE",
+        "SELL_ALL_SAME_TARGET",
+        "KEEP_ALL",
+        "SAME_SIZE_NATIVE_SPLIT"
+      ],
+      "id": "EN188",
+      "learning": "Whether actual partial cashouts improve the gain/drawdown tradeoff when multiple lots are affordable.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same contract/initial quantity with native banker exits and all-sell at same net target",
+      "support": "10 changed funded activated management states over10 distinct sessions and2 years; lot/capacity feasibility separately",
+      "title": "Whole-lot banking with a bounded runner",
+      "variations": 16
+    },
+    {
+      "axes": {
+        "decision": [
+          "BANK_ALL",
+          "LEASE_AFTER_ARM"
+        ],
+        "hysteresis_R": [
+          0.0,
+          0.05,
+          0.1
+        ],
+        "net_target_R": [
+          1.0,
+          1.5
+        ]
+      },
+      "axis_order": [
+        "hysteresis_R",
+        "net_target_R",
+        "decision"
+      ],
+      "controls": [
+        "OLD_MIXED_UNITS",
+        "NET_BANK_NO_LEASE",
+        "NET_LEASE_NO_HYSTERESIS",
+        "FEE_AND_TICK_JITTER"
+      ],
+      "id": "EN189",
+      "learning": "Measure and reduce threshold path discontinuity without calling a favorable cost scenario a worst-case bound.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same entries and quantity with the registered mixed gross-target/net-arm policy",
+      "support": "10 changed funded activated management states over10 distinct sessions and2 years; lot/capacity feasibility separately",
+      "title": "One fee-inclusive target and continuation clock",
+      "variations": 12
+    },
+    {
+      "axes": {
+        "campaign_fraction": [
+          0.25,
+          0.5,
+          1.0
+        ],
+        "contract": [
+          "ORIGINAL",
+          "ONE_NEARER",
+          "TWO_NEARER"
+        ],
+        "exit": [
+          "BANK",
+          "LEASE"
+        ]
+      },
+      "axis_order": [
+        "contract",
+        "campaign_fraction",
+        "exit"
+      ],
+      "controls": [
+        "ORIGINAL_SAME_ROOM",
+        "SAME_LOTS",
+        "SAME_SPEND_NEAREST_FEASIBLE",
+        "NO_VOLUME_UPLIFT"
+      ],
+      "id": "EN190",
+      "learning": "Whether additional capital buys better exposure instead of more copies of a cheap far strike; index-specific.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Original contract at same campaign allowance and exits; one-lot matched-distance control",
+      "support": "20 changed funded parent campaigns over2 years; no duplicate/alias inflation",
+      "title": "Affordable nearer-contract tradeoff",
+      "variations": 18
+    },
+    {
+      "axes": {
+        "giveback_fraction": [
+          0.25,
+          0.5
+        ],
+        "trim_fraction": [
+          0.25,
+          0.5
+        ],
+        "weak_reads": [
+          1,
+          2
+        ]
+      },
+      "axis_order": [
+        "giveback_fraction",
+        "weak_reads",
+        "trim_fraction"
+      ],
+      "controls": [
+        "NO_TRIM",
+        "FULL_EXIT_SAME_TRIGGER",
+        "PRICE_ONLY",
+        "NET_ONLY"
+      ],
+      "id": "EN191",
+      "learning": "Whether partial de-risking helps where full protective exits were inactive or sacrificed the runner.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same initial multi-lot position with no trim and full-exit at the same trigger",
+      "support": "10 changed funded activated management states over10 distinct sessions and2 years; lot/capacity feasibility separately",
+      "title": "Trim damage without discarding the tail",
+      "variations": 8
+    },
+    {
+      "axes": {
+        "core_cap": [
+          5000,
+          7500
+        ],
+        "wing_cap": [
+          1250,
+          2500
+        ],
+        "wing_contract": [
+          "SAME",
+          "ONE_OTM"
+        ]
+      },
+      "axis_order": [
+        "core_cap",
+        "wing_cap",
+        "wing_contract"
+      ],
+      "controls": [
+        "CORE_ONLY",
+        "ALL_CORE_SAME_CEILING",
+        "ALL_TAIL_SAME_CEILING",
+        "ONE_CONTRACT_SPLIT"
+      ],
+      "id": "EN192",
+      "learning": "Separate a short-hold income objective from rare tail exposure without short options or double budgets.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Identical banking core alone, then all capital in the original core",
+      "support": "20 changed funded parent campaigns over2 years; no duplicate/alias inflation",
+      "title": "A banking core and a separate long tail wing",
+      "variations": 8
+    },
+    {
+      "axes": {
+        "contract": [
+          "SAME",
+          "ONE_NEARER"
+        ],
+        "deadline_minutes": [
+          2,
+          5
+        ],
+        "initial_cap": [
+          2500,
+          5000
+        ],
+        "profit_fraction": [
+          0.5,
+          1.0
+        ]
+      },
+      "axis_order": [
+        "initial_cap",
+        "profit_fraction",
+        "deadline_minutes",
+        "contract"
+      ],
+      "controls": [
+        "BANK_ONLY",
+        "KEEP_ORIGINAL_MATCHED_TIME",
+        "LARGER_INITIAL_SAME_CEILING",
+        "NO_PROGRESS_PROOF"
+      ],
+      "id": "EN193",
+      "learning": "Whether actual cash release plus a fresh opportunity beats chasing an already expensive move.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Bank first winner and do nothing; matched hold-original and upfront larger controls",
+      "support": "10 changed funded activated management states over10 distinct sessions and2 years; lot/capacity feasibility separately",
+      "title": "Realized-profit-funded second wave",
+      "variations": 16
+    },
+    {
+      "axes": {
+        "base_cap": [
+          2500,
+          5000
+        ],
+        "strength": [
+          "EFFICIENCY",
+          "EFFICIENCY_NET"
+        ],
+        "strong_cap": [
+          7500,
+          10000
+        ]
+      },
+      "axis_order": [
+        "base_cap",
+        "strong_cap",
+        "strength"
+      ],
+      "controls": [
+        "FIXED_BASE",
+        "FIXED_HIGH",
+        "SHUFFLED_STATE_NULL",
+        "ONE_READ_LATE"
+      ],
+      "id": "EN194",
+      "learning": "Whether a simple causal state changes the value of an extra tranche; state strength is not calibrated confidence.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same admissions with fixed base size, and fixed high size",
+      "support": "20 changed funded parent campaigns over2 years; no duplicate/alias inflation",
+      "title": "Market state allocates size instead of rejecting the entry",
+      "variations": 8
+    },
+    {
+      "axes": {
+        "cash_ceiling": [
+          "FIXED10000",
+          "ONE_THIRD_FREE"
+        ],
+        "controller": [
+          "LEGACY_ABSOLUTE",
+          "PROPORTIONAL_4X",
+          "LIQUID_FLOOR20000"
+        ],
+        "profile": [
+          "BANK",
+          "LEASE",
+          "SCOUT_CENTRAL"
+        ]
+      },
+      "axis_order": [
+        "controller",
+        "cash_ceiling",
+        "profile"
+      ],
+      "controls": [
+        "LEGACY_SAME_PROFILE",
+        "EXACT_OLD_2500",
+        "FIXED_RISK_MATCHED_PATH",
+        "NO_SWEEP_DIAGNOSTIC"
+      ],
+      "id": "EN195",
+      "learning": "Quantify the growth/survival cost of the new ceiling; never disguise relaxed drawdown brakes as better signals.",
+      "primary_scope": [
+        "NIFTY",
+        "SENSEX"
+      ],
+      "stronger_comparator": "Same profile and cash ceiling with legacy absolute brakes; exact old2500 separately",
+      "support": "20 changed funded parent campaigns over2 years; per-index primary, covered union secondary only",
+      "title": "Wallet survival under higher daily allowance",
+      "variations": 18
+    }
+  ],
+  "gross_purchase_commitment_recycles": false,
+  "initial_wallet": 30000,
+  "max_buy_child_submissions": 6,
+  "max_buy_tranches_per_campaign": 3,
+  "max_development_nominations": 2,
+  "max_parent_campaigns": 2,
+  "maximum_initial_wallet_fraction": 0.3333333333333333,
+  "pending_and_partial_orders_reserve_cash": true,
+  "primary_default_controller": "LEGACY_ABSOLUTE",
+  "production_changes": false,
+  "profit_sweep": 0.5,
+  "qualification_on_old_history": false,
+  "schema": 1,
+  "sell_fee_escrow": "fixed child-order fees plus rounding; variable sales charges paid from proceeds only under a proved bound; actual cash includes every charge",
+  "source_result_commit": "3ec51d699c3445726c57a4e1546b020031b126dd",
+  "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+  "stop_can_release_premium_risk": false,
+  "total_variations": 156,
+  "unrealized_profit_can_fund_adds": false
+}

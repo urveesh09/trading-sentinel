@@ -1,0 +1,74 @@
+{
+  "cash_fraction_ceiling_before_book_brakes": [
+    {
+      "ceiling": 10000,
+      "opening_wallet": 30000
+    },
+    {
+      "ceiling": 6666.66,
+      "opening_wallet": 20000
+    },
+    {
+      "ceiling": 3333.33,
+      "opening_wallet": 10000
+    }
+  ],
+  "deployed": false,
+  "families": 10,
+  "grid_cells": 156,
+  "new_strategy_configurations_scored": 0,
+  "new_strategy_implemented": false,
+  "nif_lease": {
+    "changed_parents": 3,
+    "continuous_adverse": 22689.3,
+    "paired": 8417.55,
+    "paired_without_best": -48.66,
+    "parent": 14271.75
+  },
+  "normalized_lot_example": {
+    "entry": 7.7,
+    "exit": 149.1,
+    "gross": 9191.0,
+    "lot": 65,
+    "net": 9124.96,
+    "premium_multiple": 19.363636363636363,
+    "rows": [
+      {
+        "day_ceiling": 2500,
+        "lots": 4,
+        "reserve": 2120.9
+      },
+      {
+        "day_ceiling": 5000,
+        "lots": 9,
+        "reserve": 4742.53
+      },
+      {
+        "day_ceiling": 7500,
+        "lots": 14,
+        "reserve": 7364.16
+      },
+      {
+        "day_ceiling": 10000,
+        "lots": 19,
+        "reserve": 9985.78
+      }
+    ],
+    "warning": "Literal same-price reserve arithmetic only, no liquidity/execution or scaled-profit claim"
+  },
+  "phase": "PLAN_AND_PRIOR_EVIDENCE_ONLY",
+  "prior_ledger_records_rechecked": 8,
+  "prior_result_commit": "3ec51d699c3445726c57a4e1546b020031b126dd",
+  "prior_source_freeze": "PASS",
+  "production_access": false,
+  "provider_calls": 0,
+  "pushed": false,
+  "source_files": {
+    "docs/research/simulation/2026-11-23-expiry-en171/archive15.json": "5ed7c53a7ff38adec7984b02725f8cfe015e4fc5ee06cd7921ea5ea697549526",
+    "docs/research/simulation/2026-11-23-expiry-en181/LESSONS15_16.md": "9ecc4fe1bf764e1ba523194548cf52e6afa0ad03e9880ba62368afd1304f7ab9",
+    "docs/research/simulation/2026-11-23-expiry-en181/archive16.json": "c946e11f1e1d1bd57d7417298801793a84ee91a4bac61cd1bee72887d9cc0c03",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/evidence.py": "736e8a4f705afe73d4f8b825fe64c475a6f1ed7184cef16331188a1303f2e12a",
+    "docs/research/simulation/2026-11-23-expiry-en186-plan/families.json": "54067a6ce4ede891107ac3fdd2c6ba62dc7648d4fad9c33efecda2d35d8b09df"
+  },
+  "status": "PASS"
+}

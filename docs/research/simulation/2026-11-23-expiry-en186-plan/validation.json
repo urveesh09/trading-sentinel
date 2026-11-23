@@ -1,0 +1,11 @@
+{
+  "evidence_exit": 0,
+  "evidence_records": 8,
+  "final_manifest_validation_exit": 0,
+  "financial_score": false,
+  "first_error": "Relative/absolute path mismatch in the packaging command; resolved all plan paths, no strategy/source/rule change",
+  "first_manifest_validation_exit": 1,
+  "grid_cells": 156,
+  "phase": "PLAN_ONLY",
+  "status": "PASS"
+}

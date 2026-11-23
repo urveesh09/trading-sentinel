@@ -1,0 +1,2390 @@
+[
+  {
+    "family": "EN186",
+    "id": "EN186:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "ONE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "3057cf17129381a7eb87a977d578aa72af6d4f5ed90106c241c71111406117fd"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "ONE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "e2397614aab949f123f9faab52a82ad1b84c12e7aaa9877a8eba393b66bd910c"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "ONE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8d01a1670380b42ba8d7fd16e3ef480f0058f90e8dc711d5719da601bd5e367d"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "THREE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "1ac1cd47378b13f789c3f508f51b20a3cd156b7122819388d9b89e33330043c5"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "THREE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8b429b99c108473ec1f78f85312a4421dd5b94a15c4c4034b90cd724144cda67"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "THREE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "efc497b3f7e4a18f67b2e35be26ee85a30e7ea630685187215190e1c383a024b"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a2f2bafedbaa9a690c1da4a3b40713adefa6b3af38f3323acbd3ad44a6b159c0"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "92a1a424ba05df6e350d5080fd94f8c47be56cd7ea0e857def1c97b74f24d8b7"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 2500,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "75fb520fe59643189c9cbd24ed01085538cbf434e5400a3d9c699b1faa5a09b0"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "ONE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "54ba60a657402c1d0a9270019d338a72a5c60d74a855e3881ade0b53fa6442b5"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "ONE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "341dd1c0175831a72a99c1c974a9754ab119833f85cbe2f8385b51bc5319ef36"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "ONE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "394a851817c64c80518d3962433d40f8d32ea5cee44985e0de15e104c8ded625"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0013",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "THREE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "dd027391823ad42e84d25ce245d826548cef81ea5a198e99fd86823a3aa7cf37"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0014",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "THREE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "23cd991a49272204eac653166c0298db49b9f963e9ca3153af88dce163ea1b7e"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0015",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "THREE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ce965772341601898abb1d922bcfbd331bfa45aef44710f4b71682d812ff2092"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0016",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "802444c4993e8f9554cd11e7609d328c4fdab14b5a2466edb69fcf07313b0171"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0017",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "04aadc598d3460acb3fc4b490ee9bbef074491f8f2ce058bbd83b7d97bb93086"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0018",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 5000,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "95f7ba763f431b3a83a7918b149993d0462d62f2bbc78aedf7fc028c0e4638ab"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0019",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "ONE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9e7a8b6dedf01d3a149964291355cdea176a51aa69aca2e0225f0b505433efe4"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0020",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "ONE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a364a6bfe5644216340978afae539947a4ff0dec41016388ccf4a239efc6589b"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0021",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "ONE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b62824dd69c48643e924d39b71aaf937baf6169c02833a114db18816ee62fd1d"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0022",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "THREE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "e12e7e8fe9fa9d038a82b062af6a7f900cebe09915dd338da1221bfa25d63bfe"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0023",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "THREE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "907db68873001424284c7682767f53d5500851f1b20d590b284f1708481132a1"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0024",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "THREE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "af31642bf4c08a4621709d8ecb5fba10e9deb30edbd0ce168030ae9e86c7ee92"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0025",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "37d939b976b41555241b0a60e2513ce8bd95f10147bd17b1f8c84d3ff00dad75"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0026",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8cf9a854987b95085788670889e68fd6de5d136853170a0160bd5973f5b874ad"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0027",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 7500,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9e67053d85d2c19a6b82133522bb498f3a500564506ef2cfb530ef6a8034b4a8"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0028",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "ONE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "eb0525f04086fc38d4cff41ff94393a1c077314cb75cc9375b628a9cd54c5e4b"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0029",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "ONE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "1f9733d9bb2d621946d8a47afffb5da4603eacbe1c237ea1b7ddc87dda2ce478"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0030",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "ONE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ddc00b56bfe07328ae9acb6816e00d00221284cecdafeda7be260af83627b7db"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0031",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "THREE",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "912e5002fe0a0038811c625b79f2d750faba40c906ef4b70fb4cfa8e09d90ba0"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0032",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "THREE",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b110d2be25724126425f2bcaccd96aa86ddcb33b1167a065da59c9bcf3493c8a"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0033",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "THREE",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "dad4a12e538d72a693b494ecea43798c1c6b86cbf0e48404e867f8120bd7c232"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0034",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "NATIVE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "d8174f2ed4793b81a1c67199289fe2128d2e1e1d616422dea2e03f186066d79a"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0035",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "1eecdb9b39110857f8ec7d7c4c46e1944bca2ef85265cd46d42ea7599876eea6"
+  },
+  {
+    "family": "EN186",
+    "id": "EN186:0036",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "day_ceiling": 10000,
+      "lot_cap": "RESERVE_CAPACITY",
+      "parent": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "d17bf314e70ab78d78557d9c2f66b90b638500beea89157d417c9cd0f3dd3db8"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 0.5,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "0c49fc1ab7358836cfb8ad196c3c1c3e8ec0bbe7911b56303219df1a149929eb"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 0.5,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "32ed0a95a54ee6461d9383443d482c06f5fd560c51e4f8c2cc0236d0bd325ef8"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 0.5,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ae225258f6edb83b3566cf86fb758104db248fd89e50e5c8ba4e43c96c1ef866"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 0.5,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "fd4159bd4c57ff9b78178970a5eb6227267b5cc57b74277537fee61c1ca93e87"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 1.0,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "bf52db972d8976658b22fb3bacbfdebe41fbb25b4e92a2978f2cc343016d713c"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 1.0,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "7e8f020dcb9a07f71cffeb617a0b4d8a07581e0f7ff2870c1406e45d36a77f36"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 1.0,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "6a60223b4c31eef7bb5a5b1d1ff0192cc3c8f167c39b6f1a235872381164ce8f"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 1.0,
+      "initial_cap": 1250,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "196023f37e596dc344bfd1c3d55faaea0c89c0fee9cde13ded8b7e63f8324eb7"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 0.5,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a549ac51276ab28c1d0cc13b9694b82b0d5ee03c84004aced00b36e576bd2389"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 0.5,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8935f40d9f4a66826289483de03327009e41c24f510671b13843f01797fcd077"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 0.5,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a9c7910020712e39e3b1917bc7203d7d1047b618dbf56b99381084d26ed8397e"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 0.5,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "5b297070a4b350c7100d0d0c3139341cc0d2001cfc8a87047f32a1bdc11782f6"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0013",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 1.0,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "307f0fa986bae46ae48ab43430ef31bde1f2094613168de1ad3e99e083ca7157"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0014",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 1250,
+      "first_arm_R": 1.0,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "292804e51184ab1a06d6fa88dcceb8f3715ce72963cc21c2b58f4bade0897726"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0015",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 1.0,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "fbb3d0dad8f7bfee828b48869541ef19acdfd493a5b22536c5f8dc499e818d76"
+  },
+  {
+    "family": "EN187",
+    "id": "EN187:0016",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "add_cap": 2500,
+      "first_arm_R": 1.0,
+      "initial_cap": 2500,
+      "proof": "PRICE_NET_BREAK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "2edd664cf928ad8335b506949f6b5f4f6860048300388fb7885fe22bd178afe0"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.0,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "46633685476fb8fc752631c2d28997a8f564b4bbd0c4cb0ef02586dec0058289"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.0,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "1d5ec6bbaaad3f45551db133815f621ba769637dfed8734c99ed1336a5c1f9b7"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.0,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ebada9f7ff774ea0f79f11639a7c0756614a00304b63956fa9c4bb485bbabdc1"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.0,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8a32ff5c92adb9c9dee41e1f4bd34619e33c8c1af95839f7a2835a1fdc450000"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.5,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "55b4dfe978c22ae32a172caf1d938b89ef579aee41215a256aa1203c614792b4"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.5,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "89d48b6f2f8a40bd70300f122bcb12d96b73ff542c72fefcd48247c52cf55c0f"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.5,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "6020ba390ef2e62d6f6674787071a13f0fc1c8035b87095cac6a8ccac394d16f"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.3333333333333333,
+      "bank_net_R": 1.5,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "c11fd22ca83b626797b449fe8b0cde59a431ee39f6fff1ffe8bb2a8d364f39ee"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.0,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "255d80229be6d084f2a08df52db1f839750aac558e6e43a1dc9f084ef2e12b44"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.0,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "3319232cd36a02741ec2f486c303167946d94a0c03f4a5b24d589c53e8d70eb9"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.0,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "54e66582220006f394852d3181006d461be2e79860c2e3ddd2af3fec4390e143"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.0,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "71a8c582d11bd97d9e38a4c80a27a4046d6a01908f53027d3e3aa491d1d55add"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0013",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.5,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ab87594e686927def80df4d1d9a7432fded4d44c2492d1be5b8ea15ea26151a9"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0014",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.5,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ee178cc1696a696b87e07cf08d43e140c63524da98dee997a14a9c3257719b44"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0015",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.5,
+      "runner_exit": "LEASE_3_8",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8a7a5b9a40517c57071bd57e10203f06a494a2e9fe31daa48c6446ea8c775f59"
+  },
+  {
+    "family": "EN188",
+    "id": "EN188:0016",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "bank_fraction": 0.5,
+      "bank_net_R": 1.5,
+      "runner_exit": "CAP40",
+      "runner_floor_R": 0.25
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b17ede84cbc0841fdccbbdeabe85883f2272ccb1e4d88b90d3bb8ee2de1a0ec7"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "BANK_ALL",
+      "hysteresis_R": 0.0,
+      "net_target_R": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "c2277288d8d3de7fbeab29678110a06707a683a17a219a2e540fb59e0f8099a9"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "LEASE_AFTER_ARM",
+      "hysteresis_R": 0.0,
+      "net_target_R": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "4f1909da6f68f92039cef1d2a2b3819378b492bf1a03e0ef7fe1da1316b69cbd"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "BANK_ALL",
+      "hysteresis_R": 0.0,
+      "net_target_R": 1.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "737f479b2745406a3d66dfca0104567c8f99c74c34113aedbcd1d08690dfdf7e"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "LEASE_AFTER_ARM",
+      "hysteresis_R": 0.0,
+      "net_target_R": 1.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ef484e8e5f9a6584421574becd42f209b100c90a466ade8853acce8d92f3740a"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "BANK_ALL",
+      "hysteresis_R": 0.05,
+      "net_target_R": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "012656a68073365b3218b16f4a46d6f8367fb4d328ab2d7c8fb12bbe20519acb"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "LEASE_AFTER_ARM",
+      "hysteresis_R": 0.05,
+      "net_target_R": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "576b654f603bda4afae7e09575eedd898d39632b8ac1cbb5ecaeceaabb9b9faa"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "BANK_ALL",
+      "hysteresis_R": 0.05,
+      "net_target_R": 1.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "00ba5b6fa52b73ae53afda2c78547c4cff1cdbe16f8d144527939605c5c7e319"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "LEASE_AFTER_ARM",
+      "hysteresis_R": 0.05,
+      "net_target_R": 1.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "cb5c7988bd7538f248cdd46b76ef6dacac37391663391e09478b2c62a2a6298f"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "BANK_ALL",
+      "hysteresis_R": 0.1,
+      "net_target_R": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "81e9e4caa1fe066b7f7e281c8140e23ca52f8f9d23e222a65a62d6ad60e716e6"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "LEASE_AFTER_ARM",
+      "hysteresis_R": 0.1,
+      "net_target_R": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "baa32cf0e6b6c3a4369855759c81401263b7489f66e63fdcb4cde073bc007127"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "BANK_ALL",
+      "hysteresis_R": 0.1,
+      "net_target_R": 1.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a0651e8a0bd0add945f8bafd328e28446ea1f73734e76733e05c2cf4e586dcef"
+  },
+  {
+    "family": "EN189",
+    "id": "EN189:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "decision": "LEASE_AFTER_ARM",
+      "hysteresis_R": 0.1,
+      "net_target_R": 1.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "2f348d83559607c0b7260fee6c5a789037c091a93c4725b61858427a2dc133c6"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.25,
+      "contract": "ORIGINAL",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "3721b228fd55c66c9d2c01bdf38e3566df0b8e9db5b35dd51ddfd5be2a0be107"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.25,
+      "contract": "ORIGINAL",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "e04ea6c05024ba6fb0794edffd54de4ba60704fedc4251f3135b11f00bacdd84"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.5,
+      "contract": "ORIGINAL",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b3db1f7c5251c2b4131940af6b0ec95f8c042e711a090c88c037a4685b58297f"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.5,
+      "contract": "ORIGINAL",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b9ee0ea5b09c3b33368c437f0d0c3ebd09b69c47ccde05ab42a1e965f46f63bc"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 1.0,
+      "contract": "ORIGINAL",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "110b62a11ebead8927c4e7b622f882c1e13eeb3ec6713b8cafa11fb8a352a12a"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 1.0,
+      "contract": "ORIGINAL",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "7caf044e60ed47836febead775c64f849d77535bdc760b1af37ab4af780cbe1a"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.25,
+      "contract": "ONE_NEARER",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a88159beac611b1a3f412bf1c22013a69386bb7b0c6e77a44eb91f08245bc94f"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.25,
+      "contract": "ONE_NEARER",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "75de5beb14e9999eea2f8c09b9535d42c3656a567e5b6d4625feaa6514231e77"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.5,
+      "contract": "ONE_NEARER",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "f2244c124285b5a0fd394b2c978d15ee1f0dfa064a610289fe11993fdcac6da0"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.5,
+      "contract": "ONE_NEARER",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "42240bff3d1c18605320dbc11b176374c5dbd3db9ead0b8036e5f99ae66e38f9"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 1.0,
+      "contract": "ONE_NEARER",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "67dec84f82ed20bbf841c3ff55f6793b61e3a661ef56d09c6ddc2c7966167577"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 1.0,
+      "contract": "ONE_NEARER",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "56761ef1388955813c7ebdd4b39df85c0f029487801455361aa869ad4a16cbcc"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0013",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.25,
+      "contract": "TWO_NEARER",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9ee23777d3d2f5da776809fd511bb5f9ff21bf3ed7a0b49f5a028f5c5f67cbe2"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0014",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.25,
+      "contract": "TWO_NEARER",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "acfed3fa80a994f51ba0ba1f44bae7331125f6e04d8fcbb072baed6554330b54"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0015",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.5,
+      "contract": "TWO_NEARER",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "f5dcf77e157a7d8a86e59ab4df5f12b199c017eea6754be93291228f8d9aea0e"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0016",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 0.5,
+      "contract": "TWO_NEARER",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "07e98ce323fa2723fd6788f1ec2a79df66a73f0b82683dc41826ec6342185a2f"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0017",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 1.0,
+      "contract": "TWO_NEARER",
+      "exit": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "573056c4a606a5ffadc79b357f8d4257953c5db909d63e4a0bd832e43843ecd5"
+  },
+  {
+    "family": "EN190",
+    "id": "EN190:0018",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "campaign_fraction": 1.0,
+      "contract": "TWO_NEARER",
+      "exit": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "4f710ec992b64232dd194e0650b2bfb0ccb7fce531a3908be64b0d367dff8972"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.25,
+      "trim_fraction": 0.25,
+      "weak_reads": 1
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "82a129eea15850f56caba315f53aad38b5c05822127747c3a107db4a1a1f08f2"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.25,
+      "trim_fraction": 0.5,
+      "weak_reads": 1
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "e6cac51a0301b3fa6b2dae22700f74903d77ee157bea235eacbda6e7ba7c9da7"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.25,
+      "trim_fraction": 0.25,
+      "weak_reads": 2
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "867f63c17e62a7624894745b8a1fd0e1e3cc05e6155491f1f24c64873aba8128"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.25,
+      "trim_fraction": 0.5,
+      "weak_reads": 2
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "699ac4fafd55c13b7f85f3614a9068fd16a002ef8b00a6ad4994c0a66cc8072c"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.5,
+      "trim_fraction": 0.25,
+      "weak_reads": 1
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a006ee44717632961abe70df6b643e7f2bfdcdfefa1965b2c698b1732cc97bc4"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.5,
+      "trim_fraction": 0.5,
+      "weak_reads": 1
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "e390b8af60ce812e3869a7383d10655593ac8e49e60428f960b92ae83f146f09"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.5,
+      "trim_fraction": 0.25,
+      "weak_reads": 2
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "300a12569518e971d45c7ceb4e346cbbd11e9e6fe232a575d21a1b3dd00d4525"
+  },
+  {
+    "family": "EN191",
+    "id": "EN191:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "giveback_fraction": 0.5,
+      "trim_fraction": 0.5,
+      "weak_reads": 2
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9703609fe64d09e4d5ecafa6e582a4a80297b5b900c887dd48a15057d2566ebc"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 5000,
+      "wing_cap": 1250,
+      "wing_contract": "SAME"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "00611bff9d174df1f803f7712f487f6459c8d8b8d1442f14d136a87e134fe6f4"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 5000,
+      "wing_cap": 1250,
+      "wing_contract": "ONE_OTM"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "d00d570d21e74368fa0030ecf6955e5454ca859194498e2fc645e909d6e7fe49"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 5000,
+      "wing_cap": 2500,
+      "wing_contract": "SAME"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b47984f1f864734d4fa748c12a9dcf57941ac524925daa71af4b5da012e6a4f7"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 5000,
+      "wing_cap": 2500,
+      "wing_contract": "ONE_OTM"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "40144d723d5a23044bb4e1c2350ca470012b8112ac5b1a52be82ae7e58b22a1e"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 7500,
+      "wing_cap": 1250,
+      "wing_contract": "SAME"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ea728b246202cb51facb6e77f96548ff192e06a0da7b5d315958d6958761de4b"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 7500,
+      "wing_cap": 1250,
+      "wing_contract": "ONE_OTM"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "6d071c11800bab5c0c5bf3e905082895e7835d303a8f960c45b462d26ecb13e5"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 7500,
+      "wing_cap": 2500,
+      "wing_contract": "SAME"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "09e4fa2e87e17cb255e49af75a2b87af96ae03764091772f511000a0981ab13f"
+  },
+  {
+    "family": "EN192",
+    "id": "EN192:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "core_cap": 7500,
+      "wing_cap": 2500,
+      "wing_contract": "ONE_OTM"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "eed17c4bdd23d09d791944539d5abc59468c44ad202c8165b4ea2e30ec4f25a5"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 2,
+      "initial_cap": 2500,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b06b15d2baa0dee79f1f9c7114b6267c2305470937496f4053b991e9001ccec5"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 2,
+      "initial_cap": 2500,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "52b2a48812d23626b2a68716190d958b29413ae1ec9b4ec1518995c5563c96c0"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 5,
+      "initial_cap": 2500,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "c19a0d8797e68488e08b7477c51ec00c5802a29ece03d52694bd427c534f514d"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 5,
+      "initial_cap": 2500,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "0cffc7dadd7ff58a6251e005581df6c10e028552e649cd44aa993a02fbcd200e"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 2,
+      "initial_cap": 2500,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "da2043fb0f7486166841639c873fea90375318677b33d38078037253e6d924b5"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 2,
+      "initial_cap": 2500,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "5161f58dbf60c5f76a440e767e4ceb1c077f67bd9d0ae91c9aa37c13223abe33"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 5,
+      "initial_cap": 2500,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "05a5c41bc879e708404cc05a8cd5f9e63aa301fc4de17c6a855e6e06a0eefdca"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 5,
+      "initial_cap": 2500,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "2291553e5e08735a4365b7a854d998c2a81c6695b7d0aaac2124463acfa02702"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 2,
+      "initial_cap": 5000,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "05000d0bab8770839689614383236d8626de5c52fa54f1a0dc26194f4bf8461a"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 2,
+      "initial_cap": 5000,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "39b9bda11669b1992b5f8da8b4de8e8c4e12b3148927f9323baf47b2733177a1"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 5,
+      "initial_cap": 5000,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "df2fd37373a11d0090d0cf2d359d4d4804a8f4c16d4a7aa2182de2ba21df89f5"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 5,
+      "initial_cap": 5000,
+      "profit_fraction": 0.5
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "5539eba084091e82aca54be15c1749c3380d1565ccf3cd21234096a0dcc9afe8"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0013",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 2,
+      "initial_cap": 5000,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "865ffec2e45ae7456345c778ca267cb594892c47d3ae1271774f4f609916a4f5"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0014",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 2,
+      "initial_cap": 5000,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "14fc62c26d018f69d3822f94ceccad8c3ebe81c19db10a3f81919cc16c45117a"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0015",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "SAME",
+      "deadline_minutes": 5,
+      "initial_cap": 5000,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a8895b492a495d5b7acde9bafe88e8b4604aaacf63e25ffc269e445b7b174f0a"
+  },
+  {
+    "family": "EN193",
+    "id": "EN193:0016",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "contract": "ONE_NEARER",
+      "deadline_minutes": 5,
+      "initial_cap": 5000,
+      "profit_fraction": 1.0
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "60e41c55d9e0e469afd38bd216fafb9664144ec5d0c07d731fa716451169f9dc"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 2500,
+      "strength": "EFFICIENCY",
+      "strong_cap": 7500
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "4822b7091138db87c8cf0351b399b80e28afb849b1db839e4c7588d22410436c"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 2500,
+      "strength": "EFFICIENCY_NET",
+      "strong_cap": 7500
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "82b30a635016a67ff9444c780270db2afa16b4652326e1a0fb4366aeb7b6947f"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 2500,
+      "strength": "EFFICIENCY",
+      "strong_cap": 10000
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "994f998a015e90f4f0878563aa30d3dc1ddf7e8a3bbb2675058ea0dfec67c405"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 2500,
+      "strength": "EFFICIENCY_NET",
+      "strong_cap": 10000
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "dfaadccba26c91af933747ffbf9316c2774ee850aba83e2ece2cc4573c4c37d8"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 5000,
+      "strength": "EFFICIENCY",
+      "strong_cap": 7500
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "5db59ac9835dd1ee0005351ec1fb45fa70637e29af8c2482f06b8cfc6848c01a"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 5000,
+      "strength": "EFFICIENCY_NET",
+      "strong_cap": 7500
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a77a5a30b0e7e1933bf156d6d9ea9df200095357b1be740de58dfefbcda8c219"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 5000,
+      "strength": "EFFICIENCY",
+      "strong_cap": 10000
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "c673aa8c0e1126bbcd1373f44514d6c492106debbf796ac671ea3a5d4e900f14"
+  },
+  {
+    "family": "EN194",
+    "id": "EN194:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "base_cap": 5000,
+      "strength": "EFFICIENCY_NET",
+      "strong_cap": 10000
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "d705cdd19c0d44f7fee8b6bfb6919e5e172ae925fec845d1865ed31b7dc7c60f"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0001",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "LEGACY_ABSOLUTE",
+      "profile": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "f354f5f4fc568fa42ef4e087c3b95b5928e167f9c0acf79e7756bc7d92c07b5f"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0002",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "LEGACY_ABSOLUTE",
+      "profile": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "16a313c7bd714d3c17e8487239fa57ade2df93f1eea9d588fddd38c2affca324"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0003",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "LEGACY_ABSOLUTE",
+      "profile": "SCOUT_CENTRAL"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "abe59fddcc9f2f9069af6b62f0331661f6003eb1f9f37165ac4e30bf2f05624d"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0004",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "LEGACY_ABSOLUTE",
+      "profile": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "969982643ebe3cfae1c22d07c4e7d555186845d5d507baa1168840903cbbd80a"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0005",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "LEGACY_ABSOLUTE",
+      "profile": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8187c92cd809be7f3090b993ab6e6dc52c44fa797f0bd8434c817da2a2844ee9"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0006",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "LEGACY_ABSOLUTE",
+      "profile": "SCOUT_CENTRAL"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "95581d3751b732f6b2c19b34009572d90dd29dd187c14f4da7bd3c2f8ce4ca0a"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0007",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "PROPORTIONAL_4X",
+      "profile": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9dcaa8bf56f250ccade21ad0c8268aaa0a023418d5ce1efe096ff2f4d2b4b254"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0008",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "PROPORTIONAL_4X",
+      "profile": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9fb974aa942bb74edc5e453aa350aec5a77f146d88a77025b88455e43e4e021f"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0009",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "PROPORTIONAL_4X",
+      "profile": "SCOUT_CENTRAL"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "2ee013eb19f6a18a82c993545240ba137b767fe0ca4d14729cf147556cf77fdf"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0010",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "PROPORTIONAL_4X",
+      "profile": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "a80aeab5faa0afa7584b889e27ef45560ecaecfbceabb5fbe8b0cae28d884975"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0011",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "PROPORTIONAL_4X",
+      "profile": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "19ee892f3e3e8a84269916a4fdf818f85a9b8a6f1274fc16583380b784d338e1"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0012",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "PROPORTIONAL_4X",
+      "profile": "SCOUT_CENTRAL"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "ab377b1c374379a10a2345cba042662a1500c5f51f322afa79f46835ddd861fe"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0013",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "LIQUID_FLOOR20000",
+      "profile": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "20393d6fe468d3e916185d2cdc0b6dac636f33800479f189547c530603753158"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0014",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "LIQUID_FLOOR20000",
+      "profile": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "cef05f006d9aaca9b61b05e1c40d247ab7568c5dfc8f8d719498fd0f39a3df8c"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0015",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "FIXED10000",
+      "controller": "LIQUID_FLOOR20000",
+      "profile": "SCOUT_CENTRAL"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "b6d041c9ac3df8a4800190c1b3d12aefe846fc1919bafa7357df8f0ea394135f"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0016",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "LIQUID_FLOOR20000",
+      "profile": "BANK"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "8a7f79c03cba59d11a496ce97122b7d785f0c5243ea971bf3924ed3e860c73ae"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0017",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "LIQUID_FLOOR20000",
+      "profile": "LEASE"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "5805b084dbc4ee34a26cede6923ee3a016b55146c7a69c18dc86b9fedf8900ca"
+  },
+  {
+    "family": "EN195",
+    "id": "EN195:0018",
+    "primary_scope": [
+      "NIFTY",
+      "SENSEX"
+    ],
+    "settings": {
+      "cash_ceiling": "ONE_THIRD_FREE",
+      "controller": "LIQUID_FLOOR20000",
+      "profile": "SCOUT_CENTRAL"
+    },
+    "status": "NOT_IMPLEMENTED",
+    "syntactic_signature": "9b72b1741aece554f2cb70892611abbb79c91b5d4f8845db7a8f34aaa96e39f7"
+  }
+]
