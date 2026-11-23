@@ -1,3 +1,22 @@
+<!-- EN171_180_CANONICAL_FIX_BEGIN -->
+## November23 — late-control cache distinction corrected before its score
+
+Source review before financial inspection found176 LATE_ONLY's second trade
+can differ by late_permission after a first late loss. Canonical identity now
+retains that field. No strategy rule,parameter,data,risk or screen change.
+40 tests pass,including an explicit second-late-trade regression. Original
+freeze retained; canonical-correction15.json binds exact changes and42 completed
+171 ledger hashes/signatures. The verified own research worker was intentionally
+stopped(exit1); same checkpoint/started marker resumes,not a fresh experiment.
+
+Run:docs/research/simulation/2026-11-23-expiry-en171/README.md.
+434 configs/381 canonical signatures;4329 original parity arm-days still apply.
+Next: corrected-source commit/check, resumed score, independent verification,
+anatomy/components/lessons. No financial outcomes inspected to tune this fix.
+No runtime/config/migration,capital/registration,normal F&O,Production,provider,
+push or deployment change. Atlas315 modules unchanged; dirty tails preserved.
+<!-- EN171_180_CANONICAL_FIX_END -->
+
 <!-- EN171_180_SOURCE_FREEZE_BEGIN -->
 ## November23 — EN171–EN180 implemented and frozen before scoring
 

@@ -26,6 +26,11 @@ class Registry(unittest.TestCase):
         with self.assertRaises(ValueError):E.run_day(tape(),cell('EN179'))
     def test_safe_aliases(self):
         a=next(c for c in F.registry() if c.id=='EN175:0001:NO_RETRY');self.assertEqual(F.signature(a),F.signature(cfg(parent='AUTO')))
+    def test_late_only_permissions_not_an_alias_after_a_loss(self):
+        cs=[c for c in F.registry() if c.family=='EN176' and c.settings.get('control')=='LATE_ONLY'];a=next(c for c in cs if c.settings['late_permission']=='ALWAYS');b=next(c for c in cs if c.settings['late_permission']=='DAY_NONNEGATIVE')
+        self.assertNotEqual(F.signature(a),F.signature(b))
+        t=tape();i=ii(t,885);t.base14['N'][i]=1;s=E.initial();s['closed']=[dict(net=-100.)]
+        self.assertIsNotNone(P.decision(t,i,a,s,2500));self.assertIsNone(P.decision(t,i,b,s,2500))
 
 class Clocks(unittest.TestCase):
     def test_age_from_fill_open_not_row_count(self):

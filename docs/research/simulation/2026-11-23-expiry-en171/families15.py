@@ -57,6 +57,6 @@ def signature(c):
     if f=='EN172' and ctl=='STRUCTURE_ONLY':x.pop('peak_keep',None)
     if f=='EN175' and ctl=='NO_PROOF':x.pop('retry_proof',None)
     if f=='EN176' and ctl=='EARLY_ONLY':x.pop('late_permission',None)
-    if f=='EN176' and ctl=='LATE_ONLY':x={'control':ctl}
+    if f=='EN176' and ctl=='LATE_ONLY':x={'control':ctl,'late_permission':x['late_permission']}
     if f=='EN177' and ctl=='BANK':x={'control':ctl}
     return json.dumps([f,x,b],sort_keys=True,separators=(',',':'))
