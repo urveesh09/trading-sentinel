@@ -1,3 +1,17 @@
+<!-- EN261_EN273_PROPOSAL_COMPLETE -->
+## 2026-11-24 next expiry research proposal (Dev only)
+
+Reviewed round24 source,75 completion-bound artifacts,three existing trade cash/fee sums and raw
+signal inputs;prior executable/input freeze still verifies. New proposal:EN261-EN270 ten families
+(77 cells),conditional EN271-EN273(16 cells),EN274/275 reserved. See
+`docs/research/simulation/2026-11-24-expiry-en261-proposal/FAMILIES_EN261_EN273.md` and REVIEW25.md.
+Focus:executable triggers,entry-dependent locks,soft-warning versus hard safety,thesis damage,
+lease progress,entry cost,common master events/information quality,bounded order retry and strict
+portfolio integration. Proposal validation passes. No new executable strategies or financial
+scores;all supplied native dates remain exposed development. Implementation and executable freeze
+are the next phase. Normal F&O/expiry runtime and Production unchanged;no acquisition,export,push
+or deployment. Documentation-only,no migration/configuration impact;other working edits preserved.
+
 <!-- EN246_EN260_RESULTS_COMPLETE -->
 ## 2026-11-24 EN246-EN260 completed offline study (Dev only)
 

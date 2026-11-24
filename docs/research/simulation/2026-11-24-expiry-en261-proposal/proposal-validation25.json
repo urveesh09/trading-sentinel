@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "Proposal/source review only",
+  "core_families": 10,
+  "core_cells": 77,
+  "conditional_families": 3,
+  "conditional_cells": 16,
+  "unique_ids": 93,
+  "prior_executable_and_input_freeze_verified": true,
+  "utf8_links_and_tables": "PASS",
+  "new_financial_score": false,
+  "files": {
+    "FAMILIES_EN261_EN273.md": "894e01f1e96b5d4d7579aad13d8c4ec2daade0a35fe270022de63565a9970be6",
+    "family-grids25.json": "7d47675604bf18a8c6dcc9f28f890824b539409865325f61fe532aaff167b81f",
+    "PLAN25.md": "0cb92fb8357a250df480ffe668231888a136e13ffefba91a5cb0c9c9b20083f4",
+    "README.md": "550ba7a14cd93c09f2b00ef6d017e8d08ab7429fb00bf7b0fcca1d1031b4cfbb",
+    "review-check25.json": "f7c821505c5a3dae6b4b82ab93796e53f4ace2246a6b716a5a0f6092c4174de1",
+    "REVIEW25.md": "f622d86d45e38f58f06cf436e841911deab9f4165924b2f6aab870a49359f2c2",
+    "signal-inspection25.json": "54779d7d632e973df8d1912e2c8e1c6e0f4dba397502a6227c13cfc9397a4921",
+    "SOURCES25.md": "8cad25a9d58542d39ecb5b144ebba2a2d1c01ded2d03660160b812c3d44bde2f"
+  }
+}

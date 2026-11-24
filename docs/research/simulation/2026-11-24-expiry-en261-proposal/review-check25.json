@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "scope": "Prior-artifact hashes,existing-ledger arithmetic and read-only signal inputs;not a rerun of every strategy",
+  "parent_result_commit": "bc45f27bcb655608dff1ffd3747079697ff9e511",
+  "parent_artifacts_verified": 75,
+  "parent_completion_sha256": "d00e0b243ef69cfc9715df3d6c459e0756889e6fb0e3aeac4569f4e919c5fb76",
+  "ledger_sha256": "c3bd53c0f90d6aae59a9801e4121507e4eb3216f5afb74e18f0c71acb9f3941e",
+  "cases": [
+    {
+      "underlying": "NIFTY",
+      "date": "2026-11-17",
+      "net": 245.14,
+      "events": [
+        {
+          "cash": 2877661,
+          "cid": 1,
+          "decision_i": 13938,
+          "fees": 2414,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 13941,
+          "j": 22,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 119925,
+          "price": 18.45,
+          "side": "BUY"
+        },
+        {
+          "cash": 3024514,
+          "decision_i": 14403,
+          "fees": 2647,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 14406,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 149500,
+          "price": 23.0,
+          "reason": "TRAIL",
+          "side": "SELL"
+        }
+      ]
+    },
+    {
+      "underlying": "SENSEX",
+      "date": "2026-11-19",
+      "net": 2016.09,
+      "events": [
+        {
+          "cash": 2788553,
+          "cid": 1,
+          "decision_i": 17673,
+          "fees": 2447,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17676,
+          "j": 39,
+          "lots": 2,
+          "pid": "C1:0",
+          "premium": 209000,
+          "price": 52.25,
+          "side": "BUY"
+        },
+        {
+          "cash": 3201609,
+          "decision_i": 19118,
+          "fees": 3144,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 19121,
+          "lots": 2,
+          "pid": "C1:0",
+          "premium": 416200,
+          "price": 104.05,
+          "reason": "LEASE_END15",
+          "side": "SELL"
+        }
+      ]
+    },
+    {
+      "underlying": "NIFTY",
+      "date": "2026-11-23",
+      "net": -510.87,
+      "events": [
+        {
+          "cash": 2868882,
+          "cid": 1,
+          "decision_i": 16878,
+          "fees": 2418,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 16881,
+          "j": 5,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 128700,
+          "price": 19.8,
+          "side": "BUY"
+        },
+        {
+          "cash": 2948913,
+          "decision_i": 17313,
+          "fees": 2519,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17316,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 82550,
+          "price": 12.7,
+          "reason": "STOP",
+          "side": "SELL"
+        }
+      ]
+    }
+  ],
+  "signal_inspection_sha256": "54779d7d632e973df8d1912e2c8e1c6e0f4dba397502a6227c13cfc9397a4921",
+  "new_financial_score": false
+}

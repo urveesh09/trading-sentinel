@@ -1,0 +1,997 @@
+{
+  "status": "PROPOSAL_NOT_IMPLEMENTED_NOT_SCORED",
+  "parent_result_commit": "bc45f27bcb655608dff1ffd3747079697ff9e511",
+  "core_families": 10,
+  "conditional_families": 3,
+  "core_parameter_cells": 77,
+  "conditional_parameter_cells": 16,
+  "controls_and_stresses_not_counted_as_independent_discoveries": true,
+  "reserved_slots": [
+    274,
+    275
+  ],
+  "source_policy": "Freeze executable settings/code/data before financial scoring;all existing dates exposed",
+  "families": [
+    {
+      "family": 261,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "mode": [
+          "BAR_ORIGINAL",
+          "QUOTE_TRIGGER_BAR_FILL",
+          "QUOTE_TRIGGER_DEPTH_FILL"
+        ],
+        "additional_entry_delay_s": [
+          0,
+          1,
+          5
+        ]
+      },
+      "central_hypothesis": {
+        "mode": "QUOTE_TRIGGER_DEPTH_FILL",
+        "additional_entry_delay_s": 0
+      },
+      "cells": [
+        {
+          "id": "EN261:0001",
+          "parameters": {
+            "mode": "BAR_ORIGINAL",
+            "additional_entry_delay_s": 0
+          }
+        },
+        {
+          "id": "EN261:0002",
+          "parameters": {
+            "mode": "BAR_ORIGINAL",
+            "additional_entry_delay_s": 1
+          }
+        },
+        {
+          "id": "EN261:0003",
+          "parameters": {
+            "mode": "BAR_ORIGINAL",
+            "additional_entry_delay_s": 5
+          }
+        },
+        {
+          "id": "EN261:0004",
+          "parameters": {
+            "mode": "QUOTE_TRIGGER_BAR_FILL",
+            "additional_entry_delay_s": 0
+          }
+        },
+        {
+          "id": "EN261:0005",
+          "parameters": {
+            "mode": "QUOTE_TRIGGER_BAR_FILL",
+            "additional_entry_delay_s": 1
+          }
+        },
+        {
+          "id": "EN261:0006",
+          "parameters": {
+            "mode": "QUOTE_TRIGGER_BAR_FILL",
+            "additional_entry_delay_s": 5
+          }
+        },
+        {
+          "id": "EN261:0007",
+          "parameters": {
+            "mode": "QUOTE_TRIGGER_DEPTH_FILL",
+            "additional_entry_delay_s": 0
+          }
+        },
+        {
+          "id": "EN261:0008",
+          "parameters": {
+            "mode": "QUOTE_TRIGGER_DEPTH_FILL",
+            "additional_entry_delay_s": 1
+          }
+        },
+        {
+          "id": "EN261:0009",
+          "parameters": {
+            "mode": "QUOTE_TRIGGER_DEPTH_FILL",
+            "additional_entry_delay_s": 5
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 262,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "anchor": [
+          "ACTUAL_FILL",
+          "DECISION_REFERENCE"
+        ],
+        "uplift": [
+          0,
+          0.05,
+          0.1
+        ]
+      },
+      "central_hypothesis": {
+        "anchor": "DECISION_REFERENCE",
+        "uplift": 0.1
+      },
+      "cells": [
+        {
+          "id": "EN262:0001",
+          "parameters": {
+            "anchor": "ACTUAL_FILL",
+            "uplift": 0
+          }
+        },
+        {
+          "id": "EN262:0002",
+          "parameters": {
+            "anchor": "ACTUAL_FILL",
+            "uplift": 0.05
+          }
+        },
+        {
+          "id": "EN262:0003",
+          "parameters": {
+            "anchor": "ACTUAL_FILL",
+            "uplift": 0.1
+          }
+        },
+        {
+          "id": "EN262:0004",
+          "parameters": {
+            "anchor": "DECISION_REFERENCE",
+            "uplift": 0
+          }
+        },
+        {
+          "id": "EN262:0005",
+          "parameters": {
+            "anchor": "DECISION_REFERENCE",
+            "uplift": 0.05
+          }
+        },
+        {
+          "id": "EN262:0006",
+          "parameters": {
+            "anchor": "DECISION_REFERENCE",
+            "uplift": 0.1
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 263,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "confirmation_s": [
+          0,
+          2,
+          5
+        ],
+        "buffer_noise": [
+          0,
+          0.5,
+          1.0
+        ]
+      },
+      "central_hypothesis": {
+        "confirmation_s": 2,
+        "buffer_noise": 0.5
+      },
+      "cells": [
+        {
+          "id": "EN263:0001",
+          "parameters": {
+            "confirmation_s": 0,
+            "buffer_noise": 0
+          }
+        },
+        {
+          "id": "EN263:0002",
+          "parameters": {
+            "confirmation_s": 0,
+            "buffer_noise": 0.5
+          }
+        },
+        {
+          "id": "EN263:0003",
+          "parameters": {
+            "confirmation_s": 0,
+            "buffer_noise": 1.0
+          }
+        },
+        {
+          "id": "EN263:0004",
+          "parameters": {
+            "confirmation_s": 2,
+            "buffer_noise": 0
+          }
+        },
+        {
+          "id": "EN263:0005",
+          "parameters": {
+            "confirmation_s": 2,
+            "buffer_noise": 0.5
+          }
+        },
+        {
+          "id": "EN263:0006",
+          "parameters": {
+            "confirmation_s": 2,
+            "buffer_noise": 1.0
+          }
+        },
+        {
+          "id": "EN263:0007",
+          "parameters": {
+            "confirmation_s": 5,
+            "buffer_noise": 0
+          }
+        },
+        {
+          "id": "EN263:0008",
+          "parameters": {
+            "confirmation_s": 5,
+            "buffer_noise": 0.5
+          }
+        },
+        {
+          "id": "EN263:0009",
+          "parameters": {
+            "confirmation_s": 5,
+            "buffer_noise": 1.0
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 264,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "damage_noise": [
+          0.5,
+          1.0,
+          1.5
+        ],
+        "confirmation_s": [
+          0,
+          5
+        ]
+      },
+      "central_hypothesis": {
+        "damage_noise": 1.0,
+        "confirmation_s": 5
+      },
+      "cells": [
+        {
+          "id": "EN264:0001",
+          "parameters": {
+            "damage_noise": 0.5,
+            "confirmation_s": 0
+          }
+        },
+        {
+          "id": "EN264:0002",
+          "parameters": {
+            "damage_noise": 0.5,
+            "confirmation_s": 5
+          }
+        },
+        {
+          "id": "EN264:0003",
+          "parameters": {
+            "damage_noise": 1.0,
+            "confirmation_s": 0
+          }
+        },
+        {
+          "id": "EN264:0004",
+          "parameters": {
+            "damage_noise": 1.0,
+            "confirmation_s": 5
+          }
+        },
+        {
+          "id": "EN264:0005",
+          "parameters": {
+            "damage_noise": 1.5,
+            "confirmation_s": 0
+          }
+        },
+        {
+          "id": "EN264:0006",
+          "parameters": {
+            "damage_noise": 1.5,
+            "confirmation_s": 5
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 265,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "renewal_minutes": [
+          2,
+          4,
+          8
+        ],
+        "progress_noise": [
+          0,
+          0.5
+        ]
+      },
+      "central_hypothesis": {
+        "renewal_minutes": 4,
+        "progress_noise": 0.5
+      },
+      "cells": [
+        {
+          "id": "EN265:0001",
+          "parameters": {
+            "renewal_minutes": 2,
+            "progress_noise": 0
+          }
+        },
+        {
+          "id": "EN265:0002",
+          "parameters": {
+            "renewal_minutes": 2,
+            "progress_noise": 0.5
+          }
+        },
+        {
+          "id": "EN265:0003",
+          "parameters": {
+            "renewal_minutes": 4,
+            "progress_noise": 0
+          }
+        },
+        {
+          "id": "EN265:0004",
+          "parameters": {
+            "renewal_minutes": 4,
+            "progress_noise": 0.5
+          }
+        },
+        {
+          "id": "EN265:0005",
+          "parameters": {
+            "renewal_minutes": 8,
+            "progress_noise": 0
+          }
+        },
+        {
+          "id": "EN265:0006",
+          "parameters": {
+            "renewal_minutes": 8,
+            "progress_noise": 0.5
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 266,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "max_entry_noise": [
+          0.25,
+          0.5,
+          1.0
+        ],
+        "fractional_cap": [
+          0.02,
+          0.04,
+          0.08
+        ]
+      },
+      "central_hypothesis": {
+        "max_entry_noise": 0.5,
+        "fractional_cap": 0.04
+      },
+      "cells": [
+        {
+          "id": "EN266:0001",
+          "parameters": {
+            "max_entry_noise": 0.25,
+            "fractional_cap": 0.02
+          }
+        },
+        {
+          "id": "EN266:0002",
+          "parameters": {
+            "max_entry_noise": 0.25,
+            "fractional_cap": 0.04
+          }
+        },
+        {
+          "id": "EN266:0003",
+          "parameters": {
+            "max_entry_noise": 0.25,
+            "fractional_cap": 0.08
+          }
+        },
+        {
+          "id": "EN266:0004",
+          "parameters": {
+            "max_entry_noise": 0.5,
+            "fractional_cap": 0.02
+          }
+        },
+        {
+          "id": "EN266:0005",
+          "parameters": {
+            "max_entry_noise": 0.5,
+            "fractional_cap": 0.04
+          }
+        },
+        {
+          "id": "EN266:0006",
+          "parameters": {
+            "max_entry_noise": 0.5,
+            "fractional_cap": 0.08
+          }
+        },
+        {
+          "id": "EN266:0007",
+          "parameters": {
+            "max_entry_noise": 1.0,
+            "fractional_cap": 0.02
+          }
+        },
+        {
+          "id": "EN266:0008",
+          "parameters": {
+            "max_entry_noise": 1.0,
+            "fractional_cap": 0.04
+          }
+        },
+        {
+          "id": "EN266:0009",
+          "parameters": {
+            "max_entry_noise": 1.0,
+            "fractional_cap": 0.08
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 267,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "future_window_s": [
+          5,
+          15,
+          30
+        ],
+        "opposition_noise_band": [
+          0,
+          0.25
+        ],
+        "fallback": [
+          "INDEX_ONLY",
+          "INDEX_OPTIONS"
+        ]
+      },
+      "central_hypothesis": {
+        "future_window_s": 5,
+        "opposition_noise_band": 0.25,
+        "fallback": "INDEX_OPTIONS"
+      },
+      "cells": [
+        {
+          "id": "EN267:0001",
+          "parameters": {
+            "future_window_s": 5,
+            "opposition_noise_band": 0,
+            "fallback": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN267:0002",
+          "parameters": {
+            "future_window_s": 5,
+            "opposition_noise_band": 0,
+            "fallback": "INDEX_OPTIONS"
+          }
+        },
+        {
+          "id": "EN267:0003",
+          "parameters": {
+            "future_window_s": 5,
+            "opposition_noise_band": 0.25,
+            "fallback": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN267:0004",
+          "parameters": {
+            "future_window_s": 5,
+            "opposition_noise_band": 0.25,
+            "fallback": "INDEX_OPTIONS"
+          }
+        },
+        {
+          "id": "EN267:0005",
+          "parameters": {
+            "future_window_s": 15,
+            "opposition_noise_band": 0,
+            "fallback": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN267:0006",
+          "parameters": {
+            "future_window_s": 15,
+            "opposition_noise_band": 0,
+            "fallback": "INDEX_OPTIONS"
+          }
+        },
+        {
+          "id": "EN267:0007",
+          "parameters": {
+            "future_window_s": 15,
+            "opposition_noise_band": 0.25,
+            "fallback": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN267:0008",
+          "parameters": {
+            "future_window_s": 15,
+            "opposition_noise_band": 0.25,
+            "fallback": "INDEX_OPTIONS"
+          }
+        },
+        {
+          "id": "EN267:0009",
+          "parameters": {
+            "future_window_s": 30,
+            "opposition_noise_band": 0,
+            "fallback": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN267:0010",
+          "parameters": {
+            "future_window_s": 30,
+            "opposition_noise_band": 0,
+            "fallback": "INDEX_OPTIONS"
+          }
+        },
+        {
+          "id": "EN267:0011",
+          "parameters": {
+            "future_window_s": 30,
+            "opposition_noise_band": 0.25,
+            "fallback": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN267:0012",
+          "parameters": {
+            "future_window_s": 30,
+            "opposition_noise_band": 0.25,
+            "fallback": "INDEX_OPTIONS"
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 268,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "retry_life_s": [
+          5,
+          15,
+          30
+        ],
+        "repricing": [
+          "ORIGINAL_PRICE",
+          "WITHIN_ORIGINAL_CAP"
+        ]
+      },
+      "central_hypothesis": {
+        "retry_life_s": 15,
+        "repricing": "WITHIN_ORIGINAL_CAP"
+      },
+      "cells": [
+        {
+          "id": "EN268:0001",
+          "parameters": {
+            "retry_life_s": 5,
+            "repricing": "ORIGINAL_PRICE"
+          }
+        },
+        {
+          "id": "EN268:0002",
+          "parameters": {
+            "retry_life_s": 5,
+            "repricing": "WITHIN_ORIGINAL_CAP"
+          }
+        },
+        {
+          "id": "EN268:0003",
+          "parameters": {
+            "retry_life_s": 15,
+            "repricing": "ORIGINAL_PRICE"
+          }
+        },
+        {
+          "id": "EN268:0004",
+          "parameters": {
+            "retry_life_s": 15,
+            "repricing": "WITHIN_ORIGINAL_CAP"
+          }
+        },
+        {
+          "id": "EN268:0005",
+          "parameters": {
+            "retry_life_s": 30,
+            "repricing": "ORIGINAL_PRICE"
+          }
+        },
+        {
+          "id": "EN268:0006",
+          "parameters": {
+            "retry_life_s": 30,
+            "repricing": "WITHIN_ORIGINAL_CAP"
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 269,
+      "role": "PRIMARY",
+      "base": "EN243:0006",
+      "axes": {
+        "alignment": [
+          "CURRENT_MATCH",
+          "STORED_MATCH",
+          "EXPLICIT_SWITCH"
+        ],
+        "state_ttl_s": [
+          60,
+          180
+        ]
+      },
+      "central_hypothesis": {
+        "alignment": "CURRENT_MATCH",
+        "state_ttl_s": 180
+      },
+      "cells": [
+        {
+          "id": "EN269:0001",
+          "parameters": {
+            "alignment": "CURRENT_MATCH",
+            "state_ttl_s": 60
+          }
+        },
+        {
+          "id": "EN269:0002",
+          "parameters": {
+            "alignment": "CURRENT_MATCH",
+            "state_ttl_s": 180
+          }
+        },
+        {
+          "id": "EN269:0003",
+          "parameters": {
+            "alignment": "STORED_MATCH",
+            "state_ttl_s": 60
+          }
+        },
+        {
+          "id": "EN269:0004",
+          "parameters": {
+            "alignment": "STORED_MATCH",
+            "state_ttl_s": 180
+          }
+        },
+        {
+          "id": "EN269:0005",
+          "parameters": {
+            "alignment": "EXPLICIT_SWITCH",
+            "state_ttl_s": 60
+          }
+        },
+        {
+          "id": "EN269:0006",
+          "parameters": {
+            "alignment": "EXPLICIT_SWITCH",
+            "state_ttl_s": 180
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 270,
+      "role": "PRIMARY",
+      "base": "EN251:0002",
+      "axes": {
+        "decision_anchor": [
+          false,
+          true
+        ],
+        "soft_warning": [
+          false,
+          true
+        ],
+        "quality_gate": [
+          false,
+          true
+        ]
+      },
+      "central_hypothesis": {
+        "decision_anchor": true,
+        "soft_warning": true,
+        "quality_gate": true
+      },
+      "cells": [
+        {
+          "id": "EN270:0001",
+          "parameters": {
+            "decision_anchor": false,
+            "soft_warning": false,
+            "quality_gate": false
+          }
+        },
+        {
+          "id": "EN270:0002",
+          "parameters": {
+            "decision_anchor": false,
+            "soft_warning": false,
+            "quality_gate": true
+          }
+        },
+        {
+          "id": "EN270:0003",
+          "parameters": {
+            "decision_anchor": false,
+            "soft_warning": true,
+            "quality_gate": false
+          }
+        },
+        {
+          "id": "EN270:0004",
+          "parameters": {
+            "decision_anchor": false,
+            "soft_warning": true,
+            "quality_gate": true
+          }
+        },
+        {
+          "id": "EN270:0005",
+          "parameters": {
+            "decision_anchor": true,
+            "soft_warning": false,
+            "quality_gate": false
+          }
+        },
+        {
+          "id": "EN270:0006",
+          "parameters": {
+            "decision_anchor": true,
+            "soft_warning": false,
+            "quality_gate": true
+          }
+        },
+        {
+          "id": "EN270:0007",
+          "parameters": {
+            "decision_anchor": true,
+            "soft_warning": true,
+            "quality_gate": false
+          }
+        },
+        {
+          "id": "EN270:0008",
+          "parameters": {
+            "decision_anchor": true,
+            "soft_warning": true,
+            "quality_gate": true
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 271,
+      "role": "CONDITIONAL_EXTRA",
+      "base": "EN251:0002",
+      "axes": {
+        "retained_peak_net": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "eligibility": [
+          "ALWAYS_AFTER_ARM",
+          "ONLY_AFTER_CONFIRMED_DAMAGE"
+        ]
+      },
+      "central_hypothesis": {
+        "retained_peak_net": 0.5,
+        "eligibility": "ONLY_AFTER_CONFIRMED_DAMAGE"
+      },
+      "cells": [
+        {
+          "id": "EN271:0001",
+          "parameters": {
+            "retained_peak_net": 0.25,
+            "eligibility": "ALWAYS_AFTER_ARM"
+          }
+        },
+        {
+          "id": "EN271:0002",
+          "parameters": {
+            "retained_peak_net": 0.25,
+            "eligibility": "ONLY_AFTER_CONFIRMED_DAMAGE"
+          }
+        },
+        {
+          "id": "EN271:0003",
+          "parameters": {
+            "retained_peak_net": 0.5,
+            "eligibility": "ALWAYS_AFTER_ARM"
+          }
+        },
+        {
+          "id": "EN271:0004",
+          "parameters": {
+            "retained_peak_net": 0.5,
+            "eligibility": "ONLY_AFTER_CONFIRMED_DAMAGE"
+          }
+        },
+        {
+          "id": "EN271:0005",
+          "parameters": {
+            "retained_peak_net": 0.75,
+            "eligibility": "ALWAYS_AFTER_ARM"
+          }
+        },
+        {
+          "id": "EN271:0006",
+          "parameters": {
+            "retained_peak_net": 0.75,
+            "eligibility": "ONLY_AFTER_CONFIRMED_DAMAGE"
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 272,
+      "role": "CONDITIONAL_EXTRA",
+      "base": "EN251:0002",
+      "axes": {
+        "window_s": [
+          30,
+          60
+        ],
+        "common_deterioration_noise": [
+          1,
+          2,
+          3
+        ]
+      },
+      "central_hypothesis": {
+        "window_s": 60,
+        "common_deterioration_noise": 2
+      },
+      "cells": [
+        {
+          "id": "EN272:0001",
+          "parameters": {
+            "window_s": 30,
+            "common_deterioration_noise": 1
+          }
+        },
+        {
+          "id": "EN272:0002",
+          "parameters": {
+            "window_s": 30,
+            "common_deterioration_noise": 2
+          }
+        },
+        {
+          "id": "EN272:0003",
+          "parameters": {
+            "window_s": 30,
+            "common_deterioration_noise": 3
+          }
+        },
+        {
+          "id": "EN272:0004",
+          "parameters": {
+            "window_s": 60,
+            "common_deterioration_noise": 1
+          }
+        },
+        {
+          "id": "EN272:0005",
+          "parameters": {
+            "window_s": 60,
+            "common_deterioration_noise": 2
+          }
+        },
+        {
+          "id": "EN272:0006",
+          "parameters": {
+            "window_s": 60,
+            "common_deterioration_noise": 3
+          }
+        }
+      ],
+      "financial_score": false
+    },
+    {
+      "family": 273,
+      "role": "CONDITIONAL_EXTRA",
+      "base": "EN251:0002",
+      "axes": {
+        "arm_R0": [
+          0.25,
+          0.5
+        ],
+        "confirmation": [
+          "GAIN_ONLY",
+          "INDEX_PROGRESS"
+        ]
+      },
+      "central_hypothesis": {
+        "arm_R0": 0.25,
+        "confirmation": "GAIN_ONLY"
+      },
+      "cells": [
+        {
+          "id": "EN273:0001",
+          "parameters": {
+            "arm_R0": 0.25,
+            "confirmation": "GAIN_ONLY"
+          }
+        },
+        {
+          "id": "EN273:0002",
+          "parameters": {
+            "arm_R0": 0.25,
+            "confirmation": "INDEX_PROGRESS"
+          }
+        },
+        {
+          "id": "EN273:0003",
+          "parameters": {
+            "arm_R0": 0.5,
+            "confirmation": "GAIN_ONLY"
+          }
+        },
+        {
+          "id": "EN273:0004",
+          "parameters": {
+            "arm_R0": 0.5,
+            "confirmation": "INDEX_PROGRESS"
+          }
+        }
+      ],
+      "financial_score": false
+    }
+  ]
+}
