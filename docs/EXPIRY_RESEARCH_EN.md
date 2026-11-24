@@ -1,3 +1,17 @@
+<!-- EN246_IMPLEMENTATION_FREEZE -->
+## 2026-11-24 EN246–EN260 implementation freeze (Dev only)
+
+Implemented 100 primary cells and their controls in the isolated round24 folder. Baseline parity:
+21 complete archived records; mechanics:47 tests pass; counts-only activation receipt passes.
+No new strategy financial result has been inspected. Source, effective settings, old arrays and the
+supplied seconds DB are bound before scoring. Native candle fills are modeled, not exchange fills;
+Nov17 development, Nov19/23 preselected question then exposed grids. EN259 depth execution is
+outside the candle engine; an existing Nov17 export is being assessed separately. Legacy and
+protected wallets remain separate. No Production/runtime/normal F&O change; no push or deploy.
+Remaining: single frozen score, independent reconstruction, stress/restart, component and Anatomy
+reports, then results commit and immediate consistency check. See
+`docs/research/simulation/2026-11-24-expiry-en246/PLAN24.md` and `IMPL24.md`.
+
 <!-- EN226_245_REVIEW_EN246_PROPOSAL_BEGIN -->
 ## November24 — rounds22/23 audited and EN246–EN260 proposed (Dev only)
 
