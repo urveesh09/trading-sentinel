@@ -1,3 +1,17 @@
+<!-- EXPIRY_FREEZE27 -->
+## November 24 — EN279–EN293 executable freeze (round 27), Dev only
+
+Implemented 99 proposed cells plus named controls (253 registered configurations).
+Sources and input ancestry, 25 passing mechanics/prefix/restart tests, eight exact archived
+reference comparisons and final pre-money activation counts are frozen. Quote-only families
+carry explicit financial UNAVAILABLE scope; 27 parameterized synthetic quote-policy checks pass.
+See docs/research/simulation/2026-11-24-expiry-en279/PLAN27.md and IMPLEMENTATION27.md.
+Engine/source isolated; normal F&O, expiry runtime and Production unchanged. No new financial
+score read yet; next: one score, independent reconstruction/stress, anatomy and lessons, then
+five owner-authorized learning families in a separately frozen round 28. No migration/config
+change, provider calls, push or deployment. Other agents working tails remain preserved.
+
+
 <!-- EN279_EN293_PROPOSAL_COMPLETE -->
 ## 2026-11-24 — EN279–EN293 next-family proposal and rounds 25/26 review (Dev only)
 

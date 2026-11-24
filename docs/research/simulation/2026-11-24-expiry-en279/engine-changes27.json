@@ -1,0 +1,9 @@
+{
+  "import hooks25 as H25": "import hooks27 as H25",
+  "    v20 = settings.get('_v20')\n    if st['buys'] >= 6 or cap <= 0:": "    v20 = settings.get('_v20')\n    cap = H25.quota_cap(t, i, st, plan, cap, g)\n    if st['buys'] >= 6 or cap <= 0:",
+  "    st['pending'].append(o); st['trace'].append": "    H25.submitted(t, i, st, o)\n    st['pending'].append(o); st['trace'].append",
+  "if settings.get('r25'): why, qty = H25.after": "if settings.get('r25') or settings.get('r27'): why, qty = H25.after",
+  "        if not H24.admission(t, i, st, raw): continue": "        if not H24.admission(t, i, st, raw) or not H25.admissible(t, i, st, raw): continue",
+  "            if t.minute[i] < x['release']:": "            if t.minute[i] < x['release'] and not settings.get('r27', {}).get('family') == 292:",
+  "PARTIAL = ('TRANCHE_STOP20', 'THESIS_STOP21', 'ADD_STOP25')": "PARTIAL = ('TRANCHE_STOP20', 'THESIS_STOP21', 'ADD_STOP25', 'DOUBLE_HALF27')"
+}
