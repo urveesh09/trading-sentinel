@@ -9,7 +9,7 @@ import subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[4]
 DOCS = ['docs/SYSTEM_GUIDE.md', 'docs/NEXT_AGENT_PLAN.md', 'docs/HANDOVER_CHECKLIST.md', 'docs/EXPIRY_RESEARCH_EN.md']
-BEGIN, END = b'<!-- EN226_240_COMPLETE_BEGIN -->', b'<!-- EN226_240_COMPLETE_END -->'
+BEGIN, END = b'<!-- EN226_245_COMPLETE_BEGIN -->', b'<!-- EN226_245_COMPLETE_END -->'
 
 
 def git(*a, inp=None):
