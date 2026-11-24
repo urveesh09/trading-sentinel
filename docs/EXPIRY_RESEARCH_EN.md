@@ -1,3 +1,16 @@
+<!-- EN259_DEPTH_SUPPLEMENT_FREEZE -->
+## 2026-11-24 existing Nov17 depth diagnostic freeze (Dev only)
+
+The existing exported Nov17 recorder evidence now overlaps the supplied option chain. Frozen
+supplement: central EN247 signal intents at1/5/10/30s, original picker/8% limit, whole-lot5-level
+marketable walk, immediate versus delayed no-passive replacements.4 mechanics tests pass;
+all802 original export chunks match manifests and the earlier independently audited export.
+This is intention-level execution evidence, not strategy/portfolio P&L or confirmation of passive
+fills/cancel acknowledgement. Full EN259 queue-sensitive comparison remains unavailable.
+Main round24 source is unchanged, its score is running. Remaining: run frozen depth diagnostic,
+rebuild accepted walks, finish main score/stress/reconstruction/report. No Production, broker,
+provider, runtime change, push or deployment. See DEPTH_PLAN24.md in the round24 folder.
+
 <!-- EN246_IMPLEMENTATION_FREEZE -->
 ## 2026-11-24 EN246–EN260 implementation freeze (Dev only)
 
