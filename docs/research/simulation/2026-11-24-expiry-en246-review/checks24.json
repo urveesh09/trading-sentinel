@@ -1,0 +1,16 @@
+{
+  "archive_members": 69,
+  "complete_record_reruns": 6,
+  "core_cells": 66,
+  "families": 15,
+  "mechanics_tests": 43,
+  "method_limits": "Published signal rechecks/parity receipts reviewed, not all rerun; stress panel not rerun; no actual fill validation.",
+  "new_strategy_scored": false,
+  "old_working_tails_and_unrelated_files_preserved": true,
+  "optional_cells": 34,
+  "original_nominees": 0,
+  "sql_rows": 3074195,
+  "status": "PASS",
+  "unique_financial_files": 939,
+  "variations": 100
+}

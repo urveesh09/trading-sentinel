@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "25bb674de26291816bebacec4be0b19510f76bc331578108cd17bc01626a9508",
+  "artifacts": {
+    "FAMILIES_EN246_EN260.md": "3fddb19ff799e9e828bccfb0aef104d409c7a170cf2c153d74e1dbae15c164df",
+    "PLAN.md": "e82386c00953bee771d27053fe34a2fa56b706398341838d19544b68763f47e6",
+    "README.md": "18349ec4cbe507040b1f7077e97f7164ce2dbac840d547db5cd055f40d785547",
+    "REVIEW24.md": "f5727b6b3fd1ddc02fd963cfca43b213d2a74e738122fac79a2c4328475ffca9",
+    "archive24.json": "fd33ff4a71a19001a5f16d6338e966b0e4bf8796bbf667cb94b33d805d7ec0e0",
+    "archive24.py": "4bbe632b2b2bf5915d4b90beefe2651830547151cad736fecf525d71b41732f3",
+    "audit24.json": "856b079688575a2f6d4e80bbcbec452f3cf629fd5ca2e824939756dc78e41928",
+    "audit24.py": "193a24ec47434a5acb1544d8684b8ecfec0da5351164a2bf9c04be6eeb480faf",
+    "check24.py": "892aa5b68a0f05a788100e183d7c3e6f422673c9382ee6c14f349ffe525e0776",
+    "context24.json": "aa404f5ce4c0454842db16db8b07846c578bfdab905fbb08e2b84606e875fa7e",
+    "context24.py": "e52bd6d852d104fca829d11cb8e567e0ccfe423369a819c327caf55b72bbbd50",
+    "shared-prefix24.md": "a502bc82ff78ca22bc65208c606a08834e311ae7921a52b25b99765d828fb218"
+  },
+  "baseline_head": "3371d4b9957c9217116a01dfe17c7cbaf61b98db",
+  "hash_basis": "Review text artifacts use LF-normalized bytes; external ZIP/member hashes use original raw bytes."
+}

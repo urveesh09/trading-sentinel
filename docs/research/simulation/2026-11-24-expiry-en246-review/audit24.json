@@ -1,0 +1,661 @@
+{
+  "evaluations": {
+    "22": {
+      "nominees": [],
+      "rederived": true
+    },
+    "23": {
+      "nominees": [],
+      "rederived": true
+    }
+  },
+  "fresh_complete_records": [
+    "REF22:P21|NIFTY",
+    "EN227:0003|NIFTY",
+    "EN241:0003|NIFTY",
+    "EN242:0006|NIFTY",
+    "EN243:0006|NIFTY",
+    "EN243:0006|BOTH"
+  ],
+  "mechanics": {
+    "22": {
+      "exit_code": 0,
+      "output": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 4.553s\n\nOK\n"
+    },
+    "23": {
+      "exit_code": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 3.229s\n\nOK\n"
+    }
+  },
+  "method": "All local indexed ledger hashes checked; unique financial records checked with reused VF.day/wallet plus independently authored cash/whole-lot/year identities. Six complete records rerun. Original screens rederived. Published independent signal rechecks/parity receipts reviewed but not all rerun. No stress panel or new strategy score.",
+  "seconds": 623,
+  "status": "PASS",
+  "summaries": {
+    "EN227:0003|BOTH": {
+      "campaigns": 461,
+      "continuous_net": -2807.22,
+      "drawdown": 4212.65,
+      "first_halt": "2023-06-08",
+      "halted": 241,
+      "net": -48366.15,
+      "sessions": 260,
+      "spendable": 26493.31,
+      "total_equity": 27192.78,
+      "traded_days": 251,
+      "vault": 699.47,
+      "winning_days": 72,
+      "without_best_two": -61014.87,
+      "years": {
+        "2023": -12316.89,
+        "2024": -13538.52,
+        "2025": -8497.05,
+        "2026": -14013.69
+      }
+    },
+    "EN227:0003|NIFTY": {
+      "campaigns": 352,
+      "continuous_net": -2807.22,
+      "drawdown": 4212.65,
+      "first_halt": "2023-06-08",
+      "halted": 178,
+      "net": -37853.42,
+      "sessions": 197,
+      "spendable": 26493.31,
+      "total_equity": 27192.78,
+      "traded_days": 193,
+      "vault": 699.47,
+      "winning_days": 55,
+      "without_best_two": -47436.37,
+      "years": {
+        "2023": -12316.89,
+        "2024": -13538.52,
+        "2025": -5049.48,
+        "2026": -6948.53
+      }
+    },
+    "EN227:0003|SENSEX": {
+      "campaigns": 109,
+      "continuous_net": -2844.64,
+      "drawdown": 4896.32,
+      "first_halt": "2025-10-01",
+      "halted": 54,
+      "net": -10512.73,
+      "sessions": 63,
+      "spendable": 26141.5,
+      "total_equity": 27155.36,
+      "traded_days": 58,
+      "vault": 1013.86,
+      "winning_days": 17,
+      "without_best_two": -21999.59,
+      "years": {
+        "2025": -3447.57,
+        "2026": -7065.16
+      }
+    },
+    "EN239:0008|BOTH": {
+      "campaigns": 213,
+      "continuous_net": 2672.08,
+      "drawdown": 5014.38,
+      "first_halt": "2024-02-22",
+      "halted": 204,
+      "net": 15740.71,
+      "sessions": 260,
+      "spendable": 28934.27,
+      "total_equity": 32672.08,
+      "traded_days": 145,
+      "vault": 3737.81,
+      "winning_days": 70,
+      "without_best_two": 110.2,
+      "years": {
+        "2023": 6495.63,
+        "2024": 11694.64,
+        "2025": -1320.48,
+        "2026": -1129.08
+      }
+    },
+    "EN239:0008|NIFTY": {
+      "campaigns": 175,
+      "continuous_net": 2672.08,
+      "drawdown": 5014.38,
+      "first_halt": "2024-02-22",
+      "halted": 141,
+      "net": 12503.38,
+      "sessions": 197,
+      "spendable": 28934.27,
+      "total_equity": 32672.08,
+      "traded_days": 116,
+      "vault": 3737.81,
+      "winning_days": 58,
+      "without_best_two": -3127.13,
+      "years": {
+        "2023": 6495.63,
+        "2024": 11694.64,
+        "2025": -2767.39,
+        "2026": -2919.5
+      }
+    },
+    "EN239:0008|SENSEX": {
+      "campaigns": 38,
+      "continuous_net": -4060.42,
+      "drawdown": 4376.02,
+      "first_halt": "2025-11-06",
+      "halted": 49,
+      "net": 3237.33,
+      "sessions": 63,
+      "spendable": 25939.58,
+      "total_equity": 25939.58,
+      "traded_days": 29,
+      "vault": 0.0,
+      "winning_days": 12,
+      "without_best_two": -3360.58,
+      "years": {
+        "2025": 1446.91,
+        "2026": 1790.42
+      }
+    },
+    "EN241:0003|BOTH": {
+      "campaigns": 90,
+      "continuous_net": -1124.86,
+      "drawdown": 4234.13,
+      "first_halt": "2024-02-22",
+      "halted": 204,
+      "net": 13289.41,
+      "sessions": 260,
+      "spendable": 27320.51,
+      "total_equity": 28875.14,
+      "traded_days": 75,
+      "vault": 1554.63,
+      "winning_days": 32,
+      "without_best_two": 3871.17,
+      "years": {
+        "2023": 1132.35,
+        "2024": 6141.89,
+        "2025": 7808.46,
+        "2026": -1793.29
+      }
+    },
+    "EN241:0003|NIFTY": {
+      "campaigns": 73,
+      "continuous_net": -1124.86,
+      "drawdown": 4234.13,
+      "first_halt": "2024-02-22",
+      "halted": 141,
+      "net": 12307.52,
+      "sessions": 197,
+      "spendable": 27320.51,
+      "total_equity": 28875.14,
+      "traded_days": 60,
+      "vault": 1554.63,
+      "winning_days": 27,
+      "without_best_two": 4160.36,
+      "years": {
+        "2023": 1132.35,
+        "2024": 6141.89,
+        "2025": 5217.4,
+        "2026": -184.12
+      }
+    },
+    "EN241:0003|SENSEX": {
+      "campaigns": 17,
+      "continuous_net": -4096.95,
+      "drawdown": 4096.95,
+      "first_halt": "2025-11-06",
+      "halted": 49,
+      "net": 981.89,
+      "sessions": 63,
+      "spendable": 25903.05,
+      "total_equity": 25903.05,
+      "traded_days": 15,
+      "vault": 0.0,
+      "winning_days": 5,
+      "without_best_two": -5874.67,
+      "years": {
+        "2025": 2591.06,
+        "2026": -1609.17
+      }
+    },
+    "EN241:0006|BOTH": {
+      "campaigns": 67,
+      "continuous_net": 22533.82,
+      "drawdown": 4735.92,
+      "first_halt": "2025-05-22",
+      "halted": 139,
+      "net": 22114.6,
+      "sessions": 260,
+      "spendable": 38941.12,
+      "total_equity": 52533.82,
+      "traded_days": 59,
+      "vault": 13592.7,
+      "winning_days": 20,
+      "without_best_two": -13179.45,
+      "years": {
+        "2023": -2684.12,
+        "2024": 28901.12,
+        "2025": -1246.67,
+        "2026": -2855.73
+      }
+    },
+    "EN241:0006|NIFTY": {
+      "campaigns": 58,
+      "continuous_net": 22533.82,
+      "drawdown": 4735.92,
+      "first_halt": "2025-05-22",
+      "halted": 76,
+      "net": 18427.41,
+      "sessions": 197,
+      "spendable": 38941.12,
+      "total_equity": 52533.82,
+      "traded_days": 50,
+      "vault": 13592.7,
+      "winning_days": 17,
+      "without_best_two": -16147.99,
+      "years": {
+        "2023": -2684.12,
+        "2024": 28901.12,
+        "2025": -6446.31,
+        "2026": -1343.28
+      }
+    },
+    "EN241:0006|SENSEX": {
+      "campaigns": 9,
+      "continuous_net": 3687.19,
+      "drawdown": 3194.03,
+      "first_halt": null,
+      "halted": 0,
+      "net": 3687.19,
+      "sessions": 63,
+      "spendable": 30265.55,
+      "total_equity": 33687.19,
+      "traded_days": 9,
+      "vault": 3421.64,
+      "winning_days": 3,
+      "without_best_two": -3000.82,
+      "years": {
+        "2025": 5199.64,
+        "2026": -1512.45
+      }
+    },
+    "EN242:0006|BOTH": {
+      "campaigns": 43,
+      "continuous_net": 136415.41,
+      "drawdown": 9361.75,
+      "first_halt": null,
+      "halted": 0,
+      "net": 135664.66,
+      "sessions": 260,
+      "spendable": 95648.2,
+      "total_equity": 166415.41,
+      "traded_days": 41,
+      "vault": 70767.21,
+      "winning_days": 20,
+      "without_best_two": 47107.69,
+      "years": {
+        "2023": 2886.32,
+        "2024": 90634.55,
+        "2025": 47262.81,
+        "2026": -5119.02
+      }
+    },
+    "EN242:0006|NIFTY": {
+      "campaigns": 37,
+      "continuous_net": 105202.45,
+      "drawdown": 12108.37,
+      "first_halt": null,
+      "halted": 0,
+      "net": 105834.25,
+      "sessions": 197,
+      "spendable": 77111.46,
+      "total_equity": 135202.45,
+      "traded_days": 35,
+      "vault": 58090.99,
+      "winning_days": 16,
+      "without_best_two": 17277.28,
+      "years": {
+        "2023": 2886.32,
+        "2024": 90634.55,
+        "2025": 23292.92,
+        "2026": -10979.54
+      }
+    },
+    "EN242:0006|SENSEX": {
+      "campaigns": 6,
+      "continuous_net": 31212.96,
+      "drawdown": 3131.23,
+      "first_halt": null,
+      "halted": 0,
+      "net": 29830.41,
+      "sessions": 63,
+      "spendable": 45606.48,
+      "total_equity": 61212.96,
+      "traded_days": 6,
+      "vault": 15606.48,
+      "winning_days": 4,
+      "without_best_two": 7917.5,
+      "years": {
+        "2025": 23969.89,
+        "2026": 5860.52
+      }
+    },
+    "EN243:0006|BOTH": {
+      "campaigns": 92,
+      "continuous_net": 80793.01,
+      "drawdown": 4715.66,
+      "first_halt": "2026-03-10",
+      "halted": 65,
+      "net": 84415.91,
+      "sessions": 260,
+      "spendable": 68190.8,
+      "total_equity": 110793.01,
+      "traded_days": 81,
+      "vault": 42602.21,
+      "winning_days": 37,
+      "without_best_two": 37654.17,
+      "years": {
+        "2023": 1107.57,
+        "2024": 49707.67,
+        "2025": 34439.21,
+        "2026": -838.54
+      }
+    },
+    "EN243:0006|NIFTY": {
+      "campaigns": 78,
+      "continuous_net": 61939.78,
+      "drawdown": 4715.66,
+      "first_halt": "2026-06-02",
+      "halted": 22,
+      "net": 63431.8,
+      "sessions": 197,
+      "spendable": 58839.22,
+      "total_equity": 91939.78,
+      "traded_days": 68,
+      "vault": 33100.56,
+      "winning_days": 30,
+      "without_best_two": 16670.06,
+      "years": {
+        "2023": 1107.57,
+        "2024": 49707.67,
+        "2025": 15519.03,
+        "2026": -2902.47
+      }
+    },
+    "EN243:0006|SENSEX": {
+      "campaigns": 14,
+      "continuous_net": 20381.33,
+      "drawdown": 2620.71,
+      "first_halt": null,
+      "halted": 0,
+      "net": 20984.11,
+      "sessions": 63,
+      "spendable": 39859.97,
+      "total_equity": 50381.33,
+      "traded_days": 13,
+      "vault": 10521.36,
+      "winning_days": 7,
+      "without_best_two": 9206.51,
+      "years": {
+        "2025": 18920.18,
+        "2026": 2063.93
+      }
+    },
+    "EN245:0006|BOTH": {
+      "campaigns": 114,
+      "continuous_net": 45455.47,
+      "drawdown": 19477.97,
+      "first_halt": null,
+      "halted": 0,
+      "net": 78658.0,
+      "sessions": 260,
+      "spendable": 43655.34,
+      "total_equity": 75455.47,
+      "traded_days": 95,
+      "vault": 31800.13,
+      "winning_days": 38,
+      "without_best_two": 12392.72,
+      "years": {
+        "2023": -5395.83,
+        "2024": 63400.72,
+        "2025": 33231.37,
+        "2026": -12578.26
+      }
+    },
+    "EN245:0006|NIFTY": {
+      "campaigns": 92,
+      "continuous_net": 17282.99,
+      "drawdown": 16618.94,
+      "first_halt": null,
+      "halted": 0,
+      "net": 51872.37,
+      "sessions": 197,
+      "spendable": 30614.23,
+      "total_equity": 47282.99,
+      "traded_days": 76,
+      "vault": 16668.76,
+      "winning_days": 29,
+      "without_best_two": -14392.91,
+      "years": {
+        "2023": -5395.83,
+        "2024": 63400.72,
+        "2025": 7891.93,
+        "2026": -14024.45
+      }
+    },
+    "EN245:0006|SENSEX": {
+      "campaigns": 22,
+      "continuous_net": 30007.53,
+      "drawdown": 4479.96,
+      "first_halt": null,
+      "halted": 0,
+      "net": 26785.63,
+      "sessions": 63,
+      "spendable": 43638.39,
+      "total_equity": 60007.53,
+      "traded_days": 19,
+      "vault": 16369.14,
+      "winning_days": 9,
+      "without_best_two": 9457.77,
+      "years": {
+        "2025": 25339.44,
+        "2026": 1446.19
+      }
+    },
+    "REF22:P21|BOTH": {
+      "campaigns": 43,
+      "continuous_net": 71635.91,
+      "drawdown": 4386.75,
+      "first_halt": "2026-04-23",
+      "halted": 52,
+      "net": 75006.31,
+      "sessions": 260,
+      "spendable": 63634.32,
+      "total_equity": 101635.91,
+      "traded_days": 41,
+      "vault": 38001.59,
+      "winning_days": 18,
+      "without_best_two": 28244.57,
+      "years": {
+        "2023": 2834.77,
+        "2024": 49876.22,
+        "2025": 24968.64,
+        "2026": -2673.32
+      }
+    },
+    "REF22:P21|NIFTY": {
+      "campaigns": 37,
+      "continuous_net": 59108.88,
+      "drawdown": 4175.27,
+      "first_halt": "2026-04-28",
+      "halted": 27,
+      "net": 58691.42,
+      "sessions": 197,
+      "spendable": 57476.54,
+      "total_equity": 89108.88,
+      "traded_days": 35,
+      "vault": 31632.34,
+      "winning_days": 14,
+      "without_best_two": 11929.68,
+      "years": {
+        "2023": 2834.77,
+        "2024": 49876.22,
+        "2025": 12230.13,
+        "2026": -6249.7
+      }
+    },
+    "REF22:P21|SENSEX": {
+      "campaigns": 6,
+      "continuous_net": 16314.89,
+      "drawdown": 2103.27,
+      "first_halt": null,
+      "halted": 0,
+      "net": 16314.89,
+      "sessions": 63,
+      "spendable": 38157.45,
+      "total_equity": 46314.89,
+      "traded_days": 6,
+      "vault": 8157.44,
+      "winning_days": 4,
+      "without_best_two": 4557.67,
+      "years": {
+        "2025": 12738.51,
+        "2026": 3576.38
+      }
+    },
+    "REF22:PARENT_FIXED|BOTH": {
+      "campaigns": 41,
+      "continuous_net": 19013.78,
+      "drawdown": 3768.82,
+      "first_halt": null,
+      "halted": 0,
+      "net": 19013.78,
+      "sessions": 260,
+      "spendable": 38933.7,
+      "total_equity": 49013.78,
+      "traded_days": 39,
+      "vault": 10080.08,
+      "winning_days": 18,
+      "without_best_two": 11778.72,
+      "years": {
+        "2023": 765.2,
+        "2024": 10599.86,
+        "2025": 8287.0,
+        "2026": -638.28
+      }
+    },
+    "REF22:PARENT_FIXED|NIFTY": {
+      "campaigns": 37,
+      "continuous_net": 14663.07,
+      "drawdown": 4574.58,
+      "first_halt": "2026-09-08",
+      "halted": 8,
+      "net": 14445.28,
+      "sessions": 197,
+      "spendable": 35063.71,
+      "total_equity": 44663.07,
+      "traded_days": 35,
+      "vault": 9599.36,
+      "winning_days": 16,
+      "without_best_two": 8283.12,
+      "years": {
+        "2023": 765.2,
+        "2024": 10599.86,
+        "2025": 7833.66,
+        "2026": -4753.44
+      }
+    },
+    "REF22:PARENT_FIXED|SENSEX": {
+      "campaigns": 4,
+      "continuous_net": 4568.5,
+      "drawdown": 1822.63,
+      "first_halt": null,
+      "halted": 0,
+      "net": 4568.5,
+      "sessions": 63,
+      "spendable": 32284.25,
+      "total_equity": 34568.5,
+      "traded_days": 4,
+      "vault": 2284.25,
+      "winning_days": 2,
+      "without_best_two": -1570.56,
+      "years": {
+        "2025": 453.34,
+        "2026": 4115.16
+      }
+    },
+    "REF23:P21|BOTH": {
+      "campaigns": 43,
+      "continuous_net": 71635.91,
+      "drawdown": 4386.75,
+      "first_halt": "2026-04-23",
+      "halted": 52,
+      "net": 75006.31,
+      "sessions": 260,
+      "spendable": 63634.32,
+      "total_equity": 101635.91,
+      "traded_days": 41,
+      "vault": 38001.59,
+      "winning_days": 18,
+      "without_best_two": 28244.57,
+      "years": {
+        "2023": 2834.77,
+        "2024": 49876.22,
+        "2025": 24968.64,
+        "2026": -2673.32
+      }
+    },
+    "REF23:P21|NIFTY": {
+      "campaigns": 37,
+      "continuous_net": 59108.88,
+      "drawdown": 4175.27,
+      "first_halt": "2026-04-28",
+      "halted": 27,
+      "net": 58691.42,
+      "sessions": 197,
+      "spendable": 57476.54,
+      "total_equity": 89108.88,
+      "traded_days": 35,
+      "vault": 31632.34,
+      "winning_days": 14,
+      "without_best_two": 11929.68,
+      "years": {
+        "2023": 2834.77,
+        "2024": 49876.22,
+        "2025": 12230.13,
+        "2026": -6249.7
+      }
+    },
+    "REF23:P21|SENSEX": {
+      "campaigns": 6,
+      "continuous_net": 16314.89,
+      "drawdown": 2103.27,
+      "first_halt": null,
+      "halted": 0,
+      "net": 16314.89,
+      "sessions": 63,
+      "spendable": 38157.45,
+      "total_equity": 46314.89,
+      "traded_days": 6,
+      "vault": 8157.44,
+      "winning_days": 4,
+      "without_best_two": 4557.67,
+      "years": {
+        "2025": 12738.51,
+        "2026": 3576.38
+      }
+    }
+  },
+  "totals": {
+    "22": {
+      "fee_events": 1328374,
+      "indexed": 762,
+      "marks": 7531936,
+      "unique": 747,
+      "wallets": 1494
+    },
+    "23": {
+      "fee_events": 224762,
+      "indexed": 213,
+      "marks": 1070799,
+      "unique": 192,
+      "wallets": 384
+    }
+  }
+}
