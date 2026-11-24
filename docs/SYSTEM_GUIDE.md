@@ -1,3 +1,21 @@
+<!-- EXPIRY_FREEZE28 -->
+## November 24 — Round27 scored/verified; EN294–EN298 and EN292 LEASE correction frozen
+
+Round27:488 ledgers,245,219 fee events,1,173,071 marks and543,231 day reconstructions verify;
+25 mechanics tests, eight archived reference comparisons, ten fresh-process daily reruns and
+all488 physical restores pass. Read en279/LESSONS27.md. EN287:0004 is a small net improvement
+with higher drawdown; no qualified successor. EN292 old money uses EARLY, so its proposed L/LEASE
+interpretation is quarantined; every affected cell/control and correct reference are rerun as
+LEASE_V2 in the next round. Two verifier-only namespace/trim-view corrections are versioned.
+
+Five extra families EN294–EN298:28 cells plus controls; all12 EN292 corrections. Source,9 tests,
+17 complete reference comparisons and count-only activation are frozen before a new score.
+See docs/research/simulation/2026-11-24-expiry-en294/PLAN28.md. Next:one score, independent
+verification/stress/archive, complete anatomy/lessons and final report. All dates exposed.
+Dev only; no runtime/config/migration, provider/export, normal F&O, Production, push or deployment
+change. Existing dirty tails from other agents are preserved.
+
+
 <!-- EXPIRY_FREEZE27 -->
 ## November 24 — EN279–EN293 executable freeze (round 27), Dev only
 
