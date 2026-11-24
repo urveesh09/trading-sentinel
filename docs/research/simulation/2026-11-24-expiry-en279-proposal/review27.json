@@ -1,0 +1,2325 @@
+{
+  "status": "PASS",
+  "scope": "Archived artifact/hash and selected cash/fee audit; no new strategy score",
+  "freezes_25_26": "PASS",
+  "ledger_hashes": {
+    "25": {
+      "entries": 2155,
+      "all_hashes_match": true,
+      "index_sha256": "51f5d9cd3e906a1c1521c637fd5e8936637ffe72173dc83f615dc8950afdcc16"
+    },
+    "26": {
+      "entries": 294,
+      "all_hashes_match": true,
+      "index_sha256": "c0d92c2021b5d513cf078d873cf2baa64baa1fbf871f2887bb057abe7b05fb8d"
+    }
+  },
+  "selected_summaries": {
+    "EN275:0001": {
+      "adverse": {
+        "net": 24241.84,
+        "sessions": 197,
+        "campaigns": 36,
+        "campaign_wins": 13,
+        "active_expiries": 34,
+        "without_best_two": -8857.33,
+        "years": {
+          "2023": 269.44,
+          "2024": 26414.22,
+          "2025": -1783.17,
+          "2026": -658.65
+        },
+        "wallet": {
+          "P": 25553.96,
+          "first_halt": "2025-05-08",
+          "halted": 78,
+          "liq_dd": 4165.16,
+          "swept": 14781.71,
+          "wallet": 40772.25
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-03-10",
+            "net": -539.99,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-13",
+            "net": -442.02,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -466.42,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -539.45,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1329.23,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -6854.05
+      },
+      "catastrophe": {
+        "net": -12897.73,
+        "sessions": 197,
+        "campaigns": 21,
+        "campaign_wins": 1,
+        "active_expiries": 21,
+        "without_best_two": -13993.47,
+        "years": {
+          "2023": -1408.28,
+          "2024": -3918.52,
+          "2025": -4069.07,
+          "2026": -3501.86
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -869.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1063.47,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1095.74,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -6854.05
+      },
+      "ordinary": {
+        "net": 14303.06,
+        "sessions": 197,
+        "campaigns": 72,
+        "campaign_wins": 21,
+        "active_expiries": 63,
+        "without_best_two": -19428.8,
+        "years": {
+          "2023": -2002.27,
+          "2024": 26210.38,
+          "2025": -5589.05,
+          "2026": -4316.0
+        },
+        "wallet": {
+          "P": -4138.92,
+          "first_halt": "2023-10-05",
+          "halted": 161,
+          "liq_dd": 4317.33,
+          "swept": 0.0,
+          "wallet": 25861.08
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 521.86,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1051.34,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -811.08,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -1000.71,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-04-13",
+            "net": -377.06,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -850.71,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -414.46,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -416.04,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1412.96,
+            "campaigns": 2
+          }
+        ],
+        "entry_plus1_adverse_only": -6854.05
+      }
+    },
+    "EN275:0003": {
+      "adverse": {
+        "net": 34872.29,
+        "sessions": 197,
+        "campaigns": 23,
+        "campaign_wins": 12,
+        "active_expiries": 21,
+        "without_best_two": 296.89,
+        "years": {
+          "2023": -449.48,
+          "2024": 29764.94,
+          "2025": 1671.34,
+          "2026": 3885.49
+        },
+        "wallet": {
+          "P": 34872.29,
+          "first_halt": null,
+          "halted": 0,
+          "liq_dd": 2443.31,
+          "swept": 17436.14,
+          "wallet": 47436.15
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -265.72,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3827.85,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -466.42,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -539.45,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1329.23,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -2674.09
+      },
+      "catastrophe": {
+        "net": -10056.34,
+        "sessions": 197,
+        "campaigns": 16,
+        "campaign_wins": 1,
+        "active_expiries": 16,
+        "without_best_two": -11152.08,
+        "years": {
+          "2023": -1408.28,
+          "2024": -1310.52,
+          "2025": -3835.68,
+          "2026": -3501.86
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -869.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1063.47,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1095.74,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -2674.09
+      },
+      "ordinary": {
+        "net": 27715.91,
+        "sessions": 197,
+        "campaigns": 49,
+        "campaign_wins": 17,
+        "active_expiries": 43,
+        "without_best_two": -6674.59,
+        "years": {
+          "2023": -2016.01,
+          "2024": 29422.21,
+          "2025": -1294.39,
+          "2026": 1604.1
+        },
+        "wallet": {
+          "P": 24791.56,
+          "first_halt": "2025-05-22",
+          "halted": 76,
+          "liq_dd": 4255.99,
+          "swept": 14475.11,
+          "wallet": 40316.45
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -213.76,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3107.66,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -850.71,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -414.46,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -416.04,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1412.96,
+            "campaigns": 2
+          }
+        ],
+        "entry_plus1_adverse_only": -2674.09
+      }
+    },
+    "EN275:0005": {
+      "adverse": {
+        "net": 34454.15,
+        "sessions": 197,
+        "campaigns": 20,
+        "campaign_wins": 10,
+        "active_expiries": 18,
+        "without_best_two": -121.25,
+        "years": {
+          "2023": -592.31,
+          "2024": 30556.52,
+          "2025": 138.03,
+          "2026": 4351.91
+        },
+        "wallet": {
+          "P": 34454.15,
+          "first_halt": null,
+          "halted": 0,
+          "liq_dd": 2443.31,
+          "swept": 17227.07,
+          "wallet": 47227.08
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -265.72,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3827.85,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -539.45,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1329.23,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -1101.22
+      },
+      "catastrophe": {
+        "net": -6780.46,
+        "sessions": 197,
+        "campaigns": 12,
+        "campaign_wins": 1,
+        "active_expiries": 12,
+        "without_best_two": -7876.2,
+        "years": {
+          "2023": -1375.87,
+          "2024": 0.0,
+          "2025": -3835.68,
+          "2026": -1568.91
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1095.74,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -1101.22
+      },
+      "ordinary": {
+        "net": 29466.96,
+        "sessions": 197,
+        "campaigns": 39,
+        "campaign_wins": 14,
+        "active_expiries": 36,
+        "without_best_two": -5734.62,
+        "years": {
+          "2023": -1756.61,
+          "2024": 30592.85,
+          "2025": -1363.77,
+          "2026": 1994.49
+        },
+        "wallet": {
+          "P": 29466.96,
+          "first_halt": null,
+          "halted": 0,
+          "liq_dd": 3928.34,
+          "swept": 14924.01,
+          "wallet": 44542.95
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -213.76,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3918.74,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -850.71,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -416.04,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1375.64,
+            "campaigns": 2
+          }
+        ],
+        "entry_plus1_adverse_only": -1101.22
+      }
+    },
+    "REF26:TL50": {
+      "adverse": {
+        "net": 1060.94,
+        "sessions": 197,
+        "campaigns": 105,
+        "campaign_wins": 29,
+        "active_expiries": 85,
+        "without_best_two": -31582.61,
+        "years": {
+          "2023": -4180.58,
+          "2024": 21344.77,
+          "2025": -10213.4,
+          "2026": -5889.85
+        },
+        "wallet": {
+          "P": -4714.63,
+          "first_halt": "2023-12-28",
+          "halted": 149,
+          "liq_dd": 4714.63,
+          "swept": 0.0,
+          "wallet": 25285.37
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 150.51,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -836.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1096.84,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -583.55,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -856.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -1088.43,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-04-13",
+            "net": -244.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -621.86,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-05",
+            "net": 774.96,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -732.8,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1501.78,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-07-21",
+            "net": -121.5,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 577.2,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-10-27",
+            "net": 292.22,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -11787.66
+      },
+      "catastrophe": {
+        "net": -28904.07,
+        "sessions": 197,
+        "campaigns": 54,
+        "campaign_wins": 9,
+        "active_expiries": 51,
+        "without_best_two": -30642.03,
+        "years": {
+          "2023": -2776.18,
+          "2024": -6493.33,
+          "2025": -13541.82,
+          "2026": -6092.74
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 286.37,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1194.2,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -869.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -732.11,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -972.79,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -2186.36,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-07-21",
+            "net": -351.96,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 524.27,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -11787.66
+      },
+      "ordinary": {
+        "net": 5790.52,
+        "sessions": 197,
+        "campaigns": 105,
+        "campaign_wins": 31,
+        "active_expiries": 85,
+        "without_best_two": -27514.95,
+        "years": {
+          "2023": -3870.99,
+          "2024": 23403.31,
+          "2025": -8784.13,
+          "2026": -4957.67
+        },
+        "wallet": {
+          "P": -4429.36,
+          "first_halt": "2024-01-25",
+          "halted": 145,
+          "liq_dd": 4572.09,
+          "swept": 0.0,
+          "wallet": 25570.64
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 260.92,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1051.34,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -811.08,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -1000.71,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-04-13",
+            "net": -212.13,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -582.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-05",
+            "net": 862.64,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -693.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1391.33,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-07-21",
+            "net": -27.32,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 668.12,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-10-27",
+            "net": 350.66,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -11787.66
+      }
+    },
+    "REF26:TL55": {
+      "adverse": {
+        "net": 17166.37,
+        "sessions": 197,
+        "campaigns": 75,
+        "campaign_wins": 23,
+        "active_expiries": 61,
+        "without_best_two": -16552.47,
+        "years": {
+          "2023": -2346.39,
+          "2024": 26366.3,
+          "2025": -5043.75,
+          "2026": -1809.79
+        },
+        "wallet": {
+          "P": -3021.67,
+          "first_halt": "2024-01-25",
+          "halted": 145,
+          "liq_dd": 4196.23,
+          "swept": 528.89,
+          "wallet": 26449.44
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -758.88,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-17",
+            "net": -781.69,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -583.55,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 2971.29,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-03-10",
+            "net": -548.44,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -621.86,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -732.8,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1501.78,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-07-21",
+            "net": -121.5,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 577.2,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-10-27",
+            "net": 292.22,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -4149.06
+      },
+      "catastrophe": {
+        "net": -21179.71,
+        "sessions": 197,
+        "campaigns": 40,
+        "campaign_wins": 6,
+        "active_expiries": 36,
+        "without_best_two": -22917.67,
+        "years": {
+          "2023": -2453.25,
+          "2024": -3057.56,
+          "2025": -9951.81,
+          "2026": -5717.09
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -532.18,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -869.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -732.11,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -972.79,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -2186.36,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-07-21",
+            "net": -351.96,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 524.27,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -4149.06
+      },
+      "ordinary": {
+        "net": 20424.57,
+        "sessions": 197,
+        "campaigns": 75,
+        "campaign_wins": 24,
+        "active_expiries": 61,
+        "without_best_two": -13965.93,
+        "years": {
+          "2023": -2137.89,
+          "2024": 27830.5,
+          "2025": -4279.92,
+          "2026": -988.12
+        },
+        "wallet": {
+          "P": -2696.26,
+          "first_halt": "2024-01-25",
+          "halted": 145,
+          "liq_dd": 4396.87,
+          "swept": 778.94,
+          "wallet": 26524.8
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -654.96,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-17",
+            "net": -742.72,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3107.66,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -582.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -693.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1391.33,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-07-21",
+            "net": -27.32,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 668.12,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-10-27",
+            "net": 350.66,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -4149.06
+      }
+    },
+    "REF26:TL60": {
+      "adverse": {
+        "net": 18427.41,
+        "sessions": 197,
+        "campaigns": 58,
+        "campaign_wins": 19,
+        "active_expiries": 50,
+        "without_best_two": -16147.99,
+        "years": {
+          "2023": -2684.12,
+          "2024": 28901.12,
+          "2025": -6446.31,
+          "2026": -1343.28
+        },
+        "wallet": {
+          "P": 22533.82,
+          "first_halt": "2025-05-22",
+          "halted": 76,
+          "liq_dd": 4735.92,
+          "swept": 13592.7,
+          "wallet": 38941.12
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -758.88,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -836.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -781.69,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -583.55,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3827.85,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -548.44,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -621.86,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -732.8,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1035.36,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -121.5,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 557.54,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-10-27",
+            "net": 292.22,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -2885.69
+      },
+      "catastrophe": {
+        "net": -11361.56,
+        "sessions": 197,
+        "campaigns": 27,
+        "campaign_wins": 6,
+        "active_expiries": 26,
+        "without_best_two": -13099.52,
+        "years": {
+          "2023": -162.18,
+          "2024": -378.36,
+          "2025": -7036.88,
+          "2026": -3784.14
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -532.18,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -732.11,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -972.79,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1122.89,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -351.96,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 524.27,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -2885.69
+      },
+      "ordinary": {
+        "net": 21681.27,
+        "sessions": 197,
+        "campaigns": 58,
+        "campaign_wins": 20,
+        "active_expiries": 50,
+        "without_best_two": -13520.31,
+        "years": {
+          "2023": -2144.98,
+          "2024": 30085.97,
+          "2025": -5679.65,
+          "2026": -580.07
+        },
+        "wallet": {
+          "P": 24493.67,
+          "first_halt": "2025-05-15",
+          "halted": 77,
+          "liq_dd": 4197.84,
+          "swept": 14266.32,
+          "wallet": 40227.35
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -654.96,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -742.72,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3918.74,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -582.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -693.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -976.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -27.32,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-09-01",
+            "net": 648.46,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-10-27",
+            "net": 350.66,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": -2885.69
+      }
+    },
+    "REF26:P21": {
+      "adverse": {
+        "net": 58691.42,
+        "sessions": 197,
+        "campaigns": 37,
+        "campaign_wins": 15,
+        "active_expiries": 35,
+        "without_best_two": 11929.68,
+        "years": {
+          "2023": 2834.77,
+          "2024": 49876.22,
+          "2025": 12230.13,
+          "2026": -6249.7
+        },
+        "wallet": {
+          "P": 59108.88,
+          "first_halt": "2026-04-28",
+          "halted": 27,
+          "liq_dd": 4175.27,
+          "swept": 31632.34,
+          "wallet": 57476.54
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-02-17",
+            "net": -660.82,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -1872.33,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -558.73,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1063.92,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -947.52,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": -928.59,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -217.79,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 17119.27
+      },
+      "catastrophe": {
+        "net": -8308.93,
+        "sessions": 197,
+        "campaigns": 16,
+        "campaign_wins": 4,
+        "active_expiries": 16,
+        "without_best_two": -11261.08,
+        "years": {
+          "2023": -1904.2,
+          "2024": -5456.86,
+          "2025": 2380.72,
+          "2026": -3328.59
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-02-17",
+            "net": -1017.64,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -889.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": -1039.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -382.87,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 17119.27
+      },
+      "ordinary": {
+        "net": 59321.84,
+        "sessions": 197,
+        "campaigns": 38,
+        "campaign_wins": 14,
+        "active_expiries": 36,
+        "without_best_two": 11719.7,
+        "years": {
+          "2023": 2913.48,
+          "2024": 51012.66,
+          "2025": 12835.89,
+          "2026": -7440.19
+        },
+        "wallet": {
+          "P": 60298.66,
+          "first_halt": "2026-04-28",
+          "halted": 27,
+          "liq_dd": 4627.79,
+          "swept": 32443.76,
+          "wallet": 57854.9
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-02-17",
+            "net": -621.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -1463.85,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": -1755.41,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -500.25,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1024.95,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -889.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": -870.13,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -314.73,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 17119.27
+      }
+    },
+    "REF26:S60": {
+      "adverse": {
+        "net": 63431.8,
+        "sessions": 197,
+        "campaigns": 78,
+        "campaign_wins": 31,
+        "active_expiries": 68,
+        "without_best_two": 16670.06,
+        "years": {
+          "2023": 1107.57,
+          "2024": 49707.67,
+          "2025": 15519.03,
+          "2026": -2902.47
+        },
+        "wallet": {
+          "P": 61939.78,
+          "first_halt": "2026-06-02",
+          "halted": 22,
+          "liq_dd": 4715.66,
+          "swept": 33100.56,
+          "wallet": 58839.22
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 843.54,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -836.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1442.51,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-24",
+            "net": -648.43,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3620.25,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -781.99,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -558.73,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1973.11,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-05-26",
+            "net": -947.52,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -732.8,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1035.36,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -883.09,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2762.97,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -217.79,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-10-27",
+            "net": -71.09,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 5759.13
+      },
+      "catastrophe": {
+        "net": -11086.46,
+        "sessions": 197,
+        "campaigns": 38,
+        "campaign_wins": 12,
+        "active_expiries": 38,
+        "without_best_two": -15446.58,
+        "years": {
+          "2023": -1793.9,
+          "2024": -4275.34,
+          "2025": 943.61,
+          "2026": -5960.83
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": -778.7,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1017.64,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -648.38,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -889.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -972.79,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -1122.89,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1919.65,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -382.87,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 5759.13
+      },
+      "ordinary": {
+        "net": 67130.09,
+        "sessions": 197,
+        "campaigns": 79,
+        "campaign_wins": 31,
+        "active_expiries": 68,
+        "without_best_two": 19527.95,
+        "years": {
+          "2023": 1725.42,
+          "2024": 51097.47,
+          "2025": 16631.61,
+          "2026": -2324.41
+        },
+        "wallet": {
+          "P": 64633.07,
+          "first_halt": "2026-03-02",
+          "halted": 35,
+          "liq_dd": 4396.7,
+          "swept": 34434.37,
+          "wallet": 60198.7
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 966.92,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1364.55,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-24",
+            "net": -2073.29,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3711.14,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": 473.44,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -500.25,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1875.66,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-05-26",
+            "net": -889.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -693.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -976.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -824.63,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2853.88,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -314.73,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-10-27",
+            "net": -19.13,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 5759.13
+      }
+    },
+    "EN274:0001": {
+      "adverse": {
+        "net": 62588.06,
+        "sessions": 197,
+        "campaigns": 47,
+        "campaign_wins": 19,
+        "active_expiries": 45,
+        "without_best_two": 15826.32,
+        "years": {
+          "2023": 2093.25,
+          "2024": 42607.72,
+          "2025": 14486.07,
+          "2026": 3401.02
+        },
+        "wallet": {
+          "P": 56516.35,
+          "first_halt": "2026-09-08",
+          "halted": 8,
+          "liq_dd": 4700.79,
+          "swept": 30449.1,
+          "wallet": 56067.25
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 1349.67,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -660.82,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3620.25,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -558.73,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1063.92,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -947.52,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -883.09,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2762.97,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -217.79,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 4039.22
+      },
+      "catastrophe": {
+        "net": -12386.78,
+        "sessions": 197,
+        "campaigns": 26,
+        "campaign_wins": 6,
+        "active_expiries": 26,
+        "without_best_two": -16577.74,
+        "years": {
+          "2023": -2832.43,
+          "2024": -5456.86,
+          "2025": -1011.04,
+          "2026": -3086.45
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-02-17",
+            "net": -1017.64,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -648.38,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -889.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1919.65,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -382.87,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 4039.22
+      },
+      "ordinary": {
+        "net": 65859.47,
+        "sessions": 197,
+        "campaigns": 63,
+        "campaign_wins": 25,
+        "active_expiries": 58,
+        "without_best_two": 18257.33,
+        "years": {
+          "2023": 2246.78,
+          "2024": 47993.83,
+          "2025": 15056.57,
+          "2026": 562.29
+        },
+        "wallet": {
+          "P": 435.84,
+          "first_halt": "2024-01-18",
+          "halted": 146,
+          "liq_dd": 4559.66,
+          "swept": 2380.97,
+          "wallet": 28054.87
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 1421.09,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -621.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -2073.29,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3711.14,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": 473.44,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -500.25,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1875.66,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-05-26",
+            "net": -889.04,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -824.63,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2853.88,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -314.73,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 4039.22
+      }
+    },
+    "EN278:0006": {
+      "adverse": {
+        "net": 115749.96,
+        "sessions": 197,
+        "campaigns": 58,
+        "campaign_wins": 26,
+        "active_expiries": 55,
+        "without_best_two": 27192.99,
+        "years": {
+          "2023": 2651.5,
+          "2024": 90383.06,
+          "2025": 25101.17,
+          "2026": -2385.77
+        },
+        "wallet": {
+          "P": 118425.23,
+          "first_halt": null,
+          "halted": 0,
+          "liq_dd": 7326.25,
+          "swept": 61357.22,
+          "wallet": 87068.01
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 1349.67,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-10",
+            "net": -836.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -1581.24,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -648.43,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3620.25,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": -781.99,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -1070.26,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -2080.64,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -1847.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -883.09,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2762.97,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -388.37,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 9323.18
+      },
+      "catastrophe": {
+        "net": -16498.15,
+        "sessions": 197,
+        "campaigns": 29,
+        "campaign_wins": 8,
+        "active_expiries": 29,
+        "without_best_two": -24166.87,
+        "years": {
+          "2023": -3964.02,
+          "2024": -8447.54,
+          "2025": 2717.72,
+          "2026": -6804.31
+        },
+        "wallet": null,
+        "nonzero_2026": [
+          {
+            "day": "2026-02-17",
+            "net": -2473.32,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-24",
+            "net": -648.38,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-05-26",
+            "net": -1730.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -972.79,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1919.65,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -830.43,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 9323.18
+      },
+      "ordinary": {
+        "net": 115766.55,
+        "sessions": 197,
+        "campaigns": 72,
+        "campaign_wins": 28,
+        "active_expiries": 63,
+        "without_best_two": 25730.07,
+        "years": {
+          "2023": 1682.28,
+          "2024": 94878.65,
+          "2025": 26437.96,
+          "2026": -7232.34
+        },
+        "wallet": {
+          "P": 81128.4,
+          "first_halt": null,
+          "halted": 0,
+          "liq_dd": 10992.5,
+          "swept": 44663.83,
+          "wallet": 66464.57
+        },
+        "nonzero_2026": [
+          {
+            "day": "2026-01-20",
+            "net": 966.92,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-02-17",
+            "net": -2226.5,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-02-24",
+            "net": -3489.94,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3711.14,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-03-10",
+            "net": 473.44,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-07",
+            "net": -953.3,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-04-21",
+            "net": -2853.41,
+            "campaigns": 2
+          },
+          {
+            "day": "2026-05-26",
+            "net": -1730.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-02",
+            "net": -693.81,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-06-09",
+            "net": -976.87,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-07-21",
+            "net": -824.63,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2853.88,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-09-22",
+            "net": -671.43,
+            "campaigns": 1
+          },
+          {
+            "day": "2026-10-27",
+            "net": -19.13,
+            "campaigns": 1
+          }
+        ],
+        "entry_plus1_adverse_only": 9323.18
+      }
+    }
+  },
+  "independently_summed_cash_events": 3238,
+  "lead_vs_control": {
+    "adverse": 16026.74,
+    "catastrophe": 4581.1,
+    "ordinary": 7785.69
+  },
+  "admission_and_quantity_decomposition": {
+    "adverse": {
+      "lead_buys": 20,
+      "control_buys": 58,
+      "matched": 19,
+      "candidate_only": 1,
+      "control_only": 39,
+      "changed_quantity": [
+        {
+          "key": [
+            "2024-05-23",
+            303,
+            26
+          ],
+          "lead_lots": 3,
+          "control_lots": 2
+        },
+        {
+          "key": [
+            "2025-07-31",
+            310,
+            19
+          ],
+          "lead_lots": 3,
+          "control_lots": 2
+        },
+        {
+          "key": [
+            "2026-07-21",
+            225,
+            17
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        },
+        {
+          "key": [
+            "2026-09-01",
+            267,
+            17
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        }
+      ],
+      "removed_control_net": -15629.83,
+      "matched_net_difference": 905.75,
+      "candidate_only_net": -508.84
+    },
+    "catastrophe": {
+      "lead_buys": 12,
+      "control_buys": 27,
+      "matched": 12,
+      "candidate_only": 0,
+      "control_only": 15,
+      "changed_quantity": [
+        {
+          "key": [
+            "2026-04-21",
+            281,
+            30
+          ],
+          "lead_lots": 3,
+          "control_lots": 2
+        },
+        {
+          "key": [
+            "2026-07-21",
+            225,
+            17
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        },
+        {
+          "key": [
+            "2026-09-01",
+            267,
+            17
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        }
+      ],
+      "removed_control_net": -4825.29,
+      "matched_net_difference": -244.19,
+      "candidate_only_net": 0
+    },
+    "ordinary": {
+      "lead_buys": 39,
+      "control_buys": 58,
+      "matched": 38,
+      "candidate_only": 1,
+      "control_only": 20,
+      "changed_quantity": [
+        {
+          "key": [
+            "2023-09-28",
+            303,
+            14
+          ],
+          "lead_lots": 5,
+          "control_lots": 4
+        },
+        {
+          "key": [
+            "2024-05-23",
+            303,
+            26
+          ],
+          "lead_lots": 3,
+          "control_lots": 2
+        },
+        {
+          "key": [
+            "2024-07-18",
+            240,
+            20
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        },
+        {
+          "key": [
+            "2025-07-31",
+            310,
+            19
+          ],
+          "lead_lots": 3,
+          "control_lots": 2
+        },
+        {
+          "key": [
+            "2025-12-30",
+            268,
+            14
+          ],
+          "lead_lots": 5,
+          "control_lots": 4
+        },
+        {
+          "key": [
+            "2026-04-21",
+            281,
+            30
+          ],
+          "lead_lots": 3,
+          "control_lots": 2
+        },
+        {
+          "key": [
+            "2026-07-21",
+            225,
+            17
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        },
+        {
+          "key": [
+            "2026-09-01",
+            267,
+            17
+          ],
+          "lead_lots": 2,
+          "control_lots": 1
+        }
+      ],
+      "removed_control_net": -7784.62,
+      "matched_net_difference": 470.94,
+      "candidate_only_net": -469.87
+    }
+  },
+  "walk_forward_60_nifty": {
+    "cohort": "NIFTY",
+    "fixed": {
+      "b": 0.6
+    },
+    "rows": [
+      {
+        "chosen": "EN275:0005",
+        "chosen_x": {
+          "b": 0.6,
+          "cap": 0.01
+        },
+        "oos_paired": 1655.4,
+        "year": "2024"
+      },
+      {
+        "chosen": "EN275:0005",
+        "chosen_x": {
+          "b": 0.6,
+          "cap": 0.01
+        },
+        "oos_paired": 6584.34,
+        "year": "2025"
+      },
+      {
+        "chosen": "EN275:0005",
+        "chosen_x": {
+          "b": 0.6,
+          "cap": 0.01
+        },
+        "oos_paired": 5695.19,
+        "year": "2026"
+      }
+    ],
+    "total": 13934.93
+  },
+  "source_observations": [
+    "admission compares scenario-padded fill price with limit, so stressed scenarios change sample",
+    "minute spread stress is ignored; reported PASS means panel execution, not resilience",
+    "family sign flips do not account for prior adaptive rounds or establish fresh validation"
+  ],
+  "seconds": 5.21
+}

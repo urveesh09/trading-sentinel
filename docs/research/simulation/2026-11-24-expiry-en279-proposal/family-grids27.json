@@ -1,0 +1,1034 @@
+{
+  "status": "PROPOSAL_ONLY_NOT_EXECUTABLE_FREEZE",
+  "family_count": 15,
+  "parameter_cells": 99,
+  "controls": "Separately specified in FAMILIES_EN279_EN293.md; freeze exact registry before score",
+  "families": [
+    {
+      "family": 279,
+      "name": "Selection, execution and quantity",
+      "kind": "EXECUTION_DIAGNOSTIC",
+      "axes": {
+        "fill_model": [
+          "LEGACY_PADDED",
+          "OPEN_ASK_PROXY",
+          "ARRIVAL_DEPTH"
+        ],
+        "spread_units": [
+          0,
+          1,
+          2
+        ]
+      },
+      "central": {
+        "fill_model": "ARRIVAL_DEPTH",
+        "spread_units": 1
+      },
+      "cells": [
+        {
+          "id": "EN279:0001",
+          "parameters": {
+            "fill_model": "LEGACY_PADDED",
+            "spread_units": 0
+          }
+        },
+        {
+          "id": "EN279:0002",
+          "parameters": {
+            "fill_model": "LEGACY_PADDED",
+            "spread_units": 1
+          }
+        },
+        {
+          "id": "EN279:0003",
+          "parameters": {
+            "fill_model": "LEGACY_PADDED",
+            "spread_units": 2
+          }
+        },
+        {
+          "id": "EN279:0004",
+          "parameters": {
+            "fill_model": "OPEN_ASK_PROXY",
+            "spread_units": 0
+          }
+        },
+        {
+          "id": "EN279:0005",
+          "parameters": {
+            "fill_model": "OPEN_ASK_PROXY",
+            "spread_units": 1
+          }
+        },
+        {
+          "id": "EN279:0006",
+          "parameters": {
+            "fill_model": "OPEN_ASK_PROXY",
+            "spread_units": 2
+          }
+        },
+        {
+          "id": "EN279:0007",
+          "parameters": {
+            "fill_model": "ARRIVAL_DEPTH",
+            "spread_units": 0
+          }
+        },
+        {
+          "id": "EN279:0008",
+          "parameters": {
+            "fill_model": "ARRIVAL_DEPTH",
+            "spread_units": 1
+          }
+        },
+        {
+          "id": "EN279:0009",
+          "parameters": {
+            "fill_model": "ARRIVAL_DEPTH",
+            "spread_units": 2
+          }
+        }
+      ]
+    },
+    {
+      "family": 280,
+      "name": "Bounded order lifetime",
+      "kind": "QUOTE_REQUIRED",
+      "axes": {
+        "cap": [
+          0.005,
+          0.01,
+          0.02
+        ],
+        "lifetime": [
+          "IOC",
+          "2s",
+          "5s"
+        ]
+      },
+      "central": {
+        "cap": 0.01,
+        "lifetime": "IOC"
+      },
+      "cells": [
+        {
+          "id": "EN280:0001",
+          "parameters": {
+            "cap": 0.005,
+            "lifetime": "IOC"
+          }
+        },
+        {
+          "id": "EN280:0002",
+          "parameters": {
+            "cap": 0.005,
+            "lifetime": "2s"
+          }
+        },
+        {
+          "id": "EN280:0003",
+          "parameters": {
+            "cap": 0.005,
+            "lifetime": "5s"
+          }
+        },
+        {
+          "id": "EN280:0004",
+          "parameters": {
+            "cap": 0.01,
+            "lifetime": "IOC"
+          }
+        },
+        {
+          "id": "EN280:0005",
+          "parameters": {
+            "cap": 0.01,
+            "lifetime": "2s"
+          }
+        },
+        {
+          "id": "EN280:0006",
+          "parameters": {
+            "cap": 0.01,
+            "lifetime": "5s"
+          }
+        },
+        {
+          "id": "EN280:0007",
+          "parameters": {
+            "cap": 0.02,
+            "lifetime": "IOC"
+          }
+        },
+        {
+          "id": "EN280:0008",
+          "parameters": {
+            "cap": 0.02,
+            "lifetime": "2s"
+          }
+        },
+        {
+          "id": "EN280:0009",
+          "parameters": {
+            "cap": 0.02,
+            "lifetime": "5s"
+          }
+        }
+      ]
+    },
+    {
+      "family": 281,
+      "name": "Earlier causal CUSUM",
+      "kind": "ENTRY",
+      "axes": {
+        "h": [
+          1.5,
+          2,
+          3
+        ],
+        "gate": [
+          0.55,
+          0.6
+        ]
+      },
+      "central": {
+        "h": 2,
+        "gate": 0.6
+      },
+      "cells": [
+        {
+          "id": "EN281:0001",
+          "parameters": {
+            "h": 1.5,
+            "gate": 0.55
+          }
+        },
+        {
+          "id": "EN281:0002",
+          "parameters": {
+            "h": 1.5,
+            "gate": 0.6
+          }
+        },
+        {
+          "id": "EN281:0003",
+          "parameters": {
+            "h": 2,
+            "gate": 0.55
+          }
+        },
+        {
+          "id": "EN281:0004",
+          "parameters": {
+            "h": 2,
+            "gate": 0.6
+          }
+        },
+        {
+          "id": "EN281:0005",
+          "parameters": {
+            "h": 3,
+            "gate": 0.55
+          }
+        },
+        {
+          "id": "EN281:0006",
+          "parameters": {
+            "h": 3,
+            "gate": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "family": 282,
+      "name": "Inside-minute event entry",
+      "kind": "NATIVE_SIGNAL_QUOTE_EXECUTION",
+      "axes": {
+        "sigma_displacement": [
+          1,
+          1.5,
+          2
+        ],
+        "persistence_seconds": [
+          0,
+          2
+        ]
+      },
+      "central": {
+        "sigma_displacement": 1.5,
+        "persistence_seconds": 2
+      },
+      "cells": [
+        {
+          "id": "EN282:0001",
+          "parameters": {
+            "sigma_displacement": 1,
+            "persistence_seconds": 0
+          }
+        },
+        {
+          "id": "EN282:0002",
+          "parameters": {
+            "sigma_displacement": 1,
+            "persistence_seconds": 2
+          }
+        },
+        {
+          "id": "EN282:0003",
+          "parameters": {
+            "sigma_displacement": 1.5,
+            "persistence_seconds": 0
+          }
+        },
+        {
+          "id": "EN282:0004",
+          "parameters": {
+            "sigma_displacement": 1.5,
+            "persistence_seconds": 2
+          }
+        },
+        {
+          "id": "EN282:0005",
+          "parameters": {
+            "sigma_displacement": 2,
+            "persistence_seconds": 0
+          }
+        },
+        {
+          "id": "EN282:0006",
+          "parameters": {
+            "sigma_displacement": 2,
+            "persistence_seconds": 2
+          }
+        }
+      ]
+    },
+    {
+      "family": 283,
+      "name": "Held pullback recovery",
+      "kind": "ENTRY",
+      "axes": {
+        "pullback_sigma": [
+          0.25,
+          0.5,
+          1
+        ],
+        "recovery_sigma": [
+          0.25,
+          0.5
+        ]
+      },
+      "central": {
+        "pullback_sigma": 0.5,
+        "recovery_sigma": 0.25
+      },
+      "cells": [
+        {
+          "id": "EN283:0001",
+          "parameters": {
+            "pullback_sigma": 0.25,
+            "recovery_sigma": 0.25
+          }
+        },
+        {
+          "id": "EN283:0002",
+          "parameters": {
+            "pullback_sigma": 0.25,
+            "recovery_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN283:0003",
+          "parameters": {
+            "pullback_sigma": 0.5,
+            "recovery_sigma": 0.25
+          }
+        },
+        {
+          "id": "EN283:0004",
+          "parameters": {
+            "pullback_sigma": 0.5,
+            "recovery_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN283:0005",
+          "parameters": {
+            "pullback_sigma": 1,
+            "recovery_sigma": 0.25
+          }
+        },
+        {
+          "id": "EN283:0006",
+          "parameters": {
+            "pullback_sigma": 1,
+            "recovery_sigma": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "family": 284,
+      "name": "New episode after refusal",
+      "kind": "ENTRY",
+      "axes": {
+        "reset_sigma": [
+          1,
+          2,
+          3
+        ],
+        "timeout_minutes": [
+          2,
+          5,
+          10
+        ]
+      },
+      "central": {
+        "reset_sigma": 2,
+        "timeout_minutes": 5
+      },
+      "cells": [
+        {
+          "id": "EN284:0001",
+          "parameters": {
+            "reset_sigma": 1,
+            "timeout_minutes": 2
+          }
+        },
+        {
+          "id": "EN284:0002",
+          "parameters": {
+            "reset_sigma": 1,
+            "timeout_minutes": 5
+          }
+        },
+        {
+          "id": "EN284:0003",
+          "parameters": {
+            "reset_sigma": 1,
+            "timeout_minutes": 10
+          }
+        },
+        {
+          "id": "EN284:0004",
+          "parameters": {
+            "reset_sigma": 2,
+            "timeout_minutes": 2
+          }
+        },
+        {
+          "id": "EN284:0005",
+          "parameters": {
+            "reset_sigma": 2,
+            "timeout_minutes": 5
+          }
+        },
+        {
+          "id": "EN284:0006",
+          "parameters": {
+            "reset_sigma": 2,
+            "timeout_minutes": 10
+          }
+        },
+        {
+          "id": "EN284:0007",
+          "parameters": {
+            "reset_sigma": 3,
+            "timeout_minutes": 2
+          }
+        },
+        {
+          "id": "EN284:0008",
+          "parameters": {
+            "reset_sigma": 3,
+            "timeout_minutes": 5
+          }
+        },
+        {
+          "id": "EN284:0009",
+          "parameters": {
+            "reset_sigma": 3,
+            "timeout_minutes": 10
+          }
+        }
+      ]
+    },
+    {
+      "family": 285,
+      "name": "Conditional strike substitution",
+      "kind": "QUOTE_REQUIRED",
+      "axes": {
+        "replacement": [
+          "ORIGINAL",
+          "ONE_NEARER",
+          "ONE_FURTHER"
+        ],
+        "max_friction": [
+          0.05,
+          0.08
+        ]
+      },
+      "central": {
+        "replacement": "ONE_NEARER",
+        "max_friction": 0.05
+      },
+      "cells": [
+        {
+          "id": "EN285:0001",
+          "parameters": {
+            "replacement": "ORIGINAL",
+            "max_friction": 0.05
+          }
+        },
+        {
+          "id": "EN285:0002",
+          "parameters": {
+            "replacement": "ORIGINAL",
+            "max_friction": 0.08
+          }
+        },
+        {
+          "id": "EN285:0003",
+          "parameters": {
+            "replacement": "ONE_NEARER",
+            "max_friction": 0.05
+          }
+        },
+        {
+          "id": "EN285:0004",
+          "parameters": {
+            "replacement": "ONE_NEARER",
+            "max_friction": 0.08
+          }
+        },
+        {
+          "id": "EN285:0005",
+          "parameters": {
+            "replacement": "ONE_FURTHER",
+            "max_friction": 0.05
+          }
+        },
+        {
+          "id": "EN285:0006",
+          "parameters": {
+            "replacement": "ONE_FURTHER",
+            "max_friction": 0.08
+          }
+        }
+      ]
+    },
+    {
+      "family": 286,
+      "name": "Synchronized price references",
+      "kind": "QUOTE_REQUIRED",
+      "axes": {
+        "age_seconds": [
+          1,
+          2,
+          5
+        ],
+        "skew_seconds": [
+          0.5,
+          1
+        ]
+      },
+      "central": {
+        "age_seconds": 2,
+        "skew_seconds": 1
+      },
+      "cells": [
+        {
+          "id": "EN286:0001",
+          "parameters": {
+            "age_seconds": 1,
+            "skew_seconds": 0.5
+          }
+        },
+        {
+          "id": "EN286:0002",
+          "parameters": {
+            "age_seconds": 1,
+            "skew_seconds": 1
+          }
+        },
+        {
+          "id": "EN286:0003",
+          "parameters": {
+            "age_seconds": 2,
+            "skew_seconds": 0.5
+          }
+        },
+        {
+          "id": "EN286:0004",
+          "parameters": {
+            "age_seconds": 2,
+            "skew_seconds": 1
+          }
+        },
+        {
+          "id": "EN286:0005",
+          "parameters": {
+            "age_seconds": 5,
+            "skew_seconds": 0.5
+          }
+        },
+        {
+          "id": "EN286:0006",
+          "parameters": {
+            "age_seconds": 5,
+            "skew_seconds": 1
+          }
+        }
+      ]
+    },
+    {
+      "family": 287,
+      "name": "Local move versus friction",
+      "kind": "ENTRY_COST_PROJECTION",
+      "axes": {
+        "horizon_minutes": [
+          1,
+          2,
+          3
+        ],
+        "cost_hurdle": [
+          1,
+          1.5
+        ]
+      },
+      "central": {
+        "horizon_minutes": 2,
+        "cost_hurdle": 1.5
+      },
+      "cells": [
+        {
+          "id": "EN287:0001",
+          "parameters": {
+            "horizon_minutes": 1,
+            "cost_hurdle": 1
+          }
+        },
+        {
+          "id": "EN287:0002",
+          "parameters": {
+            "horizon_minutes": 1,
+            "cost_hurdle": 1.5
+          }
+        },
+        {
+          "id": "EN287:0003",
+          "parameters": {
+            "horizon_minutes": 2,
+            "cost_hurdle": 1
+          }
+        },
+        {
+          "id": "EN287:0004",
+          "parameters": {
+            "horizon_minutes": 2,
+            "cost_hurdle": 1.5
+          }
+        },
+        {
+          "id": "EN287:0005",
+          "parameters": {
+            "horizon_minutes": 3,
+            "cost_hurdle": 1
+          }
+        },
+        {
+          "id": "EN287:0006",
+          "parameters": {
+            "horizon_minutes": 3,
+            "cost_hurdle": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "family": 288,
+      "name": "Compression to expansion",
+      "kind": "NEW_STANDALONE_ENTRY",
+      "axes": {
+        "compression_quantile": [
+          0.2,
+          0.3
+        ],
+        "breakout_sigma": [
+          1,
+          1.5,
+          2
+        ]
+      },
+      "central": {
+        "compression_quantile": 0.2,
+        "breakout_sigma": 1.5
+      },
+      "cells": [
+        {
+          "id": "EN288:0001",
+          "parameters": {
+            "compression_quantile": 0.2,
+            "breakout_sigma": 1
+          }
+        },
+        {
+          "id": "EN288:0002",
+          "parameters": {
+            "compression_quantile": 0.2,
+            "breakout_sigma": 1.5
+          }
+        },
+        {
+          "id": "EN288:0003",
+          "parameters": {
+            "compression_quantile": 0.2,
+            "breakout_sigma": 2
+          }
+        },
+        {
+          "id": "EN288:0004",
+          "parameters": {
+            "compression_quantile": 0.3,
+            "breakout_sigma": 1
+          }
+        },
+        {
+          "id": "EN288:0005",
+          "parameters": {
+            "compression_quantile": 0.3,
+            "breakout_sigma": 1.5
+          }
+        },
+        {
+          "id": "EN288:0006",
+          "parameters": {
+            "compression_quantile": 0.3,
+            "breakout_sigma": 2
+          }
+        }
+      ]
+    },
+    {
+      "family": 289,
+      "name": "Trend maturity and rearm",
+      "kind": "ENTRY",
+      "axes": {
+        "maturity_sigma": [
+          2,
+          4,
+          6
+        ],
+        "response": [
+          "VETO_THIS_EVENT",
+          "WAIT_NEW_EPISODE"
+        ]
+      },
+      "central": {
+        "maturity_sigma": 4,
+        "response": "VETO_THIS_EVENT"
+      },
+      "cells": [
+        {
+          "id": "EN289:0001",
+          "parameters": {
+            "maturity_sigma": 2,
+            "response": "VETO_THIS_EVENT"
+          }
+        },
+        {
+          "id": "EN289:0002",
+          "parameters": {
+            "maturity_sigma": 2,
+            "response": "WAIT_NEW_EPISODE"
+          }
+        },
+        {
+          "id": "EN289:0003",
+          "parameters": {
+            "maturity_sigma": 4,
+            "response": "VETO_THIS_EVENT"
+          }
+        },
+        {
+          "id": "EN289:0004",
+          "parameters": {
+            "maturity_sigma": 4,
+            "response": "WAIT_NEW_EPISODE"
+          }
+        },
+        {
+          "id": "EN289:0005",
+          "parameters": {
+            "maturity_sigma": 6,
+            "response": "VETO_THIS_EVENT"
+          }
+        },
+        {
+          "id": "EN289:0006",
+          "parameters": {
+            "maturity_sigma": 6,
+            "response": "WAIT_NEW_EPISODE"
+          }
+        }
+      ]
+    },
+    {
+      "family": 290,
+      "name": "Option transmission failure",
+      "kind": "EXIT",
+      "axes": {
+        "checkpoint_minutes": [
+          2,
+          4,
+          6
+        ],
+        "index_progress_sigma": [
+          0.5,
+          1
+        ]
+      },
+      "central": {
+        "checkpoint_minutes": 4,
+        "index_progress_sigma": 0.5
+      },
+      "cells": [
+        {
+          "id": "EN290:0001",
+          "parameters": {
+            "checkpoint_minutes": 2,
+            "index_progress_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN290:0002",
+          "parameters": {
+            "checkpoint_minutes": 2,
+            "index_progress_sigma": 1
+          }
+        },
+        {
+          "id": "EN290:0003",
+          "parameters": {
+            "checkpoint_minutes": 4,
+            "index_progress_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN290:0004",
+          "parameters": {
+            "checkpoint_minutes": 4,
+            "index_progress_sigma": 1
+          }
+        },
+        {
+          "id": "EN290:0005",
+          "parameters": {
+            "checkpoint_minutes": 6,
+            "index_progress_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN290:0006",
+          "parameters": {
+            "checkpoint_minutes": 6,
+            "index_progress_sigma": 1
+          }
+        }
+      ]
+    },
+    {
+      "family": 291,
+      "name": "Runner contribution",
+      "kind": "EXIT",
+      "axes": {
+        "profit_policy": [
+          "NATIVE",
+          "SELL_ALL_AT_2X",
+          "SELL_HALF_AT_2X"
+        ],
+        "lease_cap_minutes": [
+          24,
+          40
+        ]
+      },
+      "central": {
+        "profit_policy": "NATIVE",
+        "lease_cap_minutes": 40
+      },
+      "cells": [
+        {
+          "id": "EN291:0001",
+          "parameters": {
+            "profit_policy": "NATIVE",
+            "lease_cap_minutes": 24
+          }
+        },
+        {
+          "id": "EN291:0002",
+          "parameters": {
+            "profit_policy": "NATIVE",
+            "lease_cap_minutes": 40
+          }
+        },
+        {
+          "id": "EN291:0003",
+          "parameters": {
+            "profit_policy": "SELL_ALL_AT_2X",
+            "lease_cap_minutes": 24
+          }
+        },
+        {
+          "id": "EN291:0004",
+          "parameters": {
+            "profit_policy": "SELL_ALL_AT_2X",
+            "lease_cap_minutes": 40
+          }
+        },
+        {
+          "id": "EN291:0005",
+          "parameters": {
+            "profit_policy": "SELL_HALF_AT_2X",
+            "lease_cap_minutes": 24
+          }
+        },
+        {
+          "id": "EN291:0006",
+          "parameters": {
+            "profit_policy": "SELL_HALF_AT_2X",
+            "lease_cap_minutes": 40
+          }
+        }
+      ]
+    },
+    {
+      "family": 292,
+      "name": "Explicit portfolio ownership",
+      "kind": "PORTFOLIO_CAPITAL",
+      "axes": {
+        "trend_quota": [
+          2500,
+          5000,
+          7500
+        ],
+        "slot_policy": [
+          "SHARED_TWO",
+          "OWNED_TWO_EACH"
+        ]
+      },
+      "central": {
+        "trend_quota": 2500,
+        "slot_policy": "OWNED_TWO_EACH"
+      },
+      "cells": [
+        {
+          "id": "EN292:0001",
+          "parameters": {
+            "trend_quota": 2500,
+            "slot_policy": "SHARED_TWO"
+          }
+        },
+        {
+          "id": "EN292:0002",
+          "parameters": {
+            "trend_quota": 2500,
+            "slot_policy": "OWNED_TWO_EACH"
+          }
+        },
+        {
+          "id": "EN292:0003",
+          "parameters": {
+            "trend_quota": 5000,
+            "slot_policy": "SHARED_TWO"
+          }
+        },
+        {
+          "id": "EN292:0004",
+          "parameters": {
+            "trend_quota": 5000,
+            "slot_policy": "OWNED_TWO_EACH"
+          }
+        },
+        {
+          "id": "EN292:0005",
+          "parameters": {
+            "trend_quota": 7500,
+            "slot_policy": "SHARED_TWO"
+          }
+        },
+        {
+          "id": "EN292:0006",
+          "parameters": {
+            "trend_quota": 7500,
+            "slot_policy": "OWNED_TWO_EACH"
+          }
+        }
+      ]
+    },
+    {
+      "family": 293,
+      "name": "Executable risk frontier",
+      "kind": "CAPITAL_ONLY",
+      "axes": {
+        "initial_reservation_cap": [
+          2500,
+          5000,
+          10000
+        ],
+        "sizing": [
+          "FIXED_CAP",
+          "FRICTION_SHRINK"
+        ]
+      },
+      "central": {
+        "initial_reservation_cap": 2500,
+        "sizing": "FIXED_CAP"
+      },
+      "cells": [
+        {
+          "id": "EN293:0001",
+          "parameters": {
+            "initial_reservation_cap": 2500,
+            "sizing": "FIXED_CAP"
+          }
+        },
+        {
+          "id": "EN293:0002",
+          "parameters": {
+            "initial_reservation_cap": 2500,
+            "sizing": "FRICTION_SHRINK"
+          }
+        },
+        {
+          "id": "EN293:0003",
+          "parameters": {
+            "initial_reservation_cap": 5000,
+            "sizing": "FIXED_CAP"
+          }
+        },
+        {
+          "id": "EN293:0004",
+          "parameters": {
+            "initial_reservation_cap": 5000,
+            "sizing": "FRICTION_SHRINK"
+          }
+        },
+        {
+          "id": "EN293:0005",
+          "parameters": {
+            "initial_reservation_cap": 10000,
+            "sizing": "FIXED_CAP"
+          }
+        },
+        {
+          "id": "EN293:0006",
+          "parameters": {
+            "initial_reservation_cap": 10000,
+            "sizing": "FRICTION_SHRINK"
+          }
+        }
+      ]
+    }
+  ]
+}

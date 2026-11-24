@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "config": "EN275:0005",
+  "source_freeze": "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-24-expiry-en274\\freeze26.json",
+  "scope": "Rerun already-published individual days, not new strategy score",
+  "rows": [
+    {
+      "day": "2023-02-16",
+      "exact": true,
+      "net": 0.0
+    },
+    {
+      "day": "2024-03-28",
+      "exact": true,
+      "net": 30747.55
+    },
+    {
+      "day": "2026-01-20",
+      "exact": true,
+      "net": -265.72
+    },
+    {
+      "day": "2026-03-02",
+      "exact": true,
+      "net": 3827.85
+    },
+    {
+      "day": "2026-07-21",
+      "exact": true,
+      "net": -539.45
+    },
+    {
+      "day": "2026-09-01",
+      "exact": true,
+      "net": 1329.23
+    }
+  ],
+  "seconds": 18.91
+}

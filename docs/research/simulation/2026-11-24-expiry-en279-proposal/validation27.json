@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "proposal_only": true,
+  "family_count": 15,
+  "parameter_cells": 99,
+  "relative_markdown_links": 12,
+  "prior_freezes": "PASS",
+  "indexed_hashes": 2449,
+  "audited_cash_events": 3238,
+  "selected_complete_daily_parities": 6,
+  "mechanics_rerun": [
+    {
+      "command": "python -B test25.py",
+      "tests": 29,
+      "exit_code": 0,
+      "seconds": 63.811
+    },
+    {
+      "command": "python -B test26.py",
+      "tests": 11,
+      "exit_code": 0,
+      "seconds": 12.1
+    }
+  ],
+  "mechanics_note": "Observed process results this turn; historical receipts were not overwritten",
+  "atlas_modules": 315,
+  "shared_working_tails_preserved": true,
+  "artifact_sha256": {
+    "FAMILIES_EN279_EN293.md": "20e35dce96870f49134faca56ea258a42540e5bf07121eaad035cb0ff70e52e1",
+    "family-grids27.json": "620b0842b35a0eabc0b8e1cfd591ae646920b16ffc4ab7941bb38f65afbcf603",
+    "fresh-parity27.json": "88fe5a28700cfa9f0ddb13fb863602061ca622f175cbc3fd94d0a3538ed7de91",
+    "PLAN27.md": "fd82319e00789a50d09cb1e836e6067c7d24db20c26b0a74c02cd8f0ffeb08fd",
+    "README.md": "46487b7be2caef48f64fdc193cb4b70b6ed8779a8e42d8c1e5b696705d722e72",
+    "review27.json": "89a131ace0eb2bb130475ed1ba223c097004b2a22863c3ed7f9c6df28b9e261f",
+    "REVIEW27.md": "9faaa2600dff1210124c82e14291a7942a7b7f5401e16507a9c8a33024268695",
+    "review27.py": "7c39a342458bb7302b7e412f99346cfb5b79597f1d262ff6ae8a6f3084defff3",
+    "SOURCES27.md": "cef14bfa8e48392dd846f5f21af42410efdd836acfdf8c3e16525b3ed37e59f9",
+    "validate27.py": "59f8d61898a32078b15185ef621dd5ea1ff0a2f5f63e2bd2f77a65f4dd6a7e64"
+  },
+  "no_new_strategy_score": true,
+  "no_runtime_change": true,
+  "no_push_or_deployment": true
+}

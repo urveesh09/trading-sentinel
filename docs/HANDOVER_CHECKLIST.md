@@ -1,3 +1,19 @@
+<!-- EN279_EN293_PROPOSAL_COMPLETE -->
+## 2026-11-24 — EN279–EN293 next-family proposal and rounds 25/26 review (Dev only)
+
+Read `docs/research/simulation/2026-11-24-expiry-en279-proposal/README.md`, REVIEW27.md and
+FAMILIES_EN279_EN293.md. Fifteen families / 99 parameter cells are proposed, not implemented
+or scored. Existing EN275:0005 remains unchanged. Both prior freezes / all 2,449 ledger hashes
+verify; 29+11 unchanged mechanics tests pass; 3,238 cash events reconcile; six selected complete
+daily EN275 reruns reproduce exactly. New attribution: cap-dependent admission and lot sizing
+both matter (Sep1 2026 uses two lots versus one). Adverse/ordinary improvements differ; best-two
+expiry removal is negative. Prior chronological selection is retrospective development evidence.
+Focus: executable no-chase acquisition, earlier/rearmed entries, cost/response evidence, independent
+exit attribution and explicit shared-wallet/risk ownership. Start EN279 then EN280/286. No new
+financial result, candidate nomination, runtime/config/migration change, acquisition, export, push
+or deployment. Normal F&O, expiry main and Production untouched. Remaining: isolated source
+implementation, activation audit, executable freeze, matched scoring and prospective evidence.
+
 <!-- EN261_278_COMPLETE_BEGIN -->
 ## November 24 — EN261–EN278 complete (auditor's round 25 + owner's five slots, round 26), Dev only
 
