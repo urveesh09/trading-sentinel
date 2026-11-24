@@ -1,0 +1,32 @@
+{
+  "families": [
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240
+  ],
+  "funnel": {
+    "funded_campaigns": 37,
+    "funded_days": 35,
+    "picked_plan_bars": 46,
+    "picked_plan_days": 37,
+    "raw_parent_bars": 65,
+    "raw_parent_days": 48
+  },
+  "local_links_checked": 3,
+  "no_new_strategy_scored": true,
+  "proposed_variations": 97,
+  "source_audit_sha256": "9458a59558cdf12dbc3b7a942f8d1b3807189a9ba6f76862efc63536b06601ee",
+  "status": "PASS"
+}
