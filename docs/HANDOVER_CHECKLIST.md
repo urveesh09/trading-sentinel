@@ -1,3 +1,29 @@
+<!-- EXPIRY_COMPLETE27_28 -->
+## November 24 — EN279–EN298 research completed and verified, Dev only
+
+Read docs/research/simulation/2026-11-24-expiry-en294/LESSONS28.md and VERIFICATION27_28.md,
+plus RESULTS28/ANATOMY28/COMPONENTS28/YEAR28/OPPORTUNITY28. Main round27:15 families99 cells;
+follow-up round28:five families28 cells. Financial scopes supported for103 primary cells;24
+quote-dependent cells lack eligible evidence and receive no invented P&L. All625 financial
+ledgers rebuilt/restored;304,919 fee events,1,419,739 marks,34 tests,25 reference comparisons,
+16 fresh-process daily reruns. Independent audit covers1,250 wallet paths /160,238 days.
+
+Small development improvements: cost gate35,074 vs L34,454 (higher DD2,583 vs2,443); paid one-lot
+add at0.5R35,886 /2026 +5,368 with same historical DD, but worse minute-delay sensitivity.
+No qualified successor. Independent larger-size returns are capital trade-offs, not account
+returns. Preserving strict detector memory matters: h2 replaced49/79 strict events. Daily owned
+slots do not add concurrency: the engine still holds one campaign globally. All history exposed.
+
+EN292 EARLY/LEASE mismatch corrected by full LEASE_V2 replay of every affected cell/control and
+proper reference, originals retained. Verifier-only loader/trim fixes and quote-only IOC evidence
+boundary correction are versioned, no financial ledgers rewritten. Freeze commits c35a893d and
+b12f92a5; completion27-28.json binds final artifacts. Source/hash/UTF-8/link/AST checks pass.
+Current authorized research implementation complete. Remaining for qualification: executable
+quote evidence and genuinely prospective expiry comparison; no searched-null significance claimed.
+No runtime/config/migration, acquisition/export, normal F&O or Production change, push, promotion
+or deployment. Other agents uncommitted working tails are preserved.
+
+
 <!-- EXPIRY_FREEZE28 -->
 ## November 24 — Round27 scored/verified; EN294–EN298 and EN292 LEASE correction frozen
 

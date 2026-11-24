@@ -1,0 +1,1 @@
+{"method":"Separate integer controller, sweep, cash continuity, carry latch and marked drawdown; no allowance/sweep library reuse.","rounds":{"27":{"days":120718,"paths":976,"status":"PASS"},"28":{"days":39520,"paths":274,"status":"PASS"}},"status":"PASS"}

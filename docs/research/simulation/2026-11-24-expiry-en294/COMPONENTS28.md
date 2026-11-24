@@ -1,0 +1,16 @@
+# Round28 component/control ledger
+
+| Candidate | Control | NIFTY adverse difference | Ordinary difference |
+|---|---|---:|---:|
+| EN298:0001 | NO_ADD | 1663.90 | -943.23 |
+| EN298:0001 | UPFRONT_PLUS1 | 2221.87 | -284.70 |
+| EN298:0002 | NO_ADD | 1663.90 | -943.23 |
+| EN298:0002 | UPFRONT_PLUS1 | 2221.87 | -284.70 |
+| EN298:0003 | NO_ADD | 824.99 | -846.96 |
+| EN298:0003 | UPFRONT_PLUS1 | 1382.96 | -188.43 |
+| EN298:0004 | NO_ADD | 824.99 | -846.96 |
+| EN298:0004 | UPFRONT_PLUS1 | 1382.96 | -188.43 |
+| EN298:0005 | NO_ADD | 1431.53 | 514.28 |
+| EN298:0005 | UPFRONT_PLUS1 | 1989.50 | 1172.81 |
+| EN298:0006 | NO_ADD | 1431.53 | 514.28 |
+| EN298:0006 | UPFRONT_PLUS1 | 1989.50 | 1172.81 |
