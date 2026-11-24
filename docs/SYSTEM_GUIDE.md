@@ -1,3 +1,50 @@
+<!-- EN211_225_COMPLETE_BEGIN -->
+## November 24 — EN211–EN225 complete, Dev only
+
+Read `docs/research/simulation/2026-11-24-expiry-en211/LESSONS21.md`, `PHASE0-21.md` and `VERIFICATION21.md`.
+
+**Scope.**
+- The other agent's ten families plus five of mine.
+- Parent: EN202:0001 (early gain-only additions).
+- 65 money cells, 202 configurations.
+- Cohorts: NIFTY, SENSEX, SENSEX_TRANSPORT, plus BOTH (one shared account).
+- Frozen at `0e5ae036` and scored once. **Zero development nominees.** All history was already studied (exposed).
+
+**Engine and checks.**
+- `engine21.py` is a hooked copy of round-20 engine20, with every new key OFF by default.
+- **Parity:** 102 records are exact, including the other agent's split initial-only, add-only and joint delay records.
+- **Tests:** 42 mechanics tests pass.
+- **Phase zero:** counts only, and no inert cell this time.
+- **Verification:** 344 unique files rebuilt (166,788 fee events, 643,051 marks, 688 wallets), 30,108 rule rechecks and 74 fresh reruns.
+- **Stress:** 1,332 ledgers. Archives restore exactly.
+
+**Lessons (NIFTY, modelled, adverse fills).**
+1. **Every-expiry profit is not achievable with this parent.** It trades on 18% of expiries. All 7 NIFTY 2026 campaigns lost (P21 −₹6,250 in 2026), and no rule turns 2026 positive. SENSEX 2026 was +₹3,576.
+2. **Earlier gain-only adds remain the only consistent historical gain**, and they make 2026 worse:
+   - 0.125R: +₹9,997 over no adds;
+   - futures 0.5-noise permission: +₹14,125.
+3. **ATM adds are mostly an affordability artefact.** 19 of 35 attempts could not buy one lot at the ₹2,500 cap.
+4. **Delay fragility is one runaway winner against an 8% limit.**
+   - A 25% initial limit keeps it under delay (+₹24,835), but costs −₹14,859 at zero delay.
+   - The EN213 rescue recovers at most +₹2,036.
+5. **Winners get cut:** banking at a net arm, earned floors, tail horizons and target changes.
+6. **Protected-cash floors** remove halts but raise drawdown.
+7. **One shared account** smooths capital but does not fix 2026.
+8. **2026 afternoons** have wider ranges and more ≥0.5% days, but not cleaner trends.
+9. **EN211 / EN219 are UNAVAILABLE**: no recorded packets on scored sessions.
+
+**State.**
+- No Production, runtime, normal F&O, capital or config change. Nothing deployed.
+- Committed locally and not pushed: that is the owner's call.
+- Other agents' unstaged doc edits are preserved.
+
+**Next decisions (owner):**
+- measure real paper fill latency;
+- approve recorder exports so EN211 and EN219 can be tested;
+- run a forward or unseen-data test of the early-add lead only;
+- direct new entry research, since 2026 losses come from entries.
+<!-- EN211_225_COMPLETE_END -->
+
 <!-- EN201_REVIEW_EN211_PROPOSAL_BEGIN -->
 ## November 24 — independent expiry audit and next ten-family proposal
 
