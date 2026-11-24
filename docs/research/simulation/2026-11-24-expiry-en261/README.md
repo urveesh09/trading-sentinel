@@ -3,7 +3,8 @@
 **Read first.**
 - [PLAN25.md](PLAN25.md): request, evidence, contracts, files and acceptance.
 - [IMPL25.md](IMPL25.md): every clarification and deviation fixed before money.
-- After the score: LESSONS25.md, NATIVE25.md, Y2026-25.md, ANATOMY25-tables.md, ANATOMY25-days.md and VERIFICATION25.md.
+- After the score: [LESSONS25.md](LESSONS25.md) first, then [VERIFICATION25.md](VERIFICATION25.md), [NATIVE25.md](NATIVE25.md), [Y2026-25.md](Y2026-25.md), [ANATOMY25-tables.md](ANATOMY25-tables.md) and [ANATOMY25-days.md](ANATOMY25-days.md).
+- Owner's five follow-up slots: [../2026-11-24-expiry-en274/LESSONS26.md](../2026-11-24-expiry-en274/LESSONS26.md).
 
 **Design.** The auditor's proposal: [../2026-11-24-expiry-en261-proposal/FAMILIES_EN261_EN273.md](../2026-11-24-expiry-en261-proposal/FAMILIES_EN261_EN273.md) (`5a40c35f`).
 
@@ -40,10 +41,12 @@ run25.py calibrate
 run25.py phase0
 run25.py prepare          # then commit the freeze
 run25.py score 5          # once; refuses if sources/receipts changed or a started receipt exists
-verify25.py
+verify25b.py              # frozen verify25.py plus two documented corrections
 stress25.py
 evaluate25.py
 report25.py
 ```
+
+**Result.** Scored once (`a7669595`) and verified (2,155 ledgers, `verify25b.py`). The one real lesson: don't chase trend and impulse entries (EN266). B loses on history. The exit refinements are inert. See LESSONS25.md.
 
 **Status.** Research files only. No Production, runtime, normal F&O, configuration, broker, provider or recorder action. Nothing pushed or deployed. Ledgers live in `_local/score25`; they are hash-indexed but not committed.

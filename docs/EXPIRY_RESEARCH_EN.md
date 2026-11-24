@@ -1,3 +1,53 @@
+<!-- EN261_278_COMPLETE_BEGIN -->
+## November 24 — EN261–EN278 complete (auditor's round 25 + owner's five slots, round 26), Dev only
+
+Read:
+- `docs/research/simulation/2026-11-24-expiry-en261/LESSONS25.md` and `VERIFICATION25.md`;
+- `docs/research/simulation/2026-11-24-expiry-en274/LESSONS26.md` and `VERIFICATION26.md`.
+
+**Round 25 (EN261–EN273, the auditor's design).**
+- Frozen at `5adecbf4`, scored once (`a7669595`). 388 configurations, 2,155 ledgers.
+- engine25 = engine24 plus inert hooks.
+- Checks:
+  - parity 103/103 exact against archived round-24 records and identity cells;
+  - 29 tests, including no-lookahead on real native and minute tapes;
+  - every ledger rebuilt, with 182,517 rule rechecks and fresh reruns identical (`verify25b.py` corrects two verifier bugs; no result changed).
+- **Findings:**
+  - the no-chase entry limit (EN266) is the one real lesson: trend lease stream TL60 NIFTY +29,286 vs +18,427 (family p = 0.0015), but it hurts the P21 parent;
+  - B (round 24's native stream) loses 65,358 on 197 NIFTY minute expiries;
+  - lock anchor, soft warning, lease evidence, cash floors, premium exits and one add are inert or harmful;
+  - EN270 INELIGIBLE;
+  - EN261 on 17 Nov: real depth changed which trades happen (candle +245 vs depth −537).
+
+**Round 26 (EN274–EN278, the owner's five slots, designed from round 25).**
+- Frozen at `b98f3642`, scored once. 55 configurations, 294 ledgers.
+- Parity 26/26 exact; 11 tests; verification PASS (`verify26b.py` corrects one verifier bug).
+- **Finding: EN275, a no-chase (1% cap) trend lease stream on NIFTY.**
+  - Gate 0.55: +34,872; gate 0.60: +34,454 (vs +17–18k at an 8% chase).
+  - Drawdown 2,443; 2026 +3.9k / +4.4k.
+  - Walk-forward picks 1% every year, out-of-sample positive 2024–2026; positive both before and after 20 Nov 2024.
+- **Its limits:**
+  - under ordinary fills the gain is about half (+7–8k);
+  - only 18–23 trades; about flat without its best two days;
+  - fails on SENSEX;
+  - every book turns negative with a one-minute entry delay.
+- **The other slots:**
+  - inside the P21 account the stream still displaces parent winners (EN274 not significant);
+  - retrying refused chases is worse (EN276);
+  - capping add chase hurts (EN277);
+  - scaling the parent to ₹5,000 under PROTECTED22 with the stream capped at ₹2,500 (EN278) gives a wallet of ₹1,18,425 at drawdown ₹7,326: a capital trade-off.
+
+**State.**
+- No Production, runtime, normal F&O, capital or config change. Nothing deployed.
+- Committed locally, not pushed (the owner's call).
+- Ledgers stay in `_local`, hash-indexed.
+
+**Owner decisions.**
+1. Forward paper test of EN275:0005 (gate 0.60, 1% cap, NIFTY) as its own book next to P21.
+2. Real-quote check of its limit orders (recorder exports need the owner's OK).
+3. A separate capital decision on EN278-style scaling (drawdown about 7k).
+<!-- EN261_278_COMPLETE_END -->
+
 <!-- EN261_EN273_PROPOSAL_COMPLETE -->
 ## 2026-11-24 next expiry research proposal (Dev only)
 
