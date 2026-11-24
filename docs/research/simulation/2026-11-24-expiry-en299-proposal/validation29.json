@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Proposal structure, evidence arithmetic, Python syntax, local links and hashes; no new strategy implementation/score",
+  "families": 15,
+  "primary_cells": 95,
+  "archive_attribution": "forensics29.json",
+  "local_links_checked": 9,
+  "application_tests": "NOT_RUN: no runtime change",
+  "new_strategy_tests": "NOT_APPLICABLE: proposal only",
+  "artifacts": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER29.md": "77550d3a22bc12b042212168bc8c857c6052c1003360ee369646181c4b541c66",
+    "build_proposal29.py": "d6c72bf1e19a069559e422bb4ce16e80f4635858203da7e0e366c4ee54d3ade6",
+    "FAMILIES29.md": "e89f9fcf7fed0882d1062da0ae88767c6e4b2aa0ebe55d0b6faa8acaf00aabbb",
+    "family-grids29.json": "599a19e43f722c0e3d8f539c795f124feffcde0d4e7af257bcb4453b5c0f095f",
+    "FINDINGS29.md": "9225adc5f2c4d0471165f988768a5dc3874b10a2cb0512114ee1c350c5a8b368",
+    "forensics29.json": "3ef9e8552664a4453249c39964ebe713dda4557ed7f904dd6b1cf893a3dbaff4",
+    "forensics29.py": "567258c39527901466a5dac9de00ec68fd77c6f3c2f39b777bd6d026dcc683c4",
+    "funnel29.json": "cbfb56b4a07b52a59571b24b64012c6a312c77bf80d934feb0bcd4f1d39d07bf",
+    "PLAN29.md": "b1ff028ddebe55dd807d931fc350aff276a9f0af3b92aa51d4b50056de4aedf3",
+    "PROTOCOL29.md": "4ca4306d1726f104f2f6f6ca801ddd6f4ac546f64e377ec55037924e20d70738",
+    "README.md": "05addb7421427e994d373fa1de8c7cc5919e431179b1c8dd75acbd2c67655bf7",
+    "SOURCES29.md": "2c9335b362cd99ea1a1927178ff845ab7495311b03b76193365ec6e410c5b059",
+    "validate29.py": "c4a1e5eaab3b4b9c41573de0e716b06869d2613085c1f70457d6f2355d24b8c4",
+    "VERIFICATION29.md": "e84d685f48876fa21ac96ef25c4d00c7ac86a56b8f4fbb3b6a86d93ba4d0ecb3"
+  }
+}

@@ -1,0 +1,3565 @@
+{
+  "status": "PASS",
+  "scope": "Read-only archive re-summation; no financial strategy run",
+  "source_head": "8c82835c95411ee397791eac04534919bd92b801",
+  "studies": {
+    "L": {
+      "adverse": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 5,
+        "winning_campaigns": 3,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 5500.72,
+        "negative_campaign_total": -1148.81,
+        "winning_days": 2,
+        "losing_days": 2,
+        "net": 4351.91,
+        "positive_day_total": 5157.08,
+        "negative_day_total": -805.17,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -265.72,
+            "max_committed": 2094.93,
+            "fees": 51.22,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 2,
+                "price": 14.4,
+                "premium": 187200,
+                "fees": 2444,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 2,
+                "price": 12.75,
+                "premium": 165750,
+                "fees": 2678,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3827.85,
+            "max_committed": 1989.18,
+            "fees": 59.15,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 2,
+                "price": 14.55,
+                "premium": 189150,
+                "fees": 2445,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 2,
+                "price": 44.45,
+                "premium": 577850,
+                "fees": 3470,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -539.45,
+            "max_committed": 4500.99,
+            "fees": 103.95,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 17.8,
+                "premium": 231400,
+                "fees": 2464,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 15.9,
+                "premium": 206700,
+                "fees": 2453,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.4,
+                "premium": 148200,
+                "fees": 2645,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 2,
+                "price": 18.95,
+                "premium": 246350,
+                "fees": 2833,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1329.23,
+            "max_committed": 4006.77,
+            "fees": 55.27,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.55,
+                "premium": 228150,
+                "fees": 2463,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 28.2,
+                "premium": 366600,
+                "fees": 3064,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 4351.91,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 34454.15,
+        "all_year_dd": 2443.31
+      },
+      "catastrophe": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 1,
+        "losing_campaigns": 3,
+        "positive_campaign_total": 1095.74,
+        "negative_campaign_total": -2664.65,
+        "winning_days": 1,
+        "losing_days": 3,
+        "net": -1568.91,
+        "positive_day_total": 1095.74,
+        "negative_day_total": -2664.65,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "max_committed": 1911.15,
+            "fees": 50.48,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 2,
+                "price": 14.05,
+                "premium": 182650,
+                "fees": 2442,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 2,
+                "price": 9.85,
+                "premium": 128050,
+                "fees": 2606,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "max_committed": 2445.24,
+            "fees": 50.81,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 3,
+                "price": 12.05,
+                "premium": 234975,
+                "fees": 2466,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 3,
+                "price": 6.8,
+                "premium": 132600,
+                "fees": 2615,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "max_committed": 4598.54,
+            "fees": 51.11,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 18.55,
+                "premium": 241150,
+                "fees": 2469,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.3,
+                "premium": 146900,
+                "fees": 2642,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1095.74,
+            "max_committed": 3980.76,
+            "fees": 54.76,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.35,
+                "premium": 225550,
+                "fees": 2462,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 26.2,
+                "premium": 340600,
+                "fees": 3014,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "sessions": 43,
+        "active_dates": 8,
+        "campaigns": 10,
+        "winning_campaigns": 3,
+        "losing_campaigns": 7,
+        "positive_campaign_total": 5734.49,
+        "negative_campaign_total": -3740.0,
+        "winning_days": 2,
+        "losing_days": 6,
+        "net": 1994.49,
+        "positive_day_total": 5294.38,
+        "negative_day_total": -3299.89,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -213.76,
+            "max_committed": 2094.93,
+            "fees": 51.26,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 2,
+                "price": 14.2,
+                "premium": 184600,
+                "fees": 2443,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 2,
+                "price": 12.95,
+                "premium": 168350,
+                "fees": 2683,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "max_committed": 2002.19,
+            "fees": 50.33,
+            "buys": [
+              {
+                "i": 249,
+                "decision_i": 248,
+                "lots": 2,
+                "price": 14.8,
+                "premium": 192400,
+                "fees": 2447,
+                "gid": "C1",
+                "j": 21
+              }
+            ],
+            "sells": [
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 9.05,
+                "premium": 117650,
+                "fees": 2586,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "max_committed": 1911.15,
+            "fees": 50.59,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 2,
+                "price": 14.0,
+                "premium": 182000,
+                "fees": 2442,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 2,
+                "price": 10.3,
+                "premium": 133900,
+                "fees": 2617,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3918.74,
+            "max_committed": 1989.18,
+            "fees": 59.26,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 2,
+                "price": 14.35,
+                "premium": 186550,
+                "fees": 2444,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 2,
+                "price": 44.95,
+                "premium": 584350,
+                "fees": 3482,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "max_committed": 2162.36,
+            "fees": 51.21,
+            "buys": [
+              {
+                "i": 307,
+                "decision_i": 306,
+                "lots": 3,
+                "price": 10.5,
+                "premium": 204750,
+                "fees": 2452,
+                "gid": "C1",
+                "j": 15
+              }
+            ],
+            "sells": [
+              {
+                "i": 315,
+                "decision_i": 314,
+                "lots": 3,
+                "price": 8.25,
+                "premium": 160875,
+                "fees": 2669,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -850.71,
+            "max_committed": 2445.24,
+            "fees": 51.21,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 3,
+                "price": 12.0,
+                "premium": 234000,
+                "fees": 2465,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 3,
+                "price": 7.9,
+                "premium": 154050,
+                "fees": 2656,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -416.04,
+            "max_committed": 4468.48,
+            "fees": 104.04,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 17.55,
+                "premium": 228150,
+                "fees": 2463,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 15.65,
+                "premium": 203450,
+                "fees": 2452,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.6,
+                "premium": 150800,
+                "fees": 2650,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 2,
+                "price": 19.2,
+                "premium": 249600,
+                "fees": 2839,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1375.64,
+            "max_committed": 3974.25,
+            "fees": 106.36,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.3,
+                "premium": 224900,
+                "fees": 2461,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 294,
+                "decision_i": 293,
+                "lots": 2,
+                "price": 12.25,
+                "premium": 159250,
+                "fees": 2432,
+                "gid": "C2",
+                "j": 13
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 28.55,
+                "premium": 371150,
+                "fees": 3073,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 302,
+                "decision_i": 301,
+                "lots": 2,
+                "price": 12.4,
+                "premium": 161200,
+                "fees": 2670,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 1994.49,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 29466.96,
+        "all_year_dd": 3928.34
+      }
+    },
+    "COST": {
+      "adverse": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 5,
+        "winning_campaigns": 3,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 5500.72,
+        "negative_campaign_total": -1148.81,
+        "winning_days": 2,
+        "losing_days": 2,
+        "net": 4351.91,
+        "positive_day_total": 5157.08,
+        "negative_day_total": -805.17,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -265.72,
+            "max_committed": 1969.67,
+            "fees": 51.22,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 2,
+                "price": 14.4,
+                "premium": 187200,
+                "fees": 2444,
+                "gid": "C1",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 2,
+                "price": 12.75,
+                "premium": 165750,
+                "fees": 2678,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3827.85,
+            "max_committed": 1989.18,
+            "fees": 59.15,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 2,
+                "price": 14.55,
+                "premium": 189150,
+                "fees": 2445,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 2,
+                "price": 44.45,
+                "premium": 577850,
+                "fees": 3470,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -539.45,
+            "max_committed": 4500.99,
+            "fees": 103.95,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 17.8,
+                "premium": 231400,
+                "fees": 2464,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 15.9,
+                "premium": 206700,
+                "fees": 2453,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.4,
+                "premium": 148200,
+                "fees": 2645,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 2,
+                "price": 18.95,
+                "premium": 246350,
+                "fees": 2833,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1329.23,
+            "max_committed": 4006.77,
+            "fees": 55.27,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.55,
+                "premium": 228150,
+                "fees": 2463,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 28.2,
+                "premium": 366600,
+                "fees": 3064,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 4351.91,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 35073.96,
+        "all_year_dd": 2583.38
+      },
+      "catastrophe": {
+        "sessions": 43,
+        "active_dates": 3,
+        "campaigns": 3,
+        "winning_campaigns": 1,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 1095.74,
+        "negative_campaign_total": -1590.09,
+        "winning_days": 1,
+        "losing_days": 2,
+        "net": -494.35,
+        "positive_day_total": 1095.74,
+        "negative_day_total": -1590.09,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "max_committed": 1911.15,
+            "fees": 50.48,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 2,
+                "price": 14.05,
+                "premium": 182650,
+                "fees": 2442,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 2,
+                "price": 9.85,
+                "premium": 128050,
+                "fees": 2606,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "max_committed": 4598.54,
+            "fees": 51.11,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 18.55,
+                "premium": 241150,
+                "fees": 2469,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.3,
+                "premium": 146900,
+                "fees": 2642,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1095.74,
+            "max_committed": 3980.76,
+            "fees": 54.76,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.35,
+                "premium": 225550,
+                "fees": 2462,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 26.2,
+                "premium": 340600,
+                "fees": 3014,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "sessions": 43,
+        "active_dates": 7,
+        "campaigns": 9,
+        "winning_campaigns": 3,
+        "losing_campaigns": 6,
+        "positive_campaign_total": 5734.49,
+        "negative_campaign_total": -2889.29,
+        "winning_days": 2,
+        "losing_days": 5,
+        "net": 2845.2,
+        "positive_day_total": 5294.38,
+        "negative_day_total": -2449.18,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -213.76,
+            "max_committed": 1969.67,
+            "fees": 51.26,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 2,
+                "price": 14.2,
+                "premium": 184600,
+                "fees": 2443,
+                "gid": "C1",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 2,
+                "price": 12.95,
+                "premium": 168350,
+                "fees": 2683,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "max_committed": 2002.19,
+            "fees": 50.33,
+            "buys": [
+              {
+                "i": 249,
+                "decision_i": 248,
+                "lots": 2,
+                "price": 14.8,
+                "premium": 192400,
+                "fees": 2447,
+                "gid": "C1",
+                "j": 21
+              }
+            ],
+            "sells": [
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 9.05,
+                "premium": 117650,
+                "fees": 2586,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "max_committed": 1911.15,
+            "fees": 50.59,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 2,
+                "price": 14.0,
+                "premium": 182000,
+                "fees": 2442,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 2,
+                "price": 10.3,
+                "premium": 133900,
+                "fees": 2617,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 3918.74,
+            "max_committed": 1989.18,
+            "fees": 59.26,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 2,
+                "price": 14.35,
+                "premium": 186550,
+                "fees": 2444,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 2,
+                "price": 44.95,
+                "premium": 584350,
+                "fees": 3482,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "max_committed": 2162.36,
+            "fees": 51.21,
+            "buys": [
+              {
+                "i": 307,
+                "decision_i": 306,
+                "lots": 3,
+                "price": 10.5,
+                "premium": 204750,
+                "fees": 2452,
+                "gid": "C1",
+                "j": 15
+              }
+            ],
+            "sells": [
+              {
+                "i": 315,
+                "decision_i": 314,
+                "lots": 3,
+                "price": 8.25,
+                "premium": 160875,
+                "fees": 2669,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -416.04,
+            "max_committed": 4468.48,
+            "fees": 104.04,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 17.55,
+                "premium": 228150,
+                "fees": 2463,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 15.65,
+                "premium": 203450,
+                "fees": 2452,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.6,
+                "premium": 150800,
+                "fees": 2650,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 2,
+                "price": 19.2,
+                "premium": 249600,
+                "fees": 2839,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1375.64,
+            "max_committed": 3974.25,
+            "fees": 106.36,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.3,
+                "premium": 224900,
+                "fees": 2461,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 294,
+                "decision_i": 293,
+                "lots": 2,
+                "price": 12.25,
+                "premium": 159250,
+                "fees": 2432,
+                "gid": "C2",
+                "j": 13
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 28.55,
+                "premium": 371150,
+                "fees": 3073,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 302,
+                "decision_i": 301,
+                "lots": 2,
+                "price": 12.4,
+                "premium": 161200,
+                "fees": 2670,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": -1543.18,
+        "continuous_2026_zero_budget_sessions": 35,
+        "all_year_first_halt": "2026-03-02",
+        "all_year_net": 27195.37,
+        "all_year_dd": 4273.07
+      }
+    },
+    "ADD_HALF_R": {
+      "adverse": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 5,
+        "winning_campaigns": 3,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 6516.87,
+        "negative_campaign_total": -1148.81,
+        "winning_days": 2,
+        "losing_days": 2,
+        "net": 5368.06,
+        "positive_day_total": 6173.23,
+        "negative_day_total": -805.17,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -265.72,
+            "max_committed": 2094.93,
+            "fees": 51.22,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 2,
+                "price": 14.4,
+                "premium": 187200,
+                "fees": 2444,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 2,
+                "price": 12.75,
+                "premium": 165750,
+                "fees": 2678,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 5051.62,
+            "max_committed": 3717.4,
+            "fees": 112.63,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 2,
+                "price": 14.55,
+                "premium": 189150,
+                "fees": 2445,
+                "gid": "C1",
+                "j": 22
+              },
+              {
+                "i": 291,
+                "decision_i": 290,
+                "lots": 1,
+                "price": 24.8,
+                "premium": 161200,
+                "fees": 2433,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 2,
+                "price": 44.45,
+                "premium": 577850,
+                "fees": 3470,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 1,
+                "price": 44.45,
+                "premium": 288925,
+                "fees": 2915,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -539.45,
+            "max_committed": 4500.99,
+            "fees": 103.95,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 17.8,
+                "premium": 231400,
+                "fees": 2464,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 15.9,
+                "premium": 206700,
+                "fees": 2453,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.4,
+                "premium": 148200,
+                "fees": 2645,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 2,
+                "price": 18.95,
+                "premium": 246350,
+                "fees": 2833,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1121.61,
+            "max_committed": 6043.87,
+            "fees": 106.89,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.55,
+                "premium": 228150,
+                "fees": 2463,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 276,
+                "decision_i": 275,
+                "lots": 1,
+                "price": 30.6,
+                "premium": 198900,
+                "fees": 2450,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 28.2,
+                "premium": 366600,
+                "fees": 3064,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 1,
+                "price": 28.2,
+                "premium": 183300,
+                "fees": 2712,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 5368.06,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 35885.68,
+        "all_year_dd": 2443.31
+      },
+      "catastrophe": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 1,
+        "losing_campaigns": 3,
+        "positive_campaign_total": 1095.74,
+        "negative_campaign_total": -2664.65,
+        "winning_days": 1,
+        "losing_days": 3,
+        "net": -1568.91,
+        "positive_day_total": 1095.74,
+        "negative_day_total": -2664.65,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-02-24",
+            "net": -596.48,
+            "max_committed": 1911.15,
+            "fees": 50.48,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 2,
+                "price": 14.05,
+                "premium": 182650,
+                "fees": 2442,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 2,
+                "price": 9.85,
+                "premium": 128050,
+                "fees": 2606,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1074.56,
+            "max_committed": 2445.24,
+            "fees": 50.81,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 3,
+                "price": 12.05,
+                "premium": 234975,
+                "fees": 2466,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 3,
+                "price": 6.8,
+                "premium": 132600,
+                "fees": 2615,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -993.61,
+            "max_committed": 4598.54,
+            "fees": 51.11,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 18.55,
+                "premium": 241150,
+                "fees": 2469,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.3,
+                "premium": 146900,
+                "fees": 2642,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1095.74,
+            "max_committed": 4471.74,
+            "fees": 54.76,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.35,
+                "premium": 225550,
+                "fees": 2462,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 26.2,
+                "premium": 340600,
+                "fees": 3014,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "sessions": 43,
+        "active_dates": 8,
+        "campaigns": 10,
+        "winning_campaigns": 3,
+        "losing_campaigns": 7,
+        "positive_campaign_total": 6851.32,
+        "negative_campaign_total": -3740.0,
+        "winning_days": 2,
+        "losing_days": 6,
+        "net": 3111.32,
+        "positive_day_total": 6411.21,
+        "negative_day_total": -3299.89,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -213.76,
+            "max_committed": 2094.93,
+            "fees": 51.26,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 2,
+                "price": 14.2,
+                "premium": 184600,
+                "fees": 2443,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 2,
+                "price": 12.95,
+                "premium": 168350,
+                "fees": 2683,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-10",
+            "net": -797.83,
+            "max_committed": 2002.19,
+            "fees": 50.33,
+            "buys": [
+              {
+                "i": 249,
+                "decision_i": 248,
+                "lots": 2,
+                "price": 14.8,
+                "premium": 192400,
+                "fees": 2447,
+                "gid": "C1",
+                "j": 21
+              }
+            ],
+            "sells": [
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 9.05,
+                "premium": 117650,
+                "fees": 2586,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-24",
+            "net": -531.59,
+            "max_committed": 1911.15,
+            "fees": 50.59,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 2,
+                "price": 14.0,
+                "premium": 182000,
+                "fees": 2442,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 2,
+                "price": 10.3,
+                "premium": 133900,
+                "fees": 2617,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 5194.46,
+            "max_committed": 3691.39,
+            "fees": 112.79,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 2,
+                "price": 14.35,
+                "premium": 186550,
+                "fees": 2444,
+                "gid": "C1",
+                "j": 22
+              },
+              {
+                "i": 291,
+                "decision_i": 290,
+                "lots": 1,
+                "price": 24.5,
+                "premium": 159250,
+                "fees": 2432,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 2,
+                "price": 44.95,
+                "premium": 584350,
+                "fees": 3482,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 1,
+                "price": 44.95,
+                "premium": 292175,
+                "fees": 2921,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-10",
+            "net": -489.96,
+            "max_committed": 2162.36,
+            "fees": 51.21,
+            "buys": [
+              {
+                "i": 307,
+                "decision_i": 306,
+                "lots": 3,
+                "price": 10.5,
+                "premium": 204750,
+                "fees": 2452,
+                "gid": "C1",
+                "j": 15
+              }
+            ],
+            "sells": [
+              {
+                "i": 315,
+                "decision_i": 314,
+                "lots": 3,
+                "price": 8.25,
+                "premium": 160875,
+                "fees": 2669,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -850.71,
+            "max_committed": 2445.24,
+            "fees": 51.21,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 3,
+                "price": 12.0,
+                "premium": 234000,
+                "fees": 2465,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 3,
+                "price": 7.9,
+                "premium": 154050,
+                "fees": 2656,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -416.04,
+            "max_committed": 4468.48,
+            "fees": 104.04,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 2,
+                "price": 17.55,
+                "premium": 228150,
+                "fees": 2463,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 2,
+                "price": 15.65,
+                "premium": 203450,
+                "fees": 2452,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 2,
+                "price": 11.6,
+                "premium": 150800,
+                "fees": 2650,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 2,
+                "price": 19.2,
+                "premium": 249600,
+                "fees": 2839,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 1216.75,
+            "max_committed": 5985.33,
+            "fees": 158.0,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 2,
+                "price": 17.3,
+                "premium": 224900,
+                "fees": 2461,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 276,
+                "decision_i": 275,
+                "lots": 1,
+                "price": 30.2,
+                "premium": 196300,
+                "fees": 2448,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 294,
+                "decision_i": 293,
+                "lots": 2,
+                "price": 12.25,
+                "premium": 159250,
+                "fees": 2432,
+                "gid": "C2",
+                "j": 13
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 2,
+                "price": 28.55,
+                "premium": 371150,
+                "fees": 3073,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 1,
+                "price": 28.55,
+                "premium": 185575,
+                "fees": 2716,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 302,
+                "decision_i": 301,
+                "lots": 2,
+                "price": 12.4,
+                "premium": 161200,
+                "fees": 2670,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": -1543.18,
+        "continuous_2026_zero_budget_sessions": 35,
+        "all_year_first_halt": "2026-03-02",
+        "all_year_net": 25142.86,
+        "all_year_dd": 4220.61
+      }
+    },
+    "CAP5000_PROTECTED": {
+      "adverse": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 5,
+        "winning_campaigns": 3,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 12885.14,
+        "negative_campaign_total": -2312.49,
+        "winning_days": 2,
+        "losing_days": 2,
+        "net": 10572.65,
+        "positive_day_total": 12346.09,
+        "negative_day_total": -1773.44,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -593.52,
+            "max_committed": 4888.79,
+            "fees": 57.27,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 5,
+                "price": 14.4,
+                "premium": 468000,
+                "fees": 2571,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 5,
+                "price": 12.75,
+                "premium": 414375,
+                "fees": 3156,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 9640.43,
+            "max_committed": 4937.56,
+            "fees": 77.07,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 5,
+                "price": 14.55,
+                "premium": 472875,
+                "fees": 2573,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 5,
+                "price": 44.45,
+                "premium": 1444625,
+                "fees": 5134,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -1179.92,
+            "max_committed": 7873.61,
+            "fees": 110.67,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 4,
+                "price": 17.8,
+                "premium": 462800,
+                "fees": 2568,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 3,
+                "price": 15.9,
+                "premium": 310050,
+                "fees": 2500,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 4,
+                "price": 11.4,
+                "premium": 296400,
+                "fees": 2929,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 3,
+                "price": 18.95,
+                "premium": 369525,
+                "fees": 3070,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2705.66,
+            "max_committed": 7942.75,
+            "fees": 63.34,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 4,
+                "price": 17.55,
+                "premium": 456300,
+                "fees": 2566,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 4,
+                "price": 28.2,
+                "premium": 733200,
+                "fees": 3768,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 10768.08,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 77827.04,
+        "all_year_dd": 5573.63
+      },
+      "catastrophe": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 1,
+        "losing_campaigns": 3,
+        "positive_campaign_total": 2238.69,
+        "negative_campaign_total": -5462.33,
+        "winning_days": 1,
+        "losing_days": 3,
+        "net": -3223.64,
+        "positive_day_total": 2238.69,
+        "negative_day_total": -5462.33,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-02-24",
+            "net": -1420.41,
+            "max_committed": 4742.47,
+            "fees": 55.41,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 5,
+                "price": 14.05,
+                "premium": 456625,
+                "fees": 2566,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 5,
+                "price": 9.85,
+                "premium": 320125,
+                "fees": 2975,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -2101.91,
+            "max_committed": 4866.88,
+            "fees": 54.41,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 6,
+                "price": 12.05,
+                "premium": 469950,
+                "fees": 2572,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 6,
+                "price": 6.8,
+                "premium": 265200,
+                "fees": 2869,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -1940.01,
+            "max_committed": 7011.12,
+            "fees": 55.01,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 4,
+                "price": 18.55,
+                "premium": 482300,
+                "fees": 2577,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 4,
+                "price": 11.3,
+                "premium": 293800,
+                "fees": 2924,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2238.69,
+            "max_committed": 7890.72,
+            "fees": 62.31,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 4,
+                "price": 17.35,
+                "premium": 451100,
+                "fees": 2563,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 4,
+                "price": 26.2,
+                "premium": 681200,
+                "fees": 3668,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "sessions": 43,
+        "active_dates": 8,
+        "campaigns": 10,
+        "winning_campaigns": 3,
+        "losing_campaigns": 7,
+        "positive_campaign_total": 13365.64,
+        "negative_campaign_total": -7850.38,
+        "winning_days": 2,
+        "losing_days": 6,
+        "net": 5515.26,
+        "positive_day_total": 12713.33,
+        "negative_day_total": -7198.07,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -463.61,
+            "max_committed": 4888.79,
+            "fees": 57.36,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 5,
+                "price": 14.2,
+                "premium": 461500,
+                "fees": 2568,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 5,
+                "price": 12.95,
+                "premium": 420875,
+                "fees": 3168,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-10",
+            "net": -1923.77,
+            "max_committed": 4970.07,
+            "fees": 55.02,
+            "buys": [
+              {
+                "i": 249,
+                "decision_i": 248,
+                "lots": 5,
+                "price": 14.8,
+                "premium": 481000,
+                "fees": 2577,
+                "gid": "C1",
+                "j": 21
+              }
+            ],
+            "sells": [
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 5,
+                "price": 9.05,
+                "premium": 294125,
+                "fees": 2925,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-24",
+            "net": -1258.18,
+            "max_committed": 4742.47,
+            "fees": 55.68,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 5,
+                "price": 14.0,
+                "premium": 455000,
+                "fees": 2565,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 5,
+                "price": 10.3,
+                "premium": 334750,
+                "fees": 3003,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 9867.64,
+            "max_committed": 4937.56,
+            "fees": 77.36,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 5,
+                "price": 14.35,
+                "premium": 466375,
+                "fees": 2570,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 5,
+                "price": 44.95,
+                "premium": 1460875,
+                "fees": 5166,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-10",
+            "net": -932.72,
+            "max_committed": 4301.12,
+            "fees": 55.22,
+            "buys": [
+              {
+                "i": 307,
+                "decision_i": 306,
+                "lots": 6,
+                "price": 10.5,
+                "premium": 409500,
+                "fees": 2544,
+                "gid": "C1",
+                "j": 15
+              }
+            ],
+            "sells": [
+              {
+                "i": 315,
+                "decision_i": 314,
+                "lots": 6,
+                "price": 8.25,
+                "premium": 321750,
+                "fees": 2978,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -1654.23,
+            "max_committed": 4866.88,
+            "fees": 55.23,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 6,
+                "price": 12.0,
+                "premium": 468000,
+                "fees": 2571,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 6,
+                "price": 7.9,
+                "premium": 308100,
+                "fees": 2952,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -965.56,
+            "max_committed": 7808.59,
+            "fees": 110.81,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 4,
+                "price": 17.55,
+                "premium": 456300,
+                "fees": 2566,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 3,
+                "price": 15.65,
+                "premium": 305175,
+                "fees": 2497,
+                "gid": "C2",
+                "j": 20
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 4,
+                "price": 11.6,
+                "premium": 301600,
+                "fees": 2939,
+                "gid": "C1",
+                "reason": "STOP"
+              },
+              {
+                "i": 261,
+                "decision_i": 260,
+                "lots": 3,
+                "price": 19.2,
+                "premium": 374400,
+                "fees": 3079,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 2845.69,
+            "max_committed": 7877.72,
+            "fees": 118.31,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 4,
+                "price": 17.3,
+                "premium": 449800,
+                "fees": 2563,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 294,
+                "decision_i": 293,
+                "lots": 4,
+                "price": 12.25,
+                "premium": 318500,
+                "fees": 2503,
+                "gid": "C2",
+                "j": 13
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 4,
+                "price": 28.55,
+                "premium": 742300,
+                "fees": 3786,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 302,
+                "decision_i": 301,
+                "lots": 4,
+                "price": 12.4,
+                "premium": 322400,
+                "fees": 2979,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 5758.83,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 61666.32,
+        "all_year_dd": 8578.55
+      }
+    },
+    "CAP10000_LEGACY": {
+      "adverse": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 2,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 24786.58,
+        "negative_campaign_total": -4530.59,
+        "winning_days": 2,
+        "losing_days": 2,
+        "net": 20255.99,
+        "positive_day_total": 24786.58,
+        "negative_day_total": -4530.59,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -1139.84,
+            "max_committed": 9862.42,
+            "fees": 67.34,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 10,
+                "price": 14.4,
+                "premium": 936000,
+                "fees": 2782,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 10,
+                "price": 12.75,
+                "premium": 828750,
+                "fees": 3952,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 19328.05,
+            "max_committed": 9851.52,
+            "fees": 106.95,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 10,
+                "price": 14.55,
+                "premium": 945750,
+                "fees": 2786,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 10,
+                "price": 44.45,
+                "premium": 2889250,
+                "fees": 7909,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -3390.75,
+            "max_committed": 9862.82,
+            "fees": 62.75,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 8,
+                "price": 17.8,
+                "premium": 925600,
+                "fees": 2777,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 8,
+                "price": 11.4,
+                "premium": 592800,
+                "fees": 3498,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 5458.53,
+            "max_committed": 9394.61,
+            "fees": 79.47,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 8,
+                "price": 17.55,
+                "premium": 912600,
+                "fees": 2771,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 8,
+                "price": 28.2,
+                "premium": 1466400,
+                "fees": 5176,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 0.0,
+        "continuous_2026_zero_budget_sessions": 43,
+        "all_year_first_halt": "2025-02-20",
+        "all_year_net": 31104.13,
+        "all_year_dd": 4483.58
+      },
+      "catastrophe": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 1,
+        "losing_campaigns": 3,
+        "positive_campaign_total": 4524.58,
+        "negative_campaign_total": -10783.05,
+        "winning_days": 1,
+        "losing_days": 3,
+        "net": -6258.47,
+        "positive_day_total": 4524.58,
+        "negative_day_total": -10783.05,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-02-24",
+            "net": -2793.61,
+            "max_committed": 9461.34,
+            "fees": 63.61,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 10,
+                "price": 14.05,
+                "premium": 913250,
+                "fees": 2771,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 10,
+                "price": 9.85,
+                "premium": 640250,
+                "fees": 3590,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -4156.62,
+            "max_committed": 9710.15,
+            "fees": 61.62,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 12,
+                "price": 12.05,
+                "premium": 939900,
+                "fees": 2783,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 12,
+                "price": 6.8,
+                "premium": 530400,
+                "fees": 3379,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -3832.82,
+            "max_committed": 9862.82,
+            "fees": 62.82,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 8,
+                "price": 18.55,
+                "premium": 964600,
+                "fees": 2794,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 8,
+                "price": 11.3,
+                "premium": 587600,
+                "fees": 3488,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 4524.58,
+            "max_committed": 9923.58,
+            "fees": 77.42,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 8,
+                "price": 17.35,
+                "premium": 902200,
+                "fees": 2766,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 8,
+                "price": 26.2,
+                "premium": 1362400,
+                "fees": 4976,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "sessions": 43,
+        "active_dates": 8,
+        "campaigns": 9,
+        "winning_campaigns": 2,
+        "losing_campaigns": 7,
+        "positive_campaign_total": 25552.73,
+        "negative_campaign_total": -15572.86,
+        "winning_days": 2,
+        "losing_days": 6,
+        "net": 9979.87,
+        "positive_day_total": 25513.37,
+        "negative_day_total": -15533.5,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -880.03,
+            "max_committed": 9862.42,
+            "fees": 67.53,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 10,
+                "price": 14.2,
+                "premium": 923000,
+                "fees": 2776,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 10,
+                "price": 12.95,
+                "premium": 841750,
+                "fees": 3977,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-10",
+            "net": -3800.33,
+            "max_committed": 9916.55,
+            "fees": 62.83,
+            "buys": [
+              {
+                "i": 249,
+                "decision_i": 248,
+                "lots": 10,
+                "price": 14.8,
+                "premium": 962000,
+                "fees": 2793,
+                "gid": "C1",
+                "j": 21
+              }
+            ],
+            "sells": [
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 10,
+                "price": 9.05,
+                "premium": 588250,
+                "fees": 3490,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-24",
+            "net": -2469.16,
+            "max_committed": 9461.34,
+            "fees": 64.16,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 10,
+                "price": 14.0,
+                "premium": 910000,
+                "fees": 2770,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 10,
+                "price": 10.3,
+                "premium": 669500,
+                "fees": 3646,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 19782.49,
+            "max_committed": 9851.52,
+            "fees": 107.51,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 10,
+                "price": 14.35,
+                "premium": 932750,
+                "fees": 2780,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 10,
+                "price": 44.95,
+                "premium": 2921750,
+                "fees": 7971,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-10",
+            "net": -1965.84,
+            "max_committed": 9291.56,
+            "fees": 64.59,
+            "buys": [
+              {
+                "i": 307,
+                "decision_i": 306,
+                "lots": 13,
+                "price": 10.5,
+                "premium": 887250,
+                "fees": 2760,
+                "gid": "C1",
+                "j": 15
+              }
+            ],
+            "sells": [
+              {
+                "i": 315,
+                "decision_i": 314,
+                "lots": 13,
+                "price": 8.25,
+                "premium": 697125,
+                "fees": 3699,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -3261.25,
+            "max_committed": 9710.15,
+            "fees": 63.25,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 12,
+                "price": 12.0,
+                "premium": 936000,
+                "fees": 2782,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 12,
+                "price": 7.9,
+                "premium": 616200,
+                "fees": 3543,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -3156.89,
+            "max_committed": 9862.82,
+            "fees": 62.89,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 8,
+                "price": 17.55,
+                "premium": 912600,
+                "fees": 2771,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 8,
+                "price": 11.6,
+                "premium": 603200,
+                "fees": 3518,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 5730.88,
+            "max_committed": 9897.57,
+            "fees": 128.87,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 8,
+                "price": 17.3,
+                "premium": 899600,
+                "fees": 2765,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 294,
+                "decision_i": 293,
+                "lots": 1,
+                "price": 12.25,
+                "premium": 79625,
+                "fees": 2396,
+                "gid": "C2",
+                "j": 13
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 8,
+                "price": 28.55,
+                "premium": 1484600,
+                "fees": 5211,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 302,
+                "decision_i": 301,
+                "lots": 1,
+                "price": 12.4,
+                "premium": 80600,
+                "fees": 2515,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 0.0,
+        "continuous_2026_zero_budget_sessions": 43,
+        "all_year_first_halt": "2023-10-05",
+        "all_year_net": -2753.22,
+        "all_year_dd": 4653.55
+      }
+    },
+    "CAP10000_PROTECTED": {
+      "adverse": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 2,
+        "losing_campaigns": 2,
+        "positive_campaign_total": 19535.1,
+        "negative_campaign_total": -3476.17,
+        "winning_days": 2,
+        "losing_days": 2,
+        "net": 16058.93,
+        "positive_day_total": 19535.1,
+        "negative_day_total": -3476.17,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -921.3,
+            "max_committed": 7807.9,
+            "fees": 63.3,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 8,
+                "price": 14.4,
+                "premium": 748800,
+                "fees": 2697,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 8,
+                "price": 12.75,
+                "premium": 663000,
+                "fees": 3633,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 15453.0,
+            "max_committed": 7885.93,
+            "fees": 95.0,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 8,
+                "price": 14.55,
+                "premium": 756600,
+                "fees": 2701,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 8,
+                "price": 44.45,
+                "premium": 2311400,
+                "fees": 6799,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -2554.87,
+            "max_committed": 7403.02,
+            "fees": 58.87,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 6,
+                "price": 17.8,
+                "premium": 694200,
+                "fees": 2673,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 6,
+                "price": 11.4,
+                "premium": 444600,
+                "fees": 3214,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 4082.1,
+            "max_committed": 7745.1,
+            "fees": 71.4,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 6,
+                "price": 17.55,
+                "premium": 684450,
+                "fees": 2668,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 6,
+                "price": 28.2,
+                "premium": 1099800,
+                "fees": 4472,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 20255.99,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 111864.64,
+        "all_year_dd": 12188.61
+      },
+      "catastrophe": {
+        "sessions": 43,
+        "active_dates": 4,
+        "campaigns": 4,
+        "winning_campaigns": 1,
+        "losing_campaigns": 3,
+        "positive_campaign_total": 3381.63,
+        "negative_campaign_total": -8260.02,
+        "winning_days": 1,
+        "losing_days": 3,
+        "net": -4878.39,
+        "positive_day_total": 3381.63,
+        "negative_day_total": -8260.02,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-02-24",
+            "net": -2244.33,
+            "max_committed": 7573.79,
+            "fees": 60.33,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 8,
+                "price": 14.05,
+                "premium": 730600,
+                "fees": 2689,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 8,
+                "price": 9.85,
+                "premium": 512200,
+                "fees": 3344,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -3129.27,
+            "max_committed": 7288.52,
+            "fees": 58.02,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 9,
+                "price": 12.05,
+                "premium": 704925,
+                "fees": 2678,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 9,
+                "price": 6.8,
+                "premium": 397800,
+                "fees": 3124,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -2886.42,
+            "max_committed": 7403.02,
+            "fees": 58.92,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 6,
+                "price": 18.55,
+                "premium": 723450,
+                "fees": 2686,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 6,
+                "price": 11.3,
+                "premium": 440700,
+                "fees": 3206,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 3381.63,
+            "max_committed": 7667.07,
+            "fees": 69.87,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 6,
+                "price": 17.35,
+                "premium": 676650,
+                "fees": 2665,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 6,
+                "price": 26.2,
+                "premium": 1021800,
+                "fees": 4322,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          }
+        ]
+      },
+      "ordinary": {
+        "sessions": 43,
+        "active_dates": 8,
+        "campaigns": 9,
+        "winning_campaigns": 2,
+        "losing_campaigns": 7,
+        "positive_campaign_total": 20132.43,
+        "negative_campaign_total": -12295.17,
+        "winning_days": 2,
+        "losing_days": 6,
+        "net": 7837.26,
+        "positive_day_total": 20093.07,
+        "negative_day_total": -12255.81,
+        "loss_deletion_note": "Hindsight removal of losing days only, same winners/prices/quantities; not an implementable policy or upper bound on changed entries/exits.",
+        "rows": [
+          {
+            "day": "2026-01-20",
+            "net": -713.46,
+            "max_committed": 7807.9,
+            "fees": 63.46,
+            "buys": [
+              {
+                "i": 326,
+                "decision_i": 325,
+                "lots": 8,
+                "price": 14.2,
+                "premium": 738400,
+                "fees": 2693,
+                "gid": "C2",
+                "j": 11
+              }
+            ],
+            "sells": [
+              {
+                "i": 334,
+                "decision_i": 333,
+                "lots": 8,
+                "price": 12.95,
+                "premium": 673400,
+                "fees": 3653,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-10",
+            "net": -3049.71,
+            "max_committed": 7937.96,
+            "fees": 59.71,
+            "buys": [
+              {
+                "i": 249,
+                "decision_i": 248,
+                "lots": 8,
+                "price": 14.8,
+                "premium": 769600,
+                "fees": 2707,
+                "gid": "C1",
+                "j": 21
+              }
+            ],
+            "sells": [
+              {
+                "i": 253,
+                "decision_i": 252,
+                "lots": 8,
+                "price": 9.05,
+                "premium": 470600,
+                "fees": 3264,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-02-24",
+            "net": -1984.77,
+            "max_committed": 7573.79,
+            "fees": 60.77,
+            "buys": [
+              {
+                "i": 265,
+                "decision_i": 264,
+                "lots": 8,
+                "price": 14.0,
+                "premium": 728000,
+                "fees": 2688,
+                "gid": "C1",
+                "j": 12
+              }
+            ],
+            "sells": [
+              {
+                "i": 273,
+                "decision_i": 272,
+                "lots": 8,
+                "price": 10.3,
+                "premium": 535600,
+                "fees": 3389,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-02",
+            "net": 15816.55,
+            "max_committed": 7885.93,
+            "fees": 95.45,
+            "buys": [
+              {
+                "i": 289,
+                "decision_i": 288,
+                "lots": 8,
+                "price": 14.35,
+                "premium": 746200,
+                "fees": 2696,
+                "gid": "C1",
+                "j": 22
+              }
+            ],
+            "sells": [
+              {
+                "i": 308,
+                "decision_i": 307,
+                "lots": 8,
+                "price": 44.95,
+                "premium": 2337400,
+                "fees": 6849,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              }
+            ]
+          },
+          {
+            "day": "2026-03-10",
+            "net": -1670.66,
+            "max_committed": 7865.72,
+            "fees": 61.91,
+            "buys": [
+              {
+                "i": 307,
+                "decision_i": 306,
+                "lots": 11,
+                "price": 10.5,
+                "premium": 750750,
+                "fees": 2698,
+                "gid": "C1",
+                "j": 15
+              }
+            ],
+            "sells": [
+              {
+                "i": 315,
+                "decision_i": 314,
+                "lots": 11,
+                "price": 8.25,
+                "premium": 589875,
+                "fees": 3493,
+                "gid": "C1",
+                "reason": "TIME"
+              }
+            ]
+          },
+          {
+            "day": "2026-04-21",
+            "net": -2457.74,
+            "max_committed": 7288.52,
+            "fees": 59.24,
+            "buys": [
+              {
+                "i": 282,
+                "decision_i": 281,
+                "lots": 9,
+                "price": 12.0,
+                "premium": 702000,
+                "fees": 2676,
+                "gid": "C1",
+                "j": 30
+              }
+            ],
+            "sells": [
+              {
+                "i": 286,
+                "decision_i": 285,
+                "lots": 9,
+                "price": 7.9,
+                "premium": 462150,
+                "fees": 3248,
+                "gid": "C1",
+                "reason": "STRUCTURE"
+              }
+            ]
+          },
+          {
+            "day": "2026-07-21",
+            "net": -2379.47,
+            "max_committed": 7403.02,
+            "fees": 58.97,
+            "buys": [
+              {
+                "i": 226,
+                "decision_i": 225,
+                "lots": 6,
+                "price": 17.55,
+                "premium": 684450,
+                "fees": 2668,
+                "gid": "C1",
+                "j": 17
+              }
+            ],
+            "sells": [
+              {
+                "i": 228,
+                "decision_i": 227,
+                "lots": 6,
+                "price": 11.6,
+                "premium": 452400,
+                "fees": 3229,
+                "gid": "C1",
+                "reason": "STOP"
+              }
+            ]
+          },
+          {
+            "day": "2026-09-01",
+            "net": 4276.52,
+            "max_committed": 7647.56,
+            "fees": 120.73,
+            "buys": [
+              {
+                "i": 268,
+                "decision_i": 267,
+                "lots": 6,
+                "price": 17.3,
+                "premium": 674700,
+                "fees": 2664,
+                "gid": "C1",
+                "j": 17
+              },
+              {
+                "i": 294,
+                "decision_i": 293,
+                "lots": 1,
+                "price": 12.25,
+                "premium": 79625,
+                "fees": 2396,
+                "gid": "C2",
+                "j": 13
+              }
+            ],
+            "sells": [
+              {
+                "i": 284,
+                "decision_i": 283,
+                "lots": 6,
+                "price": 28.55,
+                "premium": 1113450,
+                "fees": 4498,
+                "gid": "C1",
+                "reason": "LEASE_END15"
+              },
+              {
+                "i": 302,
+                "decision_i": 301,
+                "lots": 1,
+                "price": 12.4,
+                "premium": 80600,
+                "fees": 2515,
+                "gid": "C2",
+                "reason": "TIME"
+              }
+            ]
+          }
+        ],
+        "continuous_2026_net": 6013.93,
+        "continuous_2026_zero_budget_sessions": 0,
+        "all_year_first_halt": null,
+        "all_year_net": 44195.58,
+        "all_year_dd": 18480.49
+      }
+    }
+  }
+}
