@@ -1,3 +1,29 @@
+<!-- EN246_EN260_RESULTS_COMPLETE -->
+## 2026-11-24 EN246-EN260 completed offline study (Dev only)
+
+Implemented100 primary variations plus366 controls/references. Scored92 candle-supported cells
+in14 families;EN259's8 queue-sensitive cells remain bounded quote diagnostics. No frozen nominee
+or native qualification. Recent EN251:0002:1750.36 across Nov17/19/23 versus parent928.22;one SENSEX
+near-doubling contributes2016.09 and a5s added entry delay cuts that win to85.60. EN246 directional
+state improves its old matched trend book by1557.70,but2026 still loses and wallet retention fails.
+See docs/research/simulation/2026-11-24-expiry-en246/LESSONS24.md and ANATOMY24.md.
+
+Checks:47 mechanics/prefix tests;21 archived full-record parities;2742 independently reconstructed
+ledgers,1288922 fee events,10290619 marks;44 identical fresh-process reruns. Main1786 stress/94
+restart cases plus registered38 followup stresses/6 pending-open-pending-exit roundtrips pass.
+Independent integer audit:5484 wallets/282612 days. All2742 archive members physically restored
+and rehashed. Corrected quote diagnostic:36 rebuilt walks;invalid first attempt preserved.
+No full application suite rerun:application source/configuration unchanged. Source freeze b15c43f0;
+versioned diagnostic052ac60b;targeted registration0877322b. Final identity in Git/delivery and local
+postcommit receipt. Atlas regenerated(315 modules);other working edits preserved.
+
+Supported implementation/reporting complete;STATUS24.md supersedes the frozen plan's historical
+remaining text. Scientific gaps:tiny/exposed native support,passive queues/acknowledgements,dated
+execution fidelity and unregistered combined control paths. New data/forward registration and any
+runtime promotion remain separate decisions. No Production/normal F&O/runtime change,provider or
+broker calls,new Production export,push or deployment. Local archives stay ignored;do not publish
+other agents' unpublished branch work accidentally.
+
 <!-- EN251_TARGETED_STRESS_FREEZE -->
 ## 2026-11-24 targeted native-sample falsification freeze (Dev only)
 

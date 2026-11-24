@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "members": 2742,
+  "directory": "_local/restore24",
+  "method": "Physically restored every archived ledger into a separate directory and rehashed against the score index."
+}

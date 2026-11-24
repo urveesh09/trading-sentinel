@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "rows": {
+    "ANATOMY24-tables.md": 784,
+    "ANATOMY24-days.md": 6314
+  },
+  "method": "Escaped only identifier pipes;removing escapes restores frozen reporter output byte-for-byte as UTF8 text."
+}

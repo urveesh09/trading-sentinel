@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": {
+    "NIFTY": {
+      "rows": 1735709,
+      "positive_volume": 1144283,
+      "all_positive_multiples_of_normalized_lot": true,
+      "lot": 65
+    },
+    "SENSEX": {
+      "rows": 1188427,
+      "positive_volume": 1188378,
+      "all_positive_multiples_of_normalized_lot": true,
+      "lot": 20
+    }
+  },
+  "limit": "Consistent share units;not proof of accessible liquidity or trade-by-trade volume attribution."
+}
