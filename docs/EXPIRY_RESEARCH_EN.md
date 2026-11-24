@@ -1,3 +1,14 @@
+<!-- EN259_DEPTH_CORRECTION_FREEZE -->
+## 2026-11-24 corrected quote-diagnostic freeze (Dev only)
+
+The first depth diagnostic is preserved but INVALID: the immediate arm incorrectly required an
+exact-time packet,while delayed arms reused the wrong arrival lower bound. No strategy P&L was
+computed. The versioned depth24b correction uses each order's own arrival and the first fresh
+packet within2s;4 mechanics tests pass. New source/data freeze precedes the corrected run.
+Original source,freeze and results retained;see DEPTH_ERRATA24.md. Main round24 strategy source
+and scoring are unaffected. Remaining: corrected diagnostic,main score,stress,independent ledger
+rebuild and final Anatomy/Lessons. No runtime/Production,provider,broker,push or deployment.
+
 <!-- EN259_DEPTH_SUPPLEMENT_FREEZE -->
 ## 2026-11-24 existing Nov17 depth diagnostic freeze (Dev only)
 
