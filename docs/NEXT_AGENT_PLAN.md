@@ -1,3 +1,66 @@
+<!-- EN226_245_COMPLETE_BEGIN -->
+## November 24 — EN226–EN245 complete (auditor's 15 + owner's five slots), Dev only
+
+Read:
+- `docs/research/simulation/2026-11-24-expiry-en226/LESSONS22.md` and `VERIFICATION22.md`;
+- `docs/research/simulation/2026-11-24-expiry-en241/LESSONS23.md`.
+
+**Round 22 (EN226–EN240, the auditor's design).**
+- Frozen at `f3b7d17a`, scored once (`90d527dd`).
+- 85 money cells, 254 configurations, 762 ledgers. **Zero development leads.**
+- EN236 / EN237 are NOT_TESTABLE (no quote packets on scored sessions).
+- Checks:
+  - engine22 is a hooked copy of engine21; 57 parity checks are exact (all 14 round-21 configurations on three cohorts, the keys-off references, EN187 and the raw-signal generator);
+  - 33 mechanics tests (including no-lookahead on real tapes);
+  - money-free calibration;
+  - counts-only phase zero;
+  - every ledger rebuilt, with independently written signal rechecks and fresh reruns.
+
+**Round 23 (EN241–EN245, the owner's five learning slots).**
+- Designed from the round-22 results, frozen at `09dce737`, scored once.
+- 30 cells, 71 configurations, 213 ledgers. **Zero development leads.**
+
+**Lessons (NIFTY, modelled, adverse fills; all history already exposed).**
+1. **New entry signals lose:**
+   - impulse onset −₹43k on 318 campaigns (the opposite side loses less: impulses fade);
+   - accepted breakouts −₹12k to −₹62k;
+   - swings −₹8.5k at best;
+   - reversals too rare.
+2. **Nothing else added value either:**
+   - learned payoff models choose cash;
+   - the learned hold model equals its unconditional mean;
+   - context-sized adds and new contract pickers subtract;
+   - an unfiltered second stream steals the parent's winners.
+3. **The only new-entry positive is impulses gated by a persistent trend state:**
+   - +₹14.2k on 67 campaigns in round 22;
+   - all six EN241 cells positive in round 23;
+   - every cell depends on its best two days.
+4. **P21 + strict trend stream (EN243:0006):**
+   - expiries traded 35 → 68;
+   - NIFTY 2026 −₹2,902 vs −₹6,250;
+   - shared account 2026 −₹839 vs −₹2,673;
+   - drawdown ₹4,716 vs ₹4,175.
+5. **Bigger size with a cash floor instead of the legacy permanent halt (EN242:0006):**
+   - wallet ₹1,05,202 vs ₹59,109;
+   - drawdown ₹12,108;
+   - NIFTY 2026 −₹10,980.
+   - A capital decision, not a better strategy. The legacy halt stopped a ₹5,000-cap book on 18 Jan 2024, before 28 Mar 2024.
+6. **Fading impulses in choppy states fails.** The combination of size and stream does not cooperate (drawdown ₹17–19k).
+7. **NIFTY 2026 losses are entries.** No rule turns NIFTY 2026 positive. SENSEX 2026 stays positive for P21 (+₹3,576).
+
+**State.**
+- No Production, runtime, normal F&O, capital or config change. Nothing deployed.
+- Committed locally and not pushed (the owner's call).
+- Ledgers (~0.5 GB) stay in `_local`, hash-indexed, and reproduce byte for byte.
+- Other agents' unstaged doc edits are preserved.
+
+**Owner decisions.**
+1. Forward-test only EN243:0006 (P21 + strict trend stream) on unseen expiries.
+2. Decide separately whether a cash floor should replace the permanent ₹4,000 halt (higher drawdown).
+3. Approve recorder exports if EN236 / EN237 packet studies are wanted.
+4. New NIFTY entry research, because 2026 losses come from entries.
+<!-- EN226_245_COMPLETE_END -->
+
 <!-- EN211_REVIEW_EN226_PROPOSAL_BEGIN -->
 ## November 24 — expiry round-21 audit and next 15-family design (Dev only)
 
