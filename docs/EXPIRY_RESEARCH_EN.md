@@ -1,3 +1,17 @@
+<!-- EN251_TARGETED_STRESS_FREEZE -->
+## 2026-11-24 targeted native-sample falsification freeze (Dev only)
+
+The100-cell/466-configuration round24 score completed successfully;general verification and
+1786-case stress/restart checks are running. An independent integer audit passes5484 wallets
+and282612 wallet-days. Its first all-sale-fees assertion was corrected to the actual proceeds-funded
+variable-fee contract;original attempt retained and no financial model/result changed.
+EN251:0002 is a descriptive3-session maximum,not the preselected central test or a nominee.
+Before supplementary outcomes,a fixed38-case falsification panel and6 pending/open/pending-exit
+restart checks are registered for Nov19/23. It can reject that apparent lead,not qualify it.
+See FOLLOWUP_STRESS24.md and WALLET_AUDIT_NOTES24.md. Remaining: finish verification,registered
+followup,physical archive restore,component/anatomy/lessons and results commit. No Production,
+normal F&O,runtime,provider,push or deployment change.
+
 <!-- EN259_DEPTH_CORRECTION_FREEZE -->
 ## 2026-11-24 corrected quote-diagnostic freeze (Dev only)
 
