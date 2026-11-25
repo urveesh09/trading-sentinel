@@ -1,0 +1,92 @@
+{
+ "source": "engine27.py",
+ "source_sha256": "94da7756cad03d41830d02095ec8090327002d862476b816fc08a6e9096f2a31",
+ "output_sha256": "c27aff09a85badbd9d59c404141885d8434021f980603f62fbbb1ff37c323e48",
+ "edits": [
+  {
+   "old": "\"\"\"Source-isolated round27 engine.",
+   "new": "\"\"\"Round-29 engine: engine27 plus inert hooks29 calls (make_engine29.py). Source-isolated round27 engine.",
+   "count": 1
+  },
+  {
+   "old": "import hooks27 as H25\n",
+   "new": "import hooks27 as H25\nimport hooks29 as H29\n",
+   "count": 1
+  },
+  {
+   "old": "'ADD_STOP25', 'DOUBLE_HALF27')",
+   "new": "'ADD_STOP25', 'DOUBLE_HALF27', 'BANK29', 'SAT_STOP29')",
+   "count": 1
+  },
+  {
+   "old": "    H25.opened(t, i, st, g, order)\n",
+   "new": "    H25.opened(t, i, st, g, order)\n    H29.opened(t, i, st, g, order)\n",
+   "count": 1
+  },
+  {
+   "old": "    n0 = H25.initial_lots(t, i, st, plan, settings, g, n0, limit, lotcap, room)\n",
+   "new": "    n0 = H25.initial_lots(t, i, st, plan, settings, g, n0, limit, lotcap, room)\n    n0 = H29.initial_lots(t, i, st, plan, settings, g, n0, limit, lotcap, room)\n",
+   "count": 1
+  },
+  {
+   "old": "    H25.submitted(t, i, st, o)\n",
+   "new": "    H25.submitted(t, i, st, o)\n    H29.submitted(t, i, st, o)\n",
+   "count": 1
+  },
+  {
+   "old": "        if i < o['due']: left.append(o); continue\n        R.release(b, o['reservation']); plan = o['plan'];",
+   "new": "        if i < o['due']: left.append(o); continue\n        o = H29.presend(t, i, st, o)\n        if o is None: continue\n        R.release(b, o['reservation']); plan = o['plan'];",
+   "count": 1
+  },
+  {
+   "old": "        if not valid or not n:\n",
+   "new": "        if valid and n: n = H29.fill(t, i, st, g, o, n, px)\n        if not valid or not n:\n",
+   "count": 1
+  },
+  {
+   "old": "st['trace'].append(dict(i=i, event='CAMPAIGN_COMPONENT_CLOSED', gid=g['id']))",
+   "new": "st['trace'].append(dict(i=i, event='CAMPAIGN_COMPONENT_CLOSED', gid=g['id'])); H29.closed(t, i, st, g)",
+   "count": 1
+  },
+  {
+   "old": "            if settings.get('r25') or settings.get('r27'): why, qty = H25.after(t, i, st, g, bids, why, qty)\n",
+   "new": "            if settings.get('r25') or settings.get('r27'): why, qty = H25.after(t, i, st, g, bids, why, qty)\n            why, qty = H29.after(t, i, st, g, bids, why, qty)\n",
+   "count": 1
+  },
+  {
+   "old": "        if any(g['sell'] is not None for g in st['groups']): continue\n",
+   "new": "        if H29.sell_wait(t, i, st, planmap): continue\n",
+   "count": 1
+  },
+  {
+   "old": "        additions(t, i, st)\n        if settings.get('r25'): H25.add(t, i, st, submit)\n",
+   "new": "        if not H29.late(st):\n            additions(t, i, st)\n            if settings.get('r25'): H25.add(t, i, st, submit)\n            H29.add(t, i, st, submit)\n",
+   "count": 1
+  },
+  {
+   "old": "        if active or st['pending'] or blocked(t, i, st) or st['bank']['budget'] <= 0:\n",
+   "new": "        if H29.closed_gate(t, i, st, active, blocked(t, i, st), planmap, submit):\n",
+   "count": 1
+  },
+  {
+   "old": "        if i not in planmap or st['campaigns'] >= settings.get('campaign_limit24', 2) or t.minute[i] < st['cooldown'] or i >= t.n - 1: continue\n        raw = planmap[i]; cap = R.paise(1250 if raw.get('meta', {}).get('retry24') else settings['initial_cap'])\n",
+   "new": "        raw = H29.candidate(t, i, st, planmap)\n        if raw is None or st['campaigns'] >= settings.get('campaign_limit24', 2) or H29.cooling(t, i, st, raw) or i >= t.n - 1: continue\n        cap = R.paise(1250 if raw.get('meta', {}).get('retry24') else settings['initial_cap']); cap = H29.plan_cap(t, i, st, raw, cap)\n",
+   "count": 1
+  },
+  {
+   "old": "        plan = entry_plan(t, i, raw, local_entry_settings)\n",
+   "new": "        plan = H29.entry(t, i, raw, local_entry_settings, entry_plan)\n",
+   "count": 1
+  },
+  {
+   "old": "    if settings.get('r25'): final['diag25'] = st.get('diag25', [])\n",
+   "new": "    if settings.get('r25'): final['diag25'] = st.get('diag25', [])\n    if settings.get('r29'): final['diag29'] = st.get('diag29', [])\n",
+   "count": 1
+  },
+  {
+   "old": "entry section",
+   "new": "try: <entry section> finally: late additions",
+   "count": 1
+  }
+ ]
+}
