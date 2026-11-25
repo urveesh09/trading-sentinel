@@ -29,11 +29,12 @@ def main(workers=3):
         for cid,item,counts in p.map(worker,[c.id for c in cs]):idx[cid]=item;tot.update(counts);print('stress',cid,flush=True)
     # Loss reserve must survive no sell quotes on the actual received-depth day.
     z,_=Q.QUOTE.run(.25,.02,noexit=True);assert z['unresolved']>0 and z['net']>=-z['bank']['budget']/100
-    qp=Q.HERE/'_local/quote-no-exit31.json.gz';Q.Q.atomic(qp,Q.Q.clean(z))
+    qp=Q.HERE/'_local/quote-no-exit31.json.gz';Q.Q.atomic(qp,Q.Q.V.OLD.P18.trim(z))
     from verify31 import quoted
     qcounts=quoted(z)
     Q.Q.atomic(Q.HERE/'stress-index31.json',idx)
-    files={('score31/'+v['file']):v['sha256'] for v in ix.values()};files.update({('stress31/'+v['file']):v['sha256'] for v in idx.values()});files['quote-no-exit31.json.gz']=Q.Q.sha(qp)
+    score_dir=Q.CACHE.name
+    files={(score_dir+'/'+v['file']):v['sha256'] for v in ix.values()};files.update({('stress31/'+v['file']):v['sha256'] for v in idx.values()});files['quote-no-exit31.json.gz']=Q.Q.sha(qp)
     archive=Q.HERE/'_local/ledgers31.zip';restore=Q.HERE/'_local/restore31';assert not archive.exists() and not restore.exists();restore.mkdir()
     with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_STORED) as z:
         for rel,h in files.items():p=Q.HERE/'_local'/rel;assert Q.Q.sha(p)==h;z.write(p,rel)
