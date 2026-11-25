@@ -1,0 +1,16 @@
+{
+  "edits": [
+    {
+      "before": "import hooks29 as H29",
+      "after": "import hooks30 as H29"
+    },
+    {
+      "before": "    cap = H25.quota_cap(t, i, st, plan, cap, g)",
+      "after": "    cap = H25.quota_cap(t, i, st, plan, cap, g)\n    cap = H29.quota_cap(t, i, st, plan, cap, g)"
+    },
+    {
+      "before": "    if settings.get('r29'): final['diag29'] = st.get('diag29', [])",
+      "after": "    if settings.get('r29'): final['diag29'] = st.get('diag29', [])\n    if settings.get('r30'): final['diag30'] = st.get('diag30', [])"
+    }
+  ]
+}
