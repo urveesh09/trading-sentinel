@@ -1,0 +1,29 @@
+{
+  "parent_sha256": "4a561078b905a2290261d47531371d7515b7db65bfe0252b5ee344c4e268f90f",
+  "edits": [
+    {
+      "old": "import hooks32 as H29",
+      "new": "import hooks34 as H29",
+      "count": 1
+    },
+    {
+      "old": "H29.entry(t, i, raw, local_entry_settings, entry_plan)",
+      "new": "H29.entry(t, i, raw, local_entry_settings, entry_plan, st=st)",
+      "count": 1
+    },
+    {
+      "old": "def submit(t, i, st, plan, cap, settings, g=None, wing=False):\n",
+      "new": "def submit(t, i, st, plan, cap, settings, g=None, wing=False):\n    settings = H29.order_settings(st, plan, settings, g)\n",
+      "count": 1
+    },
+    {
+      "old": "if settings.get('r25'): H25.add(t, i, st, submit)",
+      "new": "if settings.get('r25') and H29.legacy_add(st): H25.add(t, i, st, submit)",
+      "count": 2
+    },
+    {
+      "kind": "ADMISSION_LOOP",
+      "default_passes": 1
+    }
+  ]
+}
