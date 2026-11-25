@@ -52,4 +52,6 @@ evaluate29.py
 report29.py
 ```
 
+**Result.** Scored once from freeze 29b (`ffb598a5`, 345 ledgers) and verified. No reliable successor. The best rows add ₹1–2k to L from a handful of campaigns. The key finding: the cost-gate + paid-add combination keeps its 2026 gain in the continuous account only under the protected cash floor; the legacy brake halts it on 2 Mar 2026. See LESSONS29.md.
+
 **Status.** Research files only. No Production, runtime, normal F&O, configuration, broker, provider or recorder action. Nothing is pushed or deployed. Ledgers live in `_local/score29` (hash-indexed, not committed).
