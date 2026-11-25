@@ -1,0 +1,1 @@
+{"rows":[{"config_days":3546,"event_checks":3786,"underlying":"NIFTY"},{"config_days":1134,"event_checks":1111,"underlying":"SENSEX"}],"scope":"Separate NumPy/scalar implementations of full DC, residual and reversal event states. Frozen picker reused for traded-pair exclusion only. EN314 independent audit is in verify30.","status":"PASS"}
