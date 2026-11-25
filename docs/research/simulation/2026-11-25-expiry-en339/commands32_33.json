@@ -1,0 +1,286 @@
+{
+  "recorded": "POST_SCORE_FROM_OBSERVED_COMMAND_RESULTS",
+  "python": "C:\\Users\\Urveesh\\sentinel-ml-venv\\Scripts\\python.exe",
+  "commands": [
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "test32.py",
+      "exit_code": 0,
+      "log": "_local/test32-release.log",
+      "log_sha256": "43f1e683dae31c0ec1e5ca222442bbae3513dc94a39dfd550131ccc111364829"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "input32.py",
+      "exit_code": 0,
+      "log": "_local/input32.log",
+      "log_sha256": "b2f93859d0ce83b8b3c0e4bb567d24d04e7587353b35e79a95a751a490b73c11"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "run32.py parity",
+      "exit_code": 0,
+      "log": "_local/parity32-final2.log",
+      "log_sha256": "ad7752d08d16f956559b008adb5d9c8394097a33c58ffb59711144558b2fa12d"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "run32.py counts 1",
+      "exit_code": 0,
+      "log": "_local/counts32-release.log",
+      "log_sha256": "d438d67a7d6e47b4b806b6e9e375b4a5e2b5af77abbbac5d033c3c3350d14e39"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "source_audit32.py events",
+      "exit_code": 0,
+      "log": "_local/source-events32.log",
+      "log_sha256": "9e4f9f62ebdfcbfee79c9a5f06a0e568bfc6fa717c11f52cf144c43d1e98d1e2"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "run32.py prepare",
+      "exit_code": 0,
+      "log": "_local/prepare32.log",
+      "log_sha256": "3fc0ee7f3c79bce7e610e4af1d1f70b89a650b71b0248279ad00e025e4df778e"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "run32.py score 1",
+      "exit_code": 0,
+      "log": "_local/score32-attempt1.log",
+      "log_sha256": "4bac8a4d8c9640e5d7ea0e32dad26d6c9f130fea45e7e612a8a85447435228aa"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "verify32.py 1",
+      "exit_code": 0,
+      "log": "_local/verify32-attempt1.log",
+      "log_sha256": "6fa141b91015ed643eea1a0dc77b09b394d1fd2a2981b6963f30d2f3d828548a"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "source_audit32.py fits",
+      "exit_code": 0,
+      "log": "_local/source-fits32.log",
+      "log_sha256": "4e65680102526f6321a906e1495b4d5b2e29ff3dcc7f6445cf9c1fff0cd7714a"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "stress32.py 1",
+      "exit_code": 0,
+      "log": "_local/stress32-attempt1.log",
+      "log_sha256": "1c9db0252106c853ac6b106b1b225e1100401252177800655d9785b49016479c"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "report32.py",
+      "exit_code": 0,
+      "log": "_local/report32.log",
+      "log_sha256": "4b25c64aad1358c41b2da360d77baf76d5fe226d839e16672fcf033af7d92f20"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "evaluate32.py",
+      "exit_code": 0,
+      "log": "_local/evaluate32.log",
+      "log_sha256": "bd04a1801d808efc64b28bb46568aa69b9bfe62c0032a70e6cd889e182f273c3"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "components32.py attempt1",
+      "exit_code": 1,
+      "log": "_local/components32.log",
+      "log_sha256": "9999447d93a3c2ac19f6ba62334ea7b188a55ea54a849363ce747d8d3b7d0c75"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "command": "components32.py attempt2",
+      "exit_code": 0,
+      "log": "_local/components32-attempt2.log",
+      "log_sha256": "1b81cf32bc602f1d81fd0da6a29c93cd6249291578d3407ec6c2fa8243d9a228"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "test33.py attempt1",
+      "exit_code": 1,
+      "log": "_local/test33-attempt1.log",
+      "log_sha256": "3ec4a6c055366e2e07119c696ca2e258bf0a8686d7eccf9256757dd074353124"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "run33.py counts attempt1",
+      "exit_code": 1,
+      "log": "_local/counts33-attempt1.log",
+      "log_sha256": "0f4f4e01576471aeae338f87894aa8cfb7d491f8e1087db18a255fc61597f94d"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "test33.py attempt2",
+      "exit_code": 1,
+      "log": "_local/test33-attempt2.log",
+      "log_sha256": "058990431dd0ad48c1498da5964d6d9fd1c47b7ab1a496bbae500ac4d48c9fa3"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "run33.py counts attempt2",
+      "exit_code": 0,
+      "log": "_local/counts33-attempt2.log",
+      "log_sha256": "530e2175ceb140e29cbff61cc27a6b07d285b550421142fa212db3ee24ace134"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "test33.py attempt3",
+      "exit_code": 0,
+      "log": "_local/test33-attempt3.log",
+      "log_sha256": "51e044b0c9a02ed4c5e8ffc80fac1f7d9ef4730156ae918cbcfeb2fd060dbc9d"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "run33.py counts final",
+      "exit_code": 0,
+      "log": "_local/counts33-final.log",
+      "log_sha256": "530e2175ceb140e29cbff61cc27a6b07d285b550421142fa212db3ee24ace134"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "run33.py score",
+      "exit_code": 0,
+      "log": "_local/score33-attempt1.log",
+      "log_sha256": "225a31004245f12a860ffb5515cf10b40cceb2e1af39e450cb36964b7397b698"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "verify33.py",
+      "exit_code": 0,
+      "log": "_local/verify33-attempt1.log",
+      "log_sha256": "3c50594f0825d0b59fcfc8b485f3424a99618d88900f35f9a174d75a10e67fe1"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "stress33.py",
+      "exit_code": 0,
+      "log": "_local/stress33-attempt1.log",
+      "log_sha256": "11b4e69e2941dafeaa8d828bbd45397bd2e0a8943f5d8297c9e0c8723e719bb3"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "report33.py",
+      "exit_code": 1,
+      "log": "_local/report33-attempt1.log",
+      "log_sha256": "0ba6b1d4b510c4f4e5e21e47b32c71d84e4a4906f6544e03bda6a88dd6a7ea84"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "report33b.py",
+      "exit_code": 0,
+      "log": "_local/report33-attempt2.log",
+      "log_sha256": "17ffff0a743d39e076255d17667a6ce98e1ab3d2e0b8b76aad5f961e13c122dc"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "diagnostics33.py",
+      "exit_code": 0,
+      "log": "_local/diagnostics33.log",
+      "log_sha256": "60ae3fde94c9763a737e25533cd9a62f71899ceeef8d49879fe4286fc63eddf4"
+    },
+    {
+      "directory": "2026-11-25-expiry-en339",
+      "command": "final_audit33.py attempt1",
+      "exit_code": 0,
+      "log": "_local/final-audit33-attempt1.log",
+      "log_sha256": "9a998829bc49920909c1cb1596ff6c8b39878df9deebd16565caa4239c051f00"
+    }
+  ],
+  "other_retained_logs": [
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/counts32-attempt1.log",
+      "sha256": "f4d468f2d8ee9192dd2ddf78893d2bb9aceb7409a6a68c4be8c40977722ce492",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/counts32-attempt2.log",
+      "sha256": "e92a7613c35f86b6be7d28fdefbd91129ec16aaee3dfd4584a87790f6c7c15ea",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/counts32-final.log",
+      "sha256": "2fcd2636819df00f8354379ed63eed873ef780b794b4e8486d5897e8e883d112",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/counts32-final2.log",
+      "sha256": "2fcd2636819df00f8354379ed63eed873ef780b794b4e8486d5897e8e883d112",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/parity32-attempt1.log",
+      "sha256": "eb316ca8be0fd3eb868169121d2d57facdc0f5572ffe560db4f307e357221127",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/parity32-final.log",
+      "sha256": "eb316ca8be0fd3eb868169121d2d57facdc0f5572ffe560db4f307e357221127",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/test32-attempt1.log",
+      "sha256": "4888d85a8b17b04a7973931ab1b0ae1f6089360809d0d7ffcdd47a6c0722a08d",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/test32-attempt2.log",
+      "sha256": "7905473af6f27c6479e4f77e2d42787f6286a6f8c968b82ba6537bf68f9c4d5e",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/test32-attempt3.log",
+      "sha256": "3dda697f3cf24e51bd8190abcef3a56125b9cab97a147052878eb82894b72032",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/test32-attempt4.log",
+      "sha256": "4a7d620140d06f577ff520216c3767185907d0ff6461465d93203d92ef6aae8d",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/test32-final.log",
+      "sha256": "fca62c47da0dfd901fad8763b392064c8855ff83a027d146afd87d83092a9381",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    },
+    {
+      "directory": "2026-11-25-expiry-en329",
+      "log": "_local/test32-final2.log",
+      "sha256": "5e6ed832e284bf90b6c5f1dee8dd20e656d89f9f721a86d4135cecef06084ddb",
+      "exit_code": null,
+      "note": "Retained attempt;actual exit not reconstructed by this manifest"
+    }
+  ],
+  "notes": [
+    "Prepare33 command exit0 returned without redirection;freeze is committed ffcb5412",
+    "Reports/diagnostics are not strategy rescoring",
+    "No live scheduler/provider/broker/Telegram command"
+  ]
+}

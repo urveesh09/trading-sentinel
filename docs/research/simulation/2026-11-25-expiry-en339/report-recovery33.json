@@ -1,0 +1,1 @@
+{"correction":"Resolve source contract before entry hook in isolated endpoint diagnostic","diagnostic_rows":12,"original_report":"report33.py","original_unchanged":true,"status":"PASS","statuses":{"ENTRY_REFUSED":8,"MODELED_ENDPOINTS":4},"strategy_rescores":0}
