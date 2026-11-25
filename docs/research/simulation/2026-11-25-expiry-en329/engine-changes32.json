@@ -1,0 +1,30 @@
+{
+  "parent_sha256": "f3a04aa8b2d89675502e65022ef57433509a0a13121beb834cbce07c387689ab",
+  "edits": [
+    {
+      "old": "import hooks31 as H29",
+      "new": "import hooks32 as H29",
+      "count": 1
+    },
+    {
+      "old": "if o is None or i < o['due'] or C24.open_minute(t, i) >= 930: continue",
+      "new": "if o is None or i < o['due'] or C24.open_minute(t, i) >= 930 or not H29.sell_ready(t, i, st): continue",
+      "count": 1
+    },
+    {
+      "old": "        for g in active:\n",
+      "new": "        if not H29.policy_due(t, i, st, planmap): continue\n        for g in active:\n",
+      "count": 1
+    },
+    {
+      "old": "else decide22(t, i, st, g, bids)",
+      "new": "else H29.native_decide(t, i, st, g, bids, decide22)",
+      "count": 1
+    },
+    {
+      "old": "DATA24.original_pick(t, i, raw, R.rupees(room), R.rupees(R.free(b)))",
+      "new": "H29.original_pick(t, i, raw, R.rupees(room), R.rupees(R.free(b)))",
+      "count": 1
+    }
+  ]
+}
