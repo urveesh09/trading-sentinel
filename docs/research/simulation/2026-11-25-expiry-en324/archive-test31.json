@@ -1,1 +1,1 @@
-{"checks":{"fee_events":4,"marks":966,"packet_fills":4},"ledger_sha":"8563f777c3547374cd938109261510215caf478dbdb1e6013d3b1c60fae4cbde","quote_fields_preserved":true,"status":"PASS"}
+{"actual_worker":true,"actual_worker_checks":{"fee_events":2,"marks":482,"packet_fills":2},"checks":{"fee_events":4,"marks":966,"packet_fills":4},"ledger_sha":"8563f777c3547374cd938109261510215caf478dbdb1e6013d3b1c60fae4cbde","quote_fields_preserved":true,"status":"PASS"}
