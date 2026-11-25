@@ -1,0 +1,30 @@
+[
+  {
+    "before": "import hooks30 as H29",
+    "after": "import hooks31 as H29"
+  },
+  {
+    "before": "    limit = plan.get('limit', 0.)",
+    "after": "    ask = H29.ask(t, i, st, plan, ask)\n    limit = plan.get('limit', 0.)"
+  },
+  {
+    "before": "    if n and settings.get('spend_match'):",
+    "after": "    n = H29.capacity(t, i, st, plan, n0, n)\n    if n and settings.get('spend_match'):"
+  },
+  {
+    "before": "        o = H29.presend(t, i, st, o)",
+    "after": "        ready31 = H29.buy_ready(t, i, st, o)\n        if ready31 == 'WAIT': left.append(o); continue\n        if ready31 == 'DROP':\n            R.release(b, o['reservation']); st['trace'].append(dict(i=i, event='BUY_NO_QUOTE31', gid=o['gid'])); continue\n        o = H29.presend(t, i, st, o)"
+  },
+  {
+    "before": "        used = {}; process_sells(t, i, st, scenario, used); process_buys(t, i, st, scenario, used)",
+    "after": "        H29.tick(t, i, st)\n        used = {}; process_sells(t, i, st, scenario, used); process_buys(t, i, st, scenario, used)"
+  },
+  {
+    "before": "and not H25.urgent(st): continue",
+    "after": "and not H25.urgent(st) and not (settings.get('r31') or {}).get('quote'): continue"
+  },
+  {
+    "before": "    return final",
+    "after": "    if (settings.get('r31') or {}).get('quote'): final['quote31'] = dict(fills=st.get('quote31_fills', []), debits=st.get('quote31_debits', {}))\n    return final"
+  }
+]
