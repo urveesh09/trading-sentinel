@@ -1,0 +1,537 @@
+{
+  "B_minute": {
+    "config": "REF32:EN319:0007",
+    "continuous": {
+      "adverse": {
+        "P": 41108.13,
+        "dd": 2583.38,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 20554.06,
+        "wallet": 50554.07,
+        "y2026": 10759.2,
+        "zero_budget_2026": 0
+      },
+      "catastrophe": {
+        "P": -3317.37,
+        "dd": 5724.24,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 0.0,
+        "wallet": 26682.63,
+        "y2026": 180.35,
+        "zero_budget_2026": 0
+      },
+      "ordinary": {
+        "P": 36885.32,
+        "dd": 4889.75,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 18442.66,
+        "wallet": 48442.66,
+        "y2026": 9421.27,
+        "zero_budget_2026": 0
+      }
+    },
+    "controller": "PRIMARY",
+    "delays": {
+      "add_plus1": 38506.27,
+      "entry_plus1": 8200.33,
+      "initial_plus1": 8551.4,
+      "sell_plus1": 43849.08
+    },
+    "family": 0,
+    "independent": {
+      "adverse": {
+        "best_day": 30747.55,
+        "by_year": {
+          "2023": 0.0,
+          "2024": 30556.52,
+          "2025": -207.59,
+          "2026": 10759.2
+        },
+        "campaigns": 14,
+        "fees": 963.12,
+        "funded_days": 13,
+        "loss_pnl": -4263.18,
+        "lost": 6,
+        "max_committed": 6043.87,
+        "net": 41108.13,
+        "unresolved": 0,
+        "win_pnl": 45371.31,
+        "without_top2": 1640.26,
+        "won": 8,
+        "worst_day": -985.81,
+        "y2026": 10759.2
+      },
+      "catastrophe": {
+        "best_day": 1770.44,
+        "by_year": {
+          "2023": -144.31,
+          "2024": 0.0,
+          "2025": -3353.41,
+          "2026": 180.35
+        },
+        "campaigns": 7,
+        "fees": 356.62,
+        "funded_days": 7,
+        "loss_pnl": -5087.81,
+        "lost": 6,
+        "max_committed": 4598.54,
+        "net": -3317.37,
+        "unresolved": 0,
+        "win_pnl": 1770.44,
+        "without_top2": -5087.81,
+        "won": 1,
+        "worst_day": -1369.27,
+        "y2026": 180.35
+      },
+      "ordinary": {
+        "best_day": 31282.84,
+        "by_year": {
+          "2023": -803.62,
+          "2024": 30960.34,
+          "2025": -2692.67,
+          "2026": 9421.27
+        },
+        "campaigns": 27,
+        "fees": 1724.68,
+        "funded_days": 25,
+        "loss_pnl": -9790.76,
+        "lost": 19,
+        "max_committed": 5985.33,
+        "net": 36885.32,
+        "unresolved": 0,
+        "win_pnl": 46676.08,
+        "without_top2": -3309.32,
+        "won": 8,
+        "worst_day": -1037.88,
+        "y2026": 9421.27
+      }
+    },
+    "index": "NIFTY",
+    "kind": "REFERENCE",
+    "lane": "MINUTE"
+  },
+  "B_native": {
+    "config": "REF32:EN319:0007",
+    "continuous": {
+      "adverse": {
+        "P": 1145.07,
+        "dd": 675.2,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 572.53,
+        "wallet": 30572.54,
+        "y2026": 1145.07,
+        "zero_budget_2026": 0
+      },
+      "catastrophe": {
+        "P": 963.43,
+        "dd": 649.18,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 481.71,
+        "wallet": 30481.72,
+        "y2026": 963.43,
+        "zero_budget_2026": 0
+      },
+      "ordinary": {
+        "P": 1268.47,
+        "dd": 642.68,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 634.23,
+        "wallet": 30634.24,
+        "y2026": 1268.47,
+        "zero_budget_2026": 0
+      }
+    },
+    "controller": "PRIMARY",
+    "delays": {
+      "arrival_1": 1145.07,
+      "arrival_10": 0.0,
+      "arrival_3": 1219.18,
+      "arrival_60": 0.0
+    },
+    "family": 0,
+    "independent": {
+      "adverse": {
+        "best_day": 1145.07,
+        "by_year": {
+          "2026": 1145.07
+        },
+        "campaigns": 1,
+        "fees": 106.18,
+        "funded_days": 1,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 4143.35,
+        "net": 1145.07,
+        "unresolved": 0,
+        "win_pnl": 1145.07,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": 0.0,
+        "y2026": 1145.07
+      },
+      "catastrophe": {
+        "best_day": 963.43,
+        "by_year": {
+          "2026": 963.43
+        },
+        "campaigns": 1,
+        "fees": 105.82,
+        "funded_days": 1,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 4117.33,
+        "net": 963.43,
+        "unresolved": 0,
+        "win_pnl": 963.43,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": 0.0,
+        "y2026": 963.43
+      },
+      "ordinary": {
+        "best_day": 1268.47,
+        "by_year": {
+          "2026": 1268.47
+        },
+        "campaigns": 1,
+        "fees": 106.28,
+        "funded_days": 1,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 4110.83,
+        "net": 1268.47,
+        "unresolved": 0,
+        "win_pnl": 1268.47,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": 0.0,
+        "y2026": 1268.47
+      }
+    },
+    "index": "NIFTY",
+    "kind": "REFERENCE",
+    "lane": "SECOND"
+  },
+  "MG_native": {
+    "config": "EN342:0002",
+    "continuous": {
+      "adverse": {
+        "P": 52.64,
+        "dd": 665.86,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 26.32,
+        "wallet": 30026.32,
+        "y2026": 52.64,
+        "zero_budget_2026": 0
+      },
+      "catastrophe": {
+        "P": -4.07,
+        "dd": 636.6,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 0.0,
+        "wallet": 29995.93,
+        "y2026": -4.07,
+        "zero_budget_2026": 0
+      },
+      "ordinary": {
+        "P": 166.28,
+        "dd": 626.85,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 83.14,
+        "wallet": 30083.14,
+        "y2026": 166.28,
+        "zero_budget_2026": 0
+      }
+    },
+    "controller": "PRIMARY",
+    "delays": {
+      "arrival_1": 52.64,
+      "arrival_10": -4.77,
+      "arrival_3": 141.11,
+      "arrival_60": 0.0
+    },
+    "family": 342,
+    "independent": {
+      "adverse": {
+        "best_day": 115.16,
+        "by_year": {
+          "2026": 52.64
+        },
+        "campaigns": 2,
+        "fees": 103.36,
+        "funded_days": 2,
+        "loss_pnl": -62.52,
+        "lost": 1,
+        "max_committed": 2474.5,
+        "net": 52.64,
+        "unresolved": 0,
+        "win_pnl": 115.16,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": -62.52,
+        "y2026": 52.64
+      },
+      "catastrophe": {
+        "best_day": 0.0,
+        "by_year": {
+          "2026": -4.07
+        },
+        "campaigns": 1,
+        "fees": 52.82,
+        "funded_days": 1,
+        "loss_pnl": -4.07,
+        "lost": 1,
+        "max_committed": 2474.5,
+        "net": -4.07,
+        "unresolved": 0,
+        "win_pnl": 0,
+        "without_top2": 0.0,
+        "won": 0,
+        "worst_day": -4.07,
+        "y2026": -4.07
+      },
+      "ordinary": {
+        "best_day": 150.87,
+        "by_year": {
+          "2026": 166.28
+        },
+        "campaigns": 2,
+        "fees": 103.47,
+        "funded_days": 2,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 2474.5,
+        "net": 166.28,
+        "unresolved": 0,
+        "win_pnl": 166.28,
+        "without_top2": 0.0,
+        "won": 2,
+        "worst_day": 15.41,
+        "y2026": 166.28
+      }
+    },
+    "index": "NIFTY",
+    "kind": "CELL",
+    "lane": "SECOND"
+  },
+  "ungated_micro_native": {
+    "config": "EN331:0001",
+    "continuous": {
+      "adverse": {
+        "P": 78.25,
+        "dd": 1889.94,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 39.12,
+        "wallet": 30039.13,
+        "y2026": 78.25,
+        "zero_budget_2026": 0
+      },
+      "catastrophe": {
+        "P": -111.15,
+        "dd": 1870.43,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 0.0,
+        "wallet": 29888.85,
+        "y2026": -111.15,
+        "zero_budget_2026": 0
+      },
+      "ordinary": {
+        "P": -1101.67,
+        "dd": 2317.19,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 0.0,
+        "wallet": 28898.33,
+        "y2026": -1101.67,
+        "zero_budget_2026": 0
+      }
+    },
+    "controller": "PRIMARY",
+    "delays": {
+      "arrival_1": 78.25,
+      "arrival_10": -53.83,
+      "arrival_3": 127.5,
+      "arrival_60": -571.59
+    },
+    "family": 331,
+    "independent": {
+      "adverse": {
+        "best_day": 387.02,
+        "by_year": {
+          "2026": 78.25
+        },
+        "campaigns": 4,
+        "fees": 207.75,
+        "funded_days": 2,
+        "loss_pnl": -308.77,
+        "lost": 2,
+        "max_committed": 4388.04,
+        "net": 78.25,
+        "unresolved": 0,
+        "win_pnl": 387.02,
+        "without_top2": 0.0,
+        "won": 2,
+        "worst_day": -308.77,
+        "y2026": 78.25
+      },
+      "catastrophe": {
+        "best_day": 330.31,
+        "by_year": {
+          "2026": -111.15
+        },
+        "campaigns": 3,
+        "fees": 156.65,
+        "funded_days": 2,
+        "loss_pnl": -441.46,
+        "lost": 2,
+        "max_committed": 4500.99,
+        "net": -111.15,
+        "unresolved": 0,
+        "win_pnl": 330.31,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": -441.46,
+        "y2026": -111.15
+      },
+      "ordinary": {
+        "best_day": -383.03,
+        "by_year": {
+          "2026": -1101.67
+        },
+        "campaigns": 4,
+        "fees": 204.67,
+        "funded_days": 2,
+        "loss_pnl": -1252.54,
+        "lost": 3,
+        "max_committed": 4244.98,
+        "net": -1101.67,
+        "unresolved": 0,
+        "win_pnl": 150.87,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": -718.64,
+        "y2026": -1101.67
+      }
+    },
+    "index": "NIFTY",
+    "kind": "REFERENCE",
+    "lane": "SECOND"
+  },
+  "S15_native": {
+    "config": "EN340:0001",
+    "continuous": {
+      "adverse": {
+        "P": 2176.59,
+        "dd": 675.2,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 1088.29,
+        "wallet": 31088.3,
+        "y2026": 2176.59,
+        "zero_budget_2026": 0
+      },
+      "catastrophe": {
+        "P": 2247.95,
+        "dd": 649.18,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 1123.97,
+        "wallet": 31123.98,
+        "y2026": 2247.95,
+        "zero_budget_2026": 0
+      },
+      "ordinary": {
+        "P": 2309.72,
+        "dd": 642.68,
+        "first_halt": null,
+        "halted": 0,
+        "vault": 1154.86,
+        "wallet": 31154.86,
+        "y2026": 2309.72,
+        "zero_budget_2026": 0
+      }
+    },
+    "controller": "PRIMARY",
+    "delays": {
+      "arrival_1": 2176.59,
+      "arrival_10": 0.0,
+      "arrival_3": 1997.68,
+      "arrival_60": 0.0
+    },
+    "family": 340,
+    "independent": {
+      "adverse": {
+        "best_day": 2176.59,
+        "by_year": {
+          "2026": 2176.59
+        },
+        "campaigns": 1,
+        "fees": 108.16,
+        "funded_days": 1,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 4143.35,
+        "net": 2176.59,
+        "unresolved": 0,
+        "win_pnl": 2176.59,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": 0.0,
+        "y2026": 2176.59
+      },
+      "catastrophe": {
+        "best_day": 2247.95,
+        "by_year": {
+          "2026": 2247.95
+        },
+        "campaigns": 1,
+        "fees": 108.3,
+        "funded_days": 1,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 4117.33,
+        "net": 2247.95,
+        "unresolved": 0,
+        "win_pnl": 2247.95,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": 0.0,
+        "y2026": 2247.95
+      },
+      "ordinary": {
+        "best_day": 2309.72,
+        "by_year": {
+          "2026": 2309.72
+        },
+        "campaigns": 1,
+        "fees": 108.28,
+        "funded_days": 1,
+        "loss_pnl": 0,
+        "lost": 0,
+        "max_committed": 4110.83,
+        "net": 2309.72,
+        "unresolved": 0,
+        "win_pnl": 2309.72,
+        "without_top2": 0.0,
+        "won": 1,
+        "worst_day": 0.0,
+        "y2026": 2309.72
+      }
+    },
+    "index": "NIFTY",
+    "kind": "CELL",
+    "lane": "SECOND"
+  },
+  "caution": "All old evidence exposed. Native NIFTY onlytwo request-complete sessions. MG adverse money fell25.61;ordinary and drawdown improvement are not universal dominance."
+}

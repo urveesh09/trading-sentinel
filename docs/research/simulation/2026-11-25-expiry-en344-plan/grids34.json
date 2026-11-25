@@ -1,0 +1,1053 @@
+{
+  "status": "PROPOSED_NOT_EXECUTABLE",
+  "round": 34,
+  "families": [
+    {
+      "family": "EN344",
+      "name": "Economic threshold entry",
+      "axes": {
+        "horizon_minutes": [
+          1,
+          2,
+          4
+        ],
+        "futures_agreement": [
+          "OFF",
+          "ON"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN344:0001",
+          "parameters": {
+            "horizon_minutes": 1,
+            "futures_agreement": "OFF"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN344:0002",
+          "parameters": {
+            "horizon_minutes": 1,
+            "futures_agreement": "ON"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN344:0003",
+          "parameters": {
+            "horizon_minutes": 2,
+            "futures_agreement": "OFF"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN344:0004",
+          "parameters": {
+            "horizon_minutes": 2,
+            "futures_agreement": "ON"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN344:0005",
+          "parameters": {
+            "horizon_minutes": 4,
+            "futures_agreement": "OFF"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN344:0006",
+          "parameters": {
+            "horizon_minutes": 4,
+            "futures_agreement": "ON"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "EC2",
+        "UNGATED_DIRECTION",
+        "RANDOM_SIDE",
+        "ONE_LOT",
+        "B_L_C10"
+      ]
+    },
+    {
+      "family": "EN345",
+      "name": "Frozen economic price ceiling",
+      "axes": {
+        "retain_net_edge": [
+          0.25,
+          0.5
+        ],
+        "validity_seconds": [
+          5,
+          15
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN345:0001",
+          "parameters": {
+            "retain_net_edge": 0.25,
+            "validity_seconds": 5
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN345:0002",
+          "parameters": {
+            "retain_net_edge": 0.25,
+            "validity_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN345:0003",
+          "parameters": {
+            "retain_net_edge": 0.5,
+            "validity_seconds": 5
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN345:0004",
+          "parameters": {
+            "retain_net_edge": 0.5,
+            "validity_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "EC2"
+      ],
+      "controls": [
+        "STATIC_1PCT_SAME_DEADLINE",
+        "EC2_ORIGINAL",
+        "LOCKED_ENDPOINTS"
+      ]
+    },
+    {
+      "family": "EN346",
+      "name": "Early versus confirmed placement",
+      "axes": {
+        "setup_ER10": [
+          0.45,
+          0.6
+        ],
+        "placement": [
+          "EARLY_INSIDE",
+          "CONFIRMED_OUTSIDE"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN346:0001",
+          "parameters": {
+            "setup_ER10": 0.45,
+            "placement": "EARLY_INSIDE"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN346:0002",
+          "parameters": {
+            "setup_ER10": 0.45,
+            "placement": "CONFIRMED_OUTSIDE"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN346:0003",
+          "parameters": {
+            "setup_ER10": 0.6,
+            "placement": "EARLY_INSIDE"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN346:0004",
+          "parameters": {
+            "setup_ER10": 0.6,
+            "placement": "CONFIRMED_OUTSIDE"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "EC2",
+        "SAME_CUE_IMMEDIATE",
+        "OLD_BREAKOUT",
+        "RANDOM_SIDE"
+      ]
+    },
+    {
+      "family": "EN347",
+      "name": "Economic reset continuation",
+      "axes": {
+        "pause_minutes": [
+          3,
+          5
+        ],
+        "max_retracement": [
+          0.4,
+          0.6
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN347:0001",
+          "parameters": {
+            "pause_minutes": 3,
+            "max_retracement": 0.4
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN347:0002",
+          "parameters": {
+            "pause_minutes": 3,
+            "max_retracement": 0.6
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN347:0003",
+          "parameters": {
+            "pause_minutes": 5,
+            "max_retracement": 0.4
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN347:0004",
+          "parameters": {
+            "pause_minutes": 5,
+            "max_retracement": 0.6
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "EC2",
+        "RENEWED_NO_COST",
+        "OLD_SECOND_PUSH",
+        "RANDOM_SIDE"
+      ]
+    },
+    {
+      "family": "EN348",
+      "name": "Accepted shock repair",
+      "axes": {
+        "shock_retracement": [
+          0.5,
+          0.75
+        ],
+        "acceptance_minutes": [
+          1,
+          2
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN348:0001",
+          "parameters": {
+            "shock_retracement": 0.5,
+            "acceptance_minutes": 1
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN348:0002",
+          "parameters": {
+            "shock_retracement": 0.5,
+            "acceptance_minutes": 2
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN348:0003",
+          "parameters": {
+            "shock_retracement": 0.75,
+            "acceptance_minutes": 1
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN348:0004",
+          "parameters": {
+            "shock_retracement": 0.75,
+            "acceptance_minutes": 2
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "SHOCK_CONTINUE",
+        "REPAIR_NO_COST",
+        "RANDOM_SIDE",
+        "OLD_FADE"
+      ]
+    },
+    {
+      "family": "EN349",
+      "name": "Distributed local expansion",
+      "axes": {
+        "variance_ratio": [
+          1.5,
+          2.0
+        ],
+        "max_concentration": [
+          0.7,
+          0.9
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN349:0001",
+          "parameters": {
+            "variance_ratio": 1.5,
+            "max_concentration": 0.7
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN349:0002",
+          "parameters": {
+            "variance_ratio": 1.5,
+            "max_concentration": 0.9
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN349:0003",
+          "parameters": {
+            "variance_ratio": 2.0,
+            "max_concentration": 0.7
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN349:0004",
+          "parameters": {
+            "variance_ratio": 2.0,
+            "max_concentration": 0.9
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "NO_CONCENTRATION",
+        "NO_COST",
+        "EC2",
+        "RANDOM_SIDE"
+      ]
+    },
+    {
+      "family": "EN350",
+      "name": "Directional versus common premium",
+      "axes": {
+        "change_window_minutes": [
+          1,
+          3
+        ],
+        "dominance": [
+          0.5,
+          1.0
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN350:0001",
+          "parameters": {
+            "change_window_minutes": 1,
+            "dominance": 0.5
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN350:0002",
+          "parameters": {
+            "change_window_minutes": 1,
+            "dominance": 1.0
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN350:0003",
+          "parameters": {
+            "change_window_minutes": 3,
+            "dominance": 0.5
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN350:0004",
+          "parameters": {
+            "change_window_minutes": 3,
+            "dominance": 1.0
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "PAIR_ELIGIBLE_NO_CONDITION",
+        "DIRECTIONAL_ONLY",
+        "EC2",
+        "RANDOM_VETO"
+      ]
+    },
+    {
+      "family": "EN351",
+      "name": "Model disagreement exposure",
+      "axes": {
+        "cost_hurdle": [
+          1.0,
+          1.5
+        ],
+        "disagreement_action": [
+          "SKIP",
+          "ONE_LOT"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN351:0001",
+          "parameters": {
+            "cost_hurdle": 1.0,
+            "disagreement_action": "SKIP"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN351:0002",
+          "parameters": {
+            "cost_hurdle": 1.0,
+            "disagreement_action": "ONE_LOT"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN351:0003",
+          "parameters": {
+            "cost_hurdle": 1.5,
+            "disagreement_action": "SKIP"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN351:0004",
+          "parameters": {
+            "cost_hurdle": 1.5,
+            "disagreement_action": "ONE_LOT"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "STANDALONE"
+      ],
+      "controls": [
+        "TEN_ONLY_COMMON_INPUT",
+        "THIRTY_ONLY_COMMON_INPUT",
+        "FIXED_ONE_LOT",
+        "FIXED_FULL",
+        "EC2"
+      ]
+    },
+    {
+      "family": "EN352",
+      "name": "Winner arming states",
+      "axes": {
+        "arm": [
+          "PRICE_2X",
+          "NET_0.5R0",
+          "NET_1R0"
+        ],
+        "persistence_seconds": [
+          15,
+          30
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN352:0001",
+          "parameters": {
+            "arm": "PRICE_2X",
+            "persistence_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN352:0002",
+          "parameters": {
+            "arm": "PRICE_2X",
+            "persistence_seconds": 30
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN352:0003",
+          "parameters": {
+            "arm": "NET_0.5R0",
+            "persistence_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN352:0004",
+          "parameters": {
+            "arm": "NET_0.5R0",
+            "persistence_seconds": 30
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN352:0005",
+          "parameters": {
+            "arm": "NET_1R0",
+            "persistence_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN352:0006",
+          "parameters": {
+            "arm": "NET_1R0",
+            "persistence_seconds": 30
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "B",
+        "MG"
+      ],
+      "controls": [
+        "S15_MATCHED",
+        "NATIVE_EXIT",
+        "HOLD_ONLY"
+      ]
+    },
+    {
+      "family": "EN353",
+      "name": "Stall plus observed giveback",
+      "axes": {
+        "giveback_fraction": [
+          0.15,
+          0.3
+        ],
+        "persistence_seconds": [
+          15,
+          30
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN353:0001",
+          "parameters": {
+            "giveback_fraction": 0.15,
+            "persistence_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN353:0002",
+          "parameters": {
+            "giveback_fraction": 0.15,
+            "persistence_seconds": 30
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN353:0003",
+          "parameters": {
+            "giveback_fraction": 0.3,
+            "persistence_seconds": 15
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN353:0004",
+          "parameters": {
+            "giveback_fraction": 0.3,
+            "persistence_seconds": 30
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "B",
+        "MG"
+      ],
+      "controls": [
+        "S15_MATCHED",
+        "GIVEBACK_ONLY",
+        "NATIVE_TRAIL"
+      ]
+    },
+    {
+      "family": "EN354",
+      "name": "Persistent thesis damage",
+      "axes": {
+        "damage_sigma": [
+          1.0,
+          2.0
+        ],
+        "persistence_minutes": [
+          1,
+          2
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN354:0001",
+          "parameters": {
+            "damage_sigma": 1.0,
+            "persistence_minutes": 1
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN354:0002",
+          "parameters": {
+            "damage_sigma": 1.0,
+            "persistence_minutes": 2
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN354:0003",
+          "parameters": {
+            "damage_sigma": 2.0,
+            "persistence_minutes": 1
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN354:0004",
+          "parameters": {
+            "damage_sigma": 2.0,
+            "persistence_minutes": 2
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "B"
+      ],
+      "controls": [
+        "B",
+        "LOSS_ONLY",
+        "DAMAGE_NO_MODELS",
+        "EN334"
+      ]
+    },
+    {
+      "family": "EN355",
+      "name": "Fresh funded reload",
+      "axes": {
+        "reload_cap": [
+          1250,
+          2500
+        ],
+        "reload_wait_minutes": [
+          0,
+          2
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN355:0001",
+          "parameters": {
+            "reload_cap": 1250,
+            "reload_wait_minutes": 0
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN355:0002",
+          "parameters": {
+            "reload_cap": 1250,
+            "reload_wait_minutes": 2
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN355:0003",
+          "parameters": {
+            "reload_cap": 2500,
+            "reload_wait_minutes": 0
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN355:0004",
+          "parameters": {
+            "reload_cap": 2500,
+            "reload_wait_minutes": 2
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "B"
+      ],
+      "controls": [
+        "B",
+        "NATIVE_REENTRY",
+        "ONE_LOT_RELOAD"
+      ]
+    },
+    {
+      "family": "EN356",
+      "name": "Reserved independent source",
+      "axes": {
+        "auxiliary": [
+          "EC2",
+          "MG"
+        ],
+        "availability": [
+          "RESERVED",
+          "ONLY_WHEN_PARENT_FLAT"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN356:0001",
+          "parameters": {
+            "auxiliary": "EC2",
+            "availability": "RESERVED"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN356:0002",
+          "parameters": {
+            "auxiliary": "EC2",
+            "availability": "ONLY_WHEN_PARENT_FLAT"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN356:0003",
+          "parameters": {
+            "auxiliary": "MG",
+            "availability": "RESERVED"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN356:0004",
+          "parameters": {
+            "auxiliary": "MG",
+            "availability": "ONLY_WHEN_PARENT_FLAT"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "SHARED_BOOK"
+      ],
+      "controls": [
+        "B",
+        "IDLE_RESERVATION",
+        "SOURCE_STANDALONE",
+        "EN338"
+      ]
+    },
+    {
+      "family": "EN357",
+      "name": "Current information arbitration",
+      "axes": {
+        "arbitration": [
+          "FIRST_RECEIVED",
+          "MAX_NET",
+          "MAX_NET_PER_RISK",
+          "MIN_DISAGREEMENT"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN357:0001",
+          "parameters": {
+            "arbitration": "FIRST_RECEIVED"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN357:0002",
+          "parameters": {
+            "arbitration": "MAX_NET"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN357:0003",
+          "parameters": {
+            "arbitration": "MAX_NET_PER_RISK"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN357:0004",
+          "parameters": {
+            "arbitration": "MIN_DISAGREEMENT"
+          },
+          "minute_support": "CONDITIONAL_INPUTS",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "SHARED_BOOK"
+      ],
+      "controls": [
+        "B",
+        "FIXED_PRIORITY_UNION",
+        "EACH_SOURCE",
+        "IDLE_RESERVATION",
+        "ONE_LOT"
+      ]
+    },
+    {
+      "family": "EN358",
+      "name": "Fixed source exit add factorial",
+      "axes": {
+        "auxiliary_MG": [
+          "OFF",
+          "ON"
+        ],
+        "parent_exit": [
+          "B",
+          "S15"
+        ],
+        "parent_A50_add": [
+          "OFF",
+          "ON"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN358:0001",
+          "parameters": {
+            "auxiliary_MG": "OFF",
+            "parent_exit": "B",
+            "parent_A50_add": "OFF"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0002",
+          "parameters": {
+            "auxiliary_MG": "OFF",
+            "parent_exit": "B",
+            "parent_A50_add": "ON"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0003",
+          "parameters": {
+            "auxiliary_MG": "OFF",
+            "parent_exit": "S15",
+            "parent_A50_add": "OFF"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0004",
+          "parameters": {
+            "auxiliary_MG": "OFF",
+            "parent_exit": "S15",
+            "parent_A50_add": "ON"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0005",
+          "parameters": {
+            "auxiliary_MG": "ON",
+            "parent_exit": "B",
+            "parent_A50_add": "OFF"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0006",
+          "parameters": {
+            "auxiliary_MG": "ON",
+            "parent_exit": "B",
+            "parent_A50_add": "ON"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0007",
+          "parameters": {
+            "auxiliary_MG": "ON",
+            "parent_exit": "S15",
+            "parent_A50_add": "OFF"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        },
+        {
+          "id": "EN358:0008",
+          "parameters": {
+            "auxiliary_MG": "ON",
+            "parent_exit": "S15",
+            "parent_A50_add": "ON"
+          },
+          "minute_support": "UNAVAILABLE_TIME_RESOLUTION_OR_SOURCE",
+          "native_support": "CONDITIONAL_PROXY"
+        }
+      ],
+      "contexts": [
+        "SHARED_BOOK"
+      ],
+      "controls": [
+        "B",
+        "S15",
+        "MG",
+        "EN338",
+        "IDLE_RESERVATION",
+        "ONE_LOT",
+        "ALL_FACTORIAL_MARGINS"
+      ]
+    }
+  ],
+  "total_primary_settings": 68,
+  "fixed_components": {
+    "EC2": "EN344:0004",
+    "EARLY60": "EN346:0003",
+    "REPAIR75_TWO": "EN348:0004",
+    "B": "R32:REF32:EN319:0007",
+    "MG": "R33:EN342:0002",
+    "S15": "R33:EN340:0001"
+  },
+  "declared_aliases": [
+    {
+      "cell": "EN352:0001",
+      "context": "B",
+      "reference": "R33:EN340:0001"
+    },
+    {
+      "cell": "EN358:0002",
+      "context": "SHARED_BOOK",
+      "reference": "R32:REF32:EN319:0007"
+    },
+    {
+      "cell": "EN358:0004",
+      "context": "SHARED_BOOK",
+      "reference": "R33:EN340:0001"
+    },
+    {
+      "cell": "EN358:0006",
+      "context": "SHARED_BOOK",
+      "reference": "EN356:0003"
+    }
+  ],
+  "invariants": {
+    "own_cash": 30000,
+    "absolute_day_risk_ceiling": 10000,
+    "protected_floor_initial": 22000,
+    "initial_authorization_upper_bound": 8000,
+    "initial_source_cap": 2500,
+    "max_funded_source_campaigns": 2,
+    "absolute_buy_ceiling": 6,
+    "reload_wait_replaces_default_cooldown": true,
+    "crossing_same_contract_history": true,
+    "profits_recycle_day_risk": false,
+    "short_options": false,
+    "production_change": false
+  },
+  "implementation_status": "NOT_IMPLEMENTED",
+  "new_financial_scores": 0,
+  "forward_registered": false
+}
