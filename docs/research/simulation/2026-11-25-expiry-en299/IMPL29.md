@@ -160,3 +160,12 @@ This broke my own freeze-then-score rule. **No rule, threshold, grid, control or
 - **Sub-minute cancel/fill races and partial fills.** Not representable on minute bars.
 - **Native one-second days.** Not scored this round; no family's primary question needs them except EN309, whose quote evidence is missing.
 - **EN310's EN65 comparison.** Cited, not rerun.
+
+## Amendment 29b: score attempt 1 aborted on a mechanics bug (before any ledger was read)
+
+- **What failed.** The first `run29.py score` (head `0dcebf75`) aborted with `KeyError: 'mult'` in EN300. `hooks29.frozen_pick` tried to re-pick a retained P21-stream signal, but P21's plans already carry their contract. The engine itself only picks raw plans without one.
+- **What was kept.** The partially written ledgers (`_local/score29-failed1`), the log (`_local/score29-failed1.log`), the started receipt and the first freeze (`_local/freeze29-attempt1.json`). None of those ledgers was read.
+- **The fix.** `frozen_pick` now keeps a complete plan as it is, exactly as the engine does.
+- **The regression test.** It reconsiders P21-stream signals in every scenario, cohort and a reduced budget.
+- **No other rule changed.** Parity, tests and phase-zero counts were rerun, then the corrected freeze (29b) was committed and scored once.
+- **Why the tests missed it.** They had exercised only N-stream reconsiderations (NIFTY/SENSEX, adverse, full budget).

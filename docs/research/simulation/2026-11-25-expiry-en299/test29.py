@@ -184,6 +184,14 @@ def t_retained():
                     p = g['positions'][0]; ref = L4.ask_of(float(t.q[r['sig'], p['j'], 3]))
                     if p['entry'] > L4.E.down(ref * 1.01) + 1e-8: bad.append((c.id, t.day, 'limit rebased'))
     check('retained_signals_ttl_and_frozen_limit', not bad and n['RETAIN_QUEUED29'] > 0, stages=dict(n), failures=bad[:3])
+    # score-attempt-1 regression: P21-stream signals (complete plans) reconsidered in every scenario/cohort/budget
+    m = Counter()
+    for c in [x for x in Q.REG.values() if x.family == 300]:
+        for und in ('NIFTY', 'SENSEX', 'BOTH'):
+            for t in books()[und]:
+                for sc, b, kw in [(sc, b, {}) for sc in ('ordinary', 'adverse', 'catastrophe') for b in (10000, 2500)] +                                  [('adverse', 10000, k) for k in ({'entry_delay': 1}, {'sell_delay': 1}, {'entry_delay': 0, 'add_delay': 1})]:
+                    m.update(e.get('stream') for e in Q.day(t, c, scenario=sc, budget=b, **kw).get('diag29', []) if e['kind'] == 'RETAIN_RECONSIDER29')
+    check('retained_reconsideration_both_streams_all_scenarios', m['P'] > 0, reconsidered=dict(m))
 
 
 def t_scouts():

@@ -158,7 +158,9 @@ def closed_gate(t, i, st, active, blk, planmap, submit):
 
 
 def frozen_pick(t, i0, raw, st):
-    """Contract and limit from the signal bar's own quotes (no rebasing), at today's actual room."""
+    """Contract and limit from the signal bar's own quotes (no rebasing), at today's actual room. A plan that already
+    carries its contract (P21's own plans) is kept as it is, exactly as the engine only picks raw plans without one."""
+    if not (raw.get('raw22') and 'j' not in raw): return dict(raw)
     s = st['settings']; b = st['bank']; cap = R.paise(s['initial_cap'])
     if raw.get('stream22') == 'N': cap = min(cap, R.paise(s.get('stream_cap24', s['initial_cap'])))
     room = min(cap, R.room(b), R.free(b))
