@@ -1,0 +1,630 @@
+{
+  "status": "PLANNED_NOT_SCORED",
+  "parent": "EN319:0007=EN327:0006",
+  "total_primary_cells": 62,
+  "families": [
+    {
+      "family": "EN329",
+      "name": "Execution clock bridge",
+      "axes": {
+        "arrival_seconds": [
+          1,
+          3,
+          10
+        ],
+        "poll_seconds": [
+          1,
+          10
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN329:0001",
+          "parameters": {
+            "arrival_seconds": 1,
+            "poll_seconds": 1
+          }
+        },
+        {
+          "id": "EN329:0002",
+          "parameters": {
+            "arrival_seconds": 1,
+            "poll_seconds": 10
+          }
+        },
+        {
+          "id": "EN329:0003",
+          "parameters": {
+            "arrival_seconds": 3,
+            "poll_seconds": 1
+          }
+        },
+        {
+          "id": "EN329:0004",
+          "parameters": {
+            "arrival_seconds": 3,
+            "poll_seconds": 10
+          }
+        },
+        {
+          "id": "EN329:0005",
+          "parameters": {
+            "arrival_seconds": 10,
+            "poll_seconds": 1
+          }
+        },
+        {
+          "id": "EN329:0006",
+          "parameters": {
+            "arrival_seconds": 10,
+            "poll_seconds": 10
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN330",
+      "name": "Short admission confirmation",
+      "axes": {
+        "wait_seconds": [
+          0,
+          2,
+          5
+        ],
+        "confirmation": [
+          "X_ONLY",
+          "JOINT_X_OPTION"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN330:0001",
+          "parameters": {
+            "wait_seconds": 0,
+            "confirmation": "X_ONLY"
+          }
+        },
+        {
+          "id": "EN330:0002",
+          "parameters": {
+            "wait_seconds": 0,
+            "confirmation": "JOINT_X_OPTION"
+          }
+        },
+        {
+          "id": "EN330:0003",
+          "parameters": {
+            "wait_seconds": 2,
+            "confirmation": "X_ONLY"
+          }
+        },
+        {
+          "id": "EN330:0004",
+          "parameters": {
+            "wait_seconds": 2,
+            "confirmation": "JOINT_X_OPTION"
+          }
+        },
+        {
+          "id": "EN330:0005",
+          "parameters": {
+            "wait_seconds": 5,
+            "confirmation": "X_ONLY"
+          }
+        },
+        {
+          "id": "EN330:0006",
+          "parameters": {
+            "wait_seconds": 5,
+            "confirmation": "JOINT_X_OPTION"
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN331",
+      "name": "Subminute persistent move",
+      "axes": {
+        "window_seconds": [
+          30,
+          60,
+          120
+        ],
+        "standardized_move": [
+          1.5,
+          2.5
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN331:0001",
+          "parameters": {
+            "window_seconds": 30,
+            "standardized_move": 1.5
+          }
+        },
+        {
+          "id": "EN331:0002",
+          "parameters": {
+            "window_seconds": 30,
+            "standardized_move": 2.5
+          }
+        },
+        {
+          "id": "EN331:0003",
+          "parameters": {
+            "window_seconds": 60,
+            "standardized_move": 1.5
+          }
+        },
+        {
+          "id": "EN331:0004",
+          "parameters": {
+            "window_seconds": 60,
+            "standardized_move": 2.5
+          }
+        },
+        {
+          "id": "EN331:0005",
+          "parameters": {
+            "window_seconds": 120,
+            "standardized_move": 1.5
+          }
+        },
+        {
+          "id": "EN331:0006",
+          "parameters": {
+            "window_seconds": 120,
+            "standardized_move": 2.5
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN332",
+      "name": "Failed excursion acceptance",
+      "axes": {
+        "excursion_sigma": [
+          0.5,
+          1.0
+        ],
+        "acceptance_seconds": [
+          5,
+          10,
+          20
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN332:0001",
+          "parameters": {
+            "excursion_sigma": 0.5,
+            "acceptance_seconds": 5
+          }
+        },
+        {
+          "id": "EN332:0002",
+          "parameters": {
+            "excursion_sigma": 0.5,
+            "acceptance_seconds": 10
+          }
+        },
+        {
+          "id": "EN332:0003",
+          "parameters": {
+            "excursion_sigma": 0.5,
+            "acceptance_seconds": 20
+          }
+        },
+        {
+          "id": "EN332:0004",
+          "parameters": {
+            "excursion_sigma": 1.0,
+            "acceptance_seconds": 5
+          }
+        },
+        {
+          "id": "EN332:0005",
+          "parameters": {
+            "excursion_sigma": 1.0,
+            "acceptance_seconds": 10
+          }
+        },
+        {
+          "id": "EN332:0006",
+          "parameters": {
+            "excursion_sigma": 1.0,
+            "acceptance_seconds": 20
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN333",
+      "name": "Curvature economics",
+      "axes": {
+        "model": [
+          "LINEAR30",
+          "QUADRATIC_RIDGE1",
+          "QUADRATIC_RIDGE10"
+        ],
+        "cost_hurdle": [
+          1.5,
+          2.0
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN333:0001",
+          "parameters": {
+            "model": "LINEAR30",
+            "cost_hurdle": 1.5
+          }
+        },
+        {
+          "id": "EN333:0002",
+          "parameters": {
+            "model": "LINEAR30",
+            "cost_hurdle": 2.0
+          }
+        },
+        {
+          "id": "EN333:0003",
+          "parameters": {
+            "model": "QUADRATIC_RIDGE1",
+            "cost_hurdle": 1.5
+          }
+        },
+        {
+          "id": "EN333:0004",
+          "parameters": {
+            "model": "QUADRATIC_RIDGE1",
+            "cost_hurdle": 2.0
+          }
+        },
+        {
+          "id": "EN333:0005",
+          "parameters": {
+            "model": "QUADRATIC_RIDGE10",
+            "cost_hurdle": 1.5
+          }
+        },
+        {
+          "id": "EN333:0006",
+          "parameters": {
+            "model": "QUADRATIC_RIDGE10",
+            "cost_hurdle": 2.0
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN334",
+      "name": "Joint loss damage",
+      "axes": {
+        "original_R0_loss": [
+          0.2,
+          0.35
+        ],
+        "persistence_seconds": [
+          2,
+          5,
+          10
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN334:0001",
+          "parameters": {
+            "original_R0_loss": 0.2,
+            "persistence_seconds": 2
+          }
+        },
+        {
+          "id": "EN334:0002",
+          "parameters": {
+            "original_R0_loss": 0.2,
+            "persistence_seconds": 5
+          }
+        },
+        {
+          "id": "EN334:0003",
+          "parameters": {
+            "original_R0_loss": 0.2,
+            "persistence_seconds": 10
+          }
+        },
+        {
+          "id": "EN334:0004",
+          "parameters": {
+            "original_R0_loss": 0.35,
+            "persistence_seconds": 2
+          }
+        },
+        {
+          "id": "EN334:0005",
+          "parameters": {
+            "original_R0_loss": 0.35,
+            "persistence_seconds": 5
+          }
+        },
+        {
+          "id": "EN334:0006",
+          "parameters": {
+            "original_R0_loss": 0.35,
+            "persistence_seconds": 10
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN335",
+      "name": "Profitable deterioration clock",
+      "axes": {
+        "cadence_seconds": [
+          5,
+          15,
+          30
+        ],
+        "persistence_seconds": [
+          15,
+          60
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN335:0001",
+          "parameters": {
+            "cadence_seconds": 5,
+            "persistence_seconds": 15
+          }
+        },
+        {
+          "id": "EN335:0002",
+          "parameters": {
+            "cadence_seconds": 5,
+            "persistence_seconds": 60
+          }
+        },
+        {
+          "id": "EN335:0003",
+          "parameters": {
+            "cadence_seconds": 15,
+            "persistence_seconds": 15
+          }
+        },
+        {
+          "id": "EN335:0004",
+          "parameters": {
+            "cadence_seconds": 15,
+            "persistence_seconds": 60
+          }
+        },
+        {
+          "id": "EN335:0005",
+          "parameters": {
+            "cadence_seconds": 30,
+            "persistence_seconds": 15
+          }
+        },
+        {
+          "id": "EN335:0006",
+          "parameters": {
+            "cadence_seconds": 30,
+            "persistence_seconds": 60
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN336",
+      "name": "Marginal paid addition",
+      "axes": {
+        "gain_trigger_R0": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "marginal_gate": [
+          "OFF",
+          "ON"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN336:0001",
+          "parameters": {
+            "gain_trigger_R0": 0.25,
+            "marginal_gate": "OFF"
+          }
+        },
+        {
+          "id": "EN336:0002",
+          "parameters": {
+            "gain_trigger_R0": 0.25,
+            "marginal_gate": "ON"
+          }
+        },
+        {
+          "id": "EN336:0003",
+          "parameters": {
+            "gain_trigger_R0": 0.5,
+            "marginal_gate": "OFF"
+          }
+        },
+        {
+          "id": "EN336:0004",
+          "parameters": {
+            "gain_trigger_R0": 0.5,
+            "marginal_gate": "ON"
+          }
+        },
+        {
+          "id": "EN336:0005",
+          "parameters": {
+            "gain_trigger_R0": 0.75,
+            "marginal_gate": "OFF"
+          }
+        },
+        {
+          "id": "EN336:0006",
+          "parameters": {
+            "gain_trigger_R0": 0.75,
+            "marginal_gate": "ON"
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN337",
+      "name": "Earlier strict stream",
+      "axes": {
+        "entry_window": [
+          "09:45-11:00",
+          "11:00-12:30",
+          "12:30-13:00"
+        ],
+        "C10": [
+          "OFF",
+          "ON"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN337:0001",
+          "parameters": {
+            "entry_window": "09:45-11:00",
+            "C10": "OFF"
+          }
+        },
+        {
+          "id": "EN337:0002",
+          "parameters": {
+            "entry_window": "09:45-11:00",
+            "C10": "ON"
+          }
+        },
+        {
+          "id": "EN337:0003",
+          "parameters": {
+            "entry_window": "11:00-12:30",
+            "C10": "OFF"
+          }
+        },
+        {
+          "id": "EN337:0004",
+          "parameters": {
+            "entry_window": "11:00-12:30",
+            "C10": "ON"
+          }
+        },
+        {
+          "id": "EN337:0005",
+          "parameters": {
+            "entry_window": "12:30-13:00",
+            "C10": "OFF"
+          }
+        },
+        {
+          "id": "EN337:0006",
+          "parameters": {
+            "entry_window": "12:30-13:00",
+            "C10": "ON"
+          }
+        }
+      ],
+      "count": 6
+    },
+    {
+      "family": "EN338",
+      "name": "Reserved budget composition",
+      "axes": {
+        "auxiliary": [
+          "NONE",
+          "MICRO331",
+          "MORNING337",
+          "BOTH"
+        ],
+        "parent_loss_overlay": [
+          "OFF",
+          "ON"
+        ]
+      },
+      "primary_cells": [
+        {
+          "id": "EN338:0001",
+          "parameters": {
+            "auxiliary": "NONE",
+            "parent_loss_overlay": "OFF"
+          }
+        },
+        {
+          "id": "EN338:0002",
+          "parameters": {
+            "auxiliary": "NONE",
+            "parent_loss_overlay": "ON"
+          }
+        },
+        {
+          "id": "EN338:0003",
+          "parameters": {
+            "auxiliary": "MICRO331",
+            "parent_loss_overlay": "OFF"
+          }
+        },
+        {
+          "id": "EN338:0004",
+          "parameters": {
+            "auxiliary": "MICRO331",
+            "parent_loss_overlay": "ON"
+          }
+        },
+        {
+          "id": "EN338:0005",
+          "parameters": {
+            "auxiliary": "MORNING337",
+            "parent_loss_overlay": "OFF"
+          }
+        },
+        {
+          "id": "EN338:0006",
+          "parameters": {
+            "auxiliary": "MORNING337",
+            "parent_loss_overlay": "ON"
+          }
+        },
+        {
+          "id": "EN338:0007",
+          "parameters": {
+            "auxiliary": "BOTH",
+            "parent_loss_overlay": "OFF"
+          }
+        },
+        {
+          "id": "EN338:0008",
+          "parameters": {
+            "auxiliary": "BOTH",
+            "parent_loss_overlay": "ON"
+          }
+        }
+      ],
+      "count": 8
+    }
+  ],
+  "declared_aliases": [
+    "EN330 wait0 confirmation labels delegate exactly to immediate control"
+  ],
+  "fixed_composition": {
+    "MICRO331": "EN331:0004",
+    "MORNING337": "EN337:0002",
+    "parent_loss_overlay": "EN334:0002"
+  }
+}

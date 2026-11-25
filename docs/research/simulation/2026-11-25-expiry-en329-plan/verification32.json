@@ -1,0 +1,53 @@
+{
+  "audit_test_output": "test_age_never_fills_before_observation (__main__.AuditTests.test_age_never_fills_before_observation) ... ok\ntest_duplicates_refused (__main__.AuditTests.test_duplicates_refused) ... ok\ntest_half_open_gaps_and_empty_tail (__main__.AuditTests.test_half_open_gaps_and_empty_tail) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+  "audit_tests": 3,
+  "command_outcomes": [
+    {
+      "command": "archive_audit.py --selftest",
+      "exit_code": 0
+    },
+    {
+      "command": "first redirected audit launch",
+      "exit_code": 1,
+      "reason": "Scratch log parent absent;Python audit never started"
+    },
+    {
+      "command": "archive_audit.py after creating Dev scratch directory",
+      "exit_code": 0
+    },
+    {
+      "command": "first plan validation",
+      "exit_code": 1,
+      "reason": "Expected files key in older artifacts-keyed parent receipt;corrected explicit schema mapping before plan freeze"
+    }
+  ],
+  "configuration_migration_impact": "NONE",
+  "deployment": "DEV_ONLY_NOT_PUSHED_NOT_DEPLOYED",
+  "families": 10,
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER32.md": "3d21880fe4334efc08941ffcffd04dd79a6bf1f18afc61e0a7860b17ee3a8e16",
+    "DATA32.md": "79984578526d1e8dd862ebedf743a0e9992a264fc5630df3d78783c387792dd6",
+    "FAMILIES32.md": "008843194edc1127a1e175f0476d5f91832f61bf10b3652e2d929829c87d0d73",
+    "INHERITANCE32.md": "ed6ad67b122db2647597cdd4b2994d5f134a49b57c9ae77ded72889aeab712b2",
+    "PLAN.md": "e0b1b32727ee872a23b54d15ee7516934c8af0e343943a03d56d75964b845dd3",
+    "PROTOCOL32.md": "a26f36a44a29a6ce6b2d87d851419a1b58e419bdd1831524616548b35872440d",
+    "README.md": "58af7b111efa90c8dca6c8ced49a19a4d28a1e3d6913c43b36c571d0d1ccd1f5",
+    "REVIEW32.md": "38c7d11f94073141f4c61e92eef998e5f3de00ac9f75b56545033546cc3b937d",
+    "SOURCES32.md": "b0f1f636ab00b057592c7f0a6c2e8b4ffb5ffa5247b52d48d6d370754a79d363",
+    "archive32.json": "efa1e97ebde840231292b9ef83e97e70bb98971fb16a59cb3fbc3d0e21b5233f",
+    "archive_audit.py": "265d24e609aa5a21d74b0ed74fc293882fa85d6ce24203809b501f52e4d9d29b",
+    "grids32.json": "282062c05d302d75bd596c7ecb260ad94e793c56dafa58ee0078d623f791e258",
+    "validate32.py": "c961e5d5008f4044db0fa6504c702a7434b101b4c420734713a7d5c4503c7c62"
+  },
+  "financial_results_inspected": false,
+  "local_links": 18,
+  "parent_receipts": {
+    "2026-11-25-expiry-en314/acceptance30.json": "36a06cd1cca2d02e3a4351e48568b39c24c0f17a22519e20bc91802d40118f0c",
+    "2026-11-25-expiry-en324/acceptance31.json": "903b5a5f8ebd72dedff8bf9347e2df045453ff5991aed7b8e778c1d80e3523f1"
+  },
+  "primary_cells": 62,
+  "prior_head": "b21155112b8763882eef6c5117527a1b816a64bd",
+  "status": "PASS_PLAN_AND_DATA_AUDIT_ONLY",
+  "strategy_scores": 0
+}

@@ -1,0 +1,4101 @@
+{
+  "financial_results_inspected": false,
+  "instrument_masks_checked": 220,
+  "limitations": [
+    "Counts/identity-only audit; no prices, returns or strategy scores inspected.",
+    "One-second OHLC has no bid/ask depth, receipt clock or intrasecond path.",
+    "Source contract metadata is not an independently verified dated exchange master.",
+    "Completed request windows are not complete observed seconds.",
+    "Previous archives are not merged; overlap/revisions must be checked before any union."
+  ],
+  "member_hashes": {
+    "README.txt": "11456a70bcf02d632ad903296f9b5ce95d5b2878168aa97107e56ed6ffc079eb",
+    "candles-1second.sqlite": "292a71540484eecd47fbad2550fd42202aae625cd1c7a4e1365c833767135af4",
+    "checksums.json": "d4afef6907fd6ded06747b280979c3c7223b5d66ea87c9b6411737f2cc98b41c",
+    "contracts-NIFTY-2026-10-27.json": "decef2ad170abc24ad0962cc57598485caa54f235f4cf8014eeb1a54662bacc4",
+    "contracts-NIFTY-2026-11-03.json": "793a054d707ff3644ede2f5e988cf7dbc58b301f1bf6788026dee962990dab75",
+    "contracts-NIFTY-2026-11-09.json": "5b81ec6a146e9fe95e57d4356ea9986cb75966d5543d41f22e66811b5af06670",
+    "contracts-SENSEX-2026-11-05.json": "fb6ff872eafc8f6f11ad8a89a26820e126798a051ffc589c8c8dd33ad313309f",
+    "contracts-SENSEX-2026-11-12.json": "1596bc1a536bbd38a75c18c874be30d3f65d25a7079da40f1483073822fb3d53",
+    "coverage.json": "61a5beaa6c9aa64f75b152143d565a7d2426a032d5c16503a1fe3dfc38883ee8",
+    "interruption-review.json": "f6492568135e3fdbf7c0d22c69eef72187b5096cc02c025a066d4b3e0750d06e",
+    "manifest.json": "8fbb9f030d4ded24de89f5b0e96a48a09eb6939c0f0cfb2aeea75e544a4843c9",
+    "manifest.sha256": "68869044691fd4bc51b368ca20e59a22c8365164c98a280b2835312335fff442",
+    "procedure-plan.json": "1222a909e17245c3ebe903011025d8555e21a8bb3c4051aba3b8c668489692b3",
+    "rejected-history/2026-11-25-NIFTY-attempt-43611.json": "40faf068e48618122c697daccf46ef6026796a1840463aeed812f12569b6b24b",
+    "rejected-history/2026-11-25-SENSEX-attempt-41887.json": "c9cbf45eb95b9a0ecb0470fbf84dbf0c94da252102b5856bce3bb0d038bfd169",
+    "rejected-history/2026-11-25-SENSEX-attempt-41929.json": "dbd499ea6965ba80d4c9d66c6471e152efddafcfe043720637db71709aea3606",
+    "sentinel-recording-check.json": "e7ac1787aa04afac19229dc467ff9093d24a07d4f26520f7181ead5572a362be"
+  },
+  "members": 17,
+  "schema": [
+    [
+      "candles",
+      "CREATE TABLE candles(kind TEXT,underlying TEXT,expiry TEXT,strike REAL,opt TEXT,\n            interval TEXT,datetime TEXT,open REAL,high REAL,low REAL,close REAL,volume REAL,oi REAL,\n            PRIMARY KEY(kind,underlying,expiry,strike,opt,interval,datetime))"
+    ]
+  ],
+  "sessions": [
+    {
+      "date": "2026-11-09",
+      "full_second_grid": false,
+      "instrument_count": 44,
+      "instruments": [
+        {
+          "end": "2026-11-09 15:30:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 11,
+          "interval": "1second",
+          "kind": "index",
+          "last": "2026-11-09 15:28:22",
+          "missing_seconds": 408,
+          "pre_exit_observation_age_coverage": {
+            "0": 1.0,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22092,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 4513,
+          "interval": "1second",
+          "kind": "future",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 9565,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.549502,
+            "2": 0.841045,
+            "20": 1.0,
+            "5": 0.947761
+          },
+          "rows": 13535,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:04",
+          "gap_intervals": 3625,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:44",
+          "missing_seconds": 13256,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.379726,
+            "2": 0.6301,
+            "20": 0.981965,
+            "5": 0.80398
+          },
+          "rows": 9844,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 4631,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:45",
+          "missing_seconds": 5150,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.737687,
+            "2": 0.99403,
+            "20": 1.0,
+            "5": 0.999627
+          },
+          "rows": 17950,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3229,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:53",
+          "missing_seconds": 5602,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.695771,
+            "2": 0.913433,
+            "20": 1.0,
+            "5": 0.976866
+          },
+          "rows": 17498,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 4080,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 4280,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.777114,
+            "2": 0.999627,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 18820,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3267,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:53",
+          "missing_seconds": 6305,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.681095,
+            "2": 0.887811,
+            "20": 0.999254,
+            "5": 0.962189
+          },
+          "rows": 16795,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3489,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:54",
+          "missing_seconds": 3587,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.795522,
+            "2": 0.999751,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 19513,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1450,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 1755,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.930224,
+            "2": 0.997761,
+            "20": 1.0,
+            "5": 0.999254
+          },
+          "rows": 21345,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2901,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 2968,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.813184,
+            "2": 0.999378,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20132,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1303,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1598,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.940672,
+            "2": 0.998134,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21502,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2422,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 2436,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.850373,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20664,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 839,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 896,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.969154,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22204,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2098,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 2240,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.874627,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20860,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 829,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 867,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.970647,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22233,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1738,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1857,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.904353,
+            "2": 0.999627,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21243,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 833,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 852,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.971517,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22248,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1418,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1472,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.934577,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21628,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 966,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 985,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.960945,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22115,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1245,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1338,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.951741,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21762,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 985,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 991,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.966169,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22109,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 997,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 1040,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.969403,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22060,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1211,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1221,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.956343,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21879,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 803,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 806,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.973881,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22294,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1634,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1679,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.936692,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21421,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 868,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 877,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.967289,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22223,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2052,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 2225,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.906468,
+            "2": 0.999751,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20875,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1402,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 1618,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.939428,
+            "2": 0.997512,
+            "20": 1.0,
+            "5": 0.999751
+          },
+          "rows": 21482,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2542,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 2600,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.876119,
+            "2": 0.999627,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20500,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 1592,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 1843,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.934204,
+            "2": 0.997637,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21257,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3190,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:45",
+          "missing_seconds": 3362,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.833333,
+            "2": 0.999751,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 19738,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3392,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:55",
+          "missing_seconds": 7692,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.700373,
+            "2": 0.891667,
+            "20": 1.0,
+            "5": 0.96107
+          },
+          "rows": 15408,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3752,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 3827,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.807587,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 19273,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3563,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:55",
+          "missing_seconds": 8047,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.662935,
+            "2": 0.876119,
+            "20": 1.0,
+            "5": 0.955348
+          },
+          "rows": 15053,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 4285,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:50",
+          "missing_seconds": 4581,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.777861,
+            "2": 0.998632,
+            "20": 1.0,
+            "5": 0.999876
+          },
+          "rows": 18519,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2998,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:53",
+          "missing_seconds": 15560,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.302861,
+            "2": 0.50908,
+            "20": 0.908706,
+            "5": 0.666667
+          },
+          "rows": 7540,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 4620,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:47",
+          "missing_seconds": 5024,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.762687,
+            "2": 0.997637,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 18076,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 3000,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 15699,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.281095,
+            "2": 0.493284,
+            "20": 0.910821,
+            "5": 0.658955
+          },
+          "rows": 7401,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 5303,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:59",
+          "missing_seconds": 5674,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.723259,
+            "2": 0.995522,
+            "20": 1.0,
+            "5": 0.999876
+          },
+          "rows": 17426,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:11",
+          "gap_intervals": 1400,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 20296,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.072886,
+            "2": 0.151866,
+            "20": 0.513557,
+            "5": 0.242164
+          },
+          "rows": 2804,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 5107,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:58",
+          "missing_seconds": 5268,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.751617,
+            "2": 0.998881,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 17832,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 2975,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:53",
+          "missing_seconds": 16287,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.23296,
+            "2": 0.437562,
+            "20": 0.900622,
+            "5": 0.61393
+          },
+          "rows": 6813,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:15:00",
+          "gap_intervals": 5528,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:50",
+          "missing_seconds": 6399,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.706841,
+            "2": 0.990672,
+            "20": 1.0,
+            "5": 0.999876
+          },
+          "rows": 16701,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-09 15:40:00",
+          "first": "2026-11-09 09:17:29",
+          "gap_intervals": 517,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-09 15:39:34",
+          "missing_seconds": 22268,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.024502,
+            "2": 0.055846,
+            "20": 0.264925,
+            "5": 0.09801
+          },
+          "rows": 832,
+          "start": "2026-11-09 09:15:00",
+          "unrequested_intervals": 0
+        }
+      ],
+      "kinds": {
+        "future": 1,
+        "index": 1,
+        "option": 42
+      },
+      "name": "NIFTY",
+      "option_expiry": "2026-11-09",
+      "request_windows_complete": true
+    },
+    {
+      "date": "2026-11-12",
+      "full_second_grid": false,
+      "instrument_count": 44,
+      "instruments": [
+        {
+          "end": "2026-11-12 15:30:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 1776,
+          "interval": "1second",
+          "kind": "index",
+          "last": "2026-11-12 15:29:10",
+          "missing_seconds": 2411,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.911443,
+            "2": 0.998383,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20089,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 658,
+          "interval": "1second",
+          "kind": "future",
+          "last": "2026-11-12 15:39:50",
+          "missing_seconds": 22359,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.020025,
+            "2": 0.05709,
+            "20": 0.335075,
+            "5": 0.110697
+          },
+          "rows": 741,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 1815,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:53",
+          "missing_seconds": 20868,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.08209,
+            "2": 0.220771,
+            "20": 0.786816,
+            "5": 0.381219
+          },
+          "rows": 2232,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 1531,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:56",
+          "missing_seconds": 2114,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.889055,
+            "2": 0.995522,
+            "20": 1.0,
+            "5": 0.999876
+          },
+          "rows": 20986,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:02",
+          "gap_intervals": 1966,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:53",
+          "missing_seconds": 20613,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.102363,
+            "2": 0.265796,
+            "20": 0.848632,
+            "5": 0.44801
+          },
+          "rows": 2487,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 1340,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:57",
+          "missing_seconds": 1710,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.909826,
+            "2": 0.997388,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21390,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 4791,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 12594,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.484453,
+            "2": 0.825,
+            "20": 1.0,
+            "5": 0.95398
+          },
+          "rows": 10506,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 501,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:45",
+          "missing_seconds": 722,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.979353,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22378,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 3706,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:53",
+          "missing_seconds": 17360,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.268159,
+            "2": 0.586194,
+            "20": 0.996393,
+            "5": 0.81107
+          },
+          "rows": 5740,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 670,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:39",
+          "missing_seconds": 858,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.96903,
+            "2": 0.999627,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22242,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 4708,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:57",
+          "missing_seconds": 13394,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.465796,
+            "2": 0.806716,
+            "20": 0.999005,
+            "5": 0.945647
+          },
+          "rows": 9706,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 375,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 461,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.98607,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22639,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 4692,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:55",
+          "missing_seconds": 10583,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.622015,
+            "2": 0.916915,
+            "20": 1.0,
+            "5": 0.987313
+          },
+          "rows": 12517,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 342,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 1502,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.988184,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21598,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 1
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 3705,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 7137,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.829478,
+            "2": 0.987687,
+            "20": 1.0,
+            "5": 0.998259
+          },
+          "rows": 15963,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 579,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:50",
+          "missing_seconds": 729,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.979104,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22371,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 1475,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:56",
+          "missing_seconds": 1901,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.972512,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21199,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 422,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:58",
+          "missing_seconds": 509,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.986567,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22591,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 1743,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:55",
+          "missing_seconds": 2276,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.966418,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20824,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 471,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:58",
+          "missing_seconds": 588,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.984204,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22512,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 1183,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 1330,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.974005,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21770,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 351,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 400,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.987687,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22700,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 491,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 501,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.990672,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22599,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 259,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 299,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.991542,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22801,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 382,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 383,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.993905,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22717,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 232,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 246,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.992413,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22854,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 321,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 325,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.989179,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22775,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 286,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 286,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.98893,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22814,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 356,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:52",
+          "missing_seconds": 380,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.987313,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22720,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 511,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 525,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.976617,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22575,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 339,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:55",
+          "missing_seconds": 377,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.990299,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22723,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 489,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 526,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.976866,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22574,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 406,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:58",
+          "missing_seconds": 463,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.986816,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22637,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 622,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:56",
+          "missing_seconds": 725,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.974254,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22375,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 507,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 584,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.980846,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22516,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:03",
+          "gap_intervals": 1167,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 1660,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.902114,
+            "2": 0.995896,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21440,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 448,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 518,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.981468,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22582,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 1070,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 1461,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.916169,
+            "2": 0.996517,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21639,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 485,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:44",
+          "missing_seconds": 623,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.979602,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22477,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:01",
+          "gap_intervals": 3835,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:54",
+          "missing_seconds": 8310,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.457836,
+            "2": 0.795274,
+            "20": 1.0,
+            "5": 0.941667
+          },
+          "rows": 14790,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 480,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 598,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.979602,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22502,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:10",
+          "gap_intervals": 4324,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:53",
+          "missing_seconds": 12392,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.279229,
+            "2": 0.587562,
+            "20": 0.987065,
+            "5": 0.800622
+          },
+          "rows": 10708,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:00",
+          "gap_intervals": 686,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:59",
+          "missing_seconds": 767,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.965547,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22333,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-12 15:40:00",
+          "first": "2026-11-12 09:15:06",
+          "gap_intervals": 4119,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-12 15:39:57",
+          "missing_seconds": 15461,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.196269,
+            "2": 0.451741,
+            "20": 0.965672,
+            "5": 0.672512
+          },
+          "rows": 7639,
+          "start": "2026-11-12 09:15:00",
+          "unrequested_intervals": 0
+        }
+      ],
+      "kinds": {
+        "future": 1,
+        "index": 1,
+        "option": 42
+      },
+      "name": "SENSEX",
+      "option_expiry": "2026-11-12",
+      "request_windows_complete": false
+    },
+    {
+      "date": "2026-11-03",
+      "full_second_grid": false,
+      "instrument_count": 44,
+      "instruments": [
+        {
+          "end": "2026-11-03 15:30:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 9,
+          "interval": "1second",
+          "kind": "index",
+          "last": "2026-11-03 15:29:38",
+          "missing_seconds": 329,
+          "pre_exit_observation_age_coverage": {
+            "0": 1.0,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22171,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 4643,
+          "interval": "1second",
+          "kind": "future",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 8786,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.610448,
+            "2": 0.904353,
+            "20": 1.0,
+            "5": 0.980846
+          },
+          "rows": 14314,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 3362,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:53",
+          "missing_seconds": 15054,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.27301,
+            "2": 0.511692,
+            "20": 0.965796,
+            "5": 0.708831
+          },
+          "rows": 8046,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5611,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:44",
+          "missing_seconds": 6295,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.713308,
+            "2": 0.99005,
+            "20": 1.0,
+            "5": 0.999502
+          },
+          "rows": 16805,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 3063,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:53",
+          "missing_seconds": 16451,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.201119,
+            "2": 0.395771,
+            "20": 0.911692,
+            "5": 0.585199
+          },
+          "rows": 6649,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5686,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:54",
+          "missing_seconds": 6537,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.722886,
+            "2": 0.99291,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 16563,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 4033,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 9191,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.543905,
+            "2": 0.841667,
+            "20": 0.999502,
+            "5": 0.954353
+          },
+          "rows": 13909,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5516,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 5805,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.750995,
+            "2": 0.998507,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 17295,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 3539,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:54",
+          "missing_seconds": 12202,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.35908,
+            "2": 0.611567,
+            "20": 0.972264,
+            "5": 0.78296
+          },
+          "rows": 10898,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5571,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 6209,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.71791,
+            "2": 0.993905,
+            "20": 1.0,
+            "5": 0.999751
+          },
+          "rows": 16891,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 3055,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:53",
+          "missing_seconds": 4996,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.702239,
+            "2": 0.923134,
+            "20": 1.0,
+            "5": 0.982836
+          },
+          "rows": 18104,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5068,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 5439,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.739677,
+            "2": 0.995398,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 17661,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 3113,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:55",
+          "missing_seconds": 5872,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.628358,
+            "2": 0.873383,
+            "20": 0.999751,
+            "5": 0.962313
+          },
+          "rows": 17228,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 4975,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 5295,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.735697,
+            "2": 0.997015,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 17805,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1659,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:56",
+          "missing_seconds": 2009,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.883458,
+            "2": 0.992413,
+            "20": 1.0,
+            "5": 0.999254
+          },
+          "rows": 21091,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 4190,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 4387,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.775871,
+            "2": 0.999627,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 18713,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1507,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 1861,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.888806,
+            "2": 0.993284,
+            "20": 1.0,
+            "5": 0.999751
+          },
+          "rows": 21239,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 3707,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 3882,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.781592,
+            "2": 0.998507,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 19218,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 846,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 877,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.964677,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22223,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 2991,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 3135,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.810821,
+            "2": 0.998383,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 19965,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 777,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 838,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.972139,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22262,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 2490,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 2666,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.843781,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20434,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 849,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 857,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.969527,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22243,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1874,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 1989,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.897139,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21111,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 951,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 958,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.971269,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22142,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1439,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:53",
+          "missing_seconds": 1500,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.937065,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21600,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1223,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 1247,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.957836,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21853,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1146,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 1270,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.957214,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21830,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1535,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 1550,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.947388,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21550,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 910,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 1052,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.969652,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22048,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 2551,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 2597,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.893781,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20503,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 896,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 961,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.97102,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22139,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 4139,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 4260,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.825746,
+            "2": 0.999005,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 18840,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 1624,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 1858,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.95995,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21242,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 4943,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:59",
+          "missing_seconds": 5163,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.784701,
+            "2": 0.999005,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 17937,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 2055,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:56",
+          "missing_seconds": 2595,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.949005,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 20505,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5561,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 6579,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.747388,
+            "2": 0.996269,
+            "20": 1.0,
+            "5": 0.999502
+          },
+          "rows": 16521,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:10",
+          "gap_intervals": 3638,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 9819,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.752736,
+            "2": 0.943035,
+            "20": 1.0,
+            "5": 0.98694
+          },
+          "rows": 13281,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5554,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:56",
+          "missing_seconds": 6133,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.738557,
+            "2": 0.996269,
+            "20": 1.0,
+            "5": 0.999876
+          },
+          "rows": 16967,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:01",
+          "gap_intervals": 3436,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:57",
+          "missing_seconds": 5902,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.811816,
+            "2": 0.973507,
+            "20": 1.0,
+            "5": 0.997388
+          },
+          "rows": 17198,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5883,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:46",
+          "missing_seconds": 9486,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.602612,
+            "2": 0.933582,
+            "20": 1.0,
+            "5": 0.989303
+          },
+          "rows": 13614,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:17:35",
+          "gap_intervals": 2258,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:58",
+          "missing_seconds": 18317,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.270896,
+            "2": 0.479353,
+            "20": 0.922637,
+            "5": 0.647886
+          },
+          "rows": 4783,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:15:00",
+          "gap_intervals": 5995,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:49",
+          "missing_seconds": 8454,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.637811,
+            "2": 0.955348,
+            "20": 1.0,
+            "5": 0.991294
+          },
+          "rows": 14646,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-03 15:40:00",
+          "first": "2026-11-03 09:16:27",
+          "gap_intervals": 2121,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-03 15:39:53",
+          "missing_seconds": 18841,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.234453,
+            "2": 0.431592,
+            "20": 0.913433,
+            "5": 0.60398
+          },
+          "rows": 4259,
+          "start": "2026-11-03 09:15:00",
+          "unrequested_intervals": 0
+        }
+      ],
+      "kinds": {
+        "future": 1,
+        "index": 1,
+        "option": 42
+      },
+      "name": "NIFTY",
+      "option_expiry": "2026-11-03",
+      "request_windows_complete": true
+    },
+    {
+      "date": "2026-11-05",
+      "full_second_grid": false,
+      "instrument_count": 44,
+      "instruments": [
+        {
+          "end": "2026-11-05 15:30:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 846,
+          "interval": "1second",
+          "kind": "index",
+          "last": "2026-11-05 15:28:20",
+          "missing_seconds": 1297,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.968905,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21203,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 1344,
+          "interval": "1second",
+          "kind": "future",
+          "last": "2026-11-05 15:39:55",
+          "missing_seconds": 21436,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.059204,
+            "2": 0.157836,
+            "20": 0.642413,
+            "5": 0.282214
+          },
+          "rows": 1664,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 2776,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:53",
+          "missing_seconds": 17949,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.145025,
+            "2": 0.334826,
+            "20": 0.854353,
+            "5": 0.516045
+          },
+          "rows": 5151,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:01",
+          "gap_intervals": 1439,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 1849,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.926741,
+            "2": 0.999005,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21251,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 2880,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:53",
+          "missing_seconds": 16646,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.153607,
+            "2": 0.349129,
+            "20": 0.8551,
+            "5": 0.526617
+          },
+          "rows": 6454,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 1555,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 1931,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.909204,
+            "2": 0.998756,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21169,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 3091,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:47",
+          "missing_seconds": 16917,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.184328,
+            "2": 0.409577,
+            "20": 0.9,
+            "5": 0.603109
+          },
+          "rows": 6183,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:01",
+          "gap_intervals": 1494,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 1820,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.913682,
+            "2": 0.999502,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21280,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 3923,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 8293,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.463184,
+            "2": 0.78097,
+            "20": 0.99801,
+            "5": 0.918657
+          },
+          "rows": 14807,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 640,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:52",
+          "missing_seconds": 704,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.971517,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22396,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:01",
+          "gap_intervals": 3924,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:53",
+          "missing_seconds": 13891,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.24291,
+            "2": 0.5,
+            "20": 0.953607,
+            "5": 0.692786
+          },
+          "rows": 9209,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:04",
+          "gap_intervals": 1062,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:54",
+          "missing_seconds": 1310,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.931592,
+            "2": 0.998881,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21790,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 4014,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:56",
+          "missing_seconds": 10946,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.328358,
+            "2": 0.622139,
+            "20": 0.975622,
+            "5": 0.799254
+          },
+          "rows": 12154,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:01",
+          "gap_intervals": 691,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:56",
+          "missing_seconds": 858,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.964179,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22242,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 3565,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:55",
+          "missing_seconds": 8218,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.432463,
+            "2": 0.732338,
+            "20": 0.993035,
+            "5": 0.884577
+          },
+          "rows": 14882,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:03",
+          "gap_intervals": 647,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:45",
+          "missing_seconds": 776,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.968035,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22324,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 2835,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:53",
+          "missing_seconds": 5611,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.581219,
+            "2": 0.85796,
+            "20": 0.998259,
+            "5": 0.956468
+          },
+          "rows": 17489,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:02",
+          "gap_intervals": 819,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 929,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.958955,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22171,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 1182,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:57",
+          "missing_seconds": 1635,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.895149,
+            "2": 0.989677,
+            "20": 1.0,
+            "5": 0.999129
+          },
+          "rows": 21465,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:01",
+          "gap_intervals": 580,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 609,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.970522,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22491,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 1320,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:55",
+          "missing_seconds": 1783,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.87898,
+            "2": 0.990299,
+            "20": 1.0,
+            "5": 0.999129
+          },
+          "rows": 21317,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:03",
+          "gap_intervals": 564,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 615,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.975746,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22485,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 890,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:54",
+          "missing_seconds": 1055,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.937687,
+            "2": 0.999627,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22045,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:05",
+          "gap_intervals": 541,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 651,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.977612,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22449,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 658,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:57",
+          "missing_seconds": 797,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.958706,
+            "2": 0.999751,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22303,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:04",
+          "gap_intervals": 462,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:55",
+          "missing_seconds": 568,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.98495,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22532,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 628,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 692,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.964801,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22408,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:02",
+          "gap_intervals": 533,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:55",
+          "missing_seconds": 631,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.982836,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22469,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 256,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 262,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.986567,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22838,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 399,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:57",
+          "missing_seconds": 508,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.993284,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22592,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 383,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 393,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.987811,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22707,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:08",
+          "gap_intervals": 877,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:56",
+          "missing_seconds": 1046,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.99204,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22054,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 299,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 299,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.992413,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22801,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:03",
+          "gap_intervals": 957,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:57",
+          "missing_seconds": 1119,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.989677,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21981,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 276,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 277,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.994776,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22823,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:10",
+          "gap_intervals": 2086,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:57",
+          "missing_seconds": 3147,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.986318,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 19953,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 351,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 357,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.996269,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22743,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:49:37",
+          "gap_intervals": 2372,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 7547,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.980721,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 15553,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 349,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 385,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.994776,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22715,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:04",
+          "gap_intervals": 2652,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 4742,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.979229,
+            "2": 0.999876,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 18358,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 507,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:59",
+          "missing_seconds": 546,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.989677,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22554,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:16:52",
+          "gap_intervals": 2499,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 12143,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.891915,
+            "2": 0.980348,
+            "20": 1.0,
+            "5": 0.996766
+          },
+          "rows": 10957,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:15:00",
+          "gap_intervals": 621,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:58",
+          "missing_seconds": 715,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.985448,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22385,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-11-05 15:40:00",
+          "first": "2026-11-05 09:21:53",
+          "gap_intervals": 2116,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-11-05 15:39:53",
+          "missing_seconds": 13867,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.818159,
+            "2": 0.943159,
+            "20": 0.999751,
+            "5": 0.982338
+          },
+          "rows": 9233,
+          "start": "2026-11-05 09:15:00",
+          "unrequested_intervals": 0
+        }
+      ],
+      "kinds": {
+        "future": 1,
+        "index": 1,
+        "option": 42
+      },
+      "name": "SENSEX",
+      "option_expiry": "2026-11-05",
+      "request_windows_complete": true
+    },
+    {
+      "date": "2026-10-27",
+      "full_second_grid": false,
+      "instrument_count": 44,
+      "instruments": [
+        {
+          "end": "2026-10-27 15:30:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 10,
+          "interval": "1second",
+          "kind": "index",
+          "last": "2026-10-27 15:28:09",
+          "missing_seconds": 418,
+          "pre_exit_observation_age_coverage": {
+            "0": 1.0,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22082,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 5382,
+          "interval": "1second",
+          "kind": "future",
+          "last": "2026-10-27 15:39:53",
+          "missing_seconds": 8821,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.59092,
+            "2": 0.893905,
+            "20": 1.0,
+            "5": 0.974005
+          },
+          "rows": 14279,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1190,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:49",
+          "missing_seconds": 21009,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.044776,
+            "2": 0.091169,
+            "20": 0.279104,
+            "5": 0.144403
+          },
+          "rows": 2091,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3920,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 11025,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.254851,
+            "2": 0.347512,
+            "20": 0.353234,
+            "5": 0.351368
+          },
+          "rows": 12075,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 659,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:30",
+          "missing_seconds": 21920,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.019652,
+            "2": 0.041915,
+            "20": 0.161816,
+            "5": 0.069652
+          },
+          "rows": 1180,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 4122,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 11811,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.228358,
+            "2": 0.337065,
+            "20": 0.353234,
+            "5": 0.349876
+          },
+          "rows": 11289,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2673,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:51",
+          "missing_seconds": 16777,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.128731,
+            "2": 0.220274,
+            "20": 0.34403,
+            "5": 0.281592
+          },
+          "rows": 6323,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3716,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 10784,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.252488,
+            "2": 0.348507,
+            "20": 0.353234,
+            "5": 0.351244
+          },
+          "rows": 12316,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2397,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:58",
+          "missing_seconds": 17764,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.101493,
+            "2": 0.181343,
+            "20": 0.334826,
+            "5": 0.248259
+          },
+          "rows": 5336,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3627,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 10779,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.257463,
+            "2": 0.348881,
+            "20": 0.353234,
+            "5": 0.351244
+          },
+          "rows": 12321,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2653,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 11879,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.240796,
+            "2": 0.320274,
+            "20": 0.353358,
+            "5": 0.343159
+          },
+          "rows": 11221,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3223,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 10084,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.273756,
+            "2": 0.350995,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 13016,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2623,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 12691,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.246517,
+            "2": 0.322015,
+            "20": 0.353234,
+            "5": 0.344279
+          },
+          "rows": 10409,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2815,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 9667,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.28296,
+            "2": 0.351119,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 13433,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 925,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 7761,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.335697,
+            "2": 0.351119,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 15339,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2287,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 9134,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.300124,
+            "2": 0.350871,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 13966,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1106,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 7035,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.4449,
+            "2": 0.470025,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16065,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1983,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 7853,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.416667,
+            "2": 0.470398,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 15247,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 527,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 6351,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.456965,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16749,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1434,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 7271,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.435323,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 15829,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 525,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 6354,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.456095,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16746,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1042,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 6872,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.447388,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16228,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 832,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 15:39:59",
+          "missing_seconds": 839,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.965547,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 22261,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1384,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 15:39:58",
+          "missing_seconds": 1408,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.956841,
+            "2": 1.0,
+            "20": 1.0,
+            "5": 1.0
+          },
+          "rows": 21692,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 0
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 664,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 6485,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.446766,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16615,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 630,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 6452,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.456716,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16648,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 799,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:02:59",
+          "missing_seconds": 6625,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.430224,
+            "2": 0.470274,
+            "20": 0.472637,
+            "5": 0.470771
+          },
+          "rows": 16475,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 455,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 14:03:00",
+          "missing_seconds": 6273,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.459701,
+            "2": 0.470522,
+            "20": 0.472761,
+            "5": 0.470896
+          },
+          "rows": 16827,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 7
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1015,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 7818,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.308582,
+            "2": 0.351119,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 15282,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 475,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 7267,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.342662,
+            "2": 0.351119,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 15833,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1402,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 8213,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.291169,
+            "2": 0.350871,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 14887,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 505,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 7290,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.338433,
+            "2": 0.351119,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 15810,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1871,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 8680,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.281343,
+            "2": 0.350746,
+            "20": 0.353234,
+            "5": 0.351368
+          },
+          "rows": 14420,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:01",
+          "gap_intervals": 1103,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 8007,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.312935,
+            "2": 0.348134,
+            "20": 0.353234,
+            "5": 0.351368
+          },
+          "rows": 15093,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2283,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 9112,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.280721,
+            "2": 0.350995,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 13988,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 953,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 7783,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.328856,
+            "2": 0.350746,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 15317,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2944,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 9783,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.266542,
+            "2": 0.350124,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 13317,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 2781,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:59",
+          "missing_seconds": 13512,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.17102,
+            "2": 0.258706,
+            "20": 0.351866,
+            "5": 0.309577
+          },
+          "rows": 9588,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3371,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 10266,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.264552,
+            "2": 0.350871,
+            "20": 0.353358,
+            "5": 0.351493
+          },
+          "rows": 12834,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:01",
+          "gap_intervals": 2792,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 13162,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.175622,
+            "2": 0.269154,
+            "20": 0.351368,
+            "5": 0.313806
+          },
+          "rows": 9938,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3881,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:58",
+          "missing_seconds": 11206,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.245025,
+            "2": 0.345771,
+            "20": 0.353109,
+            "5": 0.351119
+          },
+          "rows": 11894,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 1515,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:43",
+          "missing_seconds": 20175,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.045149,
+            "2": 0.092413,
+            "20": 0.256841,
+            "5": 0.141791
+          },
+          "rows": 2925,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:00",
+          "gap_intervals": 3827,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:47:00",
+          "missing_seconds": 10952,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.258333,
+            "2": 0.349005,
+            "20": 0.353358,
+            "5": 0.351368
+          },
+          "rows": 12148,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        },
+        {
+          "end": "2026-10-27 15:40:00",
+          "first": "2026-10-27 09:15:01",
+          "gap_intervals": 2066,
+          "interval": "1second",
+          "kind": "option",
+          "last": "2026-10-27 13:46:30",
+          "missing_seconds": 17544,
+          "pre_exit_observation_age_coverage": {
+            "0": 0.072388,
+            "2": 0.131841,
+            "20": 0.303607,
+            "5": 0.188557
+          },
+          "rows": 5556,
+          "start": "2026-10-27 09:15:00",
+          "unrequested_intervals": 8
+        }
+      ],
+      "kinds": {
+        "future": 1,
+        "index": 1,
+        "option": 42
+      },
+      "name": "NIFTY",
+      "option_expiry": "2026-10-27",
+      "request_windows_complete": false
+    }
+  ],
+  "source": "C:\\Users\\Urveesh\\sentinel-operations\\breeze-history-20261029\\data\\full-seconds-20261125.zip",
+  "source_sha256": "265d24e609aa5a21d74b0ed74fc293882fa85d6ce24203809b501f52e4d9d29b",
+  "source_summary": {
+    "attempts": 4455,
+    "completed_sessions": 3,
+    "day": "2026-11-25",
+    "full_second_grid_sessions": 0,
+    "interval": "1second",
+    "native_rows": 3806684,
+    "new_deduplicated_rows": 3237533,
+    "prior_receipts_unchanged": true,
+    "repeated_request_keys": 0,
+    "reply_rows": 3240955,
+    "shared_calls": 4455,
+    "wing_steps": 10
+  },
+  "sql_validation": {
+    "invalid_ohlc": 0,
+    "negative_oi": 0,
+    "negative_price": 0,
+    "negative_volume": 0,
+    "null_ohlc": 0,
+    "rows": 3806684
+  },
+  "status": "PASS_CHECKSUMS_INTEGRITY_COUNTS_AND_GAPS",
+  "zip_bytes": 95618135,
+  "zip_sha256": "c54e46c9d7bd0a6cb9b90816d7e99acb556c1eea1de41a32964713eee0e364ba"
+}
