@@ -1,0 +1,1 @@
+{"rows":[{"config":"EN344:0004","controller":"LEGACY","day":"2023-01-25","index":"NIFTY","lane":"MINUTE"},{"config":"EN344:0004","controller":"LEGACY","day":"2025-07-29","index":"SENSEX","lane":"MINUTE"}],"scope":"Canonical middle-cell LEGACY coverage;no parameter tuning","status":"PASS"}

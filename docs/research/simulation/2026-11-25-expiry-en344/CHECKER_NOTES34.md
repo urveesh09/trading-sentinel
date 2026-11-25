@@ -26,3 +26,17 @@ unchanged. These are observations from code,not return-based rule changes.
    worst-case unresolved debit and reconciles each day. Main summary,integer
    cash ledger and independent mark/wallet calculations already account for
    that debit. Original renderer/source/output remain retained;no strategy rescore.
+
+4. The completed34b phase stress latches the *outer* policy loop,but inherited
+   native decisions/additions still require an exact macro second,and fast
+   overlay logic still requires an exact15-second boundary internally. Offset
+   samples can therefore miss those internal checks. The phase outputs expose
+   this research engine's clock-lattice fragility;they are not clean estimates
+   of a correctly rescheduled trader's latency performance. The three mechanics
+   checks establish outer-loop service/event clocks/finance,not inner cadence
+   equivalence. Default one-second primary books still hit their declared
+   boundaries and are unchanged. Do not infer that a larger polled winner proves
+   better entries/exits:it may have escaped a scheduled stop/time/add check.
+   Any elapsed-time scheduling repair needs its own separately registered
+   after-learning family,default-clock parity,restart tests and financial audit.
+   No claim is made that this is a bug in Production's separate expiry engine.

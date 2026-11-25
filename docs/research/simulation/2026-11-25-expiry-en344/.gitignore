@@ -1,0 +1,9 @@
+# Large derived report ledgers remain locally available and hash-indexed.
+_local/
+daily34.json
+components34.json
+components34b.json
+attribution34.json
+component-differences34.json
+execution-decomposition34.json
+settlement-separation34.json

@@ -1,0 +1,1 @@
+{"cells":78,"correction":"Original unrun34 prototype retained;offset-lattice starvation fixed before any polling returns read","reconstruction":{"days":1560,"fee_events":658,"marks":696294},"scope":"Due policy read delivered at next observed polling row;source clocks fixed;bar proxy,not actual packet fills","status":"PASS"}
