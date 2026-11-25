@@ -1,3 +1,22 @@
+<!-- EXPIRY_COMPLETE29 -->
+<!-- Included in guides under docs/; links use that hosting directory. -->
+## November 25 — EN299–EN313 implemented, scored once and verified (round 29), Dev only
+
+Read [LESSONS29](research/simulation/2026-11-25-expiry-en299/LESSONS29.md), then [IMPL29](research/simulation/2026-11-25-expiry-en299/IMPL29.md) and [VERIFICATION29](research/simulation/2026-11-25-expiry-en299/VERIFICATION29.md).
+
+- **Engine and scope.** engine29 = engine27 plus inert hooks29 (17 counted edits). 95 primary cells, controls and 15 archived references; 345 ledgers from freeze 29b `ffb598a5`. The first score attempt aborted on an EN300 pick bug before any ledger was read, and is disclosed.
+- **Checks.** Parity 62/62 (36 archived ledgers byte-exact); 21 tests. Verification: 153,543 fee events, 621,934 marks, 137,193 rule checks, 1,002 wallet paths, 35 fresh reruns. Stress: 472 rows and 434 restarts; the archive restored.
+- **Result.** No successor. The best NIFTY rows add ₹1–2k to L on 2–8 changed campaigns: EN313:0008 cost gate + 0.5R add under the protected floor; EN305:0001 hold-value exit; EN304:0004 bank after a stall. None is past the bootstrap bound.
+- **Key capital finding.** Under the legacy ₹4k brake, the C+A rows halt on 2 Mar 2026 in ordinary continuity and the P21+L portfolio halts on 22 Feb 2024. Under the PROTECTED floor C+A keeps its 2026 gain (+5,368 / +3,962 vs L +4,352 / +1,994).
+- **Other families.**
+  - EN299's +33.6k is one trade on an already-halted account.
+  - Inert: EN303 (cushion), EN310 (satellite) and EN300.
+  - Negative: EN306, EN308 and EN311.
+  - EN307 is no better than random; α < 1 never helps.
+- **Next.** Entries remain the ceiling (35 of 43 NIFTY 2026 expiries have no L trade). Use the protected controller in any sizing comparison.
+- **Status.** Nothing pushed, deployed or promoted. Production, E03.2, P21, L and normal F&O are unchanged.
+
+
 <!-- EXPIRY_PROPOSAL29 -->
 <!-- Included in guides under docs/; links use that hosting directory. -->
 Expiry EN299–EN313 proposal, 2026-11-24: fifteen families /95 declared primary variations,
