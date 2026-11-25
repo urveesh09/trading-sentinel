@@ -1,0 +1,399 @@
+{
+  "status": "PASS",
+  "source_head": "eb5f06ea3e1cf25a8309308d55058111af48bf32",
+  "frozen_sources": "PASS",
+  "ledger_hashes": 345,
+  "selected_ledgers": 9,
+  "counts": {
+    "daily_records": 8833,
+    "cash_events": 2152
+  },
+  "rows": [
+    {
+      "config": "REF29:L",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 34454.15,
+          "y2026": 4351.91,
+          "funded_days": 18
+        },
+        "catastrophe": {
+          "net": -6780.46,
+          "y2026": -1568.91,
+          "funded_days": 12
+        },
+        "ordinary": {
+          "net": 29466.96,
+          "y2026": 1994.49,
+          "funded_days": 36
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": 34454.15,
+          "y2026": 4351.91,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 29466.96,
+          "y2026": 1994.49,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "catastrophe": {
+          "net": -4141.76,
+          "y2026": 0.0,
+          "first_halt": "2025-08-07",
+          "zero_budget_2026": 43
+        }
+      }
+    },
+    {
+      "config": "EN313:0008",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 35716.99,
+          "y2026": 5368.06,
+          "funded_days": 13
+        },
+        "catastrophe": {
+          "net": -3992.07,
+          "y2026": -494.35,
+          "funded_days": 7
+        },
+        "ordinary": {
+          "net": 31426.08,
+          "y2026": 3962.03,
+          "funded_days": 25
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": 35716.99,
+          "y2026": 5368.06,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 31426.08,
+          "y2026": 3962.03,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "catastrophe": {
+          "net": -3992.07,
+          "y2026": -494.35,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        }
+      }
+    },
+    {
+      "config": "EN302:0006",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 35716.99,
+          "y2026": 5368.06,
+          "funded_days": 13
+        },
+        "catastrophe": {
+          "net": -3992.07,
+          "y2026": -494.35,
+          "funded_days": 7
+        },
+        "ordinary": {
+          "net": 31426.08,
+          "y2026": 3962.03,
+          "funded_days": 25
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": 35716.99,
+          "y2026": 5368.06,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 26213.14,
+          "y2026": -1543.18,
+          "first_halt": "2026-03-02",
+          "zero_budget_2026": 35
+        },
+        "catastrophe": {
+          "net": -4094.2,
+          "y2026": -596.48,
+          "first_halt": "2026-03-02",
+          "zero_budget_2026": 35
+        }
+      }
+    },
+    {
+      "config": "EN304:0004",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 36656.67,
+          "y2026": 6622.55,
+          "funded_days": 18
+        },
+        "catastrophe": {
+          "net": -6799.92,
+          "y2026": -1588.37,
+          "funded_days": 12
+        },
+        "ordinary": {
+          "net": 31701.91,
+          "y2026": 4297.56,
+          "funded_days": 36
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": 36656.67,
+          "y2026": 6622.55,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 31701.91,
+          "y2026": 4297.56,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "catastrophe": {
+          "net": -4141.76,
+          "y2026": 0.0,
+          "first_halt": "2025-08-07",
+          "zero_budget_2026": 43
+        }
+      }
+    },
+    {
+      "config": "EN305:0001",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 36264.17,
+          "y2026": 5500.2,
+          "funded_days": 18
+        },
+        "catastrophe": {
+          "net": -6105.76,
+          "y2026": -894.21,
+          "funded_days": 12
+        },
+        "ordinary": {
+          "net": 31299.69,
+          "y2026": 3155.76,
+          "funded_days": 36
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": 36264.17,
+          "y2026": 5500.2,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 31299.69,
+          "y2026": 3155.76,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "catastrophe": {
+          "net": -4141.76,
+          "y2026": 0.0,
+          "first_halt": "2025-08-07",
+          "zero_budget_2026": 43
+        }
+      }
+    },
+    {
+      "config": "EN299:0005",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 89253.51,
+          "y2026": -1087.88,
+          "funded_days": 46
+        },
+        "catastrophe": {
+          "net": -15089.39,
+          "y2026": -4897.5,
+          "funded_days": 27
+        },
+        "ordinary": {
+          "net": 85095.51,
+          "y2026": -4668.27,
+          "funded_days": 59
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": -1632.88,
+          "y2026": 0.0,
+          "first_halt": "2024-03-07",
+          "zero_budget_2026": 43
+        },
+        "ordinary": {
+          "net": -611.25,
+          "y2026": 0.0,
+          "first_halt": "2024-02-22",
+          "zero_budget_2026": 43
+        },
+        "catastrophe": {
+          "net": -5084.15,
+          "y2026": 0.0,
+          "first_halt": "2024-03-07",
+          "zero_budget_2026": 43
+        }
+      }
+    },
+    {
+      "config": "REF29:LV2_5000",
+      "cohort": "NIFTY",
+      "independent": {
+        "adverse": {
+          "net": 55663.63,
+          "y2026": 903.13,
+          "funded_days": 46
+        },
+        "catastrophe": {
+          "net": -14050.35,
+          "y2026": -3858.46,
+          "funded_days": 27
+        },
+        "ordinary": {
+          "net": 55233.85,
+          "y2026": -2820.16,
+          "funded_days": 59
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": -1632.88,
+          "y2026": 0.0,
+          "first_halt": "2024-03-07",
+          "zero_budget_2026": 43
+        },
+        "ordinary": {
+          "net": -611.25,
+          "y2026": 0.0,
+          "first_halt": "2024-02-22",
+          "zero_budget_2026": 43
+        }
+      }
+    },
+    {
+      "config": "REF29:L",
+      "cohort": "SENSEX",
+      "independent": {
+        "adverse": {
+          "net": -3478.73,
+          "y2026": -2719.78,
+          "funded_days": 4
+        },
+        "catastrophe": {
+          "net": -796.68,
+          "y2026": -796.68,
+          "funded_days": 1
+        },
+        "ordinary": {
+          "net": 2416.67,
+          "y2026": -3633.4,
+          "funded_days": 6
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": -3478.73,
+          "y2026": -2719.78,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 2416.67,
+          "y2026": -3633.4,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "catastrophe": {
+          "net": -796.68,
+          "y2026": -796.68,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        }
+      }
+    },
+    {
+      "config": "REF29:G1250",
+      "cohort": "SENSEX",
+      "independent": {
+        "adverse": {
+          "net": 2835.36,
+          "y2026": 0.0,
+          "funded_days": 1
+        },
+        "catastrophe": {
+          "net": 0.0,
+          "y2026": 0.0,
+          "funded_days": 0
+        },
+        "ordinary": {
+          "net": 2891.29,
+          "y2026": 0.0,
+          "funded_days": 1
+        }
+      },
+      "continuous": {
+        "adverse": {
+          "net": 2835.36,
+          "y2026": 0.0,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "ordinary": {
+          "net": 2891.29,
+          "y2026": 0.0,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        },
+        "catastrophe": {
+          "net": 0.0,
+          "y2026": 0.0,
+          "first_halt": null,
+          "zero_budget_2026": 0
+        }
+      }
+    }
+  ],
+  "prior_receipts": {
+    "parity29.json": {
+      "sha256": "c00422a86c141aa235ced37d503a371172a8892de8203ba197df9acf0774a1d6",
+      "status": "PASS"
+    },
+    "test29.json": {
+      "sha256": "5609a911bd074628d2a2ad1e2e84e4580a962c5c759dea60ec68fd2e583819d7",
+      "status": "PASS"
+    },
+    "verification29.json": {
+      "sha256": "700bee81f7a35620f313426d3cdc306eb6d812670e0e1ae1763685dd866667a2",
+      "status": "PASS"
+    },
+    "stress29.json": {
+      "sha256": "eb73b4469dcaf788eb27801b0acb0d0f3dc3e0c3573348b29d1228a1fa0592f1",
+      "status": "PASS"
+    },
+    "archive29.json": {
+      "sha256": "637214709ecca0cac888788995be83b4884bc9e758d8dba133364910e5090624",
+      "status": "PASS"
+    }
+  },
+  "limits": "Targeted independent cash/inventory and wallet-sweep re-summation; fees taken from frozen events, not independently repriced. Does not rerun all family predicates, all 345 financial engines, the statistical null or the full application suite. The separate fresh mechanics log must be checked for its PASS count; test29 has no failing process exit guarantee."
+}

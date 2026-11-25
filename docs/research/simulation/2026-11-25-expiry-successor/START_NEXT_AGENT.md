@@ -1,0 +1,13 @@
+# Prompt to give the next agent
+
+Read `docs/research/simulation/2026-11-25-expiry-successor/README.md`, then INHERITANCE, HISTORY, DEVELOPMENT, REVIEW29 and FAMILIES30 in that folder. Follow the exact reading links into earlier research, including failed and corrected studies. Inspect actual current Git/source/archive state; do not treat this handover as a runtime deployment check.
+
+Your task, when I authorize implementation, is to develop EN314–EN323 in Dev at `C:/Users/Urveesh/Desktop/trading-sentinel`, using the 66-cell proposal and the existing frozen strategy functions. Production and normal F&O must remain untouched. One family means a finite set of meaningful variations and controls, not one attempt or unlimited tuning. Review old relatives and detect aliases before money; do not repeat inert families under new IDs.
+
+Use ₹30,000 initial own cash and at most ₹10,000 total daily full-premium-plus-fee loss authorization, with actual whole lots, paid additions, no borrowing, no margin, no top-ups and no risk recycling. Report ordinary/adverse/catastrophic assumptions and both independent sessions and continuous accounts. Every sizing/concurrency/add comparison needs matched legacy/protected controller evidence. Missing packets or dated metadata must remain unavailable rather than be fabricated.
+
+Maintain an explicit plan; prove exact full-record reference parity; exercise all scenario/delay/budget paths; count activation without printing or inspecting money; commit the actual executable freeze before scoring once. Preserve errors, partial attempts and amendments. Independently rebuild ledgers, wallet/floor/sweep paths, rule predicates and archive restores. Complete the registered stress coverage and fresh-process reruns. Do not silently alter a frozen implementation/verifier.
+
+Publish all cells, years, indices, changed-campaign attribution, losses, unavailable/inert results and best-two-date sensitivity in PLAN/IMPL/RESULTS/YEAR/ANATOMY/COMPONENTS/LESSONS and receipts. Update the four shared guides without committing another agent's dirty tails; regenerate the atlas when needed and check documentation after every commit. Do not push, export Production, download data, send messages, start a forward live shadow or deploy without the applicable instruction.
+
+After implementing, give me the source/freeze/result commit IDs, evidence links, actual test/process outcomes, exact review limitations and a short factual report. I will ask the reviewing agent to audit it before deciding what happens next. Positive returns are welcome; truthful failures and decisive learning are required.

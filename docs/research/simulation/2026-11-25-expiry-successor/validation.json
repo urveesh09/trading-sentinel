@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "families": 10,
+  "primary_cells": 66,
+  "family_counts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    8,
+    8,
+    4,
+    8,
+    8
+  ],
+  "local_links": 82,
+  "history_chapters": 29,
+  "history_documents": 420,
+  "artifacts": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER.md": "2d34fd45e4a763405cca6e9ac3befb0518bb7d7eddfaea208f86c70b45c79bb3",
+    "build_catalogue.py": "619b6ce259762c7b3b333f15f6b8ce85e7853352ecbfaf348264f68a88b2e6f2",
+    "DEVELOPMENT.md": "83af7a8af29f22e3bbbc82bc45d7687a01186799968da318da0cdb8b6cc8f0a4",
+    "FAMILIES30.md": "cb14970cfd0108556138ded54fbf9c55d60e0de6dc95e8a63a14856efd7ce8cd",
+    "family-grids30.json": "f930cca94afef384fe560c6076547a704b7a9b9e31f13a8fea1896e706b745a4",
+    "history-index.json": "2ffe2856438c036e6c527077dc76dab7e1fd4991d2f20937de5a68bb54759b61",
+    "HISTORY.md": "2e3680a858e3140f087bedd2aee061ffb7b444bb95884a0879132bbc3fe869fb",
+    "INHERITANCE.md": "d15fec852cc425fd379039a7c39f964461baa7a67ebf76d4d346992448740cc9",
+    "PLAN.md": "3e740cb29ae6dbd2cd54b4d377c20e6c3969b4e2e3b481d610c8bd2dd41e27af",
+    "README.md": "af44f177631c3caa2f1f6727f1aa4f64879e143f9572e19d731ad7f7061fce98",
+    "review29.json": "3b7a786f93c53eb2209aa4c91aa22e12a3ccfb952e48e57fe3584758d3270d75",
+    "REVIEW29.md": "ae26516831a6ac17b762274638100b4a3ad9fb07aca814eed6adb194bb638dd8",
+    "review_round29.py": "290ccef3dd9a233da334c189eaa3f259e0444a300c3b393ce036d1510029e424",
+    "SOURCES.md": "f113d9b16dc4828f26ff3a09f16299938751c71bb7a143335266a7758546a37b",
+    "START_NEXT_AGENT.md": "58b8c192491bebd69fb2a73e0dd83896161a330dc9651a1a021227ca884868a8",
+    "validate.py": "2a97ddcf4b1597adddb3c69cc8402e1e62c96be8cc28e65930672f13e4e129a2",
+    "VERIFICATION.md": "f72040a053d00c1eda25f8d2a71a0a1e986eca227804da7a6ae64974f7f12af8"
+  },
+  "scope": "Specification/navigation/link/syntax/hash checks and targeted review assertions; not implemented strategy tests or financial score."
+}

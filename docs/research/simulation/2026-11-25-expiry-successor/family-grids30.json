@@ -1,0 +1,661 @@
+{
+  "status": "PROPOSAL_NOT_EXECUTABLE_FREEZE",
+  "primary_cells": 66,
+  "families": [
+    {
+      "family": 314,
+      "title": "Persistent trend level",
+      "axes": {
+        "window_minutes": [
+          5,
+          10,
+          15
+        ],
+        "entry_ER": [
+          0.45,
+          0.6
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN314:0001",
+          "parameters": {
+            "window_minutes": 5,
+            "entry_ER": 0.45
+          }
+        },
+        {
+          "id": "EN314:0002",
+          "parameters": {
+            "window_minutes": 5,
+            "entry_ER": 0.6
+          }
+        },
+        {
+          "id": "EN314:0003",
+          "parameters": {
+            "window_minutes": 10,
+            "entry_ER": 0.45
+          }
+        },
+        {
+          "id": "EN314:0004",
+          "parameters": {
+            "window_minutes": 10,
+            "entry_ER": 0.6
+          }
+        },
+        {
+          "id": "EN314:0005",
+          "parameters": {
+            "window_minutes": 15,
+            "entry_ER": 0.45
+          }
+        },
+        {
+          "id": "EN314:0006",
+          "parameters": {
+            "window_minutes": 15,
+            "entry_ER": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "family": 315,
+      "title": "Directional change confirmation",
+      "axes": {
+        "reversal_sigma": [
+          1,
+          1.5,
+          2
+        ],
+        "extension_sigma": [
+          0,
+          0.5
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN315:0001",
+          "parameters": {
+            "reversal_sigma": 1,
+            "extension_sigma": 0
+          }
+        },
+        {
+          "id": "EN315:0002",
+          "parameters": {
+            "reversal_sigma": 1,
+            "extension_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN315:0003",
+          "parameters": {
+            "reversal_sigma": 1.5,
+            "extension_sigma": 0
+          }
+        },
+        {
+          "id": "EN315:0004",
+          "parameters": {
+            "reversal_sigma": 1.5,
+            "extension_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN315:0005",
+          "parameters": {
+            "reversal_sigma": 2,
+            "extension_sigma": 0
+          }
+        },
+        {
+          "id": "EN315:0006",
+          "parameters": {
+            "reversal_sigma": 2,
+            "extension_sigma": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "family": 316,
+      "title": "Option response residual",
+      "axes": {
+        "horizon_minutes": [
+          1,
+          2,
+          3
+        ],
+        "residual_z": [
+          1,
+          2
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN316:0001",
+          "parameters": {
+            "horizon_minutes": 1,
+            "residual_z": 1
+          }
+        },
+        {
+          "id": "EN316:0002",
+          "parameters": {
+            "horizon_minutes": 1,
+            "residual_z": 2
+          }
+        },
+        {
+          "id": "EN316:0003",
+          "parameters": {
+            "horizon_minutes": 2,
+            "residual_z": 1
+          }
+        },
+        {
+          "id": "EN316:0004",
+          "parameters": {
+            "horizon_minutes": 2,
+            "residual_z": 2
+          }
+        },
+        {
+          "id": "EN316:0005",
+          "parameters": {
+            "horizon_minutes": 3,
+            "residual_z": 1
+          }
+        },
+        {
+          "id": "EN316:0006",
+          "parameters": {
+            "horizon_minutes": 3,
+            "residual_z": 2
+          }
+        }
+      ]
+    },
+    {
+      "family": 317,
+      "title": "Confirmed regime reversal",
+      "axes": {
+        "confirmation_bars": [
+          2,
+          3
+        ],
+        "excursion_sigma": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN317:0001",
+          "parameters": {
+            "confirmation_bars": 2,
+            "excursion_sigma": 1
+          }
+        },
+        {
+          "id": "EN317:0002",
+          "parameters": {
+            "confirmation_bars": 2,
+            "excursion_sigma": 2
+          }
+        },
+        {
+          "id": "EN317:0003",
+          "parameters": {
+            "confirmation_bars": 2,
+            "excursion_sigma": 3
+          }
+        },
+        {
+          "id": "EN317:0004",
+          "parameters": {
+            "confirmation_bars": 3,
+            "excursion_sigma": 1
+          }
+        },
+        {
+          "id": "EN317:0005",
+          "parameters": {
+            "confirmation_bars": 3,
+            "excursion_sigma": 2
+          }
+        },
+        {
+          "id": "EN317:0006",
+          "parameters": {
+            "confirmation_bars": 3,
+            "excursion_sigma": 3
+          }
+        }
+      ]
+    },
+    {
+      "family": 318,
+      "title": "Received quote execution",
+      "axes": {
+        "arrival_delay_seconds": [
+          0.25,
+          1,
+          3
+        ],
+        "original_limit_fraction": [
+          0.01,
+          0.02
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN318:0001",
+          "parameters": {
+            "arrival_delay_seconds": 0.25,
+            "original_limit_fraction": 0.01
+          }
+        },
+        {
+          "id": "EN318:0002",
+          "parameters": {
+            "arrival_delay_seconds": 0.25,
+            "original_limit_fraction": 0.02
+          }
+        },
+        {
+          "id": "EN318:0003",
+          "parameters": {
+            "arrival_delay_seconds": 1,
+            "original_limit_fraction": 0.01
+          }
+        },
+        {
+          "id": "EN318:0004",
+          "parameters": {
+            "arrival_delay_seconds": 1,
+            "original_limit_fraction": 0.02
+          }
+        },
+        {
+          "id": "EN318:0005",
+          "parameters": {
+            "arrival_delay_seconds": 3,
+            "original_limit_fraction": 0.01
+          }
+        },
+        {
+          "id": "EN318:0006",
+          "parameters": {
+            "arrival_delay_seconds": 3,
+            "original_limit_fraction": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "family": 319,
+      "title": "Winner exit interaction",
+      "axes": {
+        "parent": [
+          "L_PROTECTED",
+          "EN313:0008"
+        ],
+        "exit": [
+          "STALL4",
+          "HOLD2",
+          "FIRST_TRUE",
+          "BOTH_NOW"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN319:0001",
+          "parameters": {
+            "parent": "L_PROTECTED",
+            "exit": "STALL4"
+          }
+        },
+        {
+          "id": "EN319:0002",
+          "parameters": {
+            "parent": "L_PROTECTED",
+            "exit": "HOLD2"
+          }
+        },
+        {
+          "id": "EN319:0003",
+          "parameters": {
+            "parent": "L_PROTECTED",
+            "exit": "FIRST_TRUE"
+          }
+        },
+        {
+          "id": "EN319:0004",
+          "parameters": {
+            "parent": "L_PROTECTED",
+            "exit": "BOTH_NOW"
+          }
+        },
+        {
+          "id": "EN319:0005",
+          "parameters": {
+            "parent": "EN313:0008",
+            "exit": "STALL4"
+          }
+        },
+        {
+          "id": "EN319:0006",
+          "parameters": {
+            "parent": "EN313:0008",
+            "exit": "HOLD2"
+          }
+        },
+        {
+          "id": "EN319:0007",
+          "parameters": {
+            "parent": "EN313:0008",
+            "exit": "FIRST_TRUE"
+          }
+        },
+        {
+          "id": "EN319:0008",
+          "parameters": {
+            "parent": "EN313:0008",
+            "exit": "BOTH_NOW"
+          }
+        }
+      ]
+    },
+    {
+      "family": 320,
+      "title": "Controller concurrency quota",
+      "axes": {
+        "controller": [
+          "LEGACY",
+          "PROTECTED"
+        ],
+        "concurrent_campaigns": [
+          1,
+          2
+        ],
+        "quota": [
+          "INHERITED_RELEASE_1430",
+          "FIXED_ALL_DAY"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN320:0001",
+          "parameters": {
+            "controller": "LEGACY",
+            "concurrent_campaigns": 1,
+            "quota": "INHERITED_RELEASE_1430"
+          }
+        },
+        {
+          "id": "EN320:0002",
+          "parameters": {
+            "controller": "LEGACY",
+            "concurrent_campaigns": 1,
+            "quota": "FIXED_ALL_DAY"
+          }
+        },
+        {
+          "id": "EN320:0003",
+          "parameters": {
+            "controller": "LEGACY",
+            "concurrent_campaigns": 2,
+            "quota": "INHERITED_RELEASE_1430"
+          }
+        },
+        {
+          "id": "EN320:0004",
+          "parameters": {
+            "controller": "LEGACY",
+            "concurrent_campaigns": 2,
+            "quota": "FIXED_ALL_DAY"
+          }
+        },
+        {
+          "id": "EN320:0005",
+          "parameters": {
+            "controller": "PROTECTED",
+            "concurrent_campaigns": 1,
+            "quota": "INHERITED_RELEASE_1430"
+          }
+        },
+        {
+          "id": "EN320:0006",
+          "parameters": {
+            "controller": "PROTECTED",
+            "concurrent_campaigns": 1,
+            "quota": "FIXED_ALL_DAY"
+          }
+        },
+        {
+          "id": "EN320:0007",
+          "parameters": {
+            "controller": "PROTECTED",
+            "concurrent_campaigns": 2,
+            "quota": "INHERITED_RELEASE_1430"
+          }
+        },
+        {
+          "id": "EN320:0008",
+          "parameters": {
+            "controller": "PROTECTED",
+            "concurrent_campaigns": 2,
+            "quota": "FIXED_ALL_DAY"
+          }
+        }
+      ]
+    },
+    {
+      "family": 321,
+      "title": "Dated contract affordability",
+      "axes": {
+        "contract_basis": [
+          "NORMALIZED",
+          "DATED_VERIFIED"
+        ],
+        "initial_cap": [
+          2500,
+          5000
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN321:0001",
+          "parameters": {
+            "contract_basis": "NORMALIZED",
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN321:0002",
+          "parameters": {
+            "contract_basis": "NORMALIZED",
+            "initial_cap": 5000
+          }
+        },
+        {
+          "id": "EN321:0003",
+          "parameters": {
+            "contract_basis": "DATED_VERIFIED",
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN321:0004",
+          "parameters": {
+            "contract_basis": "DATED_VERIFIED",
+            "initial_cap": 5000
+          }
+        }
+      ]
+    },
+    {
+      "family": 322,
+      "title": "Protected auxiliary sources",
+      "axes": {
+        "source": [
+          "LEVEL10_060",
+          "DC15_050",
+          "RESIDUAL2_Z2",
+          "REVERSAL2_K2"
+        ],
+        "exit": [
+          "NATIVE",
+          "STALL4"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN322:0001",
+          "parameters": {
+            "source": "LEVEL10_060",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN322:0002",
+          "parameters": {
+            "source": "LEVEL10_060",
+            "exit": "STALL4"
+          }
+        },
+        {
+          "id": "EN322:0003",
+          "parameters": {
+            "source": "DC15_050",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN322:0004",
+          "parameters": {
+            "source": "DC15_050",
+            "exit": "STALL4"
+          }
+        },
+        {
+          "id": "EN322:0005",
+          "parameters": {
+            "source": "RESIDUAL2_Z2",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN322:0006",
+          "parameters": {
+            "source": "RESIDUAL2_Z2",
+            "exit": "STALL4"
+          }
+        },
+        {
+          "id": "EN322:0007",
+          "parameters": {
+            "source": "REVERSAL2_K2",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN322:0008",
+          "parameters": {
+            "source": "REVERSAL2_K2",
+            "exit": "STALL4"
+          }
+        }
+      ]
+    },
+    {
+      "family": 323,
+      "title": "Fixed state composition",
+      "axes": {
+        "deployment": [
+          "REPLACE_L",
+          "AUXILIARY_TO_L"
+        ],
+        "cost_gate": [
+          "OFF",
+          "ON"
+        ],
+        "exit": [
+          "NATIVE",
+          "FIRST_TRUE_319"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN323:0001",
+          "parameters": {
+            "deployment": "REPLACE_L",
+            "cost_gate": "OFF",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN323:0002",
+          "parameters": {
+            "deployment": "REPLACE_L",
+            "cost_gate": "OFF",
+            "exit": "FIRST_TRUE_319"
+          }
+        },
+        {
+          "id": "EN323:0003",
+          "parameters": {
+            "deployment": "REPLACE_L",
+            "cost_gate": "ON",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN323:0004",
+          "parameters": {
+            "deployment": "REPLACE_L",
+            "cost_gate": "ON",
+            "exit": "FIRST_TRUE_319"
+          }
+        },
+        {
+          "id": "EN323:0005",
+          "parameters": {
+            "deployment": "AUXILIARY_TO_L",
+            "cost_gate": "OFF",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN323:0006",
+          "parameters": {
+            "deployment": "AUXILIARY_TO_L",
+            "cost_gate": "OFF",
+            "exit": "FIRST_TRUE_319"
+          }
+        },
+        {
+          "id": "EN323:0007",
+          "parameters": {
+            "deployment": "AUXILIARY_TO_L",
+            "cost_gate": "ON",
+            "exit": "NATIVE"
+          }
+        },
+        {
+          "id": "EN323:0008",
+          "parameters": {
+            "deployment": "AUXILIARY_TO_L",
+            "cost_gate": "ON",
+            "exit": "FIRST_TRUE_319"
+          }
+        }
+      ]
+    }
+  ]
+}
