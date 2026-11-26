@@ -17,7 +17,8 @@ from sources37 import Path, events
 import actions36 as OldFeatures
 
 
-CACHE = HERE / '_local/action-labels'
+CACHE = HERE / '_local/action-labels-v2'
+FREEZE = HERE / 'model-freeze-v2.json'
 FILL_ARMS = ('ordinary', 'adverse')
 FEATURES = ('z5', 'z20', 'z40', 'er10', 'er20', 'er30', 'rv5_to_rv30', 'max_abs20',
             'signed_semivar20', 'fut_z3', 'fut_er3', 'time_left', 'moneyness', 'ask', 'round_trip',
@@ -91,7 +92,7 @@ def pool(t):
                 ewma = None
             result.append((plan, dict(day=t.day, minute=int(t.minute[i]), i=i, side=d, j=j,
                           contract=t.symbols[j], cap=plan['limit'], grid=(i, d) in grid,
-                          source381=(i, d) in source, features=x, old=old, paths=paths,
+                          source381=(i, d) in source, features=x, old=None if old is None else np.asarray(old).tolist(), paths=paths,
                           variances={'MULTISCALE': multi, 'EWMA': ewma})))
     return result
 
@@ -165,7 +166,7 @@ def outcome(t, plan, row, pol, arm):
 
 
 def prepare():
-    p = HERE / 'model-freeze.json'
+    p = FREEZE
     assert not p.exists()
     assert Run.evidence() == R.read(HERE / 'phase0.json')['coverage']
     counts = {}
@@ -197,6 +198,9 @@ def prepare():
                         v = outcome(s, a, r, pol, 'ordinary')
                         assert (v['quantity'] == 1) == (kind != 'nonfill')
                         assert (v['label'] == 'FUNDED_UNRESOLVED') == (kind == 'unresolved')
+                        fixture = HERE / f'_local/label-serializer-fixture-{u}.json.gz'
+                        R.atomic(fixture, R.clean(dict(actions=[dict(r, outcomes={pol.id: {'ordinary': v}})])))
+                        assert R.read(fixture)['actions'][0]['outcomes'][pol.id]['ordinary']['label'] == v['label']
                 sample[u] = dict(policy_fixtures=3 * len(POLICIES))
     R.atomic(p, R.clean(dict(parent=R.sha(HERE / 'freeze.json'), source=R.sha(HERE / 'label37.py'),
              plan=R.sha(HERE / 'MODEL_PLAN.md'), features=FEATURES, counts=counts,
@@ -204,11 +208,11 @@ def prepare():
 
 
 def verify_freeze():
-    z = R.read(HERE / 'model-freeze.json')
+    z = R.read(FREEZE)
     assert z['source'] == R.sha(HERE / 'label37.py') and z['plan'] == R.sha(HERE / 'MODEL_PLAN.md')
     assert z['parent'] == R.sha(HERE / 'freeze.json')
     assert z['features'] == list(FEATURES) and z['policies'] == [asdict(p) for p in POLICIES]
-    assert not R.git('status', '--porcelain', '--', *(str(HERE / n) for n in ('label37.py', 'model-freeze.json', 'MODEL_PLAN.md')))
+    assert not R.git('status', '--porcelain', '--', *(str(HERE / n) for n in ('label37.py', FREEZE.name, 'MODEL_PLAN.md')))
     return z
 
 

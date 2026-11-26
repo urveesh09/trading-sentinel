@@ -1,3 +1,10 @@
+<!-- EXPIRY_MODEL37_V2 -->
+## November 26 round 37 action-label serialization recovery
+
+The first label worker exited on an inherited NumPy feature array before any monetary result was read. MODEL_RECOVERY.md records the cause. The v2 freeze binds equivalent list serialization and funded, nonfill and unresolved gzip round-trip tests. The first freeze and local failed attempt remain available. Rerun the full label worker and forecast diagnostics from v2.
+
+Dev research only. No feature values, market inputs, runtime settings, migration, push or deployment changed.
+
 <!-- EXPIRY_MODEL37 -->
 ## November 26 round 37 action-label and forecast freezes
 

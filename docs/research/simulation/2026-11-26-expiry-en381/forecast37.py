@@ -15,6 +15,7 @@ from replay37 import HERE, R
 
 SEED = 381410
 SHRINK = 5
+FREEZE = HERE / 'forecast-freeze-v2.json'
 
 
 @dataclass(frozen=True)
@@ -276,19 +277,19 @@ def selftest():
 
 def prepare():
     selftest()
-    p = HERE / 'forecast-freeze.json'
+    p = FREEZE
     assert not p.exists()
-    R.atomic(p, R.clean(dict(model_source=R.sha(HERE / 'forecast37.py'), label_freeze=R.sha(HERE / 'model-freeze.json'),
+    R.atomic(p, R.clean(dict(model_source=R.sha(HERE / 'forecast37.py'), label_freeze=R.sha(Label.FREEZE),
              cases=[asdict(c) for c in cases()], tests='fit/chronology/unsupported/boost/analogue/hazard fixtures PASS',
              calibration='last ten dates, 75% overprediction cushion, clipped at zero')))
 
 
 def score():
     Label.verify_freeze()
-    z = R.read(HERE / 'forecast-freeze.json')
+    z = R.read(FREEZE)
     assert z['model_source'] == R.sha(HERE / 'forecast37.py')
-    assert z['label_freeze'] == R.sha(HERE / 'model-freeze.json') and z['cases'] == R.clean([asdict(c) for c in cases()])
-    assert not R.git('status', '--porcelain', '--', *(str(HERE / n) for n in ('forecast37.py', 'forecast-freeze.json')))
+    assert z['label_freeze'] == R.sha(Label.FREEZE) and z['cases'] == R.clean([asdict(c) for c in cases()])
+    assert not R.git('status', '--porcelain', '--', *(str(HERE / n) for n in ('forecast37.py', FREEZE.name)))
     dest = HERE / '_local/action-forecasts'
     dest.mkdir(exist_ok=False)
     ix = R.read(HERE / 'action-label-index.json')
