@@ -1,0 +1,222 @@
+{
+  "evidence": {
+    "domain-support.json": {
+      "rows": {
+        "earlier_date_book_support": {
+          "NIFTY": {
+            "B": {
+              "adverse": {
+                "best_10_cal_funded": 2,
+                "best_50_fit_funded": 6,
+                "funded": 13
+              },
+              "ordinary": {
+                "best_10_cal_funded": 5,
+                "best_50_fit_funded": 12,
+                "funded": 25
+              }
+            },
+            "L": {
+              "adverse": {
+                "best_10_cal_funded": 4,
+                "best_50_fit_funded": 9,
+                "funded": 18
+              },
+              "ordinary": {
+                "best_10_cal_funded": 5,
+                "best_50_fit_funded": 17,
+                "funded": 36
+              }
+            }
+          },
+          "SENSEX": {
+            "B": {
+              "adverse": {
+                "best_10_cal_funded": 2,
+                "best_50_fit_funded": 3,
+                "funded": 4
+              },
+              "ordinary": {
+                "best_10_cal_funded": 2,
+                "best_50_fit_funded": 3,
+                "funded": 4
+              }
+            },
+            "L": {
+              "adverse": {
+                "best_10_cal_funded": 2,
+                "best_50_fit_funded": 3,
+                "funded": 4
+              },
+              "ordinary": {
+                "best_10_cal_funded": 2,
+                "best_50_fit_funded": 5,
+                "funded": 6
+              }
+            }
+          }
+        },
+        "en406": {
+          "note": "B reachable marginal states can occur only on the funded B dates. New source marginal training remains unverified.",
+          "status": "B_DOMAIN_NO_ADD"
+        },
+        "en408": {
+          "NIFTY|B|EN408:0001": {
+            "adverse": 38668.05,
+            "matched_407_control": "NIFTY|EN407:0005|B|MATCHED_CONTRACT",
+            "ordinary": 35223.25,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "NIFTY|B|EN408:0002": {
+            "adverse": 85755.62,
+            "matched_407_control": "NIFTY|EN407:0006|B|MATCHED_CONTRACT",
+            "ordinary": 78319.46,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "NIFTY|B|EN408:0003": {
+            "adverse": 38668.05,
+            "matched_407_control": "NIFTY|EN407:0005|B|MATCHED_CONTRACT",
+            "ordinary": 35223.25,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "NIFTY|B|EN408:0004": {
+            "adverse": 85755.62,
+            "matched_407_control": "NIFTY|EN407:0006|B|MATCHED_CONTRACT",
+            "ordinary": 78319.46,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "NIFTY|L|EN408:0001": {
+            "adverse": 34454.15,
+            "matched_407_control": "NIFTY|EN407:0005|L|MATCHED_CONTRACT",
+            "ordinary": 29466.96,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "NIFTY|L|EN408:0002": {
+            "adverse": 77097.45,
+            "matched_407_control": "NIFTY|EN407:0006|L|MATCHED_CONTRACT",
+            "ordinary": 67026.75,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "NIFTY|L|EN408:0003": {
+            "adverse": 34454.15,
+            "matched_407_control": "NIFTY|EN407:0005|L|MATCHED_CONTRACT",
+            "ordinary": 29466.96,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "NIFTY|L|EN408:0004": {
+            "adverse": 77097.45,
+            "matched_407_control": "NIFTY|EN407:0006|L|MATCHED_CONTRACT",
+            "ordinary": 67026.75,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "SENSEX|B|EN408:0001": {
+            "adverse": -3478.73,
+            "matched_407_control": "SENSEX|EN407:0005|B|MATCHED_CONTRACT",
+            "ordinary": -1353.51,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "SENSEX|B|EN408:0002": {
+            "adverse": -6768.65,
+            "matched_407_control": "SENSEX|EN407:0006|B|MATCHED_CONTRACT",
+            "ordinary": -2518.19,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "SENSEX|B|EN408:0003": {
+            "adverse": -3478.73,
+            "matched_407_control": "SENSEX|EN407:0005|B|MATCHED_CONTRACT",
+            "ordinary": -1353.51,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "SENSEX|B|EN408:0004": {
+            "adverse": -6768.65,
+            "matched_407_control": "SENSEX|EN407:0006|B|MATCHED_CONTRACT",
+            "ordinary": -2518.19,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "SENSEX|L|EN408:0001": {
+            "adverse": -3478.73,
+            "matched_407_control": "SENSEX|EN407:0005|L|MATCHED_CONTRACT",
+            "ordinary": 2416.67,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "SENSEX|L|EN408:0002": {
+            "adverse": -6768.65,
+            "matched_407_control": "SENSEX|EN407:0006|L|MATCHED_CONTRACT",
+            "ordinary": 5116.53,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "FIXED_CONTROL"
+          },
+          "SENSEX|L|EN408:0003": {
+            "adverse": -3478.73,
+            "matched_407_control": "SENSEX|EN407:0005|L|MATCHED_CONTRACT",
+            "ordinary": 2416.67,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          },
+          "SENSEX|L|EN408:0004": {
+            "adverse": -6768.65,
+            "matched_407_control": "SENSEX|EN407:0006|L|MATCHED_CONTRACT",
+            "ordinary": 5116.53,
+            "reason": "Same-domain funds support or quantity-labelled estimates required before adaptation.",
+            "status": "UNSUPPORTED_FIXED_FALLBACK"
+          }
+        },
+        "fit_required": {
+          "actions": 300,
+          "calibration_dates": 10,
+          "independent_dates": 30
+        }
+      },
+      "sha256": "27fed34272222a60f16f6491c23bd9f21eb5aa80c2a5b19f971da2e7a52390eb"
+    }
+  },
+  "explanation": "B cannot satisfy policy-domain support. New-source marginal labels remain unbuilt.",
+  "family": "EN406",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN406:0001",
+      "parameters": {
+        "add_contract": "SAME",
+        "confirmed_gain_R": 0.125
+      }
+    },
+    {
+      "id": "EN406:0002",
+      "parameters": {
+        "add_contract": "SAME",
+        "confirmed_gain_R": 0.25
+      }
+    },
+    {
+      "id": "EN406:0003",
+      "parameters": {
+        "add_contract": "ONE_NEARER",
+        "confirmed_gain_R": 0.125
+      }
+    },
+    {
+      "id": "EN406:0004",
+      "parameters": {
+        "add_contract": "ONE_NEARER",
+        "confirmed_gain_R": 0.25
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_SUPPORT"
+}
