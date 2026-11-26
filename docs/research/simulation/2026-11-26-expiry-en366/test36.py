@@ -165,6 +165,26 @@ class T(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p = pathlib.Path(d) / 'x.json.gz'; R.atomic(p, z); self.assertEqual(R.read(p), z)
 
+    def test_actual_worker_every_case_kind(self):
+        """The real score worker (not only score_one) for one case of every kind and both reference
+        rounds, written to a temporary cache and read back (score attempt 1 crashed on this path)."""
+        import tempfile, pathlib
+        old_cache, old_jobs = Q.CACHE, Q.jobs
+        tiny = {'MINUTE': {'NIFTY': [by_day(NB, '2025-05-29')], 'SENSEX': SB[-1:]}, 'SECOND': {u: b[:1] for u, b in NAT.items()}}
+        def jobs(c):
+            for lane, u, b in old_jobs(c): yield lane, u, tiny[lane][u]
+        ids = ['REF34:B', 'REF34:MG', 'EN344:0004', 'EN360:0003', 'EN364:0003', 'CAL36:REF34:B', 'EN368:0004',
+               'CTL36:379:FLAT_MATCHED:0004', 'EN379:0004', 'EN380:0001', 'EN380:0005', 'EN375:0002~MG', 'EN374:0002']
+        with tempfile.TemporaryDirectory() as d:
+            Q.CACHE = pathlib.Path(d); Q.jobs = jobs
+            try:
+                for cid in ids:
+                    _, ix = Q.worker(cid); self.assertTrue(ix, cid)
+                    for k, v in ix.items():
+                        self.assertEqual(R.sha(Q.CACHE / v['file']), v['sha256']); self.assertIn('wallet', R.read(Q.CACHE / v['file']))
+                        self.assertIn(k.split('|')[3], Q.controllers(FAM.REG[cid]))
+            finally: Q.CACHE, Q.jobs = old_cache, old_jobs
+
     def test_restart_equality_funded(self):
         """Mid-day state encode/decode reproduces the funded day exactly (hooks36 active)."""
         for c, t in ((FAM.REG['EN375:0004~B'], by_day(NB, '2024-03-28')), (FAM.REG['EN368:0004'], by_day(NB, '2025-05-29')),

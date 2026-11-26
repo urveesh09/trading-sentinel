@@ -238,6 +238,24 @@ The rules were fixed as above before any round-36 return was computed. Four fact
    - All labels, the dataset, the held states and every forecast spec were rebuilt from scratch. The superseded v1 artifacts are kept, unread for money, in `_local/superseded-v1`.
    - The counts quoted in items 1–6 are re-checked against the rebuilt artifacts before the freeze.
 
+## Amendment 36b (score attempt 1 aborted on a mechanics bug before any ledger was read)
+
+**What happened.**
+- The first score from freeze `51bf128b` crashed in the score worker.
+- The reference controller lookup called `families34.REG`, but the round-34 registry lives on `run34` (`P.REG`).
+- The mechanics tests had run `score_one` for every case. They never ran the real `worker()` on a reference, which is the same gap as round 29's first score.
+
+**What is preserved, unread.** Under `_local/failed1`: the 22 ledgers written before the crash, the log, the start marker and the attempt-1 freeze.
+
+**The fix.**
+- The lookup now uses `P.REG`.
+- A new test runs the actual worker for one case of every kind (round-34 and round-35 references, CAL36, CELL, FLAT_MATCHED, Kelly, both EN380 bundles, a native management case, an empty EN374 case) and reads back each file.
+- A count check confirms every reference's worker keys equal its archived keys (65 of 65).
+
+**Unchanged.** No rule, threshold, label, forecast or setting changed.
+
+**Next.** Parity, tests and counts are rerun on the corrected source and refrozen as 36b. The score runs once from 36b.
+
 ## F. What is not claimed
 
 - Labels are counterfactual engine outcomes on exposed history, not executable fills.

@@ -1,3 +1,13 @@
+<!-- EXPIRY_FREEZE36B -->
+## November 26: EN366–EN380 freeze 36b (attempt 1 aborted unread)
+
+The first score from `51bf128b` crashed in the score worker on a reference-controller lookup, before any ledger was read. The failed attempt is preserved unread in `_local/failed1`.
+
+The fix adds a regression test that runs the real worker for every case kind. Parity (65 books), 18 tests and the counts were rerun and refrozen as 36b. No rule, label, forecast or setting changed; see IMPL36 Amendment 36b.
+
+Dev only. Nothing pushed or deployed.
+
+
 <!-- EXPIRY_FREEZE36 -->
 ## November 26: EN366–EN380 implemented and frozen (Dev only; no money read)
 

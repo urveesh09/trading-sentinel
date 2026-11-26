@@ -193,8 +193,8 @@ def load_heads():
 
 def controllers(c):
     if c.kind == 'REFERENCE':
-        f = r35().F if c.x['round'] == 35 else P.F
-        return tuple(f.controllers(f.REG[c.id]))
+        if c.x['round'] == 35: return tuple(r35().F.controllers(r35().F.REG[c.id]))
+        return tuple(P.F.controllers(P.REG[c.id]))      # the round-34 registry lives on run34 (P.REG)
     return c.controllers
 
 
