@@ -1,3 +1,10 @@
+<!-- EXPIRY_PORTFOLIO37 -->
+## November 26 round 37 shared-account freeze
+
+PORTFOLIO_PLAN.md and portfolio-freeze.json bind the EN409/410 reserve schedules, exact fixed B-plus-auxiliary profile, prior-only selector, available source universe, and three historical cash controllers. The pre-money fixtures checked archived B reproduction, scheduler restart and invariance to changing today's outcome. The paired label ledger and selection keys are date-scoped.
+
+Keep the historical evidence lanes intact. Eligibility inside a day uses its past only. This is an isolated Dev research replay with no runtime, configuration, schema, push or deployment impact.
+
 <!-- EXPIRY_BATCH_STRESS37 -->
 ## November 26 round 37 batch diagnostics and spread stress
 
