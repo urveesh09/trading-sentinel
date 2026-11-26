@@ -1,3 +1,10 @@
+<!-- EXPIRY_CHECKPOINT37 -->
+## November 26 round 37 checkpoint for compaction
+
+Read docs/research/simulation/2026-11-26-expiry-en381/CHECKPOINT.md for verified outcomes, policies, commit identities, active shared-wallet v2, and the per-family results commit workflow. Resume using the preserved output and committed sources. The user requested a separate results commit for each family where possible.
+
+Dev research only. No configuration, migration, push or deployment.
+
 <!-- EXPIRY_PORTFOLIO37_V2 -->
 ## November 26 round 37 shared-account recovery freeze
 
