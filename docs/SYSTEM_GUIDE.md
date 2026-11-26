@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN408_RESULT37 -->
+## November 26 EN408 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN408.json. FIXED_CONTROL_REUSED. The exact-quantity adaptive model is unavailable on the supported B/L domains. Equivalent fixed-cap controls are scored.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN407_RESULT37 -->
 ## November 26 EN407 research receipt
 
