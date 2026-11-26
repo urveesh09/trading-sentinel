@@ -1,0 +1,277 @@
+{
+  "evidence": {
+    "forecast-results.json": {
+      "rows": {
+        "NIFTY|EN399:0001": {
+          "file": "NIFTY-EN399-0001.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": true,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "NIFTY|EN399:0002": {
+          "file": "NIFTY-EN399-0002.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": true,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "NIFTY|EN399:0003": {
+          "file": "NIFTY-EN399-0003.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": true,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "NIFTY|EN399:0004": {
+          "file": "NIFTY-EN399-0004.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": true,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "SENSEX|EN399:0001": {
+          "file": "SENSEX-EN399-0001.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "SENSEX|EN399:0002": {
+          "file": "SENSEX-EN399-0002.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "SENSEX|EN399:0003": {
+          "file": "SENSEX-EN399-0003.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        },
+        "SENSEX|EN399:0004": {
+          "file": "SENSEX-EN399-0004.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "da4fdb0a855a6f12b9afc573d31bfeb63fc34eddf6c5bad8478abee2e9234521",
+          "stats": {
+            "adverse": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            },
+            "ordinary": {
+              "actions": 0,
+              "conditional_rmse": null,
+              "fit_days": 0,
+              "fit_status": {},
+              "top_actions": 0,
+              "top_net": null
+            }
+          }
+        }
+      },
+      "sha256": "74f2b88ca1eae715a8c417708120878097c266a7de3bef563e7fdd3710c7fdfc"
+    }
+  },
+  "explanation": "The fixed EN381:0002 action domain did not support an earlier-date fit.",
+  "family": "EN399",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN399:0001",
+      "parameters": {
+        "horizon_minutes": 20,
+        "variance_model": "MULTISCALE"
+      }
+    },
+    {
+      "id": "EN399:0002",
+      "parameters": {
+        "horizon_minutes": 30,
+        "variance_model": "MULTISCALE"
+      }
+    },
+    {
+      "id": "EN399:0003",
+      "parameters": {
+        "horizon_minutes": 20,
+        "variance_model": "EWMA"
+      }
+    },
+    {
+      "id": "EN399:0004",
+      "parameters": {
+        "horizon_minutes": 30,
+        "variance_model": "EWMA"
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_SUPPORT"
+}

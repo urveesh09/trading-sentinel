@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN399_RESULT37 -->
+## November 26 EN399 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN399.json. BLOCKED_SUPPORT. The fixed EN381:0002 action domain did not support an earlier-date fit.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN398_RESULT37 -->
 ## November 26 EN398 research receipt
 
