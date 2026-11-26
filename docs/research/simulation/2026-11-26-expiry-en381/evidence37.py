@@ -38,6 +38,11 @@ def new_archives():
             if 'file' in item:
                 target = folder / item['file']
                 yield bundle, key, target, item['sha256']
+    if (HERE / 'portfolio-results.json').exists():
+        folder = HERE / '_local/portfolio-v2'
+        for u in ('NIFTY', 'SENSEX'):
+            target = folder / f'{u}-pair-inputs.json.gz'
+            yield 'portfolio-calibration', u, target, R.sha(target)
 
 
 def archive():

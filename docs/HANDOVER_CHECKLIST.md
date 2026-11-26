@@ -1,3 +1,12 @@
+<!-- EXPIRY_DELIVERY37 -->
+## November 26 round 37 research delivery
+
+Read docs/research/simulation/2026-11-26-expiry-en381/REPORT.md, family-status.json, and CHECKPOINT.md. All 30 families have individual outcome commits covering their 128 planned cells. Sixteen reached monetary replay, three finished action-level diagnostics, and eleven have data or support gates or fixed-control reuse. The 1,320-member work archive passed verification and representative restore.
+
+No EN409 or EN410 PRIMARY wallet beat B under either fill model on its matched index. EN407 raised the modeled NIFTY result through size with greater drawdown and concentration. The seven data-blocked families and the outstanding controls and reconstruction limits are recorded in the report. Reserved EN411–420 slots remain closed.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN410_RESULT37 -->
 ## November 26 EN410 research receipt
 

@@ -1,5 +1,7 @@
 # Resume checkpoint for the EN381–EN410 research
 
+**Completion update.** EN409 and EN410 v2 finished on both index panels and both received dedicated family commits. The completed round has 30 individual family outcome commits, including data/support dispositions. See `REPORT.md` for the final results, `COMMANDS.md` for reproduction, and `archive-restore.json` for the verified 1,320-member local archive. No score process remains active. The older active-work snapshot below is preserved to explain the checkpoints and recovery.
+
 Written on 2026-11-26 in the Dev checkout at the user's request before compaction. The user wants EN381–EN410 developed and tested from the existing handover, with one results commit per family where feasible. Complete the current research, preserve failures and give the user monetary results and lessons. Do not invent new strategy variants. EN411–EN420 remain conditional.
 
 ## Workspace and rules
