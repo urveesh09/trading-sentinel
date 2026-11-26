@@ -1,3 +1,10 @@
+<!-- EXPIRY_BATCH_STRESS37 -->
+## November 26 round 37 batch diagnostics and spread stress
+
+BATCH_AND_STRESS.md records the execution-only switch from the slow serial forecast to workers using the frozen v2 models and labels. Finished serial prediction files are retained, and remaining cells run unchanged. The supplemental stress arm doubles the adverse spread component across the original source registry.
+
+The independent order and mark audit passed for the core source farm, including 1,122,925 paired low/close marks. The content-addressed 260-session label build completed. Dev research only. No configuration, migration, push or deployment.
+
 <!-- EXPIRY_RESIDUAL37 -->
 ## November 26 round 37 option residual freeze
 
