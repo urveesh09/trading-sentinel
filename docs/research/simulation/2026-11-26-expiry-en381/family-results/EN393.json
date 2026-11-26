@@ -1,0 +1,39 @@
+{
+  "evidence": {},
+  "explanation": "No sealed official payload, first receipt, and revisions at the required event support.",
+  "family": "EN393",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN393:0001",
+      "parameters": {
+        "horizon_minutes": 12,
+        "wait_minutes": 1
+      }
+    },
+    {
+      "id": "EN393:0002",
+      "parameters": {
+        "horizon_minutes": 24,
+        "wait_minutes": 1
+      }
+    },
+    {
+      "id": "EN393:0003",
+      "parameters": {
+        "horizon_minutes": 12,
+        "wait_minutes": 3
+      }
+    },
+    {
+      "id": "EN393:0004",
+      "parameters": {
+        "horizon_minutes": 24,
+        "wait_minutes": 3
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}

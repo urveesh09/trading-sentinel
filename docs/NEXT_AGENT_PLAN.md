@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN393_RESULT37 -->
+## November 26 EN393 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN393.json. BLOCKED_DATA. No sealed official payload, first receipt, and revisions at the required event support.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN392_RESULT37 -->
 ## November 26 EN392 research receipt
 
