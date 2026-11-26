@@ -1,3 +1,10 @@
+<!-- EXPIRY_MODEL37 -->
+## November 26 round 37 action-label and forecast freezes
+
+MODEL_PLAN.md, model-freeze.json and forecast-freeze.json bind the one-lot three-minute candidate grid, EN381:0002 direction events, six explicit horizon/barrier payoff policies, chronological fit windows, 16 features, and the EN399/401/402/403 estimators and controls. The actual label path passed funded, nonfill and unresolved fixtures for every policy in both index cohorts. Forecast fixtures checked insufficient support, chronological isolation and the boost, analogue and hazard paths.
+
+Retain action labels, economics and calibration diagnostics separately. The adaptive outputs in this slice are action diagnostics before portfolio scheduling. Dev only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_MORNING37 -->
 ## November 26 round 37 morning replay freeze
 
