@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN401_RESULT37 -->
+## November 26 EN401 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN401.json. ACTION_DIAGNOSTIC_FAIL. Fitted top-ranked one-lot groups lost under both fill models. The funded-model path stays gated.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN400_RESULT37 -->
 ## November 26 EN400 research receipt
 
