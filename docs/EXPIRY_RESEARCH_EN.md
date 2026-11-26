@@ -1,3 +1,10 @@
+<!-- EXPIRY_VOLUME_BOOK37 -->
+## November 26 round 37 futures-volume and existing-book freezes
+
+Read VOLUME_PLAN.md and BOOK_PLAN.md in docs/research/simulation/2026-11-26-expiry-en381. An exact-OHLC read-only join to two sealed Dev exports validates dated minute futures volume across 197 NIFTY and 63 SENSEX dates. EN386 and EN389 use earlier-date time-bin medians and now have count-only eligibility. EN405 tests the actual B policy with the winner-stall overlay. EN407 replays fixed B/L contract and quantity contrasts under the old controllers and AUTHORIZED10.
+
+The first source slice completed and its independently reconstructed order accounts passed. Keep results and later-stage eligibility separate. EN404 is support-blocked under the registered rolling window. The best prior B fit window has six funded NIFTY dates and three SENSEX dates. Dev research only. No provider, runtime, configuration, schema, push or deployment changes.
+
 <!-- EXPIRY_REPAIR37 -->
 ## November 26 round 37 archived-policy correction freeze
 
