@@ -1,0 +1,193 @@
+{
+ "mismatches": [],
+ "counts": {
+  "feature_match": 34421,
+  "feature_mismatch": 0,
+  "unknown_match": 2,
+  "unknown_mismatch": 0,
+  "limit_R0_match": 34423,
+  "limit_R0_mismatch": 0,
+  "index_label_match": 172115,
+  "index_label_mismatch": 0,
+  "pool_match": 11007,
+  "pool_mismatch": 0,
+  "pool_tapes": {
+   "NIFTY": 40,
+   "SENSEX": 40
+  },
+  "label_rows_checked": {
+   "NIFTY": 4960,
+   "SENSEX": 6766
+  },
+  "label_field_match": 212925,
+  "label_field_mismatch": 0,
+  "label_fee_match": 212923,
+  "label_fee_mismatch": 0,
+  "label_by_policy_scenario": {
+   "B12_025_020|adverse": [
+    11726,
+    0
+   ],
+   "B12_025_020|ordinary": [
+    11726,
+    0
+   ],
+   "B12_050_025|adverse": [
+    11726,
+    0
+   ],
+   "B12_050_025|ordinary": [
+    11726,
+    0
+   ],
+   "B4_025_020|adverse": [
+    11726,
+    0
+   ],
+   "B4_025_020|ordinary": [
+    11726,
+    0
+   ],
+   "B4_050_025|adverse": [
+    11726,
+    0
+   ],
+   "B4_050_025|ordinary": [
+    11726,
+    0
+   ],
+   "B8_025_020|adverse": [
+    11726,
+    0
+   ],
+   "B8_025_020|ordinary": [
+    11726,
+    0
+   ],
+   "B8_050_025|adverse": [
+    11726,
+    0
+   ],
+   "B8_050_025|ordinary": [
+    11726,
+    0
+   ],
+   "H2|adverse": [
+    11726,
+    0
+   ],
+   "H2|ordinary": [
+    11726,
+    0
+   ],
+   "H4|adverse": [
+    11726,
+    0
+   ],
+   "H4|ordinary": [
+    11726,
+    0
+   ],
+   "H8|adverse": [
+    11726,
+    0
+   ],
+   "H8|ordinary": [
+    11726,
+    0
+   ],
+   "T12_100|adverse": [
+    11726,
+    0
+   ],
+   "T12_100|ordinary": [
+    11726,
+    0
+   ],
+   "T12_200|adverse": [
+    11726,
+    0
+   ],
+   "T12_200|ordinary": [
+    11726,
+    0
+   ],
+   "T20_100|adverse": [
+    11726,
+    0
+   ],
+   "T20_100|ordinary": [
+    11726,
+    0
+   ],
+   "T20_200|adverse": [
+    11726,
+    0
+   ],
+   "T20_200|ordinary": [
+    11726,
+    0
+   ],
+   "T8_100|adverse": [
+    11726,
+    0
+   ],
+   "T8_100|ordinary": [
+    11726,
+    0
+   ],
+   "T8_200|adverse": [
+    11726,
+    0
+   ],
+   "T8_200|ordinary": [
+    11726,
+    0
+   ]
+  },
+  "label_total_match": 351780,
+  "label_total_mismatch": 0,
+  "forecast_v0": {
+   "days": 16,
+   "status_ok": 16,
+   "status_bad": 0,
+   "cushion_ok": 16,
+   "cushion_bad": 0,
+   "pred_ok": 889,
+   "pred_bad": 0,
+   "keys_ok": 16,
+   "keys_bad": 0,
+   "fitmeta_ok": 16,
+   "fitmeta_bad": 0
+  },
+  "chronology": {
+   "files": 138,
+   "days": 12576,
+   "ok": 12576,
+   "bad": 0,
+   "skipped_no_window": 0,
+   "skipped_by_spec_prefix_and_day_kind": {}
+  },
+  "rows_per_index_sampled_for_labels": {
+   "NIFTY": 4960,
+   "SENSEX": 6766
+  }
+ },
+ "observations": {
+  "unknown_reasons": {
+   "beta_pairs|RESPONSE": 2
+  },
+  "reserve_variant_L4_reserve_instead_of_paise_engine_reserve_cells_match_mismatch": [
+   34005,
+   3
+  ],
+  "rows_with_one_lot_reserve_above_2500_cap": {
+   "rows": 0,
+   "label_cells": 0,
+   "label_cells_not_NOT_FILLED": 0,
+   "note": "Rows whose one-lot reserve exceeds 5,000 (amended cap) cannot fill; counted by this variable."
+  }
+ },
+ "status": "PASS",
+ "runtime_seconds": 114.5
+}

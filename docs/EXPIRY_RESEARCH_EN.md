@@ -1,3 +1,31 @@
+<!-- EXPIRY_FREEZE36 -->
+## November 26: EN366–EN380 implemented and frozen (Dev only; no money read)
+
+The executable freeze is in `docs/research/simulation/2026-11-26-expiry-en366/freeze36.json`. Read `README.md`, `IMPL36.md` (with Amendment A) and `EVAL36.md` there.
+
+**Scope.**
+- 248 cases: the 82 proposal settings, plus contexts, named controls and 11 references.
+- Labels: one-lot engine runs of 34,423 actions under 15 policies.
+- Forecasts: strictly chronological (50 fit / 10 calibration dates).
+
+**Pre-money receipts.**
+- Parity: the archived references reproduce by dict equality with hooks36 installed.
+- `test36.json`: 17 mechanics tests PASS.
+- Phase-0 counts.
+- The independent verifier's `pre` mode (written from IMPL36 only) matches:
+  - features on all 34,423 rows;
+  - 351,780 of 351,780 label cells;
+  - 16 V0 refits;
+  - chronology on 12,576 spec days.
+
+**Count-only findings recorded before money (Amendment A).**
+- V0 admits 6 NIFTY actions on 4 dates, none on SENSEX, and nothing on native days. So EN374 is BLOCKED_NO_VALIDATED_FORECAST.
+- The checkpoint and add heads lack support: EN376/EN378 model cells are NOT_ADAPTED.
+- The label-cap bug the verifier found is fixed, and everything was rebuilt.
+
+**State.** No Production, runtime, configuration, push or deploy. Other agents' dirty files are preserved.
+
+
 <!-- EXPIRY_PLAN36 -->
 ## November26:next fifteen expiry families proposed, EN366–EN380
 
