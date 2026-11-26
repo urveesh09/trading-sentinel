@@ -1,0 +1,20 @@
+test_no_future_high_fills (__main__.Mechanics.test_no_future_high_fills) ... ok
+test_retry_sale_later_not_target_price (__main__.Mechanics.test_retry_sale_later_not_target_price) ... ok
+test_same_bar_stop_wins (__main__.Mechanics.test_same_bar_stop_wins) ... ok
+test_unknown_is_not_zero (__main__.Mechanics.test_unknown_is_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+Audited dates 25
+Audited dates 50
+Audited dates 75
+Audited dates 100
+Audited dates 125
+Audited dates 150
+Audited dates 175
+Audited dates 200
+Audited dates 225
+Audited dates 250
+Hindsight diagnosis complete 260 dates; no new candidate scored

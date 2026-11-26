@@ -1,0 +1,652 @@
+{
+  "status": "PROPOSAL_NOT_EXECUTABLE_FREEZE_NOT_SCORED",
+  "families": [
+    {
+      "id": "EN421",
+      "name": "Loss-based capital release",
+      "evidence": "M",
+      "cells": [
+        {
+          "id": "EN421:0001",
+          "parameters": {
+            "release": "LEGACY_TURNOVER",
+            "concurrency": 1
+          }
+        },
+        {
+          "id": "EN421:0002",
+          "parameters": {
+            "release": "LEGACY_TURNOVER",
+            "concurrency": 2
+          }
+        },
+        {
+          "id": "EN421:0003",
+          "parameters": {
+            "release": "WHOLE_CAMPAIGN",
+            "concurrency": 1
+          }
+        },
+        {
+          "id": "EN421:0004",
+          "parameters": {
+            "release": "WHOLE_CAMPAIGN",
+            "concurrency": 2
+          }
+        },
+        {
+          "id": "EN421:0005",
+          "parameters": {
+            "release": "FIFO_LOT",
+            "concurrency": 1
+          }
+        },
+        {
+          "id": "EN421:0006",
+          "parameters": {
+            "release": "FIFO_LOT",
+            "concurrency": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN422",
+      "name": "Higher-delta instrument and exit domain",
+      "evidence": "M",
+      "cells": [
+        {
+          "id": "EN422:0001",
+          "parameters": {
+            "contract": "ORIGINAL_OTM",
+            "exit": "B_PREMIUM_LEASE"
+          }
+        },
+        {
+          "id": "EN422:0002",
+          "parameters": {
+            "contract": "ORIGINAL_OTM",
+            "exit": "INDEX_BARRIER"
+          }
+        },
+        {
+          "id": "EN422:0003",
+          "parameters": {
+            "contract": "ATM",
+            "exit": "B_PREMIUM_LEASE"
+          }
+        },
+        {
+          "id": "EN422:0004",
+          "parameters": {
+            "contract": "ATM",
+            "exit": "INDEX_BARRIER"
+          }
+        },
+        {
+          "id": "EN422:0005",
+          "parameters": {
+            "contract": "ITM1",
+            "exit": "B_PREMIUM_LEASE"
+          }
+        },
+        {
+          "id": "EN422:0006",
+          "parameters": {
+            "contract": "ITM1",
+            "exit": "INDEX_BARRIER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN423",
+      "name": "Modest-target first passage",
+      "evidence": "M_MODEL",
+      "cells": [
+        {
+          "id": "EN423:0001",
+          "parameters": {
+            "net_target_R": 0.2,
+            "loss_domain": "PREMIUM35"
+          }
+        },
+        {
+          "id": "EN423:0002",
+          "parameters": {
+            "net_target_R": 0.2,
+            "loss_domain": "INDEX_ATR1"
+          }
+        },
+        {
+          "id": "EN423:0003",
+          "parameters": {
+            "net_target_R": 0.5,
+            "loss_domain": "PREMIUM35"
+          }
+        },
+        {
+          "id": "EN423:0004",
+          "parameters": {
+            "net_target_R": 0.5,
+            "loss_domain": "INDEX_ATR1"
+          }
+        },
+        {
+          "id": "EN423:0005",
+          "parameters": {
+            "net_target_R": 1.0,
+            "loss_domain": "PREMIUM35"
+          }
+        },
+        {
+          "id": "EN423:0006",
+          "parameters": {
+            "net_target_R": 1.0,
+            "loss_domain": "INDEX_ATR1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN424",
+      "name": "Range auction recovery",
+      "evidence": "M_V",
+      "cells": [
+        {
+          "id": "EN424:0001",
+          "parameters": {
+            "range_minutes": 30,
+            "pattern": "FAILED_RECLAIM"
+          }
+        },
+        {
+          "id": "EN424:0002",
+          "parameters": {
+            "range_minutes": 30,
+            "pattern": "REPEATED_REJECTION"
+          }
+        },
+        {
+          "id": "EN424:0003",
+          "parameters": {
+            "range_minutes": 30,
+            "pattern": "VWAP_REENTRY"
+          }
+        },
+        {
+          "id": "EN424:0004",
+          "parameters": {
+            "range_minutes": 60,
+            "pattern": "FAILED_RECLAIM"
+          }
+        },
+        {
+          "id": "EN424:0005",
+          "parameters": {
+            "range_minutes": 60,
+            "pattern": "REPEATED_REJECTION"
+          }
+        },
+        {
+          "id": "EN424:0006",
+          "parameters": {
+            "range_minutes": 60,
+            "pattern": "VWAP_REENTRY"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN425",
+      "name": "Opening auction repricing",
+      "evidence": "M_MORNING",
+      "cells": [
+        {
+          "id": "EN425:0001",
+          "parameters": {
+            "opening_minutes": 15,
+            "pattern": "ACCEPTED_ESCAPE"
+          }
+        },
+        {
+          "id": "EN425:0002",
+          "parameters": {
+            "opening_minutes": 15,
+            "pattern": "FAILED_DRIVE"
+          }
+        },
+        {
+          "id": "EN425:0003",
+          "parameters": {
+            "opening_minutes": 30,
+            "pattern": "ACCEPTED_ESCAPE"
+          }
+        },
+        {
+          "id": "EN425:0004",
+          "parameters": {
+            "opening_minutes": 30,
+            "pattern": "FAILED_DRIVE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN426",
+      "name": "Midday inventory reset",
+      "evidence": "M_V_MORNING",
+      "cells": [
+        {
+          "id": "EN426:0001",
+          "parameters": {
+            "reference_end": "11:30",
+            "thesis": "RESUME"
+          }
+        },
+        {
+          "id": "EN426:0002",
+          "parameters": {
+            "reference_end": "11:30",
+            "thesis": "FAILURE"
+          }
+        },
+        {
+          "id": "EN426:0003",
+          "parameters": {
+            "reference_end": "12:15",
+            "thesis": "RESUME"
+          }
+        },
+        {
+          "id": "EN426:0004",
+          "parameters": {
+            "reference_end": "12:15",
+            "thesis": "FAILURE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN427",
+      "name": "Fresh trend legs",
+      "evidence": "M",
+      "cells": [
+        {
+          "id": "EN427:0001",
+          "parameters": {
+            "trigger": "HELD_PULLBACK",
+            "proof": "INDEX"
+          }
+        },
+        {
+          "id": "EN427:0002",
+          "parameters": {
+            "trigger": "HELD_PULLBACK",
+            "proof": "JOINT"
+          }
+        },
+        {
+          "id": "EN427:0003",
+          "parameters": {
+            "trigger": "FAILED_OPPOSITE_PUSH",
+            "proof": "INDEX"
+          }
+        },
+        {
+          "id": "EN427:0004",
+          "parameters": {
+            "trigger": "FAILED_OPPOSITE_PUSH",
+            "proof": "JOINT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN428",
+      "name": "Joint long convexity",
+      "evidence": "M_MODEL",
+      "cells": [
+        {
+          "id": "EN428:0001",
+          "parameters": {
+            "pair": "ATM_STRADDLE",
+            "forecast": "PHYSICAL_VARIANCE"
+          }
+        },
+        {
+          "id": "EN428:0002",
+          "parameters": {
+            "pair": "ATM_STRADDLE",
+            "forecast": "SHOCK_MIXTURE"
+          }
+        },
+        {
+          "id": "EN428:0003",
+          "parameters": {
+            "pair": "OTM1_STRANGLE",
+            "forecast": "PHYSICAL_VARIANCE"
+          }
+        },
+        {
+          "id": "EN428:0004",
+          "parameters": {
+            "pair": "OTM1_STRANGLE",
+            "forecast": "SHOCK_MIXTURE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN429",
+      "name": "Current versus next expiry",
+      "evidence": "NEXT",
+      "cells": [
+        {
+          "id": "EN429:0001",
+          "parameters": {
+            "expiry": "CURRENT",
+            "source": "DIRECTIONAL"
+          }
+        },
+        {
+          "id": "EN429:0002",
+          "parameters": {
+            "expiry": "CURRENT",
+            "source": "PAIR"
+          }
+        },
+        {
+          "id": "EN429:0003",
+          "parameters": {
+            "expiry": "NEXT",
+            "source": "DIRECTIONAL"
+          }
+        },
+        {
+          "id": "EN429:0004",
+          "parameters": {
+            "expiry": "NEXT",
+            "source": "PAIR"
+          }
+        },
+        {
+          "id": "EN429:0005",
+          "parameters": {
+            "expiry": "PRIOR_ROUTER",
+            "source": "DIRECTIONAL"
+          }
+        },
+        {
+          "id": "EN429:0006",
+          "parameters": {
+            "expiry": "PRIOR_ROUTER",
+            "source": "PAIR"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN430",
+      "name": "Competing shock cascades",
+      "evidence": "M_MODEL",
+      "cells": [
+        {
+          "id": "EN430:0001",
+          "parameters": {
+            "memory_minutes": 1,
+            "process": "SAME_SIDE"
+          }
+        },
+        {
+          "id": "EN430:0002",
+          "parameters": {
+            "memory_minutes": 1,
+            "process": "COMPETING"
+          }
+        },
+        {
+          "id": "EN430:0003",
+          "parameters": {
+            "memory_minutes": 5,
+            "process": "SAME_SIDE"
+          }
+        },
+        {
+          "id": "EN430:0004",
+          "parameters": {
+            "memory_minutes": 5,
+            "process": "COMPETING"
+          }
+        },
+        {
+          "id": "EN430:0005",
+          "parameters": {
+            "memory_minutes": 20,
+            "process": "SAME_SIDE"
+          }
+        },
+        {
+          "id": "EN430:0006",
+          "parameters": {
+            "memory_minutes": 20,
+            "process": "COMPETING"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN431",
+      "name": "Physical paths and feasible actions",
+      "evidence": "M_MODEL",
+      "cells": [
+        {
+          "id": "EN431:0001",
+          "parameters": {
+            "model": "ZERO_DRIFT_VOL",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN431:0002",
+          "parameters": {
+            "model": "ZERO_DRIFT_VOL",
+            "horizon_minutes": 40
+          }
+        },
+        {
+          "id": "EN431:0003",
+          "parameters": {
+            "model": "ORDERED_BLOCK",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN431:0004",
+          "parameters": {
+            "model": "ORDERED_BLOCK",
+            "horizon_minutes": 40
+          }
+        },
+        {
+          "id": "EN431:0005",
+          "parameters": {
+            "model": "TWO_STATE_JUMP",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN431:0006",
+          "parameters": {
+            "model": "TWO_STATE_JUMP",
+            "horizon_minutes": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN432",
+      "name": "Dynamic executable flow",
+      "evidence": "Q",
+      "cells": [
+        {
+          "id": "EN432:0001",
+          "parameters": {
+            "input": "DYNAMIC_OFI",
+            "history_seconds": 10
+          }
+        },
+        {
+          "id": "EN432:0002",
+          "parameters": {
+            "input": "DYNAMIC_OFI",
+            "history_seconds": 30
+          }
+        },
+        {
+          "id": "EN432:0003",
+          "parameters": {
+            "input": "REPLENISHMENT_IMPACT",
+            "history_seconds": 10
+          }
+        },
+        {
+          "id": "EN432:0004",
+          "parameters": {
+            "input": "REPLENISHMENT_IMPACT",
+            "history_seconds": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN433",
+      "name": "Constituent information propagation",
+      "evidence": "X",
+      "cells": [
+        {
+          "id": "EN433:0001",
+          "parameters": {
+            "representation": "CONTRIBUTOR_RESIDUAL",
+            "context": "TREND_FORMATION"
+          }
+        },
+        {
+          "id": "EN433:0002",
+          "parameters": {
+            "representation": "CONTRIBUTOR_RESIDUAL",
+            "context": "REVERSAL_FORMATION"
+          }
+        },
+        {
+          "id": "EN433:0003",
+          "parameters": {
+            "representation": "SECTOR_PROPAGATION",
+            "context": "TREND_FORMATION"
+          }
+        },
+        {
+          "id": "EN433:0004",
+          "parameters": {
+            "representation": "SECTOR_PROPAGATION",
+            "context": "REVERSAL_FORMATION"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN434",
+      "name": "Received-event repricing",
+      "evidence": "N",
+      "cells": [
+        {
+          "id": "EN434:0001",
+          "parameters": {
+            "policy": "SURPRISE_ONLY"
+          }
+        },
+        {
+          "id": "EN434:0002",
+          "parameters": {
+            "policy": "REACTION_ONLY"
+          }
+        },
+        {
+          "id": "EN434:0003",
+          "parameters": {
+            "policy": "COMBINED"
+          }
+        },
+        {
+          "id": "EN434:0004",
+          "parameters": {
+            "policy": "AVOIDANCE_CONTROL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN435",
+      "name": "Integrated funded opportunity controller",
+      "evidence": "SUPPORTED_PARENTS",
+      "cells": [
+        {
+          "id": "EN435:0001",
+          "parameters": {
+            "policy": "STATE_CHART",
+            "capital": "LEGACY_TURNOVER"
+          }
+        },
+        {
+          "id": "EN435:0002",
+          "parameters": {
+            "policy": "STATE_CHART",
+            "capital": "GROSS_LOSS_RELEASE"
+          }
+        },
+        {
+          "id": "EN435:0003",
+          "parameters": {
+            "policy": "FINITE_NET_VALUE",
+            "capital": "LEGACY_TURNOVER"
+          }
+        },
+        {
+          "id": "EN435:0004",
+          "parameters": {
+            "policy": "FINITE_NET_VALUE",
+            "capital": "GROSS_LOSS_RELEASE"
+          }
+        },
+        {
+          "id": "EN435:0005",
+          "parameters": {
+            "policy": "UNCERTAINTY_NET_VALUE",
+            "capital": "LEGACY_TURNOVER"
+          }
+        },
+        {
+          "id": "EN435:0006",
+          "parameters": {
+            "policy": "UNCERTAINTY_NET_VALUE",
+            "capital": "GROSS_LOSS_RELEASE"
+          }
+        }
+      ]
+    }
+  ],
+  "primary_cells": 76,
+  "matched_controls_and_contexts_additional": true,
+  "wallet": 30000,
+  "maximum_daily_loss": 10000,
+  "short_options": false,
+  "borrowed_margin": false,
+  "reference": "B; immutable f35a1e0f round38 lane",
+  "normal_FNO_change": false,
+  "production_change": false,
+  "specification": [
+    "FAMILIES39.md",
+    "CAPITAL39.md",
+    "PROTOCOL39.md"
+  ]
+}
