@@ -22,7 +22,7 @@ def new_archives():
         'morning': ('morning-results.json', HERE / '_local/morning'),
         'book': ('book-results.json', HERE / '_local/book'),
         'residual': ('residual-results.json', HERE / '_local/residual'),
-        'portfolio': ('portfolio-results.json', HERE / '_local/portfolio'),
+        'portfolio': ('portfolio-results.json', HERE / '_local/portfolio-v2'),
         'action-labels': ('action-label-index.json', HERE / '_local/action-labels-v2'),
         'action-forecasts': ('forecast-results.json', HERE / '_local/action-forecasts'),
     }

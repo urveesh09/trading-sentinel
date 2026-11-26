@@ -1,3 +1,10 @@
+<!-- EXPIRY_PORTFOLIO37_V2 -->
+## November 26 round 37 shared-account recovery freeze
+
+PORTFOLIO_RECOVERY.md records the first paired-label score exit. The parent-add handler was checking auxiliary quota against its filtered campaign view. The v2 helper applies B's existing access to total remaining risk before calculating auxiliary quota. Its callback fixture includes a prior auxiliary bank fill. The original attempt and archive remain preserved.
+
+Run the corrected v2 shared-wallet score with the same registered options and source universe. Dev research only. No configuration, migration, push or deployment.
+
 <!-- EXPIRY_PORTFOLIO37 -->
 ## November 26 round 37 shared-account freeze
 

@@ -26,7 +26,8 @@ for source in (*L.cases(), *Volume.cases(), *Morning.cases(), *Residual.cases())
 RAW_INDEXES = ('ledger-index.json', 'volume-results.json', 'morning-results.json', 'residual-results.json')
 SOURCE_BOOKS = {'CORE': Run.LEDGERS, 'VOLUME': Volume.SCORE, 'MORNING': Morning.SCORE, 'RESIDUAL': Residual.DEST}
 FIXED = ('EN381:0002', 'EN382:0001')
-DEST = HERE / '_local/portfolio'
+DEST = HERE / '_local/portfolio-v2'
+FREEZE = HERE / 'portfolio-freeze-v2.json'
 SEALED_EVENTS = {}
 
 
@@ -93,6 +94,8 @@ def schedule(case, scenario, aux_setting):
     def quota_cap(t, i, st, raw, cap, group):
         source = group['role37'] if group is not None else role(raw)
         if t.minute[i] >= case.release or not case.reserve:
+            return cap
+        if source == 'B' and case.id != 'CTL409:UNUSED_AUXILIARY':
             return cap
         budget = st['bank']['budget']
         protect = max(0, int(case.reserve * budget) - spent(t, st, {'B'}))
@@ -301,7 +304,13 @@ def choose(date, previous, raw, paired, count):
 
 
 def preflight():
-    assert not (HERE / 'portfolio-freeze.json').exists()
+    assert not FREEZE.exists()
+    from types import SimpleNamespace
+    parent_group = dict(id='B1', role37='B')
+    filtered_state = dict(groups=[parent_group], pending=[], trace=[],
+                          bank=dict(budget=800000, events=[dict(side='BUY', gid='A1', lots=1, price=20)]))
+    with schedule(PAIR, 'adverse', L.settings(REG[FIXED[0]])):
+        assert H.quota_cap(SimpleNamespace(minute=[850]), 0, filtered_state, {}, 250000, parent_group) == 250000
     prior = [f'2025-01-{n:02d}' for n in range(1, 12)]
     now = '2025-01-13'
     source = FIXED[0]
@@ -334,10 +343,11 @@ def preflight():
             if checked and found:
                 break
         verified[u] = dict(B_sample_parity=checked, scheduler_restart=found)
-    R.atomic(HERE / 'portfolio-freeze.json', R.clean(dict(source=R.sha(HERE / 'portfolio37.py'),
+    R.atomic(FREEZE, R.clean(dict(source=R.sha(HERE / 'portfolio37.py'),
              plan=R.sha(HERE / 'PORTFOLIO_PLAN.md'),
              indexes={n: R.sha(HERE / n) for n in (*RAW_INDEXES[:-1], 'residual-freeze.json')},
              parent=R.sha(HERE / 'freeze.json'), sources=sorted(REG), tests=verified, future_payoff_perturbation='PASS',
+             parent_add_with_prior_auxiliary_fill='PASS',
              controls=[asdict(c) for c in cases()])))
 
 
@@ -387,11 +397,11 @@ def continuous(b, case, selections, arm, ctl):
 
 
 def score():
-    z = R.read(HERE / 'portfolio-freeze.json')
+    z = R.read(FREEZE)
     for n, h in {'portfolio37.py':z['source'], 'PORTFOLIO_PLAN.md':z['plan'], 'freeze.json':z['parent'], **z['indexes']}.items():
         assert R.sha(HERE / n) == h, n
     assert z['sources'] == sorted(REG) and z['controls'] == R.clean([asdict(c) for c in cases()])
-    assert not R.git('status', '--porcelain', '--', *(str(HERE / n) for n in ('portfolio37.py', 'portfolio-freeze.json', 'PORTFOLIO_PLAN.md')))
+    assert not R.git('status', '--porcelain', '--', *(str(HERE / n) for n in ('portfolio37.py', FREEZE.name, 'PORTFOLIO_PLAN.md')))
     assert Run.evidence() == R.read(HERE / 'phase0.json')['coverage']
     actual_indexes = {n: R.sha(HERE / n) for n in RAW_INDEXES}
     DEST.mkdir(exist_ok=False)
