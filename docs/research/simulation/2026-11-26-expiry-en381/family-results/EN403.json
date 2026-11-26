@@ -1,0 +1,1563 @@
+{
+  "evidence": {
+    "forecast-results.json": {
+      "rows": {
+        "NIFTY|EN403:0001": {
+          "file": "NIFTY-EN403-0001.json.gz",
+          "proposals": {
+            "actions": 9,
+            "days": 2,
+            "rows": [
+              {
+                "adverse_net": 0.0,
+                "day": "2025-06-12",
+                "key": [
+                  281,
+                  -1,
+                  11
+                ],
+                "ordinary_net": 1425.85
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  239,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  254,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  257,
+                  1,
+                  34
+                ],
+                "ordinary_net": -198.38
+              },
+              {
+                "adverse_net": -533.0,
+                "day": "2025-05-15",
+                "key": [
+                  278,
+                  1,
+                  38
+                ],
+                "ordinary_net": -510.25
+              },
+              {
+                "adverse_net": 457.45,
+                "day": "2025-05-15",
+                "key": [
+                  284,
+                  1,
+                  38
+                ],
+                "ordinary_net": -520.01
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  290,
+                  1,
+                  38
+                ],
+                "ordinary_net": -149.56
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  293,
+                  1,
+                  36
+                ],
+                "ordinary_net": 848.34
+              },
+              {
+                "adverse_net": -334.77,
+                "day": "2025-05-15",
+                "key": [
+                  296,
+                  1,
+                  38
+                ],
+                "ordinary_net": -199.05
+              }
+            ]
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "f2a567a10d00cd2c64a23ca71ac18ffc536e47e5f548011a82932f5adfb593cc",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 271.65158045944116,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -120368.24
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 345.6753048008768,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -128485.0
+            }
+          }
+        },
+        "NIFTY|EN403:0001:BASE": {
+          "file": "NIFTY-EN403-0001-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "ba0566cac9ca961e379b099c75b8d6b9ba09453325b54e56e648c9d04ba2ba7d",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 268.9328505454029,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -97670.39
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 342.39807160040704,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -107248.18
+            }
+          }
+        },
+        "NIFTY|EN403:0001:ENDPOINT": {
+          "file": "NIFTY-EN403-0001-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 3,
+            "days": 1,
+            "rows": [
+              {
+                "adverse_net": -533.0,
+                "day": "2025-05-15",
+                "key": [
+                  278,
+                  1,
+                  38
+                ],
+                "ordinary_net": -510.25
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  281,
+                  1,
+                  38
+                ],
+                "ordinary_net": -445.22
+              },
+              {
+                "adverse_net": 457.45,
+                "day": "2025-05-15",
+                "key": [
+                  284,
+                  1,
+                  38
+                ],
+                "ordinary_net": -520.01
+              }
+            ]
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "fc1821331010f5d125d37f5f2fab023fdf3b8f0b741aa9457521f8d4d98705d0",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 271.75078670378207,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -105490.46
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 346.09423637074826,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -110912.3
+            }
+          }
+        },
+        "NIFTY|EN403:0002": {
+          "file": "NIFTY-EN403-0002.json.gz",
+          "proposals": {
+            "actions": 23,
+            "days": 6,
+            "rows": [
+              {
+                "adverse_net": -208.83,
+                "day": "2026-01-27",
+                "key": [
+                  287,
+                  -1,
+                  15
+                ],
+                "ordinary_net": -176.35
+              },
+              {
+                "adverse_net": -318.27,
+                "day": "2026-01-27",
+                "key": [
+                  290,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -308.53
+              },
+              {
+                "adverse_net": -166.66,
+                "day": "2025-07-03",
+                "key": [
+                  296,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -238.23
+              },
+              {
+                "adverse_net": -224.84,
+                "day": "2025-07-03",
+                "key": [
+                  299,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -309.4
+              },
+              {
+                "adverse_net": -250.38,
+                "day": "2025-07-03",
+                "key": [
+                  302,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -78.44
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  239,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 1137.97,
+                "day": "2025-05-15",
+                "key": [
+                  251,
+                  1,
+                  32
+                ],
+                "ordinary_net": 1176.93
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  254,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  257,
+                  1,
+                  34
+                ],
+                "ordinary_net": -198.38
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  260,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 1481.44,
+                "day": "2025-05-15",
+                "key": [
+                  263,
+                  1,
+                  34
+                ],
+                "ordinary_net": 1526.89
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  266,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  269,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": -533.0,
+                "day": "2025-05-15",
+                "key": [
+                  278,
+                  1,
+                  38
+                ],
+                "ordinary_net": -510.25
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  281,
+                  1,
+                  38
+                ],
+                "ordinary_net": -445.22
+              },
+              {
+                "adverse_net": -22.63,
+                "day": "2025-05-15",
+                "key": [
+                  284,
+                  1,
+                  38
+                ],
+                "ordinary_net": -520.01
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  290,
+                  1,
+                  38
+                ],
+                "ordinary_net": -149.56
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  293,
+                  1,
+                  36
+                ],
+                "ordinary_net": -89.11
+              },
+              {
+                "adverse_net": -334.77,
+                "day": "2025-05-15",
+                "key": [
+                  296,
+                  1,
+                  38
+                ],
+                "ordinary_net": -199.05
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-06-12",
+                "key": [
+                  281,
+                  -1,
+                  11
+                ],
+                "ordinary_net": 1425.85
+              },
+              {
+                "adverse_net": 632.52,
+                "day": "2025-06-12",
+                "key": [
+                  284,
+                  -1,
+                  9
+                ],
+                "ordinary_net": 658.49
+              },
+              {
+                "adverse_net": -387.57,
+                "day": "2025-07-31",
+                "key": [
+                  236,
+                  1,
+                  24
+                ],
+                "ordinary_net": -358.34
+              },
+              {
+                "adverse_net": -419.93,
+                "day": "2025-05-29",
+                "key": [
+                  251,
+                  1,
+                  14
+                ],
+                "ordinary_net": -390.7
+              }
+            ]
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "f47937432739d8000b4298381bb08c201b8222400ee5ed3db66afad7b03c47f8",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 312.65018196968015,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -127190.5
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 395.2325212683505,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -161467.83
+            }
+          }
+        },
+        "NIFTY|EN403:0002:BASE": {
+          "file": "NIFTY-EN403-0002-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "2bb7c1fc493bff5ac98160068e48bab50f09c36be45b8b5cd8436078a95f66ae",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 308.816911089608,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -97761.18
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 390.49220548598726,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -111169.91
+            }
+          }
+        },
+        "NIFTY|EN403:0002:ENDPOINT": {
+          "file": "NIFTY-EN403-0002-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "1c76773134b2803437a3f8355160cfb824615b5060f5a3bd56dfcaf9b4a58f67",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 311.03093642597446,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -101154.54
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 394.2667021979477,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -135395.37
+            }
+          }
+        },
+        "NIFTY|EN403:0003": {
+          "file": "NIFTY-EN403-0003.json.gz",
+          "proposals": {
+            "actions": 9,
+            "days": 2,
+            "rows": [
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  239,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  254,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  257,
+                  1,
+                  34
+                ],
+                "ordinary_net": -198.38
+              },
+              {
+                "adverse_net": 998.12,
+                "day": "2025-05-15",
+                "key": [
+                  263,
+                  1,
+                  34
+                ],
+                "ordinary_net": 1040.33
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  266,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": -533.0,
+                "day": "2025-05-15",
+                "key": [
+                  278,
+                  1,
+                  38
+                ],
+                "ordinary_net": -510.25
+              },
+              {
+                "adverse_net": 457.45,
+                "day": "2025-05-15",
+                "key": [
+                  284,
+                  1,
+                  38
+                ],
+                "ordinary_net": -520.01
+              },
+              {
+                "adverse_net": -334.77,
+                "day": "2025-05-15",
+                "key": [
+                  296,
+                  1,
+                  38
+                ],
+                "ordinary_net": -199.05
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-06-12",
+                "key": [
+                  281,
+                  -1,
+                  11
+                ],
+                "ordinary_net": 1425.85
+              }
+            ]
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "a4962255e13a7ee1fc4d0b20da0a310aed4bbc13f25327190143f6e37cd88ed1",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 279.713376363452,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -130238.9
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 354.8574497861361,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -131812.17
+            }
+          }
+        },
+        "NIFTY|EN403:0003:BASE": {
+          "file": "NIFTY-EN403-0003-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "104e94e8aa09379281997dd38da32184e62e0ed697536652fc89cd6a3eb467bd",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 276.87987000849347,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -98156.9
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 351.33358166277384,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -109950.2
+            }
+          }
+        },
+        "NIFTY|EN403:0003:ENDPOINT": {
+          "file": "NIFTY-EN403-0003-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 3,
+            "days": 1,
+            "rows": [
+              {
+                "adverse_net": -533.0,
+                "day": "2025-05-15",
+                "key": [
+                  278,
+                  1,
+                  38
+                ],
+                "ordinary_net": -510.25
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  281,
+                  1,
+                  38
+                ],
+                "ordinary_net": -445.22
+              },
+              {
+                "adverse_net": 457.45,
+                "day": "2025-05-15",
+                "key": [
+                  284,
+                  1,
+                  38
+                ],
+                "ordinary_net": -520.01
+              }
+            ]
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "400db05240df7e7c2ef55dc4a59d0aea281d8f5f27738e01616ac20160720143",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 279.7078821207532,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -109905.11
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 355.02855066242677,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -118721.97
+            }
+          }
+        },
+        "NIFTY|EN403:0004": {
+          "file": "NIFTY-EN403-0004.json.gz",
+          "proposals": {
+            "actions": 25,
+            "days": 6,
+            "rows": [
+              {
+                "adverse_net": -419.93,
+                "day": "2025-05-29",
+                "key": [
+                  251,
+                  1,
+                  14
+                ],
+                "ordinary_net": -390.7
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  239,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 1137.97,
+                "day": "2025-05-15",
+                "key": [
+                  251,
+                  1,
+                  32
+                ],
+                "ordinary_net": 1176.93
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  254,
+                  1,
+                  32
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  257,
+                  1,
+                  34
+                ],
+                "ordinary_net": -198.38
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  260,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 1481.44,
+                "day": "2025-05-15",
+                "key": [
+                  263,
+                  1,
+                  34
+                ],
+                "ordinary_net": 1526.89
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  266,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  269,
+                  1,
+                  34
+                ],
+                "ordinary_net": 0.0
+              },
+              {
+                "adverse_net": -533.0,
+                "day": "2025-05-15",
+                "key": [
+                  278,
+                  1,
+                  38
+                ],
+                "ordinary_net": -510.25
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  281,
+                  1,
+                  38
+                ],
+                "ordinary_net": -445.22
+              },
+              {
+                "adverse_net": -22.63,
+                "day": "2025-05-15",
+                "key": [
+                  284,
+                  1,
+                  38
+                ],
+                "ordinary_net": -520.01
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-05-15",
+                "key": [
+                  293,
+                  1,
+                  36
+                ],
+                "ordinary_net": -89.11
+              },
+              {
+                "adverse_net": -334.77,
+                "day": "2025-05-15",
+                "key": [
+                  296,
+                  1,
+                  38
+                ],
+                "ordinary_net": -199.05
+              },
+              {
+                "adverse_net": -354.65,
+                "day": "2025-06-12",
+                "key": [
+                  275,
+                  -1,
+                  9
+                ],
+                "ordinary_net": -325.43
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-06-12",
+                "key": [
+                  281,
+                  -1,
+                  11
+                ],
+                "ordinary_net": 1425.85
+              },
+              {
+                "adverse_net": 632.52,
+                "day": "2025-06-12",
+                "key": [
+                  284,
+                  -1,
+                  9
+                ],
+                "ordinary_net": 658.49
+              },
+              {
+                "adverse_net": -208.83,
+                "day": "2026-01-27",
+                "key": [
+                  287,
+                  -1,
+                  15
+                ],
+                "ordinary_net": -176.35
+              },
+              {
+                "adverse_net": -318.27,
+                "day": "2026-01-27",
+                "key": [
+                  290,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -308.53
+              },
+              {
+                "adverse_net": -55.97,
+                "day": "2025-07-31",
+                "key": [
+                  227,
+                  1,
+                  24
+                ],
+                "ordinary_net": -289.77
+              },
+              {
+                "adverse_net": -387.57,
+                "day": "2025-07-31",
+                "key": [
+                  236,
+                  1,
+                  24
+                ],
+                "ordinary_net": -358.34
+              },
+              {
+                "adverse_net": -166.66,
+                "day": "2025-07-03",
+                "key": [
+                  296,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -238.23
+              },
+              {
+                "adverse_net": -224.84,
+                "day": "2025-07-03",
+                "key": [
+                  299,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -309.4
+              },
+              {
+                "adverse_net": -250.38,
+                "day": "2025-07-03",
+                "key": [
+                  302,
+                  -1,
+                  13
+                ],
+                "ordinary_net": -78.44
+              },
+              {
+                "adverse_net": 0.0,
+                "day": "2025-07-03",
+                "key": [
+                  305,
+                  -1,
+                  13
+                ],
+                "ordinary_net": 1228.95
+              }
+            ]
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "ab4dc20c45b457b834d1f8c6412712c3c023299f09c5368e3daf728b8d2e58aa",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 328.426629750435,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -134584.97
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 413.8075627211475,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -161340.12
+            }
+          }
+        },
+        "NIFTY|EN403:0004:BASE": {
+          "file": "NIFTY-EN403-0004-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "0de3808e84c622c71ca540d24dc7168b610122b22e46d3e5df07b0916db028dd",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 324.5565712707648,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -101004.95
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 408.19684426738183,
+              "fit_days": 157,
+              "fit_status": {
+                "BASE": 157
+              },
+              "top_actions": 1674,
+              "top_net": -119412.32
+            }
+          }
+        },
+        "NIFTY|EN403:0004:ENDPOINT": {
+          "file": "NIFTY-EN403-0004-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "dc3bd3ae5fc239b6c279442e11723b8331f8133ec677402326e0b31c9c0393c7",
+          "stats": {
+            "adverse": {
+              "actions": 8058,
+              "conditional_rmse": 326.954737811299,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -107117.83
+            },
+            "ordinary": {
+              "actions": 8058,
+              "conditional_rmse": 412.2513733594778,
+              "fit_days": 157,
+              "fit_status": {
+                "READY": 157
+              },
+              "top_actions": 1674,
+              "top_net": -141016.48
+            }
+          }
+        },
+        "SENSEX|EN403:0001": {
+          "file": "SENSEX-EN403-0001.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "e4d8927e25efb47fe8243691e371b1bd95b85223bfd3a963d5e2f3218bd8e87b",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 316.00384559468404,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -14293.75
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 348.69335488548575,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -6295.43
+            }
+          }
+        },
+        "SENSEX|EN403:0001:BASE": {
+          "file": "SENSEX-EN403-0001-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "6ae35c3f078cc30198427e2024b77eee6fe2ff77f1eca93e6b8239aaf0f8a997",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 315.03338712688804,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -13803.07
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 348.51850769218305,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -13723.97
+            }
+          }
+        },
+        "SENSEX|EN403:0001:ENDPOINT": {
+          "file": "SENSEX-EN403-0001-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "570a256a7260984e4d34463328eabd5a6103d7772179430d1e52ade8dd3abacb",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 315.81964681916395,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -14620.24
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 348.720004474265,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -5604.91
+            }
+          }
+        },
+        "SENSEX|EN403:0002": {
+          "file": "SENSEX-EN403-0002.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "ba5f7513518176caeb10b20df0790224fc73eecd0271f6f24ba7251ea6dbbbff",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 337.2627026243739,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -9038.32
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 377.31536855898196,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -5028.9
+            }
+          }
+        },
+        "SENSEX|EN403:0002:BASE": {
+          "file": "SENSEX-EN403-0002-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "8400b6cd5505e16789fc44b3cbbd4299c4ea06ab0111e1188d31a629a98f4f3f",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 340.1957364480123,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -12192.14
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 380.6493509720671,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -12830.65
+            }
+          }
+        },
+        "SENSEX|EN403:0002:ENDPOINT": {
+          "file": "SENSEX-EN403-0002-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "4d31f1a68290d26d521d9f61ae1a60388790e5286fb5f9d53a031355699de3cd",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 338.81110858666966,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -7078.37
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 378.412824882613,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -4007.56
+            }
+          }
+        },
+        "SENSEX|EN403:0003": {
+          "file": "SENSEX-EN403-0003.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "89a2a43ce05363051e7a0dc26e0b59ceae3d3d27b913e4999d144a47b3d92dac",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 323.00597989448175,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -12148.33
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 359.38670529287367,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -6210.79
+            }
+          }
+        },
+        "SENSEX|EN403:0003:BASE": {
+          "file": "SENSEX-EN403-0003-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "84a52117f6ccd606943f604935a409024d88fc9a71d1a09edd6d93237675fb76",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 322.34931819811845,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -13730.19
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 359.39479975659094,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -14689.15
+            }
+          }
+        },
+        "SENSEX|EN403:0003:ENDPOINT": {
+          "file": "SENSEX-EN403-0003-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "9c4c265ac1e3cc3e5e43b7d67852630038a452ec7263e7baf53d878766fa91b7",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 322.87057314964466,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -10137.27
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 359.41791083397686,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -4611.97
+            }
+          }
+        },
+        "SENSEX|EN403:0004": {
+          "file": "SENSEX-EN403-0004.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "7b4c63241e9a23897baf3ea50baa7c8d299eda3ba036fd925ed1feb7f9b03992",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 350.24761642551914,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -5722.6
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 397.5590582887488,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": -1207.2
+            }
+          }
+        },
+        "SENSEX|EN403:0004:BASE": {
+          "file": "SENSEX-EN403-0004-BASE.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "800d8764fc2da5a3ea6ffe2ec0d6d7c287f9ef55c53000b66d752e7f4412a3b7",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 352.47227689656006,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -10723.86
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 401.24839075464325,
+              "fit_days": 13,
+              "fit_status": {
+                "BASE": 13
+              },
+              "top_actions": 190,
+              "top_net": -12036.16
+            }
+          }
+        },
+        "SENSEX|EN403:0004:ENDPOINT": {
+          "file": "SENSEX-EN403-0004-ENDPOINT.json.gz",
+          "proposals": {
+            "actions": 0,
+            "days": 0,
+            "rows": []
+          },
+          "reused_serial": false,
+          "scope": "Selected rows are standalone action labels without funded-book slot interactions.",
+          "sha256": "203d38f75d87e708b56aa817ef620ea9b5303a9bf95367216e72e6d23fd25d02",
+          "stats": {
+            "adverse": {
+              "actions": 918,
+              "conditional_rmse": 350.7339428811345,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": 2705.13
+            },
+            "ordinary": {
+              "actions": 918,
+              "conditional_rmse": 398.1071656686421,
+              "fit_days": 13,
+              "fit_status": {
+                "READY": 13
+              },
+              "top_actions": 190,
+              "top_net": 74.53
+            }
+          }
+        }
+      },
+      "sha256": "74f2b88ca1eae715a8c417708120878097c266a7de3bef563e7fdd3710c7fdfc"
+    }
+  },
+  "explanation": "Fitted top-ranked one-lot groups lost under both fill models. The funded-model path stays gated.",
+  "family": "EN403",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN403:0001",
+      "parameters": {
+        "horizon_minutes": 20,
+        "profit_R": 0.5
+      }
+    },
+    {
+      "id": "EN403:0002",
+      "parameters": {
+        "horizon_minutes": 20,
+        "profit_R": 1.0
+      }
+    },
+    {
+      "id": "EN403:0003",
+      "parameters": {
+        "horizon_minutes": 30,
+        "profit_R": 0.5
+      }
+    },
+    {
+      "id": "EN403:0004",
+      "parameters": {
+        "horizon_minutes": 30,
+        "profit_R": 1.0
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "ACTION_DIAGNOSTIC_FAIL"
+}
