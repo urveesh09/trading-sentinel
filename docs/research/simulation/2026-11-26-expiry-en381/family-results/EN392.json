@@ -1,0 +1,39 @@
+{
+  "evidence": {},
+  "explanation": "No sealed dated sector/component weights and receipt history.",
+  "family": "EN392",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN392:0001",
+      "parameters": {
+        "propagation_minutes": 2,
+        "sector_count": 2
+      }
+    },
+    {
+      "id": "EN392:0002",
+      "parameters": {
+        "propagation_minutes": 4,
+        "sector_count": 2
+      }
+    },
+    {
+      "id": "EN392:0003",
+      "parameters": {
+        "propagation_minutes": 2,
+        "sector_count": 3
+      }
+    },
+    {
+      "id": "EN392:0004",
+      "parameters": {
+        "propagation_minutes": 4,
+        "sector_count": 3
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}
