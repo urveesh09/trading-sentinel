@@ -1,0 +1,39 @@
+{
+  "evidence": {},
+  "explanation": "No sealed point-in-time weighted components at the required independent-date support.",
+  "family": "EN391",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN391:0001",
+      "parameters": {
+        "clock_minutes": 1,
+        "incremental_weight_share": 0.15
+      }
+    },
+    {
+      "id": "EN391:0002",
+      "parameters": {
+        "clock_minutes": 3,
+        "incremental_weight_share": 0.15
+      }
+    },
+    {
+      "id": "EN391:0003",
+      "parameters": {
+        "clock_minutes": 1,
+        "incremental_weight_share": 0.25
+      }
+    },
+    {
+      "id": "EN391:0004",
+      "parameters": {
+        "clock_minutes": 3,
+        "incremental_weight_share": 0.25
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}
