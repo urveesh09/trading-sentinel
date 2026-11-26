@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN400_RESULT37 -->
+## November 26 EN400 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN400.json. PARTIAL_COVERAGE. 151 complete NIFTY opening windows were scored. SENSEX had none.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN399_RESULT37 -->
 ## November 26 EN399 research receipt
 

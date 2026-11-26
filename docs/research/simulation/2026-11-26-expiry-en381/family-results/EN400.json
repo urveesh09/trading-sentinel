@@ -1,0 +1,5363 @@
+{
+  "evidence": {
+    "morning-results.json": {
+      "rows": {
+        "NIFTY|EN400:0001|AFTERNOON|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 18,
+              "common_calendar_net": 3109.09,
+              "exits": {
+                "HORIZON37": 9,
+                "STOP": 4,
+                "STRUCTURE": 3,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -120.68375000000002,
+              "fees": 881.97,
+              "funded_days": 17,
+              "gross": 3662.75,
+              "losing_days": 10,
+              "net": 2780.78,
+              "nonfills": 9,
+              "unresolved": 0,
+              "verified_orders": 36,
+              "without_best_2": -928.98,
+              "years": {
+                "2023": -220.71,
+                "2024": 2614.8399999999997,
+                "2025": 386.65
+              }
+            },
+            "catastrophe": {
+              "buys": 12,
+              "common_calendar_net": 53.41,
+              "exits": {
+                "HORIZON37": 4,
+                "STOP": 4,
+                "STRUCTURE": 3,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -136.25375000000003,
+              "fees": 582.74,
+              "funded_days": 12,
+              "gross": 299.0,
+              "losing_days": 9,
+              "net": -283.74,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 24,
+              "without_best_2": -2177.25,
+              "years": {
+                "2023": -538.16,
+                "2024": -385.3,
+                "2025": 639.72
+              }
+            },
+            "initial_plus1": {
+              "buys": 13,
+              "common_calendar_net": 1260.61,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 3,
+                "STRUCTURE": 4,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -104.46124999999999,
+              "fees": 633.81,
+              "funded_days": 13,
+              "gross": 1605.5,
+              "losing_days": 10,
+              "net": 971.69,
+              "nonfills": 14,
+              "unresolved": 0,
+              "verified_orders": 26,
+              "without_best_2": -1473.83,
+              "years": {
+                "2023": -44.939999999999955,
+                "2024": -54.81999999999999,
+                "2025": 1071.4499999999996
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 23,
+              "common_calendar_net": 2894.07,
+              "exits": {
+                "HORIZON37": 11,
+                "STOP": 6,
+                "STRUCTURE": 3,
+                "TRAIL": 3
+              },
+              "expected_shortfall": -156.13125000000002,
+              "fees": 1126.29,
+              "funded_days": 22,
+              "gross": 3757.0,
+              "losing_days": 13,
+              "net": 2630.71,
+              "nonfills": 3,
+              "unresolved": 0,
+              "verified_orders": 46,
+              "without_best_2": -1189.42,
+              "years": {
+                "2023": -175.46,
+                "2024": 2773.1800000000003,
+                "2025": 32.98999999999998
+              }
+            },
+            "participation_05": {
+              "buys": 18,
+              "common_calendar_net": 3109.09,
+              "exits": {
+                "HORIZON37": 9,
+                "STOP": 4,
+                "STRUCTURE": 3,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -120.68375000000002,
+              "fees": 881.97,
+              "funded_days": 17,
+              "gross": 3662.75,
+              "losing_days": 10,
+              "net": 2780.78,
+              "nonfills": 9,
+              "unresolved": 0,
+              "verified_orders": 36,
+              "without_best_2": -928.98,
+              "years": {
+                "2023": -220.71,
+                "2024": 2614.8399999999997,
+                "2025": 386.65
+              }
+            },
+            "sell_plus1": {
+              "buys": 18,
+              "common_calendar_net": 4254.14,
+              "exits": {
+                "HORIZON37": 9,
+                "STOP": 4,
+                "STRUCTURE": 3,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -139.15812499999998,
+              "fees": 883.75,
+              "funded_days": 17,
+              "gross": 4592.25,
+              "losing_days": 12,
+              "net": 3708.5,
+              "nonfills": 9,
+              "unresolved": 0,
+              "verified_orders": 36,
+              "without_best_2": -958.16,
+              "years": {
+                "2023": -392.63,
+                "2024": 2939.21,
+                "2025": 1161.9199999999998
+              }
+            },
+            "spread_plus_half": {
+              "buys": 14,
+              "common_calendar_net": 3436.65,
+              "exits": {
+                "HORIZON37": 7,
+                "STOP": 4,
+                "STRUCTURE": 3
+              },
+              "expected_shortfall": -115.63749999999999,
+              "fees": 687.22,
+              "funded_days": 13,
+              "gross": 3812.25,
+              "losing_days": 9,
+              "net": 3125.03,
+              "nonfills": 13,
+              "unresolved": 0,
+              "verified_orders": 28,
+              "without_best_2": -1301.96,
+              "years": {
+                "2023": -217.01,
+                "2024": 2348.58,
+                "2025": 993.4599999999999
+              }
+            }
+          },
+          "file": "1abbf589e473349857aaa5b4.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": 307.77,
+            "common": 17,
+            "common_adverse_net": 2473.01,
+            "common_ordinary_net": 2696.57,
+            "ordinary_only": 6,
+            "ordinary_only_net": -65.86
+          },
+          "sha256": "a5b2fad0433adbeab32e7db2e4986dfe1594b5b0b53b39910968f6564deb1164"
+        },
+        "NIFTY|EN400:0001|BASE_LEASE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 41,
+              "common_calendar_net": -5229.09,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 26
+              },
+              "expected_shortfall": -528.96875,
+              "fees": 2108.77,
+              "funded_days": 35,
+              "gross": -5287.75,
+              "losing_days": 26,
+              "net": -7396.52,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 82,
+              "without_best_2": -9273.69,
+              "years": {
+                "2023": -3146.29,
+                "2024": -3617.5299999999997,
+                "2025": -632.7
+              }
+            },
+            "catastrophe": {
+              "buys": 22,
+              "common_calendar_net": -4660.64,
+              "exits": {
+                "LEASE_END15": 1,
+                "LEASE_FLOOR15": 1,
+                "STOP": 2,
+                "STRUCTURE": 9,
+                "TIME": 9
+              },
+              "expected_shortfall": -551.6574999999999,
+              "fees": 1123.44,
+              "funded_days": 18,
+              "gross": -7332.0,
+              "losing_days": 15,
+              "net": -8455.44,
+              "nonfills": 40,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -8709.2,
+              "years": {
+                "2023": -4267.909999999999,
+                "2024": -3272.1200000000003,
+                "2025": -915.41
+              }
+            },
+            "initial_plus1": {
+              "buys": 31,
+              "common_calendar_net": -3609.28,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 16
+              },
+              "expected_shortfall": -459.293125,
+              "fees": 1593.2,
+              "funded_days": 26,
+              "gross": -3688.75,
+              "losing_days": 20,
+              "net": -5281.95,
+              "nonfills": 30,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -7159.12,
+              "years": {
+                "2023": -2248.3599999999997,
+                "2024": -2461.31,
+                "2025": -572.2800000000001
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 57,
+              "common_calendar_net": -4586.12,
+              "exits": {
+                "LEASE_END15": 1,
+                "LEASE_FLOOR15": 1,
+                "STOP": 1,
+                "STRUCTURE": 12,
+                "TIME": 42
+              },
+              "expected_shortfall": -533.8718749999999,
+              "fees": 2941.52,
+              "funded_days": 45,
+              "gross": -4728.75,
+              "losing_days": 30,
+              "net": -7670.27,
+              "nonfills": 4,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -8770.15,
+              "years": {
+                "2023": -3959.090000000001,
+                "2024": -3417.23,
+                "2025": -293.9500000000001
+              }
+            },
+            "participation_05": {
+              "buys": 41,
+              "common_calendar_net": -5229.09,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 26
+              },
+              "expected_shortfall": -528.96875,
+              "fees": 2108.77,
+              "funded_days": 35,
+              "gross": -5287.75,
+              "losing_days": 26,
+              "net": -7396.52,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 82,
+              "without_best_2": -9273.69,
+              "years": {
+                "2023": -3146.29,
+                "2024": -3617.5299999999997,
+                "2025": -632.7
+              }
+            },
+            "sell_plus1": {
+              "buys": 40,
+              "common_calendar_net": -5773.12,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 25
+              },
+              "expected_shortfall": -572.9056249999999,
+              "fees": 2055.59,
+              "funded_days": 35,
+              "gross": -5476.25,
+              "losing_days": 27,
+              "net": -7531.84,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -9615.15,
+              "years": {
+                "2023": -2821.9100000000003,
+                "2024": -3516.0699999999997,
+                "2025": -1193.8600000000001
+              }
+            },
+            "spread_plus_half": {
+              "buys": 35,
+              "common_calendar_net": -4126.39,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 21
+              },
+              "expected_shortfall": -499.13937500000003,
+              "fees": 1798.66,
+              "funded_days": 31,
+              "gross": -4579.25,
+              "losing_days": 23,
+              "net": -6377.91,
+              "nonfills": 27,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -8216.1,
+              "years": {
+                "2023": -2776.5899999999997,
+                "2024": -3008.93,
+                "2025": -592.3900000000001
+              }
+            }
+          },
+          "file": "761ca9910fe00f865dae3a2e.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -104.31,
+            "common": 40,
+            "common_adverse_net": -7292.21,
+            "common_ordinary_net": -8657.72,
+            "ordinary_only": 17,
+            "ordinary_only_net": 987.45
+          },
+          "sha256": "ae36653050372e2a39a715deec2403620d728240a9154e14dd1c9ca78d417c53"
+        },
+        "NIFTY|EN400:0001|BASE_LEASE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 41,
+              "common_calendar_net": -3479.26,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 26
+              },
+              "expected_shortfall": -292.755625,
+              "fees": 2020.44,
+              "funded_days": 35,
+              "gross": -2726.75,
+              "losing_days": 29,
+              "net": -4747.19,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 82,
+              "without_best_2": -5614.96,
+              "years": {
+                "2023": -1804.5700000000002,
+                "2024": -2455.4399999999996,
+                "2025": -487.18000000000006
+              }
+            },
+            "catastrophe": {
+              "buys": 22,
+              "common_calendar_net": -2752.83,
+              "exits": {
+                "STOP": 2,
+                "STRUCTURE": 9,
+                "TIME": 11
+              },
+              "expected_shortfall": -297.27187499999997,
+              "fees": 1080.51,
+              "funded_days": 18,
+              "gross": -3568.5,
+              "losing_days": 15,
+              "net": -4649.01,
+              "nonfills": 40,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -4751.1,
+              "years": {
+                "2023": -2156.33,
+                "2024": -2036.1200000000001,
+                "2025": -456.56000000000006
+              }
+            },
+            "initial_plus1": {
+              "buys": 31,
+              "common_calendar_net": -2384.77,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 16
+              },
+              "expected_shortfall": -261.70375000000007,
+              "fees": 1526.0,
+              "funded_days": 26,
+              "gross": -1956.5,
+              "losing_days": 22,
+              "net": -3482.5,
+              "nonfills": 30,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -4350.27,
+              "years": {
+                "2023": -1432.78,
+                "2024": -1696.5499999999997,
+                "2025": -353.16999999999996
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 57,
+              "common_calendar_net": -3011.24,
+              "exits": {
+                "LEASE_END15": 1,
+                "STOP": 1,
+                "STRUCTURE": 12,
+                "TIME": 43
+              },
+              "expected_shortfall": -293.95187500000003,
+              "fees": 2814.21,
+              "funded_days": 45,
+              "gross": -1738.75,
+              "losing_days": 32,
+              "net": -4552.96,
+              "nonfills": 4,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -5536.0,
+              "years": {
+                "2023": -2026.3899999999999,
+                "2024": -2284.81,
+                "2025": -241.76
+              }
+            },
+            "participation_05": {
+              "buys": 41,
+              "common_calendar_net": -3479.26,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 26
+              },
+              "expected_shortfall": -292.755625,
+              "fees": 2020.44,
+              "funded_days": 35,
+              "gross": -2726.75,
+              "losing_days": 29,
+              "net": -4747.19,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 82,
+              "without_best_2": -5614.96,
+              "years": {
+                "2023": -1804.5700000000002,
+                "2024": -2455.4399999999996,
+                "2025": -487.18000000000006
+              }
+            },
+            "sell_plus1": {
+              "buys": 40,
+              "common_calendar_net": -3730.94,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 13,
+                "TIME": 25
+              },
+              "expected_shortfall": -312.50875,
+              "fees": 1970.25,
+              "funded_days": 35,
+              "gross": -2827.5,
+              "losing_days": 29,
+              "net": -4797.75,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -5792.2,
+              "years": {
+                "2023": -1645.6200000000003,
+                "2024": -2463.83,
+                "2025": -688.3
+              }
+            },
+            "spread_plus_half": {
+              "buys": 35,
+              "common_calendar_net": -2692.03,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 21
+              },
+              "expected_shortfall": -272.64750000000004,
+              "fees": 1726.13,
+              "funded_days": 31,
+              "gross": -2242.5,
+              "losing_days": 25,
+              "net": -3968.63,
+              "nonfills": 27,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -4816.92,
+              "years": {
+                "2023": -1562.7399999999998,
+                "2024": -2025.5699999999997,
+                "2025": -380.31999999999994
+              }
+            }
+          },
+          "file": "682258b99149f116bfb4968e.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -75.75,
+            "common": 40,
+            "common_adverse_net": -4671.44,
+            "common_ordinary_net": -5324.99,
+            "ordinary_only": 17,
+            "ordinary_only_net": 772.03
+          },
+          "sha256": "cf8c5e107a4168dd7c8baf1fead42e2050cdc32c06e5f78dd0d0449fd4cc129a"
+        },
+        "NIFTY|EN400:0001|CONTINUATION|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 47,
+              "common_calendar_net": -3181.54,
+              "exits": {
+                "HORIZON37": 23,
+                "STOP": 7,
+                "STRUCTURE": 16,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -420.99687500000005,
+              "fees": 2322.44,
+              "funded_days": 40,
+              "gross": -1836.25,
+              "losing_days": 28,
+              "net": -4158.69,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -6290.49,
+              "years": {
+                "2023": -459.39,
+                "2024": -606.79,
+                "2025": -3092.5099999999998
+              }
+            },
+            "catastrophe": {
+              "buys": 23,
+              "common_calendar_net": -2158.73,
+              "exits": {
+                "HORIZON37": 9,
+                "STOP": 3,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -329.35624999999993,
+              "fees": 1126.86,
+              "funded_days": 23,
+              "gross": -4017.0,
+              "losing_days": 19,
+              "net": -5143.86,
+              "nonfills": 39,
+              "unresolved": 0,
+              "verified_orders": 46,
+              "without_best_2": -5532.2,
+              "years": {
+                "2023": -2985.13,
+                "2024": -786.35,
+                "2025": -1372.38
+              }
+            },
+            "initial_plus1": {
+              "buys": 32,
+              "common_calendar_net": -3226.86,
+              "exits": {
+                "HORIZON37": 13,
+                "STOP": 5,
+                "STRUCTURE": 14
+              },
+              "expected_shortfall": -354.21437499999996,
+              "fees": 1573.85,
+              "funded_days": 30,
+              "gross": -3064.75,
+              "losing_days": 24,
+              "net": -4638.6,
+              "nonfills": 30,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -5957.17,
+              "years": {
+                "2023": -1411.7399999999998,
+                "2024": -1443.84,
+                "2025": -1783.02
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 55,
+              "common_calendar_net": -4062.91,
+              "exits": {
+                "HORIZON37": 28,
+                "STOP": 10,
+                "STRUCTURE": 16,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -481.86125000000004,
+              "fees": 2719.57,
+              "funded_days": 45,
+              "gross": -1976.0,
+              "losing_days": 29,
+              "net": -4695.57,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 110,
+              "without_best_2": -6733.35,
+              "years": {
+                "2023": -75.94000000000017,
+                "2024": -1443.1800000000003,
+                "2025": -3176.45
+              }
+            },
+            "participation_05": {
+              "buys": 47,
+              "common_calendar_net": -3181.54,
+              "exits": {
+                "HORIZON37": 23,
+                "STOP": 7,
+                "STRUCTURE": 16,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -420.99687500000005,
+              "fees": 2322.44,
+              "funded_days": 40,
+              "gross": -1836.25,
+              "losing_days": 28,
+              "net": -4158.69,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -6290.49,
+              "years": {
+                "2023": -459.39,
+                "2024": -606.79,
+                "2025": -3092.5099999999998
+              }
+            },
+            "sell_plus1": {
+              "buys": 47,
+              "common_calendar_net": -3908.13,
+              "exits": {
+                "HORIZON37": 23,
+                "STOP": 7,
+                "STRUCTURE": 16,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -437.99812499999996,
+              "fees": 2320.33,
+              "funded_days": 40,
+              "gross": -2921.75,
+              "losing_days": 28,
+              "net": -5242.08,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -6952.19,
+              "years": {
+                "2023": -861.6000000000003,
+                "2024": -1083.63,
+                "2025": -3296.85
+              }
+            },
+            "spread_plus_half": {
+              "buys": 40,
+              "common_calendar_net": -2506.16,
+              "exits": {
+                "HORIZON37": 20,
+                "STOP": 6,
+                "STRUCTURE": 14
+              },
+              "expected_shortfall": -380.7700000000001,
+              "fees": 1973.9,
+              "funded_days": 36,
+              "gross": -1342.25,
+              "losing_days": 25,
+              "net": -3316.15,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -5451.22,
+              "years": {
+                "2023": -809.9900000000001,
+                "2024": 119.11999999999996,
+                "2025": -2625.28
+              }
+            }
+          },
+          "file": "ac9ef3b3dcc17e6998d4c06a.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -240.54,
+            "common": 46,
+            "common_adverse_net": -3918.15,
+            "common_ordinary_net": -3958.15,
+            "ordinary_only": 9,
+            "ordinary_only_net": -737.42
+          },
+          "sha256": "be0ae0801a6d1975fae4040bfa833fe260850b1a25efb274c23b045e1ec55178"
+        },
+        "NIFTY|EN400:0001|H_SAFE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 40,
+              "common_calendar_net": -5559.04,
+              "exits": {
+                "HORIZON37": 22,
+                "STOP": 3,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -653.7181250000001,
+              "fees": 2062.03,
+              "funded_days": 35,
+              "gross": -2125.5,
+              "losing_days": 27,
+              "net": -4187.53,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -9093.46,
+              "years": {
+                "2023": 392.6499999999993,
+                "2024": -2426.1800000000003,
+                "2025": -2154.0000000000005
+              }
+            },
+            "catastrophe": {
+              "buys": 22,
+              "common_calendar_net": -2912.26,
+              "exits": {
+                "HORIZON37": 11,
+                "STOP": 2,
+                "STRUCTURE": 9
+              },
+              "expected_shortfall": -596.91625,
+              "fees": 1125.51,
+              "funded_days": 18,
+              "gross": -6256.25,
+              "losing_days": 15,
+              "net": -7381.76,
+              "nonfills": 40,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -9192.73,
+              "years": {
+                "2023": -4942.61,
+                "2024": -2607.15,
+                "2025": 167.99999999999994
+              }
+            },
+            "initial_plus1": {
+              "buys": 31,
+              "common_calendar_net": -2960.5,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 1,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -469.28374999999994,
+              "fees": 1603.63,
+              "funded_days": 26,
+              "gross": 1761.5,
+              "losing_days": 21,
+              "net": 157.87,
+              "nonfills": 30,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -5779.59,
+              "years": {
+                "2023": 2542.6799999999994,
+                "2024": -1909.85,
+                "2025": -474.96000000000004
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 54,
+              "common_calendar_net": -1172.83,
+              "exits": {
+                "HORIZON37": 35,
+                "STOP": 3,
+                "STRUCTURE": 16
+              },
+              "expected_shortfall": -680.91375,
+              "fees": 2800.56,
+              "funded_days": 45,
+              "gross": 3477.5,
+              "losing_days": 30,
+              "net": 676.94,
+              "nonfills": 3,
+              "unresolved": 0,
+              "verified_orders": 108,
+              "without_best_2": -4462.58,
+              "years": {
+                "2023": 974.8300000000007,
+                "2024": -2439.9799999999996,
+                "2025": 2142.09
+              }
+            },
+            "participation_05": {
+              "buys": 40,
+              "common_calendar_net": -5559.04,
+              "exits": {
+                "HORIZON37": 22,
+                "STOP": 3,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -653.7181250000001,
+              "fees": 2062.03,
+              "funded_days": 35,
+              "gross": -2125.5,
+              "losing_days": 27,
+              "net": -4187.53,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -9093.46,
+              "years": {
+                "2023": 392.6499999999993,
+                "2024": -2426.1800000000003,
+                "2025": -2154.0000000000005
+              }
+            },
+            "sell_plus1": {
+              "buys": 40,
+              "common_calendar_net": -6827.31,
+              "exits": {
+                "HORIZON37": 22,
+                "STOP": 3,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -695.8856250000001,
+              "fees": 2061.75,
+              "funded_days": 35,
+              "gross": -2252.25,
+              "losing_days": 26,
+              "net": -4314.0,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -10621.23,
+              "years": {
+                "2023": 1450.1200000000001,
+                "2024": -3373.32,
+                "2025": -2390.7999999999997
+              }
+            },
+            "spread_plus_half": {
+              "buys": 35,
+              "common_calendar_net": -2582.35,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 1,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -567.8725000000001,
+              "fees": 1808.02,
+              "funded_days": 31,
+              "gross": 292.5,
+              "losing_days": 23,
+              "net": -1515.52,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -6395.45,
+              "years": {
+                "2023": 541.7599999999999,
+                "2024": -1666.0,
+                "2025": -391.2799999999998
+              }
+            }
+          },
+          "file": "7a162df217b9baa89f78655b.json.gz",
+          "matched_fills": {
+            "adverse_only": 2,
+            "adverse_only_net": -65.61,
+            "common": 38,
+            "common_adverse_net": -4121.92,
+            "common_ordinary_net": -3239.23,
+            "ordinary_only": 16,
+            "ordinary_only_net": 3916.17
+          },
+          "sha256": "8c555091db8521598930e6371637ae5894daf06e3da155589d77de6d46cd11f9"
+        },
+        "NIFTY|EN400:0001|H_SAFE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 40,
+              "common_calendar_net": -1476.49,
+              "exits": {
+                "HORIZON37": 22,
+                "STOP": 3,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -315.2275,
+              "fees": 1977.62,
+              "funded_days": 35,
+              "gross": 1027.0,
+              "losing_days": 27,
+              "net": -950.62,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -3522.9,
+              "years": {
+                "2023": -10.769999999999982,
+                "2024": -138.0400000000002,
+                "2025": -801.81
+              }
+            },
+            "catastrophe": {
+              "buys": 22,
+              "common_calendar_net": -1088.78,
+              "exits": {
+                "HORIZON37": 11,
+                "STOP": 2,
+                "STRUCTURE": 9
+              },
+              "expected_shortfall": -297.365,
+              "fees": 1083.06,
+              "funded_days": 18,
+              "gross": -2239.25,
+              "losing_days": 15,
+              "net": -3322.31,
+              "nonfills": 40,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -4626.08,
+              "years": {
+                "2023": -2493.68,
+                "2024": -897.56,
+                "2025": 68.92999999999998
+              }
+            },
+            "initial_plus1": {
+              "buys": 31,
+              "common_calendar_net": -996.44,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 1,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -246.94562499999998,
+              "fees": 1533.33,
+              "funded_days": 26,
+              "gross": 1859.0,
+              "losing_days": 21,
+              "net": 325.67,
+              "nonfills": 30,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -2700.49,
+              "years": {
+                "2023": 987.0600000000002,
+                "2024": -327.68999999999994,
+                "2025": -333.7000000000001
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 54,
+              "common_calendar_net": 584.19,
+              "exits": {
+                "HORIZON37": 35,
+                "STOP": 3,
+                "STRUCTURE": 16
+              },
+              "expected_shortfall": -329.59625000000005,
+              "fees": 2676.48,
+              "funded_days": 45,
+              "gross": 4231.5,
+              "losing_days": 30,
+              "net": 1555.02,
+              "nonfills": 3,
+              "unresolved": 0,
+              "verified_orders": 108,
+              "without_best_2": -1227.99,
+              "years": {
+                "2023": 486.15999999999997,
+                "2024": -38.79000000000019,
+                "2025": 1107.6500000000003
+              }
+            },
+            "participation_05": {
+              "buys": 40,
+              "common_calendar_net": -1476.49,
+              "exits": {
+                "HORIZON37": 22,
+                "STOP": 3,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -315.2275,
+              "fees": 1977.62,
+              "funded_days": 35,
+              "gross": 1027.0,
+              "losing_days": 27,
+              "net": -950.62,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -3522.9,
+              "years": {
+                "2023": -10.769999999999982,
+                "2024": -138.0400000000002,
+                "2025": -801.81
+              }
+            },
+            "sell_plus1": {
+              "buys": 40,
+              "common_calendar_net": -2326.37,
+              "exits": {
+                "HORIZON37": 22,
+                "STOP": 3,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -344.4956250000001,
+              "fees": 1977.06,
+              "funded_days": 35,
+              "gross": 731.25,
+              "losing_days": 28,
+              "net": -1245.81,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -4352.21,
+              "years": {
+                "2023": 501.7500000000001,
+                "2024": -838.71,
+                "2025": -908.8499999999998
+              }
+            },
+            "spread_plus_half": {
+              "buys": 35,
+              "common_calendar_net": -239.77,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 1,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -289.13,
+              "fees": 1734.11,
+              "funded_days": 31,
+              "gross": 1901.25,
+              "losing_days": 23,
+              "net": 167.14,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -2385.65,
+              "years": {
+                "2023": 120.76999999999998,
+                "2024": 355.33000000000004,
+                "2025": -308.9600000000001
+              }
+            }
+          },
+          "file": "2af34ad3009bfb5df8bbcdb5.json.gz",
+          "matched_fills": {
+            "adverse_only": 2,
+            "adverse_only_net": -80.0,
+            "common": 38,
+            "common_adverse_net": -870.62,
+            "common_ordinary_net": -460.09,
+            "ordinary_only": 16,
+            "ordinary_only_net": 2015.11
+          },
+          "sha256": "58ec791bbf2a20994f9f5ad76c1129b6df037702a87ffc9f0b1221e6b239039f"
+        },
+        "NIFTY|EN400:0001|RANDOM_SIDE|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 39,
+              "common_calendar_net": -2370.41,
+              "exits": {
+                "HORIZON37": 23,
+                "STOP": 3,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -339.72312500000004,
+              "fees": 1926.51,
+              "funded_days": 34,
+              "gross": 471.25,
+              "losing_days": 25,
+              "net": -1455.26,
+              "nonfills": 22,
+              "unresolved": 0,
+              "verified_orders": 78,
+              "without_best_2": -3941.42,
+              "years": {
+                "2023": 1432.91,
+                "2024": -1813.62,
+                "2025": -1074.55
+              }
+            },
+            "catastrophe": {
+              "buys": 19,
+              "common_calendar_net": -1704.62,
+              "exits": {
+                "HORIZON37": 8,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -267.200625,
+              "fees": 931.36,
+              "funded_days": 18,
+              "gross": -2772.25,
+              "losing_days": 14,
+              "net": -3703.61,
+              "nonfills": 45,
+              "unresolved": 0,
+              "verified_orders": 38,
+              "without_best_2": -4234.55,
+              "years": {
+                "2023": -1998.9899999999998,
+                "2024": -1608.95,
+                "2025": -95.67000000000002
+              }
+            },
+            "initial_plus1": {
+              "buys": 25,
+              "common_calendar_net": -2667.14,
+              "exits": {
+                "HORIZON37": 13,
+                "STOP": 2,
+                "STRUCTURE": 10
+              },
+              "expected_shortfall": -292.2925,
+              "fees": 1232.03,
+              "funded_days": 24,
+              "gross": -65.0,
+              "losing_days": 18,
+              "net": -1297.03,
+              "nonfills": 37,
+              "unresolved": 0,
+              "verified_orders": 50,
+              "without_best_2": -4218.54,
+              "years": {
+                "2023": 1370.11,
+                "2024": -2243.72,
+                "2025": -423.42
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 55,
+              "common_calendar_net": -1795.64,
+              "exits": {
+                "HORIZON37": 34,
+                "STOP": 7,
+                "STRUCTURE": 14
+              },
+              "expected_shortfall": -417.32937499999997,
+              "fees": 2723.88,
+              "funded_days": 45,
+              "gross": 2470.0,
+              "losing_days": 29,
+              "net": -253.88,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 110,
+              "without_best_2": -2863.34,
+              "years": {
+                "2023": 2098.48,
+                "2024": -2900.9100000000003,
+                "2025": 548.5500000000001
+              }
+            },
+            "participation_05": {
+              "buys": 39,
+              "common_calendar_net": -2370.41,
+              "exits": {
+                "HORIZON37": 23,
+                "STOP": 3,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -339.72312500000004,
+              "fees": 1926.51,
+              "funded_days": 34,
+              "gross": 471.25,
+              "losing_days": 25,
+              "net": -1455.26,
+              "nonfills": 22,
+              "unresolved": 0,
+              "verified_orders": 78,
+              "without_best_2": -3941.42,
+              "years": {
+                "2023": 1432.91,
+                "2024": -1813.62,
+                "2025": -1074.55
+              }
+            },
+            "sell_plus1": {
+              "buys": 39,
+              "common_calendar_net": -3239.74,
+              "exits": {
+                "HORIZON37": 23,
+                "STOP": 3,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -371.55187500000005,
+              "fees": 1925.6,
+              "funded_days": 34,
+              "gross": -3.25,
+              "losing_days": 25,
+              "net": -1928.85,
+              "nonfills": 22,
+              "unresolved": 0,
+              "verified_orders": 78,
+              "without_best_2": -5035.25,
+              "years": {
+                "2023": 1783.2400000000002,
+                "2024": -2511.04,
+                "2025": -1201.0500000000002
+              }
+            },
+            "spread_plus_half": {
+              "buys": 32,
+              "common_calendar_net": -2032.61,
+              "exits": {
+                "HORIZON37": 19,
+                "STOP": 3,
+                "STRUCTURE": 10
+              },
+              "expected_shortfall": -309.32687500000003,
+              "fees": 1580.84,
+              "funded_days": 29,
+              "gross": 952.25,
+              "losing_days": 21,
+              "net": -628.59,
+              "nonfills": 30,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -3101.76,
+              "years": {
+                "2023": 1404.0199999999998,
+                "2024": -1393.0800000000002,
+                "2025": -639.5300000000001
+              }
+            }
+          },
+          "file": "5b0ede9f86bf82baee63ffd2.json.gz",
+          "matched_fills": {
+            "adverse_only": 2,
+            "adverse_only_net": -374.2,
+            "common": 37,
+            "common_adverse_net": -1081.06,
+            "common_ordinary_net": -903.22,
+            "ordinary_only": 18,
+            "ordinary_only_net": 649.34
+          },
+          "sha256": "2cb4f27c3133f0255b01808478a2279936ed0715dabfd0ea82523eac3397dbc2"
+        },
+        "NIFTY|EN400:0002|AFTERNOON|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 16,
+              "common_calendar_net": -1206.03,
+              "exits": {
+                "HORIZON37": 4,
+                "STOP": 6,
+                "STRUCTURE": 1,
+                "TRAIL": 5
+              },
+              "expected_shortfall": -169.46937499999999,
+              "fees": 780.63,
+              "funded_days": 15,
+              "gross": -624.0,
+              "losing_days": 11,
+              "net": -1404.63,
+              "nonfills": 5,
+              "unresolved": 0,
+              "verified_orders": 32,
+              "without_best_2": -2419.47,
+              "years": {
+                "2023": 324.87000000000006,
+                "2024": -1963.2300000000002,
+                "2025": 233.73
+              }
+            },
+            "catastrophe": {
+              "buys": 9,
+              "common_calendar_net": -2883.15,
+              "exits": {
+                "STOP": 5,
+                "STRUCTURE": 2,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -193.60750000000002,
+              "fees": 435.97,
+              "funded_days": 8,
+              "gross": -2661.75,
+              "losing_days": 8,
+              "net": -3097.72,
+              "nonfills": 13,
+              "unresolved": 0,
+              "verified_orders": 18,
+              "without_best_2": -3097.72,
+              "years": {
+                "2023": -214.57,
+                "2024": -2883.15,
+                "2025": 0.0
+              }
+            },
+            "initial_plus1": {
+              "buys": 12,
+              "common_calendar_net": -666.65,
+              "exits": {
+                "HORIZON37": 3,
+                "STOP": 3,
+                "STRUCTURE": 3,
+                "TRAIL": 3
+              },
+              "expected_shortfall": -127.4225,
+              "fees": 585.44,
+              "funded_days": 11,
+              "gross": -204.75,
+              "losing_days": 8,
+              "net": -790.19,
+              "nonfills": 10,
+              "unresolved": 0,
+              "verified_orders": 24,
+              "without_best_2": -1805.03,
+              "years": {
+                "2023": 625.8000000000001,
+                "2024": -1649.72,
+                "2025": 233.73
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 20,
+              "common_calendar_net": -3237.36,
+              "exits": {
+                "HORIZON37": 6,
+                "STOP": 9,
+                "STRUCTURE": 2,
+                "TRAIL": 3
+              },
+              "expected_shortfall": -251.50312499999998,
+              "fees": 972.66,
+              "funded_days": 19,
+              "gross": -2639.0,
+              "losing_days": 17,
+              "net": -3611.66,
+              "nonfills": 0,
+              "unresolved": 0,
+              "verified_orders": 40,
+              "without_best_2": -4033.12,
+              "years": {
+                "2023": -392.5,
+                "2024": -2521.4799999999996,
+                "2025": -697.6800000000001
+              }
+            },
+            "participation_05": {
+              "buys": 16,
+              "common_calendar_net": -1206.03,
+              "exits": {
+                "HORIZON37": 4,
+                "STOP": 6,
+                "STRUCTURE": 1,
+                "TRAIL": 5
+              },
+              "expected_shortfall": -169.46937499999999,
+              "fees": 780.63,
+              "funded_days": 15,
+              "gross": -624.0,
+              "losing_days": 11,
+              "net": -1404.63,
+              "nonfills": 5,
+              "unresolved": 0,
+              "verified_orders": 32,
+              "without_best_2": -2419.47,
+              "years": {
+                "2023": 324.87000000000006,
+                "2024": -1963.2300000000002,
+                "2025": 233.73
+              }
+            },
+            "sell_plus1": {
+              "buys": 16,
+              "common_calendar_net": -1034.11,
+              "exits": {
+                "HORIZON37": 4,
+                "STOP": 6,
+                "STRUCTURE": 1,
+                "TRAIL": 5
+              },
+              "expected_shortfall": -172.94000000000003,
+              "fees": 781.86,
+              "funded_days": 15,
+              "gross": 16.25,
+              "losing_days": 10,
+              "net": -765.61,
+              "nonfills": 5,
+              "unresolved": 0,
+              "verified_orders": 32,
+              "without_best_2": -2331.89,
+              "years": {
+                "2023": 1057.97,
+                "2024": -1843.2199999999998,
+                "2025": 19.64
+              }
+            },
+            "spread_plus_half": {
+              "buys": 15,
+              "common_calendar_net": -1211.33,
+              "exits": {
+                "HORIZON37": 4,
+                "STOP": 6,
+                "STRUCTURE": 1,
+                "TRAIL": 4
+              },
+              "expected_shortfall": -164.298125,
+              "fees": 730.36,
+              "funded_days": 14,
+              "gross": -617.5,
+              "losing_days": 10,
+              "net": -1347.86,
+              "nonfills": 7,
+              "unresolved": 0,
+              "verified_orders": 30,
+              "without_best_2": -2349.72,
+              "years": {
+                "2023": 377.17,
+                "2024": -1952.2700000000002,
+                "2025": 227.24
+              }
+            }
+          },
+          "file": "1cefad1e7be1d4a143e32a13.json.gz",
+          "matched_fills": {
+            "adverse_only": 0,
+            "adverse_only_net": 0,
+            "common": 16,
+            "common_adverse_net": -1404.63,
+            "common_ordinary_net": -2537.27,
+            "ordinary_only": 4,
+            "ordinary_only_net": -1074.39
+          },
+          "sha256": "1b23d5a58a20ebeac1400a726faa27c33dabc5654d7b42b7b83ffd051a1d1120"
+        },
+        "NIFTY|EN400:0002|BASE_LEASE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 30,
+              "common_calendar_net": -4219.56,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 22
+              },
+              "expected_shortfall": -449.208125,
+              "fees": 1536.93,
+              "funded_days": 24,
+              "gross": -4325.75,
+              "losing_days": 18,
+              "net": -5862.68,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -6864.14,
+              "years": {
+                "2023": -1643.1200000000001,
+                "2024": -2815.1699999999996,
+                "2025": -1404.39
+              }
+            },
+            "catastrophe": {
+              "buys": 17,
+              "common_calendar_net": -5010.32,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 9
+              },
+              "expected_shortfall": -449.38374999999996,
+              "fees": 866.11,
+              "funded_days": 16,
+              "gross": -5759.0,
+              "losing_days": 15,
+              "net": -6625.11,
+              "nonfills": 31,
+              "unresolved": 0,
+              "verified_orders": 34,
+              "without_best_2": -7190.14,
+              "years": {
+                "2023": -1614.79,
+                "2024": -2869.3900000000003,
+                "2025": -2140.93
+              }
+            },
+            "initial_plus1": {
+              "buys": 22,
+              "common_calendar_net": -2629.82,
+              "exits": {
+                "STRUCTURE": 5,
+                "TIME": 17
+              },
+              "expected_shortfall": -316.23374999999993,
+              "fees": 1127.29,
+              "funded_days": 19,
+              "gross": -3081.0,
+              "losing_days": 15,
+              "net": -4208.29,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -4981.83,
+              "years": {
+                "2023": -1578.4699999999998,
+                "2024": -1178.38,
+                "2025": -1451.4400000000003
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 43,
+              "common_calendar_net": -1916.22,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "LEASE_FLOOR15": 2,
+                "STOP": 1,
+                "STRUCTURE": 9,
+                "TIME": 29
+              },
+              "expected_shortfall": -438.5718750000001,
+              "fees": 2218.72,
+              "funded_days": 33,
+              "gross": -1345.5,
+              "losing_days": 19,
+              "net": -3564.22,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 86,
+              "without_best_2": -4897.1,
+              "years": {
+                "2023": -1648.000000000001,
+                "2024": -2713.65,
+                "2025": 797.4300000000001
+              }
+            },
+            "participation_05": {
+              "buys": 30,
+              "common_calendar_net": -4219.56,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 22
+              },
+              "expected_shortfall": -449.208125,
+              "fees": 1536.93,
+              "funded_days": 24,
+              "gross": -4325.75,
+              "losing_days": 18,
+              "net": -5862.68,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -6864.14,
+              "years": {
+                "2023": -1643.1200000000001,
+                "2024": -2815.1699999999996,
+                "2025": -1404.39
+              }
+            },
+            "sell_plus1": {
+              "buys": 29,
+              "common_calendar_net": -3557.16,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 21
+              },
+              "expected_shortfall": -444.66374999999994,
+              "fees": 1486.32,
+              "funded_days": 24,
+              "gross": -3302.0,
+              "losing_days": 18,
+              "net": -4788.32,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -6038.54,
+              "years": {
+                "2023": -1231.1599999999994,
+                "2024": -1825.1600000000003,
+                "2025": -1732.0000000000002
+              }
+            },
+            "spread_plus_half": {
+              "buys": 25,
+              "common_calendar_net": -3880.2,
+              "exits": {
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 18
+              },
+              "expected_shortfall": -421.1037500000001,
+              "fees": 1276.64,
+              "funded_days": 21,
+              "gross": -4485.0,
+              "losing_days": 18,
+              "net": -5761.64,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 50,
+              "without_best_2": -6854.08,
+              "years": {
+                "2023": -1881.44,
+                "2024": -2276.2799999999997,
+                "2025": -1603.9199999999998
+              }
+            }
+          },
+          "file": "09b6cdcc35b47e07f076b50b.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -102.8,
+            "common": 29,
+            "common_adverse_net": -5759.88,
+            "common_ordinary_net": -5086.04,
+            "ordinary_only": 14,
+            "ordinary_only_net": 1521.82
+          },
+          "sha256": "18266be330c05519d35ec156059d117194cc8297e32e13606ab078b6bd9bbeee"
+        },
+        "NIFTY|EN400:0002|BASE_LEASE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 30,
+              "common_calendar_net": -2735.92,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 22
+              },
+              "expected_shortfall": -266.39875,
+              "fees": 1483.25,
+              "funded_days": 24,
+              "gross": -2054.0,
+              "losing_days": 19,
+              "net": -3537.25,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -4232.61,
+              "years": {
+                "2023": -801.3299999999999,
+                "2024": -1966.06,
+                "2025": -769.8599999999999
+              }
+            },
+            "catastrophe": {
+              "buys": 17,
+              "common_calendar_net": -3046.72,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 9
+              },
+              "expected_shortfall": -254.256875,
+              "fees": 835.45,
+              "funded_days": 16,
+              "gross": -2973.75,
+              "losing_days": 15,
+              "net": -3809.2,
+              "nonfills": 31,
+              "unresolved": 0,
+              "verified_orders": 34,
+              "without_best_2": -4068.11,
+              "years": {
+                "2023": -762.4799999999998,
+                "2024": -1761.0,
+                "2025": -1285.72
+              }
+            },
+            "initial_plus1": {
+              "buys": 22,
+              "common_calendar_net": -1721.88,
+              "exits": {
+                "STRUCTURE": 5,
+                "TIME": 17
+              },
+              "expected_shortfall": -186.24625,
+              "fees": 1085.79,
+              "funded_days": 19,
+              "gross": -1495.0,
+              "losing_days": 16,
+              "net": -2580.79,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -2954.5,
+              "years": {
+                "2023": -858.9100000000001,
+                "2024": -904.97,
+                "2025": -816.9099999999999
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 43,
+              "common_calendar_net": -1567.37,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "LEASE_FLOOR15": 1,
+                "STOP": 1,
+                "STRUCTURE": 9,
+                "TIME": 30
+              },
+              "expected_shortfall": -262.389375,
+              "fees": 2128.12,
+              "funded_days": 33,
+              "gross": -429.0,
+              "losing_days": 22,
+              "net": -2557.12,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 86,
+              "without_best_2": -3262.81,
+              "years": {
+                "2023": -989.75,
+                "2024": -1931.65,
+                "2025": 364.28
+              }
+            },
+            "participation_05": {
+              "buys": 30,
+              "common_calendar_net": -2735.92,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 22
+              },
+              "expected_shortfall": -266.39875,
+              "fees": 1483.25,
+              "funded_days": 24,
+              "gross": -2054.0,
+              "losing_days": 19,
+              "net": -3537.25,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -4232.61,
+              "years": {
+                "2023": -801.3299999999999,
+                "2024": -1966.06,
+                "2025": -769.8599999999999
+              }
+            },
+            "sell_plus1": {
+              "buys": 29,
+              "common_calendar_net": -2387.63,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 21
+              },
+              "expected_shortfall": -244.96749999999997,
+              "fees": 1434.51,
+              "funded_days": 24,
+              "gross": -1469.0,
+              "losing_days": 19,
+              "net": -2903.51,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -3748.08,
+              "years": {
+                "2023": -515.8800000000002,
+                "2024": -1400.45,
+                "2025": -987.1800000000001
+              }
+            },
+            "spread_plus_half": {
+              "buys": 25,
+              "common_calendar_net": -2622.92,
+              "exits": {
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TIME": 18
+              },
+              "expected_shortfall": -251.07437499999992,
+              "fees": 1234.34,
+              "funded_days": 21,
+              "gross": -2174.25,
+              "losing_days": 19,
+              "net": -3408.59,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 50,
+              "without_best_2": -4146.19,
+              "years": {
+                "2023": -785.6700000000001,
+                "2024": -1679.53,
+                "2025": -943.39
+              }
+            }
+          },
+          "file": "98f998032926064f398c4a0a.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -75.0,
+            "common": 29,
+            "common_adverse_net": -3462.25,
+            "common_ordinary_net": -3040.9,
+            "ordinary_only": 14,
+            "ordinary_only_net": 483.78
+          },
+          "sha256": "d832e048d9cd9c426d2a376f6a35dbd2ca67df3931929206991b1cd7b1dcd654"
+        },
+        "NIFTY|EN400:0002|CONTINUATION|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 28,
+              "common_calendar_net": -2895.25,
+              "exits": {
+                "HORIZON37": 10,
+                "STOP": 2,
+                "STRUCTURE": 15,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -304.83874999999995,
+              "fees": 1378.57,
+              "funded_days": 24,
+              "gross": -2411.5,
+              "losing_days": 20,
+              "net": -3790.07,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 56,
+              "without_best_2": -4942.78,
+              "years": {
+                "2023": -894.8199999999999,
+                "2024": -198.59999999999997,
+                "2025": -2696.65
+              }
+            },
+            "catastrophe": {
+              "buys": 19,
+              "common_calendar_net": -2807.12,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 2,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -278.858125,
+              "fees": 931.99,
+              "funded_days": 18,
+              "gross": -3029.0,
+              "losing_days": 17,
+              "net": -3960.99,
+              "nonfills": 27,
+              "unresolved": 0,
+              "verified_orders": 38,
+              "without_best_2": -4521.57,
+              "years": {
+                "2023": -1153.87,
+                "2024": -500.57,
+                "2025": -2306.5499999999997
+              }
+            },
+            "initial_plus1": {
+              "buys": 25,
+              "common_calendar_net": -2266.76,
+              "exits": {
+                "HORIZON37": 8,
+                "STOP": 2,
+                "STRUCTURE": 14,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -270.06,
+              "fees": 1229.93,
+              "funded_days": 23,
+              "gross": -2219.75,
+              "losing_days": 20,
+              "net": -3449.68,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 50,
+              "without_best_2": -4602.39,
+              "years": {
+                "2023": -1182.92,
+                "2024": -71.96999999999997,
+                "2025": -2194.79
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 41,
+              "common_calendar_net": -4370.34,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 8,
+                "STRUCTURE": 14,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -413.91187499999995,
+              "fees": 2021.0,
+              "funded_days": 35,
+              "gross": -3731.0,
+              "losing_days": 27,
+              "net": -5752.0,
+              "nonfills": 3,
+              "unresolved": 0,
+              "verified_orders": 82,
+              "without_best_2": -7229.42,
+              "years": {
+                "2023": -1381.6599999999999,
+                "2024": -1389.3,
+                "2025": -2981.0399999999995
+              }
+            },
+            "participation_05": {
+              "buys": 28,
+              "common_calendar_net": -2895.25,
+              "exits": {
+                "HORIZON37": 10,
+                "STOP": 2,
+                "STRUCTURE": 15,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -304.83874999999995,
+              "fees": 1378.57,
+              "funded_days": 24,
+              "gross": -2411.5,
+              "losing_days": 20,
+              "net": -3790.07,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 56,
+              "without_best_2": -4942.78,
+              "years": {
+                "2023": -894.8199999999999,
+                "2024": -198.59999999999997,
+                "2025": -2696.65
+              }
+            },
+            "sell_plus1": {
+              "buys": 28,
+              "common_calendar_net": -2879.03,
+              "exits": {
+                "HORIZON37": 10,
+                "STOP": 2,
+                "STRUCTURE": 15,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -289.025,
+              "fees": 1379.21,
+              "funded_days": 24,
+              "gross": -2076.75,
+              "losing_days": 21,
+              "net": -3455.96,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 56,
+              "without_best_2": -4624.88,
+              "years": {
+                "2023": -576.9300000000001,
+                "2024": -114.26999999999998,
+                "2025": -2764.76
+              }
+            },
+            "spread_plus_half": {
+              "buys": 27,
+              "common_calendar_net": -2682.8,
+              "exits": {
+                "HORIZON37": 9,
+                "STOP": 2,
+                "STRUCTURE": 15,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -292.42125,
+              "fees": 1328.57,
+              "funded_days": 23,
+              "gross": -2297.75,
+              "losing_days": 19,
+              "net": -3626.32,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 54,
+              "without_best_2": -4766.03,
+              "years": {
+                "2023": -943.52,
+                "2024": -130.46999999999994,
+                "2025": -2552.33
+              }
+            }
+          },
+          "file": "96068cd60b969eb2cd77ff03.json.gz",
+          "matched_fills": {
+            "adverse_only": 0,
+            "adverse_only_net": 0,
+            "common": 28,
+            "common_adverse_net": -3790.07,
+            "common_ordinary_net": -3794.18,
+            "ordinary_only": 13,
+            "ordinary_only_net": -1957.82
+          },
+          "sha256": "ac52228ebd26844393f6cef92f620e2b181522ce04d5b9d7ff4727ef717695a0"
+        },
+        "NIFTY|EN400:0002|H_SAFE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 29,
+              "common_calendar_net": -5363.96,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -508.669375,
+              "fees": 1491.34,
+              "funded_days": 24,
+              "gross": -702.0,
+              "losing_days": 19,
+              "net": -2193.34,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -7162.09,
+              "years": {
+                "2023": 3170.6199999999994,
+                "2024": -3151.87,
+                "2025": -2212.09
+              }
+            },
+            "catastrophe": {
+              "buys": 17,
+              "common_calendar_net": -5234.14,
+              "exits": {
+                "HORIZON37": 8,
+                "STOP": 2,
+                "STRUCTURE": 7
+              },
+              "expected_shortfall": -476.39812499999994,
+              "fees": 872.79,
+              "funded_days": 16,
+              "gross": -2284.75,
+              "losing_days": 14,
+              "net": -3157.54,
+              "nonfills": 31,
+              "unresolved": 0,
+              "verified_orders": 34,
+              "without_best_2": -7622.37,
+              "years": {
+                "2023": 2076.5999999999995,
+                "2024": -2557.99,
+                "2025": -2676.15
+              }
+            },
+            "initial_plus1": {
+              "buys": 22,
+              "common_calendar_net": -2821.2,
+              "exits": {
+                "HORIZON37": 14,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -323.71874999999994,
+              "fees": 1134.9,
+              "funded_days": 19,
+              "gross": 880.75,
+              "losing_days": 16,
+              "net": -254.15,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -4770.03,
+              "years": {
+                "2023": 2567.0499999999997,
+                "2024": -464.75,
+                "2025": -2356.45
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 42,
+              "common_calendar_net": -601.97,
+              "exits": {
+                "HORIZON37": 25,
+                "STOP": 5,
+                "STRUCTURE": 10,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -574.2624999999999,
+              "fees": 2178.57,
+              "funded_days": 33,
+              "gross": 5044.0,
+              "losing_days": 21,
+              "net": 2865.43,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -3926.62,
+              "years": {
+                "2023": 3467.400000000001,
+                "2024": -3303.4600000000005,
+                "2025": 2701.49
+              }
+            },
+            "participation_05": {
+              "buys": 29,
+              "common_calendar_net": -5363.96,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -508.669375,
+              "fees": 1491.34,
+              "funded_days": 24,
+              "gross": -702.0,
+              "losing_days": 19,
+              "net": -2193.34,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -7162.09,
+              "years": {
+                "2023": 3170.6199999999994,
+                "2024": -3151.87,
+                "2025": -2212.09
+              }
+            },
+            "sell_plus1": {
+              "buys": 29,
+              "common_calendar_net": -5386.64,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -548.2137500000001,
+              "fees": 1491.47,
+              "funded_days": 24,
+              "gross": -620.75,
+              "losing_days": 20,
+              "net": -2112.22,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -8268.19,
+              "years": {
+                "2023": 3274.4200000000014,
+                "2024": -3284.8500000000004,
+                "2025": -2101.79
+              }
+            },
+            "spread_plus_half": {
+              "buys": 24,
+              "common_calendar_net": -5229.23,
+              "exits": {
+                "HORIZON37": 13,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -544.805625,
+              "fees": 1228.46,
+              "funded_days": 21,
+              "gross": -2343.25,
+              "losing_days": 18,
+              "net": -3571.71,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 48,
+              "without_best_2": -8520.99,
+              "years": {
+                "2023": 1657.5200000000002,
+                "2024": -2898.72,
+                "2025": -2330.51
+              }
+            }
+          },
+          "file": "a98c27cd7f7d1141ba5a211e.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -336.35,
+            "common": 28,
+            "common_adverse_net": -1856.99,
+            "common_ordinary_net": -1686.04,
+            "ordinary_only": 14,
+            "ordinary_only_net": 4551.47
+          },
+          "sha256": "9711e1bb8e30d78bfbf57aaafe8482a8b39873a8a19a408d7bc858c9f413be9d"
+        },
+        "NIFTY|EN400:0002|H_SAFE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 29,
+              "common_calendar_net": -3292.63,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -289.480625,
+              "fees": 1437.25,
+              "funded_days": 24,
+              "gross": -35.75,
+              "losing_days": 19,
+              "net": -1473.0,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -4403.41,
+              "years": {
+                "2023": 1819.63,
+                "2024": -2081.63,
+                "2025": -1210.9999999999998
+              }
+            },
+            "catastrophe": {
+              "buys": 17,
+              "common_calendar_net": -3153.76,
+              "exits": {
+                "HORIZON37": 8,
+                "STOP": 2,
+                "STRUCTURE": 7
+              },
+              "expected_shortfall": -265.985,
+              "fees": 838.8,
+              "funded_days": 16,
+              "gross": -1231.75,
+              "losing_days": 14,
+              "net": -2070.55,
+              "nonfills": 31,
+              "unresolved": 0,
+              "verified_orders": 34,
+              "without_best_2": -4255.76,
+              "years": {
+                "2023": 1083.2099999999998,
+                "2024": -1605.29,
+                "2025": -1548.47
+              }
+            },
+            "initial_plus1": {
+              "buys": 22,
+              "common_calendar_net": -1903.53,
+              "exits": {
+                "HORIZON37": 14,
+                "STOP": 1,
+                "STRUCTURE": 6,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -192.59812499999998,
+              "fees": 1089.43,
+              "funded_days": 19,
+              "gross": 399.75,
+              "losing_days": 16,
+              "net": -689.68,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -2900.43,
+              "years": {
+                "2023": 1213.85,
+                "2024": -548.1700000000001,
+                "2025": -1355.36
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 42,
+              "common_calendar_net": -547.64,
+              "exits": {
+                "HORIZON37": 25,
+                "STOP": 5,
+                "STRUCTURE": 10,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -308.47062500000004,
+              "fees": 2085.02,
+              "funded_days": 33,
+              "gross": 3087.5,
+              "losing_days": 22,
+              "net": 1002.48,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -2154.87,
+              "years": {
+                "2023": 1550.12,
+                "2024": -2173.7599999999998,
+                "2025": 1626.1200000000003
+              }
+            },
+            "participation_05": {
+              "buys": 29,
+              "common_calendar_net": -3292.63,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -289.480625,
+              "fees": 1437.25,
+              "funded_days": 24,
+              "gross": -35.75,
+              "losing_days": 19,
+              "net": -1473.0,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -4403.41,
+              "years": {
+                "2023": 1819.63,
+                "2024": -2081.63,
+                "2025": -1210.9999999999998
+              }
+            },
+            "sell_plus1": {
+              "buys": 29,
+              "common_calendar_net": -3393.16,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -316.380625,
+              "fees": 1437.72,
+              "funded_days": 24,
+              "gross": 227.5,
+              "losing_days": 20,
+              "net": -1210.22,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -5006.71,
+              "years": {
+                "2023": 2182.9399999999996,
+                "2024": -2204.88,
+                "2025": -1188.28
+              }
+            },
+            "spread_plus_half": {
+              "buys": 24,
+              "common_calendar_net": -3241.39,
+              "exits": {
+                "HORIZON37": 13,
+                "STOP": 3,
+                "STRUCTURE": 7,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -309.421875,
+              "fees": 1187.18,
+              "funded_days": 21,
+              "gross": -819.0,
+              "losing_days": 18,
+              "net": -2006.18,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 48,
+              "without_best_2": -4923.59,
+              "years": {
+                "2023": 1235.21,
+                "2024": -1937.94,
+                "2025": -1303.4499999999998
+              }
+            }
+          },
+          "file": "a4753fcdcdc1cd0780822ef6.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -191.77,
+            "common": 28,
+            "common_adverse_net": -1281.23,
+            "common_ordinary_net": -1109.68,
+            "ordinary_only": 14,
+            "ordinary_only_net": 2112.16
+          },
+          "sha256": "3479f6b35824887b90206398e64825e39e1be0faf91c7f2c881561576febfd2c"
+        },
+        "NIFTY|EN400:0002|RANDOM_SIDE|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 31,
+              "common_calendar_net": -3485.15,
+              "exits": {
+                "HORIZON37": 15,
+                "STOP": 4,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -333.08874999999995,
+              "fees": 1535.29,
+              "funded_days": 26,
+              "gross": 45.5,
+              "losing_days": 20,
+              "net": -1489.79,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -4420.2,
+              "years": {
+                "2023": 1995.3600000000001,
+                "2024": -631.3799999999999,
+                "2025": -2853.77
+              }
+            },
+            "catastrophe": {
+              "buys": 22,
+              "common_calendar_net": -4089.44,
+              "exits": {
+                "HORIZON37": 8,
+                "STOP": 3,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -327.165625,
+              "fees": 1082.89,
+              "funded_days": 20,
+              "gross": -2216.5,
+              "losing_days": 18,
+              "net": -3299.39,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -5484.6,
+              "years": {
+                "2023": 790.0499999999997,
+                "2024": -978.6299999999999,
+                "2025": -3110.81
+              }
+            },
+            "initial_plus1": {
+              "buys": 25,
+              "common_calendar_net": -2228.22,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 2,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -257.10375,
+              "fees": 1235.95,
+              "funded_days": 23,
+              "gross": 237.25,
+              "losing_days": 17,
+              "net": -998.7,
+              "nonfills": 23,
+              "unresolved": 0,
+              "verified_orders": 50,
+              "without_best_2": -3591.71,
+              "years": {
+                "2023": 1229.52,
+                "2024": 353.36000000000007,
+                "2025": -2581.5800000000004
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 44,
+              "common_calendar_net": -2183.1,
+              "exits": {
+                "HORIZON37": 24,
+                "STOP": 7,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -402.7975,
+              "fees": 2184.04,
+              "funded_days": 36,
+              "gross": 1449.5,
+              "losing_days": 24,
+              "net": -734.54,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 88,
+              "without_best_2": -3891.89,
+              "years": {
+                "2023": 1448.5600000000002,
+                "2024": -1340.33,
+                "2025": -842.77
+              }
+            },
+            "participation_05": {
+              "buys": 31,
+              "common_calendar_net": -3485.15,
+              "exits": {
+                "HORIZON37": 15,
+                "STOP": 4,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -333.08874999999995,
+              "fees": 1535.29,
+              "funded_days": 26,
+              "gross": 45.5,
+              "losing_days": 20,
+              "net": -1489.79,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -4420.2,
+              "years": {
+                "2023": 1995.3600000000001,
+                "2024": -631.3799999999999,
+                "2025": -2853.77
+              }
+            },
+            "sell_plus1": {
+              "buys": 31,
+              "common_calendar_net": -3647.33,
+              "exits": {
+                "HORIZON37": 15,
+                "STOP": 4,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -335.41875,
+              "fees": 1536.51,
+              "funded_days": 26,
+              "gross": 685.75,
+              "losing_days": 21,
+              "net": -850.76,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -4647.25,
+              "years": {
+                "2023": 2796.5699999999997,
+                "2024": -660.58,
+                "2025": -2986.75
+              }
+            },
+            "spread_plus_half": {
+              "buys": 29,
+              "common_calendar_net": -3188.8,
+              "exits": {
+                "HORIZON37": 14,
+                "STOP": 4,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -315.18500000000006,
+              "fees": 1435.28,
+              "funded_days": 26,
+              "gross": -74.75,
+              "losing_days": 20,
+              "net": -1510.03,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 58,
+              "without_best_2": -4427.44,
+              "years": {
+                "2023": 1678.7700000000004,
+                "2024": -663.8699999999999,
+                "2025": -2524.93
+              }
+            }
+          },
+          "file": "d1f6031a7e0e831506c34da4.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -191.77,
+            "common": 30,
+            "common_adverse_net": -1298.02,
+            "common_ordinary_net": -1581.24,
+            "ordinary_only": 14,
+            "ordinary_only_net": 846.7
+          },
+          "sha256": "242dfe24c1bd22e844e1eeb1c82053a8b8df7d57b2232a67502763ae5aa0f80e"
+        },
+        "NIFTY|EN400:0003|AFTERNOON|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 30,
+              "common_calendar_net": 1290.48,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 11,
+                "STRUCTURE": 5,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -328.30187499999994,
+              "fees": 1468.55,
+              "funded_days": 27,
+              "gross": 913.25,
+              "losing_days": 20,
+              "net": -555.3,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -4404.71,
+              "years": {
+                "2023": -1457.85,
+                "2024": 65.0,
+                "2025": 837.55
+              }
+            },
+            "catastrophe": {
+              "buys": 16,
+              "common_calendar_net": -3097.73,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 8,
+                "STRUCTURE": 3
+              },
+              "expected_shortfall": -263.2775,
+              "fees": 774.86,
+              "funded_days": 15,
+              "gross": -3360.5,
+              "losing_days": 13,
+              "net": -4135.36,
+              "nonfills": 27,
+              "unresolved": 0,
+              "verified_orders": 32,
+              "without_best_2": -4212.44,
+              "years": {
+                "2023": -1029.68,
+                "2024": -1789.2199999999998,
+                "2025": -1316.4599999999998
+              }
+            },
+            "initial_plus1": {
+              "buys": 21,
+              "common_calendar_net": -2232.93,
+              "exits": {
+                "HORIZON37": 7,
+                "STOP": 9,
+                "STRUCTURE": 5
+              },
+              "expected_shortfall": -251.79125000000002,
+              "fees": 1020.92,
+              "funded_days": 20,
+              "gross": -2557.75,
+              "losing_days": 18,
+              "net": -3578.67,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 42,
+              "without_best_2": -4136.41,
+              "years": {
+                "2023": -1032.3899999999999,
+                "2024": -1437.6999999999998,
+                "2025": -1108.5800000000002
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 34,
+              "common_calendar_net": 1192.31,
+              "exits": {
+                "HORIZON37": 15,
+                "STOP": 12,
+                "STRUCTURE": 5,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -341.8325,
+              "fees": 1664.36,
+              "funded_days": 31,
+              "gross": 1192.75,
+              "losing_days": 22,
+              "net": -471.61,
+              "nonfills": 7,
+              "unresolved": 0,
+              "verified_orders": 68,
+              "without_best_2": -4431.38,
+              "years": {
+                "2023": -1269.73,
+                "2024": -123.80999999999989,
+                "2025": 921.9300000000001
+              }
+            },
+            "participation_05": {
+              "buys": 30,
+              "common_calendar_net": 1290.48,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 11,
+                "STRUCTURE": 5,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -328.30187499999994,
+              "fees": 1468.55,
+              "funded_days": 27,
+              "gross": 913.25,
+              "losing_days": 20,
+              "net": -555.3,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -4404.71,
+              "years": {
+                "2023": -1457.85,
+                "2024": 65.0,
+                "2025": 837.55
+              }
+            },
+            "sell_plus1": {
+              "buys": 30,
+              "common_calendar_net": 1757.58,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 11,
+                "STRUCTURE": 5,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -334.89749999999987,
+              "fees": 1469.16,
+              "funded_days": 27,
+              "gross": 1228.5,
+              "losing_days": 22,
+              "net": -240.66,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 60,
+              "without_best_2": -4310.64,
+              "years": {
+                "2023": -1610.3100000000004,
+                "2024": 373.13999999999965,
+                "2025": 996.51
+              }
+            },
+            "spread_plus_half": {
+              "buys": 26,
+              "common_calendar_net": 1112.34,
+              "exits": {
+                "HORIZON37": 10,
+                "STOP": 11,
+                "STRUCTURE": 4,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -318.61375,
+              "fees": 1272.84,
+              "funded_days": 24,
+              "gross": 640.25,
+              "losing_days": 19,
+              "net": -632.59,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 52,
+              "without_best_2": -4462.51,
+              "years": {
+                "2023": -1369.9799999999998,
+                "2024": -54.720000000000255,
+                "2025": 792.11
+              }
+            }
+          },
+          "file": "f14bc42aa1a5c1fd672e00bc.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": 307.77,
+            "common": 29,
+            "common_adverse_net": -863.07,
+            "common_ordinary_net": -710.79,
+            "ordinary_only": 5,
+            "ordinary_only_net": 239.18
+          },
+          "sha256": "38b30ac7fd5ab135bedcc991790f39029bc7fa7ac6fe5ec29d83bce0b247ca06"
+        },
+        "NIFTY|EN400:0003|BASE_LEASE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 58,
+              "common_calendar_net": 161.1,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 14,
+                "TIME": 40
+              },
+              "expected_shortfall": -617.2218750000001,
+              "fees": 2994.85,
+              "funded_days": 47,
+              "gross": -1745.25,
+              "losing_days": 35,
+              "net": -4740.1,
+              "nonfills": 13,
+              "unresolved": 0,
+              "verified_orders": 116,
+              "without_best_2": -12071.6,
+              "years": {
+                "2023": -5880.0599999999995,
+                "2024": 3727.610000000001,
+                "2025": -2587.65
+              }
+            },
+            "catastrophe": {
+              "buys": 32,
+              "common_calendar_net": -42.14,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STOP": 2,
+                "STRUCTURE": 9,
+                "TIME": 17
+              },
+              "expected_shortfall": -625.9825,
+              "fees": 1646.76,
+              "funded_days": 29,
+              "gross": -3068.0,
+              "losing_days": 23,
+              "net": -4714.76,
+              "nonfills": 43,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -10852.36,
+              "years": {
+                "2023": -5145.729999999999,
+                "2024": 2455.13,
+                "2025": -2024.16
+              }
+            },
+            "initial_plus1": {
+              "buys": 47,
+              "common_calendar_net": 1364.54,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "STRUCTURE": 14,
+                "TIME": 30
+              },
+              "expected_shortfall": -550.94,
+              "fees": 2423.53,
+              "funded_days": 40,
+              "gross": -276.25,
+              "losing_days": 31,
+              "net": -2699.78,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -10031.28,
+              "years": {
+                "2023": -4640.01,
+                "2024": 3258.180000000001,
+                "2025": -1317.95
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 66,
+              "common_calendar_net": 643.76,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 2,
+                "STOP": 1,
+                "STRUCTURE": 15,
+                "TIME": 45
+              },
+              "expected_shortfall": -614.5025,
+              "fees": 3413.66,
+              "funded_days": 52,
+              "gross": -604.5,
+              "losing_days": 37,
+              "net": -4018.16,
+              "nonfills": 4,
+              "unresolved": 0,
+              "verified_orders": 132,
+              "without_best_2": -11498.89,
+              "years": {
+                "2023": -5536.86,
+                "2024": 4395.17,
+                "2025": -2876.4700000000003
+              }
+            },
+            "participation_05": {
+              "buys": 58,
+              "common_calendar_net": 161.1,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 14,
+                "TIME": 40
+              },
+              "expected_shortfall": -617.2218750000001,
+              "fees": 2994.85,
+              "funded_days": 47,
+              "gross": -1745.25,
+              "losing_days": 35,
+              "net": -4740.1,
+              "nonfills": 13,
+              "unresolved": 0,
+              "verified_orders": 116,
+              "without_best_2": -12071.6,
+              "years": {
+                "2023": -5880.0599999999995,
+                "2024": 3727.610000000001,
+                "2025": -2587.65
+              }
+            },
+            "sell_plus1": {
+              "buys": 57,
+              "common_calendar_net": -110.49,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 14,
+                "TIME": 39
+              },
+              "expected_shortfall": -660.985625,
+              "fees": 2941.38,
+              "funded_days": 47,
+              "gross": -2096.25,
+              "losing_days": 35,
+              "net": -5037.63,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -12466.44,
+              "years": {
+                "2023": -5990.330000000002,
+                "2024": 4315.63,
+                "2025": -3362.93
+              }
+            },
+            "spread_plus_half": {
+              "buys": 50,
+              "common_calendar_net": 74.67,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 13,
+                "TIME": 33
+              },
+              "expected_shortfall": -617.6493750000001,
+              "fees": 2578.05,
+              "funded_days": 42,
+              "gross": -1940.25,
+              "losing_days": 32,
+              "net": -4518.3,
+              "nonfills": 22,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -11817.32,
+              "years": {
+                "2023": -5118.04,
+                "2024": 2894.3800000000006,
+                "2025": -2294.64
+              }
+            }
+          },
+          "file": "4df16af25936a48c1d4ff68c.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -104.31,
+            "common": 57,
+            "common_adverse_net": -4635.79,
+            "common_ordinary_net": -4990.0,
+            "ordinary_only": 9,
+            "ordinary_only_net": 971.84
+          },
+          "sha256": "3af2907a8c2ecfad86650f6992365f67bcb7a9be7f3b251b558ae37673b6b233"
+        },
+        "NIFTY|EN400:0003|BASE_LEASE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 58,
+              "common_calendar_net": -984.64,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 14,
+                "TIME": 40
+              },
+              "expected_shortfall": -329.310625,
+              "fees": 2862.35,
+              "funded_days": 47,
+              "gross": -786.5,
+              "losing_days": 38,
+              "net": -3648.85,
+              "nonfills": 13,
+              "unresolved": 0,
+              "verified_orders": 116,
+              "without_best_2": -7267.39,
+              "years": {
+                "2023": -3200.85,
+                "2024": 1299.35,
+                "2025": -1747.35
+              }
+            },
+            "catastrophe": {
+              "buys": 32,
+              "common_calendar_net": -584.53,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STOP": 2,
+                "STRUCTURE": 9,
+                "TIME": 19
+              },
+              "expected_shortfall": -335.89687499999997,
+              "fees": 1578.21,
+              "funded_days": 29,
+              "gross": -1430.0,
+              "losing_days": 23,
+              "net": -3008.21,
+              "nonfills": 43,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -6029.81,
+              "years": {
+                "2023": -2683.83,
+                "2024": 761.6499999999996,
+                "2025": -1086.03
+              }
+            },
+            "initial_plus1": {
+              "buys": 47,
+              "common_calendar_net": -275.01,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "STRUCTURE": 14,
+                "TIME": 30
+              },
+              "expected_shortfall": -303.19375,
+              "fees": 2318.31,
+              "funded_days": 40,
+              "gross": -341.25,
+              "losing_days": 35,
+              "net": -2659.56,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -6278.1,
+              "years": {
+                "2023": -2719.6,
+                "2024": 1054.1899999999998,
+                "2025": -994.1500000000001
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 66,
+              "common_calendar_net": -628.33,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STOP": 1,
+                "STRUCTURE": 15,
+                "TIME": 46
+              },
+              "expected_shortfall": -324.508125,
+              "fees": 3260.52,
+              "funded_days": 52,
+              "gross": 598.0,
+              "losing_days": 40,
+              "net": -2662.52,
+              "nonfills": 4,
+              "unresolved": 0,
+              "verified_orders": 132,
+              "without_best_2": -6355.7,
+              "years": {
+                "2023": -2518.8599999999997,
+                "2024": 1632.21,
+                "2025": -1775.87
+              }
+            },
+            "participation_05": {
+              "buys": 58,
+              "common_calendar_net": -984.64,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 14,
+                "TIME": 40
+              },
+              "expected_shortfall": -329.310625,
+              "fees": 2862.35,
+              "funded_days": 47,
+              "gross": -786.5,
+              "losing_days": 38,
+              "net": -3648.85,
+              "nonfills": 13,
+              "unresolved": 0,
+              "verified_orders": 116,
+              "without_best_2": -7267.39,
+              "years": {
+                "2023": -3200.85,
+                "2024": 1299.35,
+                "2025": -1747.35
+              }
+            },
+            "sell_plus1": {
+              "buys": 57,
+              "common_calendar_net": -1009.19,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 14,
+                "TIME": 39
+              },
+              "expected_shortfall": -344.115,
+              "fees": 2812.15,
+              "funded_days": 47,
+              "gross": -845.0,
+              "losing_days": 39,
+              "net": -3657.15,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -7324.35,
+              "years": {
+                "2023": -3226.77,
+                "2024": 1689.99,
+                "2025": -2120.3700000000003
+              }
+            },
+            "spread_plus_half": {
+              "buys": 50,
+              "common_calendar_net": -972.02,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 2,
+                "LEASE_FLOOR15": 1,
+                "STRUCTURE": 13,
+                "TIME": 33
+              },
+              "expected_shortfall": -331.535625,
+              "fees": 2468.02,
+              "funded_days": 42,
+              "gross": -971.75,
+              "losing_days": 34,
+              "net": -3439.77,
+              "nonfills": 22,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -7042.08,
+              "years": {
+                "2023": -2753.89,
+                "2024": 869.0399999999992,
+                "2025": -1554.92
+              }
+            }
+          },
+          "file": "b6eae36a3e354365f5cb9add.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": -75.75,
+            "common": 57,
+            "common_adverse_net": -3573.1,
+            "common_ordinary_net": -3668.84,
+            "ordinary_only": 9,
+            "ordinary_only_net": 1006.32
+          },
+          "sha256": "7743267980641e32b3fbcf9723b88abf92a1624f9640c386457d6735fcd27ff8"
+        },
+        "NIFTY|EN400:0003|CONTINUATION|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 50,
+              "common_calendar_net": -3751.1,
+              "exits": {
+                "HORIZON37": 28,
+                "STOP": 9,
+                "STRUCTURE": 12,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -440.0150000000001,
+              "fees": 2469.45,
+              "funded_days": 42,
+              "gross": -1475.5,
+              "losing_days": 27,
+              "net": -3944.95,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -6076.75,
+              "years": {
+                "2023": 323.90999999999997,
+                "2024": -166.61999999999992,
+                "2025": -4102.24
+              }
+            },
+            "catastrophe": {
+              "buys": 20,
+              "common_calendar_net": -1508.03,
+              "exits": {
+                "HORIZON37": 11,
+                "STOP": 1,
+                "STRUCTURE": 8
+              },
+              "expected_shortfall": -235.853125,
+              "fees": 981.94,
+              "funded_days": 19,
+              "gross": -2629.25,
+              "losing_days": 14,
+              "net": -3611.19,
+              "nonfills": 58,
+              "unresolved": 0,
+              "verified_orders": 40,
+              "without_best_2": -3713.31,
+              "years": {
+                "2023": -2103.16,
+                "2024": -62.910000000000004,
+                "2025": -1445.12
+              }
+            },
+            "initial_plus1": {
+              "buys": 32,
+              "common_calendar_net": -3645.52,
+              "exits": {
+                "HORIZON37": 15,
+                "STOP": 6,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -353.19499999999994,
+              "fees": 1576.44,
+              "funded_days": 29,
+              "gross": -2135.25,
+              "losing_days": 21,
+              "net": -3711.69,
+              "nonfills": 46,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -5059.19,
+              "years": {
+                "2023": -66.16999999999996,
+                "2024": -976.8,
+                "2025": -2668.72
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 64,
+              "common_calendar_net": -3124.04,
+              "exits": {
+                "HORIZON37": 40,
+                "STOP": 10,
+                "STRUCTURE": 13,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -467.5437500000001,
+              "fees": 3168.03,
+              "funded_days": 52,
+              "gross": 1751.75,
+              "losing_days": 30,
+              "net": -1416.28,
+              "nonfills": 7,
+              "unresolved": 0,
+              "verified_orders": 128,
+              "without_best_2": -3838.99,
+              "years": {
+                "2023": 2264.4799999999996,
+                "2024": 242.60999999999973,
+                "2025": -3923.37
+              }
+            },
+            "participation_05": {
+              "buys": 50,
+              "common_calendar_net": -3751.1,
+              "exits": {
+                "HORIZON37": 28,
+                "STOP": 9,
+                "STRUCTURE": 12,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -440.0150000000001,
+              "fees": 2469.45,
+              "funded_days": 42,
+              "gross": -1475.5,
+              "losing_days": 27,
+              "net": -3944.95,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -6076.75,
+              "years": {
+                "2023": 323.90999999999997,
+                "2024": -166.61999999999992,
+                "2025": -4102.24
+              }
+            },
+            "sell_plus1": {
+              "buys": 50,
+              "common_calendar_net": -4646.37,
+              "exits": {
+                "HORIZON37": 28,
+                "STOP": 9,
+                "STRUCTURE": 12,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -457.25124999999997,
+              "fees": 2466.96,
+              "funded_days": 42,
+              "gross": -2765.75,
+              "losing_days": 28,
+              "net": -5232.71,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -6942.82,
+              "years": {
+                "2023": -113.9899999999999,
+                "2024": -805.6399999999999,
+                "2025": -4313.08
+              }
+            },
+            "spread_plus_half": {
+              "buys": 39,
+              "common_calendar_net": -2881.18,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 8,
+                "STRUCTURE": 10
+              },
+              "expected_shortfall": -405.78,
+              "fees": 1926.87,
+              "funded_days": 35,
+              "gross": -861.25,
+              "losing_days": 21,
+              "net": -2788.12,
+              "nonfills": 38,
+              "unresolved": 0,
+              "verified_orders": 78,
+              "without_best_2": -4923.19,
+              "years": {
+                "2023": 93.05999999999983,
+                "2024": 26.120000000000005,
+                "2025": -2907.3000000000006
+              }
+            }
+          },
+          "file": "b7a600b01e18202a0518e4f0.json.gz",
+          "matched_fills": {
+            "adverse_only": 3,
+            "adverse_only_net": -143.65,
+            "common": 47,
+            "common_adverse_net": -3801.3,
+            "common_ordinary_net": -3620.45,
+            "ordinary_only": 17,
+            "ordinary_only_net": 2204.17
+          },
+          "sha256": "495753e1d0bd7aa35850aa46cfdcf6082d5e8e834c1b773e6cd43f6dba9116c2"
+        },
+        "NIFTY|EN400:0003|H_SAFE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 57,
+              "common_calendar_net": -2811.81,
+              "exits": {
+                "HORIZON37": 31,
+                "STOP": 6,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -763.15625,
+              "fees": 2941.02,
+              "funded_days": 47,
+              "gross": -1901.25,
+              "losing_days": 36,
+              "net": -4842.27,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -11453.89,
+              "years": {
+                "2023": -3009.3199999999997,
+                "2024": 2927.300000000001,
+                "2025": -4760.25
+              }
+            },
+            "catastrophe": {
+              "buys": 32,
+              "common_calendar_net": -223.82,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 3,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -648.7881249999999,
+              "fees": 1646.96,
+              "funded_days": 29,
+              "gross": -2977.0,
+              "losing_days": 23,
+              "net": -4623.96,
+              "nonfills": 43,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -10443.66,
+              "years": {
+                "2023": -4873.249999999999,
+                "2024": 2490.7899999999986,
+                "2025": -2241.5
+              }
+            },
+            "initial_plus1": {
+              "buys": 47,
+              "common_calendar_net": -1337.49,
+              "exits": {
+                "HORIZON37": 24,
+                "STOP": 3,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -654.839375,
+              "fees": 2425.84,
+              "funded_days": 40,
+              "gross": 949.0,
+              "losing_days": 31,
+              "net": -1476.84,
+              "nonfills": 25,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -9119.99,
+              "years": {
+                "2023": -715.0399999999998,
+                "2024": 1733.6300000000012,
+                "2025": -2495.4300000000003
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 65,
+              "common_calendar_net": 1825.61,
+              "exits": {
+                "HORIZON37": 37,
+                "STOP": 6,
+                "STRUCTURE": 22
+              },
+              "expected_shortfall": -784.1712500000001,
+              "fees": 3366.87,
+              "funded_days": 52,
+              "gross": 2629.25,
+              "losing_days": 37,
+              "net": -737.62,
+              "nonfills": 3,
+              "unresolved": 0,
+              "verified_orders": 130,
+              "without_best_2": -7725.54,
+              "years": {
+                "2023": -3438.1700000000005,
+                "2024": 3208.879999999999,
+                "2025": -508.3299999999996
+              }
+            },
+            "participation_05": {
+              "buys": 57,
+              "common_calendar_net": -2811.81,
+              "exits": {
+                "HORIZON37": 31,
+                "STOP": 6,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -763.15625,
+              "fees": 2941.02,
+              "funded_days": 47,
+              "gross": -1901.25,
+              "losing_days": 36,
+              "net": -4842.27,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -11453.89,
+              "years": {
+                "2023": -3009.3199999999997,
+                "2024": 2927.300000000001,
+                "2025": -4760.25
+              }
+            },
+            "sell_plus1": {
+              "buys": 56,
+              "common_calendar_net": -5114.88,
+              "exits": {
+                "HORIZON37": 30,
+                "STOP": 6,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -821.5656250000001,
+              "fees": 2885.13,
+              "funded_days": 47,
+              "gross": -3851.25,
+              "losing_days": 35,
+              "net": -6736.38,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 112,
+              "without_best_2": -14003.24,
+              "years": {
+                "2023": -2684.6900000000005,
+                "2024": 1097.8200000000004,
+                "2025": -5149.510000000001
+              }
+            },
+            "spread_plus_half": {
+              "buys": 50,
+              "common_calendar_net": -1575.63,
+              "exits": {
+                "HORIZON37": 28,
+                "STOP": 4,
+                "STRUCTURE": 18
+              },
+              "expected_shortfall": -679.4156250000001,
+              "fees": 2580.18,
+              "funded_days": 42,
+              "gross": -435.5,
+              "losing_days": 31,
+              "net": -3015.68,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -9601.3,
+              "years": {
+                "2023": -1965.1199999999994,
+                "2024": 1376.3200000000006,
+                "2025": -2426.88
+              }
+            }
+          },
+          "file": "a62456a527aff122a42b33f2.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": 116.27,
+            "common": 56,
+            "common_adverse_net": -4958.54,
+            "common_ordinary_net": -4061.17,
+            "ordinary_only": 9,
+            "ordinary_only_net": 3323.55
+          },
+          "sha256": "8460022e05e18026025646574c50b088c53c8e37a7a59bcaef2dbfc89e9cc8cd"
+        },
+        "NIFTY|EN400:0003|H_SAFE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 57,
+              "common_calendar_net": -1712.75,
+              "exits": {
+                "HORIZON37": 31,
+                "STOP": 6,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -387.3768749999999,
+              "fees": 2814.04,
+              "funded_days": 47,
+              "gross": 302.25,
+              "losing_days": 36,
+              "net": -2511.79,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -5770.39,
+              "years": {
+                "2023": -1335.6800000000003,
+                "2024": 1453.1599999999999,
+                "2025": -2629.2699999999995
+              }
+            },
+            "catastrophe": {
+              "buys": 32,
+              "common_calendar_net": -425.56,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 3,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -347.425,
+              "fees": 1578.85,
+              "funded_days": 29,
+              "gross": -1082.25,
+              "losing_days": 23,
+              "net": -2661.1,
+              "nonfills": 43,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -5523.76,
+              "years": {
+                "2023": -2495.69,
+                "2024": 1040.62,
+                "2025": -1206.03
+              }
+            },
+            "initial_plus1": {
+              "buys": 47,
+              "common_calendar_net": -1176.78,
+              "exits": {
+                "HORIZON37": 24,
+                "STOP": 3,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -362.900625,
+              "fees": 2320.49,
+              "funded_days": 40,
+              "gross": 799.5,
+              "losing_days": 31,
+              "net": -1520.99,
+              "nonfills": 25,
+              "unresolved": 0,
+              "verified_orders": 94,
+              "without_best_2": -5295.35,
+              "years": {
+                "2023": -679.26,
+                "2024": 775.23,
+                "2025": -1616.9599999999998
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 65,
+              "common_calendar_net": 459.76,
+              "exits": {
+                "HORIZON37": 37,
+                "STOP": 6,
+                "STRUCTURE": 22
+              },
+              "expected_shortfall": -399.97437499999995,
+              "fees": 3215.39,
+              "funded_days": 52,
+              "gross": 3181.75,
+              "losing_days": 38,
+              "net": -33.64,
+              "nonfills": 3,
+              "unresolved": 0,
+              "verified_orders": 130,
+              "without_best_2": -3480.4,
+              "years": {
+                "2023": -978.07,
+                "2024": 1610.8299999999995,
+                "2025": -666.3999999999999
+              }
+            },
+            "participation_05": {
+              "buys": 57,
+              "common_calendar_net": -1712.75,
+              "exits": {
+                "HORIZON37": 31,
+                "STOP": 6,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -387.3768749999999,
+              "fees": 2814.04,
+              "funded_days": 47,
+              "gross": 302.25,
+              "losing_days": 36,
+              "net": -2511.79,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 114,
+              "without_best_2": -5770.39,
+              "years": {
+                "2023": -1335.6800000000003,
+                "2024": 1453.1599999999999,
+                "2025": -2629.2699999999995
+              }
+            },
+            "sell_plus1": {
+              "buys": 56,
+              "common_calendar_net": -2929.15,
+              "exits": {
+                "HORIZON37": 30,
+                "STOP": 6,
+                "STRUCTURE": 20
+              },
+              "expected_shortfall": -421.204375,
+              "fees": 2762.36,
+              "funded_days": 47,
+              "gross": -731.25,
+              "losing_days": 36,
+              "net": -3493.61,
+              "nonfills": 12,
+              "unresolved": 0,
+              "verified_orders": 112,
+              "without_best_2": -7079.83,
+              "years": {
+                "2023": -1143.27,
+                "2024": 447.59000000000015,
+                "2025": -2797.93
+              }
+            },
+            "spread_plus_half": {
+              "buys": 50,
+              "common_calendar_net": -1289.54,
+              "exits": {
+                "HORIZON37": 28,
+                "STOP": 4,
+                "STRUCTURE": 18
+              },
+              "expected_shortfall": -363.39,
+              "fees": 2470.89,
+              "funded_days": 42,
+              "gross": 718.25,
+              "losing_days": 31,
+              "net": -1752.64,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 100,
+              "without_best_2": -4998.26,
+              "years": {
+                "2023": -749.24,
+                "2024": 593.3299999999997,
+                "2025": -1596.73
+              }
+            }
+          },
+          "file": "4c2df27aed4e30c363d0f98b.json.gz",
+          "matched_fills": {
+            "adverse_only": 1,
+            "adverse_only_net": 34.54,
+            "common": 56,
+            "common_adverse_net": -2546.33,
+            "common_ordinary_net": -2126.61,
+            "ordinary_only": 9,
+            "ordinary_only_net": 2092.97
+          },
+          "sha256": "dc148452b87171c4c057583e8a771fabbe1dbd3869fbb8a3d0401d9fdf570977"
+        },
+        "NIFTY|EN400:0003|RANDOM_SIDE|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 53,
+              "common_calendar_net": -1773.58,
+              "exits": {
+                "HORIZON37": 33,
+                "STOP": 5,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -378.39812499999994,
+              "fees": 2620.19,
+              "funded_days": 45,
+              "gross": 695.5,
+              "losing_days": 32,
+              "net": -1924.69,
+              "nonfills": 19,
+              "unresolved": 0,
+              "verified_orders": 106,
+              "without_best_2": -4157.58,
+              "years": {
+                "2023": 366.65,
+                "2024": 661.8299999999999,
+                "2025": -2953.17
+              }
+            },
+            "catastrophe": {
+              "buys": 26,
+              "common_calendar_net": -1567.58,
+              "exits": {
+                "HORIZON37": 15,
+                "STRUCTURE": 11
+              },
+              "expected_shortfall": -275.953125,
+              "fees": 1279.39,
+              "funded_days": 25,
+              "gross": -1891.5,
+              "losing_days": 19,
+              "net": -3170.89,
+              "nonfills": 52,
+              "unresolved": 0,
+              "verified_orders": 52,
+              "without_best_2": -4509.06,
+              "years": {
+                "2023": -1603.3100000000002,
+                "2024": -263.6099999999999,
+                "2025": -1303.9699999999998
+              }
+            },
+            "initial_plus1": {
+              "buys": 37,
+              "common_calendar_net": -3120.1,
+              "exits": {
+                "HORIZON37": 20,
+                "STOP": 3,
+                "STRUCTURE": 14
+              },
+              "expected_shortfall": -341.528125,
+              "fees": 1821.87,
+              "funded_days": 35,
+              "gross": -1231.75,
+              "losing_days": 27,
+              "net": -3053.62,
+              "nonfills": 37,
+              "unresolved": 0,
+              "verified_orders": 74,
+              "without_best_2": -5647.14,
+              "years": {
+                "2023": 66.48000000000008,
+                "2024": -1164.16,
+                "2025": -1955.9399999999996
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 66,
+              "common_calendar_net": 1331.61,
+              "exits": {
+                "HORIZON37": 42,
+                "STOP": 8,
+                "STRUCTURE": 16
+              },
+              "expected_shortfall": -420.984375,
+              "fees": 3272.54,
+              "funded_days": 53,
+              "gross": 5242.25,
+              "losing_days": 33,
+              "net": 1969.71,
+              "nonfills": 4,
+              "unresolved": 0,
+              "verified_orders": 132,
+              "without_best_2": -386.76,
+              "years": {
+                "2023": 1194.8199999999997,
+                "2024": 1572.19,
+                "2025": -797.3
+              }
+            },
+            "participation_05": {
+              "buys": 53,
+              "common_calendar_net": -1773.58,
+              "exits": {
+                "HORIZON37": 33,
+                "STOP": 5,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -378.39812499999994,
+              "fees": 2620.19,
+              "funded_days": 45,
+              "gross": 695.5,
+              "losing_days": 32,
+              "net": -1924.69,
+              "nonfills": 19,
+              "unresolved": 0,
+              "verified_orders": 106,
+              "without_best_2": -4157.58,
+              "years": {
+                "2023": 366.65,
+                "2024": 661.8299999999999,
+                "2025": -2953.17
+              }
+            },
+            "sell_plus1": {
+              "buys": 53,
+              "common_calendar_net": -3110.0,
+              "exits": {
+                "HORIZON37": 33,
+                "STOP": 5,
+                "STRUCTURE": 15
+              },
+              "expected_shortfall": -404.785625,
+              "fees": 2617.54,
+              "funded_days": 45,
+              "gross": -679.25,
+              "losing_days": 33,
+              "net": -3296.79,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 106,
+              "without_best_2": -5909.77,
+              "years": {
+                "2023": 285.5600000000002,
+                "2024": -428.08000000000004,
+                "2025": -3154.2700000000004
+              }
+            },
+            "spread_plus_half": {
+              "buys": 42,
+              "common_calendar_net": -2063.21,
+              "exits": {
+                "HORIZON37": 25,
+                "STOP": 5,
+                "STRUCTURE": 12
+              },
+              "expected_shortfall": -345.3631249999999,
+              "fees": 2076.92,
+              "funded_days": 38,
+              "gross": 890.5,
+              "losing_days": 26,
+              "net": -1186.42,
+              "nonfills": 32,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -3406.32,
+              "years": {
+                "2023": 876.79,
+                "2024": -257.8599999999999,
+                "2025": -1805.35
+              }
+            }
+          },
+          "file": "9f36f76cbf37739c7fee8fc3.json.gz",
+          "matched_fills": {
+            "adverse_only": 2,
+            "adverse_only_net": -374.2,
+            "common": 51,
+            "common_adverse_net": -1550.49,
+            "common_ordinary_net": -1314.35,
+            "ordinary_only": 15,
+            "ordinary_only_net": 3284.06
+          },
+          "sha256": "f59e48297978b414f2011b674f19c613b824f870f1e598db88eef137efe56a14"
+        },
+        "NIFTY|EN400:0004|AFTERNOON|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 20,
+              "common_calendar_net": -2179.67,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 8,
+                "STRUCTURE": 2,
+                "TRAIL": 5
+              },
+              "expected_shortfall": -238.50375000000005,
+              "fees": 974.99,
+              "funded_days": 20,
+              "gross": -1618.5,
+              "losing_days": 16,
+              "net": -2593.49,
+              "nonfills": 8,
+              "unresolved": 0,
+              "verified_orders": 40,
+              "without_best_2": -3608.33,
+              "years": {
+                "2023": 313.46000000000004,
+                "2024": -2789.8600000000006,
+                "2025": -117.09
+              }
+            },
+            "catastrophe": {
+              "buys": 10,
+              "common_calendar_net": -3490.14,
+              "exits": {
+                "HORIZON37": 1,
+                "STOP": 6,
+                "STRUCTURE": 2,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -231.54437500000006,
+              "fees": 483.96,
+              "funded_days": 10,
+              "gross": -3220.75,
+              "losing_days": 10,
+              "net": -3704.71,
+              "nonfills": 20,
+              "unresolved": 0,
+              "verified_orders": 20,
+              "without_best_2": -3704.71,
+              "years": {
+                "2023": -214.57,
+                "2024": -3161.84,
+                "2025": -328.3
+              }
+            },
+            "initial_plus1": {
+              "buys": 14,
+              "common_calendar_net": -1798.65,
+              "exits": {
+                "HORIZON37": 2,
+                "STOP": 6,
+                "STRUCTURE": 3,
+                "TRAIL": 3
+              },
+              "expected_shortfall": -183.56437499999998,
+              "fees": 680.69,
+              "funded_days": 14,
+              "gross": -1241.5,
+              "losing_days": 12,
+              "net": -1922.19,
+              "nonfills": 16,
+              "unresolved": 0,
+              "verified_orders": 28,
+              "without_best_2": -2937.03,
+              "years": {
+                "2023": 625.8000000000001,
+                "2024": -2430.8999999999996,
+                "2025": -117.09
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 27,
+              "common_calendar_net": -4006.29,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 11,
+                "STRUCTURE": 2,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -314.425,
+              "fees": 1316.21,
+              "funded_days": 26,
+              "gross": -3571.75,
+              "losing_days": 23,
+              "net": -4887.96,
+              "nonfills": 1,
+              "unresolved": 0,
+              "verified_orders": 54,
+              "without_best_2": -5400.55,
+              "years": {
+                "2023": -705.8,
+                "2024": -3492.3699999999994,
+                "2025": -689.79
+              }
+            },
+            "participation_05": {
+              "buys": 20,
+              "common_calendar_net": -2179.67,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 8,
+                "STRUCTURE": 2,
+                "TRAIL": 5
+              },
+              "expected_shortfall": -238.50375000000005,
+              "fees": 974.99,
+              "funded_days": 20,
+              "gross": -1618.5,
+              "losing_days": 16,
+              "net": -2593.49,
+              "nonfills": 8,
+              "unresolved": 0,
+              "verified_orders": 40,
+              "without_best_2": -3608.33,
+              "years": {
+                "2023": 313.46000000000004,
+                "2024": -2789.8600000000006,
+                "2025": -117.09
+              }
+            },
+            "sell_plus1": {
+              "buys": 20,
+              "common_calendar_net": -1599.02,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 8,
+                "STRUCTURE": 2,
+                "TRAIL": 5
+              },
+              "expected_shortfall": -244.99500000000006,
+              "fees": 976.56,
+              "funded_days": 20,
+              "gross": -796.25,
+              "losing_days": 14,
+              "net": -1772.81,
+              "nonfills": 8,
+              "unresolved": 0,
+              "verified_orders": 40,
+              "without_best_2": -3339.09,
+              "years": {
+                "2023": 861.6600000000001,
+                "2024": -2728.2200000000003,
+                "2025": 93.75
+              }
+            },
+            "spread_plus_half": {
+              "buys": 19,
+              "common_calendar_net": -2191.5,
+              "exits": {
+                "HORIZON37": 5,
+                "STOP": 8,
+                "STRUCTURE": 2,
+                "TRAIL": 4
+              },
+              "expected_shortfall": -234.958125,
+              "fees": 924.73,
+              "funded_days": 19,
+              "gross": -1638.0,
+              "losing_days": 15,
+              "net": -2562.73,
+              "nonfills": 10,
+              "unresolved": 0,
+              "verified_orders": 38,
+              "without_best_2": -3564.59,
+              "years": {
+                "2023": 352.79,
+                "2024": -2791.93,
+                "2025": -123.59
+              }
+            }
+          },
+          "file": "48e984dfd40ac1c34a27ceeb.json.gz",
+          "matched_fills": {
+            "adverse_only": 0,
+            "adverse_only_net": 0,
+            "common": 20,
+            "common_adverse_net": -2593.49,
+            "common_ordinary_net": -3376.22,
+            "ordinary_only": 7,
+            "ordinary_only_net": -1511.74
+          },
+          "sha256": "618d47be5c3c15fc20750dc899c695e97152de99a79cab90976e7e0b85b03461"
+        },
+        "NIFTY|EN400:0004|BASE_LEASE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 43,
+              "common_calendar_net": 719.87,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 29
+              },
+              "expected_shortfall": -489.90875,
+              "fees": 2211.13,
+              "funded_days": 33,
+              "gross": 263.25,
+              "losing_days": 22,
+              "net": -1947.88,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 86,
+              "without_best_2": -7603.62,
+              "years": {
+                "2023": -2667.75,
+                "2024": 2016.1199999999994,
+                "2025": -1296.25
+              }
+            },
+            "catastrophe": {
+              "buys": 27,
+              "common_calendar_net": -5321.15,
+              "exits": {
+                "STRUCTURE": 11,
+                "TIME": 16
+              },
+              "expected_shortfall": -595.30375,
+              "fees": 1379.21,
+              "funded_days": 24,
+              "gross": -7621.25,
+              "losing_days": 20,
+              "net": -9000.46,
+              "nonfills": 36,
+              "unresolved": 0,
+              "verified_orders": 54,
+              "without_best_2": -9825.95,
+              "years": {
+                "2023": -3679.31,
+                "2024": -3555.46,
+                "2025": -1765.69
+              }
+            },
+            "initial_plus1": {
+              "buys": 35,
+              "common_calendar_net": -3593.51,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STRUCTURE": 11,
+                "TIME": 23
+              },
+              "expected_shortfall": -479.9375,
+              "fees": 1793.14,
+              "funded_days": 29,
+              "gross": -4683.25,
+              "losing_days": 22,
+              "net": -6476.39,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -7976.89,
+              "years": {
+                "2023": -2882.8799999999997,
+                "2024": -2279.8900000000003,
+                "2025": -1313.6200000000001
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 54,
+              "common_calendar_net": 1295.25,
+              "exits": {
+                "LEASE_END15": 3,
+                "LEASE_FLOOR15": 2,
+                "STOP": 1,
+                "STRUCTURE": 12,
+                "TIME": 36
+              },
+              "expected_shortfall": -514.6150000000001,
+              "fees": 2786.89,
+              "funded_days": 39,
+              "gross": 3129.75,
+              "losing_days": 23,
+              "net": 342.86,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 108,
+              "without_best_2": -6223.93,
+              "years": {
+                "2023": -952.3900000000003,
+                "2024": 1022.5600000000003,
+                "2025": 272.6899999999999
+              }
+            },
+            "participation_05": {
+              "buys": 43,
+              "common_calendar_net": 719.87,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 29
+              },
+              "expected_shortfall": -489.90875,
+              "fees": 2211.13,
+              "funded_days": 33,
+              "gross": 263.25,
+              "losing_days": 22,
+              "net": -1947.88,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 86,
+              "without_best_2": -7603.62,
+              "years": {
+                "2023": -2667.75,
+                "2024": 2016.1199999999994,
+                "2025": -1296.25
+              }
+            },
+            "sell_plus1": {
+              "buys": 42,
+              "common_calendar_net": 1674.19,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 28
+              },
+              "expected_shortfall": -520.888125,
+              "fees": 2159.74,
+              "funded_days": 33,
+              "gross": 864.5,
+              "losing_days": 24,
+              "net": -1295.24,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -7215.87,
+              "years": {
+                "2023": -2969.43,
+                "2024": 3525.1300000000006,
+                "2025": -1850.94
+              }
+            },
+            "spread_plus_half": {
+              "buys": 37,
+              "common_calendar_net": -4762.24,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STRUCTURE": 12,
+                "TIME": 24
+              },
+              "expected_shortfall": -499.20875000000007,
+              "fees": 1891.18,
+              "funded_days": 31,
+              "gross": -5512.0,
+              "losing_days": 25,
+              "net": -7403.18,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 74,
+              "without_best_2": -8612.32,
+              "years": {
+                "2023": -2640.9399999999996,
+                "2024": -3169.04,
+                "2025": -1593.2
+              }
+            }
+          },
+          "file": "dcd9d3fa862afaba64aeb6fd.json.gz",
+          "matched_fills": {
+            "adverse_only": 4,
+            "adverse_only_net": 68.9,
+            "common": 39,
+            "common_adverse_net": -2016.78,
+            "common_ordinary_net": -1804.69,
+            "ordinary_only": 15,
+            "ordinary_only_net": 2147.55
+          },
+          "sha256": "ae73ef86d5abec2446d1fdb7f45d2227d789b47b33c138c3bc7b16eebfe3041f"
+        },
+        "NIFTY|EN400:0004|BASE_LEASE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 43,
+              "common_calendar_net": -921.7,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 29
+              },
+              "expected_shortfall": -312.02500000000003,
+              "fees": 2129.92,
+              "funded_days": 33,
+              "gross": 295.75,
+              "losing_days": 24,
+              "net": -1834.17,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 86,
+              "without_best_2": -4996.88,
+              "years": {
+                "2023": -912.47,
+                "2024": 81.91999999999953,
+                "2025": -1003.6199999999999
+              }
+            },
+            "catastrophe": {
+              "buys": 27,
+              "common_calendar_net": -3748.51,
+              "exits": {
+                "STRUCTURE": 11,
+                "TIME": 16
+              },
+              "expected_shortfall": -345.96625000000006,
+              "fees": 1328.21,
+              "funded_days": 24,
+              "gross": -4134.0,
+              "losing_days": 21,
+              "net": -5462.21,
+              "nonfills": 36,
+              "unresolved": 0,
+              "verified_orders": 54,
+              "without_best_2": -5856.23,
+              "years": {
+                "2023": -1713.6999999999998,
+                "2024": -2481.36,
+                "2025": -1267.1499999999999
+              }
+            },
+            "initial_plus1": {
+              "buys": 35,
+              "common_calendar_net": -2915.93,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STRUCTURE": 11,
+                "TIME": 23
+              },
+              "expected_shortfall": -291.664375,
+              "fees": 1726.87,
+              "funded_days": 29,
+              "gross": -2398.5,
+              "losing_days": 24,
+              "net": -4125.37,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -5103.47,
+              "years": {
+                "2023": -1209.44,
+                "2024": -1803.8600000000001,
+                "2025": -1112.0700000000004
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 54,
+              "common_calendar_net": -288.18,
+              "exits": {
+                "LEASE_END15": 3,
+                "LEASE_FLOOR15": 1,
+                "STOP": 1,
+                "STRUCTURE": 12,
+                "TIME": 37
+              },
+              "expected_shortfall": -314.10499999999996,
+              "fees": 2679.35,
+              "funded_days": 39,
+              "gross": 1985.75,
+              "losing_days": 26,
+              "net": -693.6,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 108,
+              "without_best_2": -3882.61,
+              "years": {
+                "2023": -405.41999999999996,
+                "2024": -311.26000000000016,
+                "2025": 23.079999999999984
+              }
+            },
+            "participation_05": {
+              "buys": 43,
+              "common_calendar_net": -921.7,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 29
+              },
+              "expected_shortfall": -312.02500000000003,
+              "fees": 2129.92,
+              "funded_days": 33,
+              "gross": 295.75,
+              "losing_days": 24,
+              "net": -1834.17,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 86,
+              "without_best_2": -4996.88,
+              "years": {
+                "2023": -912.47,
+                "2024": 81.91999999999953,
+                "2025": -1003.6199999999999
+              }
+            },
+            "sell_plus1": {
+              "buys": 42,
+              "common_calendar_net": -661.02,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "LEASE_END15": 1,
+                "STRUCTURE": 12,
+                "TIME": 28
+              },
+              "expected_shortfall": -299.46187499999996,
+              "fees": 2080.55,
+              "funded_days": 33,
+              "gross": 536.25,
+              "losing_days": 25,
+              "net": -1544.3,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -4619.42,
+              "years": {
+                "2023": -883.2800000000002,
+                "2024": 744.83,
+                "2025": -1405.8500000000001
+              }
+            },
+            "spread_plus_half": {
+              "buys": 37,
+              "common_calendar_net": -3690.21,
+              "exits": {
+                "HOLD_VALUE29": 1,
+                "STRUCTURE": 12,
+                "TIME": 24
+              },
+              "expected_shortfall": -315.8793750000001,
+              "fees": 1826.33,
+              "funded_days": 31,
+              "gross": -2707.25,
+              "losing_days": 25,
+              "net": -4533.58,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 74,
+              "without_best_2": -5721.14,
+              "years": {
+                "2023": -843.3699999999999,
+                "2024": -2474.0699999999997,
+                "2025": -1216.14
+              }
+            }
+          },
+          "file": "d66b9b64fd81fea346ff6ded.json.gz",
+          "matched_fills": {
+            "adverse_only": 4,
+            "adverse_only_net": -131.46,
+            "common": 39,
+            "common_adverse_net": -1702.71,
+            "common_ordinary_net": -1658.38,
+            "ordinary_only": 15,
+            "ordinary_only_net": 964.78
+          },
+          "sha256": "cd4d44aa40ef82d85dafd7cb16982c9d88f2bd9179fe2e10abad8d2f02202487"
+        },
+        "NIFTY|EN400:0004|CONTINUATION|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 36,
+              "common_calendar_net": -2926.74,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 5,
+                "STRUCTURE": 13,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -390.08812500000005,
+              "fees": 1773.47,
+              "funded_days": 28,
+              "gross": -1329.25,
+              "losing_days": 22,
+              "net": -3102.72,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 72,
+              "without_best_2": -6195.67,
+              "years": {
+                "2023": -175.98,
+                "2024": -1911.9899999999998,
+                "2025": -1014.75
+              }
+            },
+            "catastrophe": {
+              "buys": 22,
+              "common_calendar_net": -5914.73,
+              "exits": {
+                "HORIZON37": 6,
+                "STOP": 5,
+                "STRUCTURE": 10,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -414.80937500000005,
+              "fees": 1076.46,
+              "funded_days": 18,
+              "gross": -5443.75,
+              "losing_days": 17,
+              "net": -6520.21,
+              "nonfills": 38,
+              "unresolved": 0,
+              "verified_orders": 44,
+              "without_best_2": -6734.39,
+              "years": {
+                "2023": -605.48,
+                "2024": -3052.5500000000006,
+                "2025": -2862.1800000000003
+              }
+            },
+            "initial_plus1": {
+              "buys": 28,
+              "common_calendar_net": -4573.42,
+              "exits": {
+                "HORIZON37": 11,
+                "STOP": 4,
+                "STRUCTURE": 12,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -345.22625,
+              "fees": 1375.04,
+              "funded_days": 23,
+              "gross": -3383.25,
+              "losing_days": 19,
+              "net": -4758.29,
+              "nonfills": 31,
+              "unresolved": 0,
+              "verified_orders": 56,
+              "without_best_2": -5575.33,
+              "years": {
+                "2023": -184.87,
+                "2024": -1726.46,
+                "2025": -2846.9600000000005
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 49,
+              "common_calendar_net": -4142.81,
+              "exits": {
+                "HORIZON37": 25,
+                "STOP": 10,
+                "STRUCTURE": 14
+              },
+              "expected_shortfall": -493.18937500000004,
+              "fees": 2414.84,
+              "funded_days": 40,
+              "gross": -2967.25,
+              "losing_days": 29,
+              "net": -5382.09,
+              "nonfills": 6,
+              "unresolved": 0,
+              "verified_orders": 98,
+              "without_best_2": -8975.04,
+              "years": {
+                "2023": -1239.2799999999997,
+                "2024": -3055.8999999999996,
+                "2025": -1086.9099999999999
+              }
+            },
+            "participation_05": {
+              "buys": 36,
+              "common_calendar_net": -2926.74,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 5,
+                "STRUCTURE": 13,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -390.08812500000005,
+              "fees": 1773.47,
+              "funded_days": 28,
+              "gross": -1329.25,
+              "losing_days": 22,
+              "net": -3102.72,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 72,
+              "without_best_2": -6195.67,
+              "years": {
+                "2023": -175.98,
+                "2024": -1911.9899999999998,
+                "2025": -1014.75
+              }
+            },
+            "sell_plus1": {
+              "buys": 36,
+              "common_calendar_net": -2433.66,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 5,
+                "STRUCTURE": 13,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -380.0512499999999,
+              "fees": 1774.91,
+              "funded_days": 28,
+              "gross": -555.75,
+              "losing_days": 21,
+              "net": -2330.66,
+              "nonfills": 21,
+              "unresolved": 0,
+              "verified_orders": 72,
+              "without_best_2": -5735.01,
+              "years": {
+                "2023": 103.0,
+                "2024": -2025.4999999999998,
+                "2025": -408.15999999999985
+              }
+            },
+            "spread_plus_half": {
+              "buys": 32,
+              "common_calendar_net": -2590.49,
+              "exits": {
+                "HORIZON37": 14,
+                "STOP": 5,
+                "STRUCTURE": 12,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -376.1412499999999,
+              "fees": 1577.39,
+              "funded_days": 25,
+              "gross": -1114.75,
+              "losing_days": 19,
+              "net": -2692.14,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 64,
+              "without_best_2": -5768.86,
+              "years": {
+                "2023": -101.65000000000003,
+                "2024": -1784.93,
+                "2025": -805.5600000000002
+              }
+            }
+          },
+          "file": "ef3b27cd3232019aba04a312.json.gz",
+          "matched_fills": {
+            "adverse_only": 2,
+            "adverse_only_net": -712.03,
+            "common": 34,
+            "common_adverse_net": -2390.69,
+            "common_ordinary_net": -3390.89,
+            "ordinary_only": 15,
+            "ordinary_only_net": -1991.2
+          },
+          "sha256": "3ac2ce4014c5a6d4b0275d187318704a68d5169b3a2818b72aeaedf117563499"
+        },
+        "NIFTY|EN400:0004|H_SAFE37|FIT": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 42,
+              "common_calendar_net": -3214.14,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 3,
+                "STRUCTURE": 16,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -564.5293750000001,
+              "fees": 2161.78,
+              "funded_days": 33,
+              "gross": 1937.0,
+              "losing_days": 24,
+              "net": -224.78,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -7627.85,
+              "years": {
+                "2023": 2989.36,
+                "2024": -607.4199999999997,
+                "2025": -2606.7200000000003
+              }
+            },
+            "catastrophe": {
+              "buys": 27,
+              "common_calendar_net": -6855.43,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 1,
+                "STRUCTURE": 13,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -607.7775,
+              "fees": 1388.82,
+              "funded_days": 24,
+              "gross": -2609.75,
+              "losing_days": 18,
+              "net": -3998.57,
+              "nonfills": 36,
+              "unresolved": 0,
+              "verified_orders": 54,
+              "without_best_2": -8928.3,
+              "years": {
+                "2023": 2856.8599999999997,
+                "2024": -3753.32,
+                "2025": -3102.11
+              }
+            },
+            "initial_plus1": {
+              "buys": 35,
+              "common_calendar_net": -5410.01,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 2,
+                "STRUCTURE": 14,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -525.21125,
+              "fees": 1800.38,
+              "funded_days": 29,
+              "gross": -910.0,
+              "losing_days": 23,
+              "net": -2710.38,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -7752.98,
+              "years": {
+                "2023": 2699.63,
+                "2024": -3246.5199999999995,
+                "2025": -2163.49
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 52,
+              "common_calendar_net": -2129.3,
+              "exits": {
+                "HORIZON37": 29,
+                "STOP": 4,
+                "STRUCTURE": 16,
+                "TRAIL": 3
+              },
+              "expected_shortfall": -713.6550000000001,
+              "fees": 2683.2,
+              "funded_days": 39,
+              "gross": 3630.25,
+              "losing_days": 24,
+              "net": 947.05,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 104,
+              "without_best_2": -6008.11,
+              "years": {
+                "2023": 3076.35,
+                "2024": -1633.2199999999998,
+                "2025": -496.08
+              }
+            },
+            "participation_05": {
+              "buys": 42,
+              "common_calendar_net": -3214.14,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 3,
+                "STRUCTURE": 16,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -564.5293750000001,
+              "fees": 2161.78,
+              "funded_days": 33,
+              "gross": 1937.0,
+              "losing_days": 24,
+              "net": -224.78,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -7627.85,
+              "years": {
+                "2023": 2989.36,
+                "2024": -607.4199999999997,
+                "2025": -2606.7200000000003
+              }
+            },
+            "sell_plus1": {
+              "buys": 42,
+              "common_calendar_net": -3262.83,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 3,
+                "STRUCTURE": 16,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -589.9149999999998,
+              "fees": 2164.04,
+              "funded_days": 33,
+              "gross": 3094.0,
+              "losing_days": 24,
+              "net": 929.96,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -6739.1,
+              "years": {
+                "2023": 4192.790000000001,
+                "2024": -730.6999999999996,
+                "2025": -2532.13
+              }
+            },
+            "spread_plus_half": {
+              "buys": 36,
+              "common_calendar_net": -7347.18,
+              "exits": {
+                "HORIZON37": 16,
+                "STOP": 3,
+                "STRUCTURE": 15,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -584.7675,
+              "fees": 1844.3,
+              "funded_days": 31,
+              "gross": -2713.75,
+              "losing_days": 24,
+              "net": -4558.05,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 72,
+              "without_best_2": -9507.33,
+              "years": {
+                "2023": 2789.13,
+                "2024": -4524.580000000001,
+                "2025": -2822.6000000000004
+              }
+            }
+          },
+          "file": "5224eba2a021af832534a24c.json.gz",
+          "matched_fills": {
+            "adverse_only": 4,
+            "adverse_only_net": -112.75,
+            "common": 38,
+            "common_adverse_net": -112.03,
+            "common_ordinary_net": 106.47,
+            "ordinary_only": 14,
+            "ordinary_only_net": 840.58
+          },
+          "sha256": "e881fcde5418f1ddbd8f0260e0569edd8ea1171e91ceb13e12c7e067caead977"
+        },
+        "NIFTY|EN400:0004|H_SAFE37|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 42,
+              "common_calendar_net": -2672.14,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 3,
+                "STRUCTURE": 16,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -342.9575,
+              "fees": 2082.86,
+              "funded_days": 33,
+              "gross": 1738.75,
+              "losing_days": 24,
+              "net": -344.11,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -3974.86,
+              "years": {
+                "2023": 2328.03,
+                "2024": -1029.4799999999998,
+                "2025": -1642.66
+              }
+            },
+            "catastrophe": {
+              "buys": 27,
+              "common_calendar_net": -4228.61,
+              "exits": {
+                "HORIZON37": 12,
+                "STOP": 1,
+                "STRUCTURE": 13,
+                "TRAIL": 1
+              },
+              "expected_shortfall": -342.3906250000001,
+              "fees": 1334.06,
+              "funded_days": 24,
+              "gross": -1101.75,
+              "losing_days": 19,
+              "net": -2435.81,
+              "nonfills": 36,
+              "unresolved": 0,
+              "verified_orders": 54,
+              "without_best_2": -5288.24,
+              "years": {
+                "2023": 1792.8,
+                "2024": -2494.34,
+                "2025": -1734.27
+              }
+            },
+            "initial_plus1": {
+              "buys": 35,
+              "common_calendar_net": -3652.28,
+              "exits": {
+                "HORIZON37": 17,
+                "STOP": 2,
+                "STRUCTURE": 14,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -317.15125,
+              "fees": 1730.95,
+              "funded_days": 29,
+              "gross": -286.0,
+              "losing_days": 23,
+              "net": -2016.95,
+              "nonfills": 26,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -4879.24,
+              "years": {
+                "2023": 1635.33,
+                "2024": -2186.6299999999997,
+                "2025": -1465.6499999999999
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 52,
+              "common_calendar_net": -1453.73,
+              "exits": {
+                "HORIZON37": 29,
+                "STOP": 4,
+                "STRUCTURE": 16,
+                "TRAIL": 3
+              },
+              "expected_shortfall": -416.220625,
+              "fees": 2582.76,
+              "funded_days": 39,
+              "gross": 3516.5,
+              "losing_days": 25,
+              "net": 933.74,
+              "nonfills": 2,
+              "unresolved": 0,
+              "verified_orders": 104,
+              "without_best_2": -2473.04,
+              "years": {
+                "2023": 2387.4700000000003,
+                "2024": -1515.7400000000002,
+                "2025": 62.01000000000002
+              }
+            },
+            "participation_05": {
+              "buys": 42,
+              "common_calendar_net": -2672.14,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 3,
+                "STRUCTURE": 16,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -342.9575,
+              "fees": 2082.86,
+              "funded_days": 33,
+              "gross": 1738.75,
+              "losing_days": 24,
+              "net": -344.11,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -3974.86,
+              "years": {
+                "2023": 2328.03,
+                "2024": -1029.4799999999998,
+                "2025": -1642.66
+              }
+            },
+            "sell_plus1": {
+              "buys": 42,
+              "common_calendar_net": -2821.32,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 3,
+                "STRUCTURE": 16,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -361.20125000000013,
+              "fees": 2084.31,
+              "funded_days": 33,
+              "gross": 2515.5,
+              "losing_days": 24,
+              "net": 431.19,
+              "nonfills": 18,
+              "unresolved": 0,
+              "verified_orders": 84,
+              "without_best_2": -3365.3,
+              "years": {
+                "2023": 3252.5099999999998,
+                "2024": -1198.1399999999999,
+                "2025": -1623.1799999999998
+              }
+            },
+            "spread_plus_half": {
+              "buys": 36,
+              "common_calendar_net": -4772.52,
+              "exits": {
+                "HORIZON37": 16,
+                "STOP": 3,
+                "STRUCTURE": 15,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -361.4568750000001,
+              "fees": 1780.18,
+              "funded_days": 31,
+              "gross": -815.75,
+              "losing_days": 24,
+              "net": -2595.93,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 72,
+              "without_best_2": -5513.34,
+              "years": {
+                "2023": 2176.59,
+                "2024": -2998.4599999999996,
+                "2025": -1774.06
+              }
+            }
+          },
+          "file": "e587e9d875a6307f8c3a98d5.json.gz",
+          "matched_fills": {
+            "adverse_only": 4,
+            "adverse_only_net": -121.73,
+            "common": 38,
+            "common_adverse_net": -222.38,
+            "common_ordinary_net": 81.45,
+            "ordinary_only": 14,
+            "ordinary_only_net": 852.29
+          },
+          "sha256": "7fb8a8a4d756dab045d4c0184c3353e35922cb9788d0ff898f5bbd6ae3c87231"
+        },
+        "NIFTY|EN400:0004|RANDOM_SIDE|ONE": {
+          "arms": {
+            "adverse": {
+              "B_matched_dates": 30348.93,
+              "buys": 40,
+              "common_calendar_net": -2042.4,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 4,
+                "STRUCTURE": 13,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -382.32499999999993,
+              "fees": 1983.83,
+              "funded_days": 32,
+              "gross": 2860.0,
+              "losing_days": 21,
+              "net": 876.17,
+              "nonfills": 19,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -3812.91,
+              "years": {
+                "2023": 2918.57,
+                "2024": -1714.78,
+                "2025": -327.6199999999999
+              }
+            },
+            "catastrophe": {
+              "buys": 26,
+              "common_calendar_net": -5344.28,
+              "exits": {
+                "HORIZON37": 9,
+                "STOP": 4,
+                "STRUCTURE": 11,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -406.75750000000005,
+              "fees": 1279.45,
+              "funded_days": 22,
+              "gross": -3139.5,
+              "losing_days": 18,
+              "net": -4418.95,
+              "nonfills": 35,
+              "unresolved": 0,
+              "verified_orders": 52,
+              "without_best_2": -6778.84,
+              "years": {
+                "2023": 925.3299999999999,
+                "2024": -3415.3,
+                "2025": -1928.98
+              }
+            },
+            "initial_plus1": {
+              "buys": 31,
+              "common_calendar_net": -4158.4,
+              "exits": {
+                "HORIZON37": 14,
+                "STOP": 4,
+                "STRUCTURE": 11,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -340.593125,
+              "fees": 1528.49,
+              "funded_days": 26,
+              "gross": -981.5,
+              "losing_days": 20,
+              "net": -2509.99,
+              "nonfills": 29,
+              "unresolved": 0,
+              "verified_orders": 62,
+              "without_best_2": -4896.18,
+              "years": {
+                "2023": 1648.4099999999999,
+                "2024": -1529.97,
+                "2025": -2628.4300000000003
+              }
+            },
+            "ordinary": {
+              "B_matched_dates": 27464.05,
+              "buys": 53,
+              "common_calendar_net": -1269.28,
+              "exits": {
+                "HORIZON37": 32,
+                "STOP": 8,
+                "STRUCTURE": 13
+              },
+              "expected_shortfall": -443.06374999999997,
+              "fees": 2629.61,
+              "funded_days": 42,
+              "gross": 3168.75,
+              "losing_days": 26,
+              "net": 539.14,
+              "nonfills": 1,
+              "unresolved": 0,
+              "verified_orders": 106,
+              "without_best_2": -3942.24,
+              "years": {
+                "2023": 1808.42,
+                "2024": -2923.24,
+                "2025": 1653.96
+              }
+            },
+            "participation_05": {
+              "buys": 40,
+              "common_calendar_net": -2042.4,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 4,
+                "STRUCTURE": 13,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -382.32499999999993,
+              "fees": 1983.83,
+              "funded_days": 32,
+              "gross": 2860.0,
+              "losing_days": 21,
+              "net": 876.17,
+              "nonfills": 19,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -3812.91,
+              "years": {
+                "2023": 2918.57,
+                "2024": -1714.78,
+                "2025": -327.6199999999999
+              }
+            },
+            "sell_plus1": {
+              "buys": 40,
+              "common_calendar_net": -1928.83,
+              "exits": {
+                "HORIZON37": 21,
+                "STOP": 4,
+                "STRUCTURE": 13,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -397.08625000000006,
+              "fees": 1986.14,
+              "funded_days": 32,
+              "gross": 4082.0,
+              "losing_days": 22,
+              "net": 2095.86,
+              "nonfills": 19,
+              "unresolved": 0,
+              "verified_orders": 80,
+              "without_best_2": -3151.14,
+              "years": {
+                "2023": 4024.6899999999996,
+                "2024": -1688.8099999999997,
+                "2025": -240.01999999999975
+              }
+            },
+            "spread_plus_half": {
+              "buys": 35,
+              "common_calendar_net": -1950.62,
+              "exits": {
+                "HORIZON37": 18,
+                "STOP": 4,
+                "STRUCTURE": 11,
+                "TRAIL": 2
+              },
+              "expected_shortfall": -355.09687500000007,
+              "fees": 1734.77,
+              "funded_days": 30,
+              "gross": 2570.75,
+              "losing_days": 21,
+              "net": 835.98,
+              "nonfills": 24,
+              "unresolved": 0,
+              "verified_orders": 70,
+              "without_best_2": -3836.85,
+              "years": {
+                "2023": 2786.6000000000004,
+                "2024": -1868.9199999999998,
+                "2025": -81.70000000000039
+              }
+            }
+          },
+          "file": "5890878f7db1f32ff119fa5b.json.gz",
+          "matched_fills": {
+            "adverse_only": 5,
+            "adverse_only_net": -158.66,
+            "common": 35,
+            "common_adverse_net": 1034.83,
+            "common_ordinary_net": -235.33,
+            "ordinary_only": 18,
+            "ordinary_only_net": 774.47
+          },
+          "sha256": "dd1bcdb0c170b1bc63ef0d71e5fae112ed81d963ff28cd1a021882666b4b37f7"
+        }
+      },
+      "sha256": "109282176a6ae61a6aac6a715ec2587b0a00afc3c53a96ce2a03e456ee0be806"
+    }
+  },
+  "explanation": "151 complete NIFTY opening windows were scored. SENSEX had none.",
+  "family": "EN400",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN400:0001",
+      "parameters": {
+        "opening_range_minutes": 15,
+        "wait_minutes": 2
+      }
+    },
+    {
+      "id": "EN400:0002",
+      "parameters": {
+        "opening_range_minutes": 15,
+        "wait_minutes": 4
+      }
+    },
+    {
+      "id": "EN400:0003",
+      "parameters": {
+        "opening_range_minutes": 30,
+        "wait_minutes": 2
+      }
+    },
+    {
+      "id": "EN400:0004",
+      "parameters": {
+        "opening_range_minutes": 30,
+        "wait_minutes": 4
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "PARTIAL_COVERAGE"
+}
