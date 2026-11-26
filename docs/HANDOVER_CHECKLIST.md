@@ -1,3 +1,10 @@
+<!-- EXPIRY_RESIDUAL37 -->
+## November 26 round 37 option residual freeze
+
+RESIDUAL_PLAN.md and residual-freeze.json bind EN398's 5/10-minute same-strike bid-path model, lagged date support, matched 75th-percentile thresholds and persistence controls. Counts and prefix checks passed on the minute evidence. The evaluation uses the original contract picker and normalized bar bid proxies.
+
+The earlier B, L, P21 and V0 references also reproduced by complete-record equality on twelve minute/controller books. An ancestral NIFTY E03.2 daily parity check passed under three fills. Dev research only. No configuration, migration, push or deployment.
+
 <!-- EXPIRY_MODEL37_V2 -->
 ## November 26 round 37 action-label serialization recovery
 
