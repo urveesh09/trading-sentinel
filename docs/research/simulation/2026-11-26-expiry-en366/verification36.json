@@ -1,0 +1,1005 @@
+{
+ "status": "FAIL",
+ "mode": "real",
+ "ledgers": 1221,
+ "day_records": 730850,
+ "events": 138402,
+ "wallet_days": 219255,
+ "counts": {
+  "index_hash_ok": 1221,
+  "finance_event_ok": 730850,
+  "finance_totals_ok": 730850,
+  "finance_lots_ok": 730850,
+  "finance_unresolved_ok": 730850,
+  "finance_capacity_ok": 51790,
+  "wallet_day_ok": 218715,
+  "wallet_path_ok": 3657,
+  "group_R_ok": 66925,
+  "group_entry_minute_ok": 66925,
+  "rule_inherited_safety_confirmed_ok": 17869,
+  "rule_inherited_reason_not_rechecked": 26478,
+  "net_history_ok": 110099,
+  "wallet_controller_identity_bad": 2,
+  "wallet_day_bad": 6,
+  "rule_reason_allowed_by_policy_ok": 19971,
+  "rule_HORIZON36_ok": 8795,
+  "rule_priority_ok": 10469,
+  "rule_no_missed_trigger_ok": 25023,
+  "rule_STOP36_ok": 9502,
+  "rule_TARGET36_ok": 1572,
+  "rule_TAIL36_ok": 102,
+  "abstention_native_no_orders_ok": 126,
+  "abstention_native_refit_equals_spec_ok": 168,
+  "abstention_native_artifact_no_positive_value_ok": 168,
+  "rule_unknown_reason36_bad": 731,
+  "rule_BANK36_model_leg_not_checked": 1214,
+  "rule_BANK36_ok": 1156,
+  "rule_BANK36_bad": 144,
+  "rule_RUNNER_BANK36_bad": 212,
+  "abstention_intent_in_my_admitted_set_ok": 2304,
+  "abstention_choice_matches_value_per_reserve_ok": 2304,
+  "abstention_intent_without_group": 2300,
+  "rule_INVALID36_ok": 558,
+  "rule_ADD36_ok": 169,
+  "abstention_intent_in_my_admitted_set_ext_ok": 540,
+  "abstention_choice_matches_value_per_reserve_ext_ok": 540,
+  "rule_TARGET36_bad": 18,
+  "wallet_controller_inferred_LEGACY": 45,
+  "wallet_controller_inferred_PRIMARY": 66,
+  "rule_no_missed_trigger_bad": 1268,
+  "fresh_byte_equal_bad": 1
+ },
+ "nongating_bad": {},
+ "gating_bad": {
+  "wallet_controller_identity_bad": 2,
+  "wallet_day_bad": 6,
+  "rule_unknown_reason36_bad": 731,
+  "rule_BANK36_bad": 144,
+  "rule_RUNNER_BANK36_bad": 212,
+  "rule_TARGET36_bad": 18,
+  "rule_no_missed_trigger_bad": 1268,
+  "fresh_byte_equal_bad": 1
+ },
+ "mismatches": [
+  {
+   "check": "wallet_controller_identity",
+   "gating": true,
+   "key": "CAL36:REF34:L|MINUTE|NIFTY|PRIMARY",
+   "kind": "PRIMARY",
+   "settings_risk29": false
+  },
+  {
+   "check": "wallet_day",
+   "gating": true,
+   "day": "2023-11-02",
+   "mine": {
+    "budget": 800000,
+    "scale": 0.8,
+    "cash": 3000000,
+    "P": 0,
+    "W": 0,
+    "floor": 2200000
+   },
+   "artifact": {
+    "budget": 10000.0,
+    "scale": 1.0,
+    "opening": 3000000,
+    "P": 0.0,
+    "W": 0.0
+   },
+   "key": "CAL36:REF34:L|MINUTE|NIFTY|PRIMARY",
+   "scenario": "adverse",
+   "kind": "PRIMARY"
+  },
+  {
+   "check": "wallet_day",
+   "gating": true,
+   "day": "2023-11-02",
+   "mine": {
+    "budget": 800000,
+    "scale": 0.8,
+    "cash": 3000000,
+    "P": 0,
+    "W": 0,
+    "floor": 2200000
+   },
+   "artifact": {
+    "budget": 10000.0,
+    "scale": 1.0,
+    "opening": 3000000,
+    "P": 0.0,
+    "W": 0.0
+   },
+   "key": "CAL36:REF34:L|MINUTE|NIFTY|PRIMARY",
+   "scenario": "catastrophe",
+   "kind": "PRIMARY"
+  },
+  {
+   "check": "wallet_day",
+   "gating": true,
+   "day": "2023-11-02",
+   "mine": {
+    "budget": 800000,
+    "scale": 0.8,
+    "cash": 3000000,
+    "P": 0,
+    "W": 0,
+    "floor": 2200000
+   },
+   "artifact": {
+    "budget": 10000.0,
+    "scale": 1.0,
+    "opening": 3000000,
+    "P": 0.0,
+    "W": 0.0
+   },
+   "key": "CAL36:REF34:L|MINUTE|NIFTY|PRIMARY",
+   "scenario": "ordinary",
+   "kind": "PRIMARY"
+  },
+  {
+   "check": "wallet_controller_identity",
+   "gating": true,
+   "key": "CAL36:REF34:L|MINUTE|SENSEX|PRIMARY",
+   "kind": "PRIMARY",
+   "settings_risk29": false
+  },
+  {
+   "check": "wallet_day",
+   "gating": true,
+   "day": "2026-05-07",
+   "mine": {
+    "budget": 800000,
+    "scale": 0.8,
+    "cash": 3000000,
+    "P": 0,
+    "W": 0,
+    "floor": 2200000
+   },
+   "artifact": {
+    "budget": 10000.0,
+    "scale": 1.0,
+    "opening": 3000000,
+    "P": 0.0,
+    "W": 0.0
+   },
+   "key": "CAL36:REF34:L|MINUTE|SENSEX|PRIMARY",
+   "scenario": "adverse",
+   "kind": "PRIMARY"
+  },
+  {
+   "check": "wallet_day",
+   "gating": true,
+   "day": "2026-05-07",
+   "mine": {
+    "budget": 800000,
+    "scale": 0.8,
+    "cash": 3000000,
+    "P": 0,
+    "W": 0,
+    "floor": 2200000
+   },
+   "artifact": {
+    "budget": 10000.0,
+    "scale": 1.0,
+    "opening": 3000000,
+    "P": 0.0,
+    "W": 0.0
+   },
+   "key": "CAL36:REF34:L|MINUTE|SENSEX|PRIMARY",
+   "scenario": "catastrophe",
+   "kind": "PRIMARY"
+  },
+  {
+   "check": "wallet_day",
+   "gating": true,
+   "day": "2026-05-07",
+   "mine": {
+    "budget": 800000,
+    "scale": 0.8,
+    "cash": 3000000,
+    "P": 0,
+    "W": 0,
+    "floor": 2200000
+   },
+   "artifact": {
+    "budget": 10000.0,
+    "scale": 1.0,
+    "opening": 3000000,
+    "P": 0.0,
+    "W": 0.0
+   },
+   "key": "CAL36:REF34:L|MINUTE|SENSEX|PRIMARY",
+   "scenario": "ordinary",
+   "kind": "PRIMARY"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-02-22",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-05-08",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-02-22",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-05-08",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|LEGACY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-02-22",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-05-08",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-02-22",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-05-08",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2024-03-28",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2025-06-12",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-03-02",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|MINUTE|NIFTY|PRIMARY",
+   "day": "2026-09-01",
+   "gid": "C1",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~B|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-09",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|LEGACY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  },
+  {
+   "check": "rule_unknown_reason36",
+   "gating": true,
+   "key": "CTL36:375:FIXED_HOLD~MG|SECOND|NIFTY|PRIMARY",
+   "day": "2026-11-03",
+   "gid": "C2",
+   "reason": "HOLD_END36"
+  }
+ ],
+ "fresh": {
+  "ran": 29,
+  "equal": 29,
+  "different": [],
+  "errors": [
+   [
+    "CAL36:EN344:0004|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CAL36:EN344:0004|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmp97i0kf5l/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:367:DIRECT:8|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:367:DIRECT:8|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmpj_9mx826/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:367:ZERO:2|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:367:ZERO:2|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmphmklhply/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:368:UNCUSHIONED:0001|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:368:UNCUSHIONED:0001|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmpmuf4v_4x/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:369:UNCONDITIONAL:0002|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:369:UNCONDITIONAL:0002|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmp8ef7z0b6/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:369:V0EXIT:0003|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:369:V0EXIT:0003|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmpzhegfkc4/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:370:COMMON:5_3|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:370:COMMON:5_3|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmp35nrwv1_/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:370:SHUFFLED:5_2|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:370:SHUFFLED:5_2|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmpuq3h9ksl/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:373:NEAR_ONLY:2500|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:373:NEAR_ONLY:2500|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmps26uk077/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:373:ORIG_ONLY:5000|MINUTE|NIFTY|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:373:ORIG_ONLY:5000|MINUTE|NIFTY|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmpmt7pb970/ledger.json.gz')\"])"
+   ],
+   [
+    "CTL36:374:FIXED_2PCT:30|SECOND|NIFTY_PARTIAL|LEGACY",
+    "CalledProcessError(1, ['C:\\\\Users\\\\Urveesh\\\\sentinel-ml-venv\\\\Scripts\\\\python.exe', '-B', '-c', \"import run36 as Q; Q.rescore_to('CTL36:374:FIXED_2PCT:30|SECOND|NIFTY_PARTIAL|LEGACY', r'C:/Users/Urveesh/AppData/Local/Temp/tmpo00jtzzw/ledger.json.gz')\"])"
+   ]
+  ]
+ },
+ "runtime_seconds": 1181.2
+}

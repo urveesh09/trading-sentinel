@@ -1,0 +1,61 @@
+{
+ "status": "PASS",
+ "reruns": [
+  {
+   "key": "CAL36:EN344:0004|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:367:DIRECT:8|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:367:ZERO:2|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:368:UNCUSHIONED:0001|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:369:UNCONDITIONAL:0002|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:369:V0EXIT:0003|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:370:COMMON:5_3|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:370:SHUFFLED:5_2|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:373:NEAR_ONLY:2500|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:373:ORIG_ONLY:5000|MINUTE|NIFTY|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  },
+  {
+   "key": "CTL36:374:FIXED_2PCT:30|SECOND|NIFTY_PARTIAL|LEGACY",
+   "exit": 0,
+   "content_equal": true
+  }
+ ],
+ "note": "Rerun of the 11 fresh-process checks that hit the inherited memory guard while stress ran; compares decompressed ledger content with the scored file."
+}

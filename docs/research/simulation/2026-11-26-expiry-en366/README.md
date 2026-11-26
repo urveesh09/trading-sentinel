@@ -32,6 +32,16 @@ evaluate36.py
 report36.py
 ```
 
+## Result
+
+The score ran once from freeze 36b (`132cb9df`): 1,221 ledgers, verified.
+- No forecast is FORECAST_USEFUL, and no row is a DEVELOPMENT_LEAD. Among NIFTY minute PRIMARY books, 146 are INCONCLUSIVE and 7 are NO_LEAD.
+- V0 abstains almost always.
+- Every model's top-ranked actions lose after costs.
+- A one-minute delay removes every positive model row.
+
+See LESSONS36.md.
+
 ## Status
 
 Research files only. There is no Production, runtime, normal F&O, configuration, broker, provider, recorder or download action. Nothing is pushed or deployed. Large inputs and ledgers stay in `_local` (hash-bound in `freeze36.json`, not committed).

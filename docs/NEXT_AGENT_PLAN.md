@@ -1,3 +1,40 @@
+<!-- EXPIRY_RESULTS36 -->
+## November 26: EN366–EN380 scored once and verified, no successor (Dev only)
+
+Read `docs/research/simulation/2026-11-26-expiry-en366/LESSONS36.md` first, then VERIFICATION36.md and INHERITANCE36.md. The score ran once from freeze 36b (`132cb9df`), producing 1,221 ledgers.
+
+**Verdict.** No forecast is FORECAST_USEFUL and no row is a DEVELOPMENT_LEAD. Among NIFTY minute PRIMARY books, 146 are INCONCLUSIVE and 7 are NO_LEAD.
+
+**Forecasts.**
+- Every model's predicted top quintile loses after costs under both fill models.
+- The index-move forecast equals the zero forecast.
+- The old velocity forecast is worse than zero.
+- V0 (EN368:0004) abstains almost always: 4 campaigns on 3 NIFTY dates, +₹1.3k, gone with a one-minute delay.
+
+**Costs and data.**
+- Fees (about ₹49 per one-lot round trip) exceed the typical 2–8-minute move.
+- EN374 is blocked: V0 has no native positive action. EN372 is INSUFFICIENT_NATIVE_TRAINING.
+
+**Management and capital.**
+- The value-exit head damages B.
+- The checkpoint and add heads lack support.
+- Kelly and AUTHORIZED10 are leverage on the same few dates.
+
+**Verification.**
+- Reference parity: 65 books.
+- Tests: 18 pass.
+- The independent verifier: 351,780 of 351,780 label cells, 730,850 fee and cash events and 218,715 wallet days reconcile. Its rule triage found no engine defect (`verification36b.json`).
+- 40 of 40 fresh reruns are identical.
+- Stress: 4,896 files. Archive: 6,117 files restored.
+
+**Disclosed.**
+- Score attempt 1 aborted unread.
+- A label-cap bug was found by the verifier before money.
+- EN376's zero-remainder ordering, and the EN376–EN378 "~V0" rows using LEASE exits.
+
+No push or deploy; Production untouched; other agents' dirty files preserved.
+
+
 <!-- EXPIRY_FREEZE36B -->
 ## November 26: EN366–EN380 freeze 36b (attempt 1 aborted unread)
 

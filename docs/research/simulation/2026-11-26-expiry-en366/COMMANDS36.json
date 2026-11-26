@@ -1,0 +1,157 @@
+{
+ "note": "Every process log of round 36 with its recorded exit code(s), including failed and superseded attempts.",
+ "processes": [
+  {
+   "log": "_local/failed1/score36-failed1.log",
+   "exit_codes": [
+    1
+   ],
+   "bytes": 2996
+  },
+  {
+   "log": "_local/superseded-v1/labels36-build.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 7470
+  },
+  {
+   "log": "_local/superseded-v1/specs36-build.log",
+   "exit_codes": [],
+   "bytes": 9431
+  },
+  {
+   "log": "_local/superseded-v1/test36-attempt1.log",
+   "exit_codes": [
+    1
+   ],
+   "bytes": 425463
+  },
+  {
+   "log": "_local/archive36.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 43
+  },
+  {
+   "log": "_local/counts36-b.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 20641
+  },
+  {
+   "log": "_local/counts36.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 20641
+  },
+  {
+   "log": "_local/diagnostics36-attempt1.log",
+   "exit_codes": [
+    1
+   ],
+   "bytes": 861
+  },
+  {
+   "log": "_local/diagnostics36b.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 436
+  },
+  {
+   "log": "_local/labels36-build.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 7470
+  },
+  {
+   "log": "_local/parity36-attempt1.log",
+   "exit_codes": [
+    1
+   ],
+   "bytes": 3265
+  },
+  {
+   "log": "_local/parity36-b.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 2639
+  },
+  {
+   "log": "_local/parity36-final.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 2639
+  },
+  {
+   "log": "_local/score36.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 6235
+  },
+  {
+   "log": "_local/specs36-build.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 10127
+  },
+  {
+   "log": "_local/stress36.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 6043
+  },
+  {
+   "log": "_local/test36-attempt2-stopped.log",
+   "exit_codes": [
+    127
+   ],
+   "bytes": 9
+  },
+  {
+   "log": "_local/test36-attempt3.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 1946
+  },
+  {
+   "log": "_local/test36-b.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 2125
+  },
+  {
+   "log": "_local/verify36-post.log",
+   "exit_codes": [
+    1
+   ],
+   "bytes": 1212
+  },
+  {
+   "log": "_local/verify36-pre.log",
+   "exit_codes": [
+    1
+   ],
+   "bytes": 344
+  },
+  {
+   "log": "_local/verify36-pre2.log",
+   "exit_codes": [
+    0
+   ],
+   "bytes": 380
+  }
+ ]
+}
