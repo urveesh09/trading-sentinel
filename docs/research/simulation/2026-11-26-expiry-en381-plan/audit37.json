@@ -1,0 +1,79 @@
+{
+  "scope": "READ_ONLY_HASH_AND_SELECTED_LEDGER_ARITHMETIC_REVIEW_NOT_FULL_INDEPENDENT_REBUILD",
+  "reviewed_head": "50de1d2a7234896a1683fd3edce48f11a5b68b6a",
+  "counts": {
+    "source": 20,
+    "receipts": 3,
+    "inputs": 402,
+    "ledger-index36.json": 1221,
+    "stress-index36.json": 4896
+  },
+  "bad": [],
+  "references": {
+    "CAL36:REF34:B|MINUTE|NIFTY|PRIMARY": {
+      "ordinary": {
+        "independent_net": 37688.94,
+        "independent_2026": 9421.27,
+        "continuous_net": 37688.94,
+        "day_count": 157,
+        "cash_identity_and_wallet_sum": true
+      },
+      "adverse": {
+        "independent_net": 41108.13,
+        "independent_2026": 10759.2,
+        "continuous_net": 41108.13,
+        "day_count": 157,
+        "cash_identity_and_wallet_sum": true
+      }
+    },
+    "CAL36:REF34:L|MINUTE|NIFTY|PRIMARY": {
+      "ordinary": {
+        "independent_net": 31223.57,
+        "independent_2026": 1994.49,
+        "continuous_net": 31223.57,
+        "day_count": 157,
+        "cash_identity_and_wallet_sum": true
+      },
+      "adverse": {
+        "independent_net": 35046.46,
+        "independent_2026": 4351.91,
+        "continuous_net": 35046.46,
+        "day_count": 157,
+        "cash_identity_and_wallet_sum": true
+      }
+    }
+  },
+  "independent_rule_omissions": {
+    "rule_BANK36_model_leg_not_checked": 302
+  },
+  "inherited_receipts": {
+    "stress36.json": {
+      "sha256": "16ec023d868bc775e2ab089c6e9e705ed5cda45e5667e8d8e2f87217cfec06ba",
+      "receipt": {
+        "arms": [
+          "SPREAD2",
+          "PART5",
+          "JOINT1",
+          "EXIT_LATE5",
+          "POLL_5_0",
+          "POLL_5_2",
+          "POLL_15_0",
+          "POLL_15_7"
+        ],
+        "cases": 192,
+        "files": 4896,
+        "status": "PASS"
+      }
+    },
+    "archive36.json": {
+      "sha256": "f06cd6a45398a5456041950d235f487d50be248db139e35ec8ed864165c35b29",
+      "receipt": {
+        "bad": [],
+        "files": 6117,
+        "status": "PASS",
+        "zip_sha256": "7157d1e405a514256d3f45de89559db7a3b769f5681af101d217b5ac8d7cb629"
+      }
+    }
+  },
+  "status": "PASS_BOUNDED_REVIEW"
+}

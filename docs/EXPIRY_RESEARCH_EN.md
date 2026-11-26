@@ -1,3 +1,17 @@
+<!-- EXPIRY_PLAN37 -->
+## November 26: round-36 audit and next thirty expiry families proposed
+
+Read `docs/research/simulation/2026-11-26-expiry-en381-plan/README.md`, REVIEW37.md, FAMILIES37.md, CONTRACT37.md and PROTOCOL37.md. Proposal only: EN381–EN410, 30 families/128 finite variations before explicit controls/contexts/stress. EN411–EN420 are ten conditional later slots, not a preselected successor.
+
+Bounded review at 50de1d2a: all 20 source, 3 receipt and 402 input hashes match; all 1,221 main and 4,896 stress ledger hashes match. Existing 18 mechanics tests rerun PASS without replacing old receipts. Selected B/L bank and wallet totals reconcile. This is not a full fresh independent reconstruction of all prior trades/models.
+
+Actual common-calendar B ordinary NIFTY 2026 is +9,421.27, L +1,994.49. Round36's new forecasters have no demonstrated after-cost edge. Correct intended-policy support ordering and EN376–378 policy keys in a separate lane; preserve old results. Model-driven bank checks omit 302 value decisions. The report's claim of 154 checkpoint-head omissions is not supported by that counter in its JSON. Do not generalize two native dates into execution irrelevance.
+
+Plan emphasizes sustained-move entry sources, genuinely additional evidence where available, explicit source/policy/quantity payoff labels, limited nonlinear/path models, policy-matched management and causal one-account comparisons. No global full-panel survivor gate may leak into earlier days. Shared wallet30,000/day consumed full-premium risk<=10,000; legacy/protected22 controls retained; research AUTHORIZED10 floor20,000 only in capital/integration. Permission is not a spending target.
+
+New strategy code/scoring remains unimplemented. Missing quotes/basket/news evidence blocks the affected family; no download/export authority inferred. Preserve immutable ancestors and unrelated dirty docs. No runtime/config/migration, Production, normal F&O, E03.2 or EN55 change; nothing pushed/deployed. Atlas runtime declarations unchanged. Remaining: developer feasibility, implementation, executable freeze, staged score, independent checks/stress/restore, complete lessons and separately authorized prospective comparison.
+
+
 <!-- EXPIRY_RESULTS36 -->
 ## November 26: EN366–EN380 scored once and verified, no successor (Dev only)
 

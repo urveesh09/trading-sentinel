@@ -1,0 +1,1283 @@
+{
+  "status": "PROPOSAL_NOT_EXECUTABLE_FREEZE",
+  "families": [
+    {
+      "id": "EN381",
+      "title": "Multi-scale trend origin",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P1",
+      "novelty": "Longer physical trajectory, not another 2-minute velocity selector",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN381:0001",
+          "parameters": {
+            "slow_minutes": 20,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN381:0002",
+          "parameters": {
+            "slow_minutes": 20,
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN381:0003",
+          "parameters": {
+            "slow_minutes": 20,
+            "horizon_minutes": 30
+          }
+        },
+        {
+          "id": "EN381:0004",
+          "parameters": {
+            "slow_minutes": 40,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN381:0005",
+          "parameters": {
+            "slow_minutes": 40,
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN381:0006",
+          "parameters": {
+            "slow_minutes": 40,
+            "horizon_minutes": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN382",
+      "title": "Sequential directional change",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P1",
+      "novelty": "Causal run detection rather than a one-bar shock continuation head",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN382:0001",
+          "parameters": {
+            "cusum_threshold": 3.0,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN382:0002",
+          "parameters": {
+            "cusum_threshold": 3.0,
+            "horizon_minutes": 24
+          }
+        },
+        {
+          "id": "EN382:0003",
+          "parameters": {
+            "cusum_threshold": 5.0,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN382:0004",
+          "parameters": {
+            "cusum_threshold": 5.0,
+            "horizon_minutes": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN383",
+      "title": "Expansion with persistence",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P1",
+      "novelty": "Variance transition and persistence jointly, not raw high volume",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN383:0001",
+          "parameters": {
+            "rv_ratio": 1.25,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN383:0002",
+          "parameters": {
+            "rv_ratio": 1.25,
+            "horizon_minutes": 24
+          }
+        },
+        {
+          "id": "EN383:0003",
+          "parameters": {
+            "rv_ratio": 1.75,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN383:0004",
+          "parameters": {
+            "rv_ratio": 1.75,
+            "horizon_minutes": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN384",
+      "title": "Distributed accumulation",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P1",
+      "novelty": "Distinguish many aligned small increments from a single already-priced burst",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN384:0001",
+          "parameters": {
+            "max_increment_share": 0.25,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN384:0002",
+          "parameters": {
+            "max_increment_share": 0.25,
+            "horizon_minutes": 24
+          }
+        },
+        {
+          "id": "EN384:0003",
+          "parameters": {
+            "max_increment_share": 0.4,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN384:0004",
+          "parameters": {
+            "max_increment_share": 0.4,
+            "horizon_minutes": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN385",
+      "title": "Failed break then durable reclaim",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Full causal break-rejection-reclaim episode; explicitly challenges failed EN14/30",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN385:0001",
+          "parameters": {
+            "reclaim_sigma": 0.25,
+            "acceptance_minutes": 2
+          }
+        },
+        {
+          "id": "EN385:0002",
+          "parameters": {
+            "reclaim_sigma": 0.25,
+            "acceptance_minutes": 3
+          }
+        },
+        {
+          "id": "EN385:0003",
+          "parameters": {
+            "reclaim_sigma": 0.5,
+            "acceptance_minutes": 2
+          }
+        },
+        {
+          "id": "EN385:0004",
+          "parameters": {
+            "reclaim_sigma": 0.5,
+            "acceptance_minutes": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN386",
+      "title": "Liquidation exhaustion reversal",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Rare joint price-volume shock, not broad choppy-market fading",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN386:0001",
+          "parameters": {
+            "shock_sigma": 2.0,
+            "failed_extreme_minutes": 2
+          }
+        },
+        {
+          "id": "EN386:0002",
+          "parameters": {
+            "shock_sigma": 2.0,
+            "failed_extreme_minutes": 3
+          }
+        },
+        {
+          "id": "EN386:0003",
+          "parameters": {
+            "shock_sigma": 3.0,
+            "failed_extreme_minutes": 2
+          }
+        },
+        {
+          "id": "EN386:0004",
+          "parameters": {
+            "shock_sigma": 3.0,
+            "failed_extreme_minutes": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN387",
+      "title": "Opposite-push failure in a trend",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Failure of a meaningful opposing move, not time-delay confirmation",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN387:0001",
+          "parameters": {
+            "pullback_fraction": 0.25,
+            "reclaim_sigma": 0.25
+          }
+        },
+        {
+          "id": "EN387:0002",
+          "parameters": {
+            "pullback_fraction": 0.25,
+            "reclaim_sigma": 0.5
+          }
+        },
+        {
+          "id": "EN387:0003",
+          "parameters": {
+            "pullback_fraction": 0.5,
+            "reclaim_sigma": 0.25
+          }
+        },
+        {
+          "id": "EN387:0004",
+          "parameters": {
+            "pullback_fraction": 0.5,
+            "reclaim_sigma": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN388",
+      "title": "Range acceptance state machine",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Hold outside observed value rather than fading toward a midpoint",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN388:0001",
+          "parameters": {
+            "range_minutes": 20,
+            "outside_closes": 2
+          }
+        },
+        {
+          "id": "EN388:0002",
+          "parameters": {
+            "range_minutes": 20,
+            "outside_closes": 3
+          }
+        },
+        {
+          "id": "EN388:0003",
+          "parameters": {
+            "range_minutes": 40,
+            "outside_closes": 2
+          }
+        },
+        {
+          "id": "EN388:0004",
+          "parameters": {
+            "range_minutes": 40,
+            "outside_closes": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN389",
+      "title": "Participation-adjusted futures move",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Persistent signed progress per participation burst; defeats raw-volume placebo",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN389:0001",
+          "parameters": {
+            "volume_multiple": 1.5,
+            "displacement_sigma": 1.0
+          }
+        },
+        {
+          "id": "EN389:0002",
+          "parameters": {
+            "volume_multiple": 1.5,
+            "displacement_sigma": 2.0
+          }
+        },
+        {
+          "id": "EN389:0003",
+          "parameters": {
+            "volume_multiple": 2.5,
+            "displacement_sigma": 1.0
+          }
+        },
+        {
+          "id": "EN389:0004",
+          "parameters": {
+            "volume_multiple": 2.5,
+            "displacement_sigma": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN390",
+      "title": "Asymmetric realized path",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Directional path asymmetry with a longer holding target; no direction from volatility alone",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN390:0001",
+          "parameters": {
+            "path_minutes": 10,
+            "semivariance_share": 0.65
+          }
+        },
+        {
+          "id": "EN390:0002",
+          "parameters": {
+            "path_minutes": 10,
+            "semivariance_share": 0.8
+          }
+        },
+        {
+          "id": "EN390:0003",
+          "parameters": {
+            "path_minutes": 20,
+            "semivariance_share": 0.65
+          }
+        },
+        {
+          "id": "EN390:0004",
+          "parameters": {
+            "path_minutes": 20,
+            "semivariance_share": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN391",
+      "title": "Marginal basket contributors",
+      "evidence": [
+        "M",
+        "BASKET"
+      ],
+      "priority": "DATA",
+      "novelty": "New weighted contributors beyond the current dominant names; not 80% unanimity",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN391:0001",
+          "parameters": {
+            "incremental_weight_share": 0.15,
+            "clock_minutes": 1
+          }
+        },
+        {
+          "id": "EN391:0002",
+          "parameters": {
+            "incremental_weight_share": 0.15,
+            "clock_minutes": 3
+          }
+        },
+        {
+          "id": "EN391:0003",
+          "parameters": {
+            "incremental_weight_share": 0.25,
+            "clock_minutes": 1
+          }
+        },
+        {
+          "id": "EN391:0004",
+          "parameters": {
+            "incremental_weight_share": 0.25,
+            "clock_minutes": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN392",
+      "title": "Sector-to-basket propagation",
+      "evidence": [
+        "M",
+        "BASKET"
+      ],
+      "priority": "DATA",
+      "novelty": "Independent sector propagation rather than a correlated second breadth veto",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN392:0001",
+          "parameters": {
+            "sector_count": 2,
+            "propagation_minutes": 2
+          }
+        },
+        {
+          "id": "EN392:0002",
+          "parameters": {
+            "sector_count": 2,
+            "propagation_minutes": 4
+          }
+        },
+        {
+          "id": "EN392:0003",
+          "parameters": {
+            "sector_count": 3,
+            "propagation_minutes": 2
+          }
+        },
+        {
+          "id": "EN392:0004",
+          "parameters": {
+            "sector_count": 3,
+            "propagation_minutes": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN393",
+      "title": "Official-event repricing",
+      "evidence": [
+        "M",
+        "NEWS"
+      ],
+      "priority": "DATA",
+      "novelty": "Receipt-bound event episodes with observed repricing, not hindsight news sentiment",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN393:0001",
+          "parameters": {
+            "wait_minutes": 1,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN393:0002",
+          "parameters": {
+            "wait_minutes": 1,
+            "horizon_minutes": 24
+          }
+        },
+        {
+          "id": "EN393:0003",
+          "parameters": {
+            "wait_minutes": 3,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN393:0004",
+          "parameters": {
+            "wait_minutes": 3,
+            "horizon_minutes": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN394",
+      "title": "Dynamic futures order-flow imbalance",
+      "evidence": [
+        "Q"
+      ],
+      "priority": "DATA",
+      "novelty": "Observed changes at quotes, not static displayed imbalance or imaginary queue events",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN394:0001",
+          "parameters": {
+            "window_seconds": 5,
+            "pressure_quantile": 0.75
+          }
+        },
+        {
+          "id": "EN394:0002",
+          "parameters": {
+            "window_seconds": 5,
+            "pressure_quantile": 0.9
+          }
+        },
+        {
+          "id": "EN394:0003",
+          "parameters": {
+            "window_seconds": 15,
+            "pressure_quantile": 0.75
+          }
+        },
+        {
+          "id": "EN394:0004",
+          "parameters": {
+            "window_seconds": 15,
+            "pressure_quantile": 0.9
+          }
+        },
+        {
+          "id": "EN394:0005",
+          "parameters": {
+            "window_seconds": 30,
+            "pressure_quantile": 0.75
+          }
+        },
+        {
+          "id": "EN394:0006",
+          "parameters": {
+            "window_seconds": 30,
+            "pressure_quantile": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN395",
+      "title": "Option bid replenishment",
+      "evidence": [
+        "Q"
+      ],
+      "priority": "DATA",
+      "novelty": "Sustained executable bid recovery after an observed depletion",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN395:0001",
+          "parameters": {
+            "window_seconds": 10,
+            "replenishment_quantile": 0.75
+          }
+        },
+        {
+          "id": "EN395:0002",
+          "parameters": {
+            "window_seconds": 10,
+            "replenishment_quantile": 0.9
+          }
+        },
+        {
+          "id": "EN395:0003",
+          "parameters": {
+            "window_seconds": 30,
+            "replenishment_quantile": 0.75
+          }
+        },
+        {
+          "id": "EN395:0004",
+          "parameters": {
+            "window_seconds": 30,
+            "replenishment_quantile": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN396",
+      "title": "Cross-market underreaction",
+      "evidence": [
+        "Q",
+        "BASKET"
+      ],
+      "priority": "DATA",
+      "novelty": "Joint current pressure and lagged option repricing, not extrapolated one-minute basis lead",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN396:0001",
+          "parameters": {
+            "consensus_seconds": 5,
+            "catchup_fraction": 0.25
+          }
+        },
+        {
+          "id": "EN396:0002",
+          "parameters": {
+            "consensus_seconds": 5,
+            "catchup_fraction": 0.5
+          }
+        },
+        {
+          "id": "EN396:0003",
+          "parameters": {
+            "consensus_seconds": 15,
+            "catchup_fraction": 0.25
+          }
+        },
+        {
+          "id": "EN396:0004",
+          "parameters": {
+            "consensus_seconds": 15,
+            "catchup_fraction": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN397",
+      "title": "OI distribution migration",
+      "evidence": [
+        "M",
+        "DATED_OI"
+      ],
+      "priority": "P2",
+      "novelty": "Distribution changes with known OI publication age; never infer who is short",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN397:0001",
+          "parameters": {
+            "aggregation": "CENTROID",
+            "window_minutes": 5
+          }
+        },
+        {
+          "id": "EN397:0002",
+          "parameters": {
+            "aggregation": "CENTROID",
+            "window_minutes": 10
+          }
+        },
+        {
+          "id": "EN397:0003",
+          "parameters": {
+            "aggregation": "NEAR_ATM_SHARE",
+            "window_minutes": 5
+          }
+        },
+        {
+          "id": "EN397:0004",
+          "parameters": {
+            "aggregation": "NEAR_ATM_SHARE",
+            "window_minutes": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN398",
+      "title": "Option-led persistent repricing",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Own-contract persistent change beyond shared premium response, not one-bar residual",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN398:0001",
+          "parameters": {
+            "window_minutes": 5,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN398:0002",
+          "parameters": {
+            "window_minutes": 5,
+            "horizon_minutes": 24
+          }
+        },
+        {
+          "id": "EN398:0003",
+          "parameters": {
+            "window_minutes": 10,
+            "horizon_minutes": 12
+          }
+        },
+        {
+          "id": "EN398:0004",
+          "parameters": {
+            "window_minutes": 10,
+            "horizon_minutes": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN399",
+      "title": "Physical variance versus convexity cost",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P2",
+      "novelty": "Predict physical variance separately; require independent signed drift and full-cost payoff",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN399:0001",
+          "parameters": {
+            "variance_model": "MULTISCALE",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN399:0002",
+          "parameters": {
+            "variance_model": "MULTISCALE",
+            "horizon_minutes": 30
+          }
+        },
+        {
+          "id": "EN399:0003",
+          "parameters": {
+            "variance_model": "EWMA",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN399:0004",
+          "parameters": {
+            "variance_model": "EWMA",
+            "horizon_minutes": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN400",
+      "title": "Morning failed-drive recovery",
+      "evidence": [
+        "M",
+        "FULL"
+      ],
+      "priority": "DATA",
+      "novelty": "Full-session failed drive and recovery, not a replay of the rejected opening breakout",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN400:0001",
+          "parameters": {
+            "opening_range_minutes": 15,
+            "wait_minutes": 2
+          }
+        },
+        {
+          "id": "EN400:0002",
+          "parameters": {
+            "opening_range_minutes": 15,
+            "wait_minutes": 4
+          }
+        },
+        {
+          "id": "EN400:0003",
+          "parameters": {
+            "opening_range_minutes": 30,
+            "wait_minutes": 2
+          }
+        },
+        {
+          "id": "EN400:0004",
+          "parameters": {
+            "opening_range_minutes": 30,
+            "wait_minutes": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN401",
+      "title": "Small nonlinear net-payoff ranker",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P3",
+      "novelty": "Bounded interactions in new source-state blocks, not a larger old-eight-feature model",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN401:0001",
+          "parameters": {
+            "max_depth": 2,
+            "payoff_loss": "HUBER"
+          }
+        },
+        {
+          "id": "EN401:0002",
+          "parameters": {
+            "max_depth": 2,
+            "payoff_loss": "SQUARED"
+          }
+        },
+        {
+          "id": "EN401:0003",
+          "parameters": {
+            "max_depth": 3,
+            "payoff_loss": "HUBER"
+          }
+        },
+        {
+          "id": "EN401:0004",
+          "parameters": {
+            "max_depth": 3,
+            "payoff_loss": "SQUARED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN402",
+      "title": "Trajectory analog payoff distribution",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P3",
+      "novelty": "Prior-date trajectory analogs and observed policy payoffs; no best-future-path matching",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN402:0001",
+          "parameters": {
+            "lookback_minutes": 15,
+            "distinct_date_neighbors": 10
+          }
+        },
+        {
+          "id": "EN402:0002",
+          "parameters": {
+            "lookback_minutes": 15,
+            "distinct_date_neighbors": 20
+          }
+        },
+        {
+          "id": "EN402:0003",
+          "parameters": {
+            "lookback_minutes": 30,
+            "distinct_date_neighbors": 10
+          }
+        },
+        {
+          "id": "EN402:0004",
+          "parameters": {
+            "lookback_minutes": 30,
+            "distinct_date_neighbors": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN403",
+      "title": "First-passage timing head",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P3",
+      "novelty": "Competing time-to-profit and time-to-damage, beyond the old coarse short-horizon label",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN403:0001",
+          "parameters": {
+            "horizon_minutes": 20,
+            "profit_R": 0.5
+          }
+        },
+        {
+          "id": "EN403:0002",
+          "parameters": {
+            "horizon_minutes": 20,
+            "profit_R": 1.0
+          }
+        },
+        {
+          "id": "EN403:0003",
+          "parameters": {
+            "horizon_minutes": 30,
+            "profit_R": 0.5
+          }
+        },
+        {
+          "id": "EN403:0004",
+          "parameters": {
+            "horizon_minutes": 30,
+            "profit_R": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN404",
+      "title": "Policy-matched continuation exit",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P3",
+      "novelty": "Learn on actual B-held states and its actual remaining policy, not transferred V0 states",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN404:0001",
+          "parameters": {
+            "continuation_minutes": 5,
+            "value_rule": "MEAN"
+          }
+        },
+        {
+          "id": "EN404:0002",
+          "parameters": {
+            "continuation_minutes": 5,
+            "value_rule": "DOWNSIDE_ADJUSTED"
+          }
+        },
+        {
+          "id": "EN404:0003",
+          "parameters": {
+            "continuation_minutes": 10,
+            "value_rule": "MEAN"
+          }
+        },
+        {
+          "id": "EN404:0004",
+          "parameters": {
+            "continuation_minutes": 10,
+            "value_rule": "DOWNSIDE_ADJUSTED"
+          }
+        },
+        {
+          "id": "EN404:0005",
+          "parameters": {
+            "continuation_minutes": "LEASE_REMAINDER",
+            "value_rule": "MEAN"
+          }
+        },
+        {
+          "id": "EN404:0006",
+          "parameters": {
+            "continuation_minutes": "LEASE_REMAINDER",
+            "value_rule": "DOWNSIDE_ADJUSTED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN405",
+      "title": "Winner stall with economic giveback",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P3",
+      "novelty": "Protect progressed winners while explicitly preserving the large-tail control",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN405:0001",
+          "parameters": {
+            "arm_R": 0.5,
+            "stale_extreme_minutes": 3
+          }
+        },
+        {
+          "id": "EN405:0002",
+          "parameters": {
+            "arm_R": 0.5,
+            "stale_extreme_minutes": 5
+          }
+        },
+        {
+          "id": "EN405:0003",
+          "parameters": {
+            "arm_R": 1.0,
+            "stale_extreme_minutes": 3
+          }
+        },
+        {
+          "id": "EN405:0004",
+          "parameters": {
+            "arm_R": 1.0,
+            "stale_extreme_minutes": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN406",
+      "title": "Structural paid addition",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P3",
+      "novelty": "One new structural opportunity plus marginal payoff at the add price, not averaging down",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN406:0001",
+          "parameters": {
+            "add_contract": "SAME",
+            "confirmed_gain_R": 0.125
+          }
+        },
+        {
+          "id": "EN406:0002",
+          "parameters": {
+            "add_contract": "SAME",
+            "confirmed_gain_R": 0.25
+          }
+        },
+        {
+          "id": "EN406:0003",
+          "parameters": {
+            "add_contract": "ONE_NEARER",
+            "confirmed_gain_R": 0.125
+          }
+        },
+        {
+          "id": "EN406:0004",
+          "parameters": {
+            "add_contract": "ONE_NEARER",
+            "confirmed_gain_R": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN407",
+      "title": "Quantity and fixed-cost amortization",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P4",
+      "novelty": "Exact action-specific quantity economics with equal-risk larger-initial controls; no hidden three-lot ceiling",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN407:0001",
+          "parameters": {
+            "max_lots": 1,
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN407:0002",
+          "parameters": {
+            "max_lots": 1,
+            "initial_cap": 5000
+          }
+        },
+        {
+          "id": "EN407:0003",
+          "parameters": {
+            "max_lots": 3,
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN407:0004",
+          "parameters": {
+            "max_lots": 3,
+            "initial_cap": 5000
+          }
+        },
+        {
+          "id": "EN407:0005",
+          "parameters": {
+            "max_lots": "AFFORDABLE_CAP",
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN407:0006",
+          "parameters": {
+            "max_lots": "AFFORDABLE_CAP",
+            "initial_cap": 5000
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN408",
+      "title": "Evidence-based allocation",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P4",
+      "novelty": "Calibrated incremental net and stress loss, not ungrounded confidence or bigger Kelly",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN408:0001",
+          "parameters": {
+            "allocation": "FIXED",
+            "campaign_cap": 2500
+          }
+        },
+        {
+          "id": "EN408:0002",
+          "parameters": {
+            "allocation": "FIXED",
+            "campaign_cap": 5000
+          }
+        },
+        {
+          "id": "EN408:0003",
+          "parameters": {
+            "allocation": "SHRUNK_EDGE",
+            "campaign_cap": 2500
+          }
+        },
+        {
+          "id": "EN408:0004",
+          "parameters": {
+            "allocation": "SHRUNK_EDGE",
+            "campaign_cap": 5000
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN409",
+      "title": "Non-cannibalizing account scheduler",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P4",
+      "novelty": "Keep B capital available and measure blocked opportunity cost in one real account",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN409:0001",
+          "parameters": {
+            "parent_reserve_fraction": 0.5,
+            "release_minute": 870
+          }
+        },
+        {
+          "id": "EN409:0002",
+          "parameters": {
+            "parent_reserve_fraction": 0.5,
+            "release_minute": 885
+          }
+        },
+        {
+          "id": "EN409:0003",
+          "parameters": {
+            "parent_reserve_fraction": 0.75,
+            "release_minute": 870
+          }
+        },
+        {
+          "id": "EN409:0004",
+          "parameters": {
+            "parent_reserve_fraction": 0.75,
+            "release_minute": 885
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN410",
+      "title": "Integrated successor challenge",
+      "evidence": [
+        "M"
+      ],
+      "priority": "P5",
+      "novelty": "Closed policy stack and prior-only selection; no retrospective best-parts cocktail",
+      "specification": "FAMILIES37.md",
+      "cells": [
+        {
+          "id": "EN410:0001",
+          "parameters": {
+            "source_count": 1,
+            "controller": "FIXED_PROFILE"
+          }
+        },
+        {
+          "id": "EN410:0002",
+          "parameters": {
+            "source_count": 1,
+            "controller": "PRIOR_ONLY_SELECTOR"
+          }
+        },
+        {
+          "id": "EN410:0003",
+          "parameters": {
+            "source_count": 2,
+            "controller": "FIXED_PROFILE"
+          }
+        },
+        {
+          "id": "EN410:0004",
+          "parameters": {
+            "source_count": 2,
+            "controller": "PRIOR_ONLY_SELECTOR"
+          }
+        }
+      ]
+    }
+  ],
+  "reserved_families": [
+    "EN411",
+    "EN412",
+    "EN413",
+    "EN414",
+    "EN415",
+    "EN416",
+    "EN417",
+    "EN418",
+    "EN419",
+    "EN420"
+  ],
+  "reservation": "Open only after EN381-410 lessons; no returns or nomination promised",
+  "wallet": 30000,
+  "max_session_consumed_risk": 10000,
+  "controls_contexts_and_stresses_are_additional": true
+}
