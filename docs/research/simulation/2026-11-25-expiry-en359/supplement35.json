@@ -1,0 +1,1 @@
+{"calibration_status":{"POSITIVE":260,"UNKNOWN":24,"ZERO":772},"checks":{"calibration_dates":1056,"endpoint_cost_labels":7254,"source_costs":2418},"scope":"Independent endpoint/cost identities and calibration on every date,including abstentions;no strategy rescore","source":"455eb025adb7ef067b011ea818bf084d5beb07b02cc3241fc49a01f0d2048999","status":"PASS"}
