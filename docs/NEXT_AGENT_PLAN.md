@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN396_RESULT37 -->
+## November 26 EN396 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN396.json. BLOCKED_DATA. No historical basket clocks matched to received futures and option depth.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN395_RESULT37 -->
 ## November 26 EN395 research receipt
 

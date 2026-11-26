@@ -1,0 +1,39 @@
+{
+  "evidence": {},
+  "explanation": "No historical basket clocks matched to received futures and option depth.",
+  "family": "EN396",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN396:0001",
+      "parameters": {
+        "catchup_fraction": 0.25,
+        "consensus_seconds": 5
+      }
+    },
+    {
+      "id": "EN396:0002",
+      "parameters": {
+        "catchup_fraction": 0.5,
+        "consensus_seconds": 5
+      }
+    },
+    {
+      "id": "EN396:0003",
+      "parameters": {
+        "catchup_fraction": 0.25,
+        "consensus_seconds": 15
+      }
+    },
+    {
+      "id": "EN396:0004",
+      "parameters": {
+        "catchup_fraction": 0.5,
+        "consensus_seconds": 15
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}
