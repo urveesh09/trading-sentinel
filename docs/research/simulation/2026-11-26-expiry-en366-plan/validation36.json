@@ -1,0 +1,28 @@
+{
+  "status": "PASS_PROPOSAL_STRUCTURE_ONLY",
+  "families": 15,
+  "settings": 82,
+  "diagnostic": 12,
+  "monetary": 70,
+  "unique_ids": 82,
+  "predecessor_sha256": "5330111cab3927543b42a35269163da1416c93a099bece7781cf81795a300c65",
+  "predecessor_artifacts_checked": 77,
+  "proposal_hashes": {
+    "PLAN36.md": "59e6659933e169bcce1e1c3b282d7931529a92b8810a7b10fb2655b7bb6bcb5b",
+    "DIAGNOSIS36.md": "72d56014dfc8e1af581e85f225045bd23eecf63619b7be416b656a0606158e3a",
+    "CONTRACT36.md": "f4c12e932fe8e221568520afb03af4031dd75abb277413f38d2f4c93b8c64dd3",
+    "FAMILIES36.md": "7d8e5bd191555d91fed191ffccfa84ac0aeb8763fa49258f21b37e58d2892db0",
+    "PROTOCOL36.md": "9998237123735e66fe0ed07d16ed3bbb2e64b70a28a6aec2652e3ca9a0cfea2e",
+    "SOURCES36.md": "b5b1b77df6bc514a24d05e3fe3ac70f54fee5249e486a6d008977703886779f6",
+    "README.md": "c06c4229466a409a346dd2c0de530dafc6c25202a5f762c2434e00dd3cbdb5d1",
+    "BANNER_PLAN36.md": "b9251c34261fdd76df354d34414d705f819c6c4eb4f41d9781d94e5da2fb6316",
+    "grids36.json": "dcd9ef131923296fa857abbf4e767006cbb62ead1139013107288335578476a2",
+    "make_grid36.py": "81bcc5c2f9586d89d0b4f1fca39e6c402a58e8b6c88938335d09898f54eda74d",
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+  },
+  "source_head": "52a96593e264bc505c01a3002a3e105548b72350",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "new_financial_scores": 0,
+  "production_edited": false,
+  "executable_strategy_freeze": false
+}

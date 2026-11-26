@@ -1,0 +1,881 @@
+{
+  "status": "PROPOSAL_NOT_EXECUTABLE_FREEZE",
+  "families": [
+    {
+      "id": "EN366",
+      "name": "forecast_to_fill_waterfall",
+      "kind": "DIAGNOSTIC",
+      "axes": {
+        "horizon_minutes": [
+          2,
+          4,
+          8
+        ],
+        "population": [
+          "EC2",
+          "GRID3"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN366:0001",
+          "parameters": {
+            "horizon_minutes": 2,
+            "population": "EC2"
+          }
+        },
+        {
+          "id": "EN366:0002",
+          "parameters": {
+            "horizon_minutes": 2,
+            "population": "GRID3"
+          }
+        },
+        {
+          "id": "EN366:0003",
+          "parameters": {
+            "horizon_minutes": 4,
+            "population": "EC2"
+          }
+        },
+        {
+          "id": "EN366:0004",
+          "parameters": {
+            "horizon_minutes": 4,
+            "population": "GRID3"
+          }
+        },
+        {
+          "id": "EN366:0005",
+          "parameters": {
+            "horizon_minutes": 8,
+            "population": "EC2"
+          }
+        },
+        {
+          "id": "EN366:0006",
+          "parameters": {
+            "horizon_minutes": 8,
+            "population": "GRID3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN367",
+      "name": "underlying_then_option",
+      "kind": "MODEL",
+      "axes": {
+        "horizon_minutes": [
+          2,
+          4,
+          8
+        ],
+        "estimator": [
+          "RIDGE",
+          "HUBER"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN367:0001",
+          "parameters": {
+            "horizon_minutes": 2,
+            "estimator": "RIDGE"
+          }
+        },
+        {
+          "id": "EN367:0002",
+          "parameters": {
+            "horizon_minutes": 2,
+            "estimator": "HUBER"
+          }
+        },
+        {
+          "id": "EN367:0003",
+          "parameters": {
+            "horizon_minutes": 4,
+            "estimator": "RIDGE"
+          }
+        },
+        {
+          "id": "EN367:0004",
+          "parameters": {
+            "horizon_minutes": 4,
+            "estimator": "HUBER"
+          }
+        },
+        {
+          "id": "EN367:0005",
+          "parameters": {
+            "horizon_minutes": 8,
+            "estimator": "RIDGE"
+          }
+        },
+        {
+          "id": "EN367:0006",
+          "parameters": {
+            "horizon_minutes": 8,
+            "estimator": "HUBER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN368",
+      "name": "joint_path_payoff",
+      "kind": "MODEL",
+      "axes": {
+        "horizon_minutes": [
+          4,
+          8,
+          12
+        ],
+        "barrier_pair": [
+          "TP025_SL020",
+          "TP050_SL025"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN368:0001",
+          "parameters": {
+            "horizon_minutes": 4,
+            "barrier_pair": "TP025_SL020"
+          }
+        },
+        {
+          "id": "EN368:0002",
+          "parameters": {
+            "horizon_minutes": 4,
+            "barrier_pair": "TP050_SL025"
+          }
+        },
+        {
+          "id": "EN368:0003",
+          "parameters": {
+            "horizon_minutes": 8,
+            "barrier_pair": "TP025_SL020"
+          }
+        },
+        {
+          "id": "EN368:0004",
+          "parameters": {
+            "horizon_minutes": 8,
+            "barrier_pair": "TP050_SL025"
+          }
+        },
+        {
+          "id": "EN368:0005",
+          "parameters": {
+            "horizon_minutes": 12,
+            "barrier_pair": "TP025_SL020"
+          }
+        },
+        {
+          "id": "EN368:0006",
+          "parameters": {
+            "horizon_minutes": 12,
+            "barrier_pair": "TP050_SL025"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN369",
+      "name": "separate_tail_head",
+      "kind": "MODEL",
+      "axes": {
+        "horizon_minutes": [
+          8,
+          12,
+          20
+        ],
+        "tail_premium_gain": [
+          1.0,
+          2.0
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN369:0001",
+          "parameters": {
+            "horizon_minutes": 8,
+            "tail_premium_gain": 1.0
+          }
+        },
+        {
+          "id": "EN369:0002",
+          "parameters": {
+            "horizon_minutes": 8,
+            "tail_premium_gain": 2.0
+          }
+        },
+        {
+          "id": "EN369:0003",
+          "parameters": {
+            "horizon_minutes": 12,
+            "tail_premium_gain": 1.0
+          }
+        },
+        {
+          "id": "EN369:0004",
+          "parameters": {
+            "horizon_minutes": 12,
+            "tail_premium_gain": 2.0
+          }
+        },
+        {
+          "id": "EN369:0005",
+          "parameters": {
+            "horizon_minutes": 20,
+            "tail_premium_gain": 1.0
+          }
+        },
+        {
+          "id": "EN369:0006",
+          "parameters": {
+            "horizon_minutes": 20,
+            "tail_premium_gain": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN370",
+      "name": "cross_strike_repricing",
+      "kind": "MODEL",
+      "axes": {
+        "response_minutes": [
+          5,
+          10
+        ],
+        "confirm_minutes": [
+          2,
+          3
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN370:0001",
+          "parameters": {
+            "response_minutes": 5,
+            "confirm_minutes": 2
+          }
+        },
+        {
+          "id": "EN370:0002",
+          "parameters": {
+            "response_minutes": 5,
+            "confirm_minutes": 3
+          }
+        },
+        {
+          "id": "EN370:0003",
+          "parameters": {
+            "response_minutes": 10,
+            "confirm_minutes": 2
+          }
+        },
+        {
+          "id": "EN370:0004",
+          "parameters": {
+            "response_minutes": 10,
+            "confirm_minutes": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN371",
+      "name": "shock_persistence",
+      "kind": "MODEL",
+      "axes": {
+        "state_fit_expiries": [
+          20,
+          40
+        ],
+        "switch_margin": [
+          0.0,
+          0.15
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN371:0001",
+          "parameters": {
+            "state_fit_expiries": 20,
+            "switch_margin": 0.0
+          }
+        },
+        {
+          "id": "EN371:0002",
+          "parameters": {
+            "state_fit_expiries": 20,
+            "switch_margin": 0.15
+          }
+        },
+        {
+          "id": "EN371:0003",
+          "parameters": {
+            "state_fit_expiries": 40,
+            "switch_margin": 0.0
+          }
+        },
+        {
+          "id": "EN371:0004",
+          "parameters": {
+            "state_fit_expiries": 40,
+            "switch_margin": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN372",
+      "name": "subminute_feasibility",
+      "kind": "DIAGNOSTIC_NATIVE",
+      "axes": {
+        "service_seconds": [
+          5,
+          15,
+          30
+        ],
+        "receipt_seconds": [
+          2,
+          5
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN372:0001",
+          "parameters": {
+            "service_seconds": 5,
+            "receipt_seconds": 2
+          }
+        },
+        {
+          "id": "EN372:0002",
+          "parameters": {
+            "service_seconds": 5,
+            "receipt_seconds": 5
+          }
+        },
+        {
+          "id": "EN372:0003",
+          "parameters": {
+            "service_seconds": 15,
+            "receipt_seconds": 2
+          }
+        },
+        {
+          "id": "EN372:0004",
+          "parameters": {
+            "service_seconds": 15,
+            "receipt_seconds": 5
+          }
+        },
+        {
+          "id": "EN372:0005",
+          "parameters": {
+            "service_seconds": 30,
+            "receipt_seconds": 2
+          }
+        },
+        {
+          "id": "EN372:0006",
+          "parameters": {
+            "service_seconds": 30,
+            "receipt_seconds": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN373",
+      "name": "payoff_contract_selection",
+      "kind": "STRATEGY",
+      "axes": {
+        "rank": [
+          "NET",
+          "NET_PER_RESERVE"
+        ],
+        "initial_cap": [
+          2500,
+          5000
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN373:0001",
+          "parameters": {
+            "rank": "NET",
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN373:0002",
+          "parameters": {
+            "rank": "NET",
+            "initial_cap": 5000
+          }
+        },
+        {
+          "id": "EN373:0003",
+          "parameters": {
+            "rank": "NET_PER_RESERVE",
+            "initial_cap": 2500
+          }
+        },
+        {
+          "id": "EN373:0004",
+          "parameters": {
+            "rank": "NET_PER_RESERVE",
+            "initial_cap": 5000
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN374",
+      "name": "executable_value_cap",
+      "kind": "NATIVE_STRATEGY",
+      "axes": {
+        "cap_mode": [
+          "FIXED_1PCT",
+          "CONSERVATIVE_VALUE"
+        ],
+        "validity_seconds": [
+          5,
+          15,
+          30
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN374:0001",
+          "parameters": {
+            "cap_mode": "FIXED_1PCT",
+            "validity_seconds": 5
+          }
+        },
+        {
+          "id": "EN374:0002",
+          "parameters": {
+            "cap_mode": "FIXED_1PCT",
+            "validity_seconds": 15
+          }
+        },
+        {
+          "id": "EN374:0003",
+          "parameters": {
+            "cap_mode": "FIXED_1PCT",
+            "validity_seconds": 30
+          }
+        },
+        {
+          "id": "EN374:0004",
+          "parameters": {
+            "cap_mode": "CONSERVATIVE_VALUE",
+            "validity_seconds": 5
+          }
+        },
+        {
+          "id": "EN374:0005",
+          "parameters": {
+            "cap_mode": "CONSERVATIVE_VALUE",
+            "validity_seconds": 15
+          }
+        },
+        {
+          "id": "EN374:0006",
+          "parameters": {
+            "cap_mode": "CONSERVATIVE_VALUE",
+            "validity_seconds": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN375",
+      "name": "incremental_winner_exit",
+      "kind": "STRATEGY",
+      "axes": {
+        "arm_R": [
+          0.25,
+          0.5
+        ],
+        "trigger": [
+          "STALL",
+          "VALUE_NEGATIVE",
+          "BOTH"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN375:0001",
+          "parameters": {
+            "arm_R": 0.25,
+            "trigger": "STALL"
+          }
+        },
+        {
+          "id": "EN375:0002",
+          "parameters": {
+            "arm_R": 0.25,
+            "trigger": "VALUE_NEGATIVE"
+          }
+        },
+        {
+          "id": "EN375:0003",
+          "parameters": {
+            "arm_R": 0.25,
+            "trigger": "BOTH"
+          }
+        },
+        {
+          "id": "EN375:0004",
+          "parameters": {
+            "arm_R": 0.5,
+            "trigger": "STALL"
+          }
+        },
+        {
+          "id": "EN375:0005",
+          "parameters": {
+            "arm_R": 0.5,
+            "trigger": "VALUE_NEGATIVE"
+          }
+        },
+        {
+          "id": "EN375:0006",
+          "parameters": {
+            "arm_R": 0.5,
+            "trigger": "BOTH"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN376",
+      "name": "conditional_runner",
+      "kind": "STRATEGY",
+      "axes": {
+        "checkpoint_gain": [
+          0.5,
+          1.0
+        ],
+        "runner_fraction": [
+          0.25,
+          0.5
+        ],
+        "retain": [
+          "MEAN",
+          "CUSHIONED"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN376:0001",
+          "parameters": {
+            "checkpoint_gain": 0.5,
+            "runner_fraction": 0.25,
+            "retain": "MEAN"
+          }
+        },
+        {
+          "id": "EN376:0002",
+          "parameters": {
+            "checkpoint_gain": 0.5,
+            "runner_fraction": 0.25,
+            "retain": "CUSHIONED"
+          }
+        },
+        {
+          "id": "EN376:0003",
+          "parameters": {
+            "checkpoint_gain": 0.5,
+            "runner_fraction": 0.5,
+            "retain": "MEAN"
+          }
+        },
+        {
+          "id": "EN376:0004",
+          "parameters": {
+            "checkpoint_gain": 0.5,
+            "runner_fraction": 0.5,
+            "retain": "CUSHIONED"
+          }
+        },
+        {
+          "id": "EN376:0005",
+          "parameters": {
+            "checkpoint_gain": 1.0,
+            "runner_fraction": 0.25,
+            "retain": "MEAN"
+          }
+        },
+        {
+          "id": "EN376:0006",
+          "parameters": {
+            "checkpoint_gain": 1.0,
+            "runner_fraction": 0.25,
+            "retain": "CUSHIONED"
+          }
+        },
+        {
+          "id": "EN376:0007",
+          "parameters": {
+            "checkpoint_gain": 1.0,
+            "runner_fraction": 0.5,
+            "retain": "MEAN"
+          }
+        },
+        {
+          "id": "EN376:0008",
+          "parameters": {
+            "checkpoint_gain": 1.0,
+            "runner_fraction": 0.5,
+            "retain": "CUSHIONED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN377",
+      "name": "entry_invalidation",
+      "kind": "STRATEGY",
+      "axes": {
+        "damage_sigma": [
+          0.5,
+          1.0
+        ],
+        "persistent_reviews": [
+          2,
+          3
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN377:0001",
+          "parameters": {
+            "damage_sigma": 0.5,
+            "persistent_reviews": 2
+          }
+        },
+        {
+          "id": "EN377:0002",
+          "parameters": {
+            "damage_sigma": 0.5,
+            "persistent_reviews": 3
+          }
+        },
+        {
+          "id": "EN377:0003",
+          "parameters": {
+            "damage_sigma": 1.0,
+            "persistent_reviews": 2
+          }
+        },
+        {
+          "id": "EN377:0004",
+          "parameters": {
+            "damage_sigma": 1.0,
+            "persistent_reviews": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN378",
+      "name": "marginal_addition",
+      "kind": "STRATEGY",
+      "axes": {
+        "gain_R": [
+          0.125,
+          0.25
+        ],
+        "add_value": [
+          "MEAN",
+          "CUSHIONED"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN378:0001",
+          "parameters": {
+            "gain_R": 0.125,
+            "add_value": "MEAN"
+          }
+        },
+        {
+          "id": "EN378:0002",
+          "parameters": {
+            "gain_R": 0.125,
+            "add_value": "CUSHIONED"
+          }
+        },
+        {
+          "id": "EN378:0003",
+          "parameters": {
+            "gain_R": 0.25,
+            "add_value": "MEAN"
+          }
+        },
+        {
+          "id": "EN378:0004",
+          "parameters": {
+            "gain_R": 0.25,
+            "add_value": "CUSHIONED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN379",
+      "name": "confidence_allocation",
+      "kind": "CAPITAL",
+      "axes": {
+        "kelly_fraction": [
+          0.125,
+          0.25
+        ],
+        "campaign_cap": [
+          2500,
+          5000
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN379:0001",
+          "parameters": {
+            "kelly_fraction": 0.125,
+            "campaign_cap": 2500
+          }
+        },
+        {
+          "id": "EN379:0002",
+          "parameters": {
+            "kelly_fraction": 0.125,
+            "campaign_cap": 5000
+          }
+        },
+        {
+          "id": "EN379:0003",
+          "parameters": {
+            "kelly_fraction": 0.25,
+            "campaign_cap": 2500
+          }
+        },
+        {
+          "id": "EN379:0004",
+          "parameters": {
+            "kelly_fraction": 0.25,
+            "campaign_cap": 5000
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN380",
+      "name": "fixed_shared_wallet",
+      "kind": "PORTFOLIO",
+      "axes": {
+        "bundle": [
+          "B_PLUS_V0",
+          "S15_MG05_PLUS_V0"
+        ],
+        "quota": [
+          "PARENT_RESERVED",
+          "EQUAL_SLEEVES"
+        ],
+        "risk": [
+          "FIXED2500",
+          "EN379_0004"
+        ]
+      },
+      "cells": [
+        {
+          "id": "EN380:0001",
+          "parameters": {
+            "bundle": "B_PLUS_V0",
+            "quota": "PARENT_RESERVED",
+            "risk": "FIXED2500"
+          }
+        },
+        {
+          "id": "EN380:0002",
+          "parameters": {
+            "bundle": "B_PLUS_V0",
+            "quota": "PARENT_RESERVED",
+            "risk": "EN379_0004"
+          }
+        },
+        {
+          "id": "EN380:0003",
+          "parameters": {
+            "bundle": "B_PLUS_V0",
+            "quota": "EQUAL_SLEEVES",
+            "risk": "FIXED2500"
+          }
+        },
+        {
+          "id": "EN380:0004",
+          "parameters": {
+            "bundle": "B_PLUS_V0",
+            "quota": "EQUAL_SLEEVES",
+            "risk": "EN379_0004"
+          }
+        },
+        {
+          "id": "EN380:0005",
+          "parameters": {
+            "bundle": "S15_MG05_PLUS_V0",
+            "quota": "PARENT_RESERVED",
+            "risk": "FIXED2500"
+          }
+        },
+        {
+          "id": "EN380:0006",
+          "parameters": {
+            "bundle": "S15_MG05_PLUS_V0",
+            "quota": "PARENT_RESERVED",
+            "risk": "EN379_0004"
+          }
+        },
+        {
+          "id": "EN380:0007",
+          "parameters": {
+            "bundle": "S15_MG05_PLUS_V0",
+            "quota": "EQUAL_SLEEVES",
+            "risk": "FIXED2500"
+          }
+        },
+        {
+          "id": "EN380:0008",
+          "parameters": {
+            "bundle": "S15_MG05_PLUS_V0",
+            "quota": "EQUAL_SLEEVES",
+            "risk": "EN379_0004"
+          }
+        }
+      ]
+    }
+  ],
+  "V0": "EN368:0004",
+  "held_tail_reference": "EN369:0003",
+  "integration_risk_reference": "EN379:0004",
+  "main_parameter_settings": 82,
+  "diagnostic_settings": 12,
+  "monetary_settings": 70,
+  "named_controls_additional": true,
+  "native_core_dates": [
+    "2026-11-03",
+    "2026-11-09"
+  ],
+  "user_wallet": 30000,
+  "user_max_day_risk": 10000,
+  "default_cash_floor": 22000,
+  "research_only_authorized_cash_floor": 20000,
+  "results_read_or_computed": false
+}
