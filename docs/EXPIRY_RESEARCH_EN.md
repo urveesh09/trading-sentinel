@@ -1,3 +1,10 @@
+<!-- EXPIRY_REPAIR37 -->
+## November 26 round 37 archived-policy correction freeze
+
+Read docs/research/simulation/2026-11-26-expiry-en381/REPAIR_PLAN.md and repair-freeze.json. In the separate correction wrapper, the real EN376 runner dispatcher checks model support before rounding and EN376–378 V0 explicitly carries its barrier policy. Exact selected-day parity passed on 120 archived case/index books. The correction compares both ordinary and adverse independent-session paths and reconstructs linear predictions from frozen coefficients.
+
+Keep the round-36 ledgers and round-37 entry freeze intact. The replay uses local Dev evidence and has no runtime or deployment impact. Nothing pushed.
+
 <!-- EXPIRY_FREEZE37_A -->
 ## November 26 round 37 offline entry freeze
 
