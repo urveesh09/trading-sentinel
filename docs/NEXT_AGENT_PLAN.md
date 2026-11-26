@@ -1,3 +1,10 @@
+<!-- EXPIRY_MORNING37 -->
+## November 26 round 37 morning replay freeze
+
+MORNING_PLAN.md and morning-freeze.json register EN400's opening-drive sequence on the contiguous morning cohort with dated futures volume. Coverage admitted 151 NIFTY sessions. SENSEX has zero complete morning sessions for this comparison. Use the frozen NIFTY cohort for the matched B comparison and retain every excluded date in the receipt.
+
+All evidence is pre-existing Dev data. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_VOLUME_BOOK37 -->
 ## November 26 round 37 futures-volume and existing-book freezes
 
