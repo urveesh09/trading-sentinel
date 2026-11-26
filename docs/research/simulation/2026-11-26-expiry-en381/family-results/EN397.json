@@ -1,0 +1,39 @@
+{
+  "evidence": {},
+  "explanation": "Public OI values in the tape do not establish publication age.",
+  "family": "EN397",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN397:0001",
+      "parameters": {
+        "aggregation": "CENTROID",
+        "window_minutes": 5
+      }
+    },
+    {
+      "id": "EN397:0002",
+      "parameters": {
+        "aggregation": "CENTROID",
+        "window_minutes": 10
+      }
+    },
+    {
+      "id": "EN397:0003",
+      "parameters": {
+        "aggregation": "NEAR_ATM_SHARE",
+        "window_minutes": 5
+      }
+    },
+    {
+      "id": "EN397:0004",
+      "parameters": {
+        "aggregation": "NEAR_ATM_SHARE",
+        "window_minutes": 10
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}
