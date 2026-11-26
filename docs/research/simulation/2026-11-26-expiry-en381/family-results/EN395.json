@@ -1,0 +1,39 @@
+{
+  "evidence": {},
+  "explanation": "One received option-depth case does not provide the required independent expiry dates.",
+  "family": "EN395",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN395:0001",
+      "parameters": {
+        "replenishment_quantile": 0.75,
+        "window_seconds": 10
+      }
+    },
+    {
+      "id": "EN395:0002",
+      "parameters": {
+        "replenishment_quantile": 0.9,
+        "window_seconds": 10
+      }
+    },
+    {
+      "id": "EN395:0003",
+      "parameters": {
+        "replenishment_quantile": 0.75,
+        "window_seconds": 30
+      }
+    },
+    {
+      "id": "EN395:0004",
+      "parameters": {
+        "replenishment_quantile": 0.9,
+        "window_seconds": 30
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}
