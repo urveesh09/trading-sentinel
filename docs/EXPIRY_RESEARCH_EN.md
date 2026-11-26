@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN407_RESULT37 -->
+## November 26 EN407 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN407.json. SCORED. All economics use the sealed exposed Dev inputs.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN406_RESULT37 -->
 ## November 26 EN406 research receipt
 
