@@ -1,3 +1,10 @@
+<!-- EXPIRY_FREEZE37_A -->
+## November 26 round 37 offline entry freeze
+
+The new Dev research slice is in docs/research/simulation/2026-11-26-expiry-en381. Read FREEZE_NOTE.md, phase0.json and freeze.json for the implemented eight source families, explicit policies, controls, eligibility counts and evidence gaps. The suite passed eight actual-path tests. The 197 NIFTY and 63 SENSEX minute sessions are exposed research with normalized lots, fees and execution. Historical ranking and shared-account families await their earlier-date evidence and exact action labels.
+
+Run the sealed score once, then verify raw orders and publish all results before any continuation or allocation decision. EN376–378's separate intended-policy repairs passed fixture checks and still need archived-case replay. The 315-module runtime atlas was regenerated with the same content. Dev only. No runtime configuration or migration, push or deployment.
+
 <!-- EXPIRY_PLAN37 -->
 ## November 26: round-36 audit and next thirty expiry families proposed
 

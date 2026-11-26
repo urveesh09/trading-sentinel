@@ -1,0 +1,13 @@
+# Round 37 first executable slice
+
+This slice registers EN381–385, EN387–388 and EN390 on the existing normalized minute archive. It uses the exact original 2,500-cap picker, a sealed 1% cap and two post-decision minute observations, explicit B management with paid additions disabled, and explicit hard safety plus a fill-relative horizon as separate contexts. The new entry paths remove B's entry veto and restrict the book to two funded campaigns with one live position. Both one-lot and affordable whole-lot sizing are registered. The registered control subset is in `replay37.py`; some controls in the broader handover still require implementation.
+
+Phase 0 covers 197 NIFTY and 63 SENSEX sessions. It found eight active source families and nine families whose necessary data are missing from the identified sealed evidence, including futures volume/dated rollover, point-in-time basket data, verified news receipt, received depth, and OI publication age. The morning family remains at feasibility because recorded morning bars alone do not validate the needed input. Downstream families and extra controls remain separate work. EN411–420 stay closed.
+
+Fixtures cover funded, nonfill, unresolved, two-observation expiry, delayed entry, round-trip serialization, restart ledger equality, action metadata, future perturbations, hook cleanup, and the repair guard. The first fixture run exposed a real adapter bug: the archived V0 context is identified by EN368:0004. The corrected branch explicitly binds the V0 barrier policy. Two fixture comparisons also needed to use the canonical ledger representation; restored equivalent rule dataclasses have a different Python type. The corrected suite passed all eight tests. The restart fixture validates financial and decision-event equality across a pending-buy restart.
+
+The isolated repair adapter is separate from the entry scoring worker. It has fixture coverage for the confirmed policy omissions and support order. Historical repair comparisons and independent model-value reconstruction need their own receipt.
+
+`phase0.json` records activity counts without monetary totals. A source alias reuses an identical dated economic input shape with the same horizon, sizing and management. The alias has its own registry row. Whole-book monetary calculations are deferred until this slice is committed as a freeze. Source-study ledgers are local and indexed by SHA-256. The registered data are exposed development history and normalized bar execution proxies.
+
+No runtime settings, dependencies, database schema, provider calls, broker operations, Production changes, push or deployment. Roll back by reverting this isolated research commit.
