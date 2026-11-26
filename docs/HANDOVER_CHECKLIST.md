@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN394_RESULT37 -->
+## November 26 EN394 research receipt
+
+Read docs/research/simulation/2026-11-26-expiry-en381/family-results/EN394.json. BLOCKED_DATA. The observed quote case has option depth and candle futures context. Historical received futures depth is unavailable.
+
+Dev research only. The shared executable freezes remain the replay record. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN393_RESULT37 -->
 ## November 26 EN393 research receipt
 

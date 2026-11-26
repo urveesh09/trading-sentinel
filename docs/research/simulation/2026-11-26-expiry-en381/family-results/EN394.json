@@ -1,0 +1,53 @@
+{
+  "evidence": {},
+  "explanation": "The observed quote case has option depth and candle futures context. Historical received futures depth is unavailable.",
+  "family": "EN394",
+  "phase0_sha256": "7e27d89456321075f26d0821cf5e38ec3df4a803b2f8079b4b8b4f98de771f79",
+  "proposal_cells": [
+    {
+      "id": "EN394:0001",
+      "parameters": {
+        "pressure_quantile": 0.75,
+        "window_seconds": 5
+      }
+    },
+    {
+      "id": "EN394:0002",
+      "parameters": {
+        "pressure_quantile": 0.9,
+        "window_seconds": 5
+      }
+    },
+    {
+      "id": "EN394:0003",
+      "parameters": {
+        "pressure_quantile": 0.75,
+        "window_seconds": 15
+      }
+    },
+    {
+      "id": "EN394:0004",
+      "parameters": {
+        "pressure_quantile": 0.9,
+        "window_seconds": 15
+      }
+    },
+    {
+      "id": "EN394:0005",
+      "parameters": {
+        "pressure_quantile": 0.75,
+        "window_seconds": 30
+      }
+    },
+    {
+      "id": "EN394:0006",
+      "parameters": {
+        "pressure_quantile": 0.9,
+        "window_seconds": 30
+      }
+    }
+  ],
+  "recorded_without_rescoring": true,
+  "release": "DEV_ONLY",
+  "status": "BLOCKED_DATA"
+}
