@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN469 -->
+## record EN469 received quote evidence limit
+
+The two sealed received sessions do not overlap the required fixed direct-net intent records. Value-cap policy funding remains untested.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN468 -->
 ## record EN468 constituent evidence limit
 
