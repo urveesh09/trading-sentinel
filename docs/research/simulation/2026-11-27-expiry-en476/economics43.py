@@ -149,6 +149,7 @@ def fixed_prices(t, old, spec):
     buys = sells = refused = 0
     fixed=old_risk.paise(spec.order)
     result=[]
+    contracts={p["pid"]:p["j"] for g in old["groups"] for p in g["positions"]}
     for order in old["bank"]["events"]:
         n,price=order["lots"],order["price"]
         buying=order["side"]=="BUY"
@@ -163,7 +164,7 @@ def fixed_prices(t, old, spec):
         else:
             sells+=1
         result.append(dict(side=order["side"],lots=n,units=n*spec.lot,
-            contract=t.symbols[order["j"]], price=price,gross=gross,fee=fee,
+            contract=t.symbols[contracts[order["pid"]]], price=price,gross=gross,fee=fee,
             delta_fee=fee-order["fees"], original_gross=order["premium"],
             fixed_component=fixed))
     assert old_risk.paise(old["net"])==before
@@ -200,6 +201,7 @@ def replay(t, config, setting, planmap, sp, arm, opening, budget):
     inventory=Counter()
     counts=Counter()
     orders=[]
+    contracts={p["pid"]:p["j"] for g in row["groups"] for p in g["positions"]}
     for o in b["events"]:
         side,n,px=o["side"],o["lots"],o["price"]
         buying=side=="BUY"
@@ -215,7 +217,7 @@ def replay(t, config, setting, planmap, sp, arm, opening, budget):
         inventory[pid]+=n if buying else -n
         assert inventory[pid]>=0
         counts["BUY_LOTS" if buying else "SELL_LOTS"]+=n
-        orders.append(dict(o,units=n*sp.lot,contract=t.symbols[o["j"]]))
+        orders.append(dict(o,units=n*sp.lot,contract=t.symbols[contracts[pid]]))
     assert cash==b["cash"] and cash-opening==old_risk.paise(row["net"])
     assert sum(n>0 for n in inventory.values())==row["unresolved"]
     realized=old_risk.paise(row["net"])

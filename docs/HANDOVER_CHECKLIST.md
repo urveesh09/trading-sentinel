@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_ATTRIBUTION_FREEZE -->
+## freeze EN478 EN479 and native feasibility
+
+Filled-order archival sale identity now resolves through the original position key. No monetary results were accepted from the rejected launch. The next freezes bind the exact two-lot FIRST_TRUE comparison, event-gate falsification, and archived B/L native clock inventory. Five additional attribution and gate tests passed. Commands and recovery are in the round checkpoint.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_ECONOMICS_FREEZE -->
 ## freeze EN476 dated contract sensitivity
 
