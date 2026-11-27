@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN454 -->
+## research: record EN454 joint selection feasibility
+
+All six joint menu cells were assessed for instrument availability and affordability. The registered payoff parent never opened, so no monetary menu comparison was run.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN453 -->
 ## research: record EN453 hurdle model outcomes
 
