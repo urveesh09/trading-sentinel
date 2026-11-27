@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN445_INTEGRATION_FREEZE40 -->
+## EN445 eligible-wallet replay freeze
+
+The earlier-date gate opened on one 2025 NIFTY expiry with no B decision clocks and on zero SENSEX dates. The matched continuous FIFO replay carries actual liquid cash, vault and protected allowance across that day and subsequent B dates. No historical clock can exercise competing-source displacement. The ranker variant uses B fallback in the absence of an economically admitted value head.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN438_443_COMPONENT_FREEZE40 -->
 ## Recovery, routing, continuation, roll and option-information freeze
 
