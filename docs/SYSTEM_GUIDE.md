@@ -1,3 +1,12 @@
+<!-- EXPIRY_EN436_445_DELIVERY40 -->
+## EN436–EN445 verified research delivery
+
+Read docs/research/simulation/2026-11-27-expiry-en436/REPORT.md, CHECKPOINT.md, verification.json and delivery.json. The ten individual family commits resolve 56 registered cells at their supported stage. The audit checked 908 paths, 117,504 days, 41,567 entry exits and 248 sampled ridge predictions. Exact archived B and L reproduced on both indices.
+
+No new prospective candidate. Friction-sized targets offered a few positive but concentrated books. Denser event timing lost after costs. Supported entry models remained below their earlier-date wallet admission criteria. The eligible FIFO auxiliary reduced NIFTY net on one noncompeting date. The report identifies incomplete controls and the sampled independent reconstruction scope.
+
+Dev research only. Production at 55b5e942. No runtime configuration, migration, provider call, push or deployment.
+
 <!-- EXPIRY_EN445_RESULT40 -->
 ## EN445 research outcome
 

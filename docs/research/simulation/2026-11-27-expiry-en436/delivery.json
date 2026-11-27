@@ -1,0 +1,119 @@
+{
+  "base": "0e502b0c",
+  "state": "VERIFIED_DEVELOPMENT_RESULTS",
+  "primary": 56,
+  "families": {
+    "EN436": {
+      "commit": "ce8e70c8d5c09c5ba0b1e1c7a11e0c6dbafa22ee",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "5ab0042ea5b7690ef482be5a79374e76bd2e5fecdb5ec8230b101c4c4ffc0532"
+    },
+    "EN437": {
+      "commit": "74277c81430d2417d2871df3648d16cce5d2b336",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "763c8dfcece6b5751ad1d83444eba0433f88176bdabcda3069fafa0ba9f50520"
+    },
+    "EN438": {
+      "commit": "a8546a49f12e483a141476c2af088d44808d27a6",
+      "status": "ECONOMIC_FAIL",
+      "variations": 4,
+      "sha256": "1b090a70526f1d2cffd494d2dc6b1e91f7d0814d84e4c8e75f56a4bfd4322b82"
+    },
+    "EN439": {
+      "commit": "9dee4785824e0dda92063bc8795e5d17b985db65",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "849ca7a62088836ab2b06efbd29598480d600324e1237d113f359ae2904f4e7d"
+    },
+    "EN440": {
+      "commit": "300bc10daf6f91bd35b63261368011f530e54fac",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "4948546eb7b03bb3d6fb9c4d451c39f9a402124bd48db1f21e9d0f9782af88c8"
+    },
+    "EN441": {
+      "commit": "3230bb94401a99a1176d61c3ae4d436c8750dd5d",
+      "status": "INCONCLUSIVE_SUPPORT",
+      "variations": 6,
+      "sha256": "dc96d8a59d8801c5bd7114f7bfd58b0149716f298341613a99913a9948195733"
+    },
+    "EN442": {
+      "commit": "e008ecb8a688f5c3a29d5b0dd17a4be615a77bb1",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "272cc662a729d123dbff883661a9af3a355943c2e31dfdda488ff009a4a0e732"
+    },
+    "EN443": {
+      "commit": "18b9776f02d145f0aa4d08f1115f0c3ba8b954e4",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "e81411ce400eaa2862a24c5f4fea75f175ca3652ef72efcb85f283d8c825eedc"
+    },
+    "EN444": {
+      "commit": "b570340e97268c48f8688028d4d52e9fe2001b97",
+      "status": "ECONOMIC_FAIL",
+      "variations": 4,
+      "sha256": "8d6c90b97ff814c2b1566492e28b149f28d4d1ff1c7129a5e9812d91f6e7da3d"
+    },
+    "EN445": {
+      "commit": "5261ef73f5da5525c89ed054237015de473d373d",
+      "status": "ECONOMIC_FAIL",
+      "variations": 6,
+      "sha256": "44e0b783b1937ca06e792b274309f35633449eb8a95dd25b5e95dcda8241ee6b"
+    }
+  },
+  "accepted_portable_source": "b6822d16",
+  "files": {
+    ".gitattributes": "6f01cf7414960a9e7f59256fd119b8d6dc1de7c0e8b3388e2fe1720aa7509fbf",
+    "adaptive-freeze.json": "49072f266cd035f3060d609f094c38c24bcabec3aad488b34bf8714b5aa796b0",
+    "adaptive-index.json": "e366da4e0aff2d4d74fbf1b8d6038ae6b9d98af3a87b5471e705427db6fa00db",
+    "adaptive40.py": "219829d7f229955cd4810cd2acbffec966f1226082a37a3f1b17333bce3900c1",
+    "ANATOMY.md": "288e79ed558cdd8fd07a29353ebcb5f86120805863f573c2a61c65fa7b4ea9e2",
+    "audit40.py": "b0dedf42cc1de6c3b9f9e3917b777abe6c24538cdbba94c42fe138229ec250b3",
+    "CHECKPOINT.md": "3f81cbe3653aeaa5e77e848cbff1cca5bd06e213e1937eb7dc4b3f56f9fa0d50",
+    "core40.py": "4cb13afc51d3b3ef4f5ff377fe01cb84960434c1ec33098a7e467271dd640d38",
+    "entry-freeze-v2.json": "5806e3bd51571182e868b494b409166090ae551d4f184cb65951b7325ab23aa3",
+    "entry-freeze.json": "d13e341181044bc73350c548b37fccd7d00c2380e7d87179e78580d019d18288",
+    "entry-index.json": "612800c8ce29479ed954201b8dfbca5b1175fb25e92c7868f9aabb1741a064b1",
+    "entry-preflight-v2.json": "a1c14174b653c24f9921456ac62b20a987f1b2fe4832228a69056c962304eba9",
+    "entry-preflight.json": "c38eb365eb4f42203bd7d9c7e9ea8f45c8d07e816dead867beba271d33eda9b7",
+    "entry40.py": "36df8c46a41a3b92a0f9597ff0750c47ca4caf4c329446db88f3b70f769aab35",
+    "family40.py": "212c800b6892b817960566411b8538cfc02ee2bc423b16afa2f4d34efcec8e47",
+    "FIRST_ATTEMPT.md": "bd0e664a58e6f4ffe149f49dde0679ef0663c236082e5f84d0391861c7f1c00c",
+    "forecast-freeze-v2.json": "9c429d4f9db63323360b87c254818cbde06257128874a0bf01b7672c9f447134",
+    "forecast-freeze.json": "c0910b67518bbfe14075a933d4668817776f3181fef3c33d46540fc0a78448a3",
+    "forecast-index.json": "d947d2789394a8ed4fc2a9f2606a0fcb93ccc6ba6d163ac7b0021c88133a1c80",
+    "forecast-support-v2.json": "01f3c9c58e7da5f3962efbbd28e8d2329bb6ca39c8156b8f3b8c11ca87c227ee",
+    "forecast-support.json": "01f3c9c58e7da5f3962efbbd28e8d2329bb6ca39c8156b8f3b8c11ca87c227ee",
+    "forecast40.py": "0a2ec866cb0b7831eafafd86201b42eb17e0713e111204d2f869e3924c8009cf",
+    "FORECAST_ATTEMPT.md": "82e448dc9ff1b621d8fd59a911d10f87155dc991f079fa0f782c74801c738a8d",
+    "information-freeze.json": "8f5fcd7a64d851d2f33d5f850852886f2592493724affc9a7625e96e6bd57fe3",
+    "information-index.json": "94508cd664a6038e97bf2acb1280e71b4195245c1e7b76f77a1fd31421b55dca",
+    "information40.py": "279a498317f567f73e395ff245b395f008bfab3a92d2bf54822bb99c907d32bf",
+    "integrate40.py": "d3b31a378ad884f3ff73710f2b50e8d6fba3b06ed8c9dbfb96f7a7cbb05ae116",
+    "integration-freeze.json": "a6a9a88c16da9cdb34a0de2348503f4568cc0b088152107488078a14d5a0e55c",
+    "integration-index.json": "6833f4b8b1fdb6046d7dfa0bcfc20d237390c6a2ae625e76136e15d988854ed1",
+    "integration-parent-gates.json": "0e0260b70c377e33e2c769b3902046a32b8d8bd41b34b11e30971ca1a8cf71c3",
+    "LESSONS.md": "c3fce75a44153d40811ebaf8a518c7b10c49735d6dae182317bca8cdcddfed7b",
+    "parity40.json": "8731610306754443373066d6766f16d4d5d8f6664c245f6cc17bde7a579c06a5",
+    "recovery-freeze.json": "2e525dcf231ab67c2c88b87366398da3f9f79f31068e42e481bd43438b4a37de",
+    "recovery-index.json": "fb4d487e42f3d9c54401016ef68a273f9d1bc244ce159a74fd6b9b342aee2bd5",
+    "recovery40.py": "c730010bf81fb1fc31c3b75db9efd411fc75e87c3170163bb37cbd225cee306b",
+    "REPORT.md": "de2e5495a8d95f6827319da547363277a380633082b3ebe59688b50b7e876eb8",
+    "roll-and-wallet-freeze.json": "98f9a36186a40b6359f58d5a8cb521302818a8420617fd5daad37e08cfdcd8f0",
+    "roll-and-wallet-index.json": "8d046df82ebb9e16a8c1404a6610f7a9adbcd6b65ad123961133f879aaf44b5f",
+    "roll40.py": "d1e86c9e09068c24c3d1f4284e9b3468fa9bf707ee17bc7813d1310e1db21347",
+    "test_entry40.py": "1b74beda7873b65b9eabd57afdfaf98174aee4bf57dedfdb4c73fcd058bf6cb5",
+    "verification.json": "e2382d7d22e004e89cdbcfe43336d1a9724903c3657c4d7a30d766356f074878",
+    "wallet40.py": "6dc1dcd047f67b3c75f05b0bb9db865845e5a966623461320f2d72d534753432"
+  },
+  "verification": "e2382d7d22e004e89cdbcfe43336d1a9724903c3657c4d7a30d766356f074878",
+  "prospective_candidates": 0,
+  "date": "2026-11-27",
+  "production_head": "55b5e9422d0262091719042daf4a72dbe9c94d6c",
+  "pushed": false,
+  "deployed": false,
+  "runtime_change": false
+}
