@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN499 -->
+## record EN499 management prerequisites
+
+Native recorded management is an audited reference. Neither paid checkpoint policy had validated new information or reachable labels.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN498 -->
 ## record EN498 event feasibility
 
