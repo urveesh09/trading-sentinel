@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN453 -->
+## research: record EN453 hurdle model outcomes
+
+No regularized or shallow nonlinear hurdle admitted outer trades. The specified EN454/458 parent never cleared the economic gate.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN450 -->
 ## research: record EN450 payoff decomposition outcomes
 
