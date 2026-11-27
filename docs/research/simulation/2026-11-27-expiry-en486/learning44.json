@@ -1,0 +1,2765 @@
+{
+  "results": {
+    "MODERATE": {
+      "DENSE": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              -43297.3828125,
+              -79423.59765625
+            ],
+            "gated": [
+              3872950.703125,
+              3772251.484375
+            ],
+            "ungated": [
+              3874752.6171875,
+              3774002.6171875
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9856936372709606,
+            1.0
+          ],
+          "positive_advancing_panels": 256,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 4,
+            "ECONOMICALLY_ADMITTED": 7932,
+            "FIT_SUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 39660,
+            "gated_dates_1": 39660,
+            "ungated_dates_0": 39680,
+            "ungated_dates_1": 39680
+          },
+          "trading_mask_dates": 200
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -43297.3828125,
+              -79423.59765625
+            ],
+            "gated": [
+              3872950.703125,
+              3772251.484375
+            ],
+            "ungated": [
+              3874752.6171875,
+              3774002.6171875
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9856936372709606,
+            1.0
+          ],
+          "positive_advancing_panels": 256,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 4,
+            "ECONOMICALLY_ADMITTED": 7932,
+            "FIT_SUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 39660,
+            "gated_dates_1": 39660,
+            "ungated_dates_0": 39680,
+            "ungated_dates_1": 39680
+          },
+          "trading_mask_dates": 200
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -43297.3828125,
+              -79423.59765625
+            ],
+            "gated": [
+              3872950.703125,
+              3772251.484375
+            ],
+            "ungated": [
+              3874752.6171875,
+              3774002.6171875
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9856936372709606,
+            1.0
+          ],
+          "positive_advancing_panels": 256,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 4,
+            "ECONOMICALLY_ADMITTED": 7932,
+            "FIT_SUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 39660,
+            "gated_dates_1": 39660,
+            "ungated_dates_0": 39680,
+            "ungated_dates_1": 39680
+          },
+          "trading_mask_dates": 200
+        }
+      },
+      "NIFTY_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 25,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 25
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -5536.9921875,
+              -11514.1796875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              548999.296875,
+              534699.296875
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 6144,
+            "PREDICTED_NEGATIVE": 1792
+          },
+          "totals": {
+            "diagnostic_correct": 5632,
+            "diagnostic_possible": 5632,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 5632,
+            "ungated_dates_1": 5632
+          },
+          "trading_mask_dates": 25
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -13350.703125,
+              -18213.5625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              427065.5859375,
+              416015.5859375
+            ]
+          },
+          "observed_dates": 92,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 5888,
+            "FIT_UNSUPPORTED": 2048,
+            "POSITIVE_BUT_SPARSE": 4864,
+            "PREDICTED_NEGATIVE": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 4352,
+            "diagnostic_possible": 4352,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 4352,
+            "ungated_dates_1": 4352
+          },
+          "trading_mask_dates": 25
+        }
+      },
+      "NIFTY_L": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              -1792.265625,
+              -2327.796875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              49308.0078125,
+              48008.0078125
+            ]
+          },
+          "observed_dates": 36,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1280,
+            "FIT_UNSUPPORTED": 6656,
+            "POSITIVE_BUT_SPARSE": 1024,
+            "PREDICTED_NEGATIVE": 256
+          },
+          "totals": {
+            "diagnostic_correct": 512,
+            "diagnostic_possible": 512,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 512,
+            "ungated_dates_1": 512
+          },
+          "trading_mask_dates": 36
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -3231.4453125,
+              -11028.4609375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              728258.8671875,
+              709408.8671875
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 6656,
+            "PREDICTED_NEGATIVE": 1280
+          },
+          "totals": {
+            "diagnostic_correct": 7424,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 7424,
+            "ungated_dates_1": 7424
+          },
+          "trading_mask_dates": 36
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -11763.5546875,
+              -18814.24609375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              631752.8125,
+              615502.8125
+            ]
+          },
+          "observed_dates": 100,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6400,
+            "FIT_UNSUPPORTED": 1536,
+            "POSITIVE_BUT_SPARSE": 5632,
+            "PREDICTED_NEGATIVE": 768
+          },
+          "totals": {
+            "diagnostic_correct": 6400,
+            "diagnostic_possible": 6400,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 6400,
+            "ungated_dates_1": 6400
+          },
+          "trading_mask_dates": 36
+        }
+      },
+      "NIFTY_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 33,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "FIT_UNSUPPORTED": 6912,
+            "PREDICTED_NEGATIVE": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 33
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              2602.2265625,
+              -5184.75390625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              730509.4921875,
+              711659.4921875
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 6400,
+            "PREDICTED_NEGATIVE": 1536
+          },
+          "totals": {
+            "diagnostic_correct": 7424,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 7424,
+            "ungated_dates_1": 7424
+          },
+          "trading_mask_dates": 33
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -2132.2265625,
+              -7180.5625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              451508.59375,
+              439808.59375
+            ]
+          },
+          "observed_dates": 96,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6144,
+            "FIT_UNSUPPORTED": 1792,
+            "POSITIVE_BUT_SPARSE": 4864,
+            "PREDICTED_NEGATIVE": 1280
+          },
+          "totals": {
+            "diagnostic_correct": 4608,
+            "diagnostic_possible": 4608,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 4608,
+            "ungated_dates_1": 4608
+          },
+          "trading_mask_dates": 33
+        }
+      },
+      "SENSEX_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 4,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -1054.6875,
+              -1346.55859375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              24443.0078125,
+              23793.0078125
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 256,
+            "PREDICTED_NEGATIVE": 768
+          },
+          "totals": {
+            "diagnostic_correct": 256,
+            "diagnostic_possible": 256,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 256,
+            "ungated_dates_1": 256
+          },
+          "trading_mask_dates": 4
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        }
+      },
+      "SENSEX_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 6,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 512,
+            "PREDICTED_NEGATIVE": 512
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        }
+      }
+    },
+    "NULL": {
+      "DENSE": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              13345.0625,
+              -28497.49609375
+            ],
+            "gated": [
+              6026.28125,
+              -3849.64453125
+            ],
+            "ungated": [
+              13753.375,
+              -18866.19140625
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.22704196661204498,
+            0.34060280103712837
+          ],
+          "positive_advancing_panels": 72,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 293,
+            "ECONOMICALLY_ADMITTED": 792,
+            "FIT_SUPPORTED": 7936,
+            "PREDICTED_NEGATIVE": 5036,
+            "SELECTED_BUT_NEGATIVE": 1815
+          },
+          "totals": {
+            "diagnostic_correct": 19337,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 3958,
+            "gated_dates_1": 3957,
+            "ungated_dates_0": 12935,
+            "ungated_dates_1": 12729
+          },
+          "trading_mask_dates": 200
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              13345.0625,
+              -28497.49609375
+            ],
+            "gated": [
+              6026.28125,
+              -3849.64453125
+            ],
+            "ungated": [
+              13753.375,
+              -18866.19140625
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.22704196661204498,
+            0.34060280103712837
+          ],
+          "positive_advancing_panels": 72,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 293,
+            "ECONOMICALLY_ADMITTED": 792,
+            "FIT_SUPPORTED": 7936,
+            "PREDICTED_NEGATIVE": 5036,
+            "SELECTED_BUT_NEGATIVE": 1815
+          },
+          "totals": {
+            "diagnostic_correct": 19337,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 3958,
+            "gated_dates_1": 3957,
+            "ungated_dates_0": 12935,
+            "ungated_dates_1": 12729
+          },
+          "trading_mask_dates": 200
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              13345.0625,
+              -28497.49609375
+            ],
+            "gated": [
+              6026.28125,
+              -3849.64453125
+            ],
+            "ungated": [
+              13753.375,
+              -18866.19140625
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.22704196661204498,
+            0.34060280103712837
+          ],
+          "positive_advancing_panels": 72,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 293,
+            "ECONOMICALLY_ADMITTED": 792,
+            "FIT_SUPPORTED": 7936,
+            "PREDICTED_NEGATIVE": 5036,
+            "SELECTED_BUT_NEGATIVE": 1815
+          },
+          "totals": {
+            "diagnostic_correct": 19337,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 3958,
+            "gated_dates_1": 3957,
+            "ungated_dates_0": 12935,
+            "ungated_dates_1": 12729
+          },
+          "trading_mask_dates": 200
+        }
+      },
+      "NIFTY_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 25,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 25
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -3100.53125,
+              -9790.80859375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              -7703.59375,
+              -13250.515625
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 966,
+            "PREDICTED_NEGATIVE": 5587,
+            "SELECTED_BUT_NEGATIVE": 1383
+          },
+          "totals": {
+            "diagnostic_correct": 2836,
+            "diagnostic_possible": 5632,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 2188,
+            "ungated_dates_1": 2188
+          },
+          "trading_mask_dates": 25
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              8483.5,
+              3261.078125
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              7777.3984375,
+              3695.796875
+            ]
+          },
+          "observed_dates": 92,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 5888,
+            "FIT_UNSUPPORTED": 2048,
+            "POSITIVE_BUT_SPARSE": 716,
+            "PREDICTED_NEGATIVE": 4125,
+            "SELECTED_BUT_NEGATIVE": 1047
+          },
+          "totals": {
+            "diagnostic_correct": 2244,
+            "diagnostic_possible": 4352,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 1610,
+            "ungated_dates_1": 1610
+          },
+          "trading_mask_dates": 25
+        }
+      },
+      "NIFTY_L": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              45.8984375,
+              -587.890625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              1751.1171875,
+              1246.62109375
+            ]
+          },
+          "observed_dates": 36,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1280,
+            "FIT_UNSUPPORTED": 6656,
+            "POSITIVE_BUT_SPARSE": 170,
+            "PREDICTED_NEGATIVE": 881,
+            "SELECTED_BUT_NEGATIVE": 229
+          },
+          "totals": {
+            "diagnostic_correct": 261,
+            "diagnostic_possible": 512,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 199,
+            "ungated_dates_1": 199
+          },
+          "trading_mask_dates": 36
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              7495.3984375,
+              -1301.59375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              -20226.5234375,
+              -27190.59765625
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 899,
+            "PREDICTED_NEGATIVE": 5460,
+            "SELECTED_BUT_NEGATIVE": 1577
+          },
+          "totals": {
+            "diagnostic_correct": 3761,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 2747,
+            "ungated_dates_1": 2747
+          },
+          "trading_mask_dates": 36
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              9139.296875,
+              1318.33984375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              1043.9140625,
+              -4761.59375
+            ]
+          },
+          "observed_dates": 100,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6400,
+            "FIT_UNSUPPORTED": 1536,
+            "POSITIVE_BUT_SPARSE": 700,
+            "PREDICTED_NEGATIVE": 4408,
+            "SELECTED_BUT_NEGATIVE": 1292
+          },
+          "totals": {
+            "diagnostic_correct": 3312,
+            "diagnostic_possible": 6400,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 2290,
+            "ungated_dates_1": 2290
+          },
+          "trading_mask_dates": 36
+        }
+      },
+      "NIFTY_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 33,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "FIT_UNSUPPORTED": 6912,
+            "PREDICTED_NEGATIVE": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 33
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -623.8515625,
+              -9228.171875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              -3675.546875,
+              -11035.10546875
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 896,
+            "PREDICTED_NEGATIVE": 5516,
+            "SELECTED_BUT_NEGATIVE": 1524
+          },
+          "totals": {
+            "diagnostic_correct": 3707,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 2903,
+            "ungated_dates_1": 2903
+          },
+          "trading_mask_dates": 33
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              9904.515625,
+              4431.11328125
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              12004.09375,
+              7671.51171875
+            ]
+          },
+          "observed_dates": 96,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6144,
+            "FIT_UNSUPPORTED": 1792,
+            "POSITIVE_BUT_SPARSE": 693,
+            "PREDICTED_NEGATIVE": 4360,
+            "SELECTED_BUT_NEGATIVE": 1091
+          },
+          "totals": {
+            "diagnostic_correct": 2320,
+            "diagnostic_possible": 4608,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 1709,
+            "ungated_dates_1": 1709
+          },
+          "trading_mask_dates": 33
+        }
+      },
+      "SENSEX_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 4,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -2162.0,
+              -2440.8671875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              -758.609375,
+              -1045.08203125
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 62,
+            "PREDICTED_NEGATIVE": 911,
+            "SELECTED_BUT_NEGATIVE": 51
+          },
+          "totals": {
+            "diagnostic_correct": 144,
+            "diagnostic_possible": 256,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 113,
+            "ungated_dates_1": 113
+          },
+          "trading_mask_dates": 4
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        }
+      },
+      "SENSEX_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 6,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 117,
+            "PREDICTED_NEGATIVE": 788,
+            "SELECTED_BUT_NEGATIVE": 119
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        }
+      }
+    },
+    "RARE": {
+      "DENSE": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              246205.0625,
+              199985.86328125
+            ],
+            "gated": [
+              3045637.078125,
+              2983003.96484375
+            ],
+            "ungated": [
+              4784712.8515625,
+              4665689.5703125
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9393559491280342,
+            0.9864138141028514
+          ],
+          "positive_advancing_panels": 248,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 83,
+            "ECONOMICALLY_ADMITTED": 5047,
+            "FIT_SUPPORTED": 7936,
+            "PREDICTED_NEGATIVE": 2,
+            "SELECTED_BUT_NEGATIVE": 2804
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 25014,
+            "gated_dates_1": 24995,
+            "ungated_dates_0": 39446,
+            "ungated_dates_1": 39210
+          },
+          "trading_mask_dates": 200
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              246205.0625,
+              199985.86328125
+            ],
+            "gated": [
+              3045637.078125,
+              2983003.96484375
+            ],
+            "ungated": [
+              4784712.8515625,
+              4665689.5703125
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9393559491280342,
+            0.9864138141028514
+          ],
+          "positive_advancing_panels": 248,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 83,
+            "ECONOMICALLY_ADMITTED": 5047,
+            "FIT_SUPPORTED": 7936,
+            "PREDICTED_NEGATIVE": 2,
+            "SELECTED_BUT_NEGATIVE": 2804
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 25014,
+            "gated_dates_1": 24995,
+            "ungated_dates_0": 39446,
+            "ungated_dates_1": 39210
+          },
+          "trading_mask_dates": 200
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              246205.0625,
+              199985.86328125
+            ],
+            "gated": [
+              3045637.078125,
+              2983003.96484375
+            ],
+            "ungated": [
+              4784712.8515625,
+              4665689.5703125
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9393559491280342,
+            0.9864138141028514
+          ],
+          "positive_advancing_panels": 248,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 83,
+            "ECONOMICALLY_ADMITTED": 5047,
+            "FIT_SUPPORTED": 7936,
+            "PREDICTED_NEGATIVE": 2,
+            "SELECTED_BUT_NEGATIVE": 2804
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 25014,
+            "gated_dates_1": 24995,
+            "ungated_dates_0": 39446,
+            "ungated_dates_1": 39210
+          },
+          "trading_mask_dates": 200
+        }
+      },
+      "NIFTY_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 25,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 25
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              65542.8984375,
+              57692.96484375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              720271.66796875,
+              706006.5859375
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 1095,
+            "PREDICTED_NEGATIVE": 1801,
+            "SELECTED_BUT_NEGATIVE": 5040
+          },
+          "totals": {
+            "diagnostic_correct": 5632,
+            "diagnostic_possible": 5632,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 5626,
+            "ungated_dates_1": 5626
+          },
+          "trading_mask_dates": 25
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              36223.40625,
+              30864.171875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              584240.4296875,
+              573307.0
+            ]
+          },
+          "observed_dates": 92,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 5888,
+            "FIT_UNSUPPORTED": 2048,
+            "POSITIVE_BUT_SPARSE": 883,
+            "PREDICTED_NEGATIVE": 1062,
+            "SELECTED_BUT_NEGATIVE": 3943
+          },
+          "totals": {
+            "diagnostic_correct": 4352,
+            "diagnostic_possible": 4352,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 4312,
+            "ungated_dates_1": 4312
+          },
+          "trading_mask_dates": 25
+        }
+      },
+      "NIFTY_L": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              15136.875,
+              14477.4296875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              81128.05859375,
+              79845.0234375
+            ]
+          },
+          "observed_dates": 36,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1280,
+            "FIT_UNSUPPORTED": 6656,
+            "POSITIVE_BUT_SPARSE": 159,
+            "PREDICTED_NEGATIVE": 261,
+            "SELECTED_BUT_NEGATIVE": 860
+          },
+          "totals": {
+            "diagnostic_correct": 512,
+            "diagnostic_possible": 512,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 506,
+            "ungated_dates_1": 506
+          },
+          "trading_mask_dates": 36
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              48940.67578125,
+              37555.75
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              914537.8984375,
+              895731.70703125
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 1396,
+            "PREDICTED_NEGATIVE": 1288,
+            "SELECTED_BUT_NEGATIVE": 5252
+          },
+          "totals": {
+            "diagnostic_correct": 7424,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 7417,
+            "ungated_dates_1": 7417
+          },
+          "trading_mask_dates": 36
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              43746.06640625,
+              35741.37109375
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              800689.08203125,
+              784575.60546875
+            ]
+          },
+          "observed_dates": 100,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6400,
+            "FIT_UNSUPPORTED": 1536,
+            "POSITIVE_BUT_SPARSE": 1203,
+            "PREDICTED_NEGATIVE": 797,
+            "SELECTED_BUT_NEGATIVE": 4400
+          },
+          "totals": {
+            "diagnostic_correct": 6400,
+            "diagnostic_possible": 6400,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 6355,
+            "ungated_dates_1": 6355
+          },
+          "trading_mask_dates": 36
+        }
+      },
+      "NIFTY_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 33,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "FIT_UNSUPPORTED": 6912,
+            "PREDICTED_NEGATIVE": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 33
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              51442.46875,
+              41757.76171875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              909732.49609375,
+              890926.31640625
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 1364,
+            "PREDICTED_NEGATIVE": 1541,
+            "SELECTED_BUT_NEGATIVE": 5031
+          },
+          "totals": {
+            "diagnostic_correct": 7424,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 7417,
+            "ungated_dates_1": 7417
+          },
+          "trading_mask_dates": 33
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              43944.9609375,
+              37865.3515625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              610289.81640625,
+              598656.59375
+            ]
+          },
+          "observed_dates": 96,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6144,
+            "FIT_UNSUPPORTED": 1792,
+            "POSITIVE_BUT_SPARSE": 978,
+            "PREDICTED_NEGATIVE": 1311,
+            "SELECTED_BUT_NEGATIVE": 3855
+          },
+          "totals": {
+            "diagnostic_correct": 4608,
+            "diagnostic_possible": 4608,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 4588,
+            "ungated_dates_1": 4588
+          },
+          "trading_mask_dates": 33
+        }
+      },
+      "SENSEX_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 4,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -2632.4453125,
+              -2959.62890625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              18822.4140625,
+              18173.34375
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 26,
+            "PREDICTED_NEGATIVE": 772,
+            "SELECTED_BUT_NEGATIVE": 226
+          },
+          "totals": {
+            "diagnostic_correct": 256,
+            "diagnostic_possible": 256,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 256,
+            "ungated_dates_1": 256
+          },
+          "trading_mask_dates": 4
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        }
+      },
+      "SENSEX_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 6,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 56,
+            "PREDICTED_NEGATIVE": 518,
+            "SELECTED_BUT_NEGATIVE": 450
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        }
+      }
+    },
+    "SHIFTED_MODERATE": {
+      "DENSE": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              -5237.96875,
+              -40602.47265625
+            ],
+            "gated": [
+              3817542.421875,
+              3716868.59375
+            ],
+            "ungated": [
+              3820737.6171875,
+              3719987.6171875
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9856936372709606,
+            1.0
+          ],
+          "positive_advancing_panels": 256,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 6,
+            "ECONOMICALLY_ADMITTED": 7930,
+            "FIT_SUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 39650,
+            "gated_dates_1": 39650,
+            "ungated_dates_0": 39680,
+            "ungated_dates_1": 39680
+          },
+          "trading_mask_dates": 200
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -5237.96875,
+              -40602.47265625
+            ],
+            "gated": [
+              3817542.421875,
+              3716868.59375
+            ],
+            "ungated": [
+              3820737.6171875,
+              3719987.6171875
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9856936372709606,
+            1.0
+          ],
+          "positive_advancing_panels": 256,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 6,
+            "ECONOMICALLY_ADMITTED": 7930,
+            "FIT_SUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 39650,
+            "gated_dates_1": 39650,
+            "ungated_dates_0": 39680,
+            "ungated_dates_1": 39680
+          },
+          "trading_mask_dates": 200
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -5237.96875,
+              -40602.47265625
+            ],
+            "gated": [
+              3817542.421875,
+              3716868.59375
+            ],
+            "ungated": [
+              3820737.6171875,
+              3719987.6171875
+            ]
+          },
+          "observed_dates": 200,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.9856936372709606,
+            1.0
+          ],
+          "positive_advancing_panels": 256,
+          "total_gate_outcomes": {
+            "BELOW_CORRECTED_BASELINE": 6,
+            "ECONOMICALLY_ADMITTED": 7930,
+            "FIT_SUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 39680,
+            "diagnostic_possible": 39680,
+            "gated_dates_0": 39650,
+            "gated_dates_1": 39650,
+            "ungated_dates_0": 39680,
+            "ungated_dates_1": 39680
+          },
+          "trading_mask_dates": 200
+        }
+      },
+      "NIFTY_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 25,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 7936
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 25
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              410.1171875,
+              -5095.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              544076.0546875,
+              529776.0546875
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 6144,
+            "PREDICTED_NEGATIVE": 1792
+          },
+          "totals": {
+            "diagnostic_correct": 5632,
+            "diagnostic_possible": 5632,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 5632,
+            "ungated_dates_1": 5632
+          },
+          "trading_mask_dates": 25
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -2927.6171875,
+              -7493.6640625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              420876.3671875,
+              409826.3671875
+            ]
+          },
+          "observed_dates": 92,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 5888,
+            "FIT_UNSUPPORTED": 2048,
+            "POSITIVE_BUT_SPARSE": 4864,
+            "PREDICTED_NEGATIVE": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 4352,
+            "diagnostic_possible": 4352,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 4352,
+            "ungated_dates_1": 4352
+          },
+          "trading_mask_dates": 25
+        }
+      },
+      "NIFTY_L": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              1865.3125,
+              1377.9921875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              48604.6875,
+              47304.6875
+            ]
+          },
+          "observed_dates": 36,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1280,
+            "FIT_UNSUPPORTED": 6656,
+            "POSITIVE_BUT_SPARSE": 1024,
+            "PREDICTED_NEGATIVE": 256
+          },
+          "totals": {
+            "diagnostic_correct": 512,
+            "diagnostic_possible": 512,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 512,
+            "ungated_dates_1": 512
+          },
+          "trading_mask_dates": 36
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              485.1953125,
+              -6750.9453125
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              720522.34375,
+              701672.34375
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 6656,
+            "PREDICTED_NEGATIVE": 1280
+          },
+          "totals": {
+            "diagnostic_correct": 7424,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 7424,
+            "ungated_dates_1": 7424
+          },
+          "trading_mask_dates": 36
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              4699.0234375,
+              -2034.63671875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              624016.2890625,
+              607766.2890625
+            ]
+          },
+          "observed_dates": 100,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6400,
+            "FIT_UNSUPPORTED": 1536,
+            "POSITIVE_BUT_SPARSE": 5632,
+            "PREDICTED_NEGATIVE": 768
+          },
+          "totals": {
+            "diagnostic_correct": 6400,
+            "diagnostic_possible": 6400,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 6400,
+            "ungated_dates_1": 6400
+          },
+          "trading_mask_dates": 36
+        }
+      },
+      "NIFTY_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 33,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "FIT_UNSUPPORTED": 6912,
+            "PREDICTED_NEGATIVE": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 33
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -2884.0234375,
+              -10282.5546875
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              717709.0625,
+              698859.0625
+            ]
+          },
+          "observed_dates": 197,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 7936,
+            "POSITIVE_BUT_SPARSE": 6400,
+            "PREDICTED_NEGATIVE": 1536
+          },
+          "totals": {
+            "diagnostic_correct": 7424,
+            "diagnostic_possible": 7424,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 7424,
+            "ungated_dates_1": 7424
+          },
+          "trading_mask_dates": 33
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              -2918.125,
+              -7684.59765625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              446022.6953125,
+              434322.6953125
+            ]
+          },
+          "observed_dates": 96,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 6144,
+            "FIT_UNSUPPORTED": 1792,
+            "POSITIVE_BUT_SPARSE": 4864,
+            "PREDICTED_NEGATIVE": 1280
+          },
+          "totals": {
+            "diagnostic_correct": 4608,
+            "diagnostic_possible": 4608,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 4608,
+            "ungated_dates_1": 4608
+          },
+          "trading_mask_dates": 33
+        }
+      },
+      "SENSEX_B": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 4,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              -626.796875,
+              -860.2890625
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              24302.34375,
+              23652.34375
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 256,
+            "PREDICTED_NEGATIVE": 768
+          },
+          "totals": {
+            "diagnostic_correct": 256,
+            "diagnostic_possible": 256,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 256,
+            "ungated_dates_1": 256
+          },
+          "trading_mask_dates": 4
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 4
+        }
+      },
+      "SENSEX_P21": {
+        "FUNDED_ONLY": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 6,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "MATCHED_OPPORTUNITIES": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 63,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_SUPPORTED": 1024,
+            "POSITIVE_BUT_SPARSE": 512,
+            "PREDICTED_NEGATIVE": 512
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        },
+        "THESIS_INTENTS": {
+          "avg_net_paise": {
+            "control": [
+              0.0,
+              0.0
+            ],
+            "gated": [
+              0.0,
+              0.0
+            ],
+            "ungated": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed_dates": 27,
+          "panel_count": 256,
+          "positive_advancing_exact_95": [
+            0.0,
+            0.014306362729039374
+          ],
+          "positive_advancing_panels": 0,
+          "total_gate_outcomes": {
+            "FIT_UNSUPPORTED": 1024
+          },
+          "totals": {
+            "diagnostic_correct": 0,
+            "diagnostic_possible": 0,
+            "gated_dates_0": 0,
+            "gated_dates_1": 0,
+            "ungated_dates_0": 0,
+            "ungated_dates_1": 0
+          },
+          "trading_mask_dates": 6
+        }
+      }
+    }
+  },
+  "setup": {
+    "days": 200,
+    "feature": 0,
+    "fit_dates": [
+      30,
+      60
+    ],
+    "gate": "same funded-campaign requirements and paid comparisons as EN477",
+    "gate_dates": 10,
+    "market_transfer": "conditional, off",
+    "masks": [
+      "FUNDED_ONLY",
+      "THESIS_INTENTS",
+      "MATCHED_OPPORTUNITIES"
+    ],
+    "minimum_action_rows": 300,
+    "observation": "each date with admitted labels supports five synthetic clocks and two sides",
+    "offset_dates": 5,
+    "outer_dates": 5,
+    "panels": 256,
+    "seed": 494486,
+    "shifted": "reverse payoff-side association only on non-source dates; never change traded domain",
+    "source_weight": "1 for source-domain dates, 0.25 otherwise; uniform actions within each date",
+    "support_diagnostic": "also record ungated outer side choices and paid net separately from accepted gate",
+    "thesis": "funded dates plus deterministic pre-outcome hash selection of 35% of other dates",
+    "trade_opportunity": "exact archived date cadence and one fixed clock per supported date; immutable across masks",
+    "worlds": [
+      "NULL",
+      "MODERATE",
+      "RARE",
+      "SHIFTED_MODERATE"
+    ]
+  },
+  "statistical_scope": "Fraction with paid historical-style gate and positive improvement, not a hypothesis test",
+  "transfer": "No market training without independent received inputs."
+}

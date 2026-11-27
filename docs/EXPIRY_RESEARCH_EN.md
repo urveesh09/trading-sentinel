@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN494 -->
+## record EN494 fitting observation masks
+
+The planted cue could be learned at the frozen NIFTY B cadence with broader observable labels. The existing paid gate admitted none of the sparse candidates. The dense economic rule also admitted many null panels before inference.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN499 -->
 ## record EN499 management prerequisites
 
