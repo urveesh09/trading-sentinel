@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN471 -->
+## record EN471 cross-index synchronization limit
+
+The two sealed expiry-minute panels share zero calendar dates. No synthetic cross-market join was used.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN470 -->
 ## record EN470 received release evidence limit
 
