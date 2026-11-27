@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN460 -->
+## research: record EN460 shared-wallet outcomes
+
+SENSEX EN450:0004 funded four dates in the same account as B. All eligible dates had zero B clocks. The later B campaign path was unchanged; priority arms were aliases and the reserved arms funded zero.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN460_NONCOMPETING_FREEZE -->
 ## research: freeze EN460 noncompeting shared-wallet follow-up
 
