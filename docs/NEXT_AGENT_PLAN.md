@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN441_RESULT40 -->
+## EN441 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN441.json. NIFTY had four reachable windows per fill; SENSEX had none. A joint-arm learned keep policy was never enabled.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN440_RESULT40 -->
 ## EN440 research outcome
 
