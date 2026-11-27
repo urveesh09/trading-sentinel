@@ -1,0 +1,318 @@
+{
+  "adverse": {
+    "IMMEDIATE_FRESH_CROSS": {
+      "campaigns": 1,
+      "cash_paise": 3014803,
+      "fees_paise": 5022,
+      "net_paise": 14803,
+      "observation": "fixed original contracts and amounts, one lot, displayed-depth model",
+      "orders": [
+        {
+          "cash": 2886115,
+          "cid": 1,
+          "decision_i": 17099,
+          "fees": 2410,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17103,
+          "j": 29,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 111475,
+          "price": 17.15,
+          "risk39": 116245,
+          "side": "BUY"
+        },
+        {
+          "cash": 3014803,
+          "decision_i": 17879,
+          "fees": 2612,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17883,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 131300,
+          "price": 20.2,
+          "reason": "TIME",
+          "risk39": 0,
+          "side": "SELL"
+        }
+      ],
+      "packet_fills": [
+        {
+          "arrival": 50404.0,
+          "exch": 50404.0,
+          "i": 17103,
+          "j": 29,
+          "lots": 1,
+          "packet": 24228,
+          "price": 17.15,
+          "recognized": 50405.0,
+          "recv": 50404.592622547,
+          "side": "BUY",
+          "token": 11624962
+        },
+        {
+          "arrival": 51184.0,
+          "exch": 51184.0,
+          "i": 17883,
+          "j": 29,
+          "lots": 1,
+          "packet": 25310,
+          "price": 20.2,
+          "recognized": 51185.0,
+          "recv": 51184.101096995,
+          "side": "SELL",
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "risk_peak_paise": 118197,
+      "trace": {
+        "BUY_FILLED": 1,
+        "BUY_INTENT": 1,
+        "CAMPAIGN_COMPONENT_CLOSED": 1,
+        "EXIT_INTENT": 1
+      },
+      "unavailable": [],
+      "unresolved": 0
+    },
+    "SOURCE_LIMIT": {
+      "campaigns": 1,
+      "cash_paise": 3014803,
+      "fees_paise": 5022,
+      "net_paise": 14803,
+      "observation": "fixed original contracts and amounts, one lot, displayed-depth model",
+      "orders": [
+        {
+          "cash": 2886115,
+          "cid": 1,
+          "decision_i": 17099,
+          "fees": 2410,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17103,
+          "j": 29,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 111475,
+          "price": 17.15,
+          "risk39": 116245,
+          "side": "BUY"
+        },
+        {
+          "cash": 3014803,
+          "decision_i": 17879,
+          "fees": 2612,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17883,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 131300,
+          "price": 20.2,
+          "reason": "TIME",
+          "risk39": 0,
+          "side": "SELL"
+        }
+      ],
+      "packet_fills": [
+        {
+          "arrival": 50404.0,
+          "exch": 50404.0,
+          "i": 17103,
+          "j": 29,
+          "lots": 1,
+          "packet": 24228,
+          "price": 17.15,
+          "recognized": 50405.0,
+          "recv": 50404.592622547,
+          "side": "BUY",
+          "token": 11624962
+        },
+        {
+          "arrival": 51184.0,
+          "exch": 51184.0,
+          "i": 17883,
+          "j": 29,
+          "lots": 1,
+          "packet": 25310,
+          "price": 20.2,
+          "recognized": 51185.0,
+          "recv": 51184.101096995,
+          "side": "SELL",
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "risk_peak_paise": 118197,
+      "trace": {
+        "BUY_FILLED": 1,
+        "BUY_INTENT": 1,
+        "CAMPAIGN_COMPONENT_CLOSED": 1,
+        "EXIT_INTENT": 1
+      },
+      "unavailable": [],
+      "unresolved": 0
+    }
+  },
+  "ordinary": {
+    "IMMEDIATE_FRESH_CROSS": {
+      "campaigns": 1,
+      "cash_paise": 3023242,
+      "fees_paise": 5033,
+      "net_paise": 23242,
+      "observation": "fixed original contracts and amounts, one lot, displayed-depth model",
+      "orders": [
+        {
+          "cash": 2888391,
+          "cid": 1,
+          "decision_i": 17099,
+          "fees": 2409,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17100,
+          "j": 29,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 109200,
+          "price": 16.8,
+          "risk39": 113969,
+          "side": "BUY"
+        },
+        {
+          "cash": 3023242,
+          "decision_i": 17879,
+          "fees": 2624,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17880,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 137475,
+          "price": 21.15,
+          "reason": "TIME",
+          "risk39": 0,
+          "side": "SELL"
+        }
+      ],
+      "packet_fills": [
+        {
+          "arrival": 50401.25,
+          "exch": 50401.0,
+          "i": 17100,
+          "j": 29,
+          "lots": 1,
+          "packet": 24223,
+          "price": 16.8,
+          "recognized": 50402.0,
+          "recv": 50401.343312338,
+          "side": "BUY",
+          "token": 11624962
+        },
+        {
+          "arrival": 51181.25,
+          "exch": 51181.0,
+          "i": 17880,
+          "j": 29,
+          "lots": 1,
+          "packet": 25307,
+          "price": 21.15,
+          "recognized": 51182.0,
+          "recv": 51181.350187714,
+          "side": "SELL",
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "risk_peak_paise": 118197,
+      "trace": {
+        "BUY_FILLED": 1,
+        "BUY_INTENT": 1,
+        "CAMPAIGN_COMPONENT_CLOSED": 1,
+        "EXIT_INTENT": 1
+      },
+      "unavailable": [],
+      "unresolved": 0
+    },
+    "SOURCE_LIMIT": {
+      "campaigns": 1,
+      "cash_paise": 3023242,
+      "fees_paise": 5033,
+      "net_paise": 23242,
+      "observation": "fixed original contracts and amounts, one lot, displayed-depth model",
+      "orders": [
+        {
+          "cash": 2888391,
+          "cid": 1,
+          "decision_i": 17099,
+          "fees": 2409,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17100,
+          "j": 29,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 109200,
+          "price": 16.8,
+          "risk39": 113969,
+          "side": "BUY"
+        },
+        {
+          "cash": 3023242,
+          "decision_i": 17879,
+          "fees": 2624,
+          "fixed_fee": 2360,
+          "gid": "C1",
+          "i": 17880,
+          "lots": 1,
+          "pid": "C1:0",
+          "premium": 137475,
+          "price": 21.15,
+          "reason": "TIME",
+          "risk39": 0,
+          "side": "SELL"
+        }
+      ],
+      "packet_fills": [
+        {
+          "arrival": 50401.25,
+          "exch": 50401.0,
+          "i": 17100,
+          "j": 29,
+          "lots": 1,
+          "packet": 24223,
+          "price": 16.8,
+          "recognized": 50402.0,
+          "recv": 50401.343312338,
+          "side": "BUY",
+          "token": 11624962
+        },
+        {
+          "arrival": 51181.25,
+          "exch": 51181.0,
+          "i": 17880,
+          "j": 29,
+          "lots": 1,
+          "packet": 25307,
+          "price": 21.15,
+          "recognized": 51182.0,
+          "recv": 51181.350187714,
+          "side": "SELL",
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "risk_peak_paise": 118197,
+      "trace": {
+        "BUY_FILLED": 1,
+        "BUY_INTENT": 1,
+        "CAMPAIGN_COMPONENT_CLOSED": 1,
+        "EXIT_INTENT": 1
+      },
+      "unavailable": [],
+      "unresolved": 0
+    }
+  }
+}

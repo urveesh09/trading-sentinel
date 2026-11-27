@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_EN505 -->
+## record EN505 same-ceiling order alias
+
+On the retained November 17 NIFTY expiry, the original limit and explicit immediate fresh-ask check produce identical one-lot orders under both arrival delays. No earlier-date continuation fit was supported.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_EN503 -->
 ## record EN503 reachable opportunity diagnosis
 
