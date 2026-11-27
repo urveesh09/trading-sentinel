@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_INFERENCE-FREEZE -->
+## freeze EN490 asymmetric inference checks
+
+The two-policy error budget, all synthetic regimes, fixed mixture, and archive cadence masks are committed before inference results. The small skewed-null oracle gives expected evidence one.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_RECORDED-FREEZE -->
 ## freeze EN487 recorded-date source replay
 
