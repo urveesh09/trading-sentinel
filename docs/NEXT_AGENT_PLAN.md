@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN423_RESULT39 -->
+## EN423 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN423.json. One SENSEX first-passage setting reached the funded test on six dates. Both release modes were positive under both fills and lost after excluding the two best dates.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN422_RESULT39 -->
 ## EN422 research outcome
 
