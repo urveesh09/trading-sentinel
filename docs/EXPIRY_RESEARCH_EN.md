@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_NATIVE-FREEZE -->
+## freeze EN486 native evidence repair
+
+The implementation plan and parser freeze bind declared CSV layouts, completed-bar clocks, conflicts and expiry identity. Old receipts are unchanged.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_PLAN_EN486_500_REVIEW44 -->
 ## EN486–EN500 proposal after native coverage and economics review
 

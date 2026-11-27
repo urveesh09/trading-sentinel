@@ -1,0 +1,21 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-27-expiry-en476/native-support43.json": "d57047a8bcef94d45379d37ffd8f8e9940e06bbc",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/PROTOCOL44.md": "0301e99ccda20356d044ded59ad8bf873abfcd5c",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/families44.json": "0da36de62f28beaf5290c65f781ee0a9c2e4a5f9",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/native-matches44.json": "aeadbe5baef8d85e0713f9212521fbc1c8f96e87",
+    "docs/research/simulation/2026-11-27-expiry-en486/common44.py": "2d792351415303f497570d863ae0dd724f313ac0",
+    "docs/research/simulation/2026-11-27-expiry-en486/native44.py": "ceae173d39e94be79e7da5a100cd3908f266f2ed"
+  },
+  "proposal": "200a787a",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "setup": {
+    "candidates": [
+      "LEGACY",
+      "DECLARED_SCHEMA",
+      "STRICT_INTERVAL"
+    ],
+    "interval": "10s start in IST; available at end",
+    "tail": "15:14 modeled deadline"
+  }
+}
