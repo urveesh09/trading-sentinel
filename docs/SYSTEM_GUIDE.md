@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_DETERMINISTIC_FREEZE -->
+## research: freeze EN447 EN449 and price-wait replays
+
+Freeze separates source-clock exit and side ceilings from the traded futures level state and fixed-limit waiting. Four lifecycle tests passed. New lanes use FIFO, the archived floors and minute arrivals with lagged capacity.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN446 -->
 ## research: record EN446 comparator and calibration outcomes
 
