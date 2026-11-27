@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN438_443_COMPONENT_FREEZE40 -->
+## Recovery, routing, continuation, roll and option-information freeze
+
+The component experiment files register all EN438 and EN440–443 cells. EN438 uses earlier-date fixed-contract changes and separate pair confirmations. EN440 and EN441 carry explicit source-domain eligibility. EN442 uses the same FIFO journal for the starter and any replacement. Twenty-four historical option-information tests passed before the EN443 transfer. Its paired archive hashes and supported point-in-time NIFTY observations are recorded. The EN445 parent eligibility recipe is fixed in the roll-and-wallet freeze.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN439_444_CONTROL_CORRECTION40 -->
 ## Shared-model control correction
 
