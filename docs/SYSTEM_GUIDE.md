@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN479 -->
+## record EN479 sparse gate power
+
+All 16 synthetic partitions reproduced exactly after the integer overflow fix. Neither event-sized gate admitted under either historical NIFTY source. The legacy calendar gate was support-blocked in all 56 NIFTY source windows. A fixed-cue moderate effect was detectable at NIFTY cadence in the synthetic experiment.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_GATE_RECOVERY -->
 ## repair gate statistic integer overflow
 
