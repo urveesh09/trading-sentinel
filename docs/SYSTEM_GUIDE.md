@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN497 -->
+## record EN497 constituent feasibility
+
+No retained synchronized dated-weight constituent and sector evidence joined executable option endpoints. None of the three fits ran.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN496 -->
 ## record EN496 sampled flow feasibility
 
