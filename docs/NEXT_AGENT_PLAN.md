@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN465 -->
+## record EN465 contract menu results
+
+Observed same-clock contracts reached a genuine paid test. Forty-minute NIFTY routing gains were smaller than its friction control, and SENSEX primary routing admitted no block.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN464 -->
 ## record EN464 side and direction results
 
