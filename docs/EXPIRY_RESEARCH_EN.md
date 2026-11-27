@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN450 -->
+## research: record EN450 payoff decomposition outcomes
+
+SENSEX's 40-minute two-head book matched the simpler direct control trade for trade. Ordinary profit was top-two dependent, and delayed sales left unresolved exposure.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN448 -->
 ## research: record EN448 ordered path outcomes
 
