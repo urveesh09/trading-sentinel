@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN458 -->
+## research: record EN458 batch sizing feasibility
+
+Same-contract one-, two- and three-lot initial capacity was measured. Per-order fee amortization passed mechanics, but the required model admitted no outer replay.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN457 -->
 ## research: record EN457 reachable continuation outcomes
 
