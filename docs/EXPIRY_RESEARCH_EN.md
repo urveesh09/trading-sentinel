@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_DELIVERY_MANIFEST -->
+## normalize EN476 delivery manifest hashes
+
+The post-commit integrity check found two worktree files with Windows line endings that Git normalized on commit. The delivery manifest now hashes the LF bytes that match their committed objects. Scores and family receipts are unchanged.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_DELIVERY -->
 ## deliver verified EN476 through EN485 results
 
