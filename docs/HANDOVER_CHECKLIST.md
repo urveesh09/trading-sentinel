@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN476 -->
+## record EN476 dated lot effects
+
+All 260 sessions have a lot-cohort mapping. On the matched FIFO NIFTY replay, B ordinary fell from ₹33,593.47 to −₹1,473.28 under dated lots with normalized charges. Actual broker terms and minute volume units remain unverified. The dated-lot P21 exposure earns positive full-history modeled net and loses on the 2026 NIFTY slice.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN484 -->
 ## record EN484 held-state prerequisite
 
