@@ -13,3 +13,7 @@ No live rollout is in scope. Reverting the isolated local research commits resto
 ## Current state
 
 Initial checkout and plan read. EN421 proof and EN422 scoring pending. Dev has unrelated working-tree changes to preserve. Use `C:/Users/Urveesh/sentinel-ml-venv/Scripts/python.exe -B` for the archived panel.
+
+## First freeze
+
+EN421 proof commit 5ab7d050. First dispatcher preflight and parity passed. The frozen command is python -B run39.py score 6 in this directory with the scientific Python. Later structural sources are independent and are outside this freeze.
