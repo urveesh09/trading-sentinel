@@ -13,8 +13,8 @@ from run39 import digest, git
 import receipts39 as PriorReceipts
 
 LOCAL = HERE / "_local"
-FREEZE = HERE / "entry-freeze.json"
-PREFLIGHT = HERE / "entry-preflight.json"
+FREEZE = HERE / "entry-freeze-v2.json"
+PREFLIGHT = HERE / "entry-preflight-v2.json"
 INDEX = HERE / "entry-index.json"
 
 

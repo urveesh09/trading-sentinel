@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN436_437_EMPTY_CORRECTION40 -->
+## Empty-day verification repair
+
+The first score stopped before writing any ledger because the inherited independent oracle could not read an empty journal. The corrected entry freeze adds the exact empty-day accounting case and a regression under both mandates. It preserves v1 receipts and all scoring rules. Five mechanics tests passed before rescoring.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN436_437_FREEZE40 -->
 ## EN436–EN437 execution freeze
 

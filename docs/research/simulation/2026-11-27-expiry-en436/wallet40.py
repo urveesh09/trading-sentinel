@@ -85,8 +85,11 @@ def book_day(t, candidates, arm, opening, budget, mode="LEGACY_TURNOVER", slots=
     assert not pending
     amounts = ledger.amounts()
     snap = ledger.snapshot()
-    rebuilt = oracle(snap["config"], snap["journal"])
-    assert rebuilt[0] == ledger.cash and rebuilt[2] == amounts["used"]
+    if snap["journal"]:
+        rebuilt = oracle(snap["config"], snap["journal"])
+        assert rebuilt[0] == ledger.cash and rebuilt[2] == amounts["used"]
+    else:
+        assert ledger.cash == opening and amounts["used"] == 0 and not orders
     assert ledger.cash == opening + sum((o["gross"] if o["kind"] == "SELL" else -o["gross"]) - o["fee"]
                                        for o in orders)
     costs = sum(ledger.campaigns[k].lots[0] for k in current)

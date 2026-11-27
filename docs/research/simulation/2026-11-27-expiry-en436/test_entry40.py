@@ -62,6 +62,12 @@ class EntryTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             snap.apply(len(snap.journal)+1, "cancel", "fake")
 
+    def test_empty_journal_under_both_mandates(self):
+        t = fixture()
+        for budget in (0, 800_000, 1_000_000):
+            blank = W.book_day(t, [], "adverse", 3_000_000, budget)
+            self.assertEqual((blank["net"], blank["risk_peak"], blank["orders"]), (0, 0, []))
+
     def test_capacity_and_no_read_of_arrival_candle_tail(self):
         t = fixture()
         a = candidate(t)
