@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN439_444_CONTROL_CORRECTION40 -->
+## Shared-model control correction
+
+The first forecast score stopped after seven NIFTY case files. EN444's shared time/contract control had four columns but the shared design assumed index-path columns. The repaired freeze binds valid shared interactions and index-specific control groups. The first attempt is retained. Full-model features and thresholds are unchanged.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN439_444_FREEZE40 -->
 ## EN439 and EN444 forecast freeze
 

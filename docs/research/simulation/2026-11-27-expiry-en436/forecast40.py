@@ -13,8 +13,8 @@ import wallet40 as W
 from core40 import A, HERE, L, R
 from run39 import digest
 
-FREEZE = HERE / "forecast-freeze.json"
-SUPPORT = HERE / "forecast-support.json"
+FREEZE = HERE / "forecast-freeze-v2.json"
+SUPPORT = HERE / "forecast-support-v2.json"
 INDEX = HERE / "forecast-index.json"
 LOCAL = HERE / "_local"
 DENSE = 780
@@ -170,7 +170,7 @@ def design(rows, case, transform=None):
         return np.empty((0, columns(case)), dtype=float)
     if case["sharing"] == "SHARED_WITH_INDEX_INTERACTIONS":
         sensex = np.array([r.index == "SENSEX" for r in rows], float)
-        x = np.column_stack((x, sensex, sensex*x[:, 3], sensex*x[:, 4], sensex*x[:, 5]))
+        x = np.column_stack((x, sensex, *(sensex*x[:, c] for c in (3, 4, 5) if c < x.shape[1])))
     if transform is not None:
         return (x-transform[0])/transform[1]
     return x
@@ -237,7 +237,7 @@ def train_model(train, case, tapes, arm):
             return np.sum(m.predict_proba(zp)*values, axis=1)
     elif mode == "TIME_CONTRACT_MEAN":
         def category(r):
-            return r.action.contract, r.action.decision_minute // 30
+            return r.index, r.action.contract, r.action.decision_minute // 30
         groups = defaultdict(list)
         for i, r in enumerate(train):
             groups[category(r)].append(i)
