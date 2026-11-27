@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN436_RESULT40 -->
+## EN436 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN436.json. Smaller attainable targets paid on some dates. Robust after-cost improvements over the matched half-premium control did not survive concentration and fill checks.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN436_445_PORTABLE_FREEZE40 -->
 ## Frozen source bytes
 
