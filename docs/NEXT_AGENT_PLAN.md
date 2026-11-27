@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_SESSION_FREEZE -->
+## research: freeze EN459 session boundaries
+
+The EN459 event state matches central EN437 at identical clocks on all 260 dates. New clock windows are generated independently with dated coverage, explicit flat deadlines and fixed-direction/random controls.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_LEARN_FREEZE -->
 ## research: freeze EN448 EN450 and EN453 payoff lanes
 
