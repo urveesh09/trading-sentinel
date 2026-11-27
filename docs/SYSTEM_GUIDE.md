@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN468 -->
+## record EN468 constituent evidence limit
+
+The sealed research inventory lacks the required matched constituent inputs and dated weights. No strategy money was scored.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN467 -->
 ## record EN467 shock event results
 
