@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_EVIDENCE_FREEZE -->
+## freeze EN501 synthetic qualifications
+
+EN501 fixes the cadence masks, independent synthetic effects and skew worlds, risk and utility estimands, error budget, and the 200-expiry power target. The inherited all-maximum bound and prior-only support check run before any synthetic score. EN502–503 remain next.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_PLAN45_EN501 -->
 ## EN501–EN515 review and conditional research plan
 

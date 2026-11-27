@@ -1,0 +1,72 @@
+{
+  "attainable_bounds": {
+    "400": {
+      "adaptive_earliest_possible": 27,
+      "bound_ex_ante": 2500,
+      "fixed_larger_first": 37,
+      "inherited_first": 108,
+      "inherited_max_at_200": 2959.520437257416,
+      "maximum_win": 400
+    },
+    "4000": {
+      "adaptive_earliest_possible": 12,
+      "bound_ex_ante": 10000,
+      "fixed_larger_first": 16,
+      "inherited_first": 45,
+      "inherited_max_at_200": 1743992858.9831653,
+      "maximum_win": 4000
+    },
+    "650": {
+      "adaptive_earliest_possible": 62,
+      "bound_ex_ante": 10000,
+      "fixed_larger_first": 86,
+      "inherited_first": 261,
+      "inherited_max_at_200": 13.462864580607254,
+      "maximum_win": 650
+    }
+  },
+  "exact_masks": {
+    "NIFTY_B": {
+      "calendar_dates": 197,
+      "earlier_events_first_eligible_offset": 110,
+      "eligible": 25,
+      "inherited_can_act": false,
+      "max_prior_ten": 5
+    },
+    "NIFTY_L": {
+      "calendar_dates": 197,
+      "earlier_events_first_eligible_offset": 69,
+      "eligible": 36,
+      "inherited_can_act": false,
+      "max_prior_ten": 5
+    },
+    "NIFTY_P21": {
+      "calendar_dates": 197,
+      "earlier_events_first_eligible_offset": 65,
+      "eligible": 33,
+      "inherited_can_act": false,
+      "max_prior_ten": 5
+    },
+    "SENSEX_B": {
+      "calendar_dates": 63,
+      "earlier_events_first_eligible_offset": null,
+      "eligible": 4,
+      "inherited_can_act": false,
+      "max_prior_ten": 2
+    },
+    "SENSEX_L": {
+      "calendar_dates": 63,
+      "earlier_events_first_eligible_offset": null,
+      "eligible": 6,
+      "inherited_can_act": false,
+      "max_prior_ten": 2
+    },
+    "SENSEX_P21": {
+      "calendar_dates": 63,
+      "earlier_events_first_eligible_offset": null,
+      "eligible": 6,
+      "inherited_can_act": false,
+      "max_prior_ten": 3
+    }
+  }
+}

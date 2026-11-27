@@ -1,0 +1,92 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-27-expiry-en476/cadence43.json": "3e8f7e58346e1aa724ee9f50f81c24d74ab6ed68",
+    "docs/research/simulation/2026-11-27-expiry-en486/inference44.py": "3de53885984836ec06491b5117d2eec03c4f83dc",
+    "docs/research/simulation/2026-11-27-expiry-en486/learning44.py": "05cd67c89c158422773c81065c09cca481d77997",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/FAMILIES45.md": "fb7b32ab1903e11237457aa8900e463c167173bd",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/PROTOCOL45.md": "534a0de9871eb2d1f543f3629dd72fe72d4fd36a",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/families45.json": "02ed05fa7f70d6c12b1ef4fa28698006cbca3545",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/review45.json": "9b8640ad948d8905a7383cfab902bbaf59118335",
+    "docs/research/simulation/2026-11-27-expiry-en501/PLAN.md": "432ae225f042292a79a8d36177e02e6f47f565f4",
+    "docs/research/simulation/2026-11-27-expiry-en501/common45.py": "db3a48d55f5d2d488aca1e014a16327cde0d6c53",
+    "docs/research/simulation/2026-11-27-expiry-en501/evidence45.py": "fc0cf18c91e3778e7cb45dc55b3ee48c67091a82",
+    "docs/research/simulation/2026-11-27-expiry-en501/gate-capacity.json": "0c7a18bfbb65fd3d7d7191f5dd538e07cba7e3b2",
+    "docs/research/simulation/2026-11-27-expiry-en501/test45.py": "d2c0d1de994fdd70ee63ddbb80c1c5577e45a6c3"
+  },
+  "proposal": "da56f407",
+  "python": "3.11.9",
+  "settings": {
+    "alpha_per_hypothesis": 0.025,
+    "bets": [
+      0.03,
+      0.1,
+      0.3,
+      0.6,
+      0.95
+    ],
+    "fit_dates": 30,
+    "friction_rupees": 50,
+    "funded_events": 10,
+    "horizons": [
+      100,
+      200,
+      600,
+      1200
+    ],
+    "lookback_expiries": 120,
+    "maximum_hypotheses": 2,
+    "old_bets": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "panels": 10000,
+    "qualification_horizon_expiries": 200,
+    "repeated_masks": "Exact first cycle, then repeat the mask only as a synthetic cadence assumption",
+    "required_power": 0.8,
+    "seed": 450501,
+    "session_rupees": 10000,
+    "starts": "Fixed at first expiry, no resets",
+    "synthetic_inclusive_fixed_reservation": 2500,
+    "utility_scale": 1000,
+    "worlds": {
+      "conditional_variance_null": [
+        0,
+        "dependent"
+      ],
+      "left_skew_null": [
+        0,
+        "left"
+      ],
+      "moderate_100": [
+        100,
+        "symmetric"
+      ],
+      "moderate_250": [
+        250,
+        "symmetric"
+      ],
+      "positive_regime_outside_null": [
+        0,
+        "drift"
+      ],
+      "regime_loss_stress": [
+        250,
+        "regime"
+      ],
+      "right_skew_null": [
+        0,
+        "right"
+      ],
+      "symmetric_null": [
+        0,
+        "symmetric"
+      ],
+      "tail_250": [
+        250,
+        "right"
+      ]
+    }
+  }
+}
