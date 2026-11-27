@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_MENU_INTEGRATION_FREEZE -->
+## research: freeze EN454 EN458 and EN460 prerequisites
+
+Joint expression and same-contract 1–3 lot capacities have separate feasibility checks. The six successor arms exercise shared-ledger simultaneous reservation conflicts. Historical integration requires a qualified auxiliary; the B-only reference remains distinct.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_LEARN_STRESS_FREEZE -->
 ## research: freeze payoff lane stress and exact reruns
 
