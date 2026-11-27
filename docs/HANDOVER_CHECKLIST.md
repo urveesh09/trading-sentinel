@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN498 -->
+## record EN498 event feasibility
+
+No authenticated release and receipt panel joined to later executable option outcomes. All three event fits remained unopened.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN497 -->
 ## record EN497 constituent feasibility
 
