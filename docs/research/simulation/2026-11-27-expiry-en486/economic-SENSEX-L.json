@@ -1,0 +1,574 @@
+{
+  "broker_tariff_attestation": null,
+  "coverage": 63,
+  "fixed_volume": {
+    "adverse": {
+      "lots_supported": 8,
+      "orders": 8,
+      "units_supported": 8
+    },
+    "ordinary": {
+      "lots_supported": 12,
+      "orders": 12,
+      "units_supported": 12
+    }
+  },
+  "lanes": {
+    "RAW_LOTS|BASE": {
+      "adverse": {
+        "FLOOR20000": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 353422,
+          "ending_liquid": 2652267,
+          "fees": 20133,
+          "filled_dates": 4,
+          "gross": -327600,
+          "locked_profits": 0,
+          "max_reserved": 249942,
+          "net": -347733,
+          "net_2026": -271913,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 874500,
+          "unresolved": 0,
+          "without_top": {
+            "1": -347733,
+            "2": -347733,
+            "5": -347733
+          },
+          "worst": -101195
+        },
+        "PRIMARY": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 353422,
+          "ending_liquid": 2652267,
+          "fees": 20133,
+          "filled_dates": 4,
+          "gross": -327600,
+          "locked_profits": 0,
+          "max_reserved": 249942,
+          "net": -347733,
+          "net_2026": -271913,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 874500,
+          "unresolved": 0,
+          "without_top": {
+            "1": -347733,
+            "2": -347733,
+            "5": -347733
+          },
+          "worst": -101195
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 370695,
+          "ending_liquid": 2822088,
+          "fees": 30714,
+          "filled_dates": 6,
+          "gross": 38100,
+          "locked_profits": 185298,
+          "max_reserved": 249942,
+          "net": 7386,
+          "net_2026": -363210,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1225900,
+          "unresolved": 0,
+          "without_top": {
+            "1": -457761,
+            "2": -457761,
+            "5": -457761
+          },
+          "worst": -104591
+        },
+        "PRIMARY": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 370695,
+          "ending_liquid": 2822088,
+          "fees": 30714,
+          "filled_dates": 6,
+          "gross": 38100,
+          "locked_profits": 185298,
+          "max_reserved": 249942,
+          "net": 7386,
+          "net_2026": -363210,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1225900,
+          "unresolved": 0,
+          "without_top": {
+            "1": -457761,
+            "2": -457761,
+            "5": -457761
+          },
+          "worst": -104591
+        }
+      }
+    },
+    "RAW_LOTS|STRESS": {
+      "adverse": {
+        "FLOOR20000": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 341903,
+          "ending_liquid": 2663786,
+          "fees": 24014,
+          "filled_dates": 4,
+          "gross": -312200,
+          "locked_profits": 0,
+          "max_reserved": 249459,
+          "net": -336214,
+          "net_2026": -259394,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 796700,
+          "unresolved": 0,
+          "without_top": {
+            "1": -336214,
+            "2": -336214,
+            "5": -336214
+          },
+          "worst": -97850
+        },
+        "PRIMARY": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 341903,
+          "ending_liquid": 2663786,
+          "fees": 24014,
+          "filled_dates": 4,
+          "gross": -312200,
+          "locked_profits": 0,
+          "max_reserved": 249459,
+          "net": -336214,
+          "net_2026": -259394,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 796700,
+          "unresolved": 0,
+          "without_top": {
+            "1": -336214,
+            "2": -336214,
+            "5": -336214
+          },
+          "worst": -97850
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 360776,
+          "ending_liquid": 2831007,
+          "fees": 36595,
+          "filled_dates": 6,
+          "gross": 51900,
+          "locked_profits": 184298,
+          "max_reserved": 249459,
+          "net": 15305,
+          "net_2026": -353291,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1149100,
+          "unresolved": 0,
+          "without_top": {
+            "1": -448842,
+            "2": -448842,
+            "5": -448842
+          },
+          "worst": -105591
+        },
+        "PRIMARY": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 360776,
+          "ending_liquid": 2831007,
+          "fees": 36595,
+          "filled_dates": 6,
+          "gross": 51900,
+          "locked_profits": 184298,
+          "max_reserved": 249459,
+          "net": 15305,
+          "net_2026": -353291,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1149100,
+          "unresolved": 0,
+          "without_top": {
+            "1": -448842,
+            "2": -448842,
+            "5": -448842
+          },
+          "worst": -105591
+        }
+      }
+    },
+    "RAW_UNITS|BASE": {
+      "adverse": {
+        "FLOOR20000": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 353422,
+          "ending_liquid": 2652267,
+          "fees": 20133,
+          "filled_dates": 4,
+          "gross": -327600,
+          "locked_profits": 0,
+          "max_reserved": 249942,
+          "net": -347733,
+          "net_2026": -271913,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 874500,
+          "unresolved": 0,
+          "without_top": {
+            "1": -347733,
+            "2": -347733,
+            "5": -347733
+          },
+          "worst": -101195
+        },
+        "PRIMARY": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 353422,
+          "ending_liquid": 2652267,
+          "fees": 20133,
+          "filled_dates": 4,
+          "gross": -327600,
+          "locked_profits": 0,
+          "max_reserved": 249942,
+          "net": -347733,
+          "net_2026": -271913,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 874500,
+          "unresolved": 0,
+          "without_top": {
+            "1": -347733,
+            "2": -347733,
+            "5": -347733
+          },
+          "worst": -101195
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 370695,
+          "ending_liquid": 2822088,
+          "fees": 30714,
+          "filled_dates": 6,
+          "gross": 38100,
+          "locked_profits": 185298,
+          "max_reserved": 249942,
+          "net": 7386,
+          "net_2026": -363210,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1225900,
+          "unresolved": 0,
+          "without_top": {
+            "1": -457761,
+            "2": -457761,
+            "5": -457761
+          },
+          "worst": -104591
+        },
+        "PRIMARY": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 370695,
+          "ending_liquid": 2822088,
+          "fees": 30714,
+          "filled_dates": 6,
+          "gross": 38100,
+          "locked_profits": 185298,
+          "max_reserved": 249942,
+          "net": 7386,
+          "net_2026": -363210,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1225900,
+          "unresolved": 0,
+          "without_top": {
+            "1": -457761,
+            "2": -457761,
+            "5": -457761
+          },
+          "worst": -104591
+        }
+      }
+    },
+    "RAW_UNITS|STRESS": {
+      "adverse": {
+        "FLOOR20000": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 341903,
+          "ending_liquid": 2663786,
+          "fees": 24014,
+          "filled_dates": 4,
+          "gross": -312200,
+          "locked_profits": 0,
+          "max_reserved": 249459,
+          "net": -336214,
+          "net_2026": -259394,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 796700,
+          "unresolved": 0,
+          "without_top": {
+            "1": -336214,
+            "2": -336214,
+            "5": -336214
+          },
+          "worst": -97850
+        },
+        "PRIMARY": {
+          "campaigns": 4,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 341903,
+          "ending_liquid": 2663786,
+          "fees": 24014,
+          "filled_dates": 4,
+          "gross": -312200,
+          "locked_profits": 0,
+          "max_reserved": 249459,
+          "net": -336214,
+          "net_2026": -259394,
+          "orders": 8,
+          "source_dates": 15,
+          "turnover": 796700,
+          "unresolved": 0,
+          "without_top": {
+            "1": -336214,
+            "2": -336214,
+            "5": -336214
+          },
+          "worst": -97850
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 360776,
+          "ending_liquid": 2831007,
+          "fees": 36595,
+          "filled_dates": 6,
+          "gross": 51900,
+          "locked_profits": 184298,
+          "max_reserved": 249459,
+          "net": 15305,
+          "net_2026": -353291,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1149100,
+          "unresolved": 0,
+          "without_top": {
+            "1": -448842,
+            "2": -448842,
+            "5": -448842
+          },
+          "worst": -105591
+        },
+        "PRIMARY": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 360776,
+          "ending_liquid": 2831007,
+          "fees": 36595,
+          "filled_dates": 6,
+          "gross": 51900,
+          "locked_profits": 184298,
+          "max_reserved": 249459,
+          "net": 15305,
+          "net_2026": -353291,
+          "orders": 12,
+          "source_dates": 15,
+          "turnover": 1149100,
+          "unresolved": 0,
+          "without_top": {
+            "1": -448842,
+            "2": -448842,
+            "5": -448842
+          },
+          "worst": -105591
+        }
+      }
+    }
+  },
+  "matched": {
+    "RAW_LOTS|BASE": {
+      "adverse": {
+        "FLOOR20000": {
+          "common": 8,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        },
+        "PRIMARY": {
+          "common": 8,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "common": 12,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        },
+        "PRIMARY": {
+          "common": 12,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        }
+      }
+    },
+    "RAW_LOTS|STRESS": {
+      "adverse": {
+        "FLOOR20000": {
+          "common": 6,
+          "common_cash_delta": -3000,
+          "first_only": 2,
+          "first_only_cash": -101195,
+          "second_only": 2,
+          "second_only_cash": -86676
+        },
+        "PRIMARY": {
+          "common": 6,
+          "common_cash_delta": -3000,
+          "first_only": 2,
+          "first_only_cash": -101195,
+          "second_only": 2,
+          "second_only_cash": -86676
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "common": 10,
+          "common_cash_delta": -5000,
+          "first_only": 2,
+          "first_only_cash": -96796,
+          "second_only": 2,
+          "second_only_cash": -83877
+        },
+        "PRIMARY": {
+          "common": 10,
+          "common_cash_delta": -5000,
+          "first_only": 2,
+          "first_only_cash": -96796,
+          "second_only": 2,
+          "second_only_cash": -83877
+        }
+      }
+    },
+    "RAW_UNITS|BASE": {
+      "adverse": {
+        "FLOOR20000": {
+          "common": 8,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        },
+        "PRIMARY": {
+          "common": 8,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "common": 12,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        },
+        "PRIMARY": {
+          "common": 12,
+          "common_cash_delta": 0,
+          "first_only": 0,
+          "first_only_cash": 0,
+          "second_only": 0,
+          "second_only_cash": 0
+        }
+      }
+    },
+    "RAW_UNITS|STRESS": {
+      "adverse": {
+        "FLOOR20000": {
+          "common": 6,
+          "common_cash_delta": -3000,
+          "first_only": 2,
+          "first_only_cash": -101195,
+          "second_only": 2,
+          "second_only_cash": -86676
+        },
+        "PRIMARY": {
+          "common": 6,
+          "common_cash_delta": -3000,
+          "first_only": 2,
+          "first_only_cash": -101195,
+          "second_only": 2,
+          "second_only_cash": -86676
+        }
+      },
+      "ordinary": {
+        "FLOOR20000": {
+          "common": 10,
+          "common_cash_delta": -5000,
+          "first_only": 2,
+          "first_only_cash": -96796,
+          "second_only": 2,
+          "second_only_cash": -83877
+        },
+        "PRIMARY": {
+          "common": 10,
+          "common_cash_delta": -5000,
+          "first_only": 2,
+          "first_only_cash": -96796,
+          "second_only": 2,
+          "second_only_cash": -83877
+        }
+      }
+    }
+  },
+  "raw_sha256": "aff5f6c09c84c18f7f0df7cd6a032b2dcf2824adde9dd210a7e6125cce161f36",
+  "reference": {
+    "file": "e343b22f8bf2d7b363e0ab35.json.gz",
+    "sha256": "d0a4812db5a402708240527b8bd0c7c4f7410869f212b96add4f5c43b9e3da06"
+  },
+  "verified_only": {
+    "status": "UNAVAILABLE_VOLUME_PROOF",
+    "valued_dates": 0
+  },
+  "volume_attestation": null
+}

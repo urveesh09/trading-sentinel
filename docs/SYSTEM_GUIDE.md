@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN488 -->
+## record EN488 physical economics sensitivity
+
+Both volume proxies reproduced the same modeled orders under matching costs. The dated-cost P21 proxy remained positive in both arms after the declared fee stress. No physical volume or broker tariff attestation was recovered.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_RECORDED-RECOVERY -->
 ## rebuild EN487 causal tape prefixes
 
