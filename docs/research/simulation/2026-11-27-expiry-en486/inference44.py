@@ -50,7 +50,7 @@ def utility(x):
 @lru_cache(maxsize=None)
 def signs(days):
     if days <= 10:
-        return np.array(list(product((-1., 1.), repeat=days))), True
+        return np.array(list(product((-1., 1.), repeat=days))).T, True
     return np.random.default_rng(SEED + days).choice((-1., 1.), (days, DRAWS)), False
 
 
@@ -145,12 +145,12 @@ def prepare():
     weights = np.array([np.prod([probabilities[int(w > 0)] for w in row]) for row in path])
     exact = float(weights @ np.exp(e_logs(path)[:, -1]))
     assert abs(exact - 1) < 1e-12
-    freeze("inference", [Path(__file__), OLD / "pipeline43.py", OLD / "cadence43.json"],
+    freeze("inference-v2", [Path(__file__), OLD / "pipeline43.py", OLD / "cadence43.json"],
            SETUP | dict(exact_skewed_three_step_expected_e=exact))
 
 
 def run():
-    guard("inference")
+    guard("inference-v2")
     data = read(OLD / "cadence43.json")
     masks = {"DENSE": np.ones(200, dtype=bool)}
     for key, row in data.items():

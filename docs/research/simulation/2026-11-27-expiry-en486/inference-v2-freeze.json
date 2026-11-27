@@ -1,0 +1,48 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-27-expiry-en476/cadence43.json": "3e8f7e58346e1aa724ee9f50f81c24d74ab6ed68",
+    "docs/research/simulation/2026-11-27-expiry-en476/pipeline43.py": "29f3f4d09b52ebcae53b3eea66c49f2b62aa67d6",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/PROTOCOL44.md": "0301e99ccda20356d044ded59ad8bf873abfcd5c",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/families44.json": "0da36de62f28beaf5290c65f781ee0a9c2e4a5f9",
+    "docs/research/simulation/2026-11-27-expiry-en486/common44.py": "2d792351415303f497570d863ae0dd724f313ac0",
+    "docs/research/simulation/2026-11-27-expiry-en486/inference44.py": "3de53885984836ec06491b5117d2eec03c4f83dc"
+  },
+  "proposal": "200a787a",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "setup": {
+    "bets": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "cadence": "exact ordinary archive funded-date masks, 1 outcome per funded date",
+    "cash_loss_bound_paise": 1000000,
+    "days": 200,
+    "e_look": "every elapsed session, time-uniform max",
+    "exact_skewed_three_step_expected_e": 0.9999999999999999,
+    "forward_market_hypotheses_registered": 0,
+    "inference_methods_separate_estimands": true,
+    "methods": [
+      "DESCRIPTIVE_SIGN_FLIP",
+      "CONDITIONAL_CASH_E",
+      "CONDITIONAL_UTILITY_E"
+    ],
+    "panels": 2048,
+    "per_policy_alpha": 0.025,
+    "scenarios": [
+      "SYMMETRIC_NULL",
+      "RIGHT_SKEW_NULL",
+      "LEFT_SKEW_NULL",
+      "CLUSTERED_CONDITIONAL_NULL",
+      "REGIME_CONDITIONAL_NULL",
+      "UNCONDITIONAL_ONLY",
+      "MODERATE_ALT",
+      "RARE_ALT"
+    ],
+    "seed": 490486,
+    "sign_draws": 399,
+    "sign_flip_look": "terminal only",
+    "two_policy_family_alpha": 0.05
+  }
+}

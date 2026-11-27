@@ -1,0 +1,1 @@
+Initial EN490 run stopped in the exact small-cadence sign test. Enumeration was shaped as draws × days and the evaluator requires days × draws. The initial freeze remains in Git. No receipt or changed threshold. The corrected freeze transposes only exact enumeration.

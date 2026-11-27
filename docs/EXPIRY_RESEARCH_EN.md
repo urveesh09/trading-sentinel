@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_INFERENCE-RECOVERY -->
+## correct EN490 exact sign draw orientation
+
+The initial run rejected a matrix shape on a four-date cadence. No scores were emitted. The replacement freeze transposes exact sign enumeration and preserves all seeds, estimands and thresholds.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_INFERENCE-FREEZE -->
 ## freeze EN490 asymmetric inference checks
 
