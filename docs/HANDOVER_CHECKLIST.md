@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_EN501 -->
+## record EN501 admission and evidence power
+
+The earlier-funded-event gate can activate the NIFTY synthetic masks. At the 200-expiry horizon no sparse cash design reached the required power. The cash and paired-utility estimands remain separate, and no real qualification study opened.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_OPPORTUNITY_MECHANISM_FREEZE -->
 ## freeze EN503 opportunity and EN505 order comparisons
 
