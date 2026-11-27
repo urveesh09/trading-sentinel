@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN473 -->
+## record EN473 batch fee and exposure results
+
+Actual same-contract batches paid one fixed charge per order. Bigger fixed-intent totals coexist with increased premium exposure and a changed fill population.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN472 -->
 ## record EN472 partial native timing case
 
