@@ -34,6 +34,8 @@ provider acquisition, push, deployment or Production edits.
 | roll40.py score | roll-and-wallet-freeze.json, 48393511 |
 | information40.py score | information-freeze.json, 48393511 |
 | integrate40.py score | integration-freeze.json, 1889e33d |
+| controls40.py score | supplemental-controls-freeze.json, f44f321b |
+| verify_old87.py | Read-only fresh original EN87 parity |
 | audit40.py | Reconciles the seven accepted raw indexes and writes an immutable evidence archive |
 
 Use a clean copy of this directory with the same inherited sealed archives for

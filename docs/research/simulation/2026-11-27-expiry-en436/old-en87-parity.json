@@ -1,0 +1,67 @@
+{
+  "status": "FROZEN_ORIGINAL_EN87_REPRODUCED",
+  "days": 197,
+  "results": {
+    "ordinary": {
+      "metrics": {
+        "net": 6114.14,
+        "without_best": 4308.62,
+        "without_top2": 2644.9,
+        "sessions": 197,
+        "trades": 25,
+        "traded_expiries": 23,
+        "worst": -1463.85,
+        "worst_marked": -1463.85,
+        "fees": 1425.86,
+        "winners": 12,
+        "unresolved": 0,
+        "modeled_filled_fee_pnl": 6114.14,
+        "assumed_unresolved_loss": 0,
+        "by_year": {
+          "2023": 570.77,
+          "2024": 2094.68,
+          "2025": 5899.98,
+          "2026": -2451.29
+        }
+      },
+      "wallet_days": 197,
+      "wallet_net": 5305.89
+    },
+    "adverse": {
+      "metrics": {
+        "net": 5840.68,
+        "without_best": 4129.32,
+        "without_top2": 2595.47,
+        "sessions": 197,
+        "trades": 24,
+        "traded_expiries": 22,
+        "worst": -980.68,
+        "worst_marked": -1019.61,
+        "fees": 1374.32,
+        "winners": 12,
+        "unresolved": 0,
+        "modeled_filled_fee_pnl": 5840.68,
+        "assumed_unresolved_loss": 0,
+        "by_year": {
+          "2023": 453.87,
+          "2024": 1617.32,
+          "2025": 5432.22,
+          "2026": -1662.73
+        }
+      },
+      "wallet_days": 197,
+      "wallet_net": 4948.38
+    }
+  },
+  "ordinary_day_record_fields": [
+    "day",
+    "net",
+    "fees",
+    "trades",
+    "marked_worst",
+    "minutes_in"
+  ],
+  "frozen_source_files": 55,
+  "result_sha256": "20cca144bdb1e6da7ca266a2ecfec4838febd245841dd463c28d3bd3701102a8",
+  "population": "Original EN87 archived history and OTM reference; distinct from new ITM event-clock joins."
+}

@@ -36,6 +36,22 @@ and [delivery index](delivery.json).
   matched B-only FIFO control. That expiry had zero B clocks. Displacement by
   competing orders was outside the exercised sample.
 
+## Additional matched controls
+
+The residual-off EN438 control measured the original underlying event source on
+the same supported test dates. The source alone lost under both fills. The
+residual selected fewer ITM attempts and its own after-cost outcome still
+failed the joint economic screen. EN441's fixed 20/40-minute holds and
+unconditional extra 10/20-minute holds all lost across both fills on both
+indices. EN442's best NIFTY roll's destination also lost under both fills when
+funded from fresh independent cash at the same observed sale-clock milestones.
+These comparisons are in [supplemental-controls.json](supplemental-controls.json).
+A separate fresh original EN87 replay matched its 197-day historical archive,
+both fill summaries and both wallet histories. The first comparator attempt
+left detailed positions disabled, so the winner-count check stopped. The
+corrected reproduction retained positions and checked every saved metric.
+[Original EN87 receipt](old-en87-parity.json).
+
 ## Verification and reproducibility
 
 The exact archived B and L replays matched full records on 197 NIFTY and 63
@@ -68,12 +84,11 @@ the inherited no-add branch and is explicitly identified in the audit. The
 ₹30,000 and ₹10,000 numbers are research wallet and downside limits in these
 experiments. The protected ₹22,000 starting floor can admit at most ₹8,000.
 
-This package does not complete every secondary control in the proposal. The
-remaining lanes include EN438's full price-matched residual-off selection
-comparison, exact historical EN304/305 management port and fixed-hold wallet
-controls, EN442's separately funded fresh milestone control, an independently
-reproduced full EN87 policy comparator, and a simultaneous EN445 dispatcher
-with actual competing B offers. Some follow-on stages have ordinary/adverse
+Remaining secondary comparisons include EN438's equal-attempt joint-pair
+residual-off control and exact EN304/305 continuation overlays. Those archived
+overlays use different entry/management state from the new one-lot ITM policy.
+A simultaneous EN445 dispatcher with competing B offers remains unexercised.
+Some follow-on stages have ordinary/adverse
 coverage only; the full delay, participation, missing exit and writeoff matrix
 was executed on EN436/437. Full independent signal/model reconstruction, native
 received ticks, historical broker tariffs, fresh dates and qualification remain

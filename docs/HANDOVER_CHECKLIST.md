@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN436_445_MATCHED_CONTROL_RESULTS40 -->
+## Additional matched control results
+
+The component report now includes the residual-off EN438 single, EN441 fixed and unconditional holds, and EN442 fresh milestone controls. These leave the ten primary family verdicts unchanged. A fresh frozen EN87 rerun matched the original historical results on 197 dates for both fill summaries and both wallets.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN436_445_MATCHED_CONTROL_FREEZE40 -->
 ## Additional matched control freeze
 
