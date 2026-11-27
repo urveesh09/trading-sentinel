@@ -1,0 +1,78 @@
+{
+  "fine_nov17": {
+    "complete_futures": 12,
+    "complete_index": 720,
+    "complete_market": 12,
+    "complete_market_prior_warmup_menu_clocks": {},
+    "complete_option_intervals": 7953,
+    "entry_intervals": 720
+  },
+  "latest_received_probability_model": "No multi-expiry joined paid labels.",
+  "other_seconds_archive": [
+    {
+      "date": "2026-11-23",
+      "declared_complete": true,
+      "expiry": "2026-11-23",
+      "index": "NIFTY",
+      "reserved": true
+    },
+    {
+      "date": "2026-11-23",
+      "declared_complete": true,
+      "expiry": "2026-11-26",
+      "index": "SENSEX",
+      "reserved": false
+    },
+    {
+      "date": "2026-11-19",
+      "declared_complete": true,
+      "expiry": "2026-11-19",
+      "index": "SENSEX",
+      "reserved": true
+    },
+    {
+      "date": "2026-11-09",
+      "declared_complete": false,
+      "expiry": "2026-11-09",
+      "index": "NIFTY",
+      "reserved": false
+    }
+  ],
+  "p21_clock": [
+    {
+      "ceiling": 17.45,
+      "clock": 50401,
+      "contract": "NIFTY:2026-11-17:25500.0:1"
+    }
+  ],
+  "p21_expression_refusals": [],
+  "received": {
+    "joined_constituent_dates": 0,
+    "joined_signed_release_dates": 0,
+    "min_action_rows": 300,
+    "min_independent_fit_dates": 30,
+    "quote": {
+      "2026-11-16": {
+        "NIFTY|FUT|OTHER|fresh_depth": 22359,
+        "NIFTY|FUT|OTHER|tokens": 1
+      },
+      "2026-11-17": {
+        "NIFTY|CE|2026-11-17|fresh_depth": 1008288,
+        "NIFTY|CE|2026-11-17|tokens": 41,
+        "NIFTY|FUT|OTHER|fresh_depth": 24925,
+        "NIFTY|FUT|OTHER|tokens": 1,
+        "NIFTY|PE|2026-11-17|fresh_depth": 1053869,
+        "NIFTY|PE|2026-11-17|tokens": 41
+      }
+    },
+    "received_same_day_option_and_futures_dates_upper_bound": [
+      "2026-11-17"
+    ],
+    "received_same_day_option_dates_upper_bound": [
+      "2026-11-17"
+    ],
+    "source_basket_inventory_scope": "Retained study evidence and previous joined-input inventory. No all-machine or external service completeness claim."
+  },
+  "release_or_basket_proof": "Zero official receipt/surprise or dated synchronous basket joins in the retained inventory.",
+  "retained_ten_second_older": "ATM contract traces and prior-action matches do not establish complete chooser/futures warmup."
+}

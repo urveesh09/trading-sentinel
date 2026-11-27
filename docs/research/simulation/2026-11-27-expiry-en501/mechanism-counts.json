@@ -1,0 +1,46 @@
+{
+  "adverse": {
+    "IMMEDIATE_FRESH_CROSS": {
+      "clocks": [
+        {
+          "minute": 840,
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "unavailable": []
+    },
+    "SOURCE_LIMIT": {
+      "clocks": [
+        {
+          "minute": 840,
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "unavailable": []
+    }
+  },
+  "ordinary": {
+    "IMMEDIATE_FRESH_CROSS": {
+      "clocks": [
+        {
+          "minute": 840,
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "unavailable": []
+    },
+    "SOURCE_LIMIT": {
+      "clocks": [
+        {
+          "minute": 840,
+          "token": 11624962
+        }
+      ],
+      "plans": 1,
+      "unavailable": []
+    }
+  }
+}

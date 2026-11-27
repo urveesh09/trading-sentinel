@@ -1,0 +1,46 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-24-expiry-en246/data24.py": "c3ee8f5f9372097c011a86f8f9c7b4bdf050963d",
+    "docs/research/simulation/2026-11-27-expiry-en486/quote44.json": "c6476965171364eaebbcd5afcff40f97b7030e01",
+    "docs/research/simulation/2026-11-27-expiry-en486/quote44.py": "a9d72c33cbcfc99e7c42aaba4e9f11d0e3a1c71f",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/FAMILIES45.md": "fb7b32ab1903e11237457aa8900e463c167173bd",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/PROTOCOL45.md": "534a0de9871eb2d1f543f3629dd72fe72d4fd36a",
+    "docs/research/simulation/2026-11-27-expiry-en501-plan/families45.json": "02ed05fa7f70d6c12b1ef4fa28698006cbca3545",
+    "docs/research/simulation/2026-11-27-expiry-en501/PLAN.md": "432ae225f042292a79a8d36177e02e6f47f565f4",
+    "docs/research/simulation/2026-11-27-expiry-en501/common45.py": "db3a48d55f5d2d488aca1e014a16327cde0d6c53",
+    "docs/research/simulation/2026-11-27-expiry-en501/feasibility45.json": "9bff9f2f19f1c59de8f81982b914c741b9c48f42",
+    "docs/research/simulation/2026-11-27-expiry-en501/mechanism-counts.json": "9b29841e86a0a54829e175d29489ef2171acb900",
+    "docs/research/simulation/2026-11-27-expiry-en501/mechanism45.py": "68c7a00b0f1b32a4bcc05e49bcb8c0ab66ddbe64",
+    "docs/research/simulation/2026-11-27-expiry-en501/test_mechanism45.py": "ac7a7e3dade85e440e300e01e7f36d4e62813d27"
+  },
+  "proposal": "da56f407",
+  "python": "3.11.9",
+  "settings": {
+    "dated_received_session": "2026-11-17",
+    "flat": "Adopt parent absolute latest received sale and retain unresolved risk.",
+    "index": "NIFTY",
+    "inputs": {
+      "retained_recordings": {
+        "2026-11-16": {
+          "instruments": "99eec8c95175e891dca3c96cd0b17bd59bb31685ddf67647facf48153e7803ab",
+          "manifest": "a0c3acb076a33d5a1902d5146d6e188f0d6e061f4d1ad1ad4929ebff7a616325",
+          "packet": "4b57bc5601039ba81d1d1922254371986a3bc8a7db9e249c4cd85c3c06fb0091"
+        },
+        "2026-11-17": {
+          "instruments": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+          "manifest": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec",
+          "packet": "54f6bcf9f1fa9e35bd56ffee397c57f5b949a5517304f9a092110b10e2e3f5e7"
+        }
+      },
+      "trade_database_sha256": "e28375e0cccbfc6bf575f059e046e2a6fb8f8a4aaaf70754c383d809f25718aa"
+    },
+    "lookback": "Freeze preceding minute setup. Candidate early update requires complete ten-second index, futures and entire observed P21 picker menu.",
+    "model_scope": "Mechanics on exposed November evidence only.",
+    "no_value_timed_fit": "Earlier independent paid received outcomes are absent.",
+    "profiles": [
+      "SOURCE_LIMIT",
+      "IMMEDIATE_FRESH_CROSS"
+    ],
+    "source": "P21 locked intent and original limit; one lot, no adds in both received profiles."
+  }
+}

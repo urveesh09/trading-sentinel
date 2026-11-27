@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_OPPORTUNITY_MECHANISM_FREEZE -->
+## freeze EN503 opportunity and EN505 order comparisons
+
+EN503 fixes one causal observed contract route, costs, thresholds, and separate minute/received latency profiles. EN504 inventory finds no complete ten-second market plus chooser clock on the matched November expiry. EN505 binds exact one-lot source and immediate-cross arms at the same ceiling. Value-fit prerequisites remain absent.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_ECONOMICS_V2 -->
 ## bind EN502 thesis diagnostic to engine
 
