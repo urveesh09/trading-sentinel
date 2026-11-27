@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN431_RESULT39 -->
+## EN431 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN431.json. The source-triggered expanded action panel could not support any of the six path fit and calibration contracts.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN430_RESULT39 -->
 ## EN430 research outcome
 
