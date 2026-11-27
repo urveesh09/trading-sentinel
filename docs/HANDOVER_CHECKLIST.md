@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN440_RESULT40 -->
+## EN440 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN440.json. Deterministic routing ran. The positive SENSEX B-clock case is an ITM2 alias and loses its ordinary gain after two winners. Learned route calibration support was unreachable.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN439_RESULT40 -->
 ## EN439 research outcome
 
