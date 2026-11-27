@@ -1,0 +1,1777 @@
+{
+  "actual_tariff_attested": false,
+  "attested_cash_paise": null,
+  "bound_condition": "Fixed per-date full-premium and fee reservation, as a policy contract; not broker attestation.",
+  "common_lower_cash_outer_bound_paise": -109000000,
+  "common_upper_cash_outer_bound_paise": null,
+  "current_production_comparator": "Unavailable in this research; B and L are named predecessor controls.",
+  "dated_received_contracts_nov17": 82,
+  "full_chooser_attested": false,
+  "m_archive_volume_attested": false,
+  "proxy": {
+    "common": {
+      "adverse": {
+        "cash_steps": 56,
+        "fee_uncertainty": {
+          "comparison": {
+            "common": 56,
+            "common_cash_delta": -28000,
+            "first_only": 0,
+            "first_only_cash": 0,
+            "second_only": 0,
+            "second_only_cash": 0
+          },
+          "fixed_orders_add_5_paise": 440689,
+          "regenerated_add_5_paise": 440689
+        },
+        "summary": {
+          "campaigns": 18,
+          "dates": 109,
+          "drawdown_from_day_close_high_and_intraday_worst": 588134,
+          "ending_liquid": 2968498,
+          "fees": 142086,
+          "filled_dates": 17,
+          "gross": 610775,
+          "locked_profits": 500191,
+          "max_reserved": 557030,
+          "net": 468689,
+          "net_2026": -531693,
+          "orders": 56,
+          "source_dates": 20,
+          "turnover": 4687775,
+          "unresolved": 0,
+          "without_top": {
+            "1": -72673,
+            "2": -306992,
+            "5": -726105
+          },
+          "worst": -187076
+        },
+        "top_dates": {
+          "2025-08-07": {
+            "budget": 842826,
+            "lot": 75,
+            "net": 541362,
+            "opening": 3057101,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  12.7,
+                  12.95,
+                  10.55,
+                  11.4,
+                  8029725.0
+                ],
+                "buy_fill_reserve_paise": 201419,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 849,
+                "decision_close": 13.0,
+                "decision_volume": 11281425.0,
+                "fees": 2447,
+                "fill_open_minute": 849,
+                "fill_paise": 196697,
+                "lot": 75,
+                "lots": 2,
+                "price": 12.95,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 217927,
+                "source_limit": 14.05,
+                "source_original_contract": "NIFTY-2025-08-07-24450-CE",
+                "tick_paise": 5,
+                "unit_capacity": 21412
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  17.35,
+                  24.95,
+                  16.4,
+                  22.35,
+                  26506425.0
+                ],
+                "buy_fill_reserve_paise": 137156,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 857,
+                "decision_close": 16.9,
+                "decision_volume": 26562225.0,
+                "fees": 2420,
+                "fill_open_minute": 857,
+                "fill_paise": 134795,
+                "lot": 75,
+                "lots": 1,
+                "price": 17.65,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 70683
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.8,
+                  38.45,
+                  22.7,
+                  35.95,
+                  30062700.0
+                ],
+                "buy_fill_reserve_paise": 178424,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 858,
+                "decision_close": 22.35,
+                "decision_volume": 26506425.0,
+                "fees": 2438,
+                "fill_open_minute": 858,
+                "fill_paise": 176063,
+                "lot": 75,
+                "lots": 1,
+                "price": 23.15,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 80167
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 3111,
+                "fill_open_minute": 859,
+                "fill_paise": 531861,
+                "lot": 75,
+                "lots": 2,
+                "price": 35.25,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2736,
+                "fill_open_minute": 859,
+                "fill_paise": 267111,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.25,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2736,
+                "fill_open_minute": 859,
+                "fill_paise": 267111,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.25,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              }
+            ]
+          },
+          "2025-09-02": {
+            "budget": 1000000,
+            "lot": 75,
+            "net": 234319,
+            "opening": 3327782,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  15.0,
+                  19.75,
+                  13.05,
+                  17.5,
+                  19784850.0
+                ],
+                "buy_fill_reserve_paise": 119148,
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 840,
+                "decision_close": 15.4,
+                "decision_volume": 22503675.0,
+                "fees": 2412,
+                "fill_open_minute": 840,
+                "fill_paise": 116787,
+                "lot": 75,
+                "lots": 1,
+                "price": 15.25,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 125901,
+                "source_limit": 16.15,
+                "source_original_contract": "NIFTY-2025-09-02-24550-PE",
+                "tick_paise": 5,
+                "unit_capacity": 52759
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  21.65,
+                  28.8,
+                  21.05,
+                  27.8,
+                  30292725.0
+                ],
+                "buy_fill_reserve_paise": 169795,
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 843,
+                "decision_close": 20.9,
+                "decision_volume": 14908725.0,
+                "fees": 2434,
+                "fill_open_minute": 843,
+                "fill_paise": 167434,
+                "lot": 75,
+                "lots": 1,
+                "price": 22.0,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 80780
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  27.75,
+                  29.95,
+                  22.9,
+                  28.1,
+                  22139700.0
+                ],
+                "buy_fill_reserve_paise": 215941,
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 844,
+                "decision_close": 27.8,
+                "decision_volume": 30292725.0,
+                "fees": 2455,
+                "fill_open_minute": 844,
+                "fill_paise": 213580,
+                "lot": 75,
+                "lots": 1,
+                "price": 28.15,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 59039
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  33.35,
+                  37.6,
+                  30.55,
+                  37.6,
+                  10996950.0
+                ],
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 848,
+                "decision_close": 34.7,
+                "decision_volume": 19349475.0,
+                "fees": 2710,
+                "fill_open_minute": 848,
+                "fill_paise": 249460,
+                "lot": 75,
+                "lots": 1,
+                "price": 32.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 29325
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  33.35,
+                  37.6,
+                  30.55,
+                  37.6,
+                  10996950.0
+                ],
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 848,
+                "decision_close": 34.7,
+                "decision_volume": 19349475.0,
+                "fees": 2710,
+                "fill_open_minute": 848,
+                "fill_paise": 249460,
+                "lot": 75,
+                "lots": 1,
+                "price": 32.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 29325
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  33.35,
+                  37.6,
+                  30.55,
+                  37.6,
+                  10996950.0
+                ],
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 848,
+                "decision_close": 34.7,
+                "decision_volume": 19349475.0,
+                "fees": 2710,
+                "fill_open_minute": 848,
+                "fill_paise": 249460,
+                "lot": 75,
+                "lots": 1,
+                "price": 32.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 29325
+              }
+            ]
+          },
+          "2025-12-30": {
+            "budget": 1000000,
+            "lot": 75,
+            "net": 198976,
+            "opening": 3356465,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  10.9,
+                  12.65,
+                  10.7,
+                  12.65,
+                  6929175.0
+                ],
+                "buy_fill_reserve_paise": 174407,
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 820,
+                "decision_close": 11.2,
+                "decision_volume": 5108550.0,
+                "fees": 2435,
+                "fill_open_minute": 820,
+                "fill_paise": 169685,
+                "lot": 75,
+                "lots": 2,
+                "price": 11.15,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 189414,
+                "source_limit": 12.15,
+                "source_original_contract": "NIFTY-2025-12-30-25950-CE",
+                "tick_paise": 5,
+                "unit_capacity": 18477
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  15.65,
+                  22.7,
+                  15.65,
+                  22.7,
+                  26610225.0
+                ],
+                "buy_fill_reserve_paise": 124400,
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 823,
+                "decision_close": 14.85,
+                "decision_volume": 10212825.0,
+                "fees": 2414,
+                "fill_open_minute": 823,
+                "fill_paise": 122039,
+                "lot": 75,
+                "lots": 1,
+                "price": 15.95,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 70960
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.4,
+                  23.65,
+                  20.3,
+                  22.15,
+                  14336325.0
+                ],
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 824,
+                "decision_close": 22.7,
+                "decision_volume": 26610225.0,
+                "fees": 2830,
+                "fill_open_minute": 824,
+                "fill_paise": 333580,
+                "lot": 75,
+                "lots": 2,
+                "price": 22.05,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 38230
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.4,
+                  23.65,
+                  20.3,
+                  22.15,
+                  14336325.0
+                ],
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 824,
+                "decision_close": 22.7,
+                "decision_volume": 26610225.0,
+                "fees": 2595,
+                "fill_open_minute": 824,
+                "fill_paise": 167970,
+                "lot": 75,
+                "lots": 1,
+                "price": 22.05,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 38230
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 17,
+          "LIMIT_OR_CAPACITY_NONFILL": 3,
+          "NO_OBSERVED_THESIS": 84,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 5
+        }
+      },
+      "ordinary": {
+        "cash_steps": 58,
+        "fee_uncertainty": {
+          "comparison": {
+            "common": 57,
+            "common_cash_delta": -28500,
+            "first_only": 1,
+            "first_only_cash": -166684,
+            "second_only": 1,
+            "second_only_cash": -188193
+          },
+          "fixed_orders_add_5_paise": 456848,
+          "regenerated_add_5_paise": 435839
+        },
+        "summary": {
+          "campaigns": 19,
+          "dates": 109,
+          "drawdown_from_day_close_high_and_intraday_worst": 641120,
+          "ending_liquid": 2937934,
+          "fees": 147102,
+          "filled_dates": 18,
+          "gross": 632950,
+          "locked_profits": 547914,
+          "max_reserved": 552903,
+          "net": 485848,
+          "net_2026": -609980,
+          "orders": 58,
+          "source_dates": 20,
+          "turnover": 4835175,
+          "unresolved": 0,
+          "without_top": {
+            "1": -76124,
+            "2": -364815,
+            "5": -800951
+          },
+          "worst": -175381
+        },
+        "top_dates": {
+          "2025-06-12": {
+            "budget": 723072,
+            "lot": 75,
+            "net": 202813,
+            "opening": 2923072,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  17.2,
+                  22.7,
+                  16.2,
+                  17.25,
+                  7281975.0
+                ],
+                "buy_fill_reserve_paise": 134154,
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 818,
+                "decision_close": 17.3,
+                "decision_volume": 7161825.0,
+                "fees": 2418,
+                "fill_open_minute": 818,
+                "fill_paise": 131793,
+                "lot": 75,
+                "lots": 1,
+                "price": 17.25,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 145034,
+                "source_limit": 18.7,
+                "source_original_contract": "NIFTY-2025-06-12-24850-PE",
+                "tick_paise": 5,
+                "unit_capacity": 19418
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  24.2,
+                  26.25,
+                  20.35,
+                  24.6,
+                  7014450.0
+                ],
+                "buy_fill_reserve_paise": 186678,
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 826,
+                "decision_close": 23.5,
+                "decision_volume": 9498075.0,
+                "fees": 2442,
+                "fill_open_minute": 826,
+                "fill_paise": 184317,
+                "lot": 75,
+                "lots": 1,
+                "price": 24.25,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 18705
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  27.45,
+                  34.05,
+                  25.6,
+                  33.05,
+                  6826200.0
+                ],
+                "buy_fill_reserve_paise": 211064,
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 829,
+                "decision_close": 28.05,
+                "decision_volume": 6624150.0,
+                "fees": 2453,
+                "fill_open_minute": 829,
+                "fill_paise": 208703,
+                "lot": 75,
+                "lots": 1,
+                "price": 27.5,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 18203
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  32.75,
+                  35.6,
+                  29.4,
+                  33.75,
+                  8867625.0
+                ],
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 830,
+                "decision_close": 33.05,
+                "decision_volume": 6826200.0,
+                "fees": 2708,
+                "fill_open_minute": 830,
+                "fill_paise": 247958,
+                "lot": 75,
+                "lots": 1,
+                "price": 32.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 23647
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  32.75,
+                  35.6,
+                  29.4,
+                  33.75,
+                  8867625.0
+                ],
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 830,
+                "decision_close": 33.05,
+                "decision_volume": 6826200.0,
+                "fees": 2708,
+                "fill_open_minute": 830,
+                "fill_paise": 247958,
+                "lot": 75,
+                "lots": 1,
+                "price": 32.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 23647
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  32.75,
+                  35.6,
+                  29.4,
+                  33.75,
+                  8867625.0
+                ],
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 830,
+                "decision_close": 33.05,
+                "decision_volume": 6826200.0,
+                "fees": 2708,
+                "fill_open_minute": 830,
+                "fill_paise": 247958,
+                "lot": 75,
+                "lots": 1,
+                "price": 32.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 23647
+              }
+            ]
+          },
+          "2025-08-07": {
+            "budget": 847208,
+            "lot": 75,
+            "net": 561972,
+            "opening": 3062943,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  12.7,
+                  12.95,
+                  10.55,
+                  11.4,
+                  8029725.0
+                ],
+                "buy_fill_reserve_paise": 198418,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 849,
+                "decision_close": 13.0,
+                "decision_volume": 11281425.0,
+                "fees": 2446,
+                "fill_open_minute": 849,
+                "fill_paise": 193696,
+                "lot": 75,
+                "lots": 2,
+                "price": 12.75,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 217927,
+                "source_limit": 14.05,
+                "source_original_contract": "NIFTY-2025-08-07-24450-CE",
+                "tick_paise": 5,
+                "unit_capacity": 21412
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  17.35,
+                  24.95,
+                  16.4,
+                  22.35,
+                  26506425.0
+                ],
+                "buy_fill_reserve_paise": 135280,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 857,
+                "decision_close": 16.9,
+                "decision_volume": 26562225.0,
+                "fees": 2419,
+                "fill_open_minute": 857,
+                "fill_paise": 132919,
+                "lot": 75,
+                "lots": 1,
+                "price": 17.4,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 70683
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.8,
+                  38.45,
+                  22.7,
+                  35.95,
+                  30062700.0
+                ],
+                "buy_fill_reserve_paise": 176173,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 858,
+                "decision_close": 22.35,
+                "decision_volume": 26506425.0,
+                "fees": 2437,
+                "fill_open_minute": 858,
+                "fill_paise": 173812,
+                "lot": 75,
+                "lots": 1,
+                "price": 22.85,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 80167
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 3121,
+                "fill_open_minute": 859,
+                "fill_paise": 538621,
+                "lot": 75,
+                "lots": 2,
+                "price": 35.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2740,
+                "fill_open_minute": 859,
+                "fill_paise": 270490,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2740,
+                "fill_open_minute": 859,
+                "fill_paise": 270490,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              }
+            ]
+          },
+          "2025-12-30": {
+            "budget": 1000000,
+            "lot": 75,
+            "net": 288691,
+            "opening": 3366452,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  10.9,
+                  12.65,
+                  10.7,
+                  12.65,
+                  6929175.0
+                ],
+                "buy_fill_reserve_paise": 171406,
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 820,
+                "decision_close": 11.2,
+                "decision_volume": 5108550.0,
+                "fees": 2434,
+                "fill_open_minute": 820,
+                "fill_paise": 166684,
+                "lot": 75,
+                "lots": 2,
+                "price": 10.95,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 189414,
+                "source_limit": 12.15,
+                "source_original_contract": "NIFTY-2025-12-30-25950-CE",
+                "tick_paise": 5,
+                "unit_capacity": 18477
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  13.75,
+                  14.85,
+                  12.45,
+                  14.85,
+                  10212825.0
+                ],
+                "buy_fill_reserve_paise": 214175,
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 822,
+                "decision_close": 14.35,
+                "decision_volume": 11674725.0,
+                "fees": 2453,
+                "fill_open_minute": 822,
+                "fill_paise": 209453,
+                "lot": 75,
+                "lots": 2,
+                "price": 13.8,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 27234
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.4,
+                  23.65,
+                  20.3,
+                  22.15,
+                  14336325.0
+                ],
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 824,
+                "decision_close": 22.7,
+                "decision_volume": 26610225.0,
+                "fees": 2836,
+                "fill_open_minute": 824,
+                "fill_paise": 338086,
+                "lot": 75,
+                "lots": 2,
+                "price": 22.35,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 38230
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.4,
+                  23.65,
+                  20.3,
+                  22.15,
+                  14336325.0
+                ],
+                "contract": "NIFTY-2025-12-30-25950-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 824,
+                "decision_close": 22.7,
+                "decision_volume": 26610225.0,
+                "fees": 2836,
+                "fill_open_minute": 824,
+                "fill_paise": 338086,
+                "lot": 75,
+                "lots": 2,
+                "price": 22.35,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 38230
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 18,
+          "LIMIT_OR_CAPACITY_NONFILL": 2,
+          "NO_OBSERVED_THESIS": 84,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 5
+        }
+      }
+    },
+    "common_fee_stress": {
+      "adverse": {
+        "cash_steps": 56,
+        "summary": {
+          "campaigns": 18,
+          "dates": 109,
+          "drawdown_from_day_close_high_and_intraday_worst": 597134,
+          "ending_liquid": 2949998,
+          "fees": 170086,
+          "filled_dates": 17,
+          "gross": 610775,
+          "locked_profits": 490691,
+          "max_reserved": 560030,
+          "net": 440689,
+          "net_2026": -540693,
+          "orders": 56,
+          "source_dates": 20,
+          "turnover": 4687775,
+          "unresolved": 0,
+          "without_top": {
+            "1": -97673,
+            "2": -328992,
+            "5": -742105
+          },
+          "worst": -190076
+        },
+        "top_dates": {},
+        "waterfall": {}
+      },
+      "ordinary": {
+        "cash_steps": 58,
+        "summary": {
+          "campaigns": 19,
+          "dates": 109,
+          "drawdown_from_day_close_high_and_intraday_worst": 651120,
+          "ending_liquid": 2907930,
+          "fees": 176111,
+          "filled_dates": 18,
+          "gross": 611950,
+          "locked_profits": 527909,
+          "max_reserved": 555903,
+          "net": 435839,
+          "net_2026": -619980,
+          "orders": 58,
+          "source_dates": 20,
+          "turnover": 4856175,
+          "unresolved": 0,
+          "without_top": {
+            "1": -123133,
+            "2": -409824,
+            "5": -838960
+          },
+          "worst": -178381
+        },
+        "top_dates": {},
+        "waterfall": {}
+      }
+    },
+    "full": {
+      "adverse": {
+        "cash_steps": 114,
+        "summary": {
+          "campaigns": 36,
+          "dates": 197,
+          "drawdown_from_day_close_high_and_intraday_worst": 588341,
+          "ending_liquid": 5352450,
+          "fees": 303725,
+          "filled_dates": 34,
+          "gross": 5540525,
+          "locked_profits": 2884350,
+          "max_reserved": 740788,
+          "net": 5236800,
+          "net_2026": -531900,
+          "orders": 114,
+          "source_dates": 37,
+          "turnover": 10142775,
+          "unresolved": 0,
+          "without_top": {
+            "1": 2020675,
+            "2": 1069498,
+            "5": -423169
+          },
+          "worst": -193367
+        },
+        "top_dates": {
+          "2024-03-28": {
+            "budget": 851213,
+            "lot": 50,
+            "net": 3216125,
+            "opening": 3117267,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  7.55,
+                  9.15,
+                  7.2,
+                  8.9,
+                  8844350.0
+                ],
+                "buy_fill_reserve_paise": 206752,
+                "contract": "NIFTY-2024-03-28-22450-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 894,
+                "decision_close": 7.7,
+                "decision_volume": 7350300.0,
+                "fees": 2447,
+                "fill_open_minute": 894,
+                "fill_paise": 194947,
+                "lot": 50,
+                "lots": 5,
+                "price": 7.7,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 223009,
+                "source_limit": 8.35,
+                "source_original_contract": "NIFTY-2024-03-28-22450-PE",
+                "tick_paise": 5,
+                "unit_capacity": 35377
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  139.25,
+                  170.5,
+                  139.25,
+                  150.35,
+                  1102750.0
+                ],
+                "contract": "NIFTY-2024-03-28-22450-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 137.3,
+                "decision_volume": 1328850.0,
+                "fees": 8928,
+                "fill_open_minute": 913,
+                "fill_paise": 3428928,
+                "lot": 50,
+                "lots": 5,
+                "price": 136.8,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4411
+              }
+            ]
+          },
+          "2024-06-27": {
+            "budget": 1000000,
+            "lot": 25,
+            "net": 951177,
+            "opening": 4664514,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  11.2,
+                  16.95,
+                  10.3,
+                  15.85,
+                  16541025.0
+                ],
+                "buy_fill_reserve_paise": 219352,
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 884,
+                "decision_close": 10.8,
+                "decision_volume": 7776625.0,
+                "fees": 2450,
+                "fill_open_minute": 884,
+                "fill_paise": 202825,
+                "lot": 25,
+                "lots": 7,
+                "price": 11.45,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 223729,
+                "source_limit": 11.7,
+                "source_original_contract": "NIFTY-2024-06-27-24000-CE",
+                "tick_paise": 5,
+                "unit_capacity": 132328
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  14.8,
+                  17.05,
+                  11.45,
+                  11.7,
+                  12733850.0
+                ],
+                "buy_fill_reserve_paise": 202375,
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 885,
+                "decision_close": 15.85,
+                "decision_volume": 16541025.0,
+                "fees": 2445,
+                "fill_open_minute": 885,
+                "fill_paise": 190570,
+                "lot": 25,
+                "lots": 5,
+                "price": 15.05,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 101870
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  28.15,
+                  38.45,
+                  26.0,
+                  31.85,
+                  20033875.0
+                ],
+                "buy_fill_reserve_paise": 223664,
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 887,
+                "decision_close": 27.8,
+                "decision_volume": 24048550.0,
+                "fees": 2456,
+                "fill_open_minute": 887,
+                "fill_paise": 216581,
+                "lot": 25,
+                "lots": 3,
+                "price": 28.55,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 160271
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  42.45,
+                  44.0,
+                  35.7,
+                  38.05,
+                  7495650.0
+                ],
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 895,
+                "decision_close": 41.15,
+                "decision_volume": 7506450.0,
+                "fees": 3768,
+                "fill_open_minute": 895,
+                "fill_paise": 737018,
+                "lot": 25,
+                "lots": 7,
+                "price": 41.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 59965
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  42.45,
+                  44.0,
+                  35.7,
+                  38.05,
+                  7495650.0
+                ],
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 895,
+                "decision_close": 41.15,
+                "decision_volume": 7506450.0,
+                "fees": 3366,
+                "fill_open_minute": 895,
+                "fill_paise": 527116,
+                "lot": 25,
+                "lots": 5,
+                "price": 41.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 59965
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  42.45,
+                  44.0,
+                  35.7,
+                  38.05,
+                  7495650.0
+                ],
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 895,
+                "decision_close": 41.15,
+                "decision_volume": 7506450.0,
+                "fees": 2963,
+                "fill_open_minute": 895,
+                "fill_paise": 317213,
+                "lot": 25,
+                "lots": 3,
+                "price": 41.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 59965
+              }
+            ]
+          },
+          "2025-08-07": {
+            "budget": 1000000,
+            "lot": 75,
+            "net": 540834,
+            "opening": 5441939,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  12.7,
+                  12.95,
+                  10.55,
+                  11.4,
+                  8029725.0
+                ],
+                "buy_fill_reserve_paise": 201419,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 849,
+                "decision_close": 13.0,
+                "decision_volume": 11281425.0,
+                "fees": 2447,
+                "fill_open_minute": 849,
+                "fill_paise": 196697,
+                "lot": 75,
+                "lots": 2,
+                "price": 12.95,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 217927,
+                "source_limit": 14.05,
+                "source_original_contract": "NIFTY-2025-08-07-24450-CE",
+                "tick_paise": 5,
+                "unit_capacity": 21412
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  17.35,
+                  24.95,
+                  16.4,
+                  22.35,
+                  26506425.0
+                ],
+                "buy_fill_reserve_paise": 137156,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 857,
+                "decision_close": 16.9,
+                "decision_volume": 26562225.0,
+                "fees": 2420,
+                "fill_open_minute": 857,
+                "fill_paise": 134795,
+                "lot": 75,
+                "lots": 1,
+                "price": 17.65,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 70683
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.8,
+                  38.45,
+                  22.7,
+                  35.95,
+                  30062700.0
+                ],
+                "buy_fill_reserve_paise": 178424,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 858,
+                "decision_close": 22.35,
+                "decision_volume": 26506425.0,
+                "fees": 2438,
+                "fill_open_minute": 858,
+                "fill_paise": 176063,
+                "lot": 75,
+                "lots": 1,
+                "price": 23.15,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 80167
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 3375,
+                "fill_open_minute": 859,
+                "fill_paise": 532125,
+                "lot": 75,
+                "lots": 2,
+                "price": 35.25,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2868,
+                "fill_open_minute": 859,
+                "fill_paise": 267243,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.25,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2868,
+                "fill_open_minute": 859,
+                "fill_paise": 267243,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.25,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 34,
+          "LIMIT_OR_CAPACITY_NONFILL": 3,
+          "NO_OBSERVED_THESIS": 149,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 11
+        }
+      },
+      "ordinary": {
+        "cash_steps": 118,
+        "summary": {
+          "campaigns": 37,
+          "dates": 197,
+          "drawdown_from_day_close_high_and_intraday_worst": 641362,
+          "ending_liquid": 5397164,
+          "fees": 314150,
+          "filled_dates": 35,
+          "gross": 5718700,
+          "locked_profits": 3007386,
+          "max_reserved": 726917,
+          "net": 5404550,
+          "net_2026": -610222,
+          "orders": 118,
+          "source_dates": 37,
+          "turnover": 10412925,
+          "unresolved": 0,
+          "without_top": {
+            "1": 2138515,
+            "2": 1159997,
+            "5": -398474
+          },
+          "worst": -187619
+        },
+        "top_dates": {
+          "2024-03-28": {
+            "budget": 883003,
+            "lot": 50,
+            "net": 3266035,
+            "opening": 3157987,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  7.55,
+                  9.15,
+                  7.2,
+                  8.9,
+                  8844350.0
+                ],
+                "buy_fill_reserve_paise": 204251,
+                "contract": "NIFTY-2024-03-28-22450-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 894,
+                "decision_close": 7.7,
+                "decision_volume": 7350300.0,
+                "fees": 2446,
+                "fill_open_minute": 894,
+                "fill_paise": 192446,
+                "lot": 50,
+                "lots": 5,
+                "price": 7.6,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 223009,
+                "source_limit": 8.35,
+                "source_original_contract": "NIFTY-2024-03-28-22450-PE",
+                "tick_paise": 5,
+                "unit_capacity": 35377
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  139.25,
+                  170.5,
+                  139.25,
+                  150.35,
+                  1102750.0
+                ],
+                "contract": "NIFTY-2024-03-28-22450-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 137.3,
+                "decision_volume": 1328850.0,
+                "fees": 9019,
+                "fill_open_minute": 913,
+                "fill_paise": 3476519,
+                "lot": 50,
+                "lots": 5,
+                "price": 138.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4411
+              }
+            ]
+          },
+          "2024-06-27": {
+            "budget": 1000000,
+            "lot": 25,
+            "net": 978518,
+            "opening": 4681973,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  11.2,
+                  16.95,
+                  10.3,
+                  15.85,
+                  16541025.0
+                ],
+                "buy_fill_reserve_paise": 215851,
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 884,
+                "decision_close": 10.8,
+                "decision_volume": 7776625.0,
+                "fees": 2449,
+                "fill_open_minute": 884,
+                "fill_paise": 199324,
+                "lot": 25,
+                "lots": 7,
+                "price": 11.25,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 223729,
+                "source_limit": 11.7,
+                "source_original_contract": "NIFTY-2024-06-27-24000-CE",
+                "tick_paise": 5,
+                "unit_capacity": 132328
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  14.8,
+                  17.05,
+                  11.45,
+                  11.7,
+                  12733850.0
+                ],
+                "buy_fill_reserve_paise": 199874,
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 885,
+                "decision_close": 15.85,
+                "decision_volume": 16541025.0,
+                "fees": 2444,
+                "fill_open_minute": 885,
+                "fill_paise": 188069,
+                "lot": 25,
+                "lots": 5,
+                "price": 14.85,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 101870
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  28.15,
+                  38.45,
+                  26.0,
+                  31.85,
+                  20033875.0
+                ],
+                "buy_fill_reserve_paise": 221038,
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 887,
+                "decision_close": 27.8,
+                "decision_volume": 24048550.0,
+                "fees": 2455,
+                "fill_open_minute": 887,
+                "fill_paise": 213955,
+                "lot": 25,
+                "lots": 3,
+                "price": 28.2,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 160271
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  42.45,
+                  44.0,
+                  35.7,
+                  38.05,
+                  7495650.0
+                ],
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 895,
+                "decision_close": 41.15,
+                "decision_volume": 7506450.0,
+                "fees": 3785,
+                "fill_open_minute": 895,
+                "fill_paise": 745785,
+                "lot": 25,
+                "lots": 7,
+                "price": 42.4,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 59965
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  42.45,
+                  44.0,
+                  35.7,
+                  38.05,
+                  7495650.0
+                ],
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 895,
+                "decision_close": 41.15,
+                "decision_volume": 7506450.0,
+                "fees": 3378,
+                "fill_open_minute": 895,
+                "fill_paise": 533378,
+                "lot": 25,
+                "lots": 5,
+                "price": 42.4,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 59965
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  42.45,
+                  44.0,
+                  35.7,
+                  38.05,
+                  7495650.0
+                ],
+                "contract": "NIFTY-2024-06-27-24000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 895,
+                "decision_close": 41.15,
+                "decision_volume": 7506450.0,
+                "fees": 2971,
+                "fill_open_minute": 895,
+                "fill_paise": 320971,
+                "lot": 25,
+                "lots": 3,
+                "price": 42.4,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 59965
+              }
+            ]
+          },
+          "2025-08-07": {
+            "budget": 1000000,
+            "lot": 75,
+            "net": 561437,
+            "opening": 5523130,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  12.7,
+                  12.95,
+                  10.55,
+                  11.4,
+                  8029725.0
+                ],
+                "buy_fill_reserve_paise": 198418,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 849,
+                "decision_close": 13.0,
+                "decision_volume": 11281425.0,
+                "fees": 2446,
+                "fill_open_minute": 849,
+                "fill_paise": 193696,
+                "lot": 75,
+                "lots": 2,
+                "price": 12.75,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 217927,
+                "source_limit": 14.05,
+                "source_original_contract": "NIFTY-2025-08-07-24450-CE",
+                "tick_paise": 5,
+                "unit_capacity": 21412
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  17.35,
+                  24.95,
+                  16.4,
+                  22.35,
+                  26506425.0
+                ],
+                "buy_fill_reserve_paise": 135280,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 857,
+                "decision_close": 16.9,
+                "decision_volume": 26562225.0,
+                "fees": 2419,
+                "fill_open_minute": 857,
+                "fill_paise": 132919,
+                "lot": 75,
+                "lots": 1,
+                "price": 17.4,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 70683
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  22.8,
+                  38.45,
+                  22.7,
+                  35.95,
+                  30062700.0
+                ],
+                "buy_fill_reserve_paise": 176173,
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 858,
+                "decision_close": 22.35,
+                "decision_volume": 26506425.0,
+                "fees": 2437,
+                "fill_open_minute": 858,
+                "fill_paise": 173812,
+                "lot": 75,
+                "lots": 1,
+                "price": 22.85,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 80167
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 3388,
+                "fill_open_minute": 859,
+                "fill_paise": 538888,
+                "lot": 75,
+                "lots": 2,
+                "price": 35.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2874,
+                "fill_open_minute": 859,
+                "fill_paise": 270624,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  35.75,
+                  39.0,
+                  31.05,
+                  34.65,
+                  15455850.0
+                ],
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 859,
+                "decision_close": 35.95,
+                "decision_volume": 30062700.0,
+                "fees": 2874,
+                "fill_open_minute": 859,
+                "fill_paise": 270624,
+                "lot": 75,
+                "lots": 1,
+                "price": 35.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 41215
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 35,
+          "LIMIT_OR_CAPACITY_NONFILL": 2,
+          "NO_OBSERVED_THESIS": 149,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 11
+        }
+      }
+    }
+  }
+}

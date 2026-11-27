@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_EN502 -->
+## record EN502 physical economics assurance
+
+Full and common P21 histories match their retained controls order for order. The common NIFTY reference is positive overall and negative without its best day. Dated lot and source checks support the proxy, with unknown broker tariffs and volume units keeping the attested cash lane unavailable.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_EN501 -->
 ## record EN501 admission and evidence power
 

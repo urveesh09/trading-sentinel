@@ -1,0 +1,1487 @@
+{
+  "actual_tariff_attested": false,
+  "attested_cash_paise": null,
+  "bound_condition": "Fixed per-date full-premium and fee reservation, as a policy contract; not broker attestation.",
+  "common_lower_cash_outer_bound_paise": -63000000,
+  "common_upper_cash_outer_bound_paise": null,
+  "current_production_comparator": "Unavailable in this research; B and L are named predecessor controls.",
+  "dated_received_contracts_nov17": 0,
+  "full_chooser_attested": false,
+  "m_archive_volume_attested": false,
+  "proxy": {
+    "common": {
+      "adverse": {
+        "cash_steps": 20,
+        "fee_uncertainty": {
+          "comparison": {
+            "common": 18,
+            "common_cash_delta": -9000,
+            "first_only": 2,
+            "first_only_cash": 221970,
+            "second_only": 0,
+            "second_only_cash": 0
+          },
+          "fixed_orders_add_5_paise": 1675982,
+          "regenerated_add_5_paise": 1455012
+        },
+        "summary": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 210112,
+          "ending_liquid": 3842991,
+          "fees": 53618,
+          "filled_dates": 6,
+          "gross": 1739600,
+          "locked_profits": 842991,
+          "max_reserved": 658687,
+          "net": 1685982,
+          "net_2026": 357729,
+          "orders": 20,
+          "source_dates": 6,
+          "turnover": 1971600,
+          "unresolved": 0,
+          "without_top": {
+            "1": 909064,
+            "2": 456135,
+            "5": -144621
+          },
+          "worst": -123564
+        },
+        "top_dates": {
+          "2025-09-25": {
+            "budget": 676436,
+            "lot": 20,
+            "net": 452929,
+            "opening": 2876436,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  43.35,
+                  46.8,
+                  37.45,
+                  43.9,
+                  7195420.0
+                ],
+                "buy_fill_reserve_paise": 182755,
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 892,
+                "decision_close": 43.35,
+                "decision_volume": 12641240.0,
+                "fees": 2433,
+                "fill_open_minute": 892,
+                "fill_paise": 178033,
+                "lot": 20,
+                "lots": 2,
+                "price": 43.9,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 194560,
+                "source_limit": 46.85,
+                "source_original_contract": "SENSEX-2025-09-25-81300-PE",
+                "tick_paise": 5,
+                "unit_capacity": 71954
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  161.25,
+                  162.35,
+                  139.55,
+                  142.35,
+                  977500.0
+                ],
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 910,
+                "decision_close": 158.45,
+                "decision_volume": 836580.0,
+                "fees": 3238,
+                "fill_open_minute": 910,
+                "fill_paise": 637438,
+                "lot": 20,
+                "lots": 2,
+                "price": 158.55,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 9775
+              }
+            ]
+          },
+          "2025-10-09": {
+            "budget": 923513,
+            "lot": 20,
+            "net": 776918,
+            "opening": 3164683,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  52.45,
+                  66.55,
+                  42.3,
+                  63.8,
+                  4642520.0
+                ],
+                "buy_fill_reserve_paise": 219970,
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 877,
+                "decision_close": 54.85,
+                "decision_volume": 3472440.0,
+                "fees": 2448,
+                "fill_open_minute": 877,
+                "fill_paise": 215248,
+                "lot": 20,
+                "lots": 2,
+                "price": 53.2,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 244380,
+                "source_limit": 59.3,
+                "source_original_contract": "SENSEX-2025-10-09-82000-CE",
+                "tick_paise": 5,
+                "unit_capacity": 46425
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  104.8,
+                  113.75,
+                  89.25,
+                  99.6,
+                  4692080.0
+                ],
+                "buy_fill_reserve_paise": 218610,
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 882,
+                "decision_close": 106.5,
+                "decision_volume": 5389500.0,
+                "fees": 2449,
+                "fill_open_minute": 882,
+                "fill_paise": 216249,
+                "lot": 20,
+                "lots": 1,
+                "price": 106.9,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 46920
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  97.45,
+                  97.5,
+                  75.5,
+                  87.65,
+                  3126780.0
+                ],
+                "buy_fill_reserve_paise": 202103,
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 883,
+                "decision_close": 99.6,
+                "decision_volume": 4692080.0,
+                "fees": 2442,
+                "fill_open_minute": 883,
+                "fill_paise": 199742,
+                "lot": 20,
+                "lots": 1,
+                "price": 98.65,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 31267
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  180.0,
+                  182.0,
+                  170.25,
+                  173.15,
+                  467060.0
+                ],
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 179.8,
+                "decision_volume": 623420.0,
+                "fees": 3341,
+                "fill_open_minute": 913,
+                "fill_paise": 711941,
+                "lot": 20,
+                "lots": 2,
+                "price": 177.15,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4670
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  180.0,
+                  182.0,
+                  170.25,
+                  173.15,
+                  467060.0
+                ],
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 179.8,
+                "decision_volume": 623420.0,
+                "fees": 2851,
+                "fill_open_minute": 913,
+                "fill_paise": 357151,
+                "lot": 20,
+                "lots": 1,
+                "price": 177.15,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4670
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  180.0,
+                  182.0,
+                  170.25,
+                  173.15,
+                  467060.0
+                ],
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 179.8,
+                "decision_volume": 623420.0,
+                "fees": 2851,
+                "fill_open_minute": 913,
+                "fill_paise": 357151,
+                "lot": 20,
+                "lots": 1,
+                "price": 177.15,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4670
+              }
+            ]
+          },
+          "2026-05-27": {
+            "budget": 1000000,
+            "lot": 20,
+            "net": 378786,
+            "opening": 3643070,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  53.0,
+                  64.5,
+                  52.0,
+                  61.1,
+                  4644320.0
+                ],
+                "buy_fill_reserve_paise": 222171,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 868,
+                "decision_close": 52.95,
+                "decision_volume": 3424420.0,
+                "fees": 2449,
+                "fill_open_minute": 868,
+                "fill_paise": 217449,
+                "lot": 20,
+                "lots": 2,
+                "price": 53.75,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 236177,
+                "source_limit": 57.25,
+                "source_original_contract": "SENSEX-2026-05-27-75900-PE",
+                "tick_paise": 5,
+                "unit_capacity": 46443
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  72.45,
+                  77.0,
+                  66.0,
+                  74.5,
+                  4223200.0
+                ],
+                "buy_fill_reserve_paise": 151582,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 870,
+                "decision_close": 70.15,
+                "decision_volume": 5807860.0,
+                "fees": 2421,
+                "fill_open_minute": 870,
+                "fill_paise": 149221,
+                "lot": 20,
+                "lots": 1,
+                "price": 73.4,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 42232
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  81.4,
+                  103.6,
+                  81.0,
+                  102.25,
+                  6493060.0
+                ],
+                "buy_fill_reserve_paise": 169689,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 872,
+                "decision_close": 83.85,
+                "decision_volume": 5212060.0,
+                "fees": 2428,
+                "fill_open_minute": 872,
+                "fill_paise": 167328,
+                "lot": 20,
+                "lots": 1,
+                "price": 82.45,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 64930
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 3228,
+                "fill_open_minute": 891,
+                "fill_paise": 464028,
+                "lot": 20,
+                "lots": 2,
+                "price": 115.2,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2794,
+                "fill_open_minute": 891,
+                "fill_paise": 233194,
+                "lot": 20,
+                "lots": 1,
+                "price": 115.2,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2794,
+                "fill_open_minute": 891,
+                "fill_paise": 233194,
+                "lot": 20,
+                "lots": 1,
+                "price": 115.2,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        }
+      },
+      "ordinary": {
+        "cash_steps": 16,
+        "fee_uncertainty": {
+          "comparison": {
+            "common": 14,
+            "common_cash_delta": -7000,
+            "first_only": 2,
+            "first_only_cash": 231162,
+            "second_only": 0,
+            "second_only_cash": 0
+          },
+          "fixed_orders_add_5_paise": 1150633,
+          "regenerated_add_5_paise": 920471
+        },
+        "summary": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 148364,
+          "ending_liquid": 3579317,
+          "fees": 42667,
+          "filled_dates": 6,
+          "gross": 1201300,
+          "locked_profits": 579316,
+          "max_reserved": 555544,
+          "net": 1158633,
+          "net_2026": 381902,
+          "orders": 16,
+          "source_dates": 6,
+          "turnover": 1542100,
+          "unresolved": 0,
+          "without_top": {
+            "1": 695115,
+            "2": 296554,
+            "5": -136024
+          },
+          "worst": -119365
+        },
+        "top_dates": {
+          "2025-09-25": {
+            "budget": 680635,
+            "lot": 20,
+            "net": 463518,
+            "opening": 2880635,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  43.35,
+                  46.8,
+                  37.45,
+                  43.9,
+                  7195420.0
+                ],
+                "buy_fill_reserve_paise": 180754,
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 892,
+                "decision_close": 43.35,
+                "decision_volume": 12641240.0,
+                "fees": 2432,
+                "fill_open_minute": 892,
+                "fill_paise": 176032,
+                "lot": 20,
+                "lots": 2,
+                "price": 43.4,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 194560,
+                "source_limit": 46.85,
+                "source_original_contract": "SENSEX-2025-09-25-81300-PE",
+                "tick_paise": 5,
+                "unit_capacity": 71954
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  161.25,
+                  162.35,
+                  139.55,
+                  142.35,
+                  977500.0
+                ],
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 910,
+                "decision_close": 158.45,
+                "decision_volume": 836580.0,
+                "fees": 3250,
+                "fill_open_minute": 910,
+                "fill_paise": 646050,
+                "lot": 20,
+                "lots": 2,
+                "price": 160.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 9775
+              }
+            ]
+          },
+          "2025-12-04": {
+            "budget": 1000000,
+            "lot": 20,
+            "net": 231162,
+            "opening": 3272785,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  54.1,
+                  58.2,
+                  44.8,
+                  52.75,
+                  8773260.0
+                ],
+                "buy_fill_reserve_paise": 223972,
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 893,
+                "decision_close": 55.45,
+                "decision_volume": 12799840.0,
+                "fees": 2450,
+                "fill_open_minute": 893,
+                "fill_paise": 219250,
+                "lot": 20,
+                "lots": 2,
+                "price": 54.2,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 246981,
+                "source_limit": 59.95,
+                "source_original_contract": "SENSEX-2025-12-04-85200-CE",
+                "tick_paise": 5,
+                "unit_capacity": 87732
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  113.9,
+                  115.35,
+                  103.5,
+                  109.85,
+                  2036440.0
+                ],
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 909,
+                "decision_close": 114.65,
+                "decision_volume": 2334980.0,
+                "fees": 2988,
+                "fill_open_minute": 909,
+                "fill_paise": 456388,
+                "lot": 20,
+                "lots": 2,
+                "price": 113.35,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 20364
+              }
+            ]
+          },
+          "2026-05-27": {
+            "budget": 1000000,
+            "lot": 20,
+            "net": 398561,
+            "opening": 3371707,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  53.0,
+                  64.5,
+                  52.0,
+                  61.1,
+                  4644320.0
+                ],
+                "buy_fill_reserve_paise": 219570,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 868,
+                "decision_close": 52.95,
+                "decision_volume": 3424420.0,
+                "fees": 2448,
+                "fill_open_minute": 868,
+                "fill_paise": 214848,
+                "lot": 20,
+                "lots": 2,
+                "price": 53.1,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 236177,
+                "source_limit": 57.25,
+                "source_original_contract": "SENSEX-2026-05-27-75900-PE",
+                "tick_paise": 5,
+                "unit_capacity": 46443
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  72.45,
+                  77.0,
+                  66.0,
+                  74.5,
+                  4223200.0
+                ],
+                "buy_fill_reserve_paise": 149881,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 870,
+                "decision_close": 70.15,
+                "decision_volume": 5807860.0,
+                "fees": 2420,
+                "fill_open_minute": 870,
+                "fill_paise": 147520,
+                "lot": 20,
+                "lots": 1,
+                "price": 72.55,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 42232
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  81.4,
+                  103.6,
+                  81.0,
+                  102.25,
+                  6493060.0
+                ],
+                "buy_fill_reserve_paise": 167789,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 872,
+                "decision_close": 83.85,
+                "decision_volume": 5212060.0,
+                "fees": 2428,
+                "fill_open_minute": 872,
+                "fill_paise": 165428,
+                "lot": 20,
+                "lots": 1,
+                "price": 81.5,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 64930
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 3241,
+                "fill_open_minute": 891,
+                "fill_paise": 470841,
+                "lot": 20,
+                "lots": 2,
+                "price": 116.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2801,
+                "fill_open_minute": 891,
+                "fill_paise": 236601,
+                "lot": 20,
+                "lots": 1,
+                "price": 116.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2801,
+                "fill_open_minute": 891,
+                "fill_paise": 236601,
+                "lot": 20,
+                "lots": 1,
+                "price": 116.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        }
+      }
+    },
+    "common_fee_stress": {
+      "adverse": {
+        "cash_steps": 18,
+        "summary": {
+          "campaigns": 5,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 213112,
+          "ending_liquid": 3727506,
+          "fees": 57188,
+          "filled_dates": 5,
+          "gross": 1512200,
+          "locked_profits": 727506,
+          "max_reserved": 662187,
+          "net": 1455012,
+          "net_2026": 353729,
+          "orders": 18,
+          "source_dates": 5,
+          "turnover": 1752200,
+          "unresolved": 0,
+          "without_top": {
+            "1": 681094,
+            "2": 229165,
+            "5": -146621
+          },
+          "worst": -124564
+        },
+        "top_dates": {},
+        "waterfall": {}
+      },
+      "ordinary": {
+        "cash_steps": 14,
+        "summary": {
+          "campaigns": 5,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 150364,
+          "ending_liquid": 3460236,
+          "fees": 44229,
+          "filled_dates": 5,
+          "gross": 964700,
+          "locked_profits": 460235,
+          "max_reserved": 559044,
+          "net": 920471,
+          "net_2026": 377902,
+          "orders": 14,
+          "source_dates": 5,
+          "turnover": 1325300,
+          "unresolved": 0,
+          "without_top": {
+            "1": 457953,
+            "2": 62392,
+            "5": -138024
+          },
+          "worst": -120365
+        },
+        "top_dates": {},
+        "waterfall": {}
+      }
+    },
+    "full": {
+      "adverse": {
+        "cash_steps": 20,
+        "summary": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 210327,
+          "ending_liquid": 3842295,
+          "fees": 55011,
+          "filled_dates": 6,
+          "gross": 1739600,
+          "locked_profits": 842294,
+          "max_reserved": 658687,
+          "net": 1684589,
+          "net_2026": 357638,
+          "orders": 20,
+          "source_dates": 6,
+          "turnover": 1971600,
+          "unresolved": 0,
+          "without_top": {
+            "1": 908379,
+            "2": 455767,
+            "5": -144766
+          },
+          "worst": -123618
+        },
+        "top_dates": {
+          "2025-09-25": {
+            "budget": 676382,
+            "lot": 20,
+            "net": 452612,
+            "opening": 2876382,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  43.35,
+                  46.8,
+                  37.45,
+                  43.9,
+                  7195420.0
+                ],
+                "buy_fill_reserve_paise": 182755,
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 892,
+                "decision_close": 43.35,
+                "decision_volume": 12641240.0,
+                "fees": 2433,
+                "fill_open_minute": 892,
+                "fill_paise": 178033,
+                "lot": 20,
+                "lots": 2,
+                "price": 43.9,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 194560,
+                "source_limit": 46.85,
+                "source_original_contract": "SENSEX-2025-09-25-81300-PE",
+                "tick_paise": 5,
+                "unit_capacity": 71954
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  161.25,
+                  162.35,
+                  139.55,
+                  142.35,
+                  977500.0
+                ],
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 910,
+                "decision_close": 158.45,
+                "decision_volume": 836580.0,
+                "fees": 3555,
+                "fill_open_minute": 910,
+                "fill_paise": 637755,
+                "lot": 20,
+                "lots": 2,
+                "price": 158.55,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 9775
+              }
+            ]
+          },
+          "2025-10-09": {
+            "budget": 923373,
+            "lot": 20,
+            "net": 776210,
+            "opening": 3164497,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  52.45,
+                  66.55,
+                  42.3,
+                  63.8,
+                  4642520.0
+                ],
+                "buy_fill_reserve_paise": 219970,
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 877,
+                "decision_close": 54.85,
+                "decision_volume": 3472440.0,
+                "fees": 2448,
+                "fill_open_minute": 877,
+                "fill_paise": 215248,
+                "lot": 20,
+                "lots": 2,
+                "price": 53.2,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 244380,
+                "source_limit": 59.3,
+                "source_original_contract": "SENSEX-2025-10-09-82000-CE",
+                "tick_paise": 5,
+                "unit_capacity": 46425
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  104.8,
+                  113.75,
+                  89.25,
+                  99.6,
+                  4692080.0
+                ],
+                "buy_fill_reserve_paise": 218610,
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 882,
+                "decision_close": 106.5,
+                "decision_volume": 5389500.0,
+                "fees": 2449,
+                "fill_open_minute": 882,
+                "fill_paise": 216249,
+                "lot": 20,
+                "lots": 1,
+                "price": 106.9,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 46920
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  97.45,
+                  97.5,
+                  75.5,
+                  87.65,
+                  3126780.0
+                ],
+                "buy_fill_reserve_paise": 202103,
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 883,
+                "decision_close": 99.6,
+                "decision_volume": 4692080.0,
+                "fees": 2442,
+                "fill_open_minute": 883,
+                "fill_paise": 199742,
+                "lot": 20,
+                "lots": 1,
+                "price": 98.65,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 31267
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  180.0,
+                  182.0,
+                  170.25,
+                  173.15,
+                  467060.0
+                ],
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 179.8,
+                "decision_volume": 623420.0,
+                "fees": 3695,
+                "fill_open_minute": 913,
+                "fill_paise": 712295,
+                "lot": 20,
+                "lots": 2,
+                "price": 177.15,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4670
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  180.0,
+                  182.0,
+                  170.25,
+                  173.15,
+                  467060.0
+                ],
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 179.8,
+                "decision_volume": 623420.0,
+                "fees": 3028,
+                "fill_open_minute": 913,
+                "fill_paise": 357328,
+                "lot": 20,
+                "lots": 1,
+                "price": 177.15,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4670
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  180.0,
+                  182.0,
+                  170.25,
+                  173.15,
+                  467060.0
+                ],
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 913,
+                "decision_close": 179.8,
+                "decision_volume": 623420.0,
+                "fees": 3028,
+                "fill_open_minute": 913,
+                "fill_paise": 357328,
+                "lot": 20,
+                "lots": 1,
+                "price": 177.15,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 4670
+              }
+            ]
+          },
+          "2026-05-27": {
+            "budget": 1000000,
+            "lot": 20,
+            "net": 378786,
+            "opening": 3642328,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  53.0,
+                  64.5,
+                  52.0,
+                  61.1,
+                  4644320.0
+                ],
+                "buy_fill_reserve_paise": 222171,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 868,
+                "decision_close": 52.95,
+                "decision_volume": 3424420.0,
+                "fees": 2449,
+                "fill_open_minute": 868,
+                "fill_paise": 217449,
+                "lot": 20,
+                "lots": 2,
+                "price": 53.75,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 236177,
+                "source_limit": 57.25,
+                "source_original_contract": "SENSEX-2026-05-27-75900-PE",
+                "tick_paise": 5,
+                "unit_capacity": 46443
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  72.45,
+                  77.0,
+                  66.0,
+                  74.5,
+                  4223200.0
+                ],
+                "buy_fill_reserve_paise": 151582,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 870,
+                "decision_close": 70.15,
+                "decision_volume": 5807860.0,
+                "fees": 2421,
+                "fill_open_minute": 870,
+                "fill_paise": 149221,
+                "lot": 20,
+                "lots": 1,
+                "price": 73.4,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 42232
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  81.4,
+                  103.6,
+                  81.0,
+                  102.25,
+                  6493060.0
+                ],
+                "buy_fill_reserve_paise": 169689,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 872,
+                "decision_close": 83.85,
+                "decision_volume": 5212060.0,
+                "fees": 2428,
+                "fill_open_minute": 872,
+                "fill_paise": 167328,
+                "lot": 20,
+                "lots": 1,
+                "price": 82.45,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 64930
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 3228,
+                "fill_open_minute": 891,
+                "fill_paise": 464028,
+                "lot": 20,
+                "lots": 2,
+                "price": 115.2,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2794,
+                "fill_open_minute": 891,
+                "fill_paise": 233194,
+                "lot": 20,
+                "lots": 1,
+                "price": 115.2,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2794,
+                "fill_open_minute": 891,
+                "fill_paise": 233194,
+                "lot": 20,
+                "lots": 1,
+                "price": 115.2,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        }
+      },
+      "ordinary": {
+        "cash_steps": 16,
+        "summary": {
+          "campaigns": 6,
+          "dates": 63,
+          "drawdown_from_day_close_high_and_intraday_worst": 148494,
+          "ending_liquid": 3578865,
+          "fees": 43571,
+          "filled_dates": 6,
+          "gross": 1201300,
+          "locked_profits": 578864,
+          "max_reserved": 555544,
+          "net": 1157729,
+          "net_2026": 381810,
+          "orders": 16,
+          "source_dates": 6,
+          "turnover": 1542100,
+          "unresolved": 0,
+          "without_top": {
+            "1": 694532,
+            "2": 295971,
+            "5": -136171
+          },
+          "worst": -119420
+        },
+        "top_dates": {
+          "2025-09-25": {
+            "budget": 680580,
+            "lot": 20,
+            "net": 463197,
+            "opening": 2880580,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  43.35,
+                  46.8,
+                  37.45,
+                  43.9,
+                  7195420.0
+                ],
+                "buy_fill_reserve_paise": 180754,
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 892,
+                "decision_close": 43.35,
+                "decision_volume": 12641240.0,
+                "fees": 2432,
+                "fill_open_minute": 892,
+                "fill_paise": 176032,
+                "lot": 20,
+                "lots": 2,
+                "price": 43.4,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 194560,
+                "source_limit": 46.85,
+                "source_original_contract": "SENSEX-2025-09-25-81300-PE",
+                "tick_paise": 5,
+                "unit_capacity": 71954
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  161.25,
+                  162.35,
+                  139.55,
+                  142.35,
+                  977500.0
+                ],
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 910,
+                "decision_close": 158.45,
+                "decision_volume": 836580.0,
+                "fees": 3571,
+                "fill_open_minute": 910,
+                "fill_paise": 646371,
+                "lot": 20,
+                "lots": 2,
+                "price": 160.7,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 9775
+              }
+            ]
+          },
+          "2025-12-04": {
+            "budget": 1000000,
+            "lot": 20,
+            "net": 230935,
+            "opening": 3272492,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  54.1,
+                  58.2,
+                  44.8,
+                  52.75,
+                  8773260.0
+                ],
+                "buy_fill_reserve_paise": 223972,
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 893,
+                "decision_close": 55.45,
+                "decision_volume": 12799840.0,
+                "fees": 2450,
+                "fill_open_minute": 893,
+                "fill_paise": 219250,
+                "lot": 20,
+                "lots": 2,
+                "price": 54.2,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 246981,
+                "source_limit": 59.95,
+                "source_original_contract": "SENSEX-2025-12-04-85200-CE",
+                "tick_paise": 5,
+                "unit_capacity": 87732
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  113.9,
+                  115.35,
+                  103.5,
+                  109.85,
+                  2036440.0
+                ],
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 909,
+                "decision_close": 114.65,
+                "decision_volume": 2334980.0,
+                "fees": 3215,
+                "fill_open_minute": 909,
+                "fill_paise": 456615,
+                "lot": 20,
+                "lots": 2,
+                "price": 113.35,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 20364
+              }
+            ]
+          },
+          "2026-05-27": {
+            "budget": 1000000,
+            "lot": 20,
+            "net": 398561,
+            "opening": 3371209,
+            "orders": [
+              {
+                "arrival_bar_ohlcv": [
+                  53.0,
+                  64.5,
+                  52.0,
+                  61.1,
+                  4644320.0
+                ],
+                "buy_fill_reserve_paise": 219570,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 868,
+                "decision_close": 52.95,
+                "decision_volume": 3424420.0,
+                "fees": 2448,
+                "fill_open_minute": 868,
+                "fill_paise": 214848,
+                "lot": 20,
+                "lots": 2,
+                "price": 53.1,
+                "side": "BUY",
+                "source_ceiling_reserve_paise": 236177,
+                "source_limit": 57.25,
+                "source_original_contract": "SENSEX-2026-05-27-75900-PE",
+                "tick_paise": 5,
+                "unit_capacity": 46443
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  72.45,
+                  77.0,
+                  66.0,
+                  74.5,
+                  4223200.0
+                ],
+                "buy_fill_reserve_paise": 149881,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 870,
+                "decision_close": 70.15,
+                "decision_volume": 5807860.0,
+                "fees": 2420,
+                "fill_open_minute": 870,
+                "fill_paise": 147520,
+                "lot": 20,
+                "lots": 1,
+                "price": 72.55,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 42232
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  81.4,
+                  103.6,
+                  81.0,
+                  102.25,
+                  6493060.0
+                ],
+                "buy_fill_reserve_paise": 167789,
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 872,
+                "decision_close": 83.85,
+                "decision_volume": 5212060.0,
+                "fees": 2428,
+                "fill_open_minute": 872,
+                "fill_paise": 165428,
+                "lot": 20,
+                "lots": 1,
+                "price": 81.5,
+                "side": "BUY",
+                "tick_paise": 5,
+                "unit_capacity": 64930
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 3241,
+                "fill_open_minute": 891,
+                "fill_paise": 470841,
+                "lot": 20,
+                "lots": 2,
+                "price": 116.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2801,
+                "fill_open_minute": 891,
+                "fill_paise": 236601,
+                "lot": 20,
+                "lots": 1,
+                "price": 116.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              },
+              {
+                "arrival_bar_ohlcv": [
+                  117.45,
+                  121.7,
+                  103.6,
+                  119.3,
+                  1442120.0
+                ],
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "dated_contract_basis": "expiry-cohort rules and symbol; no historical token match",
+                "decision_bar": 891,
+                "decision_close": 117.1,
+                "decision_volume": 1915120.0,
+                "fees": 2801,
+                "fill_open_minute": 891,
+                "fill_paise": 236601,
+                "lot": 20,
+                "lots": 1,
+                "price": 116.9,
+                "side": "SELL",
+                "tick_paise": 5,
+                "unit_capacity": 14421
+              }
+            ]
+          }
+        },
+        "waterfall": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        }
+      }
+    }
+  }
+}
