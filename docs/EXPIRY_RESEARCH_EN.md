@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN460_NONCOMPETING_FREEZE -->
+## research: freeze EN460 noncompeting shared-wallet follow-up
+
+The initial fallback program halted before emitting a ledger because EN450:0004 met its standalone checks. Its earlier-approved SENSEX calendar has zero B clocks. Freeze the separate sequential account replay and test bid capacity, same-wallet charges, and later B changes.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN459 -->
 ## research: record EN459 session boundary outcomes
 
