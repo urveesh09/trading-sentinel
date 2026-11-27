@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN477 -->
+## record EN477 known-answer and support results
+
+All 4,000 dense planted panels and archive-paced sensitivities completed. Moderate power was 100%, rare-tail power was 98.2%, and the two null false-positive rates were 4.8% and 5.2%. Neither null confidence interval establishes the nominal ceiling. The archive-paced forecast gates admitted no synthetic effect.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN476 -->
 ## record EN476 dated lot effects
 
