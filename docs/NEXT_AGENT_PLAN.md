@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_RECORDED-RECOVERY -->
+## rebuild EN487 causal tape prefixes
+
+The first P21 causality check found incompatible shapes in precomputed signal arrays on shortened tapes. The replacement rebuilds ancestral preparation on each raw prefix and leaves signal thresholds and retained inputs unchanged.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_INFERENCE-RECOVERY -->
 ## correct EN490 exact sign draw orientation
 

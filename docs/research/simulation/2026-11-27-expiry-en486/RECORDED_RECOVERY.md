@@ -1,0 +1,1 @@
+Initial EN487 run stopped in the P21 prefix check. The test copy shortened the market tape without rebuilding the cached predecessor signal arrays, so their shapes differed. The replacement builds each prefix from raw observed fields and calls the ancestral preparation functions. No market output was accepted from the first start.

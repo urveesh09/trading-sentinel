@@ -150,7 +150,7 @@ def prepare():
     historical = {}
     for index in ("NIFTY", "SENSEX"):
         historical[index] = {s: archived(s, index)[1]["sha256"] for s in SOURCES}
-    freeze("recorded", [Path(__file__), Path(data24.__file__), data24.META, OLD / "received43.json",
+    freeze("recorded-v2", [Path(__file__), Path(data24.__file__), data24.META, OLD / "received43.json",
                         OLD / "economics43.py", P.HERE / "sources34.py", P.HERE / "engine34.py",
                         HERE / "recorded-counts.json"],
            dict(inputs=inputs, historical_controls=historical, date_scope=DAYS,
@@ -159,13 +159,13 @@ def prepare():
 
 
 def truncate(t, last):
-    view = isolated_tape(t)
-    view.n = last + 2
-    for name in ("x", "f", "q", "minute", "now", "oi8", "sigma15"):
-        setattr(view, name, getattr(t, name)[:view.n])
-    view.close = view.x[:, 3]
-    view.features = {look: z[:view.n] for look, z in t.features.items()}
-    return view
+    stop = last + 2  # Last array row is reserved by the ancestor for arrival.
+    from data import Tape
+    view = Tape(t.day, t.x[:stop], t.f[:stop], t.q[:stop], t.strikes, t.kinds,
+                t.symbols, t.now[:stop], t.minute[:stop], t.invalid)
+    view.und = t.und
+    view.oi8 = t.oi8[:stop]
+    return data24.prepare_minute(view)
 
 
 def plan_signature(plan):
@@ -173,7 +173,7 @@ def plan_signature(plan):
 
 
 def score():
-    seal = guard("recorded")
+    seal = guard("recorded-v2")
     assert seal["inputs"] == locked_inputs()
     baseline = read(HERE / "recorded-counts.json")
     result = {"sessions": baseline, "historical_controls": seal["historical_controls"], "recomputed": {}}
