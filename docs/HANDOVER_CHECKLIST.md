@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN421_RESULT39 -->
+## EN421 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN421.json. The event ledger passed the independent worst-case proof. Capital release produced no additional campaigns in the two tested sources. A SENSEX two-slot active comparison changed one ordinary path.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EXPLICIT_EXIT_CORRECTION39 -->
 ## Explicit new exit-domain correction
 
