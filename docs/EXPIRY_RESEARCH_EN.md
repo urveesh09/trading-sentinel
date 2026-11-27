@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN439_444_FREEZE40 -->
+## EN439 and EN444 forecast freeze
+
+Counts-only preflight checked dense and reachable event support in 32 NIFTY and five SENSEX chronological windows. The six rupee-value and four training-history hypotheses bind fixed features and regularization, the time/contract control, known fees, separate earlier-date calibration and a sequential wallet admission test. Forecast scoring follows this commit.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN436_437_EMPTY_CORRECTION40 -->
 ## Empty-day verification repair
 
