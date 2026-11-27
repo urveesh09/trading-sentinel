@@ -1,0 +1,307 @@
+{
+  "coverage": {
+    "dates": 109,
+    "exact_plans": 29,
+    "market_intents": 48,
+    "routes": {
+      "EXACT": {
+        "dates": 22,
+        "failures": {},
+        "plans": 29
+      },
+      "FRICTION_PER_RESPONSE": {
+        "dates": 31,
+        "failures": {
+          "FALLBACK_ORIGINAL_PICK_REFUSED": 2,
+          "FALLBACK_SOURCE_CONTRACT_HURDLE": 3
+        },
+        "plans": 43
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "dates": 32,
+        "failures": {
+          "SOURCE_CONTRACT_HURDLE": 1,
+          "UNAFFORDABLE": 3
+        },
+        "plans": 44
+      },
+      "ORIGINAL": {
+        "dates": 22,
+        "failures": {
+          "ORIGINAL_PICK_REFUSED": 9,
+          "SOURCE_CONTRACT_HURDLE": 10
+        },
+        "plans": 29
+      }
+    }
+  },
+  "lanes": {
+    "EXACT": {
+      "adverse": {
+        "campaigns": 12,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 124886,
+        "ending_liquid": 3146141,
+        "fees": 59593,
+        "filled_dates": 11,
+        "gross": 351875,
+        "locked_profits": 146141,
+        "max_reserved": 154632,
+        "net": 292282,
+        "net_2026": 385747,
+        "orders": 24,
+        "source_dates": 22,
+        "turnover": 1193675,
+        "unresolved": 0,
+        "without_top": {
+          "1": -19246,
+          "2": -140763,
+          "5": -262735
+        },
+        "worst": -58844
+      },
+      "ordinary": {
+        "campaigns": 20,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 303866,
+        "ending_liquid": 3048899,
+        "fees": 98378,
+        "filled_dates": 18,
+        "gross": 196175,
+        "locked_profits": 48898,
+        "max_reserved": 152913,
+        "net": 97797,
+        "net_2026": 310713,
+        "orders": 40,
+        "source_dates": 22,
+        "turnover": 1835900,
+        "unresolved": 0,
+        "without_top": {
+          "1": -219900,
+          "2": -342025,
+          "5": -473040
+        },
+        "worst": -61847
+      }
+    },
+    "FRICTION_PER_RESPONSE": {
+      "adverse": {
+        "campaigns": 19,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 491080,
+        "ending_liquid": 2739433,
+        "fees": 95075,
+        "filled_dates": 17,
+        "gross": -158950,
+        "locked_profits": 6542,
+        "max_reserved": 235075,
+        "net": -254025,
+        "net_2026": 24346,
+        "orders": 38,
+        "source_dates": 31,
+        "turnover": 2808725,
+        "unresolved": 0,
+        "without_top": {
+          "1": -375542,
+          "2": -441665,
+          "5": -542380
+        },
+        "worst": -82960
+      },
+      "ordinary": {
+        "campaigns": 28,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 674227,
+        "ending_liquid": 2593377,
+        "fees": 140500,
+        "filled_dates": 26,
+        "gross": -234825,
+        "locked_profits": 31298,
+        "max_reserved": 235075,
+        "net": -375325,
+        "net_2026": -236271,
+        "orders": 56,
+        "source_dates": 31,
+        "turnover": 4360575,
+        "unresolved": 0,
+        "without_top": {
+          "1": -622332,
+          "2": -748393,
+          "5": -910550
+        },
+        "worst": -102075
+      }
+    },
+    "NEAREST_AFFORDABLE_ATM": {
+      "adverse": {
+        "campaigns": 18,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 491080,
+        "ending_liquid": 2732890,
+        "fees": 89910,
+        "filled_dates": 16,
+        "gross": -177200,
+        "locked_profits": 0,
+        "max_reserved": 235075,
+        "net": -267110,
+        "net_2026": 24346,
+        "orders": 36,
+        "source_dates": 32,
+        "turnover": 2584850,
+        "unresolved": 0,
+        "without_top": {
+          "1": -388627,
+          "2": -454750,
+          "5": -553904
+        },
+        "worst": -82960
+      },
+      "ordinary": {
+        "campaigns": 27,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 669021,
+        "ending_liquid": 2589417,
+        "fees": 135326,
+        "filled_dates": 25,
+        "gross": -253125,
+        "locked_profits": 22132,
+        "max_reserved": 235075,
+        "net": -388451,
+        "net_2026": -231065,
+        "orders": 54,
+        "source_dates": 32,
+        "turnover": 4132375,
+        "unresolved": 0,
+        "without_top": {
+          "1": -635458,
+          "2": -761519,
+          "5": -923676
+        },
+        "worst": -102075
+      }
+    },
+    "ORIGINAL": {
+      "adverse": {
+        "campaigns": 12,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 124886,
+        "ending_liquid": 3146141,
+        "fees": 59593,
+        "filled_dates": 11,
+        "gross": 351875,
+        "locked_profits": 146141,
+        "max_reserved": 154632,
+        "net": 292282,
+        "net_2026": 385747,
+        "orders": 24,
+        "source_dates": 22,
+        "turnover": 1193675,
+        "unresolved": 0,
+        "without_top": {
+          "1": -19246,
+          "2": -140763,
+          "5": -262735
+        },
+        "worst": -58844
+      },
+      "ordinary": {
+        "campaigns": 20,
+        "dates": 109,
+        "drawdown_from_day_close_high_and_intraday_worst": 303866,
+        "ending_liquid": 3048899,
+        "fees": 98378,
+        "filled_dates": 18,
+        "gross": 196175,
+        "locked_profits": 48898,
+        "max_reserved": 152913,
+        "net": 97797,
+        "net_2026": 310713,
+        "orders": 40,
+        "source_dates": 22,
+        "turnover": 1835900,
+        "unresolved": 0,
+        "without_top": {
+          "1": -219900,
+          "2": -342025,
+          "5": -473040
+        },
+        "worst": -61847
+      }
+    }
+  },
+  "matched": {
+    "EXACT": {
+      "adverse": {
+        "common": 24,
+        "common_cash_delta": 0,
+        "first_only": 0,
+        "first_only_cash": 0,
+        "second_only": 0,
+        "second_only_cash": 0
+      },
+      "ordinary": {
+        "common": 40,
+        "common_cash_delta": 0,
+        "first_only": 0,
+        "first_only_cash": 0,
+        "second_only": 0,
+        "second_only_cash": 0
+      }
+    },
+    "FRICTION_PER_RESPONSE": {
+      "adverse": {
+        "common": 14,
+        "common_cash_delta": 0,
+        "first_only": 10,
+        "first_only_cash": 254529,
+        "second_only": 24,
+        "second_only_cash": -291778
+      },
+      "ordinary": {
+        "common": 16,
+        "common_cash_delta": 0,
+        "first_only": 24,
+        "first_only_cash": 194201,
+        "second_only": 40,
+        "second_only_cash": -278921
+      }
+    },
+    "NEAREST_AFFORDABLE_ATM": {
+      "adverse": {
+        "common": 14,
+        "common_cash_delta": 0,
+        "first_only": 10,
+        "first_only_cash": 254529,
+        "second_only": 22,
+        "second_only_cash": -304863
+      },
+      "ordinary": {
+        "common": 16,
+        "common_cash_delta": 0,
+        "first_only": 24,
+        "first_only_cash": 194201,
+        "second_only": 38,
+        "second_only_cash": -292047
+      }
+    },
+    "ORIGINAL": {
+      "adverse": {
+        "common": 24,
+        "common_cash_delta": 0,
+        "first_only": 0,
+        "first_only_cash": 0,
+        "second_only": 0,
+        "second_only_cash": 0
+      },
+      "ordinary": {
+        "common": 40,
+        "common_cash_delta": 0,
+        "first_only": 0,
+        "first_only_cash": 0,
+        "second_only": 0,
+        "second_only_cash": 0
+      }
+    }
+  },
+  "raw_sha256": "d7a137eccf2400a674dba0d8bf04d468e075a784c81ebd6a823d053cf0a6d271"
+}

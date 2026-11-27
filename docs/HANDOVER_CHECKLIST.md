@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN491 -->
+## record EN491 one-lot routing comparisons
+
+The original route reproduced the one-lot reference. Both alternate P21 routes lowered modeled cash on both indices, and both lost on NIFTY. No route was selected.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN489 -->
 ## record EN489 separated thesis economics
 
