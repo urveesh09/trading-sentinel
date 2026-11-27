@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN434_RESULT39 -->
+## EN434 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN434.json. The accepted archives lack official first-received event versions and prior recorded consensus.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN433_RESULT39 -->
 ## EN433 research outcome
 
