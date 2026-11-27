@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN486 -->
+## record EN486 native coverage repair
+
+The canonical adapter reproduced zero legacy versus twenty normalized observations. The strict scan retained 44 complete ten-second bars on eight clocks across three dates. Full execution lifecycles remain unverified.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_NATIVE-FREEZE -->
 ## freeze EN486 native evidence repair
 

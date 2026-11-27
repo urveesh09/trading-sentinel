@@ -1,0 +1,4397 @@
+{
+  "clock_semantics": "Declared interval start; OHLC and total volume available at interval end",
+  "conflicted_intervals": 0,
+  "dates": [
+    "2025-11-13",
+    "2026-02-10",
+    "2026-07-21"
+  ],
+  "files": {
+    "opt": 110,
+    "option": 4
+  },
+  "legacy": 0,
+  "normalized": 20,
+  "observations": 254,
+  "rejected_rows": {},
+  "rows": [
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-02-16-18100-CE",
+      "date": "2023-02-16",
+      "index": "NIFTY",
+      "intent": "2023-02-16 13:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 791,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-02-16-18100-CE",
+      "date": "2023-02-16",
+      "index": "NIFTY",
+      "intent": "2023-02-16 13:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 799,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-16-17050-CE",
+      "date": "2023-03-16",
+      "index": "NIFTY",
+      "intent": "2023-03-16 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-16-17050-CE",
+      "date": "2023-03-16",
+      "index": "NIFTY",
+      "intent": "2023-03-16 14:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 856,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-16-17050-CE",
+      "date": "2023-03-16",
+      "index": "NIFTY",
+      "intent": "2023-03-16 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-16-17050-CE",
+      "date": "2023-03-16",
+      "index": "NIFTY",
+      "intent": "2023-03-16 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-21-19750-PE",
+      "date": "2023-09-21",
+      "index": "NIFTY",
+      "intent": "2023-09-21 13:23:00",
+      "legacy": 0,
+      "m_arrival_minute": 803,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-21-19750-PE",
+      "date": "2023-09-21",
+      "index": "NIFTY",
+      "intent": "2023-09-21 13:31:00",
+      "legacy": 0,
+      "m_arrival_minute": 811,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-15-22000-CE",
+      "date": "2024-02-15",
+      "index": "NIFTY",
+      "intent": "2024-02-15 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-15-22000-CE",
+      "date": "2024-02-15",
+      "index": "NIFTY",
+      "intent": "2024-02-15 13:52:00",
+      "legacy": 0,
+      "m_arrival_minute": 832,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:52:00",
+      "legacy": 0,
+      "m_arrival_minute": 832,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 14:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 899,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 15:14:00",
+      "legacy": 0,
+      "m_arrival_minute": 914,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:27:00",
+      "legacy": 0,
+      "m_arrival_minute": 867,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-07-25-24450-CE",
+      "date": "2024-07-25",
+      "index": "NIFTY",
+      "intent": "2024-07-25 14:03:00",
+      "legacy": 0,
+      "m_arrival_minute": 843,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-07-25-24450-CE",
+      "date": "2024-07-25",
+      "index": "NIFTY",
+      "intent": "2024-07-25 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 849,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-03-06-22550-CE",
+      "date": "2025-03-06",
+      "index": "NIFTY",
+      "intent": "2025-03-06 14:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 882,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-03-06-22550-CE",
+      "date": "2025-03-06",
+      "index": "NIFTY",
+      "intent": "2025-03-06 14:46:00",
+      "legacy": 0,
+      "m_arrival_minute": 886,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 796,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 797,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:38:00",
+      "legacy": 0,
+      "m_arrival_minute": 818,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 828,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:54:00",
+      "legacy": 0,
+      "m_arrival_minute": 834,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:54:00",
+      "legacy": 0,
+      "m_arrival_minute": 834,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:26:00",
+      "legacy": 0,
+      "m_arrival_minute": 866,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:32:00",
+      "legacy": 0,
+      "m_arrival_minute": 872,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 825,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-09-02-24500-PE",
+      "date": "2025-09-02",
+      "index": "NIFTY",
+      "intent": "2025-09-02 14:04:00",
+      "legacy": 0,
+      "m_arrival_minute": 844,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-09-02-24500-PE",
+      "date": "2025-09-02",
+      "index": "NIFTY",
+      "intent": "2025-09-02 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-10-07-25250-CE",
+      "date": "2025-10-07",
+      "index": "NIFTY",
+      "intent": "2025-10-07 13:46:00",
+      "legacy": 0,
+      "m_arrival_minute": 826,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-10-07-25250-CE",
+      "date": "2025-10-07",
+      "index": "NIFTY",
+      "intent": "2025-10-07 13:53:00",
+      "legacy": 0,
+      "m_arrival_minute": 833,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-30-26000-CE",
+      "date": "2025-12-30",
+      "index": "NIFTY",
+      "intent": "2025-12-30 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-30-26000-CE",
+      "date": "2025-12-30",
+      "index": "NIFTY",
+      "intent": "2025-12-30 13:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 828,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-30-26000-CE",
+      "date": "2025-12-30",
+      "index": "NIFTY",
+      "intent": "2025-12-30 13:50:00",
+      "legacy": 0,
+      "m_arrival_minute": 830,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-30-26000-CE",
+      "date": "2025-12-30",
+      "index": "NIFTY",
+      "intent": "2025-12-30 13:50:00",
+      "legacy": 0,
+      "m_arrival_minute": 830,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:41:00",
+      "legacy": 0,
+      "m_arrival_minute": 881,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 889,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-10-25900-PE",
+      "date": "2026-02-10",
+      "index": "NIFTY",
+      "intent": "2026-02-10 13:24:00",
+      "legacy": 0,
+      "m_arrival_minute": 804,
+      "matched": [
+        "2026-02-10 13:24:00+05:30",
+        "2026-02-10 13:24:10+05:30",
+        "2026-02-10 13:24:20+05:30",
+        "2026-02-10 13:24:30+05:30",
+        "2026-02-10 13:24:40+05:30",
+        "2026-02-10 13:24:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2026-02-10 13:24:10+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2991,
+          "start": "2026-02-10 13:24:00+05:30"
+        },
+        {
+          "available": "2026-02-10 13:24:20+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2993,
+          "start": "2026-02-10 13:24:10+05:30"
+        },
+        {
+          "available": "2026-02-10 13:24:40+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2997,
+          "start": "2026-02-10 13:24:30+05:30"
+        },
+        {
+          "available": "2026-02-10 13:24:50+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2999,
+          "start": "2026-02-10 13:24:40+05:30"
+        },
+        {
+          "available": "2026-02-10 13:25:00+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3001,
+          "start": "2026-02-10 13:24:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 605,
+        "complete_positive": 605,
+        "expected": 660,
+        "present": 660
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-10-25900-PE",
+      "date": "2026-02-10",
+      "index": "NIFTY",
+      "intent": "2026-02-10 13:28:00",
+      "legacy": 0,
+      "m_arrival_minute": 808,
+      "matched": [
+        "2026-02-10 13:28:00+05:30",
+        "2026-02-10 13:28:10+05:30",
+        "2026-02-10 13:28:20+05:30",
+        "2026-02-10 13:28:30+05:30",
+        "2026-02-10 13:28:40+05:30",
+        "2026-02-10 13:28:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2026-02-10 13:28:10+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3039,
+          "start": "2026-02-10 13:28:00+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:20+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3041,
+          "start": "2026-02-10 13:28:10+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:30+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3043,
+          "start": "2026-02-10 13:28:20+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:40+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3045,
+          "start": "2026-02-10 13:28:30+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:50+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3047,
+          "start": "2026-02-10 13:28:40+05:30"
+        },
+        {
+          "available": "2026-02-10 13:29:00+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3049,
+          "start": "2026-02-10 13:28:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 582,
+        "complete_positive": 582,
+        "expected": 636,
+        "present": 636
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-24-25450-CE",
+      "date": "2026-02-24",
+      "index": "NIFTY",
+      "intent": "2026-02-24 13:40:00",
+      "legacy": 0,
+      "m_arrival_minute": 820,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-24-25450-CE",
+      "date": "2026-02-24",
+      "index": "NIFTY",
+      "intent": "2026-02-24 13:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 828,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:04:00",
+      "legacy": 0,
+      "m_arrival_minute": 844,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-10-24150-PE",
+      "date": "2026-03-10",
+      "index": "NIFTY",
+      "intent": "2026-03-10 14:22:00",
+      "legacy": 0,
+      "m_arrival_minute": 862,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-10-24150-PE",
+      "date": "2026-03-10",
+      "index": "NIFTY",
+      "intent": "2026-03-10 14:30:00",
+      "legacy": 0,
+      "m_arrival_minute": 870,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 781,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:03:00",
+      "legacy": 0,
+      "m_arrival_minute": 783,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:28:00",
+      "legacy": 0,
+      "m_arrival_minute": 808,
+      "matched": [
+        "2026-07-21 13:28:00+05:30",
+        "2026-07-21 13:28:10+05:30",
+        "2026-07-21 13:28:20+05:30",
+        "2026-07-21 13:28:30+05:30",
+        "2026-07-21 13:28:40+05:30",
+        "2026-07-21 13:28:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2026-07-21 13:28:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3038,
+          "start": "2026-07-21 13:28:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3040,
+          "start": "2026-07-21 13:28:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3042,
+          "start": "2026-07-21 13:28:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3044,
+          "start": "2026-07-21 13:28:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3046,
+          "start": "2026-07-21 13:28:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:29:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3048,
+          "start": "2026-07-21 13:28:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 600,
+        "complete_positive": 600,
+        "expected": 636,
+        "present": 636
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:36:00",
+      "legacy": 0,
+      "m_arrival_minute": 816,
+      "matched": [
+        "2026-07-21 13:36:00+05:30",
+        "2026-07-21 13:36:10+05:30",
+        "2026-07-21 13:36:20+05:30",
+        "2026-07-21 13:36:30+05:30",
+        "2026-07-21 13:36:40+05:30",
+        "2026-07-21 13:36:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2026-07-21 13:36:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3134,
+          "start": "2026-07-21 13:36:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3136,
+          "start": "2026-07-21 13:36:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3138,
+          "start": "2026-07-21 13:36:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3140,
+          "start": "2026-07-21 13:36:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3142,
+          "start": "2026-07-21 13:36:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:37:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3144,
+          "start": "2026-07-21 13:36:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 556,
+        "complete_positive": 556,
+        "expected": 588,
+        "present": 588
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:51:00",
+      "legacy": 0,
+      "m_arrival_minute": 831,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-23900-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 14:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 849,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-23900-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 14:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 857,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:52:00",
+      "legacy": 0,
+      "m_arrival_minute": 832,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 14:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 899,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 15:14:00",
+      "legacy": 0,
+      "m_arrival_minute": 914,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:27:00",
+      "legacy": 0,
+      "m_arrival_minute": 867,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 849,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 796,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 797,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:38:00",
+      "legacy": 0,
+      "m_arrival_minute": 818,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 828,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:54:00",
+      "legacy": 0,
+      "m_arrival_minute": 834,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:54:00",
+      "legacy": 0,
+      "m_arrival_minute": 834,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:26:00",
+      "legacy": 0,
+      "m_arrival_minute": 866,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:32:00",
+      "legacy": 0,
+      "m_arrival_minute": 872,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 825,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:41:00",
+      "legacy": 0,
+      "m_arrival_minute": 881,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 889,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:04:00",
+      "legacy": 0,
+      "m_arrival_minute": 844,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 781,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:03:00",
+      "legacy": 0,
+      "m_arrival_minute": 783,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:28:00",
+      "legacy": 0,
+      "m_arrival_minute": 808,
+      "matched": [
+        "2026-07-21 13:28:00+05:30",
+        "2026-07-21 13:28:10+05:30",
+        "2026-07-21 13:28:20+05:30",
+        "2026-07-21 13:28:30+05:30",
+        "2026-07-21 13:28:40+05:30",
+        "2026-07-21 13:28:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2026-07-21 13:28:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3038,
+          "start": "2026-07-21 13:28:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3040,
+          "start": "2026-07-21 13:28:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3042,
+          "start": "2026-07-21 13:28:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3044,
+          "start": "2026-07-21 13:28:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3046,
+          "start": "2026-07-21 13:28:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:29:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3048,
+          "start": "2026-07-21 13:28:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 600,
+        "complete_positive": 600,
+        "expected": 636,
+        "present": 636
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:36:00",
+      "legacy": 0,
+      "m_arrival_minute": 816,
+      "matched": [
+        "2026-07-21 13:36:00+05:30",
+        "2026-07-21 13:36:10+05:30",
+        "2026-07-21 13:36:20+05:30",
+        "2026-07-21 13:36:30+05:30",
+        "2026-07-21 13:36:40+05:30",
+        "2026-07-21 13:36:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2026-07-21 13:36:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3134,
+          "start": "2026-07-21 13:36:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3136,
+          "start": "2026-07-21 13:36:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3138,
+          "start": "2026-07-21 13:36:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3140,
+          "start": "2026-07-21 13:36:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3142,
+          "start": "2026-07-21 13:36:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:37:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3144,
+          "start": "2026-07-21 13:36:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 556,
+        "complete_positive": 556,
+        "expected": 588,
+        "present": 588
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:51:00",
+      "legacy": 0,
+      "m_arrival_minute": 831,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-02-16-18100-CE",
+      "date": "2023-02-16",
+      "index": "NIFTY",
+      "intent": "2023-02-16 13:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 791,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-02-16-18100-CE",
+      "date": "2023-02-16",
+      "index": "NIFTY",
+      "intent": "2023-02-16 13:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 799,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-02-17300-PE",
+      "date": "2023-03-02",
+      "index": "NIFTY",
+      "intent": "2023-03-02 13:41:00",
+      "legacy": 0,
+      "m_arrival_minute": 821,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-02-17300-PE",
+      "date": "2023-03-02",
+      "index": "NIFTY",
+      "intent": "2023-03-02 13:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 829,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-16-17050-CE",
+      "date": "2023-03-16",
+      "index": "NIFTY",
+      "intent": "2023-03-16 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-03-16-17050-CE",
+      "date": "2023-03-16",
+      "index": "NIFTY",
+      "intent": "2023-03-16 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-07-13-19450-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:02:00",
+      "legacy": 0,
+      "m_arrival_minute": 842,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-07-13-19450-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:18:00",
+      "legacy": 0,
+      "m_arrival_minute": 858,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-07-13-19400-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:46:00",
+      "legacy": 0,
+      "m_arrival_minute": 886,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-07-13-19400-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 888,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-14-20100-CE",
+      "date": "2023-09-14",
+      "index": "NIFTY",
+      "intent": "2023-09-14 14:21:00",
+      "legacy": 0,
+      "m_arrival_minute": 861,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-14-20100-CE",
+      "date": "2023-09-14",
+      "index": "NIFTY",
+      "intent": "2023-09-14 14:26:00",
+      "legacy": 0,
+      "m_arrival_minute": 866,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-21-19750-PE",
+      "date": "2023-09-21",
+      "index": "NIFTY",
+      "intent": "2023-09-21 13:23:00",
+      "legacy": 0,
+      "m_arrival_minute": 803,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-21-19750-PE",
+      "date": "2023-09-21",
+      "index": "NIFTY",
+      "intent": "2023-09-21 13:31:00",
+      "legacy": 0,
+      "m_arrival_minute": 811,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-28-19600-CE",
+      "date": "2023-09-28",
+      "index": "NIFTY",
+      "intent": "2023-09-28 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2023-09-28-19600-CE",
+      "date": "2023-09-28",
+      "index": "NIFTY",
+      "intent": "2023-09-28 14:23:00",
+      "legacy": 0,
+      "m_arrival_minute": 863,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-15-22000-CE",
+      "date": "2024-02-15",
+      "index": "NIFTY",
+      "intent": "2024-02-15 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-15-22000-CE",
+      "date": "2024-02-15",
+      "index": "NIFTY",
+      "intent": "2024-02-15 13:52:00",
+      "legacy": 0,
+      "m_arrival_minute": 832,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:52:00",
+      "legacy": 0,
+      "m_arrival_minute": 832,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 14:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 899,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 15:14:00",
+      "legacy": 0,
+      "m_arrival_minute": 914,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:27:00",
+      "legacy": 0,
+      "m_arrival_minute": 867,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-07-18-24800-CE",
+      "date": "2024-07-18",
+      "index": "NIFTY",
+      "intent": "2024-07-18 13:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 796,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-07-18-24800-CE",
+      "date": "2024-07-18",
+      "index": "NIFTY",
+      "intent": "2024-07-18 13:24:00",
+      "legacy": 0,
+      "m_arrival_minute": 804,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-07-25-24450-CE",
+      "date": "2024-07-25",
+      "index": "NIFTY",
+      "intent": "2024-07-25 14:03:00",
+      "legacy": 0,
+      "m_arrival_minute": 843,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-07-25-24450-CE",
+      "date": "2024-07-25",
+      "index": "NIFTY",
+      "intent": "2024-07-25 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 849,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-10-03-25250-PE",
+      "date": "2024-10-03",
+      "index": "NIFTY",
+      "intent": "2024-10-03 13:25:00",
+      "legacy": 0,
+      "m_arrival_minute": 805,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2024-10-03-25250-PE",
+      "date": "2024-10-03",
+      "index": "NIFTY",
+      "intent": "2024-10-03 13:33:00",
+      "legacy": 0,
+      "m_arrival_minute": 813,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-03-06-22550-CE",
+      "date": "2025-03-06",
+      "index": "NIFTY",
+      "intent": "2025-03-06 14:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 882,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-03-06-22550-CE",
+      "date": "2025-03-06",
+      "index": "NIFTY",
+      "intent": "2025-03-06 14:46:00",
+      "legacy": 0,
+      "m_arrival_minute": 886,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 796,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 797,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:32:00",
+      "legacy": 0,
+      "m_arrival_minute": 812,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-10-25450-CE",
+      "date": "2025-07-10",
+      "index": "NIFTY",
+      "intent": "2025-07-10 13:51:00",
+      "legacy": 0,
+      "m_arrival_minute": 831,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-10-25450-CE",
+      "date": "2025-07-10",
+      "index": "NIFTY",
+      "intent": "2025-07-10 13:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 839,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-17-25150-PE",
+      "date": "2025-07-17",
+      "index": "NIFTY",
+      "intent": "2025-07-17 13:47:00",
+      "legacy": 0,
+      "m_arrival_minute": 827,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-17-25150-PE",
+      "date": "2025-07-17",
+      "index": "NIFTY",
+      "intent": "2025-07-17 13:53:00",
+      "legacy": 0,
+      "m_arrival_minute": 833,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:26:00",
+      "legacy": 0,
+      "m_arrival_minute": 866,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:32:00",
+      "legacy": 0,
+      "m_arrival_minute": 872,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 825,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-09-02-24500-PE",
+      "date": "2025-09-02",
+      "index": "NIFTY",
+      "intent": "2025-09-02 14:04:00",
+      "legacy": 0,
+      "m_arrival_minute": 844,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-09-02-24500-PE",
+      "date": "2025-09-02",
+      "index": "NIFTY",
+      "intent": "2025-09-02 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-10-07-25250-CE",
+      "date": "2025-10-07",
+      "index": "NIFTY",
+      "intent": "2025-10-07 13:46:00",
+      "legacy": 0,
+      "m_arrival_minute": 826,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-10-07-25250-CE",
+      "date": "2025-10-07",
+      "index": "NIFTY",
+      "intent": "2025-10-07 13:53:00",
+      "legacy": 0,
+      "m_arrival_minute": 833,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-10-20-25850-PE",
+      "date": "2025-10-20",
+      "index": "NIFTY",
+      "intent": "2025-10-20 13:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 789,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-10-20-25850-PE",
+      "date": "2025-10-20",
+      "index": "NIFTY",
+      "intent": "2025-10-20 13:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 797,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-16-25850-PE",
+      "date": "2025-12-16",
+      "index": "NIFTY",
+      "intent": "2025-12-16 14:00:00",
+      "legacy": 0,
+      "m_arrival_minute": 840,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-16-25850-PE",
+      "date": "2025-12-16",
+      "index": "NIFTY",
+      "intent": "2025-12-16 14:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 856,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-30-26000-CE",
+      "date": "2025-12-30",
+      "index": "NIFTY",
+      "intent": "2025-12-30 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2025-12-30-26000-CE",
+      "date": "2025-12-30",
+      "index": "NIFTY",
+      "intent": "2025-12-30 13:50:00",
+      "legacy": 0,
+      "m_arrival_minute": 830,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:41:00",
+      "legacy": 0,
+      "m_arrival_minute": 881,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 889,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-10-25900-PE",
+      "date": "2026-02-10",
+      "index": "NIFTY",
+      "intent": "2026-02-10 13:24:00",
+      "legacy": 0,
+      "m_arrival_minute": 804,
+      "matched": [
+        "2026-02-10 13:24:00+05:30",
+        "2026-02-10 13:24:10+05:30",
+        "2026-02-10 13:24:20+05:30",
+        "2026-02-10 13:24:30+05:30",
+        "2026-02-10 13:24:40+05:30",
+        "2026-02-10 13:24:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2026-02-10 13:24:10+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2991,
+          "start": "2026-02-10 13:24:00+05:30"
+        },
+        {
+          "available": "2026-02-10 13:24:20+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2993,
+          "start": "2026-02-10 13:24:10+05:30"
+        },
+        {
+          "available": "2026-02-10 13:24:40+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2997,
+          "start": "2026-02-10 13:24:30+05:30"
+        },
+        {
+          "available": "2026-02-10 13:24:50+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 2999,
+          "start": "2026-02-10 13:24:40+05:30"
+        },
+        {
+          "available": "2026-02-10 13:25:00+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3001,
+          "start": "2026-02-10 13:24:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 605,
+        "complete_positive": 605,
+        "expected": 660,
+        "present": 660
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-10-25900-PE",
+      "date": "2026-02-10",
+      "index": "NIFTY",
+      "intent": "2026-02-10 13:28:00",
+      "legacy": 0,
+      "m_arrival_minute": 808,
+      "matched": [
+        "2026-02-10 13:28:00+05:30",
+        "2026-02-10 13:28:10+05:30",
+        "2026-02-10 13:28:20+05:30",
+        "2026-02-10 13:28:30+05:30",
+        "2026-02-10 13:28:40+05:30",
+        "2026-02-10 13:28:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2026-02-10 13:28:10+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3039,
+          "start": "2026-02-10 13:28:00+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:20+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3041,
+          "start": "2026-02-10 13:28:10+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:30+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3043,
+          "start": "2026-02-10 13:28:20+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:40+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3045,
+          "start": "2026-02-10 13:28:30+05:30"
+        },
+        {
+          "available": "2026-02-10 13:28:50+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3047,
+          "start": "2026-02-10 13:28:40+05:30"
+        },
+        {
+          "available": "2026-02-10 13:29:00+05:30",
+          "file_sha256": "68ec6a96585197247b2bc8105d76858e093f656e958ef9db225917a765dd1f08",
+          "line": 3049,
+          "start": "2026-02-10 13:28:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 582,
+        "complete_positive": 582,
+        "expected": 636,
+        "present": 636
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-24-25450-CE",
+      "date": "2026-02-24",
+      "index": "NIFTY",
+      "intent": "2026-02-24 13:40:00",
+      "legacy": 0,
+      "m_arrival_minute": 820,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-02-24-25450-CE",
+      "date": "2026-02-24",
+      "index": "NIFTY",
+      "intent": "2026-02-24 13:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 828,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:04:00",
+      "legacy": 0,
+      "m_arrival_minute": 844,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:23:00",
+      "legacy": 0,
+      "m_arrival_minute": 863,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-10-24150-PE",
+      "date": "2026-03-10",
+      "index": "NIFTY",
+      "intent": "2026-03-10 14:22:00",
+      "legacy": 0,
+      "m_arrival_minute": 862,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-03-10-24150-PE",
+      "date": "2026-03-10",
+      "index": "NIFTY",
+      "intent": "2026-03-10 14:30:00",
+      "legacy": 0,
+      "m_arrival_minute": 870,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-04-21-24600-CE",
+      "date": "2026-04-21",
+      "index": "NIFTY",
+      "intent": "2026-04-21 13:57:00",
+      "legacy": 0,
+      "m_arrival_minute": 837,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-04-21-24600-CE",
+      "date": "2026-04-21",
+      "index": "NIFTY",
+      "intent": "2026-04-21 14:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 841,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 781,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:03:00",
+      "legacy": 0,
+      "m_arrival_minute": 783,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:28:00",
+      "legacy": 0,
+      "m_arrival_minute": 808,
+      "matched": [
+        "2026-07-21 13:28:00+05:30",
+        "2026-07-21 13:28:10+05:30",
+        "2026-07-21 13:28:20+05:30",
+        "2026-07-21 13:28:30+05:30",
+        "2026-07-21 13:28:40+05:30",
+        "2026-07-21 13:28:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2026-07-21 13:28:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3038,
+          "start": "2026-07-21 13:28:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3040,
+          "start": "2026-07-21 13:28:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3042,
+          "start": "2026-07-21 13:28:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3044,
+          "start": "2026-07-21 13:28:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3046,
+          "start": "2026-07-21 13:28:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:29:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3048,
+          "start": "2026-07-21 13:28:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 600,
+        "complete_positive": 600,
+        "expected": 636,
+        "present": 636
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:36:00",
+      "legacy": 0,
+      "m_arrival_minute": 816,
+      "matched": [
+        "2026-07-21 13:36:00+05:30",
+        "2026-07-21 13:36:10+05:30",
+        "2026-07-21 13:36:20+05:30",
+        "2026-07-21 13:36:30+05:30",
+        "2026-07-21 13:36:40+05:30",
+        "2026-07-21 13:36:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2026-07-21 13:36:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3134,
+          "start": "2026-07-21 13:36:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3136,
+          "start": "2026-07-21 13:36:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3138,
+          "start": "2026-07-21 13:36:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3140,
+          "start": "2026-07-21 13:36:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3142,
+          "start": "2026-07-21 13:36:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:37:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3144,
+          "start": "2026-07-21 13:36:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 556,
+        "complete_positive": 556,
+        "expected": 588,
+        "present": 588
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 839,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-23900-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 14:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 849,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "NIFTY-2026-09-01-23900-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 14:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 857,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2023-07-13-19450-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:02:00",
+      "legacy": 0,
+      "m_arrival_minute": 842,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2023-07-13-19450-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:18:00",
+      "legacy": 0,
+      "m_arrival_minute": 858,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2023-07-13-19400-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:46:00",
+      "legacy": 0,
+      "m_arrival_minute": 886,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2023-07-13-19400-PE",
+      "date": "2023-07-13",
+      "index": "NIFTY",
+      "intent": "2023-07-13 14:48:00",
+      "legacy": 0,
+      "m_arrival_minute": 888,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2023-09-14-20100-CE",
+      "date": "2023-09-14",
+      "index": "NIFTY",
+      "intent": "2023-09-14 14:21:00",
+      "legacy": 0,
+      "m_arrival_minute": 861,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2023-09-14-20100-CE",
+      "date": "2023-09-14",
+      "index": "NIFTY",
+      "intent": "2023-09-14 14:26:00",
+      "legacy": 0,
+      "m_arrival_minute": 866,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-02-22-22050-CE",
+      "date": "2024-02-22",
+      "index": "NIFTY",
+      "intent": "2024-02-22 13:52:00",
+      "legacy": 0,
+      "m_arrival_minute": 832,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 14:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 899,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-03-28-22400-PE",
+      "date": "2024-03-28",
+      "index": "NIFTY",
+      "intent": "2024-03-28 15:14:00",
+      "legacy": 0,
+      "m_arrival_minute": 914,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:19:00",
+      "legacy": 0,
+      "m_arrival_minute": 859,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-05-23-23000-CE",
+      "date": "2024-05-23",
+      "index": "NIFTY",
+      "intent": "2024-05-23 14:27:00",
+      "legacy": 0,
+      "m_arrival_minute": 867,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2024-09-12-25250-CE",
+      "date": "2024-09-12",
+      "index": "NIFTY",
+      "intent": "2024-09-12 14:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 849,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-02-13-22950-PE",
+      "date": "2025-02-13",
+      "index": "NIFTY",
+      "intent": "2025-02-13 13:44:00",
+      "legacy": 0,
+      "m_arrival_minute": 824,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 796,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-05-15-25100-CE",
+      "date": "2025-05-15",
+      "index": "NIFTY",
+      "intent": "2025-05-15 13:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 797,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:32:00",
+      "legacy": 0,
+      "m_arrival_minute": 812,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-06-12-24850-PE",
+      "date": "2025-06-12",
+      "index": "NIFTY",
+      "intent": "2025-06-12 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-10-25450-CE",
+      "date": "2025-07-10",
+      "index": "NIFTY",
+      "intent": "2025-07-10 13:51:00",
+      "legacy": 0,
+      "m_arrival_minute": 831,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-10-25450-CE",
+      "date": "2025-07-10",
+      "index": "NIFTY",
+      "intent": "2025-07-10 13:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 839,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-17-25150-PE",
+      "date": "2025-07-17",
+      "index": "NIFTY",
+      "intent": "2025-07-17 13:47:00",
+      "legacy": 0,
+      "m_arrival_minute": 827,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-17-25150-PE",
+      "date": "2025-07-17",
+      "index": "NIFTY",
+      "intent": "2025-07-17 13:53:00",
+      "legacy": 0,
+      "m_arrival_minute": 833,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:26:00",
+      "legacy": 0,
+      "m_arrival_minute": 866,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-07-31-24850-PE",
+      "date": "2025-07-31",
+      "index": "NIFTY",
+      "intent": "2025-07-31 14:32:00",
+      "legacy": 0,
+      "m_arrival_minute": 872,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 822,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-08-21-25050-PE",
+      "date": "2025-08-21",
+      "index": "NIFTY",
+      "intent": "2025-08-21 13:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 825,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-10-20-25850-PE",
+      "date": "2025-10-20",
+      "index": "NIFTY",
+      "intent": "2025-10-20 13:09:00",
+      "legacy": 0,
+      "m_arrival_minute": 789,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2025-10-20-25850-PE",
+      "date": "2025-10-20",
+      "index": "NIFTY",
+      "intent": "2025-10-20 13:17:00",
+      "legacy": 0,
+      "m_arrival_minute": 797,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:41:00",
+      "legacy": 0,
+      "m_arrival_minute": 881,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-01-20-25350-PE",
+      "date": "2026-01-20",
+      "index": "NIFTY",
+      "intent": "2026-01-20 14:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 889,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:04:00",
+      "legacy": 0,
+      "m_arrival_minute": 844,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-03-02-24750-CE",
+      "date": "2026-03-02",
+      "index": "NIFTY",
+      "intent": "2026-03-02 14:23:00",
+      "legacy": 0,
+      "m_arrival_minute": 863,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 781,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24100-PE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:03:00",
+      "legacy": 0,
+      "m_arrival_minute": 783,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:28:00",
+      "legacy": 0,
+      "m_arrival_minute": 808,
+      "matched": [
+        "2026-07-21 13:28:00+05:30",
+        "2026-07-21 13:28:10+05:30",
+        "2026-07-21 13:28:20+05:30",
+        "2026-07-21 13:28:30+05:30",
+        "2026-07-21 13:28:40+05:30",
+        "2026-07-21 13:28:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2026-07-21 13:28:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3038,
+          "start": "2026-07-21 13:28:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3040,
+          "start": "2026-07-21 13:28:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3042,
+          "start": "2026-07-21 13:28:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3044,
+          "start": "2026-07-21 13:28:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:28:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3046,
+          "start": "2026-07-21 13:28:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:29:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3048,
+          "start": "2026-07-21 13:28:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 600,
+        "complete_positive": 600,
+        "expected": 636,
+        "present": 636
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-07-21-24200-CE",
+      "date": "2026-07-21",
+      "index": "NIFTY",
+      "intent": "2026-07-21 13:36:00",
+      "legacy": 0,
+      "m_arrival_minute": 816,
+      "matched": [
+        "2026-07-21 13:36:00+05:30",
+        "2026-07-21 13:36:10+05:30",
+        "2026-07-21 13:36:20+05:30",
+        "2026-07-21 13:36:30+05:30",
+        "2026-07-21 13:36:40+05:30",
+        "2026-07-21 13:36:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2026-07-21 13:36:10+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3134,
+          "start": "2026-07-21 13:36:00+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:20+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3136,
+          "start": "2026-07-21 13:36:10+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:30+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3138,
+          "start": "2026-07-21 13:36:20+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:40+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3140,
+          "start": "2026-07-21 13:36:30+05:30"
+        },
+        {
+          "available": "2026-07-21 13:36:50+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3142,
+          "start": "2026-07-21 13:36:40+05:30"
+        },
+        {
+          "available": "2026-07-21 13:37:00+05:30",
+          "file_sha256": "bc10b93bf007cc30de2044134525b6dd6c777d5f6e77f002a7c1f04b782fbb3d",
+          "line": 3144,
+          "start": "2026-07-21 13:36:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 556,
+        "complete_positive": 556,
+        "expected": 588,
+        "present": 588
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 823,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "NIFTY-2026-09-01-24000-PE",
+      "date": "2026-09-01",
+      "index": "NIFTY",
+      "intent": "2026-09-01 13:59:00",
+      "legacy": 0,
+      "m_arrival_minute": 839,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 841,
+      "matched": [
+        "2025-11-13 14:01:00+05:30",
+        "2025-11-13 14:01:10+05:30",
+        "2025-11-13 14:01:20+05:30",
+        "2025-11-13 14:01:30+05:30",
+        "2025-11-13 14:01:40+05:30",
+        "2025-11-13 14:01:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2025-11-13 14:01:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3433,
+          "start": "2025-11-13 14:01:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3435,
+          "start": "2025-11-13 14:01:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:40+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3437,
+          "start": "2025-11-13 14:01:30+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3439,
+          "start": "2025-11-13 14:01:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:02:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3441,
+          "start": "2025-11-13 14:01:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 367,
+        "complete_positive": 367,
+        "expected": 438,
+        "present": 432
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:11:00",
+      "legacy": 0,
+      "m_arrival_minute": 851,
+      "matched": [
+        "2025-11-13 14:11:00+05:30",
+        "2025-11-13 14:11:10+05:30",
+        "2025-11-13 14:11:20+05:30",
+        "2025-11-13 14:11:30+05:30",
+        "2025-11-13 14:11:40+05:30",
+        "2025-11-13 14:11:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 5,
+        "complete_positive": 5,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2025-11-13 14:11:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3553,
+          "start": "2025-11-13 14:11:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:11:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3555,
+          "start": "2025-11-13 14:11:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:11:40+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3557,
+          "start": "2025-11-13 14:11:30+05:30"
+        },
+        {
+          "available": "2025-11-13 14:11:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3559,
+          "start": "2025-11-13 14:11:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:12:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3561,
+          "start": "2025-11-13 14:11:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 314,
+        "complete_positive": 314,
+        "expected": 378,
+        "present": 372
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:15:00",
+      "legacy": 0,
+      "m_arrival_minute": 855,
+      "matched": [
+        "2025-11-13 14:15:00+05:30",
+        "2025-11-13 14:15:10+05:30",
+        "2025-11-13 14:15:20+05:30",
+        "2025-11-13 14:15:30+05:30",
+        "2025-11-13 14:15:40+05:30",
+        "2025-11-13 14:15:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2025-11-13 14:15:10+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3599,
+          "start": "2025-11-13 14:15:00+05:30"
+        },
+        {
+          "available": "2025-11-13 14:15:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3601,
+          "start": "2025-11-13 14:15:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:15:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3603,
+          "start": "2025-11-13 14:15:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:15:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3607,
+          "start": "2025-11-13 14:15:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:16:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3609,
+          "start": "2025-11-13 14:15:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 292,
+        "complete_positive": 292,
+        "expected": 354,
+        "present": 348
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:15:00",
+      "legacy": 0,
+      "m_arrival_minute": 855,
+      "matched": [
+        "2025-11-13 14:15:00+05:30",
+        "2025-11-13 14:15:10+05:30",
+        "2025-11-13 14:15:20+05:30",
+        "2025-11-13 14:15:30+05:30",
+        "2025-11-13 14:15:40+05:30",
+        "2025-11-13 14:15:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2025-11-13 14:15:10+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3599,
+          "start": "2025-11-13 14:15:00+05:30"
+        },
+        {
+          "available": "2025-11-13 14:15:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3601,
+          "start": "2025-11-13 14:15:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:15:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3603,
+          "start": "2025-11-13 14:15:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:15:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3607,
+          "start": "2025-11-13 14:15:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:16:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3609,
+          "start": "2025-11-13 14:15:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 292,
+        "complete_positive": 292,
+        "expected": 354,
+        "present": 348
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 883,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 885,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:47:00",
+      "legacy": 0,
+      "m_arrival_minute": 827,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 829,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 14:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 896,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 15:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 901,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 841,
+      "matched": [
+        "2025-11-13 14:01:00+05:30",
+        "2025-11-13 14:01:10+05:30",
+        "2025-11-13 14:01:20+05:30",
+        "2025-11-13 14:01:30+05:30",
+        "2025-11-13 14:01:40+05:30",
+        "2025-11-13 14:01:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2025-11-13 14:01:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3433,
+          "start": "2025-11-13 14:01:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3435,
+          "start": "2025-11-13 14:01:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:40+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3437,
+          "start": "2025-11-13 14:01:30+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3439,
+          "start": "2025-11-13 14:01:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:02:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3441,
+          "start": "2025-11-13 14:01:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 367,
+        "complete_positive": 367,
+        "expected": 438,
+        "present": 432
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [
+        "2025-11-13 14:06:00+05:30",
+        "2025-11-13 14:06:10+05:30",
+        "2025-11-13 14:06:20+05:30",
+        "2025-11-13 14:06:30+05:30",
+        "2025-11-13 14:06:40+05:30",
+        "2025-11-13 14:06:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 5,
+        "complete_positive": 5,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "B",
+      "strict": [
+        {
+          "available": "2025-11-13 14:06:10+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3491,
+          "start": "2025-11-13 14:06:00+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3493,
+          "start": "2025-11-13 14:06:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3495,
+          "start": "2025-11-13 14:06:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:40+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3497,
+          "start": "2025-11-13 14:06:30+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3499,
+          "start": "2025-11-13 14:06:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:07:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3501,
+          "start": "2025-11-13 14:06:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 342,
+        "complete_positive": 342,
+        "expected": 408,
+        "present": 402
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 883,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 885,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:47:00",
+      "legacy": 0,
+      "m_arrival_minute": 827,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 829,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 14:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 896,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 15:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 901,
+      "matched": [],
+      "source": "B",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-08-12-80300-PE",
+      "date": "2025-08-12",
+      "index": "SENSEX",
+      "intent": "2025-08-12 14:16:00",
+      "legacy": 0,
+      "m_arrival_minute": 856,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-08-12-80300-PE",
+      "date": "2025-08-12",
+      "index": "SENSEX",
+      "intent": "2025-08-12 14:23:00",
+      "legacy": 0,
+      "m_arrival_minute": 863,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-11-13-84700-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 13:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 836,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2025-11-13-84700-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:08:00",
+      "legacy": 0,
+      "m_arrival_minute": 848,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-01-22-82600-CE",
+      "date": "2026-01-22",
+      "index": "SENSEX",
+      "intent": "2026-01-22 14:38:00",
+      "legacy": 0,
+      "m_arrival_minute": 878,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-01-22-82600-CE",
+      "date": "2026-01-22",
+      "index": "SENSEX",
+      "intent": "2026-01-22 14:42:00",
+      "legacy": 0,
+      "m_arrival_minute": 882,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 883,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 885,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:47:00",
+      "legacy": 0,
+      "m_arrival_minute": 827,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 829,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 14:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 896,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "ordinary",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 15:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 901,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 841,
+      "matched": [
+        "2025-11-13 14:01:00+05:30",
+        "2025-11-13 14:01:10+05:30",
+        "2025-11-13 14:01:20+05:30",
+        "2025-11-13 14:01:30+05:30",
+        "2025-11-13 14:01:40+05:30",
+        "2025-11-13 14:01:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 6,
+        "complete_positive": 6,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2025-11-13 14:01:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3433,
+          "start": "2025-11-13 14:01:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3435,
+          "start": "2025-11-13 14:01:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:40+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3437,
+          "start": "2025-11-13 14:01:30+05:30"
+        },
+        {
+          "available": "2025-11-13 14:01:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3439,
+          "start": "2025-11-13 14:01:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:02:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3441,
+          "start": "2025-11-13 14:01:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 367,
+        "complete_positive": 367,
+        "expected": 438,
+        "present": 432
+      }
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2025-11-13-84500-PE",
+      "date": "2025-11-13",
+      "index": "SENSEX",
+      "intent": "2025-11-13 14:06:00",
+      "legacy": 0,
+      "m_arrival_minute": 846,
+      "matched": [
+        "2025-11-13 14:06:00+05:30",
+        "2025-11-13 14:06:10+05:30",
+        "2025-11-13 14:06:20+05:30",
+        "2025-11-13 14:06:30+05:30",
+        "2025-11-13 14:06:40+05:30",
+        "2025-11-13 14:06:50+05:30"
+      ],
+      "previous_minute": {
+        "complete": 5,
+        "complete_positive": 5,
+        "expected": 6,
+        "present": 6
+      },
+      "source": "L",
+      "strict": [
+        {
+          "available": "2025-11-13 14:06:10+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3491,
+          "start": "2025-11-13 14:06:00+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:20+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3493,
+          "start": "2025-11-13 14:06:10+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:30+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3495,
+          "start": "2025-11-13 14:06:20+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:40+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3497,
+          "start": "2025-11-13 14:06:30+05:30"
+        },
+        {
+          "available": "2025-11-13 14:06:50+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3499,
+          "start": "2025-11-13 14:06:40+05:30"
+        },
+        {
+          "available": "2025-11-13 14:07:00+05:30",
+          "file_sha256": "eae09747d8b3f12bdf4cb0f04dfd8d58628dca087843edead811779007ac11e7",
+          "line": 3501,
+          "start": "2025-11-13 14:06:50+05:30"
+        }
+      ],
+      "through_1514": {
+        "complete": 342,
+        "complete_positive": 342,
+        "expected": 408,
+        "present": 402
+      }
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:43:00",
+      "legacy": 0,
+      "m_arrival_minute": 883,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-03-05-80100-CE",
+      "date": "2026-03-05",
+      "index": "SENSEX",
+      "intent": "2026-03-05 14:45:00",
+      "legacy": 0,
+      "m_arrival_minute": 885,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:47:00",
+      "legacy": 0,
+      "m_arrival_minute": 827,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-04-02-73100-CE",
+      "date": "2026-04-02",
+      "index": "SENSEX",
+      "intent": "2026-04-02 13:49:00",
+      "legacy": 0,
+      "m_arrival_minute": 829,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "BUY",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 14:56:00",
+      "legacy": 0,
+      "m_arrival_minute": 896,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    },
+    {
+      "action": "SELL",
+      "arm": "adverse",
+      "contract": "SENSEX-2026-10-01-72100-CE",
+      "date": "2026-10-01",
+      "index": "SENSEX",
+      "intent": "2026-10-01 15:01:00",
+      "legacy": 0,
+      "m_arrival_minute": 901,
+      "matched": [],
+      "source": "L",
+      "strict": []
+    }
+  ],
+  "strict": 20,
+  "strict_distinct_bars": 44,
+  "tails": "Option coverage through deadline. No actual depth or complete source lifecycle certified.",
+  "unique_clocks": 8
+}
