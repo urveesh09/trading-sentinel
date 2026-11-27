@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_DELIVERY -->
+## research: deliver verified EN446–EN460 expiry results
+
+Read REPORT.md, LESSONS.md, CHECKPOINT.md and delivery.json in docs/research/simulation/2026-11-27-expiry-en446/. All 88 primary cells have a supported-stage outcome and each of the fifteen families has its own result commit. The archived baseline, independent verification, ATM controls and noncompeting shared-wallet replay supplied no forward nomination.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_VERIFIED_PRIMARY -->
 ## research: verify EN446–EN460 primary ledgers and comparisons
 

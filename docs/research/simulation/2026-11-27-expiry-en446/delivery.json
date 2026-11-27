@@ -1,0 +1,298 @@
+{
+  "base": "271f10d7",
+  "branch": "codex/production-correction-hedge-p0",
+  "model_universe_dates": {
+    "NIFTY": 197,
+    "SENSEX": 63
+  },
+  "stage": "LOCAL_RESEARCH_DELIVERED",
+  "production_sha": "55b5e9422d0262091719042daf4a72dbe9c94d6c",
+  "pushed": false,
+  "deployed": false,
+  "nomination": null,
+  "tests": {
+    "passed": 23,
+    "inherited_seeded_transitions": 19515
+  },
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.5.2"
+  },
+  "families": {
+    "EN446": {
+      "result_commit": "81bae7c960961aed693e01f8ff91ae07c5abe5e2",
+      "primary_cells": [
+        "EN446:0001",
+        "EN446:0002",
+        "EN446:0003",
+        "EN446:0004",
+        "EN446:0005",
+        "EN446:0006"
+      ],
+      "stage": "REPAIRED_AND_EVALUATED",
+      "report": "EN446.md"
+    },
+    "EN447": {
+      "result_commit": "737c9aae8fed0a2e10d744d155d13fa4c9181e32",
+      "primary_cells": [
+        "EN447:0001",
+        "EN447:0002",
+        "EN447:0003",
+        "EN447:0004",
+        "EN447:0005",
+        "EN447:0006"
+      ],
+      "stage": "LEGAL_HINDSIGHT_DIAGNOSTIC",
+      "report": "EN447.md"
+    },
+    "EN448": {
+      "result_commit": "4d11f1c2f38ac01dfee130061fd7c4580a6a7de6",
+      "primary_cells": [
+        "EN448:0001",
+        "EN448:0002",
+        "EN448:0003",
+        "EN448:0004",
+        "EN448:0005",
+        "EN448:0006"
+      ],
+      "stage": "LEARNED_EVALUATION",
+      "report": "EN448.md"
+    },
+    "EN449": {
+      "result_commit": "4d7eb64c5eb449587db83ca0db5a857df33da940",
+      "primary_cells": [
+        "EN449:0001",
+        "EN449:0002",
+        "EN449:0003",
+        "EN449:0004",
+        "EN449:0005",
+        "EN449:0006"
+      ],
+      "stage": "FUNDED_HISTORICAL_FAILURE",
+      "report": "EN449.md"
+    },
+    "EN450": {
+      "result_commit": "3b0aae152ca14d259f2c572b9aa12ae2c7bb1ecc",
+      "primary_cells": [
+        "EN450:0001",
+        "EN450:0002",
+        "EN450:0003",
+        "EN450:0004",
+        "EN450:0005",
+        "EN450:0006"
+      ],
+      "stage": "CONTROL_ALIASES_AND_EXECUTION_LIMITS",
+      "report": "EN450.md"
+    },
+    "EN451": {
+      "result_commit": "12ed832647789a86ce8a519455b22dcf61369bdf",
+      "primary_cells": [
+        "EN451:0001",
+        "EN451:0002",
+        "EN451:0003",
+        "EN451:0004",
+        "EN451:0005",
+        "EN451:0006"
+      ],
+      "stage": "DATA_BLOCKED",
+      "report": "EN451.md"
+    },
+    "EN452": {
+      "result_commit": "970c552727bed2340538b62ee89d3c212c6b67f6",
+      "primary_cells": [
+        "EN452:0001",
+        "EN452:0002",
+        "EN452:0003",
+        "EN452:0004",
+        "EN452:0005",
+        "EN452:0006"
+      ],
+      "stage": "DATA_BLOCKED",
+      "report": "EN452.md"
+    },
+    "EN453": {
+      "result_commit": "de204df48a0b835c2035a404f0f80dfedf0a4fe3",
+      "primary_cells": [
+        "EN453:0001",
+        "EN453:0002",
+        "EN453:0003",
+        "EN453:0004",
+        "EN453:0005",
+        "EN453:0006"
+      ],
+      "stage": "EARLIER_ECONOMIC_GATE_FAILED",
+      "report": "EN453.md"
+    },
+    "EN454": {
+      "result_commit": "a32100bf36df6ffd7cfb372db62759e84b733aae",
+      "primary_cells": [
+        "EN454:0001",
+        "EN454:0002",
+        "EN454:0003",
+        "EN454:0004",
+        "EN454:0005",
+        "EN454:0006"
+      ],
+      "stage": "PARENT_GATE_BLOCKED",
+      "report": "EN454.md"
+    },
+    "EN455": {
+      "result_commit": "b1fd42c15156b3c2736a1e29adcdf49995bfddf9",
+      "primary_cells": [
+        "EN455:0001",
+        "EN455:0002",
+        "EN455:0003",
+        "EN455:0004",
+        "EN455:0005",
+        "EN455:0006"
+      ],
+      "stage": "PRICE_WALLET_AND_INFORMATION_SUPPORT",
+      "report": "EN455.md"
+    },
+    "EN456": {
+      "result_commit": "3af101c1ede3d0c4661d905dd045b52b1c7070a2",
+      "primary_cells": [
+        "EN456:0001",
+        "EN456:0002",
+        "EN456:0003",
+        "EN456:0004"
+      ],
+      "stage": "NESTED_POLICY_EVALUATION",
+      "report": "EN456.md"
+    },
+    "EN457": {
+      "result_commit": "f079bd3f153b0b29c44d1ff9deeb7f7d2ff7e81f",
+      "primary_cells": [
+        "EN457:0001",
+        "EN457:0002",
+        "EN457:0003",
+        "EN457:0004",
+        "EN457:0005",
+        "EN457:0006"
+      ],
+      "stage": "FIXED_SOURCE_CALIBRATION",
+      "report": "EN457.md"
+    },
+    "EN458": {
+      "result_commit": "415cf8948c97d49675755831c33c4d6d07e15ae9",
+      "primary_cells": [
+        "EN458:0001",
+        "EN458:0002",
+        "EN458:0003",
+        "EN458:0004",
+        "EN458:0005",
+        "EN458:0006"
+      ],
+      "stage": "PARENT_GATE_BLOCKED",
+      "report": "EN458.md"
+    },
+    "EN459": {
+      "result_commit": "d9b3a8d9a37b36615270e05ed5f84ef3e558352c",
+      "primary_cells": [
+        "EN459:0001",
+        "EN459:0002",
+        "EN459:0003",
+        "EN459:0004",
+        "EN459:0005",
+        "EN459:0006"
+      ],
+      "stage": "CLOCK_FEASIBILITY_AND_PAYOFF_EVALUATION",
+      "report": "EN459.md"
+    },
+    "EN460": {
+      "result_commit": "554674f05ae99721592c01ba1f71b51fc62c22fa",
+      "primary_cells": [
+        "EN460:0001",
+        "EN460:0002",
+        "EN460:0003",
+        "EN460:0004",
+        "EN460:0005",
+        "EN460:0006"
+      ],
+      "stage": "NONCOMPETING_SHARED_WALLET",
+      "report": "EN460.md"
+    }
+  },
+  "files": {
+    "action41.py": "1182a20cfee0d534830046189df0b0042db59108526fa9534db2a8db768fbab3",
+    "anatomy.json": "ea1b98d4252138d95c30e25f1708325526566226c110ffa49e23bad537951641",
+    "ANATOMY.md": "071018a87b7d87778e353c81de53fe6fcd8546189818fb71466fe56dc60d1aac",
+    "anatomy41.py": "b500283bff523b5d2dae4a8c7533dfc00755e46e0bbcc171db1f3af481dc762f",
+    "audit41.py": "bb749e55fb262cfc0cee4c49e9f538ed47113405e3a70a2dd039ca875a948798",
+    "CHECKPOINT.md": "60f94548ee155748d9cfb6a1c1a473f060c6ab94a49f86cab31291c70fdc7481",
+    "common41.py": "23c1e40df88216de154757330ec15c95858a3a605eb31113159a019f7e59521a",
+    "compare41.py": "60969536f30d1177ab7ec8a0d0e9f0818c40c18c66418311fb4bf1980e180ee9",
+    "comparisons-freeze.json": "038ae516b84f69320f283cf7c1dc1132a13bcdd99202fb3543fec77175fb2606",
+    "components-freeze.json": "c498b673d6aca5e85ed857926809e2f07617e51773c246e1e8bc85c9e50dabbe",
+    "components-index.json": "11c2e54f69253e1b63583f9027d54bd7ee2329b01fd74c5f4d53f2f5425c1545",
+    "components-verification.json": "d48eb980c88d8b4e3f3d97e065368b95c9862214e13ec1008b5b85d5ca75d36e",
+    "COMPONENTS.md": "2bc3871e4e6281c968656862a6f2a871cfa2aaaaeded27b1944724661af87118",
+    "components_audit41.py": "21a12e92490e6ecd375f4f446d3099430f1b805539a615c8dba9364d77071100",
+    "controls41.py": "f593fd05bd8788f2001a744705fe1daa4af27258a208e5f63597d04226b37d53",
+    "deterministic-freeze.json": "a4389a1ef61704fb19c9b633668b0877348b104cc926656de1352cd832837bf0",
+    "deterministic-index.json": "6f20315ecdc0ef375a660832c0f572611abdd9cb54c75e68e32e9e29b62da8a1",
+    "deterministic41.py": "5d34d123a23977fbc0033adb54a223699843f674f84aa6b8b7f7595dec93a4a0",
+    "EN446.md": "8a70d237265e4a753c24bb002f5e38909a4de9765c09e2f3932c522110fec213",
+    "EN447.md": "d9cb40972dbf48e10e9f9ce8c2cc40c41ec9035a898051dd4317b0a671273d36",
+    "EN448.md": "484186efce3a7abbe4a66263ff6afa8d32db6a2117901e87c60248d1aee06606",
+    "EN449.md": "12d56bf16433d5eed276694cc819d3386f4d9112178c796f46f86b883cee6bdf",
+    "EN450.md": "6630ca090130b30719cb4da137fe577a082b04d38517bd3938fbe13cf76ad472",
+    "EN451.md": "d2a10e44794104122e1bfa660376e2dc4bddb2f4e0fae41c028fae8108cde3c8",
+    "EN452.md": "259c2285d2ca1ae742be7635034946c149af0592a1bfa99b1eea5cb22f46957b",
+    "EN453.md": "67752a6c5d59fa6758bfb1aae995549b8cad0afb3b1b6c07a81ffc4a92c34328",
+    "EN454.md": "b2a9492bd936d2d52c2e649ed616c9a02952184f97ef79e97cd597ac9a727bc9",
+    "EN455.md": "7f85a8c8d0dfc31cf60fbe013acc1adc62de15b85644738b9fc6e36e23175adc",
+    "EN456.md": "ea317c263cb6397b7db9087954b6b222a866588d8ca623440e65a36c86f45894",
+    "EN457.md": "bf8fea38bd2220c1c0f5ddc76a1b55a5165600a7af4114d867b75d9c527ee2ae",
+    "EN458.md": "722a873db080e21639858114d20e3e1edee3f6d272d3336337ab4d7b4dec062e",
+    "EN459.md": "cf498550276691134ae9fbd81798a74d43fa82f108efd72d93e457228473830a",
+    "EN460.md": "9270aaa99d9a6b1f64a549d83600ae1279125fd0dc74d4fa6effe935e3734dec",
+    "held-freeze.json": "aa908894793cbf68c4cd04c31fafec83c7e2dcefa35a61b67e322f247b426072",
+    "held-index.json": "f4f06d417930c766d2771ef7ce94d207d324218f7ad737bb475968fcfdd75eac",
+    "held41.py": "d604c4fb1f410d7e0611318f30f0bdafa87272e1a39d7195539fd5a8104c506c",
+    "integration-follow-freeze.json": "da7a2815b8e2720a37449e4027d94b89de45218de60c9817f2a9ad5be0debc1b",
+    "integration-follow-index.json": "3d47acfa43784dfea1eb697a881c2d480cfd55f410455678c3fb218cc4b01fcd",
+    "integration-freeze.json": "a258bdbb95f9b4d6bb62091afb49bca32e03b201f14aa89c05cbb66305cab65a",
+    "integration41.py": "8f5ba4e01e0144e027ec50fc76a143130c7299bc461c8054608b0f559a102706",
+    "integration_follow41.py": "ab7279ad96e2ff52c57a9faf6239379bafcce51ce65574f048a20cdcf209d667",
+    "learn-freeze.json": "2aa7af50267c536f9cf3be40801dd3a0e9626f0aa20ffd0d72558ffd55ad72d4",
+    "learn-index.json": "f819d06a925791fea4fe090e21a06fbc1ea639208b984faaf9c08cf342d74f1c",
+    "learn-stress-freeze.json": "e8fd931ac92ad0c93863abb548a02ab271216e1ee115d46dfa5c0bef5218fec3",
+    "learn-stress-index.json": "f94c3b8882c83332697eab5d92e7d8cc2fa4052ba728906752bd215a319b196e",
+    "learn41.py": "318da2215ba6eb364a935d62fc0374c4c025ecd6c21349238e55585e1e640a10",
+    "LESSONS.md": "54a0baafb694a6371576460c9162163bad59069d8f6bc6d7a9a7cd56e448074c",
+    "matched-comparisons.json": "7011d7d1e6a78c6d39addbe2fbec55729203f96cfad8854dd5195a2bd0bc1f8f",
+    "menu-feasibility.json": "4772eb7a4ce5e7ff911eb6b661d7500799ef140e6aa66c04f54b1fca224732c2",
+    "menu-freeze.json": "f5452b0e512fdbef187bd2d2457eafff1e6dfa19134b84dc70f504b42289b4d2",
+    "menu41.py": "2356db047c7571cc39b29e6241184f79277c2a0e7c9107f45c8da00d4cb176d1",
+    "model-verification.json": "debd6b13001720b70376e4184454609cb0c42a3f519ba1a2862851e5f50f23f4",
+    "model_audit41.py": "fda4621229eba5b079fe486d1998a53ed9be5a933dbda10d744d2d5a39124f7b",
+    "policy-freeze.json": "94b9bcaf7f8bec3838c819232d430cfe3083437b2da7ac5b16b25c4af2b64852",
+    "policy-index.json": "49d3778e98b318681ba1a1b40aeeca3534f914b8ecb796fe7bf3123cafb885eb",
+    "policy41.py": "f3aa63dae730699d5f8b2fc6c0d80bc4483210d0509141cad7669fdefca59a3f",
+    "quote-feasibility.json": "76b0d9843585f5ab3a7fe68642ee38d019bbf770dfbe14b34da74ec46de5ae57",
+    "quote41.py": "2de42f66234ea0ebea8c941dd7d9055a451bef0d49b57b7a31b636ba7f1a63f6",
+    "repair-freeze.json": "e6b8aa1dc827079c2f72295b078dc225a7b4d06264cd78c521c5019735d1f14f",
+    "repair-index.json": "2214641ce59a998f92b636a92fae1f25d18c0fb000ce7dd1de2abbbb743d72ab",
+    "repair41.py": "958a971f738494c1dcad186e28193cbbcc66ab3ffae08872e22bf09de21ea5c8",
+    "REPORT.md": "e186c3772a7f50b18687d9ad489a7d375a7bf57b53711c3d203665a52e07e5e1",
+    "session-freeze.json": "b3223bb3f626f464dbf3eaa99f139beab22494d7369630de804c95edf5ba6672",
+    "session-index.json": "b59400ff0fd60170dfe6bc3aa94a85a7b2c7eca711bdfbd5341d9633fe977404",
+    "session41.py": "e257f0fe445df402bd40b5d8775176fa601039719bb665a0d6c0b75b99fc89db",
+    "stress41.py": "0a8e7c6ee711f5d262d33dbe20df9c6106cfa6c94c68691ce5c91a6020b46102",
+    "test_actions41.py": "c44e374fce0925e8f8e1c65d73be3589577804a9ae4e62c69ea6692b71d768b1",
+    "test_held41.py": "f9af1034f4b4637706d5a7d7589b6d15796e2dc8f34f4b3731e5d34069cc5ca7",
+    "test_learn41.py": "4570d90b1ba0c3382faed1c4f7bb78b682255c6a23039b607c9bceec57be4b14",
+    "test_policy41.py": "41055c1fc862fd52d5e3a3c78981b6e7b435c10358a9d17cda58cd78e2c68171",
+    "test_repair41.py": "07f72dea061c63a86dbbe2920d4d4f8fce791778845320f2e8273717b4793120",
+    "test_wait41.py": "42deb6eb42b068e704b2bf65bda58cfca61923cc7a3bcd2a83fc73553e724e39",
+    "unresolved-verification.json": "e52b99e06b7e45493de94a130b90fc92faa4ac063cc8b60863e8cd2e110a2c9d",
+    "unresolved41.py": "e1b26d06e94e6f57834791d7b079dee14aa260445ada891da3dff205bd0d0d8b",
+    "verification.json": "7947174d4673b617b21debcbe5abe3945ab3f1ab67355fdac3e5c085707cc817",
+    "wait-freeze.json": "a1cf9d2166d8e07d9889ed1783724e0f06cf744c3f53e74bd5f04ac2f5ba8f6e",
+    "wait-index.json": "4fb216c7b897e5900be71e4358d7c580a2d64058488e7cedc45cb39207bcfdb8",
+    "wait41.py": "a5d95128c3fea0a82f853b7a97c1fbd4ba68fd74a1a5fa321048b194b4d62b65",
+    "wallet41.py": "5bd22d2326428883ec656a8841ddd069739094dbf88e5b378690d65c98b18013"
+  }
+}
