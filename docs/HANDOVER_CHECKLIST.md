@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN425_RESULT39 -->
+## EN425 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN425.json. The corrected opening window used 151 NIFTY sessions in 2023–25. Active primary opening approaches lost under both fills, and one case produced no funded trade. SENSEX morning data remain unavailable.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN424_RESULT39 -->
 ## EN424 research outcome
 
