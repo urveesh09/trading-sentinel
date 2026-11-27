@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_VERIFIED_PRIMARY -->
+## research: verify EN446–EN460 primary ledgers and comparisons
+
+Independent acceptance checked 342,974 individual day records, 120,183 minute order prices/cash/fees, all 57 unresolved minute tranches, and 486 sampled payoff predictions. The paired output isolates fill selection from common fills and verifies the EN450 direct-control alias.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_COMPONENTS_FREEZE -->
 ## research: freeze ATM and prior recovery component controls
 
