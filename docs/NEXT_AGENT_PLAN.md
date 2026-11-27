@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_ECONOMICS_FREEZE -->
+## freeze EN502 dated P21 controls
+
+EN502 binds identical original policy, actual-lot cohort, both fills, complete physical-unit and tariff ambiguities, both archived full/common controls, and separate fixed-order and regenerated fee stress. EN501 synthetic scoring and EN503 execution coverage are tracked separately.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_EVIDENCE_FREEZE -->
 ## freeze EN501 synthetic qualifications
 

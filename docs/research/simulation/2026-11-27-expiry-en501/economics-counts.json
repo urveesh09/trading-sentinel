@@ -1,0 +1,36 @@
+{
+  "NIFTY": {
+    "common": {
+      "dates": 109,
+      "source_days": 20,
+      "source_intents": 25
+    },
+    "common_fee_stress": {
+      "dates": 109,
+      "source_days": 20,
+      "source_intents": 25
+    },
+    "full": {
+      "dates": 197,
+      "source_days": 37,
+      "source_intents": 46
+    }
+  },
+  "SENSEX": {
+    "common": {
+      "dates": 63,
+      "source_days": 6,
+      "source_intents": 6
+    },
+    "common_fee_stress": {
+      "dates": 63,
+      "source_days": 5,
+      "source_intents": 5
+    },
+    "full": {
+      "dates": 63,
+      "source_days": 6,
+      "source_intents": 6
+    }
+  }
+}
