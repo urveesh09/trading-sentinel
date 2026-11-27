@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN472 -->
+## record EN472 partial native timing case
+
+A single earlier NIFTY diagnostic intention matched genuine one-second bars. Missing exit coverage and the nonfill grid leave the result inconclusive.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN471 -->
 ## record EN471 cross-index synchronization limit
 
