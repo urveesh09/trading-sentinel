@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN456 -->
+## research: record EN456 complete campaign policy outcomes
+
+The four bounded nested policies produced one small NIFTY later block apiece. None was profitable in both fills. SENSEX lacks sixty earlier fit dates.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN455 -->
 ## research: record EN455 waiting outcomes
 
