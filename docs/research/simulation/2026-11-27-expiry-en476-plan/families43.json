@@ -1,0 +1,386 @@
+{
+  "baseline": "da24b3c1",
+  "status": "PROPOSAL_NOT_SCORED",
+  "maximum_primary_contrasts": 40,
+  "evidence_contract": "PROTOCOL43.md",
+  "specification": "FAMILIES43.md",
+  "families": [
+    {
+      "id": "EN476",
+      "title": "Historical economic basis",
+      "kind": "VALIDITY",
+      "requires": [],
+      "cells": [
+        {
+          "id": "EN476:0001",
+          "parameters": {
+            "lot_basis": "NORMALIZED",
+            "tariff_basis": "NORMALIZED"
+          }
+        },
+        {
+          "id": "EN476:0002",
+          "parameters": {
+            "lot_basis": "NORMALIZED",
+            "tariff_basis": "DATED"
+          }
+        },
+        {
+          "id": "EN476:0003",
+          "parameters": {
+            "lot_basis": "DATED",
+            "tariff_basis": "NORMALIZED"
+          }
+        },
+        {
+          "id": "EN476:0004",
+          "parameters": {
+            "lot_basis": "DATED",
+            "tariff_basis": "DATED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN477",
+      "title": "Known-answer pipeline challenge",
+      "kind": "FALSIFICATION",
+      "requires": [],
+      "cells": [
+        {
+          "id": "EN477:0001",
+          "parameters": {
+            "world": "NULL"
+          }
+        },
+        {
+          "id": "EN477:0002",
+          "parameters": {
+            "world": "MODERATE_PAID_EDGE"
+          }
+        },
+        {
+          "id": "EN477:0003",
+          "parameters": {
+            "world": "RARE_CONVEX_EDGE"
+          }
+        },
+        {
+          "id": "EN477:0004",
+          "parameters": {
+            "world": "CONTEMPORANEOUS_ONLY"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN478",
+      "title": "Source versus management kernel",
+      "kind": "ATTRIBUTION",
+      "requires": [
+        476,
+        477
+      ],
+      "cells": [
+        {
+          "id": "EN478:0001",
+          "parameters": {
+            "source": "P21",
+            "exit_kernel": "P21"
+          }
+        },
+        {
+          "id": "EN478:0002",
+          "parameters": {
+            "source": "P21",
+            "exit_kernel": "B"
+          }
+        },
+        {
+          "id": "EN478:0003",
+          "parameters": {
+            "source": "B",
+            "exit_kernel": "P21"
+          }
+        },
+        {
+          "id": "EN478:0004",
+          "parameters": {
+            "source": "B",
+            "exit_kernel": "B"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN479",
+      "title": "Sparse-source gate power",
+      "kind": "SELECTION_DESIGN",
+      "requires": [
+        477
+      ],
+      "cells": [
+        {
+          "id": "EN479:0001",
+          "parameters": {
+            "gate": "CALENDAR10_LEGACY"
+          }
+        },
+        {
+          "id": "EN479:0002",
+          "parameters": {
+            "gate": "CALENDAR60"
+          }
+        },
+        {
+          "id": "EN479:0003",
+          "parameters": {
+            "gate": "EVENT5_CAP120"
+          }
+        },
+        {
+          "id": "EN479:0004",
+          "parameters": {
+            "gate": "EVENT10_CAP120"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN480",
+      "title": "Executable reference transfer",
+      "kind": "EXECUTION_VALIDATION",
+      "requires": [
+        476
+      ],
+      "cells": [
+        {
+          "id": "EN480:0001",
+          "parameters": {
+            "source": "B",
+            "order": "IMMEDIATE_MARKETABLE_LIMIT"
+          }
+        },
+        {
+          "id": "EN480:0002",
+          "parameters": {
+            "source": "B",
+            "order": "ORIGINAL_SOURCE_CAP"
+          }
+        },
+        {
+          "id": "EN480:0003",
+          "parameters": {
+            "source": "L",
+            "order": "IMMEDIATE_MARKETABLE_LIMIT"
+          }
+        },
+        {
+          "id": "EN480:0004",
+          "parameters": {
+            "source": "L",
+            "order": "ORIGINAL_SOURCE_CAP"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN481",
+      "title": "Received constituent innovations",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        476,
+        477
+      ],
+      "cells": [
+        {
+          "id": "EN481:0001",
+          "parameters": {
+            "basket": "DATED_WEIGHTS",
+            "seconds": 30
+          }
+        },
+        {
+          "id": "EN481:0002",
+          "parameters": {
+            "basket": "DATED_WEIGHTS",
+            "seconds": 60
+          }
+        },
+        {
+          "id": "EN481:0003",
+          "parameters": {
+            "basket": "FIXED_TOP10",
+            "seconds": 30
+          }
+        },
+        {
+          "id": "EN481:0004",
+          "parameters": {
+            "basket": "FIXED_TOP10",
+            "seconds": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN482",
+      "title": "Received option residual repricing",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        476,
+        477
+      ],
+      "cells": [
+        {
+          "id": "EN482:0001",
+          "parameters": {
+            "statistic": "PARITY_FORWARD_INNOVATION",
+            "max_age_seconds": 2
+          }
+        },
+        {
+          "id": "EN482:0002",
+          "parameters": {
+            "statistic": "PARITY_FORWARD_INNOVATION",
+            "max_age_seconds": 5
+          }
+        },
+        {
+          "id": "EN482:0003",
+          "parameters": {
+            "statistic": "PEER_PREMIUM_RESIDUAL",
+            "max_age_seconds": 2
+          }
+        },
+        {
+          "id": "EN482:0004",
+          "parameters": {
+            "statistic": "PEER_PREMIUM_RESIDUAL",
+            "max_age_seconds": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN483",
+      "title": "Information after price impact",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        476,
+        477
+      ],
+      "cells": [
+        {
+          "id": "EN483:0001",
+          "parameters": {
+            "window_seconds": 5,
+            "input": "FUTURES_SAMPLED_OFI"
+          }
+        },
+        {
+          "id": "EN483:0002",
+          "parameters": {
+            "window_seconds": 5,
+            "input": "FUTURES_OFI_PLUS_OPTION_RESIDUAL"
+          }
+        },
+        {
+          "id": "EN483:0003",
+          "parameters": {
+            "window_seconds": 15,
+            "input": "FUTURES_SAMPLED_OFI"
+          }
+        },
+        {
+          "id": "EN483:0004",
+          "parameters": {
+            "window_seconds": 15,
+            "input": "FUTURES_OFI_PLUS_OPTION_RESIDUAL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN484",
+      "title": "New-information continuation management",
+      "kind": "CONDITIONAL_MANAGEMENT",
+      "requires": [
+        477
+      ],
+      "cells": [
+        {
+          "id": "EN484:0001",
+          "parameters": {
+            "horizon_minutes": 1,
+            "input": "SUPPORTED_EN482"
+          }
+        },
+        {
+          "id": "EN484:0002",
+          "parameters": {
+            "horizon_minutes": 1,
+            "input": "SUPPORTED_EN483"
+          }
+        },
+        {
+          "id": "EN484:0003",
+          "parameters": {
+            "horizon_minutes": 3,
+            "input": "SUPPORTED_EN482"
+          }
+        },
+        {
+          "id": "EN484:0004",
+          "parameters": {
+            "horizon_minutes": 3,
+            "input": "SUPPORTED_EN483"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN485",
+      "title": "Single-wallet prospective challenge",
+      "kind": "CONDITIONAL_INTEGRATION",
+      "requires": [
+        476,
+        477,
+        480
+      ],
+      "cells": [
+        {
+          "id": "EN485:0001",
+          "parameters": {
+            "policy": "AUDITED_B_ONLY"
+          }
+        },
+        {
+          "id": "EN485:0002",
+          "parameters": {
+            "policy": "ELIGIBLE_SOURCE_ONLY"
+          }
+        },
+        {
+          "id": "EN485:0003",
+          "parameters": {
+            "policy": "SHARED_FIFO"
+          }
+        },
+        {
+          "id": "EN485:0004",
+          "parameters": {
+            "policy": "SHARED_B_RESERVED"
+          }
+        }
+      ]
+    }
+  ],
+  "management_requires_supported_new_input": true,
+  "not_ten_new_alphas": true,
+  "previously_blocked_research_continuations": [
+    "EN481",
+    "EN482",
+    "EN483"
+  ]
+}

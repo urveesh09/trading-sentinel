@@ -1,0 +1,23 @@
+{
+  "baseline": "da24b3c1",
+  "scope": "DEV_REVIEW_AND_PROPOSAL_NO_CANDIDATE_SCORE",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "audit43.json": "1111e76e1252a8278780285c15d915360080b92f06ae87300b3099b55e789ec3",
+    "audit43.py": "0b7c92704ae2beaca4af3f762d6129eda952e69c81219c84480bdee72cd79282",
+    "BANNER43.md": "14d44160e855002bce2124b5eca35b4cade75493e92327f2d75f95a25b123ebd",
+    "build_registry43.py": "c03c16c2758d6aa6fea87f2cf469ae0f78e5f39692109484bdb1558658243b19",
+    "check_claims43.py": "ced378fd57330eb5830ee3cf9c044c9257b0a11ab625e960ab4840f918a44d8a",
+    "claims43.json": "66b1ca1250f16440c6a6f2d9f41c841f1983f721aa402b0f41888aab98cbe11a",
+    "families43.json": "8068d1d3c4e25c41b75fd6382ee9033a3d9bce0d55bff1ceb4a82f27edeb10d9",
+    "FAMILIES43.md": "20f1b44957dea8c982c9a3d4de66fa18a91d6ba6db7f3b0d6ced5023c9b7a2b0",
+    "LINEAGE43.md": "eb4671204644a7f180e51f005752f07fa3bdd0b2fa9ffbb3a3b25065651c37a2",
+    "PLAN_SLICE.md": "e752caad822064fe5bd9ec54c1f42990c3a9ed502c11e0061f154179be3c1a64",
+    "PROTOCOL43.md": "632a866d91c336517f6a0ea092bf6a0ba9782a84e200db20c2fe81a9077ba14e",
+    "README.md": "f90808111fe17c7083f1af745600efca4af60ef0766b674cbf1ea81fd48917ae",
+    "REVIEW43.md": "f6d68b0ceb0a18355d9182aa8265a41a076672f6e59ccea7ec6f2564f05457c4",
+    "SOURCES43.md": "a02f246469aa82a1487859753d3719fbcda49f67943f5a155f1fb5ae0cdebe79",
+    "validate43.py": "e53a5a4e9f081d4f70cec47f59e65f04f5d2a536c1a810152a13d58a7024f7ac",
+    "VERIFICATION43.md": "e62eeb76ba4acb905012da323e876f5d6e432720ee6935aa3134a85c7bbcb861"
+  }
+}

@@ -1,0 +1,1404 @@
+{
+  "alias_records": 54,
+  "archive_members": 153,
+  "archive_sha256": "818dd086089d19051f5990723f190e03581f04177f7d5b7c26582d054ea2fce4",
+  "baseline": "da24b3c1ce3726b7ce31f4b021707844458f1db8",
+  "checks": {
+    "day_cash_identities": 345984,
+    "order_cash_steps": 133982,
+    "path_net_sums": 10520
+  },
+  "dated_economics_verified": false,
+  "delivery_files": 69,
+  "drift_samples": 24,
+  "flagged_ar_samples": 2,
+  "headline": {
+    "SENSEX|EN461:0001": {
+      "file": "priority-164ec46205e1de2fcda5286f.json.gz",
+      "fixed_intents": {
+        "FLOOR20000": {
+          "adverse": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 47903.666666666664,
+            "average_win": 158263.8,
+            "before_fees": 692400,
+            "by_year": {
+              "2025": 0,
+              "2026": 647608
+            },
+            "campaigns": 8,
+            "dd": 254571,
+            "ending_cash": 3323804,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44792,
+            "funded_dates": 4,
+            "gross_loss": -143711,
+            "gross_profit": 791319,
+            "loss_dates": 0,
+            "net": 647608,
+            "orders": 16,
+            "realized_break_even_rate": 0.23235318084456907,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 323804,
+            "win_dates": 4,
+            "without_top": {
+              "1": 341995,
+              "2": 71470,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "missing_exit": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "ordinary": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 98213.66666666667,
+            "average_win": 123300.5,
+            "before_fees": 216700,
+            "by_year": {
+              "2025": 0,
+              "2026": 150521
+            },
+            "campaigns": 12,
+            "dd": 557129,
+            "ending_cash": 2882577,
+            "exits": {
+              "LOSS": 9,
+              "TIME": 3
+            },
+            "expenses": 66179,
+            "funded_dates": 4,
+            "gross_loss": -589282,
+            "gross_profit": 739803,
+            "loss_dates": 1,
+            "net": 150521,
+            "orders": 24,
+            "realized_break_even_rate": 0.44337420104808944,
+            "realized_win_rate": 0.5,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 267944,
+            "win_dates": 3,
+            "without_top": {
+              "1": -149615,
+              "2": -315315,
+              "5": -385367
+            },
+            "worst": -385367,
+            "worst_decile": -55052.42857142857
+          },
+          "sale_delay": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "writeoff": {
+            "actions": {
+              "ATTEMPT": 3,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 15
+            },
+            "average_loss": null,
+            "average_win": null,
+            "before_fees": -339000,
+            "by_year": {
+              "2025": 0,
+              "2026": -341501
+            },
+            "campaigns": 1,
+            "dd": 857117,
+            "ending_cash": 2658499,
+            "exits": {},
+            "expenses": 2501,
+            "funded_dates": 1,
+            "gross_loss": 0,
+            "gross_profit": 0,
+            "loss_dates": 1,
+            "net": -341501,
+            "orders": 1,
+            "realized_break_even_rate": null,
+            "realized_win_rate": null,
+            "target_fill_minus_decision": null,
+            "unresolved": 1,
+            "unresolved_paid": 341501,
+            "vault": 0,
+            "win_dates": 0,
+            "without_top": {
+              "1": -341501,
+              "2": -341501,
+              "5": -341501
+            },
+            "worst": -341501,
+            "worst_decile": -48785.857142857145
+          }
+        },
+        "PRIMARY": {
+          "adverse": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 47903.666666666664,
+            "average_win": 158263.8,
+            "before_fees": 692400,
+            "by_year": {
+              "2025": 0,
+              "2026": 647608
+            },
+            "campaigns": 8,
+            "dd": 254571,
+            "ending_cash": 3323804,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44792,
+            "funded_dates": 4,
+            "gross_loss": -143711,
+            "gross_profit": 791319,
+            "loss_dates": 0,
+            "net": 647608,
+            "orders": 16,
+            "realized_break_even_rate": 0.23235318084456907,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 323804,
+            "win_dates": 4,
+            "without_top": {
+              "1": 341995,
+              "2": 71470,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "missing_exit": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "ordinary": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 98213.66666666667,
+            "average_win": 123300.5,
+            "before_fees": 216700,
+            "by_year": {
+              "2025": 0,
+              "2026": 150521
+            },
+            "campaigns": 12,
+            "dd": 557129,
+            "ending_cash": 2882577,
+            "exits": {
+              "LOSS": 9,
+              "TIME": 3
+            },
+            "expenses": 66179,
+            "funded_dates": 4,
+            "gross_loss": -589282,
+            "gross_profit": 739803,
+            "loss_dates": 1,
+            "net": 150521,
+            "orders": 24,
+            "realized_break_even_rate": 0.44337420104808944,
+            "realized_win_rate": 0.5,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 267944,
+            "win_dates": 3,
+            "without_top": {
+              "1": -149615,
+              "2": -315315,
+              "5": -385367
+            },
+            "worst": -385367,
+            "worst_decile": -55052.42857142857
+          },
+          "sale_delay": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "writeoff": {
+            "actions": {
+              "ATTEMPT": 3,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 15
+            },
+            "average_loss": null,
+            "average_win": null,
+            "before_fees": -339000,
+            "by_year": {
+              "2025": 0,
+              "2026": -341501
+            },
+            "campaigns": 1,
+            "dd": 857117,
+            "ending_cash": 2658499,
+            "exits": {},
+            "expenses": 2501,
+            "funded_dates": 1,
+            "gross_loss": 0,
+            "gross_profit": 0,
+            "loss_dates": 1,
+            "net": -341501,
+            "orders": 1,
+            "realized_break_even_rate": null,
+            "realized_win_rate": null,
+            "target_fill_minus_decision": null,
+            "unresolved": 1,
+            "unresolved_paid": 341501,
+            "vault": 0,
+            "win_dates": 0,
+            "without_top": {
+              "1": -341501,
+              "2": -341501,
+              "5": -341501
+            },
+            "worst": -341501,
+            "worst_decile": -48785.857142857145
+          }
+        }
+      },
+      "legacy_intents": {
+        "FLOOR20000": {
+          "adverse": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 47903.666666666664,
+            "average_win": 158263.8,
+            "before_fees": 692400,
+            "by_year": {
+              "2025": 0,
+              "2026": 647608
+            },
+            "campaigns": 8,
+            "dd": 254571,
+            "ending_cash": 3323804,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44792,
+            "funded_dates": 4,
+            "gross_loss": -143711,
+            "gross_profit": 791319,
+            "loss_dates": 0,
+            "net": 647608,
+            "orders": 16,
+            "realized_break_even_rate": 0.23235318084456907,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 323804,
+            "win_dates": 4,
+            "without_top": {
+              "1": 341995,
+              "2": 71470,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "missing_exit": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "ordinary": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 98213.66666666667,
+            "average_win": 123300.5,
+            "before_fees": 216700,
+            "by_year": {
+              "2025": 0,
+              "2026": 150521
+            },
+            "campaigns": 12,
+            "dd": 557129,
+            "ending_cash": 2882577,
+            "exits": {
+              "LOSS": 9,
+              "TIME": 3
+            },
+            "expenses": 66179,
+            "funded_dates": 4,
+            "gross_loss": -589282,
+            "gross_profit": 739803,
+            "loss_dates": 1,
+            "net": 150521,
+            "orders": 24,
+            "realized_break_even_rate": 0.44337420104808944,
+            "realized_win_rate": 0.5,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 267944,
+            "win_dates": 3,
+            "without_top": {
+              "1": -149615,
+              "2": -315315,
+              "5": -385367
+            },
+            "worst": -385367,
+            "worst_decile": -55052.42857142857
+          },
+          "sale_delay": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "writeoff": {
+            "actions": {
+              "ATTEMPT": 3,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 15
+            },
+            "average_loss": null,
+            "average_win": null,
+            "before_fees": -339000,
+            "by_year": {
+              "2025": 0,
+              "2026": -341501
+            },
+            "campaigns": 1,
+            "dd": 857117,
+            "ending_cash": 2658499,
+            "exits": {},
+            "expenses": 2501,
+            "funded_dates": 1,
+            "gross_loss": 0,
+            "gross_profit": 0,
+            "loss_dates": 1,
+            "net": -341501,
+            "orders": 1,
+            "realized_break_even_rate": null,
+            "realized_win_rate": null,
+            "target_fill_minus_decision": null,
+            "unresolved": 1,
+            "unresolved_paid": 341501,
+            "vault": 0,
+            "win_dates": 0,
+            "without_top": {
+              "1": -341501,
+              "2": -341501,
+              "5": -341501
+            },
+            "worst": -341501,
+            "worst_decile": -48785.857142857145
+          }
+        },
+        "PRIMARY": {
+          "adverse": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 47903.666666666664,
+            "average_win": 158263.8,
+            "before_fees": 692400,
+            "by_year": {
+              "2025": 0,
+              "2026": 647608
+            },
+            "campaigns": 8,
+            "dd": 254571,
+            "ending_cash": 3323804,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44792,
+            "funded_dates": 4,
+            "gross_loss": -143711,
+            "gross_profit": 791319,
+            "loss_dates": 0,
+            "net": 647608,
+            "orders": 16,
+            "realized_break_even_rate": 0.23235318084456907,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 323804,
+            "win_dates": 4,
+            "without_top": {
+              "1": 341995,
+              "2": 71470,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "missing_exit": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "ordinary": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 98213.66666666667,
+            "average_win": 123300.5,
+            "before_fees": 216700,
+            "by_year": {
+              "2025": 0,
+              "2026": 150521
+            },
+            "campaigns": 12,
+            "dd": 557129,
+            "ending_cash": 2882577,
+            "exits": {
+              "LOSS": 9,
+              "TIME": 3
+            },
+            "expenses": 66179,
+            "funded_dates": 4,
+            "gross_loss": -589282,
+            "gross_profit": 739803,
+            "loss_dates": 1,
+            "net": 150521,
+            "orders": 24,
+            "realized_break_even_rate": 0.44337420104808944,
+            "realized_win_rate": 0.5,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 267944,
+            "win_dates": 3,
+            "without_top": {
+              "1": -149615,
+              "2": -315315,
+              "5": -385367
+            },
+            "worst": -385367,
+            "worst_decile": -55052.42857142857
+          },
+          "sale_delay": {
+            "actions": {
+              "ATTEMPT": 14,
+              "NONFILL": 6,
+              "RISK_OR_SLOT": 4
+            },
+            "average_loss": 67333.66666666667,
+            "average_win": 164631.6,
+            "before_fees": 665900,
+            "by_year": {
+              "2025": 0,
+              "2026": 621157
+            },
+            "campaigns": 8,
+            "dd": 281919,
+            "ending_cash": 3310579,
+            "exits": {
+              "LOSS": 4,
+              "TIME": 4
+            },
+            "expenses": 44743,
+            "funded_dates": 4,
+            "gross_loss": -202001,
+            "gross_profit": 823158,
+            "loss_dates": 0,
+            "net": 621157,
+            "orders": 16,
+            "realized_break_even_rate": 0.29027477964373405,
+            "realized_win_rate": 0.625,
+            "target_fill_minus_decision": null,
+            "unresolved": 0,
+            "unresolved_paid": 0,
+            "vault": 310578,
+            "win_dates": 4,
+            "without_top": {
+              "1": 351676,
+              "2": 82549,
+              "5": 0
+            },
+            "worst": 0,
+            "worst_decile": 0
+          },
+          "writeoff": {
+            "actions": {
+              "ATTEMPT": 3,
+              "NONFILL": 2,
+              "RISK_OR_SLOT": 15
+            },
+            "average_loss": null,
+            "average_win": null,
+            "before_fees": -339000,
+            "by_year": {
+              "2025": 0,
+              "2026": -341501
+            },
+            "campaigns": 1,
+            "dd": 857117,
+            "ending_cash": 2658499,
+            "exits": {},
+            "expenses": 2501,
+            "funded_dates": 1,
+            "gross_loss": 0,
+            "gross_profit": 0,
+            "loss_dates": 1,
+            "net": -341501,
+            "orders": 1,
+            "realized_break_even_rate": null,
+            "realized_win_rate": null,
+            "target_fill_minus_decision": null,
+            "unresolved": 1,
+            "unresolved_paid": 341501,
+            "vault": 0,
+            "win_dates": 0,
+            "without_top": {
+              "1": -341501,
+              "2": -341501,
+              "5": -341501
+            },
+            "worst": -341501,
+            "worst_decile": -48785.857142857145
+          }
+        }
+      },
+      "refit": {
+        "by_side": {
+          "-1": {
+            "actions": 80,
+            "mean_abs_error": [
+              63411.76807952918,
+              50239.92054998681
+            ],
+            "selected": 18,
+            "selected_action_net": [
+              321483.0,
+              85908.0
+            ]
+          },
+          "1": {
+            "actions": 80,
+            "mean_abs_error": [
+              60742.30430615982,
+              43488.30791050401
+            ],
+            "selected": 12,
+            "selected_action_net": [
+              -186447.0,
+              -76151.0
+            ]
+          }
+        },
+        "gates": {
+          "ECONOMICALLY_ADMITTED": 1,
+          "INCONCLUSIVE_FIT_SUPPORT": 1,
+          "SELECTED_BUT_NEGATIVE": 2
+        },
+        "paths": {
+          "ADMITTED": {
+            "FLOOR20000": {
+              "adverse": {
+                "actions": {
+                  "ATTEMPT": 18,
+                  "NONFILL": 8,
+                  "RISK_OR_SLOT": 3
+                },
+                "average_loss": 47515.57142857143,
+                "average_win": 150937.66666666666,
+                "before_fees": 175700,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 120204
+                },
+                "campaigns": 10,
+                "dd": 290555,
+                "ending_cash": 3010644,
+                "exits": {
+                  "LOSS": 6,
+                  "TIME": 4
+                },
+                "expenses": 55496,
+                "funded_dates": 4,
+                "gross_loss": -332609,
+                "gross_profit": 452813,
+                "loss_dates": 2,
+                "net": 120204,
+                "orders": 20,
+                "realized_break_even_rate": 0.23942955975235142,
+                "realized_win_rate": 0.3,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 109560,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -73426,
+                  "2": -98917,
+                  "5": -98917
+                },
+                "worst": -67612,
+                "worst_decile": -14131
+              },
+              "ordinary": {
+                "actions": {
+                  "ATTEMPT": 14,
+                  "NONFILL": 1,
+                  "RISK_OR_SLOT": 7
+                },
+                "average_loss": 42271,
+                "average_win": 99294.2,
+                "before_fees": 230400,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 158303
+                },
+                "campaigns": 13,
+                "dd": 294221,
+                "ending_cash": 3013924,
+                "exits": {
+                  "LOSS": 7,
+                  "TIME": 6
+                },
+                "expenses": 72097,
+                "funded_dates": 4,
+                "gross_loss": -338168,
+                "gross_profit": 496471,
+                "loss_dates": 2,
+                "net": 158303,
+                "orders": 26,
+                "realized_break_even_rate": 0.2985973954050854,
+                "realized_win_rate": 0.38461538461538464,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 144379,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -63501,
+                  "2": -130456,
+                  "5": -130456
+                },
+                "worst": -103102,
+                "worst_decile": -18636.571428571428
+              }
+            },
+            "PRIMARY": {
+              "adverse": {
+                "actions": {
+                  "ATTEMPT": 18,
+                  "NONFILL": 8,
+                  "RISK_OR_SLOT": 3
+                },
+                "average_loss": 47515.57142857143,
+                "average_win": 150937.66666666666,
+                "before_fees": 175700,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 120204
+                },
+                "campaigns": 10,
+                "dd": 290555,
+                "ending_cash": 3010644,
+                "exits": {
+                  "LOSS": 6,
+                  "TIME": 4
+                },
+                "expenses": 55496,
+                "funded_dates": 4,
+                "gross_loss": -332609,
+                "gross_profit": 452813,
+                "loss_dates": 2,
+                "net": 120204,
+                "orders": 20,
+                "realized_break_even_rate": 0.23942955975235142,
+                "realized_win_rate": 0.3,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 109560,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -73426,
+                  "2": -98917,
+                  "5": -98917
+                },
+                "worst": -67612,
+                "worst_decile": -14131
+              },
+              "ordinary": {
+                "actions": {
+                  "ATTEMPT": 14,
+                  "NONFILL": 1,
+                  "RISK_OR_SLOT": 7
+                },
+                "average_loss": 42271,
+                "average_win": 99294.2,
+                "before_fees": 230400,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 158303
+                },
+                "campaigns": 13,
+                "dd": 294221,
+                "ending_cash": 3013924,
+                "exits": {
+                  "LOSS": 7,
+                  "TIME": 6
+                },
+                "expenses": 72097,
+                "funded_dates": 4,
+                "gross_loss": -338168,
+                "gross_profit": 496471,
+                "loss_dates": 2,
+                "net": 158303,
+                "orders": 26,
+                "realized_break_even_rate": 0.2985973954050854,
+                "realized_win_rate": 0.38461538461538464,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 144379,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -63501,
+                  "2": -130456,
+                  "5": -130456
+                },
+                "worst": -103102,
+                "worst_decile": -18636.571428571428
+              }
+            }
+          },
+          "MECHANISM": {
+            "FLOOR20000": {
+              "adverse": {
+                "actions": {
+                  "ATTEMPT": 25,
+                  "NONFILL": 9,
+                  "RISK_OR_SLOT": 5
+                },
+                "average_loss": 40561.083333333336,
+                "average_win": 113987.25,
+                "before_fees": 56700,
+                "by_year": {
+                  "2025": 0,
+                  "2026": -30784
+                },
+                "campaigns": 16,
+                "dd": 320173,
+                "ending_cash": 2859656,
+                "exits": {
+                  "LOSS": 10,
+                  "TIME": 6
+                },
+                "expenses": 87484,
+                "funded_dates": 6,
+                "gross_loss": -486733,
+                "gross_profit": 455949,
+                "loss_dates": 4,
+                "net": -30784,
+                "orders": 32,
+                "realized_break_even_rate": 0.26244917986821814,
+                "realized_win_rate": 0.25,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 109560,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -224414,
+                  "2": -249905,
+                  "5": -249905
+                },
+                "worst": -111103,
+                "worst_decile": -35700.71428571428
+              },
+              "ordinary": {
+                "actions": {
+                  "ATTEMPT": 21,
+                  "NONFILL": 2,
+                  "RISK_OR_SLOT": 9
+                },
+                "average_loss": 40857.416666666664,
+                "average_win": 72737,
+                "before_fees": 123000,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 18870
+                },
+                "campaigns": 19,
+                "dd": 338659,
+                "ending_cash": 2874491,
+                "exits": {
+                  "LOSS": 11,
+                  "TIME": 8
+                },
+                "expenses": 104130,
+                "funded_dates": 6,
+                "gross_loss": -490289,
+                "gross_profit": 509159,
+                "loss_dates": 4,
+                "net": 18870,
+                "orders": 38,
+                "realized_break_even_rate": 0.3596780358189553,
+                "realized_win_rate": 0.3684210526315789,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 144379,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -202934,
+                  "2": -269889,
+                  "5": -269889
+                },
+                "worst": -107643,
+                "worst_decile": -38555.57142857143
+              }
+            },
+            "PRIMARY": {
+              "adverse": {
+                "actions": {
+                  "ATTEMPT": 25,
+                  "NONFILL": 9,
+                  "RISK_OR_SLOT": 5
+                },
+                "average_loss": 40561.083333333336,
+                "average_win": 113987.25,
+                "before_fees": 56700,
+                "by_year": {
+                  "2025": 0,
+                  "2026": -30784
+                },
+                "campaigns": 16,
+                "dd": 320173,
+                "ending_cash": 2859656,
+                "exits": {
+                  "LOSS": 10,
+                  "TIME": 6
+                },
+                "expenses": 87484,
+                "funded_dates": 6,
+                "gross_loss": -486733,
+                "gross_profit": 455949,
+                "loss_dates": 4,
+                "net": -30784,
+                "orders": 32,
+                "realized_break_even_rate": 0.26244917986821814,
+                "realized_win_rate": 0.25,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 109560,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -224414,
+                  "2": -249905,
+                  "5": -249905
+                },
+                "worst": -111103,
+                "worst_decile": -35700.71428571428
+              },
+              "ordinary": {
+                "actions": {
+                  "ATTEMPT": 21,
+                  "NONFILL": 2,
+                  "RISK_OR_SLOT": 9
+                },
+                "average_loss": 40857.416666666664,
+                "average_win": 72737,
+                "before_fees": 123000,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 18870
+                },
+                "campaigns": 19,
+                "dd": 338659,
+                "ending_cash": 2874491,
+                "exits": {
+                  "LOSS": 11,
+                  "TIME": 8
+                },
+                "expenses": 104130,
+                "funded_dates": 6,
+                "gross_loss": -490289,
+                "gross_profit": 509159,
+                "loss_dates": 4,
+                "net": 18870,
+                "orders": 38,
+                "realized_break_even_rate": 0.3596780358189553,
+                "realized_win_rate": 0.3684210526315789,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 144379,
+                "win_dates": 2,
+                "without_top": {
+                  "1": -202934,
+                  "2": -269889,
+                  "5": -269889
+                },
+                "worst": -107643,
+                "worst_decile": -38555.57142857143
+              }
+            }
+          },
+          "TIME": {
+            "FLOOR20000": {
+              "adverse": {
+                "actions": {},
+                "average_loss": null,
+                "average_win": null,
+                "before_fees": 0,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 0
+                },
+                "campaigns": 0,
+                "dd": 0,
+                "ending_cash": 3000000,
+                "exits": {},
+                "expenses": 0,
+                "funded_dates": 0,
+                "gross_loss": 0,
+                "gross_profit": 0,
+                "loss_dates": 0,
+                "net": 0,
+                "orders": 0,
+                "realized_break_even_rate": null,
+                "realized_win_rate": null,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 0,
+                "win_dates": 0,
+                "without_top": {
+                  "1": 0,
+                  "2": 0,
+                  "5": 0
+                },
+                "worst": 0,
+                "worst_decile": 0
+              },
+              "ordinary": {
+                "actions": {},
+                "average_loss": null,
+                "average_win": null,
+                "before_fees": 0,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 0
+                },
+                "campaigns": 0,
+                "dd": 0,
+                "ending_cash": 3000000,
+                "exits": {},
+                "expenses": 0,
+                "funded_dates": 0,
+                "gross_loss": 0,
+                "gross_profit": 0,
+                "loss_dates": 0,
+                "net": 0,
+                "orders": 0,
+                "realized_break_even_rate": null,
+                "realized_win_rate": null,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 0,
+                "win_dates": 0,
+                "without_top": {
+                  "1": 0,
+                  "2": 0,
+                  "5": 0
+                },
+                "worst": 0,
+                "worst_decile": 0
+              }
+            },
+            "PRIMARY": {
+              "adverse": {
+                "actions": {},
+                "average_loss": null,
+                "average_win": null,
+                "before_fees": 0,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 0
+                },
+                "campaigns": 0,
+                "dd": 0,
+                "ending_cash": 3000000,
+                "exits": {},
+                "expenses": 0,
+                "funded_dates": 0,
+                "gross_loss": 0,
+                "gross_profit": 0,
+                "loss_dates": 0,
+                "net": 0,
+                "orders": 0,
+                "realized_break_even_rate": null,
+                "realized_win_rate": null,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 0,
+                "win_dates": 0,
+                "without_top": {
+                  "1": 0,
+                  "2": 0,
+                  "5": 0
+                },
+                "worst": 0,
+                "worst_decile": 0
+              },
+              "ordinary": {
+                "actions": {},
+                "average_loss": null,
+                "average_win": null,
+                "before_fees": 0,
+                "by_year": {
+                  "2025": 0,
+                  "2026": 0
+                },
+                "campaigns": 0,
+                "dd": 0,
+                "ending_cash": 3000000,
+                "exits": {},
+                "expenses": 0,
+                "funded_dates": 0,
+                "gross_loss": 0,
+                "gross_profit": 0,
+                "loss_dates": 0,
+                "net": 0,
+                "orders": 0,
+                "realized_break_even_rate": null,
+                "realized_win_rate": null,
+                "target_fill_minus_decision": null,
+                "unresolved": 0,
+                "unresolved_paid": 0,
+                "vault": 0,
+                "win_dates": 0,
+                "without_top": {
+                  "1": 0,
+                  "2": 0,
+                  "5": 0
+                },
+                "worst": 0,
+                "worst_decile": 0
+              }
+            }
+          }
+        },
+        "selections": 30
+      },
+      "sha256": "179b1f38d2db169a6bcdfd999d1943129ad8954732f03e31c1f2fcaef3820318"
+    }
+  },
+  "maximum_objective_improvement": 0.0012221596910164667,
+  "named_archive_files": 168,
+  "normalized_economics": true,
+  "prospective_observations": 0,
+  "scope": "Archive integrity, independent cash traversal and reported outcome metadata; no full independent signal/fit/price rebuild",
+  "stages": {
+    "DATA_BLOCKED": 16,
+    "EXACT_REFERENCE": 1,
+    "HISTORICAL_REPLAY": 32,
+    "PARTIAL_NATIVE": 4,
+    "PENDING_FRESH_EVIDENCE": 4,
+    "PREREQUISITE_NOT_MET": 3
+  }
+}

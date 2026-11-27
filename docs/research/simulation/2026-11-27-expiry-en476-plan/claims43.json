@@ -1,0 +1,62 @@
+{
+  "calibration": {
+    "EN462:0001": {
+      "adverse": {
+        "campaigns": 10,
+        "funded_dates": 4,
+        "net": 120204
+      },
+      "ordinary": {
+        "campaigns": 13,
+        "funded_dates": 4,
+        "net": 158303
+      }
+    },
+    "EN462:0002": {
+      "adverse": {
+        "campaigns": 9,
+        "funded_dates": 4,
+        "net": -91817
+      },
+      "ordinary": {
+        "campaigns": 12,
+        "funded_dates": 4,
+        "net": -49189
+      }
+    },
+    "EN462:0003": {
+      "adverse": {
+        "campaigns": 8,
+        "funded_dates": 3,
+        "net": 172873
+      },
+      "ordinary": {
+        "campaigns": 9,
+        "funded_dates": 3,
+        "net": 110735
+      }
+    },
+    "EN462:0004": {
+      "adverse": {
+        "campaigns": 17,
+        "funded_dates": 7,
+        "net": -148107
+      },
+      "ordinary": {
+        "campaigns": 19,
+        "funded_dates": 7,
+        "net": -151215
+      }
+    }
+  },
+  "deadline_old_sale_delay_paise": -341501,
+  "deadline_repaired_sale_delay_paise": 1039606,
+  "illustrative_independent_p01_at_least5_of10": 0.0016349374000000007,
+  "inputs": {
+    "EN461-index.json": "88a08cd7cb62e52bb71af1a9f3dbdccaade2d0e77c4332aa2411e26efb837415",
+    "EN462-index.json": "a050f80bba2286d4440b687fccca20b290cfb6fe26b8cae43c2108d5715c9d69"
+  },
+  "ordinary_repair_delta_paise": -8784,
+  "persistent_missing_exit_unresolved": 1,
+  "scope": "Exact reported metric assertions and illustrative binomial arithmetic; no independent source/model reconstruction"
+}
