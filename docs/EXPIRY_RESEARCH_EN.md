@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN422_RESULT39 -->
+## EN422 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN422.json. Both source contexts and the corrected six-cell contract/exit matrix completed. SENSEX one-lot ITM premium management was positive under both fills and reversed under one-minute entry delay.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN421_RESULT39 -->
 ## EN421 research outcome
 
