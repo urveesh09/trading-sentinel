@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN474 -->
+## record EN474 pending fresh evidence
+
+No prospective observations or policies were armed. Prior assumptions and minimum independent funded dates are documented.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN473 -->
 ## record EN473 batch fee and exposure results
 
