@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN478 -->
+## record EN478 source management contrasts
+
+The exact equal-quantity B exit overlay added ₹3,639.50 on 22 matched ordinary NIFTY campaigns. P21 had identical continuous NIFTY outcome amounts under both kernels. No composition advanced. The independent cash check passed on 1,472 orders.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN477 -->
 ## record EN477 known-answer and support results
 
