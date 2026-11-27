@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN487 -->
+## record EN487 November source recomputation
+
+Native November 17 NIFTY trade bars generated three source plans from observed markets. Twelve raw-prefix rebuilds verified plan causality. P21 completed one minute-proxy campaign in both arms. B and L did not fill.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_LEARNING-FREEZE -->
 ## freeze EN494 observation mask study
 

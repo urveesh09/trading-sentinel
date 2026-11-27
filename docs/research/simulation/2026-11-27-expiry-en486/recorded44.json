@@ -1,0 +1,517 @@
+{
+  "historical_controls": {
+    "NIFTY": {
+      "B": "9b2905f06665a7cc60e8519ca1f5de8ce999fd92e62112f7e65248dcb21cad6c",
+      "L": "5d7f17dd73b005da522e80a35a08698611e54ad350d482448e33068acbfd87dd",
+      "P21": "3fd432664c16bb59b5f7c57d207389bec3a5a064e1eb770bba3d24cac242dd42"
+    },
+    "SENSEX": {
+      "B": "b33b15cbacca4f2cee3ed5d0900084050bd066418c054f29c243b19571a90b16",
+      "L": "d0a4812db5a402708240527b8bd0c7c4f7410869f212b96add4f5c43b9e3da06",
+      "P21": "6140363a38ad25596d184ac2dd770dc7338913f37b3e32daebd627e975bc80ed"
+    }
+  },
+  "recomputed": {
+    "2026-11-17|NIFTY|B": {
+      "arms": {
+        "adverse": {
+          "budget": 800000,
+          "campaigns": 0,
+          "cash": 3000000,
+          "counts": {},
+          "day": "2026-11-17",
+          "fees": 0,
+          "gross": 0,
+          "mark_observations": 0,
+          "marked_worst": 0,
+          "net": 0,
+          "opening": 3000000,
+          "orders": [],
+          "pnl_if_all_unresolved_written_down": 0,
+          "refusal_counts": {},
+          "risk_peak": 203880,
+          "source": 1,
+          "trace_counts": {
+            "BUY_INTENT": 1,
+            "BUY_REJECT": 1
+          },
+          "turnover": 0,
+          "unresolved": 0
+        },
+        "ordinary": {
+          "budget": 800000,
+          "campaigns": 0,
+          "cash": 3000000,
+          "counts": {},
+          "day": "2026-11-17",
+          "fees": 0,
+          "gross": 0,
+          "mark_observations": 0,
+          "marked_worst": 0,
+          "net": 0,
+          "opening": 3000000,
+          "orders": [],
+          "pnl_if_all_unresolved_written_down": 0,
+          "refusal_counts": {},
+          "risk_peak": 203880,
+          "source": 1,
+          "trace_counts": {
+            "BUY_INTENT": 1,
+            "BUY_REJECT": 1
+          },
+          "turnover": 0,
+          "unresolved": 0
+        }
+      },
+      "complete_execution_claim": false,
+      "diagnostics": {
+        "available_market_minutes": 370,
+        "cost_gate": {
+          "h": 1.5,
+          "kind": "ONE_LOT"
+        },
+        "exit_overlay": "FIRST_TRUE",
+        "first_completed_market_warmup": "13:00",
+        "initial_cap": 2500,
+        "one_slot_default": true,
+        "paid_add_config": true,
+        "plan_clocks": [
+          {
+            "minute": "13:10",
+            "side": -1
+          }
+        ]
+      },
+      "lane": "M_PROXY_OBSERVED_SECOND_BARS",
+      "options_available_only_in_joined_menu": true,
+      "prefix_checks": 4
+    },
+    "2026-11-17|NIFTY|L": {
+      "arms": {
+        "adverse": {
+          "budget": 800000,
+          "campaigns": 0,
+          "cash": 3000000,
+          "counts": {},
+          "day": "2026-11-17",
+          "fees": 0,
+          "gross": 0,
+          "mark_observations": 0,
+          "marked_worst": 0,
+          "net": 0,
+          "opening": 3000000,
+          "orders": [],
+          "pnl_if_all_unresolved_written_down": 0,
+          "refusal_counts": {},
+          "risk_peak": 203880,
+          "source": 1,
+          "trace_counts": {
+            "BUY_INTENT": 1,
+            "BUY_REJECT": 1
+          },
+          "turnover": 0,
+          "unresolved": 0
+        },
+        "ordinary": {
+          "budget": 800000,
+          "campaigns": 0,
+          "cash": 3000000,
+          "counts": {},
+          "day": "2026-11-17",
+          "fees": 0,
+          "gross": 0,
+          "mark_observations": 0,
+          "marked_worst": 0,
+          "net": 0,
+          "opening": 3000000,
+          "orders": [],
+          "pnl_if_all_unresolved_written_down": 0,
+          "refusal_counts": {},
+          "risk_peak": 203880,
+          "source": 1,
+          "trace_counts": {
+            "BUY_INTENT": 1,
+            "BUY_REJECT": 1
+          },
+          "turnover": 0,
+          "unresolved": 0
+        }
+      },
+      "complete_execution_claim": false,
+      "diagnostics": {
+        "available_market_minutes": 370,
+        "cost_gate": null,
+        "exit_overlay": "NATIVE_LEASE",
+        "first_completed_market_warmup": "13:00",
+        "initial_cap": 2500,
+        "one_slot_default": true,
+        "paid_add_config": false,
+        "plan_clocks": [
+          {
+            "minute": "13:10",
+            "side": -1
+          }
+        ]
+      },
+      "lane": "M_PROXY_OBSERVED_SECOND_BARS",
+      "options_available_only_in_joined_menu": true,
+      "prefix_checks": 4
+    },
+    "2026-11-17|NIFTY|P21": {
+      "arms": {
+        "adverse": {
+          "budget": 800000,
+          "campaigns": 1,
+          "cash": 3057144,
+          "counts": {
+            "BUY_LOTS": 3,
+            "SELL_LOTS": 3
+          },
+          "day": "2026-11-17",
+          "fees": 10456,
+          "gross": 67600,
+          "mark_observations": 13,
+          "marked_worst": -42875,
+          "net": 57144,
+          "opening": 3000000,
+          "orders": [
+            {
+              "cash": 2775240,
+              "cid": 1,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 284,
+              "fees": 2460,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 285,
+              "j": 29,
+              "lots": 2,
+              "pid": "C1:0",
+              "premium": 222300,
+              "price": 17.1,
+              "risk39": 229480,
+              "side": "BUY",
+              "units": 130
+            },
+            {
+              "cash": 2621037,
+              "cid": 1,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 292,
+              "fees": 2428,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 293,
+              "j": 29,
+              "lots": 1,
+              "pid": "C1:1",
+              "premium": 151775,
+              "price": 23.35,
+              "risk39": 386043,
+              "side": "BUY",
+              "units": 65
+            },
+            {
+              "cash": 2912562,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 296,
+              "fees": 2925,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 297,
+              "lots": 2,
+              "pid": "C1:0",
+              "premium": 294450,
+              "price": 22.65,
+              "reason": "TIME",
+              "risk39": 156563,
+              "side": "SELL",
+              "units": 130
+            },
+            {
+              "cash": 3057144,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 296,
+              "fees": 2643,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 297,
+              "lots": 1,
+              "pid": "C1:1",
+              "premium": 147225,
+              "price": 22.65,
+              "reason": "TIME",
+              "risk39": 9621,
+              "side": "SELL",
+              "units": 65
+            }
+          ],
+          "pnl_if_all_unresolved_written_down": 57144,
+          "refusal_counts": {},
+          "risk_peak": 391247,
+          "source": 1,
+          "trace_counts": {
+            "BUY_FILLED": 2,
+            "BUY_INTENT": 2,
+            "CAMPAIGN_COMPONENT_CLOSED": 1,
+            "EXIT_INTENT": 1
+          },
+          "turnover": 374075,
+          "unresolved": 0
+        },
+        "ordinary": {
+          "budget": 800000,
+          "campaigns": 1,
+          "cash": 3068185,
+          "counts": {
+            "BUY_LOTS": 3,
+            "SELL_LOTS": 3
+          },
+          "day": "2026-11-17",
+          "fees": 10465,
+          "gross": 78650,
+          "mark_observations": 13,
+          "marked_worst": -39624,
+          "net": 68185,
+          "opening": 3000000,
+          "orders": [
+            {
+              "cash": 2778491,
+              "cid": 1,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 284,
+              "fees": 2459,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 285,
+              "j": 29,
+              "lots": 2,
+              "pid": "C1:0",
+              "premium": 219050,
+              "price": 16.85,
+              "risk39": 226229,
+              "side": "BUY",
+              "units": 130
+            },
+            {
+              "cash": 2626239,
+              "cid": 1,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 292,
+              "fees": 2427,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 293,
+              "j": 29,
+              "lots": 1,
+              "pid": "C1:1",
+              "premium": 149825,
+              "price": 23.05,
+              "risk39": 380841,
+              "side": "BUY",
+              "units": 65
+            },
+            {
+              "cash": 2921656,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 296,
+              "fees": 2933,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 297,
+              "lots": 2,
+              "pid": "C1:0",
+              "premium": 298350,
+              "price": 22.95,
+              "reason": "TIME",
+              "risk39": 154612,
+              "side": "SELL",
+              "units": 130
+            },
+            {
+              "cash": 3068185,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision_i": 296,
+              "fees": 2646,
+              "fixed_fee": 2360,
+              "gid": "C1",
+              "i": 297,
+              "lots": 1,
+              "pid": "C1:1",
+              "premium": 149175,
+              "price": 22.95,
+              "reason": "TIME",
+              "risk39": 5723,
+              "side": "SELL",
+              "units": 65
+            }
+          ],
+          "pnl_if_all_unresolved_written_down": 68185,
+          "refusal_counts": {},
+          "risk_peak": 387996,
+          "source": 1,
+          "trace_counts": {
+            "BUY_FILLED": 2,
+            "BUY_INTENT": 2,
+            "CAMPAIGN_COMPONENT_CLOSED": 1,
+            "EXIT_INTENT": 1
+          },
+          "turnover": 368875,
+          "unresolved": 0
+        }
+      },
+      "complete_execution_claim": false,
+      "diagnostics": {
+        "available_market_minutes": 370,
+        "cost_gate": null,
+        "exit_overlay": "NATIVE_LEASE",
+        "first_completed_market_warmup": "13:00",
+        "initial_cap": 2500,
+        "one_slot_default": true,
+        "paid_add_config": true,
+        "plan_clocks": [
+          {
+            "minute": "14:00",
+            "side": 1
+          }
+        ]
+      },
+      "lane": "M_PROXY_OBSERVED_SECOND_BARS",
+      "options_available_only_in_joined_menu": true,
+      "prefix_checks": 4
+    }
+  },
+  "sessions": {
+    "2026-11-16": {
+      "metadata_rows": 499,
+      "registered_expiries": [],
+      "side_books": {
+        "NIFTY": {
+          "nearest_registered_expiry": "2026-11-17",
+          "status": "NO_SAME_DAY_SERIES_IN_RETAINED_DATED_METADATA"
+        },
+        "SENSEX": {
+          "nearest_registered_expiry": "2026-11-19",
+          "status": "NO_SAME_DAY_SERIES_IN_RETAINED_DATED_METADATA"
+        }
+      },
+      "sqlite": []
+    },
+    "2026-11-17": {
+      "metadata_rows": 499,
+      "registered_expiries": [
+        "NIFTY"
+      ],
+      "side_books": {
+        "NIFTY": {
+          "contracts_in_metadata": 82,
+          "contracts_on_tape": 42,
+          "coverage": {
+            "future": {
+              "empty": 0,
+              "full": 0,
+              "partial": 135
+            },
+            "index": {
+              "empty": 0,
+              "full": 135,
+              "partial": 0
+            },
+            "option_complete_contract_minutes": 324,
+            "option_observed_contract_minutes": 5605
+          },
+          "entry_clock_count": 120,
+          "full_universe_certified": false,
+          "menu_clock_count": 49,
+          "sources": {
+            "B": {
+              "available_market_minutes": 370,
+              "cost_gate": {
+                "h": 1.5,
+                "kind": "ONE_LOT"
+              },
+              "exit_overlay": "FIRST_TRUE",
+              "first_completed_market_warmup": "13:00",
+              "initial_cap": 2500,
+              "one_slot_default": true,
+              "paid_add_config": true,
+              "plan_clocks": [
+                {
+                  "minute": "13:10",
+                  "side": -1
+                }
+              ]
+            },
+            "L": {
+              "available_market_minutes": 370,
+              "cost_gate": null,
+              "exit_overlay": "NATIVE_LEASE",
+              "first_completed_market_warmup": "13:00",
+              "initial_cap": 2500,
+              "one_slot_default": true,
+              "paid_add_config": false,
+              "plan_clocks": [
+                {
+                  "minute": "13:10",
+                  "side": -1
+                }
+              ]
+            },
+            "P21": {
+              "available_market_minutes": 370,
+              "cost_gate": null,
+              "exit_overlay": "NATIVE_LEASE",
+              "first_completed_market_warmup": "13:00",
+              "initial_cap": 2500,
+              "one_slot_default": true,
+              "paid_add_config": true,
+              "plan_clocks": [
+                {
+                  "minute": "14:00",
+                  "side": 1
+                }
+              ]
+            }
+          },
+          "status": "TRADE_BAR_SOURCE_DIAGNOSTIC"
+        },
+        "SENSEX": {
+          "nearest_registered_expiry": "2026-11-19",
+          "status": "NO_SAME_DAY_SERIES_IN_RETAINED_DATED_METADATA"
+        }
+      },
+      "sqlite": [
+        [
+          "NIFTY",
+          "future",
+          "2026-11-23",
+          "1second",
+          13284,
+          "2026-11-17 09:15:00",
+          "2026-11-17 15:39:59",
+          1
+        ],
+        [
+          "NIFTY",
+          "index",
+          "",
+          "1second",
+          22083,
+          "2026-11-17 09:15:00",
+          "2026-11-17 15:28:11",
+          1
+        ],
+        [
+          "NIFTY",
+          "option",
+          "2026-11-17",
+          "1second",
+          712315,
+          "2026-11-17 09:15:00",
+          "2026-11-17 15:39:59",
+          42
+        ]
+      ]
+    }
+  }
+}
