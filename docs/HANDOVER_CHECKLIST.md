@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_EN503 -->
+## record EN503 reachable opportunity diagnosis
+
+The all-clock route found modeled opportunities on many dates, with few at P21's observed side and timing. Attach cash-cost and clock witnesses, matched random controls, minute-delay sensitivity and one true received-depth diagnostic. No optimizer is nominated as a policy.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_OPPORTUNITY_V2 -->
 ## bind EN503 matched exit attribution
 

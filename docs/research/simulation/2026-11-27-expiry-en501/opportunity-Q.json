@@ -1,0 +1,630 @@
+{
+  "adverse": {
+    "coverage": {
+      "NO_ENTRY_PRICE_OR_CAPACITY": 92,
+      "RESOLVED": 148
+    },
+    "thresholds": {
+      "20": {
+        "episode_receipts": [
+          {
+            "entries": 3,
+            "first": 46801,
+            "side": -1,
+            "through": 47045.342187011,
+            "witness": {
+              "buy": 46804.087956539,
+              "buy_paise": 242775,
+              "contract": "NIFTY:2026-11-17:25450.0:-1",
+              "decision": 46801,
+              "fees_paise": 5405,
+              "net_paise": 51795,
+              "sale": 47027.587127503,
+              "sell_paise": 299975
+            }
+          },
+          {
+            "entries": 3,
+            "first": 47701,
+            "side": -1,
+            "through": 47974.347356012,
+            "witness": {
+              "buy": 47704.340961042,
+              "buy_paise": 157300,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 47701,
+              "fees_paise": 5167,
+              "net_paise": 33508,
+              "sale": 47931.342397349,
+              "sell_paise": 195975
+            }
+          },
+          {
+            "entries": 1,
+            "first": 48361,
+            "side": -1,
+            "through": 48433.094094331,
+            "witness": {
+              "buy": 48364.849019932,
+              "buy_paise": 169650,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 48361,
+              "fees_paise": 5199,
+              "net_paise": 34776,
+              "sale": 48433.094094331,
+              "sell_paise": 209625
+            }
+          },
+          {
+            "entries": 1,
+            "first": 48721,
+            "side": -1,
+            "through": 48801.09162291,
+            "witness": {
+              "buy": 48724.093102586,
+              "buy_paise": 134875,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 48721,
+              "fees_paise": 5107,
+              "net_paise": 29993,
+              "sale": 48801.09162291,
+              "sell_paise": 169975
+            }
+          },
+          {
+            "entries": 1,
+            "first": 49441,
+            "side": -1,
+            "through": 49567.103499765,
+            "witness": {
+              "buy": 49444.097515208,
+              "buy_paise": 152100,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 49441,
+              "fees_paise": 5153,
+              "net_paise": 32222,
+              "sale": 49567.103499765,
+              "sell_paise": 189475
+            }
+          },
+          {
+            "entries": 45,
+            "first": 49861,
+            "side": -1,
+            "through": 54112.352371716,
+            "witness": {
+              "buy": 49864.100504342,
+              "buy_paise": 116675,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 49861,
+              "fees_paise": 5053,
+              "net_paise": 23872,
+              "sale": 54066.099579658,
+              "sell_paise": 145600
+            }
+          },
+          {
+            "entries": 34,
+            "first": 47041,
+            "side": 1,
+            "through": 50105.346121992,
+            "witness": {
+              "buy": 47044.344168206,
+              "buy_paise": 221975,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 47041,
+              "fees_paise": 5349,
+              "net_paise": 47951,
+              "sale": 50101.096407238,
+              "sell_paise": 275275
+            }
+          },
+          {
+            "entries": 4,
+            "first": 50281,
+            "side": 1,
+            "through": 50829.100560554,
+            "witness": {
+              "buy": 50284.099416748,
+              "buy_paise": 117325,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision": 50281,
+              "fees_paise": 5063,
+              "net_paise": 28737,
+              "sale": 50829.100560554,
+              "sell_paise": 151125
+            }
+          },
+          {
+            "entries": 2,
+            "first": 51541,
+            "side": 1,
+            "through": 52157.595759563,
+            "witness": {
+              "buy": 51544.347523111,
+              "buy_paise": 95225,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision": 51541,
+              "fees_paise": 4996,
+              "net_paise": 21329,
+              "sale": 52157.595759563,
+              "sell_paise": 121550
+            }
+          },
+          {
+            "entries": 1,
+            "first": 52561,
+            "side": 1,
+            "through": 52630.597254908,
+            "witness": {
+              "buy": 52564.598382193,
+              "buy_paise": 190450,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 52561,
+              "fees_paise": 5260,
+              "net_paise": 40890,
+              "sale": 52630.597254908,
+              "sell_paise": 236600
+            }
+          }
+        ],
+        "episodes": 10,
+        "source_clock_side": 0
+      },
+      "50": {
+        "episode_receipts": [
+          {
+            "entries": 3,
+            "first": 46801,
+            "side": -1,
+            "through": 47128.088332647,
+            "witness": {
+              "buy": 46804.087956539,
+              "buy_paise": 242775,
+              "contract": "NIFTY:2026-11-17:25450.0:-1",
+              "decision": 46801,
+              "fees_paise": 5554,
+              "net_paise": 129321,
+              "sale": 47125.585279461,
+              "sell_paise": 377650
+            }
+          },
+          {
+            "entries": 1,
+            "first": 47761,
+            "side": -1,
+            "through": 47979.348055876,
+            "witness": {
+              "buy": 47764.342827737,
+              "buy_paise": 132275,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 47761,
+              "fees_paise": 5181,
+              "net_paise": 71194,
+              "sale": 47979.348055876,
+              "sell_paise": 208650
+            }
+          },
+          {
+            "entries": 39,
+            "first": 49921,
+            "side": -1,
+            "through": 54115.102887223,
+            "witness": {
+              "buy": 49924.347560032,
+              "buy_paise": 94575,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 49921,
+              "fees_paise": 5055,
+              "net_paise": 52470,
+              "sale": 54112.352371716,
+              "sell_paise": 152100
+            }
+          },
+          {
+            "entries": 36,
+            "first": 47041,
+            "side": 1,
+            "through": 50942.095189277,
+            "witness": {
+              "buy": 47044.344168206,
+              "buy_paise": 221975,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 47041,
+              "fees_paise": 5490,
+              "net_paise": 121585,
+              "sale": 50892.345296058,
+              "sell_paise": 349050
+            }
+          }
+        ],
+        "episodes": 4,
+        "source_clock_side": 0
+      },
+      "100": {
+        "episode_receipts": [
+          {
+            "entries": 3,
+            "first": 46801,
+            "side": -1,
+            "through": 47318.593252933,
+            "witness": {
+              "buy": 46804.087956539,
+              "buy_paise": 242775,
+              "contract": "NIFTY:2026-11-17:25450.0:-1",
+              "decision": 46801,
+              "fees_paise": 5806,
+              "net_paise": 260369,
+              "sale": 47318.593252933,
+              "sell_paise": 508950
+            }
+          },
+          {
+            "entries": 30,
+            "first": 50101,
+            "side": -1,
+            "through": 54115.596881928,
+            "witness": {
+              "buy": 50104.097397693,
+              "buy_paise": 164125,
+              "contract": "NIFTY:2026-11-17:25450.0:-1",
+              "decision": 50101,
+              "fees_paise": 5435,
+              "net_paise": 164215,
+              "sale": 54054.598946966,
+              "sell_paise": 333775
+            }
+          },
+          {
+            "entries": 30,
+            "first": 47161,
+            "side": 1,
+            "through": 50887.350860914,
+            "witness": {
+              "buy": 47164.587990098,
+              "buy_paise": 160225,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 47161,
+              "fees_paise": 5419,
+              "net_paise": 160656,
+              "sale": 50887.350860914,
+              "sell_paise": 326300
+            }
+          }
+        ],
+        "episodes": 3,
+        "source_clock_side": 0
+      }
+    }
+  },
+  "ordinary": {
+    "coverage": {
+      "NO_ENTRY_PRICE_OR_CAPACITY": 73,
+      "RESOLVED": 167
+    },
+    "thresholds": {
+      "20": {
+        "episode_receipts": [
+          {
+            "entries": 4,
+            "first": 46861,
+            "side": -1,
+            "through": 47124.343106489,
+            "witness": {
+              "buy": 46861.587105589,
+              "buy_paise": 144950,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 46861,
+              "fees_paise": 5133,
+              "net_paise": 31267,
+              "sale": 47068.343510486,
+              "sell_paise": 181350
+            }
+          },
+          {
+            "entries": 1,
+            "first": 47281,
+            "side": -1,
+            "through": 47319.343956861,
+            "witness": {
+              "buy": 47281.339720032,
+              "buy_paise": 241475,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 47281,
+              "fees_paise": 5427,
+              "net_paise": 64448,
+              "sale": 47319.343956861,
+              "sell_paise": 311350
+            }
+          },
+          {
+            "entries": 1,
+            "first": 47461,
+            "side": -1,
+            "through": 47530.088706465,
+            "witness": {
+              "buy": 47461.341574384,
+              "buy_paise": 132600,
+              "contract": "NIFTY:2026-11-17:25300.0:-1",
+              "decision": 47461,
+              "fees_paise": 5101,
+              "net_paise": 29349,
+              "sale": 47530.088706465,
+              "sell_paise": 167050
+            }
+          },
+          {
+            "entries": 3,
+            "first": 47701,
+            "side": -1,
+            "through": 47974.347356012,
+            "witness": {
+              "buy": 47701.341950387,
+              "buy_paise": 157300,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 47701,
+              "fees_paise": 5167,
+              "net_paise": 33508,
+              "sale": 47931.342397349,
+              "sell_paise": 195975
+            }
+          },
+          {
+            "entries": 1,
+            "first": 48181,
+            "side": -1,
+            "through": 48433.8431783,
+            "witness": {
+              "buy": 48181.589170674,
+              "buy_paise": 169975,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 48181,
+              "fees_paise": 5200,
+              "net_paise": 34450,
+              "sale": 48433.8431783,
+              "sell_paise": 209625
+            }
+          },
+          {
+            "entries": 1,
+            "first": 48721,
+            "side": -1,
+            "through": 48806.092925526,
+            "witness": {
+              "buy": 48722.090386637,
+              "buy_paise": 138125,
+              "contract": "NIFTY:2026-11-17:25350.0:-1",
+              "decision": 48721,
+              "fees_paise": 5114,
+              "net_paise": 29661,
+              "sale": 48806.092925526,
+              "sell_paise": 172900
+            }
+          },
+          {
+            "entries": 58,
+            "first": 49861,
+            "side": -1,
+            "through": 54116.105456407,
+            "witness": {
+              "buy": 49861.604254862,
+              "buy_paise": 121875,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 49861,
+              "fees_paise": 5067,
+              "net_paise": 25158,
+              "sale": 54112.352371716,
+              "sell_paise": 152100
+            }
+          },
+          {
+            "entries": 39,
+            "first": 46981,
+            "side": 1,
+            "through": 50943.347048985,
+            "witness": {
+              "buy": 46982.088266486,
+              "buy_paise": 139425,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision": 46981,
+              "fees_paise": 5116,
+              "net_paise": 28684,
+              "sale": 50943.347048985,
+              "sell_paise": 173225
+            }
+          },
+          {
+            "entries": 1,
+            "first": 51481,
+            "side": 1,
+            "through": 51535.97320889,
+            "witness": {
+              "buy": 51481.356335121,
+              "buy_paise": 177775,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 51481,
+              "fees_paise": 5228,
+              "net_paise": 39947,
+              "sale": 51535.97320889,
+              "sell_paise": 222950
+            }
+          },
+          {
+            "entries": 3,
+            "first": 51541,
+            "side": 1,
+            "through": 52157.595759563,
+            "witness": {
+              "buy": 51541.350704076,
+              "buy_paise": 94900,
+              "contract": "NIFTY:2026-11-17:25500.0:1",
+              "decision": 51541,
+              "fees_paise": 4996,
+              "net_paise": 21654,
+              "sale": 52157.595759563,
+              "sell_paise": 121550
+            }
+          },
+          {
+            "entries": 1,
+            "first": 52561,
+            "side": 1,
+            "through": 52635.605982109,
+            "witness": {
+              "buy": 52561.596886158,
+              "buy_paise": 193700,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 52561,
+              "fees_paise": 5266,
+              "net_paise": 39909,
+              "sale": 52635.605982109,
+              "sell_paise": 238875
+            }
+          },
+          {
+            "entries": 1,
+            "first": 53941,
+            "side": 1,
+            "through": 54660.349335385,
+            "witness": {
+              "buy": 53941.355460238,
+              "buy_paise": 92300,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 53941,
+              "fees_paise": 4989,
+              "net_paise": 20686,
+              "sale": 54660.349335385,
+              "sell_paise": 117975
+            }
+          }
+        ],
+        "episodes": 12,
+        "source_clock_side": 0
+      },
+      "50": {
+        "episode_receipts": [
+          {
+            "entries": 5,
+            "first": 46861,
+            "side": -1,
+            "through": 47403.340528428,
+            "witness": {
+              "buy": 46861.587105589,
+              "buy_paise": 144950,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 46861,
+              "fees_paise": 5216,
+              "net_paise": 74084,
+              "sale": 47141.090700959,
+              "sell_paise": 224250
+            }
+          },
+          {
+            "entries": 50,
+            "first": 49921,
+            "side": -1,
+            "through": 54144.350585336,
+            "witness": {
+              "buy": 49921.597028014,
+              "buy_paise": 102050,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 49921,
+              "fees_paise": 5075,
+              "net_paise": 53750,
+              "sale": 54116.105456407,
+              "sell_paise": 160875
+            }
+          },
+          {
+            "entries": 36,
+            "first": 47041,
+            "side": 1,
+            "through": 50943.347048985,
+            "witness": {
+              "buy": 47041.589312089,
+              "buy_paise": 231075,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 47041,
+              "fees_paise": 5520,
+              "net_paise": 125780,
+              "sale": 50943.096668703,
+              "sell_paise": 362375
+            }
+          },
+          {
+            "entries": 1,
+            "first": 51481,
+            "side": 1,
+            "through": 52157.351887951,
+            "witness": {
+              "buy": 51481.356335121,
+              "buy_paise": 177775,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 51481,
+              "fees_paise": 5334,
+              "net_paise": 95091,
+              "sale": 52157.351887951,
+              "sell_paise": 278200
+            }
+          }
+        ],
+        "episodes": 4,
+        "source_clock_side": 0
+      },
+      "100": {
+        "episode_receipts": [
+          {
+            "entries": 5,
+            "first": 46861,
+            "side": -1,
+            "through": 47511.343273667,
+            "witness": {
+              "buy": 46861.587105589,
+              "buy_paise": 144950,
+              "contract": "NIFTY:2026-11-17:25400.0:-1",
+              "decision": 46861,
+              "fees_paise": 5383,
+              "net_paise": 161017,
+              "sale": 47319.343956861,
+              "sell_paise": 311350
+            }
+          },
+          {
+            "entries": 38,
+            "first": 50101,
+            "side": -1,
+            "through": 54144.350585336,
+            "witness": {
+              "buy": 50101.35160024,
+              "buy_paise": 169000,
+              "contract": "NIFTY:2026-11-17:25450.0:-1",
+              "decision": 50101,
+              "fees_paise": 5473,
+              "net_paise": 178152,
+              "sale": 54111.352467274,
+              "sell_paise": 352625
+            }
+          },
+          {
+            "entries": 31,
+            "first": 47161,
+            "side": 1,
+            "through": 50889.593697006,
+            "witness": {
+              "buy": 47161.592468867,
+              "buy_paise": 161200,
+              "contract": "NIFTY:2026-11-17:25450.0:1",
+              "decision": 47161,
+              "fees_paise": 5425,
+              "net_paise": 162275,
+              "sale": 50889.593697006,
+              "sell_paise": 328900
+            }
+          }
+        ],
+        "episodes": 3,
+        "source_clock_side": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "datafile": "opportunity-NIFTY.json",
+  "date_interval": "Observed model-hit date count to all dates, because unobserved contracts/depth remain unknown.",
+  "dates": [
+    "2024-10-03",
+    "2024-10-10",
+    "2024-10-17",
+    "2024-10-24",
+    "2024-10-31",
+    "2024-11-07",
+    "2024-11-14",
+    "2024-11-21",
+    "2024-11-28",
+    "2024-12-05",
+    "2024-12-12",
+    "2024-12-19",
+    "2024-12-26",
+    "2025-01-02",
+    "2025-01-09",
+    "2025-01-16",
+    "2025-01-23",
+    "2025-01-30",
+    "2025-02-06",
+    "2025-02-13",
+    "2025-02-20",
+    "2025-02-27",
+    "2025-03-06",
+    "2025-03-13",
+    "2025-03-20",
+    "2025-03-27",
+    "2025-04-03",
+    "2025-04-09",
+    "2025-04-17",
+    "2025-04-24",
+    "2025-04-30",
+    "2025-05-08",
+    "2025-05-15",
+    "2025-05-22",
+    "2025-05-29",
+    "2025-06-05",
+    "2025-06-12",
+    "2025-06-19",
+    "2025-06-26",
+    "2025-07-03",
+    "2025-07-10",
+    "2025-07-17",
+    "2025-07-24",
+    "2025-07-31",
+    "2025-08-07",
+    "2025-08-14",
+    "2025-08-21",
+    "2025-08-28",
+    "2025-09-02",
+    "2025-09-09",
+    "2025-09-16",
+    "2025-09-23",
+    "2025-09-30",
+    "2025-10-07",
+    "2025-10-14",
+    "2025-10-20",
+    "2025-10-28",
+    "2025-11-04",
+    "2025-11-11",
+    "2025-11-18",
+    "2025-11-25",
+    "2025-12-02",
+    "2025-12-09",
+    "2025-12-16",
+    "2025-12-23",
+    "2025-12-30",
+    "2026-01-06",
+    "2026-01-13",
+    "2026-01-20",
+    "2026-01-27",
+    "2026-02-03",
+    "2026-02-10",
+    "2026-02-17",
+    "2026-02-24",
+    "2026-03-02",
+    "2026-03-10",
+    "2026-03-17",
+    "2026-03-24",
+    "2026-03-30",
+    "2026-04-07",
+    "2026-04-13",
+    "2026-04-21",
+    "2026-04-28",
+    "2026-05-05",
+    "2026-05-12",
+    "2026-05-19",
+    "2026-05-26",
+    "2026-06-02",
+    "2026-06-09",
+    "2026-06-16",
+    "2026-06-23",
+    "2026-06-30",
+    "2026-07-07",
+    "2026-07-14",
+    "2026-07-21",
+    "2026-07-28",
+    "2026-08-04",
+    "2026-08-11",
+    "2026-08-18",
+    "2026-08-25",
+    "2026-09-01",
+    "2026-09-08",
+    "2026-09-15",
+    "2026-09-22",
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-19",
+    "2026-10-27"
+  ],
+  "sha256": "2f14fdf3857931fd240482a17583005d0e742b3997fac1f773041a9a991ddcf6",
+  "summary": {
+    "adverse": {
+      "0": {
+        "coverage": {
+          "ENTRY_LIMIT_OR_RESERVE": 15548,
+          "MISSING_STRIKE_MENU": 7,
+          "PRICE_OR_RESERVE_REFUSAL": 32,
+          "RESOLVED": 10573,
+          "RESOLVED_WITH_PARTIAL_SALE_PANEL": 2417
+        },
+        "thresholds": {
+          "20": {
+            "eligible_date_prevalence_identification_interval": [
+              109,
+              109
+            ],
+            "episodes": 707,
+            "miss_categories": {
+              "ABSENT_SOURCE": 671,
+              "CAPTURED_ON_NATIVE_TRANCHE": 4,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "EXPRESSION_OR_SIZE": 2,
+              "LATE_THESIS": 4,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 10,
+              "WRONG_SIDE": 14
+            },
+            "randomized_clock_side": 4,
+            "side_permutation": 8,
+            "source_clock_side": 8
+          },
+          "50": {
+            "eligible_date_prevalence_identification_interval": [
+              105,
+              109
+            ],
+            "episodes": 413,
+            "miss_categories": {
+              "ABSENT_SOURCE": 385,
+              "CAPTURED_ON_NATIVE_TRANCHE": 4,
+              "EXPRESSION_OR_SIZE": 2,
+              "LATE_THESIS": 4,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 7,
+              "WRONG_SIDE": 10
+            },
+            "randomized_clock_side": 4,
+            "side_permutation": 7,
+            "source_clock_side": 7
+          },
+          "100": {
+            "eligible_date_prevalence_identification_interval": [
+              97,
+              109
+            ],
+            "episodes": 225,
+            "miss_categories": {
+              "ABSENT_SOURCE": 206,
+              "CAPTURED_ON_NATIVE_TRANCHE": 2,
+              "CLOSED_BEFORE_OBSERVED_TARGET": 1,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "EXPRESSION_OR_SIZE": 1,
+              "LATE_THESIS": 1,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 8,
+              "WRONG_SIDE": 4
+            },
+            "randomized_clock_side": 3,
+            "side_permutation": 6,
+            "source_clock_side": 6
+          }
+        }
+      },
+      "1": {
+        "coverage": {
+          "ENTRY_DEADLINE": 218,
+          "ENTRY_LIMIT_OR_RESERVE": 12652,
+          "MISSING_STRIKE_MENU": 7,
+          "PRICE_OR_RESERVE_REFUSAL": 32,
+          "RESOLVED": 13251,
+          "RESOLVED_WITH_PARTIAL_SALE_PANEL": 3287
+        },
+        "thresholds": {
+          "20": {
+            "eligible_date_prevalence_identification_interval": [
+              109,
+              109
+            ],
+            "episodes": 684,
+            "miss_categories": {
+              "ABSENT_SOURCE": 649,
+              "CAPTURED_ON_NATIVE_TRANCHE": 2,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "EXPRESSION_OR_SIZE": 1,
+              "LATE_THESIS": 6,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 3,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 7,
+              "THESIS_EXPRESSED_DIFFERENTLY_OR_REFUSED": 1,
+              "WRONG_SIDE": 14
+            },
+            "randomized_clock_side": 8,
+            "side_permutation": 7,
+            "source_clock_side": 7
+          },
+          "50": {
+            "eligible_date_prevalence_identification_interval": [
+              108,
+              109
+            ],
+            "episodes": 416,
+            "miss_categories": {
+              "ABSENT_SOURCE": 390,
+              "CAPTURED_ON_NATIVE_TRANCHE": 2,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "LATE_THESIS": 3,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 3,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 7,
+              "WRONG_SIDE": 10
+            },
+            "randomized_clock_side": 7,
+            "side_permutation": 6,
+            "source_clock_side": 6
+          },
+          "100": {
+            "eligible_date_prevalence_identification_interval": [
+              96,
+              109
+            ],
+            "episodes": 248,
+            "miss_categories": {
+              "ABSENT_SOURCE": 228,
+              "CAPTURED_ON_NATIVE_TRANCHE": 1,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 2,
+              "LATE_THESIS": 1,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 3,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 5,
+              "WRONG_SIDE": 8
+            },
+            "randomized_clock_side": 7,
+            "side_permutation": 6,
+            "source_clock_side": 6
+          }
+        }
+      }
+    },
+    "ordinary": {
+      "0": {
+        "coverage": {
+          "ENTRY_LIMIT_OR_RESERVE": 6146,
+          "MISSING_STRIKE_MENU": 7,
+          "PRICE_OR_RESERVE_REFUSAL": 32,
+          "RESOLVED": 19975,
+          "RESOLVED_WITH_PARTIAL_SALE_PANEL": 1091
+        },
+        "thresholds": {
+          "20": {
+            "eligible_date_prevalence_identification_interval": [
+              109,
+              109
+            ],
+            "episodes": 794,
+            "miss_categories": {
+              "ABSENT_SOURCE": 754,
+              "CAPTURED_ON_NATIVE_TRANCHE": 4,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "EXPRESSION_OR_SIZE": 3,
+              "LATE_THESIS": 5,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 9,
+              "WRONG_SIDE": 17
+            },
+            "randomized_clock_side": 15,
+            "side_permutation": 9,
+            "source_clock_side": 9
+          },
+          "50": {
+            "eligible_date_prevalence_identification_interval": [
+              109,
+              109
+            ],
+            "episodes": 436,
+            "miss_categories": {
+              "ABSENT_SOURCE": 404,
+              "CAPTURED_ON_NATIVE_TRANCHE": 4,
+              "EXPRESSION_OR_SIZE": 2,
+              "LATE_THESIS": 5,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 8,
+              "WRONG_SIDE": 12
+            },
+            "randomized_clock_side": 14,
+            "side_permutation": 7,
+            "source_clock_side": 7
+          },
+          "100": {
+            "eligible_date_prevalence_identification_interval": [
+              98,
+              109
+            ],
+            "episodes": 250,
+            "miss_categories": {
+              "ABSENT_SOURCE": 231,
+              "CAPTURED_ON_NATIVE_TRANCHE": 3,
+              "CLOSED_BEFORE_OBSERVED_TARGET": 1,
+              "EXPRESSION_OR_SIZE": 1,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 9,
+              "WRONG_SIDE": 4
+            },
+            "randomized_clock_side": 11,
+            "side_permutation": 6,
+            "source_clock_side": 6
+          }
+        }
+      },
+      "1": {
+        "coverage": {
+          "ENTRY_DEADLINE": 218,
+          "ENTRY_LIMIT_OR_RESERVE": 11125,
+          "MISSING_STRIKE_MENU": 7,
+          "PRICE_OR_RESERVE_REFUSAL": 32,
+          "RESOLVED": 14778,
+          "RESOLVED_WITH_PARTIAL_SALE_PANEL": 862
+        },
+        "thresholds": {
+          "20": {
+            "eligible_date_prevalence_identification_interval": [
+              109,
+              109
+            ],
+            "episodes": 725,
+            "miss_categories": {
+              "ABSENT_SOURCE": 687,
+              "CAPTURED_ON_NATIVE_TRANCHE": 2,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "EXPRESSION_OR_SIZE": 1,
+              "LATE_THESIS": 7,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 3,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 7,
+              "THESIS_EXPRESSED_DIFFERENTLY_OR_REFUSED": 1,
+              "WRONG_SIDE": 16
+            },
+            "randomized_clock_side": 8,
+            "side_permutation": 7,
+            "source_clock_side": 7
+          },
+          "50": {
+            "eligible_date_prevalence_identification_interval": [
+              109,
+              109
+            ],
+            "episodes": 443,
+            "miss_categories": {
+              "ABSENT_SOURCE": 416,
+              "CAPTURED_ON_NATIVE_TRANCHE": 2,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 1,
+              "LATE_THESIS": 3,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 3,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 8,
+              "WRONG_SIDE": 10
+            },
+            "randomized_clock_side": 7,
+            "side_permutation": 6,
+            "source_clock_side": 6
+          },
+          "100": {
+            "eligible_date_prevalence_identification_interval": [
+              98,
+              109
+            ],
+            "episodes": 256,
+            "miss_categories": {
+              "ABSENT_SOURCE": 235,
+              "CAPTURED_ON_NATIVE_TRANCHE": 1,
+              "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT": 2,
+              "LATE_THESIS": 1,
+              "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 3,
+              "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 7,
+              "WRONG_SIDE": 7
+            },
+            "randomized_clock_side": 7,
+            "side_permutation": 6,
+            "source_clock_side": 6
+          }
+        }
+      }
+    }
+  }
+}
