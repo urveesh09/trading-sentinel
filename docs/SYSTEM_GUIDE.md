@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN430_RESULT39 -->
+## EN430 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN430.json. The competing-shock models ran on earlier dates. All six primary cells selected cash at the joint economic threshold.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN429_RESULT39 -->
 ## EN429 research outcome
 
