@@ -1,0 +1,31 @@
+{
+  "scope": "exact path aliases plus forecast-target bookkeeping fixture, not a new historical model fit",
+  "aliases": {
+    "20": {
+      "ADMITTED|FLOOR20000": true,
+      "ADMITTED|PRIMARY": true,
+      "TIME_CONTROL|FLOOR20000": true,
+      "TIME_CONTROL|PRIMARY": true,
+      "UNGATED_CONTROL|FLOOR20000": false,
+      "UNGATED_CONTROL|PRIMARY": false
+    },
+    "40": {
+      "ADMITTED|FLOOR20000": true,
+      "ADMITTED|PRIMARY": true,
+      "TIME_CONTROL|FLOOR20000": true,
+      "TIME_CONTROL|PRIMARY": true,
+      "UNGATED_CONTROL|FLOOR20000": true,
+      "UNGATED_CONTROL|PRIMARY": true
+    }
+  },
+  "fixture_paise": {
+    "post_spread_fill_gain": 3999.999999999986,
+    "actual_fees": 1999.999999999986,
+    "actual_net": 2000,
+    "known_full_friction_C": 3000,
+    "full_C_subtraction": 999.9999999999859,
+    "fee_only_subtraction": 2000.0,
+    "excess_cost_before_calibration": 1000
+  },
+  "interpretation": "EN450 component sums are fill-to-fill gains already net of modeled spread. Subtracting a full spread-plus-fee C adds a spread cushion before calibration. Do not call it an unbiased net forecast. Calibration offsets may absorb an average; no cash ledger error or rescued candidate is claimed."
+}

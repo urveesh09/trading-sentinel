@@ -1,0 +1,578 @@
+{
+  "status": "REVIEWED_PROPOSAL_NOT_SCORED",
+  "baseline": "8fcef4e5",
+  "date": "2026-11-27",
+  "maximum_primary_variants": 60,
+  "families": [
+    {
+      "id": "EN461",
+      "title": "Deadline-safe liquidation",
+      "kind": "IMPLEMENTATION_REPAIR",
+      "prerequisite_work": [],
+      "cells": [
+        {
+          "id": "EN461:0001",
+          "parameters": {
+            "horizon_minutes": 20,
+            "reserve_minutes": 1
+          }
+        },
+        {
+          "id": "EN461:0002",
+          "parameters": {
+            "horizon_minutes": 20,
+            "reserve_minutes": 2
+          }
+        },
+        {
+          "id": "EN461:0003",
+          "parameters": {
+            "horizon_minutes": 40,
+            "reserve_minutes": 1
+          }
+        },
+        {
+          "id": "EN461:0004",
+          "parameters": {
+            "horizon_minutes": 40,
+            "reserve_minutes": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN462",
+      "title": "Independent calibration gate",
+      "kind": "VALIDATION",
+      "prerequisite_work": [
+        "EN461"
+      ],
+      "cells": [
+        {
+          "id": "EN462:0001",
+          "parameters": {
+            "horizon_minutes": 20,
+            "offset_gate": "SPLIT"
+          }
+        },
+        {
+          "id": "EN462:0002",
+          "parameters": {
+            "horizon_minutes": 20,
+            "offset_gate": "PREQUENTIAL"
+          }
+        },
+        {
+          "id": "EN462:0003",
+          "parameters": {
+            "horizon_minutes": 40,
+            "offset_gate": "SPLIT"
+          }
+        },
+        {
+          "id": "EN462:0004",
+          "parameters": {
+            "horizon_minutes": 40,
+            "offset_gate": "PREQUENTIAL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN463",
+      "title": "Within-session latent drift",
+      "kind": "CANDLE_INFORMATION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN463:0001",
+          "parameters": {
+            "drift": "RANDOM_WALK",
+            "half_life_minutes": 5
+          }
+        },
+        {
+          "id": "EN463:0002",
+          "parameters": {
+            "drift": "RANDOM_WALK",
+            "half_life_minutes": 15
+          }
+        },
+        {
+          "id": "EN463:0003",
+          "parameters": {
+            "drift": "AR1",
+            "half_life_minutes": 5
+          }
+        },
+        {
+          "id": "EN463:0004",
+          "parameters": {
+            "drift": "AR1",
+            "half_life_minutes": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN464",
+      "title": "Physical direction asymmetry",
+      "kind": "CANDLE_INFORMATION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN464:0001",
+          "parameters": {
+            "features": "SIDE_ID",
+            "pooling": "SHARED_INTERACTIONS"
+          }
+        },
+        {
+          "id": "EN464:0002",
+          "parameters": {
+            "features": "SIDE_ID",
+            "pooling": "PARTIAL_SIDE_POOLING"
+          }
+        },
+        {
+          "id": "EN464:0003",
+          "parameters": {
+            "features": "SIDE_AND_UNFOLDED_RETURNS",
+            "pooling": "SHARED_INTERACTIONS"
+          }
+        },
+        {
+          "id": "EN464:0004",
+          "parameters": {
+            "features": "SIDE_AND_UNFOLDED_RETURNS",
+            "pooling": "PARTIAL_SIDE_POOLING"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN465",
+      "title": "Supported direct-net contract menu",
+      "kind": "EXPRESSION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN465:0001",
+          "parameters": {
+            "horizon_minutes": 20,
+            "score": "EXPECTED_NET"
+          }
+        },
+        {
+          "id": "EN465:0002",
+          "parameters": {
+            "horizon_minutes": 20,
+            "score": "NET_PER_PREDICTED_DOWNSIDE"
+          }
+        },
+        {
+          "id": "EN465:0003",
+          "parameters": {
+            "horizon_minutes": 40,
+            "score": "EXPECTED_NET"
+          }
+        },
+        {
+          "id": "EN465:0004",
+          "parameters": {
+            "horizon_minutes": 40,
+            "score": "NET_PER_PREDICTED_DOWNSIDE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN466",
+      "title": "Competing event timing",
+      "kind": "EXIT_VALUE",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN466:0001",
+          "parameters": {
+            "target_C": 3,
+            "hazard": "CONSTANT"
+          }
+        },
+        {
+          "id": "EN466:0002",
+          "parameters": {
+            "target_C": 3,
+            "hazard": "AGE_VARYING"
+          }
+        },
+        {
+          "id": "EN466:0003",
+          "parameters": {
+            "target_C": 6,
+            "hazard": "CONSTANT"
+          }
+        },
+        {
+          "id": "EN466:0004",
+          "parameters": {
+            "target_C": 6,
+            "hazard": "AGE_VARYING"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN467",
+      "title": "Post-jump information",
+      "kind": "CANDLE_INFORMATION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN467:0001",
+          "parameters": {
+            "shock_sigma": 4,
+            "hypothesis": "CONTINUATION"
+          }
+        },
+        {
+          "id": "EN467:0002",
+          "parameters": {
+            "shock_sigma": 4,
+            "hypothesis": "REVERSAL"
+          }
+        },
+        {
+          "id": "EN467:0003",
+          "parameters": {
+            "shock_sigma": 6,
+            "hypothesis": "CONTINUATION"
+          }
+        },
+        {
+          "id": "EN467:0004",
+          "parameters": {
+            "shock_sigma": 6,
+            "hypothesis": "REVERSAL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN468",
+      "title": "Constituent innovations",
+      "kind": "NEW_DATA_INFORMATION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN468:0001",
+          "parameters": {
+            "innovation": "WEIGHTED_COMPONENT",
+            "lag_minutes": 1
+          }
+        },
+        {
+          "id": "EN468:0002",
+          "parameters": {
+            "innovation": "WEIGHTED_COMPONENT",
+            "lag_minutes": 5
+          }
+        },
+        {
+          "id": "EN468:0003",
+          "parameters": {
+            "innovation": "SECTOR_DISPERSION",
+            "lag_minutes": 1
+          }
+        },
+        {
+          "id": "EN468:0004",
+          "parameters": {
+            "innovation": "SECTOR_DISPERSION",
+            "lag_minutes": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN469",
+      "title": "Value-based executable entry",
+      "kind": "QUOTE_CONDITIONAL",
+      "prerequisite_work": [
+        "EN461",
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN469:0001",
+          "parameters": {
+            "ceiling": "FIXED_1_PERCENT",
+            "placement": "IMMEDIATE"
+          }
+        },
+        {
+          "id": "EN469:0002",
+          "parameters": {
+            "ceiling": "FIXED_1_PERCENT",
+            "placement": "ONE_FRESH_QUOTE"
+          }
+        },
+        {
+          "id": "EN469:0003",
+          "parameters": {
+            "ceiling": "EXPECTED_NET_VALUE",
+            "placement": "IMMEDIATE"
+          }
+        },
+        {
+          "id": "EN469:0004",
+          "parameters": {
+            "ceiling": "EXPECTED_NET_VALUE",
+            "placement": "ONE_FRESH_QUOTE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN470",
+      "title": "Received information event",
+      "kind": "NEW_DATA_INFORMATION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN470:0001",
+          "parameters": {
+            "event": "MACRO_RELEASE",
+            "entry": "SURPRISE"
+          }
+        },
+        {
+          "id": "EN470:0002",
+          "parameters": {
+            "event": "MACRO_RELEASE",
+            "entry": "FIRST_RESPONSE"
+          }
+        },
+        {
+          "id": "EN470:0003",
+          "parameters": {
+            "event": "CONSTITUENT_RELEASE",
+            "entry": "SURPRISE"
+          }
+        },
+        {
+          "id": "EN470:0004",
+          "parameters": {
+            "event": "CONSTITUENT_RELEASE",
+            "entry": "FIRST_RESPONSE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN471",
+      "title": "Cross-index innovations",
+      "kind": "NEW_DATA_INFORMATION",
+      "prerequisite_work": [
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN471:0001",
+          "parameters": {
+            "predictor": "COMMON_FACTOR_RESIDUAL",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN471:0002",
+          "parameters": {
+            "predictor": "COMMON_FACTOR_RESIDUAL",
+            "horizon_minutes": 40
+          }
+        },
+        {
+          "id": "EN471:0003",
+          "parameters": {
+            "predictor": "RELATIVE_SECTOR_RESIDUAL",
+            "horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN471:0004",
+          "parameters": {
+            "predictor": "RELATIVE_SECTOR_RESIDUAL",
+            "horizon_minutes": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN472",
+      "title": "Real resolution transfer",
+      "kind": "FIDELITY_DIAGNOSTIC",
+      "prerequisite_work": [
+        "EN461"
+      ],
+      "cells": [
+        {
+          "id": "EN472:0001",
+          "parameters": {
+            "decision_seconds": 1,
+            "polling_seconds": 5
+          }
+        },
+        {
+          "id": "EN472:0002",
+          "parameters": {
+            "decision_seconds": 1,
+            "polling_seconds": 10
+          }
+        },
+        {
+          "id": "EN472:0003",
+          "parameters": {
+            "decision_seconds": 5,
+            "polling_seconds": 5
+          }
+        },
+        {
+          "id": "EN472:0004",
+          "parameters": {
+            "decision_seconds": 5,
+            "polling_seconds": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN473",
+      "title": "Batch fee efficiency",
+      "kind": "EXPOSURE",
+      "prerequisite_work": [
+        "EN461",
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN473:0001",
+          "parameters": {
+            "lots": 1,
+            "ticket_cap_rupees": 5000
+          }
+        },
+        {
+          "id": "EN473:0002",
+          "parameters": {
+            "lots": 1,
+            "ticket_cap_rupees": 10000
+          }
+        },
+        {
+          "id": "EN473:0003",
+          "parameters": {
+            "lots": 2,
+            "ticket_cap_rupees": 5000
+          }
+        },
+        {
+          "id": "EN473:0004",
+          "parameters": {
+            "lots": 2,
+            "ticket_cap_rupees": 10000
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN474",
+      "title": "Prospective falsification",
+      "kind": "FORWARD_EVIDENCE",
+      "prerequisite_work": [
+        "EN461",
+        "EN462"
+      ],
+      "cells": [
+        {
+          "id": "EN474:0001",
+          "parameters": {
+            "horizon_minutes": 20,
+            "execution_evidence": "M"
+          }
+        },
+        {
+          "id": "EN474:0002",
+          "parameters": {
+            "horizon_minutes": 20,
+            "execution_evidence": "Q"
+          }
+        },
+        {
+          "id": "EN474:0003",
+          "parameters": {
+            "horizon_minutes": 40,
+            "execution_evidence": "M"
+          }
+        },
+        {
+          "id": "EN474:0004",
+          "parameters": {
+            "horizon_minutes": 40,
+            "execution_evidence": "Q"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN475",
+      "title": "Final modular comparison",
+      "kind": "CONDITIONAL_INTEGRATION",
+      "prerequisite_work": [
+        "EN461",
+        "EN462",
+        "EN474"
+      ],
+      "cells": [
+        {
+          "id": "EN475:0001",
+          "parameters": {
+            "policy": "B_ONLY"
+          }
+        },
+        {
+          "id": "EN475:0002",
+          "parameters": {
+            "policy": "ELIGIBLE_SOURCE_ONLY"
+          }
+        },
+        {
+          "id": "EN475:0003",
+          "parameters": {
+            "policy": "SHARED_FIFO"
+          }
+        },
+        {
+          "id": "EN475:0004",
+          "parameters": {
+            "policy": "SHARED_VALUE_RANK"
+          }
+        }
+      ]
+    }
+  ],
+  "caution": "Prerequisite work is not an unrelated economic-parent veto. Native data/support/alias gates apply. Sixty is a ceiling, not mandatory scoring."
+}

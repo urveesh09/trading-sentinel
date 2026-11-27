@@ -1,0 +1,24 @@
+{
+  "baseline": "8fcef4e5",
+  "status": "REVIEWED_PROPOSAL_NOT_SCORED",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER42.md": "667a8139f098463c0e11c51ada73b1ddbb0ba0834b0feb83158476101e50f264",
+    "COMMANDS42.md": "0474924cd106b2108e5ad92e7d9e9a97c6a15828db30a868bf5a5c6d5b10af3e",
+    "component-checks42.json": "147cc2af21feb7e7856ed60ff472b3c5cb3c40b464769e69fe9fe1c2abcb0eff",
+    "component_checks42.py": "2348c965bf75328fac5ee0b1d5267e18adc831fa6b84c2d90011bab6286183eb",
+    "FAMILIES42.md": "a219369d468753cc7987754f7127a9eb25f4c6247cae3d82a627aea08a5dbe43",
+    "grid42.json": "6280e0c155a97c266bd80c673f6c57d026ce278993ded2f4e0251868554ffcb6",
+    "grid42.py": "74897c9deda7f25d84cc094550a3b284607060b666365be19fbd301c33a63d14",
+    "HANDOVER42.md": "9f6cfb68eade27bab8dcbd6da8390b7916ef219df2882c2f69b0034e024757a5",
+    "PLAN_SLICE.md": "6c74b849409f990a9fcfb45590d54c3bca653d0e082913c9a51a324ba00323bb",
+    "PROTOCOL42.md": "0ffbf0061b9c6a0923555a9df8ef6e09ea6be1a167fa8764c76a395cda16a1a6",
+    "README.md": "fe72e22acd9c613c853e7e7505e2487dbd14de02e757b1f680d56280f84f0c4c",
+    "review42.json": "8c7ffdb8cc497e8fd49508b096147dc200175a38c439a09cbf7ca391d8f7f4c1",
+    "REVIEW42.md": "c0e05e8ae58d2cbd7e67460045a734876b9725955b7cd10ee0e5f3f305e1562c",
+    "review42.py": "d2a891e07e406fbcd3d1338c48f43abbcfbaf808a131872ab7339b25662dcb93",
+    "REVIEW_ATTEMPT42.md": "9226b126558c3eb1c913cde4cb1771f3b148d621712f933b5180d9abfb0db9bc",
+    "SOURCES42.md": "6e114348c54c5ef3b891d7a54c79a21ca4639519690df9ab0201181c4a41a1d8",
+    "validate42.py": "7fbac73a9cdb453f3083c59bfcf110c12230852098e7d6aca7af168a7520705c"
+  }
+}

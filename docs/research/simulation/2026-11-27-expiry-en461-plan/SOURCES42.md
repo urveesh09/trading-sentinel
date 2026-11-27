@@ -1,0 +1,19 @@
+# Primary sources and transfer limits
+
+Consulted 2026-11-27. None establishes a profitable Indian long-only expiry policy for this wallet.
+
+**S1 — Zhang, Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance (2026 working paper).** [Full text](https://arxiv.org/html/2611.06607v1). Describes bounded, immutable research with duplicate refusals and a survivor that failed its later holdout. Transfer: deduplicate hypotheses and stop interpreting repeated search as accumulated proof. Limit: working paper, different markets/positions; no independent verification of its reported profitable examples and none imported here.
+
+**S2 — Aleti, Bollerslev and Siggaard, Intraday Market Return Predictability Culled from the Factor Zoo, Management Science 2025.** [Author full text](https://public.econ.duke.edu/~boller/Papers/MS_2025.pdf), [published DOI](https://doi.org/10.1287/mnsc.2023.01657). Studies information in lagged high-frequency cross-sectional factor returns and distinguishes continuous from discontinuous moves. Transfer: EN467/468/471 seek different information from the same aggregate return. Limits: ETF implementation and a much broader factor dataset; its cost-adjusted ETF results do not imply an affordable expiry option gain.
+
+**S3 — Intraday Market Predictability: A Machine Learning Approach, Journal of Financial Econometrics.** [Publisher abstract](https://academic.oup.com/jfec/article-abstract/21/2/485/6400345). The abstract reports incremental predictive content in constituent returns relative to aggregate-market characteristics. Transfer: investigate components, not another transform of the same index only. Limit: full text was not accessible in this review; only the abstract supports this motivation. No model, parameter or claimed Sharpe was adopted.
+
+**S4 — Chong and Todorov, Do Equity and Options Markets Agree about Volatility?, Journal of Finance, first published July 23, 2026.** [Publisher abstract and article](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.70070). Reports no feasible pseudo-arbitrage once costs, estimation and short-term volatility risk are considered. Transfer: a visible move or variance discrepancy does not automatically pay the option buyer. Limits: their combined underlying/option strategy is outside our long-only cash mandate, and the result is not a universal impossibility theorem for directional trading.
+
+**S5 — Muravyev and Pearson, Options Trading Costs Are Lower than You Think.** [Author paper](https://www.cicfconf.org/sites/default/files/paper_745.pdf), [published DOI](https://doi.org/10.1093/rfs/hhaa010). Timing relative to underlying price changes affects execution cost. Transfer: EN469 measures executable prices against remaining forecast value. Limits: institutional US microstructure, not permission to halve our spreads or assume a paper queue fill.
+
+**S6 — Official Kite quote documentation.** [Schema](https://kite.trade/docs/connect/v3/market-quotes/). Receipt/quote time, last trade, displayed depth and open interest are different fields/evidence. Transfer: EN469/472 preserve these distinctions. Limits: snapshots do not establish complete exchange trade flow, aggressor identity or a hypothetical order's queue priority.
+
+**S7 — Bailey, Borwein, López de Prado and Zhu, The Probability of Backtest Overfitting.** [Primary full text](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf). Search and selection create overfitting risk beyond ordinary model fit. Transfer: old dates stay exposed, the full search is recorded and prospective data cannot be repeatedly recycled.
+
+No research repository was installed or executed. Social-media winners, short-option income products and studies whose after-cost implementation was unavailable were not treated as proof. Sources justify experiments and caution about transfer, not a promised successor.

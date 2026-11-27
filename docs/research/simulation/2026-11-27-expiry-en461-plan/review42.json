@@ -1,0 +1,216 @@
+{
+  "baseline": "8fcef4e5",
+  "scope": "archive integrity, deduplicated cash arithmetic, reported primary statuses, exact funded-path alias and ridge-linearity diagnostic; not all signals/model refits",
+  "delivery_files_verified": 79,
+  "archives": [
+    {
+      "file": "round41-evidence.zip",
+      "sha256": "e3b59bef839920682caf13dc523cd88bbf60cc0d237266768e2d16956ffa07f7",
+      "members": 198,
+      "mapped_files": 239
+    },
+    {
+      "file": "round41-components.zip",
+      "sha256": "6c512cc73d9fe75d5e357089c43adfd0bb9efce006fea1d43d5453c1a2080b78",
+      "members": 18,
+      "mapped_files": 18
+    }
+  ],
+  "checks": {
+    "archive_members_decoded": 216,
+    "independent_day_cash_checks": 349558,
+    "independent_order_cash_steps": 144288,
+    "independent_path_sums": 8934
+  },
+  "research_efficiency": {
+    "registered_primary_variants": 88,
+    "stage_cell_counts": {
+      "REPAIRED_AND_EVALUATED": 6,
+      "LEGAL_HINDSIGHT_DIAGNOSTIC": 6,
+      "LEARNED_EVALUATION": 6,
+      "FUNDED_HISTORICAL_FAILURE": 6,
+      "CONTROL_ALIASES_AND_EXECUTION_LIMITS": 6,
+      "DATA_BLOCKED": 12,
+      "EARLIER_ECONOMIC_GATE_FAILED": 6,
+      "PARENT_GATE_BLOCKED": 12,
+      "PRICE_WALLET_AND_INFORMATION_SUPPORT": 6,
+      "NESTED_POLICY_EVALUATION": 4,
+      "FIXED_SOURCE_CALIBRATION": 6,
+      "CLOCK_FEASIBILITY_AND_PAYOFF_EVALUATION": 6,
+      "NONCOMPETING_SHARED_WALLET": 6
+    },
+    "data_or_parent_blocked_cells": 24,
+    "repair_or_oracle_cells": 12
+  },
+  "sensex40": {
+    "exact_complete_paths_equal_direct_control": true,
+    "ordinary_adverse_metrics": [
+      {
+        "actions": {
+          "ATTEMPT": 36,
+          "NONFILL": 6,
+          "RISK_OR_SLOT": 16
+        },
+        "average_loss": 53817.11111111111,
+        "average_win": 137814.5,
+        "before_fees": 849800,
+        "by_year": {
+          "2025": 0,
+          "2026": 685066
+        },
+        "campaigns": 30,
+        "dd": 856201,
+        "ending_cash": 3083197,
+        "exits": {
+          "FLAT": 3,
+          "LOSS": 21,
+          "TIME": 6
+        },
+        "expenses": 164734,
+        "funded_dates": 11,
+        "gross_loss": -968708,
+        "gross_profit": 1653774,
+        "loss_dates": 6,
+        "net": 685066,
+        "orders": 60,
+        "realized_break_even_rate": 0.28083629208704547,
+        "realized_win_rate": 0.4,
+        "target_fill_minus_decision": null,
+        "unresolved": 0,
+        "unresolved_paid": 0,
+        "vault": 601869,
+        "win_dates": 5,
+        "without_top": {
+          "1": 202725,
+          "2": -159287,
+          "5": -692066
+        },
+        "worst": -385367,
+        "worst_decile": -98866.57142857143
+      },
+      {
+        "actions": {
+          "ATTEMPT": 38,
+          "NONFILL": 16,
+          "RISK_OR_SLOT": 14
+        },
+        "average_loss": 31506.375,
+        "average_win": 261359.83333333334,
+        "before_fees": 1185700,
+        "by_year": {
+          "2025": 0,
+          "2026": 1064057
+        },
+        "campaigns": 22,
+        "dd": 426814,
+        "ending_cash": 3491792,
+        "exits": {
+          "FLAT": 3,
+          "LOSS": 13,
+          "TIME": 6
+        },
+        "expenses": 121643,
+        "funded_dates": 11,
+        "gross_loss": -504102,
+        "gross_profit": 1568159,
+        "loss_dates": 7,
+        "net": 1064057,
+        "orders": 44,
+        "realized_break_even_rate": 0.10757941375107431,
+        "realized_win_rate": 0.2727272727272727,
+        "target_fill_minus_decision": null,
+        "unresolved": 0,
+        "unresolved_paid": 0,
+        "vault": 572265,
+        "win_dates": 4,
+        "without_top": {
+          "1": 619507,
+          "2": 249463,
+          "5": -281798
+        },
+        "worst": -67612,
+        "worst_decile": -40256.857142857145
+      }
+    ],
+    "attribution": {
+      "adverse": {
+        "attribution": {
+          "actual_charges": 121643,
+          "closed": 22,
+          "closed_net": 1064057,
+          "direction_positive_and_net_nonpositive": 7,
+          "funded_campaigns": 22,
+          "gross_open_to_open_after_spread": 1185700,
+          "gross_positive_and_net_nonpositive": 2
+        },
+        "by_side": {
+          "call": {
+            "campaigns": 7,
+            "net": -188834
+          },
+          "put": {
+            "campaigns": 15,
+            "net": 1252891
+          }
+        },
+        "funded_day_net": {
+          "2026-06-11": 444550,
+          "2026-06-18": -38544,
+          "2026-06-25": 370044,
+          "2026-07-09": 368481,
+          "2026-07-16": -17827,
+          "2026-07-23": -64851,
+          "2026-07-30": -67612,
+          "2026-08-13": -62056,
+          "2026-08-20": -27973,
+          "2026-08-27": 162780,
+          "2026-09-03": -2935
+        }
+      },
+      "ordinary": {
+        "attribution": {
+          "actual_charges": 164734,
+          "closed": 30,
+          "closed_net": 685066,
+          "direction_positive_and_net_nonpositive": 4,
+          "funded_campaigns": 30,
+          "gross_open_to_open_after_spread": 849800,
+          "gross_positive_and_net_nonpositive": 1
+        },
+        "by_side": {
+          "call": {
+            "campaigns": 13,
+            "net": -106879
+          },
+          "put": {
+            "campaigns": 17,
+            "net": 791945
+          }
+        },
+        "funded_day_net": {
+          "2026-06-11": 482341,
+          "2026-06-18": 362012,
+          "2026-06-25": 359385,
+          "2026-07-09": -385367,
+          "2026-07-16": 4360,
+          "2026-07-23": -34369,
+          "2026-07-30": -103102,
+          "2026-08-13": -60535,
+          "2026-08-20": -24481,
+          "2026-08-27": 169034,
+          "2026-09-03": -84212
+        }
+      }
+    }
+  },
+  "same_design_ridge_additivity_error": 5.551115123125783e-17,
+  "source_hashes": {
+    "action41.py": "1182a20cfee0d534830046189df0b0042db59108526fa9534db2a8db768fbab3",
+    "learn41.py": "318da2215ba6eb364a935d62fc0374c4c025ecd6c21349238e55585e1e640a10",
+    "repair41.py": "958a971f738494c1dcad186e28193cbbcc66ab3ffae08872e22bf09de21ea5c8",
+    "REPORT.md": "e186c3772a7f50b18687d9ad489a7d375a7bf57b53711c3d203665a52e07e5e1",
+    "delivery.json": "0127e51ff968b5faf20517cde9ade29cb880e828f4fe8789f664802bf7d69e8d",
+    "verification.json": "7947174d4673b617b21debcbe5abe3945ab3f1ab67355fdac3e5c085707cc817",
+    "components-verification.json": "d48eb980c88d8b4e3f3d97e065368b95c9862214e13ec1008b5b85d5ca75d36e"
+  }
+}
