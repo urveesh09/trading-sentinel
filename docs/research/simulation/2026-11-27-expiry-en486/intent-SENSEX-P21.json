@@ -1,0 +1,156 @@
+{
+  "coverage": {
+    "dates": 63,
+    "exact_plans": 6,
+    "market_intents": 7,
+    "routes": {
+      "EXACT": {
+        "dates": 6,
+        "failures": {},
+        "plans": 6
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "dates": 6,
+        "failures": {},
+        "plans": 7
+      }
+    }
+  },
+  "lanes": {
+    "EXACT": {
+      "adverse": {
+        "campaigns": 6,
+        "dates": 63,
+        "drawdown_from_day_close_high_and_intraday_worst": 210112,
+        "ending_liquid": 3842991,
+        "fees": 53618,
+        "filled_dates": 6,
+        "gross": 1739600,
+        "locked_profits": 842991,
+        "max_reserved": 658687,
+        "net": 1685982,
+        "net_2026": 357729,
+        "orders": 20,
+        "source_dates": 6,
+        "turnover": 1971600,
+        "unresolved": 0,
+        "without_top": {
+          "1": 909064,
+          "2": 456135,
+          "5": -144621
+        },
+        "worst": -123564
+      },
+      "ordinary": {
+        "campaigns": 6,
+        "dates": 63,
+        "drawdown_from_day_close_high_and_intraday_worst": 148364,
+        "ending_liquid": 3579317,
+        "fees": 42667,
+        "filled_dates": 6,
+        "gross": 1201300,
+        "locked_profits": 579316,
+        "max_reserved": 555544,
+        "net": 1158633,
+        "net_2026": 381902,
+        "orders": 16,
+        "source_dates": 6,
+        "turnover": 1542100,
+        "unresolved": 0,
+        "without_top": {
+          "1": 695115,
+          "2": 296554,
+          "5": -136024
+        },
+        "worst": -119365
+      }
+    },
+    "NEAREST_AFFORDABLE_ATM": {
+      "adverse": {
+        "campaigns": 6,
+        "dates": 63,
+        "drawdown_from_day_close_high_and_intraday_worst": 210112,
+        "ending_liquid": 3723026,
+        "fees": 63349,
+        "filled_dates": 6,
+        "gross": 1509400,
+        "locked_profits": 723025,
+        "max_reserved": 658687,
+        "net": 1446051,
+        "net_2026": 357729,
+        "orders": 24,
+        "source_dates": 6,
+        "turnover": 2310300,
+        "unresolved": 0,
+        "without_top": {
+          "1": 669133,
+          "2": 290347,
+          "5": -144621
+        },
+        "worst": -123564
+      },
+      "ordinary": {
+        "campaigns": 6,
+        "dates": 63,
+        "drawdown_from_day_close_high_and_intraday_worst": 163618,
+        "ending_liquid": 3461653,
+        "fees": 52395,
+        "filled_dates": 6,
+        "gross": 975700,
+        "locked_profits": 461652,
+        "max_reserved": 555544,
+        "net": 923305,
+        "net_2026": 381902,
+        "orders": 20,
+        "source_dates": 6,
+        "turnover": 1876700,
+        "unresolved": 0,
+        "without_top": {
+          "1": 524744,
+          "2": 293582,
+          "5": -136024
+        },
+        "worst": -119365
+      }
+    }
+  },
+  "matched": {
+    "EXACT": {
+      "adverse": {
+        "common": 20,
+        "common_cash_delta": 0,
+        "first_only": 0,
+        "first_only_cash": 0,
+        "second_only": 0,
+        "second_only_cash": 0
+      },
+      "ordinary": {
+        "common": 16,
+        "common_cash_delta": 0,
+        "first_only": 0,
+        "first_only_cash": 0,
+        "second_only": 0,
+        "second_only_cash": 0
+      }
+    },
+    "NEAREST_AFFORDABLE_ATM": {
+      "adverse": {
+        "common": 19,
+        "common_cash_delta": 0,
+        "first_only": 1,
+        "first_only_cash": 630962,
+        "second_only": 5,
+        "second_only_cash": 391031
+      },
+      "ordinary": {
+        "common": 15,
+        "common_cash_delta": 0,
+        "first_only": 1,
+        "first_only_cash": 639550,
+        "second_only": 5,
+        "second_only_cash": 404222
+      }
+    }
+  },
+  "raw_sha256": "6474d24a26529b72db1364579435f090739f1ad0992092c144a90680f3a41d00"
+}

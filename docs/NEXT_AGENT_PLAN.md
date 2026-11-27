@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN489 -->
+## record EN489 separated thesis economics
+
+Separating market intent exposed economically rejected opportunities. The changed B and P21 chooser admitted more NIFTY plans and reduced modeled cash in both fills. Dated-lot exact controls remained intact.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN490 -->
 ## record EN490 asymmetric evidence study
 
