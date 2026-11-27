@@ -1,0 +1,78 @@
+{
+  "arms": {
+    "adverse": {
+      "dated_source_clashes": 8,
+      "dates": 63,
+      "duplicate_dates": 3,
+      "liquid": 2498234,
+      "locked": 0,
+      "net": -501766,
+      "risk": 499884,
+      "shares": {
+        "B": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": -347733,
+          "funded_dates": 3,
+          "net": -250883,
+          "same_risk_control_net": -250883
+        },
+        "L": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": -347733,
+          "funded_dates": 3,
+          "net": -250883,
+          "same_risk_control_net": -250883
+        }
+      },
+      "unresolved": 0,
+      "without_top": {
+        "1": -501766,
+        "2": -501766,
+        "5": -501766
+      },
+      "worst": -202390
+    },
+    "ordinary": {
+      "dated_source_clashes": 8,
+      "dates": 63,
+      "duplicate_dates": 3,
+      "liquid": 2625223,
+      "locked": 247052,
+      "net": -127725,
+      "risk": 499884,
+      "shares": {
+        "B": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": -156651,
+          "funded_dates": 4,
+          "net": -135111,
+          "same_risk_control_net": -135111
+        },
+        "L": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 7386,
+          "funded_dates": 6,
+          "net": 7386,
+          "same_risk_control_net": 7386
+        }
+      },
+      "unresolved": 0,
+      "without_top": {
+        "1": -716380,
+        "2": -716380,
+        "5": -716380
+      },
+      "worst": -193592
+    }
+  },
+  "qualification": "MODELED_PAIR_DIAGNOSTIC",
+  "raw_sha256": "c60a4b23cd3b5629eaf4db3bbcacca183ec11a78dbbd67b185940501d4defa85"
+}

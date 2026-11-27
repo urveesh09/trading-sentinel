@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN493 -->
+## record EN493 reserved shared wallet
+
+Six index and pair diagnostics reconcile one FIFO wallet each. All three NIFTY pairs are negative without two best dates in both fills. SENSEX pairs do not improve P21. No composition was admitted.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN492 -->
 ## record EN492 received order comparisons
 

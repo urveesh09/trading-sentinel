@@ -1,0 +1,78 @@
+{
+  "arms": {
+    "adverse": {
+      "dated_source_clashes": 0,
+      "dates": 63,
+      "duplicate_dates": 0,
+      "liquid": 3514707,
+      "locked": 611557,
+      "net": 1126264,
+      "risk": 455985,
+      "shares": {
+        "B": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": -347733,
+          "funded_dates": 4,
+          "net": -347733,
+          "same_risk_control_net": -347733
+        },
+        "P21": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 1685982,
+          "funded_dates": 6,
+          "net": 1473997,
+          "same_risk_control_net": 1473997
+        }
+      },
+      "unresolved": 0,
+      "without_top": {
+        "1": 501053,
+        "2": 48124,
+        "5": -492354
+      },
+      "worst": -123564
+    },
+    "ordinary": {
+      "dated_source_clashes": 0,
+      "dates": 63,
+      "duplicate_dates": 0,
+      "liquid": 3422029,
+      "locked": 514382,
+      "net": 936411,
+      "risk": 437678,
+      "shares": {
+        "B": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": -156651,
+          "funded_dates": 4,
+          "net": -156651,
+          "same_risk_control_net": -156651
+        },
+        "P21": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 1158633,
+          "funded_dates": 6,
+          "net": 1093062,
+          "same_risk_control_net": 1093062
+        }
+      },
+      "unresolved": 0,
+      "without_top": {
+        "1": 472893,
+        "2": 139903,
+        "5": -394643
+      },
+      "worst": -119365
+    }
+  },
+  "qualification": "MODELED_PAIR_DIAGNOSTIC",
+  "raw_sha256": "2494a67f4fe2ae03c631c66ada1d155f22a02d6f77394936686a6895c1fc8d48"
+}

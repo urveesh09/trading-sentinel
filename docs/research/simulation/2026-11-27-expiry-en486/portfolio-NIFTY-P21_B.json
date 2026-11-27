@@ -1,0 +1,78 @@
+{
+  "arms": {
+    "adverse": {
+      "dated_source_clashes": 2,
+      "dates": 109,
+      "duplicate_dates": 1,
+      "liquid": 3526665,
+      "locked": 548443,
+      "net": 1075108,
+      "risk": 709334,
+      "shares": {
+        "B": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 849542,
+          "funded_dates": 11,
+          "net": 849542,
+          "same_risk_control_net": 849542
+        },
+        "P21": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 440472,
+          "funded_dates": 17,
+          "net": 225566,
+          "same_risk_control_net": 225566
+        }
+      },
+      "unresolved": 0,
+      "without_top": {
+        "1": 308583,
+        "2": -20359,
+        "5": -658809
+      },
+      "worst": -133151
+    },
+    "ordinary": {
+      "dated_source_clashes": 2,
+      "dates": 109,
+      "duplicate_dates": 2,
+      "liquid": 3161322,
+      "locked": 232614,
+      "net": 393936,
+      "risk": 550871,
+      "shares": {
+        "B": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 444753,
+          "funded_dates": 18,
+          "net": 183855,
+          "same_risk_control_net": 183855
+        },
+        "P21": {
+          "capacity_refusals": 0,
+          "displaced_vs_full": 0,
+          "displaced_winners": 0,
+          "full_risk_control_net": 452009,
+          "funded_dates": 18,
+          "net": 210081,
+          "same_risk_control_net": 210081
+        }
+      },
+      "unresolved": 0,
+      "without_top": {
+        "1": -213846,
+        "2": -552529,
+        "5": -1177617
+      },
+      "worst": -158450
+    }
+  },
+  "qualification": "MODELED_PAIR_DIAGNOSTIC",
+  "raw_sha256": "ce4bc965ea4ec6d28ffee1544a8fdbb4958dbe19cce1df86f70f6a5e6d7b3cf3"
+}
