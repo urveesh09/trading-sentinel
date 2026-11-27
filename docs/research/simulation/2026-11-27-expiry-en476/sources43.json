@@ -1,0 +1,47 @@
+{
+  "BSE_LOT_20": {
+    "bytes": 681568,
+    "sha256": "1a01b33fa91a7d320cc2dcfb74760286d8fec24a9c5641be0d5948ac9775df95",
+    "url": "https://nsearchives.nseindia.com/corporate/BSE_19112024165318_NSEIntimation.pdf"
+  },
+  "BSE_TARIFF_2024": {
+    "bytes": 1129674,
+    "sha256": "3ab43f5227ee18d03e1030db85ef19833057da2a8748f682b5e282478cbaf560",
+    "url": "https://nsearchives.nseindia.com/corporate/BSE_27092024184037_NSEintimation.pdf"
+  },
+  "FA73061": {
+    "bytes": 163365,
+    "sha256": "6085601a26177ed61e37e5347960b936d71464ab625d6a0d9fe72b2ec838ac09",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FA73061.pdf"
+  },
+  "FAOP47854": {
+    "bytes": 70783,
+    "sha256": "069c95668aee2eb4d82ec88eef3da110fda1c41fad5b6c2acd692d53eda6b7c7",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FAOP47854.pdf"
+  },
+  "FAOP61415": {
+    "bytes": 99534,
+    "sha256": "463b464c998fa067248b6ee9f8be27824722ab9b3795870d4e5f1a27f4ce4a7c",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FAOP61415.pdf"
+  },
+  "FAOP64672": {
+    "bytes": 95241,
+    "sha256": "fa6bbc5017b3c4542b4515ba3923aa6516c45c897352729e3aca16c4361a97c9",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FAOP64672.pdf"
+  },
+  "FAOP67372": {
+    "bytes": 99115,
+    "sha256": "d001ec91677b0904daaace74da3c68e98e8694759f5d98ea3661c6557906ba35",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FAOP67372.pdf"
+  },
+  "FAOP70616": {
+    "bytes": 207805,
+    "sha256": "0718cf0cc7e6c74105dc946497369270fca807f59912586560c9552cad8050ef",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FAOP70616.pdf"
+  },
+  "FATAX73524": {
+    "bytes": 358718,
+    "sha256": "f4cbd1f917f88dcb9d59b95e0e9ef8bbb98017edbbdd16669a3d40776416a9f6",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FATAX73524.pdf"
+  }
+}

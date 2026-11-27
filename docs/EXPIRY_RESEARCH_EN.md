@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_ECONOMICS_FREEZE -->
+## freeze EN476 dated contract sensitivity
+
+The EN476 preflight maps 260 expiry dates, including 154 NIFTY dates with a different lot from the normalized tape. Nine official circulars are byte-hashed. The model holds raw volume units and brokerage unverified. The initial real-tape smoke exposed an uninitialized legacy cache after cloning; the accepted build isolates empty caches while preserving their expected attributes.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_PIPELINE_FREEZE -->
 ## freeze EN477 known-answer pipeline
 
