@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN444_RESULT40 -->
+## EN444 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN444.json. All primary chronological history and pooling lanes fit. Changed shadow rankings did not pass the earlier-date funding rule.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN443_RESULT40 -->
 ## EN443 research outcome
 
