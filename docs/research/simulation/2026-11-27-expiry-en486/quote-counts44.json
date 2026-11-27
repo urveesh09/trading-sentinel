@@ -1,0 +1,182 @@
+{
+  "B|FIRST_FRESH_ASK_LIMIT|adverse": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "B|FIRST_FRESH_ASK_LIMIT|ordinary": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "B|ONE_REFRESH_SOURCE_CEILING|adverse": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "B|ONE_REFRESH_SOURCE_CEILING|ordinary": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "B|SOURCE_LIMIT|adverse": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "B|SOURCE_LIMIT|ordinary": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "L|FIRST_FRESH_ASK_LIMIT|adverse": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "L|FIRST_FRESH_ASK_LIMIT|ordinary": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "L|ONE_REFRESH_SOURCE_CEILING|adverse": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "L|ONE_REFRESH_SOURCE_CEILING|ordinary": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "L|SOURCE_LIMIT|adverse": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "L|SOURCE_LIMIT|ordinary": {
+    "clocks": [
+      {
+        "minute": 790,
+        "token": 11623170
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "P21|FIRST_FRESH_ASK_LIMIT|adverse": {
+    "clocks": [
+      {
+        "minute": 840,
+        "token": 11624962
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "P21|FIRST_FRESH_ASK_LIMIT|ordinary": {
+    "clocks": [
+      {
+        "minute": 840,
+        "token": 11624962
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "P21|ONE_REFRESH_SOURCE_CEILING|adverse": {
+    "clocks": [
+      {
+        "minute": 840,
+        "token": 11624962
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "P21|ONE_REFRESH_SOURCE_CEILING|ordinary": {
+    "clocks": [
+      {
+        "minute": 840,
+        "token": 11624962
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "P21|SOURCE_LIMIT|adverse": {
+    "clocks": [
+      {
+        "minute": 840,
+        "token": 11624962
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  },
+  "P21|SOURCE_LIMIT|ordinary": {
+    "clocks": [
+      {
+        "minute": 840,
+        "token": 11624962
+      }
+    ],
+    "plans": 1,
+    "unavailable": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-25-expiry-en324/packet31.py": "ec9273ccfd4b9b407eee2480d691eb8bbf12220d",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/PROTOCOL44.md": "0301e99ccda20356d044ded59ad8bf873abfcd5c",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/families44.json": "0da36de62f28beaf5290c65f781ee0a9c2e4a5f9",
+    "docs/research/simulation/2026-11-27-expiry-en486/common44.py": "2d792351415303f497570d863ae0dd724f313ac0",
+    "docs/research/simulation/2026-11-27-expiry-en486/quote-counts44.json": "0026362cc5898f8a6aa5851da6ca4256780d8071",
+    "docs/research/simulation/2026-11-27-expiry-en486/quote44.py": "a9d72c33cbcfc99e7c42aaba4e9f11d0e3a1c71f",
+    "docs/research/simulation/2026-11-27-expiry-en486/recorded-v2-freeze.json": "9ee582dfe65e26549764a598194408015bad5882",
+    "docs/research/simulation/2026-11-27-expiry-en486/recorded44.json": "37769c169baabe8a59ae644e19541e5f4ad80801"
+  },
+  "proposal": "200a787a",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "setup": {
+    "charges": "legacy normalized proxy; retained snapshots are not broker fills",
+    "clock_scope": "one already examined date; no fresh market confirmation",
+    "date": "2026-11-17",
+    "delays": {
+      "adverse": 3.0,
+      "ordinary": 0.25
+    },
+    "expiration": "no clock restart; max original arrival + 3 seconds, bounded by original cutoff",
+    "first_packet_window_seconds": 2,
+    "inputs": {
+      "retained_recordings": {
+        "2026-11-16": {
+          "instruments": "99eec8c95175e891dca3c96cd0b17bd59bb31685ddf67647facf48153e7803ab",
+          "manifest": "a0c3acb076a33d5a1902d5146d6e188f0d6e061f4d1ad1ad4929ebff7a616325",
+          "packet": "4b57bc5601039ba81d1d1922254371986a3bc8a7db9e249c4cd85c3c06fb0091"
+        },
+        "2026-11-17": {
+          "instruments": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+          "manifest": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec",
+          "packet": "54f6bcf9f1fa9e35bd56ffee397c57f5b949a5517304f9a092110b10e2e3f5e7"
+        }
+      },
+      "trade_database_sha256": "e28375e0cccbfc6bf575f059e046e2a6fb8f8a4aaaf70754c383d809f25718aa"
+    },
+    "loss_bound_paise": 800000,
+    "management": "native source-specific policy, only at completed-minute decision cadence",
+    "modes": [
+      "SOURCE_LIMIT",
+      "FIRST_FRESH_ASK_LIMIT",
+      "ONE_REFRESH_SOURCE_CEILING"
+    ],
+    "opening_paise": 3000000,
+    "passive": "conservative nonfill; no queue inference",
+    "quantity": "one initial lot; adds disabled uniformly to isolate order policy",
+    "refresh": "one later fresh packet at least one second after the first nonmarketable arrival",
+    "sell_deadline": "15:14:00 IST absolute packet receipt and recognition deadline",
+    "source_lag_seconds": 1,
+    "stale_seconds": 2
+  }
+}

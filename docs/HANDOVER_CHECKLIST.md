@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EXECUTION-FREEZE -->
+## freeze EN492 received orders and EN493 shared cash
+
+The three received-order profiles share the original November source clock and contract. The shared-wallet diagnostic binds half-day sleeve budgets, source ordering and jointly consumed capacity before scoring.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN491 -->
 ## record EN491 one-lot routing comparisons
 
