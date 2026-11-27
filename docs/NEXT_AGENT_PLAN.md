@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN459 -->
+## research: record EN459 session boundary outcomes
+
+Real morning and later event clocks activated where data permit. No learned lane received outer funding, and the fixed-direction NIFTY controls lost.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN458 -->
 ## research: record EN458 batch sizing feasibility
 
