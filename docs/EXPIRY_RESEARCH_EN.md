@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN436_437_FREEZE40 -->
+## EN436–EN437 execution freeze
+
+The Dev research folder docs/research/simulation/2026-11-27-expiry-en436 contains the executable action/exit contract, counts-only activation, exact fresh B/L parity and four mechanics tests. The new secondary book uses known completed observations, next-open fills and prior completed volume for capacity. Its EN421 one-slot wallet and explicit exit policies leave archived B isolated.
+
+Data are exposed development history. No runtime configuration, migration, live provider, push or deployment.
+
 <!-- EXPIRY_EN436_445_PROPOSAL40 -->
 ## EN436–EN445 proposal after the EN421–EN435 review
 
