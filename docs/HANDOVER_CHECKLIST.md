@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_LEARN_FREEZE -->
+## research: freeze EN448 EN450 and EN453 payoff lanes
+
+Ordered and order-removed paths are evaluated on common eligible clocks. Registered shallow regions require earlier independent dates. Separate horizon-only erosion labels, time control and chronological funding predicates are frozen before scoring.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN452 -->
 ## research: record EN452 flow feasibility
 
