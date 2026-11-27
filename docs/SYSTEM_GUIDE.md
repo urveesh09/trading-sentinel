@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN481 -->
+## record EN481 constituent feasibility
+
+The constituent study is data-blocked for the dated basket and fixed-basket variants. The current archive inventory contains no eligible synchronized point-in-time constituent join.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN480 -->
 ## record EN480 executable evidence coverage
 
