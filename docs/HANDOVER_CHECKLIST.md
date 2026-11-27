@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN480 -->
+## record EN480 executable evidence coverage
+
+Neither received archive overlaps the B/L minute calendar. Across 254 archived order observations, the supplied finer trade files contribute zero positive-volume exact strike/side matches in the modeled arrival minute. No native execution score was attempted.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_ATTRIBUTION_FREEZE -->
 ## freeze EN478 EN479 and native feasibility
 
