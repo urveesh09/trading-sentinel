@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN482 -->
+## record EN482 repricing feasibility
+
+There is no received peer-option panel with thirty matched earlier expiry dates, complete tails and paired reference evidence. The four freshness/peer contrasts did not open.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN481 -->
 ## record EN481 constituent feasibility
 
