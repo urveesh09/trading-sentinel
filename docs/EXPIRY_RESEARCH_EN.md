@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN461 -->
+## record EN461 deadline results
+
+The retained D40 intentions no longer miss the 15:14 hard arrival under a one-minute sale delay or loss of the first bid. A persistent absence of sale evidence still leaves a debit unresolved.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EVIDENCE_FREEZE -->
 ## freeze native timing and input feasibility
 
