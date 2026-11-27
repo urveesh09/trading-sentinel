@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN438_RESULT40 -->
+## EN438 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN438.json. Residual recovery reached fixed-contract and non-atomic pair economics. Every primary cell lost in at least one fill arm, so no funded pair schedule was opened.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN437_RESULT40 -->
 ## EN437 research outcome
 
