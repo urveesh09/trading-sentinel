@@ -1,0 +1,465 @@
+{
+  "status": "PROPOSAL_NOT_SCORED",
+  "date": "2026-11-27",
+  "base": "fd416b6c",
+  "wallet_rupees": 30000,
+  "maximum_daily_loss_rupees": 10000,
+  "primary_cells": 56,
+  "controls": "Named matched controls in FAMILIES40.md; registered before implementation score",
+  "definitions": "FAMILIES40.md",
+  "execution_contract": "PROTOCOL40.md",
+  "families": [
+    {
+      "id": "EN436",
+      "name": "Economically sized moderate-move engine",
+      "cells": [
+        {
+          "id": "EN436:0001",
+          "parameters": {
+            "target_friction_multiple": 3,
+            "invalidation": "INDEX_NOISE"
+          }
+        },
+        {
+          "id": "EN436:0002",
+          "parameters": {
+            "target_friction_multiple": 3,
+            "invalidation": "EPISODE_DAMAGE"
+          }
+        },
+        {
+          "id": "EN436:0003",
+          "parameters": {
+            "target_friction_multiple": 6,
+            "invalidation": "INDEX_NOISE"
+          }
+        },
+        {
+          "id": "EN436:0004",
+          "parameters": {
+            "target_friction_multiple": 6,
+            "invalidation": "EPISODE_DAMAGE"
+          }
+        },
+        {
+          "id": "EN436:0005",
+          "parameters": {
+            "target_friction_multiple": 12,
+            "invalidation": "INDEX_NOISE"
+          }
+        },
+        {
+          "id": "EN436:0006",
+          "parameters": {
+            "target_friction_multiple": 12,
+            "invalidation": "EPISODE_DAMAGE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN437",
+      "name": "Intrinsic-event entry states",
+      "cells": [
+        {
+          "id": "EN437:0001",
+          "parameters": {
+            "noise_multiple": 1,
+            "event": "CONFIRMED_CHANGE"
+          }
+        },
+        {
+          "id": "EN437:0002",
+          "parameters": {
+            "noise_multiple": 1,
+            "event": "OVERSHOOT_RESUMPTION"
+          }
+        },
+        {
+          "id": "EN437:0003",
+          "parameters": {
+            "noise_multiple": 2,
+            "event": "CONFIRMED_CHANGE"
+          }
+        },
+        {
+          "id": "EN437:0004",
+          "parameters": {
+            "noise_multiple": 2,
+            "event": "OVERSHOOT_RESUMPTION"
+          }
+        },
+        {
+          "id": "EN437:0005",
+          "parameters": {
+            "noise_multiple": 3,
+            "event": "CONFIRMED_CHANGE"
+          }
+        },
+        {
+          "id": "EN437:0006",
+          "parameters": {
+            "noise_multiple": 3,
+            "event": "OVERSHOOT_RESUMPTION"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN438",
+      "name": "Option-demand recovery",
+      "cells": [
+        {
+          "id": "EN438:0001",
+          "parameters": {
+            "residual_minutes": 10,
+            "expression": "ALIGNED_SINGLE_ITM"
+          }
+        },
+        {
+          "id": "EN438:0002",
+          "parameters": {
+            "residual_minutes": 10,
+            "expression": "JOINT_ATM_PAIR"
+          }
+        },
+        {
+          "id": "EN438:0003",
+          "parameters": {
+            "residual_minutes": 30,
+            "expression": "ALIGNED_SINGLE_ITM"
+          }
+        },
+        {
+          "id": "EN438:0004",
+          "parameters": {
+            "residual_minutes": 30,
+            "expression": "JOINT_ATM_PAIR"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN439",
+      "name": "Conditional rupee value and direction quality",
+      "cells": [
+        {
+          "id": "EN439:0001",
+          "parameters": {
+            "model": "DIRECT_NET_RIDGE",
+            "features": "TIME_COST"
+          }
+        },
+        {
+          "id": "EN439:0002",
+          "parameters": {
+            "model": "DIRECT_NET_RIDGE",
+            "features": "INDEX_PATH"
+          }
+        },
+        {
+          "id": "EN439:0003",
+          "parameters": {
+            "model": "DIRECT_NET_RIDGE",
+            "features": "INDEX_OPTION_RESPONSE"
+          }
+        },
+        {
+          "id": "EN439:0004",
+          "parameters": {
+            "model": "CONDITIONAL_CLASS_VALUE",
+            "features": "TIME_COST"
+          }
+        },
+        {
+          "id": "EN439:0005",
+          "parameters": {
+            "model": "CONDITIONAL_CLASS_VALUE",
+            "features": "INDEX_PATH"
+          }
+        },
+        {
+          "id": "EN439:0006",
+          "parameters": {
+            "model": "CONDITIONAL_CLASS_VALUE",
+            "features": "INDEX_OPTION_RESPONSE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN440",
+      "name": "Payoff-aware contract routing",
+      "cells": [
+        {
+          "id": "EN440:0001",
+          "parameters": {
+            "source": "B_EVENTS",
+            "picker": "MINIMUM_FRICTION_PER_SENSITIVITY"
+          }
+        },
+        {
+          "id": "EN440:0002",
+          "parameters": {
+            "source": "B_EVENTS",
+            "picker": "CONDITIONAL_NET"
+          }
+        },
+        {
+          "id": "EN440:0003",
+          "parameters": {
+            "source": "B_EVENTS",
+            "picker": "DOWNSIDE_ADJUSTED_NET"
+          }
+        },
+        {
+          "id": "EN440:0004",
+          "parameters": {
+            "source": "ACTIVE",
+            "picker": "MINIMUM_FRICTION_PER_SENSITIVITY"
+          }
+        },
+        {
+          "id": "EN440:0005",
+          "parameters": {
+            "source": "ACTIVE",
+            "picker": "CONDITIONAL_NET"
+          }
+        },
+        {
+          "id": "EN440:0006",
+          "parameters": {
+            "source": "ACTIVE",
+            "picker": "DOWNSIDE_ADJUSTED_NET"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN441",
+      "name": "Marginal hold value",
+      "cells": [
+        {
+          "id": "EN441:0001",
+          "parameters": {
+            "estimator": "SHRUNK_STATE_MEAN",
+            "extra_horizon_minutes": 10
+          }
+        },
+        {
+          "id": "EN441:0002",
+          "parameters": {
+            "estimator": "SHRUNK_STATE_MEAN",
+            "extra_horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN441:0003",
+          "parameters": {
+            "estimator": "CONDITIONAL_NET_RIDGE",
+            "extra_horizon_minutes": 10
+          }
+        },
+        {
+          "id": "EN441:0004",
+          "parameters": {
+            "estimator": "CONDITIONAL_NET_RIDGE",
+            "extra_horizon_minutes": 20
+          }
+        },
+        {
+          "id": "EN441:0005",
+          "parameters": {
+            "estimator": "CONDITIONAL_CLASS_VALUE",
+            "extra_horizon_minutes": 10
+          }
+        },
+        {
+          "id": "EN441:0006",
+          "parameters": {
+            "estimator": "CONDITIONAL_CLASS_VALUE",
+            "extra_horizon_minutes": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN442",
+      "name": "Directional starter to convex exposure",
+      "cells": [
+        {
+          "id": "EN442:0001",
+          "parameters": {
+            "roll": "ITM1_TO_ATM",
+            "milestone_ATR20": 1
+          }
+        },
+        {
+          "id": "EN442:0002",
+          "parameters": {
+            "roll": "ITM1_TO_ATM",
+            "milestone_ATR20": 2
+          }
+        },
+        {
+          "id": "EN442:0003",
+          "parameters": {
+            "roll": "ITM1_TO_ORIGINAL_OTM",
+            "milestone_ATR20": 1
+          }
+        },
+        {
+          "id": "EN442:0004",
+          "parameters": {
+            "roll": "ITM1_TO_ORIGINAL_OTM",
+            "milestone_ATR20": 2
+          }
+        },
+        {
+          "id": "EN442:0005",
+          "parameters": {
+            "roll": "ATM_TO_ORIGINAL_OTM",
+            "milestone_ATR20": 1
+          }
+        },
+        {
+          "id": "EN442:0006",
+          "parameters": {
+            "roll": "ATM_TO_ORIGINAL_OTM",
+            "milestone_ATR20": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN443",
+      "name": "Old option information in a new payoff domain",
+      "cells": [
+        {
+          "id": "EN443:0001",
+          "parameters": {
+            "information": "OPTION_IMPLIED_LEVEL",
+            "use": "SIDE_VALUE"
+          }
+        },
+        {
+          "id": "EN443:0002",
+          "parameters": {
+            "information": "OPTION_IMPLIED_LEVEL",
+            "use": "QUALITY_ONLY"
+          }
+        },
+        {
+          "id": "EN443:0003",
+          "parameters": {
+            "information": "BROAD_OI_CHANGE",
+            "use": "SIDE_VALUE"
+          }
+        },
+        {
+          "id": "EN443:0004",
+          "parameters": {
+            "information": "BROAD_OI_CHANGE",
+            "use": "QUALITY_ONLY"
+          }
+        },
+        {
+          "id": "EN443:0005",
+          "parameters": {
+            "information": "BOTH",
+            "use": "SIDE_VALUE"
+          }
+        },
+        {
+          "id": "EN443:0006",
+          "parameters": {
+            "information": "BOTH",
+            "use": "QUALITY_ONLY"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN444",
+      "name": "Chronological history and index sharing",
+      "cells": [
+        {
+          "id": "EN444:0001",
+          "parameters": {
+            "history": "EXPANDING",
+            "sharing": "SEPARATE_INDEX"
+          }
+        },
+        {
+          "id": "EN444:0002",
+          "parameters": {
+            "history": "EXPANDING",
+            "sharing": "SHARED_WITH_INDEX_INTERACTIONS"
+          }
+        },
+        {
+          "id": "EN444:0003",
+          "parameters": {
+            "history": "LAST_120_ELIGIBLE_DATES",
+            "sharing": "SEPARATE_INDEX"
+          }
+        },
+        {
+          "id": "EN444:0004",
+          "parameters": {
+            "history": "LAST_120_ELIGIBLE_DATES",
+            "sharing": "SHARED_WITH_INDEX_INTERACTIONS"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN445",
+      "name": "Dual-purpose wallet opportunity cost",
+      "cells": [
+        {
+          "id": "EN445:0001",
+          "parameters": {
+            "B_reserved_headroom_rupees": 2500,
+            "allocation": "B_FIRST"
+          }
+        },
+        {
+          "id": "EN445:0002",
+          "parameters": {
+            "B_reserved_headroom_rupees": 2500,
+            "allocation": "RELEASE_AFTER_IDLE"
+          }
+        },
+        {
+          "id": "EN445:0003",
+          "parameters": {
+            "B_reserved_headroom_rupees": 2500,
+            "allocation": "MARGINAL_NET_RANK"
+          }
+        },
+        {
+          "id": "EN445:0004",
+          "parameters": {
+            "B_reserved_headroom_rupees": 5000,
+            "allocation": "B_FIRST"
+          }
+        },
+        {
+          "id": "EN445:0005",
+          "parameters": {
+            "B_reserved_headroom_rupees": 5000,
+            "allocation": "RELEASE_AFTER_IDLE"
+          }
+        },
+        {
+          "id": "EN445:0006",
+          "parameters": {
+            "B_reserved_headroom_rupees": 5000,
+            "allocation": "MARGINAL_NET_RANK"
+          }
+        }
+      ]
+    }
+  ]
+}

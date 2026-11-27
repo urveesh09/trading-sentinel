@@ -1,0 +1,308 @@
+{
+  "status": "PASS_WITH_LIMITED_SCOPE",
+  "source_head": "fd416b6c",
+  "delivered_files_verified": 68,
+  "structural_cells": 76,
+  "archive_sha256": "5a717a8d8f9a8c0dd039f139fb53bfd9d8eeabe5349e370f8bddf961b31d03b1",
+  "verified": {
+    "archive_members_verified": 648,
+    "label_files": 260,
+    "chronological_fit_vintages": 1162
+  },
+  "inherited_verification_claims": {
+    "accepted_books": 182,
+    "daily_wallet_records": 281546,
+    "directional_action_outcomes": 590844,
+    "execution_prices_and_sizes": 93414,
+    "forecast_files": 80,
+    "forecast_fit_vintages": 1162,
+    "label_files": 260,
+    "mark_pairs": 550326,
+    "pair_order_prices": 115708,
+    "pair_outcomes": 36794,
+    "paths": 2106
+  },
+  "descriptive_EN423_0003_labels": {
+    "NIFTY|ORIGINAL_OTM|ordinary": {
+      "attempted": 10131,
+      "filled": 9050,
+      "median_reserve_rupees": 817.81,
+      "TARGET": {
+        "actions": 1696,
+        "dates": 179,
+        "mean_net_rupees": 624.0013974056604,
+        "median_net_rupees": 554.605,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 5036,
+        "dates": 194,
+        "mean_net_rupees": -323.8952045274027,
+        "median_net_rupees": -311.31,
+        "nonpositive": 5027
+      },
+      "TIME": {
+        "actions": 2318,
+        "dates": 194,
+        "mean_net_rupees": -43.39889991371872,
+        "median_net_rupees": -65.16,
+        "nonpositive": 1554
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "NIFTY|ORIGINAL_OTM|adverse": {
+      "attempted": 10131,
+      "filled": 6886,
+      "median_reserve_rupees": 795.05,
+      "TARGET": {
+        "actions": 1251,
+        "dates": 177,
+        "mean_net_rupees": 584.1287929656276,
+        "median_net_rupees": 525.14,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 3988,
+        "dates": 194,
+        "mean_net_rupees": -327.1904037111334,
+        "median_net_rupees": -315.2,
+        "nonpositive": 3982
+      },
+      "TIME": {
+        "actions": 1647,
+        "dates": 188,
+        "mean_net_rupees": -51.52689738919247,
+        "median_net_rupees": -71.47,
+        "nonpositive": 1124
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "NIFTY|ITM1|ordinary": {
+      "attempted": 13996,
+      "filled": 13337,
+      "median_reserve_rupees": 5434.89,
+      "TARGET": {
+        "actions": 910,
+        "dates": 130,
+        "mean_net_rupees": 3183.0322637362638,
+        "median_net_rupees": 2985.735,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 2454,
+        "dates": 180,
+        "mean_net_rupees": -1969.602184189079,
+        "median_net_rupees": -1910.725,
+        "nonpositive": 2452
+      },
+      "TIME": {
+        "actions": 9973,
+        "dates": 196,
+        "mean_net_rupees": 37.00022059560814,
+        "median_net_rupees": -47.71,
+        "nonpositive": 5245
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "NIFTY|ITM1|adverse": {
+      "attempted": 13996,
+      "filled": 9143,
+      "median_reserve_rupees": 5324.34,
+      "TARGET": {
+        "actions": 662,
+        "dates": 126,
+        "mean_net_rupees": 3004.551419939577,
+        "median_net_rupees": 2803.14,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 1947,
+        "dates": 178,
+        "mean_net_rupees": -1977.6653466872112,
+        "median_net_rupees": -1919.46,
+        "nonpositive": 1945
+      },
+      "TIME": {
+        "actions": 6534,
+        "dates": 196,
+        "mean_net_rupees": -55.664560759106216,
+        "median_net_rupees": -129.7,
+        "nonpositive": 3743
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "SENSEX|ORIGINAL_OTM|ordinary": {
+      "attempted": 3861,
+      "filled": 3395,
+      "median_reserve_rupees": 925.57,
+      "TARGET": {
+        "actions": 755,
+        "dates": 60,
+        "mean_net_rupees": 622.305761589404,
+        "median_net_rupees": 586.31,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 1858,
+        "dates": 60,
+        "mean_net_rupees": -357.11214747039827,
+        "median_net_rupees": -351.525,
+        "nonpositive": 1858
+      },
+      "TIME": {
+        "actions": 782,
+        "dates": 60,
+        "mean_net_rupees": -30.148580562659845,
+        "median_net_rupees": -59.435,
+        "nonpositive": 470
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "SENSEX|ORIGINAL_OTM|adverse": {
+      "attempted": 3861,
+      "filled": 2738,
+      "median_reserve_rupees": 909.57,
+      "TARGET": {
+        "actions": 583,
+        "dates": 57,
+        "mean_net_rupees": 604.0173927958833,
+        "median_net_rupees": 560.3,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 1559,
+        "dates": 60,
+        "mean_net_rupees": -354.7304233483002,
+        "median_net_rupees": -350.2,
+        "nonpositive": 1558
+      },
+      "TIME": {
+        "actions": 596,
+        "dates": 57,
+        "mean_net_rupees": -36.97092281879195,
+        "median_net_rupees": -56.97,
+        "nonpositive": 372
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "SENSEX|ITM1|ordinary": {
+      "attempted": 4248,
+      "filled": 3922,
+      "median_reserve_rupees": 3913.81,
+      "TARGET": {
+        "actions": 556,
+        "dates": 55,
+        "mean_net_rupees": 2170.0006474820143,
+        "median_net_rupees": 2083.795,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 1170,
+        "dates": 58,
+        "mean_net_rupees": -1434.2121282051282,
+        "median_net_rupees": -1409.435,
+        "nonpositive": 1169
+      },
+      "TIME": {
+        "actions": 2196,
+        "dates": 61,
+        "mean_net_rupees": 12.529216757741349,
+        "median_net_rupees": -34.355,
+        "nonpositive": 1140
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    },
+    "SENSEX|ITM1|adverse": {
+      "attempted": 4248,
+      "filled": 2795,
+      "median_reserve_rupees": 3877.8,
+      "TARGET": {
+        "actions": 360,
+        "dates": 55,
+        "mean_net_rupees": 2057.9370555555556,
+        "median_net_rupees": 1981.405,
+        "nonpositive": 0
+      },
+      "LOSS": {
+        "actions": 948,
+        "dates": 58,
+        "mean_net_rupees": -1464.3504852320675,
+        "median_net_rupees": -1464.835,
+        "nonpositive": 947
+      },
+      "TIME": {
+        "actions": 1487,
+        "dates": 61,
+        "mean_net_rupees": -39.1778816408877,
+        "median_net_rupees": -100.06,
+        "nonpositive": 825
+      },
+      "UNRESOLVED": {
+        "actions": 0,
+        "dates": 0,
+        "mean_net_rupees": null,
+        "median_net_rupees": null,
+        "nonpositive": 0
+      }
+    }
+  },
+  "source_training_support": {
+    "NIFTY": {
+      "total_source_rows": 430,
+      "source_dates": 64,
+      "windows_meeting_40_dates_and_300_actions": 0,
+      "maximum_nonempty_prior_dates": 26,
+      "maximum_fit_actions": 130
+    },
+    "SENSEX": {
+      "total_source_rows": 102,
+      "source_dates": 15,
+      "windows_meeting_40_dates_and_300_actions": 0,
+      "maximum_nonempty_prior_dates": 13,
+      "maximum_fit_actions": 30
+    }
+  },
+  "scope": "Hashes, archive decode, date chronology, descriptive existing labels. No candidate rescore, independent model refit, signal proof, or broker fill validation."
+}

@@ -1,0 +1,403 @@
+{
+  "status": "PASS",
+  "counts": {
+    "day_cash_checks": 281546,
+    "order_cash_checks": 93414,
+    "paths": 2106,
+    "accepted_books": 182
+  },
+  "selected": {
+    "NIFTY|CONTROL_422_EQUAL_CAP|B": {
+      "INDEPENDENT|initial_delay": {
+        "campaigns": 26,
+        "exits": {
+          "BANK_ALL29": 1,
+          "HOLD_VALUE29": 3,
+          "LEASE_FLOOR15": 1,
+          "STOP": 7,
+          "STRUCTURE": 2,
+          "TARGET": 1,
+          "TIME": 9,
+          "TRAIL": 2
+        },
+        "expenses": 173032,
+        "funded_dates": 24,
+        "gross_lot_loss": 3121269,
+        "loss_dates": 14,
+        "net": 3731193,
+        "net_2026": 940908,
+        "peak_exposure": 895862,
+        "peak_risk": 998549,
+        "turnover": 18058625,
+        "unresolved": 0,
+        "win_dates": 10,
+        "without_top": {
+          "1": 1384569,
+          "2": -594208,
+          "5": -2641595
+        },
+        "worst": -351873,
+        "worst_decile": -149754,
+        "zero_dates": 173
+      },
+      "PRIMARY|adverse": {
+        "campaigns": 29,
+        "ending_liquid": 9264351,
+        "exits": {
+          "BANK_ALL29": 1,
+          "FLAT_TIME": 1,
+          "HOLD_VALUE29": 2,
+          "LEASE_END15": 1,
+          "LEASE_FLOOR15": 2,
+          "STOP": 10,
+          "STRUCTURE": 1,
+          "TARGET": 1,
+          "TIME": 7,
+          "TRAIL": 3
+        },
+        "expenses": 211623,
+        "funded_dates": 27,
+        "gross_lot_loss": 4252693,
+        "halted": 0,
+        "loss_dates": 15,
+        "marked_dd": 1769727,
+        "net": 12528702,
+        "net_2026": 3245978,
+        "peak_exposure": 938782,
+        "peak_risk": 996640,
+        "turnover": 21205600,
+        "unresolved": 0,
+        "vault": 6264351,
+        "win_dates": 12,
+        "without_top": {
+          "1": 3910892,
+          "2": 1071231,
+          "5": -2978006
+        },
+        "worst": -474025,
+        "worst_decile": -209337,
+        "zero_dates": 170
+      },
+      "PRIMARY|ordinary": {
+        "campaigns": 35,
+        "ending_liquid": 7594530,
+        "exits": {
+          "BANK_ALL29": 1,
+          "FLAT_TIME": 1,
+          "HOLD_VALUE29": 2,
+          "LEASE_END15": 1,
+          "LEASE_FLOOR15": 2,
+          "STOP": 12,
+          "STRUCTURE": 1,
+          "TARGET": 1,
+          "TIME": 11,
+          "TRAIL": 3
+        },
+        "expenses": 242765,
+        "funded_dates": 32,
+        "gross_lot_loss": 5364242,
+        "halted": 0,
+        "loss_dates": 20,
+        "marked_dd": 1975031,
+        "net": 9189060,
+        "net_2026": 2799995,
+        "peak_exposure": 925776,
+        "peak_risk": 996640,
+        "turnover": 25073425,
+        "unresolved": 0,
+        "vault": 4594530,
+        "win_dates": 12,
+        "without_top": {
+          "1": 2927771,
+          "2": 32615,
+          "5": -4133147
+        },
+        "worst": -454532,
+        "worst_decile": -264361,
+        "zero_dates": 165
+      }
+    },
+    "SENSEX|EN422:0005|ACTIVE": {
+      "INDEPENDENT|initial_delay": {
+        "campaigns": 11,
+        "exits": {
+          "HOLD_VALUE29": 2,
+          "STOP": 2,
+          "STRUCTURE": 5,
+          "TIME": 1,
+          "TRAIL": 1
+        },
+        "expenses": 63139,
+        "funded_dates": 11,
+        "gross_lot_loss": 650903,
+        "loss_dates": 8,
+        "net": -84639,
+        "net_2026": -56269,
+        "peak_exposure": 633221,
+        "peak_risk": 944328,
+        "turnover": 4896700,
+        "unresolved": 0,
+        "win_dates": 3,
+        "without_top": {
+          "1": -487041,
+          "2": -594457,
+          "5": -650903
+        },
+        "worst": -210260,
+        "worst_decile": -92714,
+        "zero_dates": 52
+      },
+      "PRIMARY|adverse": {
+        "campaigns": 14,
+        "ending_liquid": 3231857,
+        "exits": {
+          "HOLD_VALUE29": 2,
+          "LEASE_END15": 1,
+          "STOP": 2,
+          "STRUCTURE": 5,
+          "TIME": 3,
+          "TRAIL": 1
+        },
+        "expenses": 81186,
+        "funded_dates": 13,
+        "gross_lot_loss": 670599,
+        "halted": 0,
+        "loss_dates": 9,
+        "marked_dd": 388596,
+        "net": 463714,
+        "net_2026": 293616,
+        "peak_exposure": 633221,
+        "peak_risk": 658292,
+        "turnover": 6122400,
+        "unresolved": 0,
+        "vault": 231857,
+        "win_dates": 4,
+        "without_top": {
+          "1": 61312,
+          "2": -297823,
+          "5": -670599
+        },
+        "worst": -209631,
+        "worst_decile": -94763,
+        "zero_dates": 50
+      },
+      "PRIMARY|ordinary": {
+        "campaigns": 15,
+        "ending_liquid": 3295746,
+        "exits": {
+          "HOLD_VALUE29": 2,
+          "LEASE_END15": 1,
+          "STOP": 3,
+          "STRUCTURE": 4,
+          "TIME": 4,
+          "TRAIL": 1
+        },
+        "expenses": 87309,
+        "funded_dates": 14,
+        "gross_lot_loss": 705085,
+        "halted": 0,
+        "loss_dates": 8,
+        "marked_dd": 395255,
+        "net": 591491,
+        "net_2026": 460107,
+        "peak_exposure": 652530,
+        "peak_risk": 658292,
+        "turnover": 6623100,
+        "unresolved": 0,
+        "vault": 295745,
+        "win_dates": 6,
+        "without_top": {
+          "1": 203318,
+          "2": -171601,
+          "5": -701949
+        },
+        "worst": -199136,
+        "worst_decile": -99203,
+        "zero_dates": 49
+      }
+    },
+    "SENSEX|EN423:0003|FIFO_LOT": {
+      "INDEPENDENT|initial_delay": {
+        "campaigns": 9,
+        "exits": {
+          "NET_TARGET39": 1,
+          "PREMIUM_STOP39": 1,
+          "TIME39": 7
+        },
+        "expenses": 47943,
+        "funded_dates": 5,
+        "gross_lot_loss": 175408,
+        "loss_dates": 2,
+        "net": 145957,
+        "net_2026": 145957,
+        "peak_exposure": 312389,
+        "peak_risk": 348744,
+        "turnover": 2216100,
+        "unresolved": 0,
+        "win_dates": 3,
+        "without_top": {
+          "1": 58209,
+          "2": -520,
+          "5": -42210
+        },
+        "worst": -26860,
+        "worst_decile": -6030,
+        "zero_dates": 58
+      },
+      "PRIMARY|adverse": {
+        "campaigns": 10,
+        "ending_liquid": 2970731,
+        "exits": {
+          "NET_TARGET39": 1,
+          "PREMIUM_STOP39": 1,
+          "TIME39": 8
+        },
+        "expenses": 53027,
+        "funded_dates": 5,
+        "gross_lot_loss": 255203,
+        "halted": 0,
+        "loss_dates": 3,
+        "marked_dd": 127205,
+        "net": 15373,
+        "net_2026": 15373,
+        "peak_exposure": 312389,
+        "peak_risk": 348744,
+        "turnover": 2477600,
+        "unresolved": 0,
+        "vault": 44642,
+        "win_dates": 2,
+        "without_top": {
+          "1": -72375,
+          "2": -73911,
+          "5": -73911
+        },
+        "worst": -27240,
+        "worst_decile": -10559,
+        "zero_dates": 58
+      },
+      "PRIMARY|ordinary": {
+        "campaigns": 14,
+        "ending_liquid": 3026452,
+        "exits": {
+          "NET_TARGET39": 2,
+          "PREMIUM_STOP39": 1,
+          "TIME39": 11
+        },
+        "expenses": 75029,
+        "funded_dates": 6,
+        "gross_lot_loss": 279650,
+        "halted": 0,
+        "loss_dates": 3,
+        "marked_dd": 159035,
+        "net": 167171,
+        "net_2026": 167171,
+        "peak_exposure": 316690,
+        "peak_risk": 373700,
+        "turnover": 3694000,
+        "unresolved": 0,
+        "vault": 140719,
+        "win_dates": 3,
+        "without_top": {
+          "1": -20483,
+          "2": -106517,
+          "5": -114267
+        },
+        "worst": -53853,
+        "worst_decile": -16324,
+        "zero_dates": 57
+      }
+    },
+    "SENSEX|EN423:0003|LEGACY_TURNOVER": {
+      "INDEPENDENT|initial_delay": {
+        "campaigns": 9,
+        "exits": {
+          "NET_TARGET39": 1,
+          "PREMIUM_STOP39": 1,
+          "TIME39": 7
+        },
+        "expenses": 47943,
+        "funded_dates": 5,
+        "gross_lot_loss": 175408,
+        "loss_dates": 2,
+        "net": 145957,
+        "net_2026": 145957,
+        "peak_exposure": 312389,
+        "peak_risk": 865815,
+        "turnover": 2216100,
+        "unresolved": 0,
+        "win_dates": 3,
+        "without_top": {
+          "1": 58209,
+          "2": -520,
+          "5": -42210
+        },
+        "worst": -26860,
+        "worst_decile": -6030,
+        "zero_dates": 58
+      },
+      "PRIMARY|adverse": {
+        "campaigns": 9,
+        "ending_liquid": 3032232,
+        "exits": {
+          "NET_TARGET39": 1,
+          "PREMIUM_STOP39": 1,
+          "TIME39": 7
+        },
+        "expenses": 47826,
+        "funded_dates": 5,
+        "gross_lot_loss": 193702,
+        "halted": 0,
+        "loss_dates": 2,
+        "marked_dd": 127205,
+        "net": 76874,
+        "net_2026": 76874,
+        "peak_exposure": 312389,
+        "peak_risk": 735360,
+        "turnover": 2222300,
+        "unresolved": 0,
+        "vault": 44642,
+        "win_dates": 3,
+        "without_top": {
+          "1": -10874,
+          "2": -52564,
+          "5": -54100
+        },
+        "worst": -27240,
+        "worst_decile": -7729,
+        "zero_dates": 58
+      },
+      "PRIMARY|ordinary": {
+        "campaigns": 13,
+        "ending_liquid": 2999273,
+        "exits": {
+          "NET_TARGET39": 2,
+          "PREMIUM_STOP39": 2,
+          "TIME39": 9
+        },
+        "expenses": 69617,
+        "funded_dates": 6,
+        "gross_lot_loss": 306638,
+        "halted": 0,
+        "loss_dates": 3,
+        "marked_dd": 159035,
+        "net": 140183,
+        "net_2026": 140183,
+        "peak_exposure": 316690,
+        "peak_risk": 839003,
+        "turnover": 3419600,
+        "unresolved": 0,
+        "vault": 140910,
+        "win_dates": 3,
+        "without_top": {
+          "1": -47471,
+          "2": -133888,
+          "5": -141638
+        },
+        "worst": -81224,
+        "worst_decile": -20234,
+        "zero_dates": 57
+      }
+    }
+  },
+  "scope": "Independent order cash/fee totals, daily net and book sums. Existing marks/price generation and controller mechanics were not independently resimulated in this script."
+}

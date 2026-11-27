@@ -1,0 +1,26 @@
+{
+  "status": "PROPOSAL_VALIDATED_NOT_SCORED",
+  "reviewed_base": "fd416b6c",
+  "families": 10,
+  "primary_cells": 56,
+  "local_links_checked": 13,
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER40.md": "f90fcc7933f7c8342865ab9f3b51c27449c7fbc72c42dd4de213aab7cfd69d8e",
+    "COMMANDS40.md": "214d37454d357731091fad4e9b47f0845e418d212a9d10d3ff16727c8bf86aa9",
+    "FAMILIES40.md": "8b6e0ead4b275702b5022b0e70b32c272dd0d4905d6efad33d05aff65942e603",
+    "grid40.json": "ac0a0b03bedbfa1b213d272ff7249bdb3cbc41a5457e5b27f34059348752e2c9",
+    "grid40.py": "e0e8de02a1f3ad94092e3ec187b0bdf3a8acc432ab92aaff7bd2ebcaba849e4c",
+    "HANDOVER40.md": "926b40dbab635a5c5512f9684a5447f407e7c8e417c5aafd40c8ec0c1c6ca916",
+    "PLAN_SLICE.md": "ea421d35125c4c587d88dcb4ac73eee89847b915d08348c4f8aeeb693542481b",
+    "PROTOCOL40.md": "d29113f2579b27e573ff45036ad84195d1dda91333347c6970be675e5efdca36",
+    "README.md": "5759821beedd8d4c6bf1da46e4236acd6337a96eca1268eb1546d665f900bced",
+    "review40.json": "1c1a8cadd23913de601314a8a0fb665e50bc1f4e3aba9fde147a03a631f4724b",
+    "REVIEW40.md": "56632e55b9636f7fe54017fd45f117285439cef221d7266cd567fc3fdd053e8b",
+    "review40.py": "b011b69bc9d9d175c5eae4380db11eea4249d4781446fd02d1cc920bcf488078",
+    "review_wallet40.py": "8cbdd66ed28e5f2272304849dca5e83449c3ae5c5f373005b788a27d2be2a570",
+    "SOURCES40.md": "16b99b4fe5bb33391d1512a21d134e92c252fda4797012725f33150753244341",
+    "validate40.py": "bb7847702c79949c2ada84fcf88fb31839ef8d66589245b3486b5aed48eb9e6e",
+    "wallet-review40.json": "f112a4927fcdd2be840957ce35f8ab45c1cb3c3a6c79271ca410015f93d94a5d"
+  }
+}
