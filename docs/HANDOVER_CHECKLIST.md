@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_PRIORITY_FREEZE -->
+## freeze EN461 EN462 and EN464 priority tests
+
+Read docs/research/simulation/2026-11-27-expiry-en461/PLAN.md and priority-freeze.json. The completed-bar clock, hard arrival deadline, calibration dates and side models are frozen. Four mechanics fixtures and the two upstream archives passed preflight.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_EN461_475_PLAN42 -->
 ## EN461–EN475 research reset proposal
 
