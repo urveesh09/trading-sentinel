@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN457 -->
+## research: record EN457 reachable continuation outcomes
+
+The fixed source fallback supplied some two-minute calibration for all tested fitting approaches across the eligible indices. No paired earlier increment cleared the funded gate.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN456 -->
 ## research: record EN456 complete campaign policy outcomes
 
