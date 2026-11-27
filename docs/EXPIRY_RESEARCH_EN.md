@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_LEARN_STRESS_FREEZE -->
+## research: freeze payoff lane stress and exact reruns
+
+Stress all payoff/control books with prior gate admissions, using their exact frozen actions. Independent buy delay, sell delay, spread, capacity, missing-bid and writeoff scenarios are specified.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_HELD_WAIT_POLICY_FREEZE -->
 ## research: freeze EN455 EN456 and EN457 policy tests
 
