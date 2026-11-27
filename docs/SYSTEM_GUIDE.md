@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN429_RESULT39 -->
+## EN429 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN429.json. The verified minute panel holds only same-day expiry symbols. All six next-expiry cells remain at the data gate.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN428_RESULT39 -->
 ## EN428 research outcome
 
