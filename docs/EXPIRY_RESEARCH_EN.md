@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN455 -->
+## research: record EN455 waiting outcomes
+
+Three price-cap lifetimes were tested through the first later fills and full cash. ACTIVE source calibration could not support any information-wait cell.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN454 -->
 ## research: record EN454 joint selection feasibility
 
