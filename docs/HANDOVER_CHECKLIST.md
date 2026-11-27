@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN433_RESULT39 -->
+## EN433 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN433.json. The accepted archives lack sufficient point-in-time constituent weights and synchronized component data.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN432_RESULT39 -->
 ## EN432 research outcome
 
