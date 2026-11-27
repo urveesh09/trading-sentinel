@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN424_RESULT39 -->
+## EN424 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN424.json. Range, rejection and VWAP mechanisms reached the funding path. None of the six primary cells was positive under both fills in either index's PRIMARY wallet.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN423_RESULT39 -->
 ## EN423 research outcome
 
