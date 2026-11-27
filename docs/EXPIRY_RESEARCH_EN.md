@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN464 -->
+## record EN464 side and direction results
+
+The four primary forty-minute side variants show no paid benefit over the matched symmetric design. The transfer and controls are retained.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN462 -->
 ## record EN462 independent calibration results
 
