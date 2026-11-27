@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN449 -->
+## research: record EN449 acceptance and rejection outcomes
+
+All six traded-value transition cells lost under ordinary and adverse fills on both indices. Dated futures volume and point-in-time frozen boundaries were checked.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN447 -->
 ## research: record EN447 executable hindsight bounds
 
