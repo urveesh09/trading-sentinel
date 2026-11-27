@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN439_RESULT40 -->
+## EN439 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN439.json. All primary chronological fits ran. No window passed both prior sequential wallet gates.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN438_RESULT40 -->
 ## EN438 research outcome
 
