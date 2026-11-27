@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN432_RESULT39 -->
+## EN432 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN432.json. The accepted archives lack the synchronized received futures and option order-flow history needed by the four cells.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN431_RESULT39 -->
 ## EN431 research outcome
 
