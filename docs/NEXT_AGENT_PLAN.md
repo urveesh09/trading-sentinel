@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_PIPELINE_FREEZE -->
+## freeze EN477 known-answer pipeline
+
+The active implementation plan is in docs/research/simulation/2026-11-27-expiry-en476/PLAN.md. EN477 binds chronological fit, offset and economic gates, a received synthetic quote adapter, FIFO cash and family-wise selection test. Six mechanics checks passed before the freeze. Full simulation is pending.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_PLAN_EN476_485_REVIEW43 -->
 ## Expiry research review and EN476–EN485 proposal
 
