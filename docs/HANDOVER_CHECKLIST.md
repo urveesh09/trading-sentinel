@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_REPAIR_FREEZE -->
+## research: freeze EN446 comparator repair
+
+The execution checkpoint lives in docs/research/simulation/2026-11-27-expiry-en446/. The committed repair freeze binds both original controls, six expanding-fit schedules, and the funded comparator tests. Monetary scoring is pending.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_EN446_460_PLAN41 -->
 ## EN446–EN460 expiry review and next-family proposal
 
