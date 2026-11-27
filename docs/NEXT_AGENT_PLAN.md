@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN436_445_PORTABLE_FREEZE40 -->
+## Frozen source bytes
+
+Tracked experiment scripts now preserve the exact working bytes bound by the pre-score receipts. The only staged source byte change restores the terminal Windows CRLF stripped by Git in the initial commits. The verified scoring inputs and results do not change.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN445_INTEGRATION_FREEZE40 -->
 ## EN445 eligible-wallet replay freeze
 
