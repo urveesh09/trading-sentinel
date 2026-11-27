@@ -21,3 +21,7 @@ EN421 proof commit 5ab7d050. First dispatcher preflight and parity passed. The f
 ## Replay retry
 
 First freeze f4f9133b. Its score exited 1 in the receipt writer on missing meta14 for an actual B paid addition. Two completed first-attempt books have been preserved in _local/ledgers. The v2 freeze uses an independent _local/ledgers-v2 directory and adds a paid-add verification fixture. No parameters changed.
+
+## Clock and exit-domain corrections
+
+The EN425/426 early clock freeze is e157ba9d. The prior structural-clock index is retained. The first EN423 wallet attempt stopped on July 30 SENSEX when B's legacy post-decision exit overrode the planned domain. explicit-exit-freeze.json binds the corrected branch and real discrepancy check. Replay with explicit_exit39.py score 6 and explicit_exit39.py wallet. Corrected custom files are written to _local/explicit-exits and _local/explicit-wallet.
