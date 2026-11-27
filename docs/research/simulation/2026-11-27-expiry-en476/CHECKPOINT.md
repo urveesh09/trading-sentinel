@@ -36,3 +36,23 @@ Read the family receipts and final report for statuses. Fall back to each
 `_local` receipt/index when a shell session ends during compaction. Restart
 missing partitions only and keep any failed logs. One result commit per family.
 Use the prior `doc_cycle37.py` helper to preserve all shared guide tails.
+
+## Accepted state
+
+All ten family results are written and committed. The final research receipt
+includes the individual full commit identities. No run remains pending. The
+historical calibration replay was regenerated after a caught 32-bit square
+overflow. Keep the rejected history and the initial economy console errors in
+the local recovery directory. The accepted seeded gate simulation reproduced
+all sixteen partition outputs under the corrected integer handling.
+
+To restore the accepted raw ledgers, read verification43.json. Use its
+archive file map to restore each logical receipt from its hash member in
+_local/round43-evidence.zip. Verify the bytes before decoding or rerunning.
+The official circular PDFs remain in _local/circulars and are checked against
+sources43.json. Use deliver43.py verify after checkout. Raw market inputs
+remain in the earlier immutable research directories.
+
+The final decision is to preserve the reference histories and stop. Any
+future executable or prospective claim needs its own complete evidence,
+frozen selection, and risk/clock checks.

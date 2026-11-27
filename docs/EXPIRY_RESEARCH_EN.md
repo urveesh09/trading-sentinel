@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_DELIVERY -->
+## deliver verified EN476 through EN485 results
+
+Read the run's REPORT.md, delivery43.json and CHECKPOINT.md. All forty registered contrasts have a disposition in ten individual family commits. Forty-one tests passed; independent arithmetic covered 8,118 order or repricing records. No executable successor or prospective cohort was established.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN485 -->
 ## record EN485 successor disposition
 
