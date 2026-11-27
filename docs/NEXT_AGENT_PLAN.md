@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_RECORDED-FREEZE -->
+## freeze EN487 recorded-date source replay
+
+The recorded-date preflight binds instrument and trade archives, exact B/L/P21 settings, warmup and observed menu coverage. A historical order on these dates is not required for source evaluation.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_ECONOMICS-FREEZE -->
 ## freeze EN488 physical economics sensitivity
 

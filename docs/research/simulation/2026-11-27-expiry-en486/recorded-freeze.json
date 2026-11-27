@@ -1,0 +1,52 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-24-expiry-en246-review/archive24.json": "3432e01069aa81e130e5bc1812b1e31ebfd14204",
+    "docs/research/simulation/2026-11-24-expiry-en246/data24.py": "c3ee8f5f9372097c011a86f8f9c7b4bdf050963d",
+    "docs/research/simulation/2026-11-25-expiry-en344/engine34.py": "65c0f239631d901d629265c064a88ddcb3b885f3",
+    "docs/research/simulation/2026-11-25-expiry-en344/sources34.py": "172101d439659050e418ac4ec67e68eea3be9848",
+    "docs/research/simulation/2026-11-27-expiry-en476/economics43.py": "f74d80a7d9c40b8a47f79404a1ae3655cd5ad9fa",
+    "docs/research/simulation/2026-11-27-expiry-en476/received43.json": "a92a9d2b6878e704d4f2519976d750e5ba2a1034",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/PROTOCOL44.md": "0301e99ccda20356d044ded59ad8bf873abfcd5c",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/families44.json": "0da36de62f28beaf5290c65f781ee0a9c2e4a5f9",
+    "docs/research/simulation/2026-11-27-expiry-en486/common44.py": "2d792351415303f497570d863ae0dd724f313ac0",
+    "docs/research/simulation/2026-11-27-expiry-en486/recorded-counts.json": "45753cb1b20ea3f0db7de7e3ae4cf2da58128c6e",
+    "docs/research/simulation/2026-11-27-expiry-en486/recorded44.py": "368ccc2c5fd9612c8ff60c3b4538a02fb67a9a25"
+  },
+  "proposal": "200a787a",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "setup": {
+    "date_scope": [
+      "2026-11-16",
+      "2026-11-17"
+    ],
+    "execution": "M from observed second trades; deadline-safe FIFO bridge, no Q monetary claim",
+    "historical_controls": {
+      "NIFTY": {
+        "B": "9b2905f06665a7cc60e8519ca1f5de8ce999fd92e62112f7e65248dcb21cad6c",
+        "L": "5d7f17dd73b005da522e80a35a08698611e54ad350d482448e33068acbfd87dd",
+        "P21": "3fd432664c16bb59b5f7c57d207389bec3a5a064e1eb770bba3d24cac242dd42"
+      },
+      "SENSEX": {
+        "B": "b33b15cbacca4f2cee3ed5d0900084050bd066418c054f29c243b19571a90b16",
+        "L": "d0a4812db5a402708240527b8bd0c7c4f7410869f212b96add4f5c43b9e3da06",
+        "P21": "6140363a38ad25596d184ac2dd770dc7338913f37b3e32daebd627e975bc80ed"
+      }
+    },
+    "inputs": {
+      "retained_recordings": {
+        "2026-11-16": {
+          "instruments": "99eec8c95175e891dca3c96cd0b17bd59bb31685ddf67647facf48153e7803ab",
+          "manifest": "a0c3acb076a33d5a1902d5146d6e188f0d6e061f4d1ad1ad4929ebff7a616325",
+          "packet": "4b57bc5601039ba81d1d1922254371986a3bc8a7db9e249c4cd85c3c06fb0091"
+        },
+        "2026-11-17": {
+          "instruments": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+          "manifest": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec",
+          "packet": "54f6bcf9f1fa9e35bd56ffee397c57f5b949a5517304f9a092110b10e2e3f5e7"
+        }
+      },
+      "trade_database_sha256": "e28375e0cccbfc6bf575f059e046e2a6fb8f8a4aaaf70754c383d809f25718aa"
+    },
+    "source": "unchanged frozen B/L/P21 effective minute contracts"
+  }
+}

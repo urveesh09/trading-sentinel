@@ -1,0 +1,133 @@
+{
+  "2026-11-16": {
+    "metadata_rows": 499,
+    "registered_expiries": [],
+    "side_books": {
+      "NIFTY": {
+        "nearest_registered_expiry": "2026-11-17",
+        "status": "NO_SAME_DAY_SERIES_IN_RETAINED_DATED_METADATA"
+      },
+      "SENSEX": {
+        "nearest_registered_expiry": "2026-11-19",
+        "status": "NO_SAME_DAY_SERIES_IN_RETAINED_DATED_METADATA"
+      }
+    },
+    "sqlite": []
+  },
+  "2026-11-17": {
+    "metadata_rows": 499,
+    "registered_expiries": [
+      "NIFTY"
+    ],
+    "side_books": {
+      "NIFTY": {
+        "contracts_in_metadata": 82,
+        "contracts_on_tape": 42,
+        "coverage": {
+          "future": {
+            "empty": 0,
+            "full": 0,
+            "partial": 135
+          },
+          "index": {
+            "empty": 0,
+            "full": 135,
+            "partial": 0
+          },
+          "option_complete_contract_minutes": 324,
+          "option_observed_contract_minutes": 5605
+        },
+        "entry_clock_count": 120,
+        "full_universe_certified": false,
+        "menu_clock_count": 49,
+        "sources": {
+          "B": {
+            "available_market_minutes": 370,
+            "cost_gate": {
+              "h": 1.5,
+              "kind": "ONE_LOT"
+            },
+            "exit_overlay": "FIRST_TRUE",
+            "first_completed_market_warmup": "13:00",
+            "initial_cap": 2500,
+            "one_slot_default": true,
+            "paid_add_config": true,
+            "plan_clocks": [
+              {
+                "minute": "13:10",
+                "side": -1
+              }
+            ]
+          },
+          "L": {
+            "available_market_minutes": 370,
+            "cost_gate": null,
+            "exit_overlay": "NATIVE_LEASE",
+            "first_completed_market_warmup": "13:00",
+            "initial_cap": 2500,
+            "one_slot_default": true,
+            "paid_add_config": false,
+            "plan_clocks": [
+              {
+                "minute": "13:10",
+                "side": -1
+              }
+            ]
+          },
+          "P21": {
+            "available_market_minutes": 370,
+            "cost_gate": null,
+            "exit_overlay": "NATIVE_LEASE",
+            "first_completed_market_warmup": "13:00",
+            "initial_cap": 2500,
+            "one_slot_default": true,
+            "paid_add_config": true,
+            "plan_clocks": [
+              {
+                "minute": "14:00",
+                "side": 1
+              }
+            ]
+          }
+        },
+        "status": "TRADE_BAR_SOURCE_DIAGNOSTIC"
+      },
+      "SENSEX": {
+        "nearest_registered_expiry": "2026-11-19",
+        "status": "NO_SAME_DAY_SERIES_IN_RETAINED_DATED_METADATA"
+      }
+    },
+    "sqlite": [
+      [
+        "NIFTY",
+        "future",
+        "2026-11-23",
+        "1second",
+        13284,
+        "2026-11-17 09:15:00",
+        "2026-11-17 15:39:59",
+        1
+      ],
+      [
+        "NIFTY",
+        "index",
+        "",
+        "1second",
+        22083,
+        "2026-11-17 09:15:00",
+        "2026-11-17 15:28:11",
+        1
+      ],
+      [
+        "NIFTY",
+        "option",
+        "2026-11-17",
+        "1second",
+        712315,
+        "2026-11-17 09:15:00",
+        "2026-11-17 15:39:59",
+        42
+      ]
+    ]
+  }
+}
