@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_LEARNING-FREEZE -->
+## freeze EN494 observation mask study
+
+The synthetic study binds immutable funded cadence, three fitting observation masks, chronological fit/offset/gate phases, and disjoint source-domain labels. Market transfer remains conditional.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_ROUTE-FREEZE -->
 ## freeze EN489 thesis and EN491 contract routing
 

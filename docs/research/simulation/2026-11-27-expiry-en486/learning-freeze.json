@@ -1,0 +1,46 @@
+{
+  "files": {
+    "docs/research/simulation/2026-11-27-expiry-en476/cadence43.json": "3e8f7e58346e1aa724ee9f50f81c24d74ab6ed68",
+    "docs/research/simulation/2026-11-27-expiry-en476/pipeline43.py": "29f3f4d09b52ebcae53b3eea66c49f2b62aa67d6",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/PROTOCOL44.md": "0301e99ccda20356d044ded59ad8bf873abfcd5c",
+    "docs/research/simulation/2026-11-27-expiry-en486-plan/families44.json": "0da36de62f28beaf5290c65f781ee0a9c2e4a5f9",
+    "docs/research/simulation/2026-11-27-expiry-en486/common44.py": "2d792351415303f497570d863ae0dd724f313ac0",
+    "docs/research/simulation/2026-11-27-expiry-en486/inference-v2-freeze.json": "2ab27b87bc60df54ec7adfba52bd7d6239120f05",
+    "docs/research/simulation/2026-11-27-expiry-en486/learning44.py": "05cd67c89c158422773c81065c09cca481d77997"
+  },
+  "proposal": "200a787a",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "setup": {
+    "days": 200,
+    "feature": 0,
+    "fit_dates": [
+      30,
+      60
+    ],
+    "gate": "same funded-campaign requirements and paid comparisons as EN477",
+    "gate_dates": 10,
+    "market_transfer": "conditional, off",
+    "masks": [
+      "FUNDED_ONLY",
+      "THESIS_INTENTS",
+      "MATCHED_OPPORTUNITIES"
+    ],
+    "minimum_action_rows": 300,
+    "observation": "each date with admitted labels supports five synthetic clocks and two sides",
+    "offset_dates": 5,
+    "outer_dates": 5,
+    "panels": 256,
+    "seed": 494486,
+    "shifted": "reverse payoff-side association only on non-source dates; never change traded domain",
+    "source_weight": "1 for source-domain dates, 0.25 otherwise; uniform actions within each date",
+    "support_diagnostic": "also record ungated outer side choices and paid net separately from accepted gate",
+    "thesis": "funded dates plus deterministic pre-outcome hash selection of 35% of other dates",
+    "trade_opportunity": "exact archived date cadence and one fixed clock per supported date; immutable across masks",
+    "worlds": [
+      "NULL",
+      "MODERATE",
+      "RARE",
+      "SHIFTED_MODERATE"
+    ]
+  }
+}
