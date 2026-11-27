@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN443_RESULT40 -->
+## EN443 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN443.json. Six NIFTY historical information arms fit and failed their sequential economics gates. Publication-age proof and valid SENSEX OI were unavailable.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN442_RESULT40 -->
 ## EN442 research outcome
 
