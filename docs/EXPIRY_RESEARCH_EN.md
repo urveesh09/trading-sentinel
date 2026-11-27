@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN446 -->
+## research: record EN446 comparator and calibration outcomes
+
+The repaired comparator replay reproduces old candidate predictions and gates. One SENSEX expanding 20-expiry calibration admitted its later five-date block, which lost in both fill models. Read EN446.md and repair-index.json.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_REPAIR_FREEZE -->
 ## research: freeze EN446 comparator repair
 
