@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_DELIVERY -->
+## deliver verified EN461 through EN475 results
+
+Read REPORT.md, delivery42.json and CHECKPOINT.md in docs/research/simulation/2026-11-27-expiry-en461. All 60 cells have a disposition and each family has a separate result commit. The 15:14 scheduling issue was resolved in masked M replay with earlier intent. No tested source qualified for the shared-wallet or prospective stage. The supported NIFTY candle-feature branch is retired.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN475 -->
 ## record EN475 successor eligibility
 
