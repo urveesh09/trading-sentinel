@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_DELIVERY -->
+## deliver verified EN486 through EN500 results
+
+All 45 registered cells have dispositions in fifteen family commits. Fifty-three mechanics tests passed. Independent checks rebuilt 6,176 minute and 18 received order records, 1,450 shared-wallet events and 22 raw-ledger archive hashes. See REPORT.md and CHECKPOINT.md.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN500 -->
 ## record EN500 successor disposition
 

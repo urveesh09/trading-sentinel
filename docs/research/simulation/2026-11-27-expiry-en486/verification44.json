@@ -1,0 +1,136 @@
+{
+  "archive": "round44-evidence.zip",
+  "archive_sha256": "33a968f8626eaa08cd20b64e782fd5f4159816a5089e3341e8cc162ceb8574d5",
+  "checks": {
+    "minute_days": 19958,
+    "minute_orders": 6176,
+    "received_orders": 18,
+    "shared_days": 1032,
+    "shared_journal_events": 1450
+  },
+  "raw_members": {
+    "economic-orders-NIFTY-B.json": "e03185db1ac98972422c6c21cdc1f035984e543a10df058f88429f50aa62234e",
+    "economic-orders-NIFTY-L.json": "15b822f727d4b12363a6a7d047b357f927c92374dd2037a68b6fed47f93b9ecb",
+    "economic-orders-NIFTY-P21.json": "9bb4f67cb7b68bd0dee7bd5977bca585ed78cb212a8ac604cf6f98e7b01ae02b",
+    "economic-orders-SENSEX-B.json": "9a6cac8aae7f93627c68586616e70aa33dd84647c2db5c91922b3cff3eaf2798",
+    "economic-orders-SENSEX-L.json": "aff5f6c09c84c18f7f0df7cd6a032b2dcf2824adde9dd210a7e6125cce161f36",
+    "economic-orders-SENSEX-P21.json": "a5123ad4d515591a4fe46655b02af00cf0dbb1f5e14cc8a6c003bcdadbef3520",
+    "intent-orders-NIFTY-B.json": "f405c8619c912c5d6df9c0502a71ba1cfeb949f094b214f6aef81347aababcb4",
+    "intent-orders-NIFTY-P21.json": "2aa549ecdb90fbab46b6ab8355a2ff5835740fa54054b1204110c77f5f35f5e6",
+    "intent-orders-SENSEX-B.json": "ea37c386c936e6aba526a2e913cb1e6caf33336cf14cf35d7f4d51f01763ed6b",
+    "intent-orders-SENSEX-P21.json": "6474d24a26529b72db1364579435f090739f1ad0992092c144a90680f3a41d00",
+    "portfolio-orders-NIFTY-B_L.json": "272b1928a53d485f8e4f4e1aa47cb0ef5227ec68e5cd8dc3c129c1fe6db3117c",
+    "portfolio-orders-NIFTY-P21_B.json": "ce4bc965ea4ec6d28ffee1544a8fdbb4958dbe19cce1df86f70f6a5e6d7b3cf3",
+    "portfolio-orders-NIFTY-P21_L.json": "218a47bea1c72f7220b289bd51cb085be6debbc898020bdbcd339e030cc1abbb",
+    "portfolio-orders-SENSEX-B_L.json": "c60a4b23cd3b5629eaf4db3bbcacca183ec11a78dbbd67b185940501d4defa85",
+    "portfolio-orders-SENSEX-P21_B.json": "2494a67f4fe2ae03c631c66ada1d155f22a02d6f77394936686a6895c1fc8d48",
+    "portfolio-orders-SENSEX-P21_L.json": "f6dcc30816569eb317216c2e793bcda16498cd963b33fc8b361517f62bc95171",
+    "route-orders-NIFTY-B.json": "d7a137eccf2400a674dba0d8bf04d468e075a784c81ebd6a823d053cf0a6d271",
+    "route-orders-NIFTY-L.json": "c4e5c5d4b75bc84ff29ab9b171155b7512706e5f880c44b7f2ef6dcfff5d3a62",
+    "route-orders-NIFTY-P21.json": "5a20672374367249cff42fe1782881b0141604791a9ec13b3b5fc0f5745d405d",
+    "route-orders-SENSEX-B.json": "21704a8139d305856556bffd078044474e61f868cd044fb808c67bbd5ca31ee7",
+    "route-orders-SENSEX-L.json": "49f52d4e06eb26bb18262f07c14be6cc099c6da1ea1f51db63c5722a6d87e1b9",
+    "route-orders-SENSEX-P21.json": "cf43f9f7135cf26c92f2579c7135da261e1d2b83ef4547bb938bf70b86f344b4"
+  },
+  "reserve_matched": {
+    "route-NIFTY-B": {
+      "FRICTION_PER_RESPONSE": {
+        "adverse": {
+          "changed_contract_both_funded": 2
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 8
+        }
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "adverse": {
+          "changed_contract_both_funded": 2
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 8
+        }
+      }
+    },
+    "route-NIFTY-L": {
+      "FRICTION_PER_RESPONSE": {
+        "adverse": {
+          "changed_contract_both_funded": 3
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 12
+        }
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "adverse": {
+          "changed_contract_both_funded": 3
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 12
+        }
+      }
+    },
+    "route-NIFTY-P21": {
+      "FRICTION_PER_RESPONSE": {
+        "adverse": {
+          "changed_contract_both_funded": 3
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 5
+        }
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "adverse": {
+          "changed_contract_both_funded": 4
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 6
+        }
+      }
+    },
+    "route-SENSEX-B": {
+      "FRICTION_PER_RESPONSE": {
+        "adverse": {
+          "changed_contract_both_funded": 1
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 1
+        }
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "adverse": {
+          "changed_contract_both_funded": 1
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 1
+        }
+      }
+    },
+    "route-SENSEX-L": {
+      "FRICTION_PER_RESPONSE": {
+        "adverse": {
+          "changed_contract_both_funded": 1
+        },
+        "ordinary": {}
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "adverse": {
+          "changed_contract_both_funded": 1
+        },
+        "ordinary": {
+          "changed_contract_both_funded": 1
+        }
+      }
+    },
+    "route-SENSEX-P21": {
+      "FRICTION_PER_RESPONSE": {
+        "adverse": {},
+        "ordinary": {}
+      },
+      "NEAREST_AFFORDABLE_ATM": {
+        "adverse": {},
+        "ordinary": {}
+      }
+    }
+  },
+  "scope": "Independent order cash, price/quantity, date continuities and shared journal. Does not reconstruct every exact source or fit."
+}

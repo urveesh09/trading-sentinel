@@ -1,0 +1,212 @@
+{
+  "families": {
+    "EN486": {
+      "cells": {
+        "EN486:0001": "LEGACY_ZERO_REPRODUCED",
+        "EN486:0002": "RECOVERED_OBSERVATIONS",
+        "EN486:0003": "STRICT_INTERVALS_VERIFIED"
+      },
+      "commit": "a0a4ac60e2b2fbdcc016b479bc1f67db1685ed98"
+    },
+    "EN487": {
+      "cells": {
+        "EN487:0001": "OBSERVED_SOURCE_MODELED_NONFILL",
+        "EN487:0002": "OBSERVED_SOURCE_MODELED_NONFILL",
+        "EN487:0003": "PARTIAL_TRADE_BAR_PROXY"
+      },
+      "commit": "16b1595f3cd5494d4497a89a5c2a9fc1ffd16406"
+    },
+    "EN488": {
+      "cells": {
+        "EN488:0001": "DATED_COST_PROXY",
+        "EN488:0002": "VOLUME_UNIT_REALIZED_ALIAS",
+        "EN488:0003": "UNVERIFIED_VOLUME_UNAVAILABLE"
+      },
+      "commit": "cb5a07423b61ec4e5fd7e153e014817406989ecf"
+    },
+    "EN489": {
+      "cells": {
+        "EN489:0001": "EXACT_REFERENCE",
+        "EN489:0002": "ECONOMIC_REJECT",
+        "EN489:0003": "ECONOMIC_REJECT"
+      },
+      "commit": "146f44cf5763b4d43b6aea3a78fc1100e00cba6b"
+    },
+    "EN490": {
+      "cells": {
+        "EN490:0001": "ASYMMETRIC_NULL_REJECTED_VALIDITY",
+        "EN490:0002": "CONDITIONAL_VALIDITY_LOW_POWER",
+        "EN490:0003": "UTILITY_LOW_POWER"
+      },
+      "commit": "4a2fc9d5e8a9c9ab2a26e5129b1f24ee30ab4e6f"
+    },
+    "EN491": {
+      "cells": {
+        "EN491:0001": "EXACT_ONE_LOT_REFERENCE",
+        "EN491:0002": "ECONOMIC_REJECT",
+        "EN491:0003": "ECONOMIC_REJECT"
+      },
+      "commit": "cd06a63b6dd3511553df25b7fd62f50ff35d15c7"
+    },
+    "EN492": {
+      "cells": {
+        "EN492:0001": "ONE_DATE_MODELED_REFERENCE",
+        "EN492:0002": "ONE_DATE_FILL_SELECTION",
+        "EN492:0003": "ONE_DATE_REALIZED_ALIAS"
+      },
+      "commit": "bb9253d3c3bf3e11f6d4547d1e4958f863254871"
+    },
+    "EN493": {
+      "cells": {
+        "EN493:0001": "SHARED_WALLET_DIAGNOSTIC",
+        "EN493:0002": "SHARED_WALLET_DIAGNOSTIC",
+        "EN493:0003": "SHARED_WALLET_DIAGNOSTIC"
+      },
+      "commit": "dfe649639464cea302a4427a96ce3c8eb356af8e"
+    },
+    "EN494": {
+      "cells": {
+        "EN494:0001": "SYNTHETIC_OBSERVATION_DIAGNOSTIC",
+        "EN494:0002": "SYNTHETIC_OBSERVATION_DIAGNOSTIC",
+        "EN494:0003": "SYNTHETIC_OBSERVATION_DIAGNOSTIC"
+      },
+      "commit": "8d4ec303f2c5db03f42670932916689bafc7b645"
+    },
+    "EN495": {
+      "cells": {
+        "EN495:0001": "FIT_UNSUPPORTED",
+        "EN495:0002": "FIT_UNSUPPORTED",
+        "EN495:0003": "FIT_UNSUPPORTED"
+      },
+      "commit": "191da4506f9e1b3b8a3617aac9b7d789a9bedb36"
+    },
+    "EN496": {
+      "cells": {
+        "EN496:0001": "FIT_UNSUPPORTED",
+        "EN496:0002": "FIT_UNSUPPORTED",
+        "EN496:0003": "FIT_UNSUPPORTED"
+      },
+      "commit": "31503b3d0f913f3b8ddd15b44a61c30ef94bdfa0"
+    },
+    "EN497": {
+      "cells": {
+        "EN497:0001": "DATA_BLOCKED",
+        "EN497:0002": "DATA_BLOCKED",
+        "EN497:0003": "DATA_BLOCKED"
+      },
+      "commit": "b469a6f50f4e51edc7327b17949c5d9cfdf7c8f0"
+    },
+    "EN498": {
+      "cells": {
+        "EN498:0001": "DATA_BLOCKED",
+        "EN498:0002": "DATA_BLOCKED",
+        "EN498:0003": "DATA_BLOCKED"
+      },
+      "commit": "8c2bcdebf8550a59d0c1ff43ddc8fbc405b3dccf"
+    },
+    "EN499": {
+      "cells": {
+        "EN499:0001": "NATIVE_REFERENCE_ONLY",
+        "EN499:0002": "PREREQUISITE_BLOCKED",
+        "EN499:0003": "PREREQUISITE_BLOCKED"
+      },
+      "commit": "49d19691c19dfe29089ed44079ff7a2ebb9eb869"
+    },
+    "EN500": {
+      "cells": {
+        "EN500:0001": "AUDITED_UNQUALIFIED",
+        "EN500:0002": "AUDITED_UNQUALIFIED",
+        "EN500:0003": "NO_ELIGIBLE_COMPOSITION"
+      },
+      "commit": "c6a071170faf54ce79bda96c9da79174fe3d5b03"
+    }
+  },
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "CHECKPOINT.md": "1faaa787511704b77cca40c440751a2b28ad29edcf3214b3bc32b03ae0553f42",
+    "EN486.md": "cea7b0a1302afd0b3f3f925038272e46f7b0b8756f7486f677684640de99ebb7",
+    "EN487.md": "64b7b08abc8dabc56a6f84ece7e156b738c18a523863ba01ee9becf9fbb7b975",
+    "EN488.md": "7716006fc47ac4c9f7632fc4af6156aa121e69b90f0f55f656eb7bf79fb1469d",
+    "EN489.md": "c62ab36001380645701c79f81fda4d10a61e701f7ee08204daeeb3e2468c0be8",
+    "EN490.md": "c8420868b961232ac3dd6149f5d4a8edd53080f3fe97f1c6a62aebfd54f0b584",
+    "EN491.md": "d46e9f81046a1ac5eefe616bfe8e099e6c50ba2cbe226a15aa5ea0d489ddd550",
+    "EN492.md": "4d662b69376f26b907f32a9e947d7c7633495b0b4a3c4109127b46d1cbfb078e",
+    "EN493.md": "58cd562a47eea553f7de4f4f989a432953fc26dd08334b9572e9e7a43ee3cefc",
+    "EN494.md": "df7619cb4e2cbc4bd66f1b4b54ec306db68fde1e6c01a90ed0a8c0762182f4ed",
+    "EN495.md": "5511e024d47edb6baa0a3265b7980b0518a24a85639b22f0996833e49c0b186d",
+    "EN496.md": "b81767b5862c76682359512500bc3d7e461bd16938c89f03b6799a708b21c500",
+    "EN497.md": "8d8519da0fb5554f605a8aeb95c4b4637b984a01bd9688d893cee1437e94422a",
+    "EN498.md": "ee5ed6f4789f086caf4f33eaea2f07da608457b53009c6d6515128d9eb379dd8",
+    "EN499.md": "f10a4f669e1c519a3965d246b0d92b686a208dae1dafcf2d596874b5c4a97030",
+    "EN500.md": "699de8d14ea4893f1229ea5fc4ebac15cd47574e52f41c9b355f5d7541bfbb2d",
+    "INFERENCE_RECOVERY.md": "81a92003854ba556a6ddb881668dcb821a0e015783891845486201652773dab2",
+    "PLAN.md": "31d8ed561f62f3d56a8638c85e39e5d9228e14a7b8a91180a5ca40525c0bf604",
+    "RECORDED_RECOVERY.md": "2a17b522de1527f5cce7352ec88ff38352ae8df9b9532b53909c48d01143aceb",
+    "REPORT.md": "84e35cf96e258aaa89aa8c5d04e17ef519f3ef714f813995926fd67d0bc2dcd8",
+    "TESTING.md": "0275a81a4cd917602369ef7aeb07c6437bd1d521554b82bec279b42072cbe855",
+    "common44.py": "edfa7bf96e3dbd98b438e23769555575a1860e12103272011b827d6a4ff30952",
+    "delivery_build44.py": "0223c5e4becd079843de86505efcf57349cc7a03bc5f2ee24dbf859c3cbf8153",
+    "economic-NIFTY-B.json": "d1a37442bcd8d820052ff32b128f27e3c798a2c2af8d506eb0e96dfd9aa26869",
+    "economic-NIFTY-L.json": "008ee2b611abede47ab07e30c89af833126f5f21a03c661a129f307e9e4dd953",
+    "economic-NIFTY-P21.json": "70e92971951869059ce94d0b8e838bcadffcb8a6c24a50909f69ff48727a2ec8",
+    "economic-SENSEX-B.json": "3a8f1d5a6e7e18eaf77fe59df5f5e8a2250c397d0862235e959c388a0f354a8a",
+    "economic-SENSEX-L.json": "002e958e62c3e407e22781deeba0ff6fe8ce16188a8cbb552607292b97a95cf6",
+    "economic-SENSEX-P21.json": "90cefae9ebd6a619a3cd24d77f603bfcb88caf563d3240536d7c2382066568ec",
+    "economic-counts-NIFTY.json": "5ceefd7888553a4d25bfa8b691d546e93a7217ebf848840be7ba7cb1a9d9f50d",
+    "economic-counts-SENSEX.json": "31c563f872bb71bb3fea04ddf4e6bc1fa3934022fde782a5970115f64893acc4",
+    "economic44.py": "6a9c36011805258a9033f723cdbed5588215df6e1065b6395ac3e549764361f2",
+    "economics-freeze.json": "f690a791fec480df8f2deb71a590d9377824b40e32553bc4868cde41691c0aee",
+    "feasibility44.json": "8ba2cfc5ccb4d43778745ebdd43275dfe92c52343bef15fe295128f7f7bccbab",
+    "feasibility44.py": "e998b9b8d452cb81cb6873bc34f3767cc01836a29c02bec6157748964a02f9e2",
+    "inference-freeze.json": "888e1818a73f287a6881b70a61a3c77b0959c52872a5da526143394d280e8bfe",
+    "inference-v2-freeze.json": "7deea736958175311f6535c710c778ab2cc0b23361ad90b0d325fe6f503e8ebe",
+    "inference44.json": "696b0bf032a7cb35d8c30348d0c8f5876a8f800c800dd8fa85cd33d0bc49bf7a",
+    "inference44.py": "c17cc7abe2056feb303f0e4477bec9b4c2f4bad2f80bb8196b2525cb48f18b51",
+    "intent-NIFTY-B.json": "45e962b774f1cab578eae5cc02bfd06eb382fe0bf6199e679875d094736a78c7",
+    "intent-NIFTY-P21.json": "0805d183c43983d1832db70abfd19051b7ac4001617fa71c0dfb9425dadcb59a",
+    "intent-SENSEX-B.json": "521705becf02bd91accb78ad92626a0f9fa55fd05e4488da47c8bd95394535ae",
+    "intent-SENSEX-P21.json": "08e962cf3a7d4c627cb786d470998135714d1a2177818ca5a0402aaa4bf54fee",
+    "intent-counts44.json": "b573478e0434f25169d59fe48a646c1bf09e08f436504518e6fb157f8ae77f8a",
+    "intent-freeze.json": "98e729aaab7b894d3fca9e0fee4a0268a592b88622944514ce89377049e89d31",
+    "intent44.py": "e7c6efdc54b8b97d21c616a60e14ffdc55436875018a9946befe037d488a6703",
+    "learning-freeze.json": "f2f084e645b8655a0de884adf412e5eb4b3d409e4579da32f1b0c3cc5c0d3262",
+    "learning44.json": "cee57f14f8690d12df2db4fb9c959fe8e4e3978c2c7667dc22ba30fbfb2cd602",
+    "learning44.py": "a57baa53a47a4ffda98a82009a0eb3a57d67be4b18121be98bc8fe4d49df41e5",
+    "native-freeze.json": "231594db0cef56482eb4ad7bb3f6d0244b8474fc0b5a1a5dcf30083ab737f413",
+    "native44.json": "0b55db82557a635804aca547c5178eec9abfbc87c9d3eab1d42cb7684fc667d8",
+    "native44.py": "a35efb634272388c4ae3a3bf3e501a3f4c05bf51cd47797d20b2bbcb37b17c4b",
+    "portfolio-NIFTY-B_L.json": "4397854f31cd8735e701ed3cb18cd30d46b4a77f4ccd5edf6dd9959dc2dcf31c",
+    "portfolio-NIFTY-P21_B.json": "5a241f3b6bfe57f0487a0356a111c37ce42f360ad56fa23967e6c992638d5663",
+    "portfolio-NIFTY-P21_L.json": "c76c7fa150afb9c0e8316bbf20410799f927b1adbc9c957ce7ea6c430dc33343",
+    "portfolio-SENSEX-B_L.json": "540548511d34178c04f222e17769ee1a885db5f7d95b458115109c138c5f771c",
+    "portfolio-SENSEX-P21_B.json": "c98433aa8a3caac746089837237aecf0c53e537645d0ed00bd0a15ef948fa2a8",
+    "portfolio-SENSEX-P21_L.json": "e5d5349a6434c691152440c8c04383bd62b930fe6802c2394de077dad4207d19",
+    "portfolio-counts44.json": "140d3b1d5110c085d4ee64692ab453f29d48cb16e8873534ae38445cd90fa3d4",
+    "portfolio-freeze.json": "d2efbe7c57bd3c09cbfef683c3319d0c66ac042be9d3f0178b4ceae536873ca1",
+    "portfolio44.py": "7e605245171f5ad5692af650e3ba519da05421a772ee1bf6377ae11ed0970c96",
+    "quote-counts44.json": "2b228122858f30ed0d1d7b3a838739afaa9f8d79a0433a2293d4cc866b301e34",
+    "quote-freeze.json": "d10b6ba2fd22146adc15dff481c86dc54f78f7d6112ff917b46ae52b48cf590b",
+    "quote44.json": "ec501d08dcb7ab6c57dd5fa24df2f07ba210640f93a0690711ce8647cf7486ff",
+    "quote44.py": "041f82c100a1d0eff063ecd8bff01ff86b51e869b0335d2f18fe02c16f02356d",
+    "recorded-counts.json": "6f332dbb2cdd38b7b7a6f0c47ebe2694668be52612b76b2ff01831c12349bbec",
+    "recorded-freeze.json": "70b45016a7e83abdafc81002e2d34224612d78d6f6acd7e5b16303b9cbeec0f7",
+    "recorded-v2-freeze.json": "2bce1cd58bbdffa22d6fa22d31ff49d07afcbfe8c70141434402a0db13a09067",
+    "recorded44.json": "f7734f1fd7b0e96b9ac0ae07247ea7c4b02ad7189b24ec6df71ede46af601f0f",
+    "recorded44.py": "9f088bddf8898990b1502dfb714c05020a318c950c8a9ade9ea7e945abb5a6db",
+    "route-NIFTY-B.json": "30b6ddae38bc7f8e4984f8f88dc7ceab3b51f03369366eea13225c0a3068ca6d",
+    "route-NIFTY-L.json": "f1a9c5b7aa69470f05aaf2f1d6f8dcda02d641f238910354d669620cbdc05d54",
+    "route-NIFTY-P21.json": "25c0499d39c069624b8ae74e49497d534b4cfa4a987295dc6245978fa8d0eff8",
+    "route-SENSEX-B.json": "d547421672f9222e98d9507da71e41545f95f5066abf8428416ddbeb2b76d680",
+    "route-SENSEX-L.json": "a34b64e1c8173ec191fe181e37e9da625620236c590224438e8d4eb4551d1bff",
+    "route-SENSEX-P21.json": "7237b26c5375f2baedb0ab1082b81d25298f9b157021180637a957f425367934",
+    "route-counts44.json": "4acbab0556695a04fb9126c13daed90229cde6f24a9238f2da3c33a634b2a9e4",
+    "route-freeze.json": "c62fa58138b1d96e475b4fa64ba80e6910753fcf2b93d9b1c2c6503a9e540b84",
+    "test44.py": "7b6064e700330715d7aae399d3fb24f7c08a71b93d0c8df177d56115a04d88c1",
+    "verification44.json": "cc106e850afe8c2ebb33d28f07985b1ca3910e5b69d11afeeaeb48b0922db49e",
+    "verify44.py": "ee74045b2010fec41c3fbc340a97af2299951f9c58a3aa65dfb0ac44aed3bac9"
+  },
+  "proposal": "200a787a",
+  "prospective_policies": 0,
+  "receipt_scope": "Dev local, exposed history, model results and feasibility records",
+  "release_authorized": false
+}
