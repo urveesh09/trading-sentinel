@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN496 -->
+## record EN496 sampled flow feasibility
+
+At most one recorded expiry supplies both futures and same-expiry option depth. No causal earlier fit and subsequent paid test was supported.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN495 -->
 ## record EN495 option information feasibility
 
