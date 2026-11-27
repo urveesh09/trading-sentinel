@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_SECOND_FREEZE -->
+## freeze bounded candle information and contract experiments
+
+EN463/467, EN465, EN466 and EN473 have separate frozen offline runners, pre-money support inventories and causal mechanism fixtures. Read their freezes alongside parity42.json. Exact saved B/L and direct-net wallet paths were reproduced before the priority runs.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_PRIORITY_FREEZE -->
 ## freeze EN461 EN462 and EN464 priority tests
 
