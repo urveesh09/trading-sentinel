@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN428_RESULT39 -->
+## EN428 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN428.json. All four pair models stayed below the earlier-date economic gate. Pair affordability, separate fills and unbalanced leg unwind were exercised.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN427_RESULT39 -->
 ## EN427 research outcome
 
