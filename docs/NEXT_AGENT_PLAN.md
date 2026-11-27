@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN435_RESULT39 -->
+## EN435 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN435.json. The earlier-date parent gate opened on zero dates. All six cells reduce to documented B or capital-only fallback lanes.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN434_RESULT39 -->
 ## EN434 research outcome
 
