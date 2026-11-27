@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_MATCHED_FREEZE -->
+## freeze earlier fixed-strike and B size controls
+
+The menu now has an earlier-gated fixed-contract choice comparator. The B sizing control keeps archived B source, ticket, adds and management while requesting fixed initial lots through the FIFO research ledger.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_RETRY_AND_EXTRA -->
 ## freeze EN463 recovery and supplemental controls
 

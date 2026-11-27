@@ -12,7 +12,7 @@ from audit41 import walks
 from core40 import ARMS
 from test_capital39 import oracle
 
-FAMILIES = (461,462,463,464,465,466,467,473)
+INDEXES = (*("EN"+str(n) for n in (461,462,463,464,465,466,467,473)), "extra", "matched")
 FINAL_ARRIVAL = 914
 
 
@@ -159,8 +159,7 @@ def main():
     mp=tapes()
     mapping={}
     counts={}
-    for num in FAMILIES:
-        fam=f"EN{num}"
+    for fam in INDEXES:
         results=R.read(HERE/(fam+"-index.json"))
         totals=Counter()
         for label, item in results.items():
@@ -174,7 +173,13 @@ def main():
                 assert summary["net"]==sum(d["net"] for d in days)
                 arm=arm_at(tags)
                 for r in days:
-                    day(mp[u,r["day"]],r,arm,totals)
+                    if fam=="matched" and "|B_FIXED_" in label:
+                        from run39 import verify_day
+                        verify_day(r,mp[u,r["day"]],arm)
+                        totals["legacy_order_fee_cash_checks"]+=len(r["orders"])
+                        totals["day_rows"]+=1
+                    else:
+                        day(mp[u,r["day"]],r,arm,totals)
                 totals["path_sums"]+=1
         counts[fam]=dict(totals)
         print(fam,counts[fam],flush=True)
