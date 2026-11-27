@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN452 -->
+## research: record EN452 flow feasibility
+
+The six flow cells are data-blocked. Snapshot volume/depth cannot establish execution-side events, and two archived dates cannot supply earlier depletion calibration.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN451 -->
 ## research: record EN451 quote feasibility
 
