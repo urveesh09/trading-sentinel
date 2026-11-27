@@ -1,0 +1,5777 @@
+{
+  "historical": {
+    "NIFTY|B": {
+      "books": {
+        "adverse": {
+          "dates": 197,
+          "log_e_max": 0.4290899954645677,
+          "log_e_terminal": 0.4290899954645677,
+          "net_paise": 4110813,
+          "sign_flip_terminal_descriptive": 0.07,
+          "worst_paise": -98581
+        },
+        "catastrophe": {
+          "dates": 197,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.03677247025696051,
+          "net_paise": -331737,
+          "sign_flip_terminal_descriptive": 0.86,
+          "worst_paise": -136927
+        },
+        "ordinary": {
+          "dates": 197,
+          "log_e_max": 0.36057644800204836,
+          "log_e_terminal": 0.36057644800204836,
+          "net_paise": 3688532,
+          "sign_flip_terminal_descriptive": 0.1775,
+          "worst_paise": -103788
+        }
+      },
+      "source_hash": "9b2905f06665a7cc60e8519ca1f5de8ce999fd92e62112f7e65248dcb21cad6c"
+    },
+    "NIFTY|L": {
+      "books": {
+        "adverse": {
+          "dates": 197,
+          "log_e_max": 0.33918604551706455,
+          "log_e_terminal": 0.33918604551706455,
+          "net_paise": 3445415,
+          "sign_flip_terminal_descriptive": 0.1125,
+          "worst_paise": -98581
+        },
+        "catastrophe": {
+          "dates": 197,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.04490465995688875,
+          "net_paise": -414176,
+          "sign_flip_terminal_descriptive": 1.0,
+          "worst_paise": -136927
+        },
+        "ordinary": {
+          "dates": 197,
+          "log_e_max": 0.2736781885049224,
+          "log_e_terminal": 0.26445135363139216,
+          "net_paise": 2946696,
+          "sign_flip_terminal_descriptive": 0.285,
+          "worst_paise": -103788
+        }
+      },
+      "source_hash": "5d7f17dd73b005da522e80a35a08698611e54ad350d482448e33068acbfd87dd"
+    },
+    "NIFTY|P21": {
+      "books": {
+        "adverse": {
+          "dates": 197,
+          "log_e_max": 0.7342267045117021,
+          "log_e_terminal": 0.6587945617212332,
+          "net_paise": 5910888,
+          "sign_flip_terminal_descriptive": 0.05,
+          "worst_paise": -187233
+        },
+        "catastrophe": {
+          "dates": 197,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.05011491072713725,
+          "net_paise": -461629,
+          "sign_flip_terminal_descriptive": 0.98,
+          "worst_paise": -180408
+        },
+        "ordinary": {
+          "dates": 197,
+          "log_e_max": 0.7562742414131829,
+          "log_e_terminal": 0.6726063282137067,
+          "net_paise": 6029866,
+          "sign_flip_terminal_descriptive": 0.0525,
+          "worst_paise": -181094
+        }
+      },
+      "source_hash": "3fd432664c16bb59b5f7c57d207389bec3a5a064e1eb770bba3d24cac242dd42"
+    },
+    "SENSEX|B": {
+      "books": {
+        "adverse": {
+          "dates": 63,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.03785312525473894,
+          "net_paise": -347873,
+          "sign_flip_terminal_descriptive": 1.0,
+          "worst_paise": -101260
+        },
+        "catastrophe": {
+          "dates": 63,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.008802105116719083,
+          "net_paise": -79668,
+          "sign_flip_terminal_descriptive": 1.0,
+          "worst_paise": -79668
+        },
+        "ordinary": {
+          "dates": 63,
+          "log_e_max": 0.01112575857913245,
+          "log_e_terminal": -0.017515268480843504,
+          "net_paise": -156977,
+          "sign_flip_terminal_descriptive": 0.7475,
+          "worst_paise": -96862
+        }
+      },
+      "source_hash": "b33b15cbacca4f2cee3ed5d0900084050bd066418c054f29c243b19571a90b16"
+    },
+    "SENSEX|L": {
+      "books": {
+        "adverse": {
+          "dates": 63,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.03785312525473894,
+          "net_paise": -347873,
+          "sign_flip_terminal_descriptive": 1.0,
+          "worst_paise": -101260
+        },
+        "catastrophe": {
+          "dates": 63,
+          "log_e_max": 0.0,
+          "log_e_terminal": -0.008802105116719083,
+          "net_paise": -79668,
+          "sign_flip_terminal_descriptive": 1.0,
+          "worst_paise": -79668
+        },
+        "ordinary": {
+          "dates": 63,
+          "log_e_max": 0.06286171626460302,
+          "log_e_terminal": 0.02073291288277912,
+          "net_paise": 241667,
+          "sign_flip_terminal_descriptive": 0.4725,
+          "worst_paise": -104655
+        }
+      },
+      "source_hash": "d0a4812db5a402708240527b8bd0c7c4f7410869f212b96add4f5c43b9e3da06"
+    },
+    "SENSEX|P21": {
+      "books": {
+        "adverse": {
+          "dates": 63,
+          "log_e_max": 0.1841456920917477,
+          "log_e_terminal": 0.1841456920917477,
+          "net_paise": 1631489,
+          "sign_flip_terminal_descriptive": 0.06,
+          "worst_paise": -123618
+        },
+        "catastrophe": {
+          "dates": 63,
+          "log_e_max": 0.018593278681779735,
+          "log_e_terminal": 0.012865702933648748,
+          "net_paise": 119710,
+          "sign_flip_terminal_descriptive": 0.4925,
+          "worst_paise": -50901
+        },
+        "ordinary": {
+          "dates": 63,
+          "log_e_max": 0.12967443853640948,
+          "log_e_terminal": 0.12967443853640948,
+          "net_paise": 1157729,
+          "sign_flip_terminal_descriptive": 0.06,
+          "worst_paise": -119420
+        }
+      },
+      "source_hash": "6140363a38ad25596d184ac2dd770dc7338913f37b3e32daebd627e975bc80ed"
+    }
+  },
+  "history_role": "selected exposed history, descriptive only",
+  "qualification": "no registered prospective real observations",
+  "setup": {
+    "bets": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "cadence": "exact ordinary archive funded-date masks, 1 outcome per funded date",
+    "cash_loss_bound_paise": 1000000,
+    "days": 200,
+    "e_look": "every elapsed session, time-uniform max",
+    "forward_market_hypotheses_registered": 0,
+    "inference_methods_separate_estimands": true,
+    "methods": [
+      "DESCRIPTIVE_SIGN_FLIP",
+      "CONDITIONAL_CASH_E",
+      "CONDITIONAL_UTILITY_E"
+    ],
+    "panels": 2048,
+    "per_policy_alpha": 0.025,
+    "scenarios": [
+      "SYMMETRIC_NULL",
+      "RIGHT_SKEW_NULL",
+      "LEFT_SKEW_NULL",
+      "CLUSTERED_CONDITIONAL_NULL",
+      "REGIME_CONDITIONAL_NULL",
+      "UNCONDITIONAL_ONLY",
+      "MODERATE_ALT",
+      "RARE_ALT"
+    ],
+    "seed": 490486,
+    "sign_draws": 399,
+    "sign_flip_look": "terminal only",
+    "two_policy_family_alpha": 0.05
+  },
+  "synthetic": {
+    "CLUSTERED_CONDITIONAL_NULL": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": 97.08251953124302,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": 2.6079259699475716e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.009503241324635371,
+                0.0202734636693325
+              ],
+              "rejections": 29,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.004104934681574243,
+                  0.012051454976646453
+                ],
+                "rejections": 15,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0037421614984550597,
+                  0.011442967660025378
+                ],
+                "rejections": 14,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": 178.124999999993,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": 7.637331678335207e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.00011828813715452327,
+                0.0035231826302860847
+              ],
+              "rejections": 2,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  1.2362134518014376e-05,
+                  0.002717494493966354
+                ],
+                "rejections": 1,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  1.2362134518014376e-05,
+                  0.002717494493966354
+                ],
+                "rejections": 1,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": 46.38671874999304,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": -0.00010522904142406064,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0055945450055684375,
+                0.014449961510300613
+              ],
+              "rejections": 19,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0030311803590019628,
+                  0.01021275786067586
+                ],
+                "rejections": 12,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0013752709877170339,
+                  0.007029565507119427
+                ],
+                "rejections": 7,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": -256.014737215916,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": -0.0004279158047856484,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0005324091955734352,
+                0.0049931598266723986
+              ],
+              "rejections": 4,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  1.2362134518014376e-05,
+                  0.002717494493966354
+                ],
+                "rejections": 1,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0003021879322820435,
+                  0.004274871147354243
+                ],
+                "rejections": 3,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": 671.997070312493,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": 0.0004000810687051434,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": 527.343749999993,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 3.543835507625597e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": -90.33203125000696,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 2.4035448696524142e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "LEFT_SKEW_NULL": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": 3.4436677631629005,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": 1.6394248128939117e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.10680740407539563,
+                0.13549949671767364
+              ],
+              "rejections": 247,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.05600530123232769,
+                  0.07806817654312667
+                ],
+                "rejections": 136,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0483680120173666,
+                  0.06913038437458745
+                ],
+                "rejections": 119,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": -32.894736842100265,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": -5.4681755514706014e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.4391738435803161,
+                0.482813133444397
+              ],
+              "rejections": 944,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.2465990537104588,
+                  0.2853240680061189
+                ],
+                "rejections": 544,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.25851751695664205,
+                  0.2977844624284455
+                ],
+                "rejections": 569,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": -9.765624999995001,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": -1.998602175245104e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.2685429252525274,
+                0.308237316869885
+              ],
+              "rejections": 590,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.14311960910307492,
+                  0.17524678790405268
+                ],
+                "rejections": 325,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.14873746205117952,
+                  0.1813305227862908
+                ],
+                "rejections": 337,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": 11.338716108457954,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": 2.678646032276554e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.31788605336811704,
+                0.35933542555693176
+              ],
+              "rejections": 693,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.1816447194088692,
+                  0.21668297462221128
+                ],
+                "rejections": 407,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.1637532563477672,
+                  0.1975190817562671
+                ],
+                "rejections": 369,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": 46.77220394737341,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": 9.764599199054647e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": 39.06250000000499,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 4.28271894695379e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.9099146722944281,
+                0.9335859969155663
+              ],
+              "rejections": 1889,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.7146759319938811,
+                  0.7534009462895412
+                ],
+                "rejections": 1504,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.7216618636752474,
+                  0.7600671609969164
+                ],
+                "rejections": 1518,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": 111.01973684211029,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 0.00012676848082983225,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.925605773470035,
+                0.9471458494513847
+              ],
+              "rejections": 1919,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.7116837634037094,
+                  0.7505421918465386
+                ],
+                "rejections": 1498,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.7371523283698787,
+                  0.7748064090348722
+                ],
+                "rejections": 1549,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "MODERATE_ALT": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": 24939.550781250004,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": 0.026091737356774943,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.9982004105354623,
+                1.0
+              ],
+              "rejections": 2048,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.9982004105354623,
+                  1.0
+                ],
+                "rejections": 2048,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.9982004105354623,
+                  1.0
+                ],
+                "rejections": 2048,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": 24875.781249999996,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": 0.025924759650309243,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.9646373830091232,
+                0.97928019785798
+              ],
+              "rejections": 1992,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.8288132324470647,
+                  0.8606214137510817
+                ],
+                "rejections": 1731,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.825260528048111,
+                  0.8573482060391675
+                ],
+                "rejections": 1724,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": 24920.247395833332,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": 0.026068702175060264,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.9964768173697139,
+                0.9998817118628455
+              ],
+              "rejections": 2046,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.9398654185677457,
+                  0.9592105954707483
+                ],
+                "rejections": 1946,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.9372128409431085,
+                  0.9569884313695313
+                ],
+                "rejections": 1941,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": 24966.856060606056,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": 0.026188181789454503,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.9891697750026438,
+                0.9966159397364778
+              ],
+              "rejections": 2035,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.9166972829492047,
+                  0.9394789573634453
+                ],
+                "rejections": 1902,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.9093939025781733,
+                  0.9331317143088363
+                ],
+                "rejections": 1888,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": 24584.960937499996,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": 0.025424057968228005,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": 24882.8125,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 0.02577458434457619,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.02673968793574247,
+                0.04298852097463334
+              ],
+              "rejections": 70,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.01193183268377955,
+                  0.023688327371952728
+                ],
+                "rejections": 35,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.01193183268377955,
+                  0.023688327371952728
+                ],
+                "rejections": 35,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": 24977.213541666664,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 0.026394229389799562,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.022429435794578036,
+                0.037551552119430245
+              ],
+              "rejections": 60,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.011116927044212905,
+                  0.02255519170304043
+                ],
+                "rejections": 33,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.009103572185552989,
+                  0.01969944634160755
+                ],
+                "rejections": 28,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "RARE_ALT": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": 30715.22216796873,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.005217034943368644,
+            0.013855064316524316
+          ],
+          "rejections": 18,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": 0.022601979245604108,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.9972825055060337,
+                0.999987637865482
+              ],
+              "rejections": 2047,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.9746204604461993,
+                  0.9868369815795069
+                ],
+                "rejections": 2010,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.973498147378343,
+                  0.9860108377612853
+                ],
+                "rejections": 2008,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": 30299.316406249996,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": 0.022129442463695113,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0718739721512248,
+                0.09632605605541998
+              ],
+              "rejections": 171,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0359234179134772,
+                  0.05427644621553052
+                ],
+                "rejections": 91,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.03196857171019789,
+                  0.04945740472153411
+                ],
+                "rejections": 82,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": 30511.745876736106,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": 0.02231683029562141,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.27188746970424366,
+                0.3117188641457427
+              ],
+              "rejections": 597,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.13844387180807705,
+                  0.17017122322124711
+                ],
+                "rejections": 315,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.14545947447736146,
+                  0.17778258087786392
+                ],
+                "rejections": 330,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": 30912.642045454544,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": 0.022722182403260648,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.19108526293782477,
+                0.22674531670684314
+              ],
+              "rejections": 427,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.09940989376688657,
+                  0.1272953000328787
+                ],
+                "rejections": 231,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0961799426365733,
+                  0.12369953947119978
+                ],
+                "rejections": 224,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": 30189.208984374993,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": 0.02173091563998228,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": 29638.671874999993,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 0.02162288850251008,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": 30122.47721354166,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 0.022463220465905542,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "REGIME_CONDITIONAL_NULL": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": 52.490234374997065,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": 7.236007354431921e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.010307227877555522,
+                0.02141706092925505
+              ],
+              "rejections": 31,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0037421614984550597,
+                  0.011442967660025378
+                ],
+                "rejections": 14,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.004842731439726119,
+                  0.013257188986749836
+                ],
+                "rejections": 17,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": -91.21093750000216,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": -8.577983874652232e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.00011828813715452327,
+                0.0035231826302860847
+              ],
+              "rejections": 2,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  1.2362134518014376e-05,
+                  0.002717494493966354
+                ],
+                "rejections": 1,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  1.2362134518014376e-05,
+                  0.002717494493966354
+                ],
+                "rejections": 1,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": -71.41113281250266,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": -0.0002246272433220092,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0013752709877170339,
+                0.007029565507119427
+              ],
+              "rejections": 7,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0003021879322820435,
+                  0.004274871147354243
+                ],
+                "rejections": 3,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0005324091955734352,
+                  0.0049931598266723986
+                ],
+                "rejections": 4,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": 152.55089962120957,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": 0.00012087936114435984,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0010758790336718926,
+                0.006365711368738929
+              ],
+              "rejections": 6,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.00011828813715452327,
+                  0.0035231826302860847
+                ],
+                "rejections": 2,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0005324091955734352,
+                  0.0049931598266723986
+                ],
+                "rejections": 4,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": 166.62597656249451,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": -0.0005234539401850235,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": 286.8652343749941,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -0.00025261924329860835,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": -571.2890625000067,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -0.0004432102307271401,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "RIGHT_SKEW_NULL": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": -26.367187500006775,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": -2.8905015047420745e-07,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.01193183268377955,
+                0.023688327371952728
+              ],
+              "rejections": 35,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.00635821969748707,
+                  0.015631679826555177
+                ],
+                "rejections": 21,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0037421614984550597,
+                  0.011442967660025378
+                ],
+                "rejections": 14,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": 328.1249999999931,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": 0.00028673774927042805,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.005217034943368644,
+                0.013855064316524316
+              ],
+              "rejections": 18,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0030311803590019628,
+                  0.01021275786067586
+                ],
+                "rejections": 12,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0010758790336718926,
+                  0.006365711368738929
+                ],
+                "rejections": 6,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": 281.16861979165986,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": 0.00027459764295051066,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.009503241324635371,
+                0.0202734636693325
+              ],
+              "rejections": 29,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0033840602635222252,
+                  0.01083022499735616
+                ],
+                "rejections": 13,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0044719207440968535,
+                  0.012656082838996562
+                ],
+                "rejections": 16,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": 130.06036931817496,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": 5.605821100106119e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.004104934681574243,
+                0.012051454976646453
+              ],
+              "rejections": 15,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0020113686752922964,
+                  0.008325728183432399
+                ],
+                "rejections": 9,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0010758790336718926,
+                  0.006365711368738929
+                ],
+                "rejections": 6,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": -76.90429687500679,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": -0.00015897758276082195,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": 136.71874999999318,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -6.744503511065172e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": 270.99609374999307,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": 0.00036613019060068096,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "SYMMETRIC_NULL": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": -65.18554687500001,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": -9.211367652529763e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0359234179134772,
+                0.05427644621553052
+              ],
+              "rejections": 91,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.013989162238714707,
+                  0.02650185262165704
+                ],
+                "rejections": 40,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.01944379850892008,
+                  0.03371484457996393
+                ],
+                "rejections": 53,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": -19.53124999999999,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": -3.3365885416666746e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.023717381162055365,
+                0.039187664092759235
+              ],
+              "rejections": 63,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.009904485656465482,
+                  0.02084597799887594
+                ],
+                "rejections": 30,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.011523757726229338,
+                  0.02312235715205541
+                ],
+                "rejections": 34,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": 12.207031250000005,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": -4.236937830687836e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.03153078530525636,
+                0.04892034115143375
+              ],
+              "rejections": 81,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.013163018420493066,
+                  0.025379539553800633
+                ],
+                "rejections": 38,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.015235635657066584,
+                  0.02817830770669967
+                ],
+                "rejections": 43,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": -119.11103219696973,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": -0.0001646628111471862,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.025009854475748564,
+                0.04081934614977128
+              ],
+              "rejections": 66,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.012341099670286411,
+                  0.0242531512681275
+                ],
+                "rejections": 36,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.010307227877555522,
+                  0.02141706092925505
+                ],
+                "rejections": 31,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": -79.34570312499994,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": -7.745651971726201e-05,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": -398.76302083333337,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -0.00041707356770833353,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.025441632916578572,
+                0.041362306077114955
+              ],
+              "rejections": 67,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.012751510042300192,
+                  0.024816874454025643
+                ],
+                "rejections": 37,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.010307227877555522,
+                  0.02141706092925505
+                ],
+                "rejections": 31,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": -329.58984374999994,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -0.00024627201140873037,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.02157348422765447,
+                0.03645819264536581
+              ],
+              "rejections": 58,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.010307227877555522,
+                  0.02141706092925505
+                ],
+                "rejections": 31,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.008705562513565619,
+                  0.019123848157954135
+                ],
+                "rejections": 27,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    },
+    "UNCONDITIONAL_ONLY": {
+      "DENSE": {
+        "candidate_mean_cash_all_observed_paise": -205.07812500000048,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 200,
+        "paired_mean_utility": -0.0005408866450471703,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.7326519581955668,
+                0.770530417029188
+              ],
+              "rejections": 1540,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.4610615375826866,
+                  0.5048077630976205
+                ],
+                "rejections": 989,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.49177461675218087,
+                  0.5355299428236227
+                ],
+                "rejections": 1052,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_B": {
+        "candidate_mean_cash_all_observed_paise": -205.078125,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 25,
+        "paired_mean_utility": -0.0005408866450471702,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.7326519581955668,
+                0.770530417029188
+              ],
+              "rejections": 1540,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.4610615375826866,
+                  0.5048077630976205
+                ],
+                "rejections": 989,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.49177461675218087,
+                  0.5355299428236227
+                ],
+                "rejections": 1052,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_L": {
+        "candidate_mean_cash_all_observed_paise": -205.078125,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 36,
+        "paired_mean_utility": -0.0005408866450471702,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.7326519581955668,
+                0.770530417029188
+              ],
+              "rejections": 1540,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.4610615375826866,
+                  0.5048077630976205
+                ],
+                "rejections": 989,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.49177461675218087,
+                  0.5355299428236227
+                ],
+                "rejections": 1052,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "NIFTY_P21": {
+        "candidate_mean_cash_all_observed_paise": -205.078125,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 33,
+        "paired_mean_utility": -0.0005408866450471698,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.7326519581955668,
+                0.770530417029188
+              ],
+              "rejections": 1540,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.4610615375826866,
+                  0.5048077630976205
+                ],
+                "rejections": 989,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.49177461675218087,
+                  0.5355299428236227
+                ],
+                "rejections": 1052,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_B": {
+        "candidate_mean_cash_all_observed_paise": -205.07812500000006,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 4,
+        "paired_mean_utility": -0.0005408866450471701,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_L": {
+        "candidate_mean_cash_all_observed_paise": -205.07812500000006,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -0.0005408866450471703,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.7326519581955668,
+                0.770530417029188
+              ],
+              "rejections": 1540,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.4610615375826866,
+                  0.5048077630976205
+                ],
+                "rejections": 989,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.49177461675218087,
+                  0.5355299428236227
+                ],
+                "rejections": 1052,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      },
+      "SENSEX_P21": {
+        "candidate_mean_cash_all_observed_paise": -205.07812500000006,
+        "hindsight_positive_only_bet_crossings": {
+          "exact_95": [
+            0.0,
+            0.0017995894645376769
+          ],
+          "rejections": 0,
+          "trials": 2048
+        },
+        "observations": 6,
+        "paired_mean_utility": -0.0005408866450471703,
+        "results": {
+          "cash_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          },
+          "sign_flip_terminal": {
+            "any_policy": {
+              "exact_95": [
+                0.7326519581955668,
+                0.770530417029188
+              ],
+              "rejections": 1540,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.4610615375826866,
+                  0.5048077630976205
+                ],
+                "rejections": 989,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.49177461675218087,
+                  0.5355299428236227
+                ],
+                "rejections": 1052,
+                "trials": 2048
+              }
+            ]
+          },
+          "utility_e_ever": {
+            "any_policy": {
+              "exact_95": [
+                0.0,
+                0.0017995894645376769
+              ],
+              "rejections": 0,
+              "trials": 2048
+            },
+            "each": [
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              },
+              {
+                "exact_95": [
+                  0.0,
+                  0.0017995894645376769
+                ],
+                "rejections": 0,
+                "trials": 2048
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN490 -->
+## record EN490 asymmetric evidence study
+
+The asymmetric mean-zero null invalidated general sign-flip interpretation. Both frozen e-processes had no detections even on planted effects at the stated loss bound and cadence. No prospective qualification gate advanced.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN487 -->
 ## record EN487 November source recomputation
 
