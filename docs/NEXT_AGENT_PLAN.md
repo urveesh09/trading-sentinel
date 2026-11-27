@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN448 -->
+## research: record EN448 ordered path outcomes
+
+NIFTY's 24-minute ordered lane produced a concentrated four-date positive result that failed entry delay. The central 12-minute source never admitted. Nonlinear SENSEX fit support was insufficient.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_MENU_INTEGRATION_FREEZE -->
 ## research: freeze EN454 EN458 and EN460 prerequisites
 
