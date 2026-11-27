@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_MATCHED_DIAGNOSTICS_FREEZE -->
+## research: freeze matched entry and ranking diagnostics
+
+The companion diagnostics compare exact common tranches in oracle and waiting controls, reconcile flat-clock aliases, and fit gross rank using the identical earlier EN446 calendar.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN460 -->
 ## research: record EN460 shared-wallet outcomes
 
