@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN485 -->
+## record EN485 successor disposition
+
+The B archive and dated-economics sensitivity stand as modeled references. No independently eligible auxiliary and no complete executable baseline supported shared funding or prospective nomination. The three successor contrasts remain closed.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN479 -->
 ## record EN479 sparse gate power
 
