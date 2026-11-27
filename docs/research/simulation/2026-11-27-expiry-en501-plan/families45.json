@@ -1,0 +1,356 @@
+{
+  "all_families_must_run": false,
+  "baseline": "4a27b175",
+  "families": [
+    {
+      "cells": [
+        {
+          "contrast": "INHERITED_DIAGNOSTIC",
+          "id": "EN501:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "EVENT_COUNT_ASSESSMENT",
+          "id": "EN501:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "PREDICTABLE_EVIDENCE",
+          "id": "EN501:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN501",
+      "role": "ENABLING",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Make the evidence test capable of detecting the promised improvement"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "DATED_PROXY",
+          "id": "EN502:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "ATTESTED_ONLY",
+          "id": "EN502:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "UNCERTAINTY_BOUNDS",
+          "id": "EN502:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN502",
+      "role": "ENABLING",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Establish which P21 profits are physically credible"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "SOURCE_REACHABLE",
+          "id": "EN503:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "ALL_CLOCK_UPPER_BOUND",
+          "id": "EN503:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "ARRIVAL_CONSTRAINED_UPPER_BOUND",
+          "id": "EN503:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN503",
+      "role": "ENABLING",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Identify which opportunities were actually within reach"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "NATIVE_MINUTE",
+          "id": "EN504:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "COMPLETE_TEN_SECONDS",
+          "id": "EN504:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "RECEIVED_INTERVAL_READY",
+          "id": "EN504:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN504",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Detect a P21 setup when it becomes observable, not at an arbitrary poll"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "SOURCE_LIMIT",
+          "id": "EN505:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "IMMEDIATE_WITHIN_CEILING",
+          "id": "EN505:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "VALUE_TIMED_CROSS",
+          "id": "EN505:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN505",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Cross the spread only when the setup still pays"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "SNAPSHOT_CONTROL",
+          "id": "EN506:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "INTEGRATED_PRESSURE",
+          "id": "EN506:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "PRESSURE_RESPONSE_RESIDUAL",
+          "id": "EN506:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN506",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Persistent pressure that survives the broker feed and the fees"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "OWN_RESIDUAL",
+          "id": "EN507:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "LEAVE_OWN_OUT",
+          "id": "EN507:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "PEER_AND_TERM_RESIDUAL",
+          "id": "EN507:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN507",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Information from other options after removing the obvious index move"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "INDEX_FUTURE_CONTROL",
+          "id": "EN508:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "DATED_BASKET",
+          "id": "EN508:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "BASKET_SECTOR_RESIDUAL",
+          "id": "EN508:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN508",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Which component moved first, with a tradable response still remaining"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "SCHEDULE_ONLY",
+          "id": "EN509:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "AUTHENTIC_SURPRISE",
+          "id": "EN509:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "SURPRISE_AND_RECEIVED_REACTION",
+          "id": "EN509:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN509",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Scheduled information release, initial repricing, then tradable continuation"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "FIXED_STATE",
+          "id": "EN510:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "INFORMATION_CHANGE",
+          "id": "EN510:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "TWO_CHANNEL_CHANGE",
+          "id": "EN510:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN510",
+      "role": "MECHANISM",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Detect when a setup's information has stopped working"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "P21_REFERENCE",
+          "id": "EN511:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "P21_AND_ONE_CHANNEL",
+          "id": "EN511:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "SOURCE_CALIBRATED_CHANNEL",
+          "id": "EN511:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN511",
+      "role": "CONDITIONAL_INTEGRATION",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Add opportunities with an economically calibrated entry model"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "P21_NATIVE_EXIT",
+          "id": "EN512:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "ARCHIVED_STALL",
+          "id": "EN512:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "SUPPORTED_HOLD_VALUE",
+          "id": "EN512:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN512",
+      "role": "CONDITIONAL_INTEGRATION",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Sell when supported continuation value is below today's executable bid"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "P21_PAID_ADD",
+          "id": "EN513:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "NO_ADD",
+          "id": "EN513:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "MARGINAL_VALUE_ADD",
+          "id": "EN513:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN513",
+      "role": "CONDITIONAL_INTEGRATION",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "Add capital only when the additional lot has its own paid edge"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "P21_ONLY",
+          "id": "EN514:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "P21_FIRST_PAIR",
+          "id": "EN514:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "MARGINAL_VALUE_PRIORITY",
+          "id": "EN514:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN514",
+      "role": "CONDITIONAL_INTEGRATION",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "One account with economically justified source priority"
+    },
+    {
+      "cells": [
+        {
+          "contrast": "AUDITED_P21",
+          "id": "EN515:0001",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "ONE_SUPPORTED_ENHANCEMENT",
+          "id": "EN515:0002",
+          "status": "NOT_RUN"
+        },
+        {
+          "contrast": "ONE_SUPPORTED_COMPOSITION",
+          "id": "EN515:0003",
+          "status": "NOT_RUN"
+        }
+      ],
+      "id": "EN515",
+      "role": "CONDITIONAL_INTEGRATION",
+      "state": "PROPOSED_NOT_RUN",
+      "title": "A small, credible prospective successor challenge"
+    }
+  ],
+  "family_count": 15,
+  "implementation_order": "EN501-503, field/date inventory, at most two supported mechanisms",
+  "maximum_primary_contrasts": 45,
+  "no_new_information_means_no_fit": true,
+  "prospective_hypotheses_max": 2
+}

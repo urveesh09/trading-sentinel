@@ -1,0 +1,21 @@
+{
+  "baseline": "4a27b175",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER45.md": "59a658a945946dbd3a766047efab39787042d82a733e633332dd141a46aec90b",
+    "FAMILIES45.md": "94d7676056dd12da36536b4ed49aa9d38fd54a3d46576ebf09aab5cbb518ed4c",
+    "PLAN_SLICE.md": "2fda47eb78049ab2f9e0e3d96c5e3d8c70669767293511dd8d305d00dfb0915e",
+    "PROTOCOL45.md": "ced8ca11b94c3d7fdf4f004a1d83a14f21367167eaf123b5beaff51a5d2c89c4",
+    "README.md": "bc0010121ca7c024e7cbac2fe132dc3552c608c656f0726bc5d998acb219c1c5",
+    "REVIEW45.md": "efa73373a617fefad4e43d5f4d9fa570f9fa7050370bbc2e123162d325868a54",
+    "SOURCES45.md": "acf1cafc8439a3b2430ccf26a27400357a9403afa336106290dddf7537950be7",
+    "VERIFICATION45.md": "442d63f3372689c2de28eabd1e68af6e365d49ab607c4c8bc560633fac7e6871",
+    "families45.json": "38329d1618f66d21dccbc57c120bd80eef4ed556d7af20c684ff496144ec445e",
+    "registry45.py": "725ffe7a9cb55f1e1118dea29c19541062713791d7971a2db4740e5783ba3fd2",
+    "review45.json": "7058e3e2ed5e61657d7ecb49e70427520f40c0cc5658761d7a0a65febe46009f",
+    "review45.py": "056fb7606a0e27f1401f6f9f10f6e80e25e93303ddced1b2e79cc3df2e229f6f",
+    "validate45.py": "0bb75a3625021116f842e58d58bc416543cc0af4a5df25fc05182ebd885367ef"
+  },
+  "kind": "REVIEW_AND_CONDITIONAL_PROPOSAL",
+  "strategies_scored": 0
+}

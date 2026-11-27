@@ -1,0 +1,367 @@
+{
+  "baseline": "4a27b175",
+  "cash_evidence": {
+    "bets": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "scope": "Exact attainable cash-mixture bounds, not new market profits or full-pipeline FPR",
+    "threshold": 40.0,
+    "worlds": {
+      "MODERATE_ALT": {
+        "first_all_maximum_crossing": 261,
+        "max_cash_normalized_return": 0.065,
+        "observations": {
+          "200": {
+            "crossing_possible": false,
+            "even_all_maximum_wins": 13.462864580607254,
+            "predecessor_implementation": 13.462864580607237
+          },
+          "25": {
+            "crossing_possible": false,
+            "even_all_maximum_wins": 1.2156833935362927,
+            "predecessor_implementation": 1.215683393536293
+          },
+          "36": {
+            "crossing_possible": false,
+            "even_all_maximum_wins": 1.3408004881254612,
+            "predecessor_implementation": 1.3408004881254607
+          }
+        }
+      },
+      "RARE_ALT": {
+        "first_all_maximum_crossing": 45,
+        "max_cash_normalized_return": 0.4,
+        "observations": {
+          "200": {
+            "crossing_possible": true,
+            "even_all_maximum_wins": 1743992858.9831653,
+            "predecessor_implementation": 1743992858.9831483
+          },
+          "25": {
+            "crossing_possible": false,
+            "even_all_maximum_wins": 5.529575427257673,
+            "predecessor_implementation": 5.529575427257666
+          },
+          "36": {
+            "crossing_possible": false,
+            "even_all_maximum_wins": 16.48260955671812,
+            "predecessor_implementation": 16.482609556718092
+          }
+        }
+      }
+    }
+  },
+  "economic": {
+    "NIFTY|B": {
+      "adverse": {
+        "campaigns": 12,
+        "fees": 72858,
+        "filled_dates": 11,
+        "gross": 922400,
+        "net": 849542,
+        "net_2026": 1118415,
+        "without_top": {
+          "1": -23107,
+          "2": -307512,
+          "5": -496360
+        }
+      },
+      "ordinary": {
+        "campaigns": 20,
+        "fees": 101786,
+        "filled_dates": 18,
+        "gross": -36775,
+        "net": -138561,
+        "net_2026": 365632,
+        "without_top": {
+          "1": -456258,
+          "2": -709949,
+          "5": -928139
+        }
+      }
+    },
+    "NIFTY|L": {
+      "adverse": {
+        "campaigns": 13,
+        "fees": 67255,
+        "filled_dates": 12,
+        "gross": 500375,
+        "net": 433120,
+        "net_2026": 477358,
+        "without_top": {
+          "1": 50046,
+          "2": -222277,
+          "5": -496360
+        }
+      },
+      "ordinary": {
+        "campaigns": 24,
+        "fees": 122879,
+        "filled_dates": 22,
+        "gross": 157550,
+        "net": 34671,
+        "net_2026": 238903,
+        "without_top": {
+          "1": -357495,
+          "2": -641060,
+          "5": -971859
+        }
+      }
+    },
+    "NIFTY|P21": {
+      "adverse": {
+        "campaigns": 18,
+        "fees": 142086,
+        "filled_dates": 17,
+        "gross": 610775,
+        "net": 468689,
+        "net_2026": -531693,
+        "without_top": {
+          "1": -72673,
+          "2": -306992,
+          "5": -726105
+        }
+      },
+      "ordinary": {
+        "campaigns": 19,
+        "fees": 147102,
+        "filled_dates": 18,
+        "gross": 632950,
+        "net": 485848,
+        "net_2026": -609980,
+        "without_top": {
+          "1": -76124,
+          "2": -364815,
+          "5": -800951
+        }
+      }
+    },
+    "SENSEX|B": {
+      "adverse": {
+        "campaigns": 4,
+        "fees": 20133,
+        "filled_dates": 4,
+        "gross": -327600,
+        "net": -347733,
+        "net_2026": -271913,
+        "without_top": {
+          "1": -347733,
+          "2": -347733,
+          "5": -347733
+        }
+      },
+      "ordinary": {
+        "campaigns": 4,
+        "fees": 25451,
+        "filled_dates": 4,
+        "gross": -131200,
+        "net": -156651,
+        "net_2026": -258619,
+        "without_top": {
+          "1": -258619,
+          "2": -258619,
+          "5": -258619
+        }
+      }
+    },
+    "SENSEX|L": {
+      "adverse": {
+        "campaigns": 4,
+        "fees": 20133,
+        "filled_dates": 4,
+        "gross": -327600,
+        "net": -347733,
+        "net_2026": -271913,
+        "without_top": {
+          "1": -347733,
+          "2": -347733,
+          "5": -347733
+        }
+      },
+      "ordinary": {
+        "campaigns": 6,
+        "fees": 30714,
+        "filled_dates": 6,
+        "gross": 38100,
+        "net": 7386,
+        "net_2026": -363210,
+        "without_top": {
+          "1": -457761,
+          "2": -457761,
+          "5": -457761
+        }
+      }
+    },
+    "SENSEX|P21": {
+      "adverse": {
+        "campaigns": 6,
+        "fees": 53618,
+        "filled_dates": 6,
+        "gross": 1739600,
+        "net": 1685982,
+        "net_2026": 357729,
+        "without_top": {
+          "1": 909064,
+          "2": 456135,
+          "5": -144621
+        }
+      },
+      "ordinary": {
+        "campaigns": 6,
+        "fees": 42667,
+        "filled_dates": 6,
+        "gross": 1201300,
+        "net": 1158633,
+        "net_2026": 381902,
+        "without_top": {
+          "1": 695115,
+          "2": 296554,
+          "5": -136024
+        }
+      }
+    }
+  },
+  "economic_units": "integer paise; dated charge/volume proxies; PRIMARY controller",
+  "gate_capacity": {
+    "NIFTY_B": {
+      "campaign_threshold_attainable": false,
+      "max_any_ten": 5,
+      "max_campaigns_per_source_date": 1,
+      "max_used_ten": 5,
+      "minimum_required_campaigns": 10,
+      "source_eligible": 25,
+      "total_dates": 197
+    },
+    "NIFTY_L": {
+      "campaign_threshold_attainable": false,
+      "max_any_ten": 5,
+      "max_campaigns_per_source_date": 1,
+      "max_used_ten": 5,
+      "minimum_required_campaigns": 10,
+      "source_eligible": 36,
+      "total_dates": 197
+    },
+    "NIFTY_P21": {
+      "campaign_threshold_attainable": false,
+      "max_any_ten": 5,
+      "max_campaigns_per_source_date": 1,
+      "max_used_ten": 5,
+      "minimum_required_campaigns": 10,
+      "source_eligible": 33,
+      "total_dates": 197
+    },
+    "SENSEX_B": {
+      "campaign_threshold_attainable": false,
+      "max_any_ten": 2,
+      "max_campaigns_per_source_date": 1,
+      "max_used_ten": 1,
+      "minimum_required_campaigns": 10,
+      "source_eligible": 4,
+      "total_dates": 63
+    },
+    "SENSEX_L": {
+      "campaign_threshold_attainable": false,
+      "max_any_ten": 2,
+      "max_campaigns_per_source_date": 1,
+      "max_used_ten": 1,
+      "minimum_required_campaigns": 10,
+      "source_eligible": 6,
+      "total_dates": 63
+    },
+    "SENSEX_P21": {
+      "campaign_threshold_attainable": false,
+      "max_any_ten": 3,
+      "max_campaigns_per_source_date": 1,
+      "max_used_ten": 1,
+      "minimum_required_campaigns": 10,
+      "source_eligible": 6,
+      "total_dates": 63
+    }
+  },
+  "independently_reopened_inputs": {
+    "docs/research/simulation/2026-11-27-expiry-en446/repair41.py": "958a971f738494c1dcad186e28193cbbcc66ab3ffae08872e22bf09de21ea5c8",
+    "docs/research/simulation/2026-11-27-expiry-en476/cadence43.json": "55a7faaf4a6bb5ab2833be2820e1b29b9ac97a3cf167c5eaf136491955ef23c5",
+    "docs/research/simulation/2026-11-27-expiry-en486/delivery44.json": "ee4d860c6c4869e56d22bca626e3fbd482631e01fb816243f2816be14d20a514",
+    "docs/research/simulation/2026-11-27-expiry-en486/economic-NIFTY-B.json": "d1a37442bcd8d820052ff32b128f27e3c798a2c2af8d506eb0e96dfd9aa26869",
+    "docs/research/simulation/2026-11-27-expiry-en486/economic-NIFTY-L.json": "008ee2b611abede47ab07e30c89af833126f5f21a03c661a129f307e9e4dd953",
+    "docs/research/simulation/2026-11-27-expiry-en486/economic-NIFTY-P21.json": "70e92971951869059ce94d0b8e838bcadffcb8a6c24a50909f69ff48727a2ec8",
+    "docs/research/simulation/2026-11-27-expiry-en486/economic-SENSEX-B.json": "3a8f1d5a6e7e18eaf77fe59df5f5e8a2250c397d0862235e959c388a0f354a8a",
+    "docs/research/simulation/2026-11-27-expiry-en486/economic-SENSEX-L.json": "002e958e62c3e407e22781deeba0ff6fe8ce16188a8cbb552607292b97a95cf6",
+    "docs/research/simulation/2026-11-27-expiry-en486/economic-SENSEX-P21.json": "90cefae9ebd6a619a3cd24d77f603bfcb88caf563d3240536d7c2382066568ec",
+    "docs/research/simulation/2026-11-27-expiry-en486/inference44.py": "3b8b1be1093ea7745841f7f39a6a2214e1e06f16044a7cae95e435f9891986cb",
+    "docs/research/simulation/2026-11-27-expiry-en486/learning44.py": "938691b5bbba8586fd9d3e3e46e0007de80a899a5c74d2e54d02b78e2b80e2ab",
+    "docs/research/simulation/2026-11-27-expiry-en486/quote44.json": "ec501d08dcb7ab6c57dd5fa24df2f07ba210640f93a0690711ce8647cf7486ff",
+    "docs/research/simulation/2026-11-27-expiry-en486/recorded44.json": "f7734f1fd7b0e96b9ac0ae07247ea7c4b02ad7189b24ec6df71ede46af601f0f",
+    "docs/research/simulation/2026-11-27-expiry-en486/verification44.json": "cc106e850afe8c2ebb33d28f07985b1ca3910e5b69d11afeeaeb48b0922db49e"
+  },
+  "limitations": [
+    "No new strategy score",
+    "No independent reconstruction of all market signals",
+    "No full synthetic resimulation or claim of universal error rate",
+    "Analytic impossibility applies to stated frozen masks, rule and support maxima"
+  ],
+  "predecessor_contrasts": 45,
+  "predecessor_family_count": 15,
+  "source_limit_quotes": {
+    "B|SOURCE_LIMIT|adverse": {
+      "campaigns": 0,
+      "net_paise": 0,
+      "unresolved": 0
+    },
+    "B|SOURCE_LIMIT|ordinary": {
+      "campaigns": 1,
+      "net_paise": -14031,
+      "unresolved": 0
+    },
+    "L|SOURCE_LIMIT|adverse": {
+      "campaigns": 0,
+      "net_paise": 0,
+      "unresolved": 0
+    },
+    "L|SOURCE_LIMIT|ordinary": {
+      "campaigns": 1,
+      "net_paise": -14031,
+      "unresolved": 0
+    },
+    "P21|SOURCE_LIMIT|adverse": {
+      "campaigns": 1,
+      "net_paise": 14803,
+      "unresolved": 0
+    },
+    "P21|SOURCE_LIMIT|ordinary": {
+      "campaigns": 1,
+      "net_paise": 23242,
+      "unresolved": 0
+    }
+  },
+  "statuses": {
+    "ASYMMETRIC_NULL_REJECTED_VALIDITY": 1,
+    "AUDITED_UNQUALIFIED": 2,
+    "CONDITIONAL_VALIDITY_LOW_POWER": 1,
+    "DATA_BLOCKED": 6,
+    "DATED_COST_PROXY": 1,
+    "ECONOMIC_REJECT": 4,
+    "EXACT_ONE_LOT_REFERENCE": 1,
+    "EXACT_REFERENCE": 1,
+    "FIT_UNSUPPORTED": 6,
+    "LEGACY_ZERO_REPRODUCED": 1,
+    "NATIVE_REFERENCE_ONLY": 1,
+    "NO_ELIGIBLE_COMPOSITION": 1,
+    "OBSERVED_SOURCE_MODELED_NONFILL": 2,
+    "ONE_DATE_FILL_SELECTION": 1,
+    "ONE_DATE_MODELED_REFERENCE": 1,
+    "ONE_DATE_REALIZED_ALIAS": 1,
+    "PARTIAL_TRADE_BAR_PROXY": 1,
+    "PREREQUISITE_BLOCKED": 2,
+    "RECOVERED_OBSERVATIONS": 1,
+    "SHARED_WALLET_DIAGNOSTIC": 3,
+    "STRICT_INTERVALS_VERIFIED": 1,
+    "SYNTHETIC_OBSERVATION_DIAGNOSTIC": 3,
+    "UNVERIFIED_VOLUME_UNAVAILABLE": 1,
+    "UTILITY_LOW_POWER": 1,
+    "VOLUME_UNIT_REALIZED_ALIAS": 1
+  }
+}
