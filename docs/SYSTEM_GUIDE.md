@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_ECONOMICS-FREEZE -->
+## freeze EN488 physical economics sensitivity
+
+The count-only activation pass bound both volume hypotheses, source settings, dated tariff components, and the five-rupee order fee stress for 109 NIFTY and 63 SENSEX dates.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN486 -->
 ## record EN486 native coverage repair
 

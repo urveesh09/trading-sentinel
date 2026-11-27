@@ -1,0 +1,38 @@
+{
+  "B|RAW_LOTS": {
+    "dates": 109,
+    "reference_cap_argument_ignored_by_sources34": true,
+    "source_dates": 22,
+    "source_intents": 29
+  },
+  "B|RAW_UNITS": {
+    "dates": 109,
+    "reference_cap_argument_ignored_by_sources34": true,
+    "source_dates": 22,
+    "source_intents": 29
+  },
+  "L|RAW_LOTS": {
+    "dates": 109,
+    "reference_cap_argument_ignored_by_sources34": true,
+    "source_dates": 36,
+    "source_intents": 48
+  },
+  "L|RAW_UNITS": {
+    "dates": 109,
+    "reference_cap_argument_ignored_by_sources34": true,
+    "source_dates": 36,
+    "source_intents": 48
+  },
+  "P21|RAW_LOTS": {
+    "dates": 109,
+    "reference_cap_argument_ignored_by_sources34": true,
+    "source_dates": 20,
+    "source_intents": 25
+  },
+  "P21|RAW_UNITS": {
+    "dates": 109,
+    "reference_cap_argument_ignored_by_sources34": true,
+    "source_dates": 20,
+    "source_intents": 25
+  }
+}
