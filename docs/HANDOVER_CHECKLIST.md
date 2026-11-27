@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN467 -->
+## record EN467 shock event results
+
+Neither four-sigma NIFTY direction cleared the earlier economic gate. The positive SENSEX gate-off continuation remains sparse and unsupported.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN466 -->
 ## record EN466 competing event results
 
