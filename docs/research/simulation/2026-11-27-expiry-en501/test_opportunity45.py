@@ -27,6 +27,14 @@ class OpportunityTests(unittest.TestCase):
         self.assertEqual(classify(case[:2],1,{4:1},{},[]),"LATE_THESIS")
         self.assertEqual(classify(case[:2],1,{2:1},{2:1},[]),"NATIVE_ENTRY_REFUSED_OR_UNFILLED")
 
+    def test_matched_early_exit_attribution(self):
+        hit = dict(decision=1, buy=1, sale=4, contract="CE", threshold=20, buy_paise=100)
+        buy = dict(decision=1, arrival=1, side="BUY", lots=1, contract="CE", pid="one", premium=100, fees=1)
+        sell = dict(arrival=3, side="SELL", lots=1, pid="one", premium=115, fees=1)
+        self.assertEqual(classify([hit],1,{1:1},{1:1},[buy,sell]),"CLOSED_BEFORE_OBSERVED_TARGET")
+        self.assertEqual(classify([hit],1,{1:1},{1:1},[buy,dict(sell,premium=125)]),
+                         "CAPTURED_ON_NATIVE_TRANCHE")
+
     def test_packet_missing_or_inadequate_depth(self):
         q = SimpleNamespace(first=lambda *args:None)
         self.assertEqual(mark(q,1,3,5,"BUY",10),(None,None))

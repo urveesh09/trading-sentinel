@@ -120,8 +120,10 @@ def classify(entries, side, thesis, plans, order_rows):
         return "WRONG_SIDE"
     source_at = {r["decision"] for r in entries if plans.get(r["decision"]) == side}
     if not source_at:
-        return "SOURCE_TIMING_OR_EXPRESSION"
-    orders = [o for o in order_rows if o["decision"] in source_at and o["side"] == "BUY"]
+        if any(thesis.get(r["decision"]) == side for r in entries):
+            return "THESIS_EXPRESSED_DIFFERENTLY_OR_REFUSED"
+        return "SOURCE_OUTSIDE_QUALIFYING_CLOCKS"
+    orders = [o for o in order_rows if o["side"] == "BUY" and o["decision"] in source_at]
     if not orders:
         return "NATIVE_ENTRY_REFUSED_OR_UNFILLED"
     # Native economics are classified only against the matching contract.
@@ -130,6 +132,8 @@ def classify(entries, side, thesis, plans, order_rows):
              if o["decision"] == r["decision"] and o["contract"] == r["contract"]]
     if not pairs:
         return "EXPRESSION_OR_SIZE"
+    comparable = False
+    premature = False
     for r,o in pairs:
         sales = [x for x in order_rows if x["side"] == "SELL" and x["pid"] == o["pid"]]
         sold = sum(x["lots"] for x in sales)
@@ -138,7 +142,14 @@ def classify(entries, side, thesis, plans, order_rows):
         pnl = sum(x["premium"]-x["fees"] for x in sales) - o["premium"]-o["fees"]
         if 100*pnl >= r["threshold"]*o["premium"]:
             return "CAPTURED_ON_NATIVE_TRANCHE"
-    return "NATIVE_MANAGEMENT_OR_ENTRY_TERMS"
+        if o["lots"] == 1 and o["arrival"] == r["buy"] and o["premium"] == r["buy_paise"]:
+            comparable = True
+            premature |= max(x["arrival"] for x in sales) < r["sale"]
+    if premature:
+        return "CLOSED_BEFORE_OBSERVED_TARGET"
+    if comparable:
+        return "LATER_EXIT_DID_NOT_CAPTURE_TARGET"
+    return "ENTRY_CLOCK_PRICE_OR_SIZE_DIFFERENT"
 
 
 def mark(packets, j, arrival, deadline, side, limit=math.inf):
@@ -157,7 +168,7 @@ def minute_day(t, sp, planmap, arm, delays, original):
         raw_thesis = market_plans(t,"P21",setting)
     thesis = {int(t.minute[i]):int(p["d"]) for i,p in raw_thesis.items()}
     plans = {int(t.minute[i]):int(p["d"]) for i,p in planmap.items()}
-    original = [dict(o,decision=int(t.minute[o["decision_i"]])) for o in original]
+    original = [dict(o,decision=int(t.minute[o["decision_i"]]),arrival=int(t.minute[o["i"]])-1) for o in original]
     buys,sells = profiles(t,sp,arm)
     output = {}
     routes = {(i,side): bounds_at_clock(t,sp,i,side) for i,m in enumerate(t.minute)
@@ -269,11 +280,11 @@ def setup():
 
 def main(cmd,index=None):
     if cmd == "freeze":
-        freeze("opportunity",[Path(__file__),HERE/"test_opportunity45.py",HERE/"economics-v2-freeze.json",
+        freeze("opportunity-v2",[Path(__file__),HERE/"test_opportunity45.py",HERE/"economics-v2-freeze.json",
             ROUND44/"recorded44.py",ROUND44/"quote44.py",ROUND44/"verification44.json"],setup())
         return
     import json
-    assert guard("opportunity") == json.loads(json.dumps(setup()))
+    assert guard("opportunity-v2") == json.loads(json.dumps(setup()))
     if index=="Q":
         write(HERE/"opportunity-Q.json", quote_day())
         return

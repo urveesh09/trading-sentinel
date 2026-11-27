@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_OPPORTUNITY_V2 -->
+## bind EN503 matched exit attribution
+
+EN503 v2 distinguishes closed-before-target from changed entry clock, price or size only when archived order terms justify the category. The opportunity universe, thresholds, pricing and delay scenarios retain the initial freeze. EN502 exact controls are verified.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_EN502 -->
 ## record EN502 physical economics assurance
 
