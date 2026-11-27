@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN445_RESULT40 -->
+## EN445 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN445.json. An auxiliary was eligible on one NIFTY expiry with no B decision clocks and reduced net under both fills. The ranked lane reverted to B; displacement by simultaneous intent remains untested.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN444_RESULT40 -->
 ## EN444 research outcome
 
