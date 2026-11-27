@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN463 -->
+## record EN463 within-session drift results
+
+The chronological random-walk/AR trials did not establish a stable paid increment over matched static and EWMA controls. The positive NIFTY random-walk result is negative in both fills after removing two dates.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_MATCHED_FREEZE -->
 ## freeze earlier fixed-strike and B size controls
 
