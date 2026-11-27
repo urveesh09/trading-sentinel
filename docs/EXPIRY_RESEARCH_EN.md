@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN427_RESULT39 -->
+## EN427 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN427.json. The strongest fresh-leg results came from one or two funded dates per fill. FIFO release and matched contract/exit arms are recorded.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN426_RESULT39 -->
 ## EN426 research outcome
 
