@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_COMPONENTS_FREEZE -->
+## research: freeze ATM and prior recovery component controls
+
+ATM controls use the same causal clocks and horizon-only outcome policy as EN450. The reference recovery comparison reruns the archived EN438 implementation exactly. The primary decisions stay sealed.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_MATCHED_DIAGNOSTICS_FREEZE -->
 ## research: freeze matched entry and ranking diagnostics
 
