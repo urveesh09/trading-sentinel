@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN495 -->
+## record EN495 option information feasibility
+
+Received snapshots support at most one same-day expiry and no complete earlier fitting panel. All three model contrasts stayed unopened.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN493 -->
 ## record EN493 reserved shared wallet
 

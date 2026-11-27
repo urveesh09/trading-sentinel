@@ -1,0 +1,101 @@
+{
+  "coverage": {
+    "joined_constituent_dates": 0,
+    "joined_signed_release_dates": 0,
+    "min_action_rows": 300,
+    "min_independent_fit_dates": 30,
+    "quote": {
+      "2026-11-16": {
+        "NIFTY|FUT|OTHER|fresh_depth": 22359,
+        "NIFTY|FUT|OTHER|tokens": 1
+      },
+      "2026-11-17": {
+        "NIFTY|CE|2026-11-17|fresh_depth": 1008288,
+        "NIFTY|CE|2026-11-17|tokens": 41,
+        "NIFTY|FUT|OTHER|fresh_depth": 24925,
+        "NIFTY|FUT|OTHER|tokens": 1,
+        "NIFTY|PE|2026-11-17|fresh_depth": 1053869,
+        "NIFTY|PE|2026-11-17|tokens": 41
+      }
+    },
+    "received_same_day_option_and_futures_dates_upper_bound": [
+      "2026-11-17"
+    ],
+    "received_same_day_option_dates_upper_bound": [
+      "2026-11-17"
+    ],
+    "source_basket_inventory_scope": "Retained study evidence and previous joined-input inventory. No all-machine or external service completeness claim."
+  },
+  "families": {
+    "EN495": {
+      "EN495:0001": {
+        "reason": "Fresh own/peer depth exists for at most one NIFTY expiry. Thirty independent fit dates and a complete later-paid outcome panel are absent.",
+        "status": "FIT_UNSUPPORTED"
+      },
+      "EN495:0002": {
+        "reason": "Fresh own/peer depth exists for at most one NIFTY expiry. Thirty independent fit dates and a complete later-paid outcome panel are absent.",
+        "status": "FIT_UNSUPPORTED"
+      },
+      "EN495:0003": {
+        "reason": "Fresh own/peer depth exists for at most one NIFTY expiry. Thirty independent fit dates and a complete later-paid outcome panel are absent.",
+        "status": "FIT_UNSUPPORTED"
+      }
+    },
+    "EN496": {
+      "EN496:0001": {
+        "reason": "At most one expiry has joined option and futures received depth. The archive does not provide a multi-date fifteen-second sampled-flow panel with later executable labels.",
+        "status": "FIT_UNSUPPORTED"
+      },
+      "EN496:0002": {
+        "reason": "At most one expiry has joined option and futures received depth. The archive does not provide a multi-date fifteen-second sampled-flow panel with later executable labels.",
+        "status": "FIT_UNSUPPORTED"
+      },
+      "EN496:0003": {
+        "reason": "At most one expiry has joined option and futures received depth. The archive does not provide a multi-date fifteen-second sampled-flow panel with later executable labels.",
+        "status": "FIT_UNSUPPORTED"
+      }
+    },
+    "EN497": {
+      "EN497:0001": {
+        "reason": "The retained inputs establish no synchronized dated-weight constituent and sector panel joined to executable options.",
+        "status": "DATA_BLOCKED"
+      },
+      "EN497:0002": {
+        "reason": "The retained inputs establish no synchronized dated-weight constituent and sector panel joined to executable options.",
+        "status": "DATA_BLOCKED"
+      },
+      "EN497:0003": {
+        "reason": "The retained inputs establish no synchronized dated-weight constituent and sector panel joined to executable options.",
+        "status": "DATA_BLOCKED"
+      }
+    },
+    "EN498": {
+      "EN498:0001": {
+        "reason": "The retained inputs establish no authenticated original announcement, receipt/consensus and later executable option response panel.",
+        "status": "DATA_BLOCKED"
+      },
+      "EN498:0002": {
+        "reason": "The retained inputs establish no authenticated original announcement, receipt/consensus and later executable option response panel.",
+        "status": "DATA_BLOCKED"
+      },
+      "EN498:0003": {
+        "reason": "The retained inputs establish no authenticated original announcement, receipt/consensus and later executable option response panel.",
+        "status": "DATA_BLOCKED"
+      }
+    },
+    "EN499": {
+      "EN499:0001": {
+        "reason": "No eligible new received input or thirty independent reached checkpoints with balanced incremental labels. Native management remains available only as a reference.",
+        "status": "NATIVE_REFERENCE_ONLY"
+      },
+      "EN499:0002": {
+        "reason": "No eligible new received input or thirty independent reached checkpoints with balanced incremental labels. Native management remains available only as a reference.",
+        "status": "PREREQUISITE_BLOCKED"
+      },
+      "EN499:0003": {
+        "reason": "No eligible new received input or thirty independent reached checkpoints with balanced incremental labels. Native management remains available only as a reference.",
+        "status": "PREREQUISITE_BLOCKED"
+      }
+    }
+  }
+}
