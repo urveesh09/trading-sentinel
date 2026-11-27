@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN447 -->
+## research: record EN447 executable hindsight bounds
+
+Exact B/L and central EN436/437 controls reproduced. Legal-exit and side ceilings are hindsight diagnostics under a one-lot expression. Their large differences include earlier capital release and cannot establish a forecast.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_SESSION_FREEZE -->
 ## research: freeze EN459 session boundaries
 
