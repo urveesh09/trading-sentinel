@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN470 -->
+## record EN470 received release evidence limit
+
+Required timestamped release payloads and synchronized option joins are absent. Surprise also lacks a prior consensus archive.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN469 -->
 ## record EN469 received quote evidence limit
 
