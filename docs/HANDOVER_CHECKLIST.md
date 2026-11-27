@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_DELIVERY -->
+## deliver verified EN501 through EN515 dispositions
+
+Four tested-family results, 45 dispositions, 65 mechanics tests, 630,000 synthetic panels, 564 wallet order checks and 8,740 opportunity witnesses. P21 remains an unqualified reference and no prospective policy advanced. The checkpoint identifies every accepted freeze and local archive.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_EN505 -->
 ## record EN505 same-ceiling order alias
 

@@ -1,0 +1,309 @@
+{
+  "families": {
+    "EN501": {
+      "cells": {
+        "EN501:0001": {
+          "contrast": "INHERITED_DIAGNOSTIC",
+          "status": "DIAGNOSTIC"
+        },
+        "EN501:0002": {
+          "contrast": "EVENT_COUNT_ASSESSMENT",
+          "status": "DIAGNOSTIC"
+        },
+        "EN501:0003": {
+          "contrast": "PREDICTABLE_EVIDENCE",
+          "status": "INFERENCE_UNDERPOWERED"
+        }
+      },
+      "result_commit": "be1fe9e94b8efe1a748b1c819abe1c6a902d2701"
+    },
+    "EN502": {
+      "cells": {
+        "EN502:0001": {
+          "contrast": "DATED_PROXY",
+          "status": "REFERENCE"
+        },
+        "EN502:0002": {
+          "contrast": "ATTESTED_ONLY",
+          "status": "INPUT_UNAVAILABLE"
+        },
+        "EN502:0003": {
+          "contrast": "UNCERTAINTY_BOUNDS",
+          "status": "DIAGNOSTIC"
+        }
+      },
+      "result_commit": "9c3812fd2db89237e433176b24cf4948463595db"
+    },
+    "EN503": {
+      "cells": {
+        "EN503:0001": {
+          "contrast": "SOURCE_REACHABLE",
+          "status": "DIAGNOSTIC"
+        },
+        "EN503:0002": {
+          "contrast": "ALL_CLOCK_UPPER_BOUND",
+          "status": "DIAGNOSTIC"
+        },
+        "EN503:0003": {
+          "contrast": "ARRIVAL_CONSTRAINED_UPPER_BOUND",
+          "status": "DIAGNOSTIC"
+        }
+      },
+      "result_commit": "86021625cf890ae1fde3beef2189ff26856b5aa7"
+    },
+    "EN504": {
+      "cells": {
+        "EN504:0001": {
+          "contrast": "NATIVE_MINUTE",
+          "status": "REFERENCE"
+        },
+        "EN504:0002": {
+          "contrast": "COMPLETE_TEN_SECONDS",
+          "status": "INPUT_UNAVAILABLE"
+        },
+        "EN504:0003": {
+          "contrast": "RECEIVED_INTERVAL_READY",
+          "status": "INPUT_UNAVAILABLE"
+        }
+      },
+      "result_commit": null
+    },
+    "EN505": {
+      "cells": {
+        "EN505:0001": {
+          "contrast": "SOURCE_LIMIT",
+          "status": "REFERENCE"
+        },
+        "EN505:0002": {
+          "contrast": "IMMEDIATE_WITHIN_CEILING",
+          "status": "ALIAS"
+        },
+        "EN505:0003": {
+          "contrast": "VALUE_TIMED_CROSS",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": "337eb024a39d795a1cd7b745cab6e738c763175f"
+    },
+    "EN506": {
+      "cells": {
+        "EN506:0001": {
+          "contrast": "SNAPSHOT_CONTROL",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN506:0002": {
+          "contrast": "INTEGRATED_PRESSURE",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN506:0003": {
+          "contrast": "PRESSURE_RESPONSE_RESIDUAL",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    },
+    "EN507": {
+      "cells": {
+        "EN507:0001": {
+          "contrast": "OWN_RESIDUAL",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN507:0002": {
+          "contrast": "LEAVE_OWN_OUT",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN507:0003": {
+          "contrast": "PEER_AND_TERM_RESIDUAL",
+          "status": "INPUT_UNAVAILABLE"
+        }
+      },
+      "result_commit": null
+    },
+    "EN508": {
+      "cells": {
+        "EN508:0001": {
+          "contrast": "INDEX_FUTURE_CONTROL",
+          "status": "REFERENCE"
+        },
+        "EN508:0002": {
+          "contrast": "DATED_BASKET",
+          "status": "INPUT_UNAVAILABLE"
+        },
+        "EN508:0003": {
+          "contrast": "BASKET_SECTOR_RESIDUAL",
+          "status": "INPUT_UNAVAILABLE"
+        }
+      },
+      "result_commit": null
+    },
+    "EN509": {
+      "cells": {
+        "EN509:0001": {
+          "contrast": "SCHEDULE_ONLY",
+          "status": "INPUT_UNAVAILABLE"
+        },
+        "EN509:0002": {
+          "contrast": "AUTHENTIC_SURPRISE",
+          "status": "INPUT_UNAVAILABLE"
+        },
+        "EN509:0003": {
+          "contrast": "SURPRISE_AND_RECEIVED_REACTION",
+          "status": "INPUT_UNAVAILABLE"
+        }
+      },
+      "result_commit": null
+    },
+    "EN510": {
+      "cells": {
+        "EN510:0001": {
+          "contrast": "FIXED_STATE",
+          "status": "REFERENCE"
+        },
+        "EN510:0002": {
+          "contrast": "INFORMATION_CHANGE",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN510:0003": {
+          "contrast": "TWO_CHANNEL_CHANGE",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    },
+    "EN511": {
+      "cells": {
+        "EN511:0001": {
+          "contrast": "P21_REFERENCE",
+          "status": "REFERENCE"
+        },
+        "EN511:0002": {
+          "contrast": "P21_AND_ONE_CHANNEL",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN511:0003": {
+          "contrast": "SOURCE_CALIBRATED_CHANNEL",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    },
+    "EN512": {
+      "cells": {
+        "EN512:0001": {
+          "contrast": "P21_NATIVE_EXIT",
+          "status": "REFERENCE"
+        },
+        "EN512:0002": {
+          "contrast": "ARCHIVED_STALL",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN512:0003": {
+          "contrast": "SUPPORTED_HOLD_VALUE",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    },
+    "EN513": {
+      "cells": {
+        "EN513:0001": {
+          "contrast": "P21_PAID_ADD",
+          "status": "REFERENCE"
+        },
+        "EN513:0002": {
+          "contrast": "NO_ADD",
+          "status": "REFERENCE"
+        },
+        "EN513:0003": {
+          "contrast": "MARGINAL_VALUE_ADD",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    },
+    "EN514": {
+      "cells": {
+        "EN514:0001": {
+          "contrast": "P21_ONLY",
+          "status": "REFERENCE"
+        },
+        "EN514:0002": {
+          "contrast": "P21_FIRST_PAIR",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN514:0003": {
+          "contrast": "MARGINAL_VALUE_PRIORITY",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    },
+    "EN515": {
+      "cells": {
+        "EN515:0001": {
+          "contrast": "AUDITED_P21",
+          "status": "REFERENCE"
+        },
+        "EN515:0002": {
+          "contrast": "ONE_SUPPORTED_ENHANCEMENT",
+          "status": "FIT_UNSUPPORTED"
+        },
+        "EN515:0003": {
+          "contrast": "ONE_SUPPORTED_COMPOSITION",
+          "status": "FIT_UNSUPPORTED"
+        }
+      },
+      "result_commit": null
+    }
+  },
+  "proposal": "da56f407",
+  "prospective_nominees": [],
+  "stats": {
+    "minute_episode_witnesses": 8704,
+    "opportunity_archive_sha256": "646e6a3d242a534b78398c758e470b93b1299d95675a89091acc615ca487e295",
+    "received_episode_witnesses": 36,
+    "synthetic_panels": 630000,
+    "wallet_order_checks": 564
+  },
+  "verified_files": {
+    ".gitattributes": "8f32df5646be4d9c5e0471ef3f5e7b9f7f68b832",
+    "CHECKPOINT.md": "467240f340d7b7cddf5ab8168b06351b0a5a405a",
+    "DISPOSITIONS.md": "d9b6a1817d78a0a43a7a6c8970e7d8b36770c986",
+    "EN501.md": "709a00ce52b014c370aee53a81d8f600d7f676a2",
+    "EN502.md": "dff5d202910eb07d147214dd3e2d7fab4b230b9a",
+    "EN503.md": "c910ca51ef7728b9cbc919c378b802b68e44d48a",
+    "EN505.md": "10430ca7f7d43b67f9916fe743eeb105c21fb69b",
+    "EVIDENCE_CONTRACT.md": "dca0c7ebae5cbf7c9ab52a6999bf61df7c77ec8c",
+    "PLAN.md": "432ae225f042292a79a8d36177e02e6f47f565f4",
+    "REPORT.md": "cc6270108220e734ce75f93d47299a4703d928e5",
+    "TESTING.md": "e6b524e053067f7d46d5d1a51aa831cd28a91da6",
+    "common45.py": "db3a48d55f5d2d488aca1e014a16327cde0d6c53",
+    "economics-NIFTY.json": "f0f57d0ce8e60cf3acd8abf4b3b0b2fab4545e22",
+    "economics-SENSEX.json": "5be5ad2a63afa4d5a958a51f98205ede66007129",
+    "economics-counts.json": "19f9e454e7f9edd000ee1716f0c30fe6f9c2984b",
+    "economics-freeze.json": "6d93745ef235f5f62a92210318c447b22a4ecb74",
+    "economics-v2-counts.json": "76f31a17e502e3583e99a7407732e1eb559127f3",
+    "economics-v2-freeze.json": "07bd9598f0e077ed530a37089d0f9cb33d1d12eb",
+    "economics45.py": "dbd5c78b70acbecb0c7693641b8ac4aed02df8d4",
+    "evidence-freeze.json": "63f5220042a5f2e0bc182c1834dec2dfa6a59512",
+    "evidence45.py": "fc0cf18c91e3778e7cb45dc55b3ee48c67091a82",
+    "feasibility45.json": "9bff9f2f19f1c59de8f81982b914c741b9c48f42",
+    "gate-capacity.json": "0c7a18bfbb65fd3d7d7191f5dd538e07cba7e3b2",
+    "mechanism-counts.json": "9b29841e86a0a54829e175d29489ef2171acb900",
+    "mechanism-freeze.json": "07a8e0e1d0727b21ea83d8811fe14635b520311b",
+    "mechanism45.py": "68c7a00b0f1b32a4bcc05e49bcb8c0ab66ddbe64",
+    "null-and-power.json": "3a9653e0d13ba4dc449cca162f49075450376ef4",
+    "opportunity-NIFTY.json": "675382fe2dc022335ec890c24af6bbed0d644340",
+    "opportunity-Q.json": "db304a3e5c178cdeb244b448cf7faa4d685cbcb0",
+    "opportunity-SENSEX.json": "9efc2269841253696023c7649ca8495b7071fb14",
+    "opportunity-freeze.json": "76fd59ac4465f2d9605f808590d75bad9be62dbe",
+    "opportunity-v2-freeze.json": "30f7f0653988709be47eadc227114cacbd5ee8f7",
+    "opportunity45.py": "c7c77135a6e7408096b7141a7bb6c5924f6a6598",
+    "same-ceiling45.json": "4c0877f033a20e338f18ae3ea4d36a15c8661e98",
+    "test45.py": "d2c0d1de994fdd70ee63ddbb80c1c5577e45a6c3",
+    "test_economics45.py": "242701dd8cb1206b9447234a6ec0982e1ff508b0",
+    "test_mechanism45.py": "ac7a7e3dade85e440e300e01e7f36d4e62813d27",
+    "test_opportunity45.py": "554e84943a92aa3da7cdb8c024394c49ad20a22a",
+    "verify45.py": "ebc0e38170c76d1797d9fef2923a8fb706a63e30"
+  }
+}
