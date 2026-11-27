@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN462 -->
+## record EN462 independent calibration results
+
+The split SENSEX models earned small later gains on three to four funded days. Prequential variants and the matched same-ten controls lost. Removing two dates makes both split results negative.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN461 -->
 ## record EN461 deadline results
 
