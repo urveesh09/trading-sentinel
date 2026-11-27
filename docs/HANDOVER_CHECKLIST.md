@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN483 -->
+## record EN483 order-flow feasibility
+
+Sampled quotes are present on two dates. They cannot support the registered causal, after-arrival flow test or establish aggressor-side trade pressure.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN482 -->
 ## record EN482 repricing feasibility
 
