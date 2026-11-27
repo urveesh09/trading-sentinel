@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN492 -->
+## record EN492 received order comparisons
+
+One recorded NIFTY expiry exercises all three order profiles. Source-limit B and L fill at short delay and lose. P21 source-limit fills at both delays. The first-ask profile changes fill selection and the refresh aliases realized cash on this date.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EXECUTION-FREEZE -->
 ## freeze EN492 received orders and EN493 shared cash
 
