@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN426_RESULT39 -->
+## EN426 research outcome
+
+Read docs/research/simulation/2026-11-26-expiry-en421/family-results/EN426.json. The corrected midday source used the strict 151-date NIFTY morning cohort. The strongest ordinary wallet reversed sign under adverse fills.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN425_RESULT39 -->
 ## EN425 research outcome
 
