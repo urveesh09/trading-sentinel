@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN442_RESULT40 -->
+## EN442 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN442.json. Both sides of non-atomic replacements were confirmed by the same FIFO journal. All rolled primary books lost under both fills.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN441_RESULT40 -->
 ## EN441 research outcome
 
