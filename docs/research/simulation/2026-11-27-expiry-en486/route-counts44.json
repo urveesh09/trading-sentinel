@@ -1,0 +1,207 @@
+{
+  "NIFTY": {
+    "B": {
+      "dates": 109,
+      "exact_plans": 29,
+      "market_intents": 48,
+      "routes": {
+        "EXACT": {
+          "dates": 22,
+          "failures": {},
+          "plans": 29
+        },
+        "FRICTION_PER_RESPONSE": {
+          "dates": 31,
+          "failures": {
+            "FALLBACK_ORIGINAL_PICK_REFUSED": 2,
+            "FALLBACK_SOURCE_CONTRACT_HURDLE": 3
+          },
+          "plans": 43
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 32,
+          "failures": {
+            "SOURCE_CONTRACT_HURDLE": 1,
+            "UNAFFORDABLE": 3
+          },
+          "plans": 44
+        },
+        "ORIGINAL": {
+          "dates": 22,
+          "failures": {
+            "ORIGINAL_PICK_REFUSED": 9,
+            "SOURCE_CONTRACT_HURDLE": 10
+          },
+          "plans": 29
+        }
+      }
+    },
+    "L": {
+      "dates": 109,
+      "exact_plans": 48,
+      "market_intents": 48,
+      "routes": {
+        "EXACT": {
+          "dates": 36,
+          "failures": {},
+          "plans": 48
+        },
+        "FRICTION_PER_RESPONSE": {
+          "dates": 36,
+          "failures": {},
+          "plans": 48
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 36,
+          "failures": {},
+          "plans": 48
+        },
+        "ORIGINAL": {
+          "dates": 30,
+          "failures": {
+            "ORIGINAL_PICK_REFUSED": 9
+          },
+          "plans": 39
+        }
+      }
+    },
+    "P21": {
+      "dates": 109,
+      "exact_plans": 25,
+      "market_intents": 34,
+      "routes": {
+        "EXACT": {
+          "dates": 20,
+          "failures": {},
+          "plans": 25
+        },
+        "FRICTION_PER_RESPONSE": {
+          "dates": 24,
+          "failures": {
+            "FALLBACK_ORIGINAL_PICK_REFUSED": 3
+          },
+          "plans": 31
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 24,
+          "failures": {
+            "SOURCE_CONTRACT_HURDLE": 3
+          },
+          "plans": 31
+        },
+        "ORIGINAL": {
+          "dates": 20,
+          "failures": {
+            "ORIGINAL_PICK_REFUSED": 9
+          },
+          "plans": 25
+        }
+      }
+    }
+  },
+  "SENSEX": {
+    "B": {
+      "dates": 63,
+      "exact_plans": 8,
+      "market_intents": 23,
+      "routes": {
+        "EXACT": {
+          "dates": 8,
+          "failures": {},
+          "plans": 8
+        },
+        "FRICTION_PER_RESPONSE": {
+          "dates": 11,
+          "failures": {
+            "FALLBACK_ORIGINAL_PICK_REFUSED": 6,
+            "FALLBACK_SOURCE_CONTRACT_HURDLE": 3,
+            "FALLBACK_UNAVAILABLE_CONTRACT": 1
+          },
+          "plans": 13
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 11,
+          "failures": {
+            "UNAFFORDABLE": 7,
+            "UNAVAILABLE_CONTRACT": 3
+          },
+          "plans": 13
+        },
+        "ORIGINAL": {
+          "dates": 8,
+          "failures": {
+            "ORIGINAL_PICK_REFUSED": 11,
+            "SOURCE_CONTRACT_HURDLE": 3,
+            "UNAVAILABLE_CONTRACT": 1
+          },
+          "plans": 8
+        }
+      }
+    },
+    "L": {
+      "dates": 63,
+      "exact_plans": 20,
+      "market_intents": 23,
+      "routes": {
+        "EXACT": {
+          "dates": 15,
+          "failures": {},
+          "plans": 20
+        },
+        "FRICTION_PER_RESPONSE": {
+          "dates": 13,
+          "failures": {
+            "FALLBACK_ORIGINAL_PICK_REFUSED": 5,
+            "FALLBACK_UNAVAILABLE_CONTRACT": 1
+          },
+          "plans": 17
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 13,
+          "failures": {
+            "UNAFFORDABLE": 3,
+            "UNAVAILABLE_CONTRACT": 3
+          },
+          "plans": 17
+        },
+        "ORIGINAL": {
+          "dates": 9,
+          "failures": {
+            "ORIGINAL_PICK_REFUSED": 11,
+            "UNAVAILABLE_CONTRACT": 1
+          },
+          "plans": 11
+        }
+      }
+    },
+    "P21": {
+      "dates": 63,
+      "exact_plans": 6,
+      "market_intents": 7,
+      "routes": {
+        "EXACT": {
+          "dates": 6,
+          "failures": {},
+          "plans": 6
+        },
+        "FRICTION_PER_RESPONSE": {
+          "dates": 6,
+          "failures": {},
+          "plans": 7
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 6,
+          "failures": {},
+          "plans": 7
+        },
+        "ORIGINAL": {
+          "dates": 6,
+          "failures": {
+            "ORIGINAL_PICK_REFUSED": 1
+          },
+          "plans": 6
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "NIFTY": {
+    "B": {
+      "dates": 109,
+      "exact_plans": 29,
+      "market_intents": 48,
+      "routes": {
+        "EXACT": {
+          "dates": 22,
+          "failures": {},
+          "plans": 29
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 32,
+          "failures": {
+            "SOURCE_CONTRACT_HURDLE": 1,
+            "UNAFFORDABLE": 3
+          },
+          "plans": 44
+        }
+      }
+    },
+    "P21": {
+      "dates": 109,
+      "exact_plans": 25,
+      "market_intents": 34,
+      "routes": {
+        "EXACT": {
+          "dates": 20,
+          "failures": {},
+          "plans": 25
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 24,
+          "failures": {
+            "SOURCE_CONTRACT_HURDLE": 3
+          },
+          "plans": 31
+        }
+      }
+    }
+  },
+  "SENSEX": {
+    "B": {
+      "dates": 63,
+      "exact_plans": 8,
+      "market_intents": 23,
+      "routes": {
+        "EXACT": {
+          "dates": 8,
+          "failures": {},
+          "plans": 8
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 11,
+          "failures": {
+            "UNAFFORDABLE": 7,
+            "UNAVAILABLE_CONTRACT": 3
+          },
+          "plans": 13
+        }
+      }
+    },
+    "P21": {
+      "dates": 63,
+      "exact_plans": 6,
+      "market_intents": 7,
+      "routes": {
+        "EXACT": {
+          "dates": 6,
+          "failures": {},
+          "plans": 6
+        },
+        "NEAREST_AFFORDABLE_ATM": {
+          "dates": 6,
+          "failures": {},
+          "plans": 7
+        }
+      }
+    }
+  }
+}

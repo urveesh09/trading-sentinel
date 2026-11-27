@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_ROUTE-FREEZE -->
+## freeze EN489 thesis and EN491 contract routing
+
+Count-only screening bound typed market intents, effective options selection, separate economic refusal reasons, and the one-lot routing controls. The retained source settings and market intent were compared under both volume hypotheses before scoring.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN488 -->
 ## record EN488 physical economics sensitivity
 
