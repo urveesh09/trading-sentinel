@@ -1,0 +1,22 @@
+{
+  "baseline": "e43e83d9",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER46.md": "048f3c17d6c001fa18c82cc617af9acfc55de9cab14d8cf0a526f1b1a282e481",
+    "DEVELOPER_START.md": "3b69aa95f5f296c05cc4c1ef72bc315278eda9849fa3c54fe662a3924a7b019b",
+    "DIAGNOSIS46.md": "21b478ff0c6e06fcac906e3fa84ab5d03ec01572aa8e807e867893aab4f54087",
+    "FAMILIES46.md": "98371b62df8228071d4a2ab2366a1a28d5fd6524b9cba032e583e461b65f4768",
+    "PLAN_SLICE.md": "f9805974e7b9a7131f8d1313c6a7bfd4110ffda9ca17948b2dd8271314d09377",
+    "PROTOCOL46.md": "125495079060227273cb18c0f8614afbbde8fb7cc92257c86e65bfca624ffc13",
+    "README.md": "93c27990caabe9171e580c6acfc583c11c5fe25e4ba0d6d7fe6ea9c7bb445193",
+    "SOURCES46.md": "1b24e06aa65d405a4acb34d2878709b44ec41fdb812786059c7e3a6159997304",
+    "VERIFICATION46.md": "18f0551558d2576de7253b8559b2bf27a9dad13590c1721263072d3aa2ac20a3",
+    "families46.json": "c0a203931f4e62384cdf6fa7489022d08fd52e80f9bec6c733f92f1f8c06ad9a",
+    "registry46.py": "099ebf0a537525b5c9f9b46911454a2d1dbee942b640deec3b6039b9d6d7fb32",
+    "review46.json": "8dfdff3dd84f3c3023994dde01f6d210089e70e285c404c7b73d53a374bca6d8",
+    "review46.py": "db3103bbf134bed7d5f459397ffe51a64ee4b0c069c35a655d9959e0d5db58f2",
+    "validate46.py": "bac1159337eb6cedb741bc7ac8d4b808c6c664951b8ec599d31882b7b0d65024"
+  },
+  "kind": "REVIEW_AND_PROPOSAL",
+  "new_strategies_scored": 0
+}

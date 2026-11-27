@@ -1,0 +1,1742 @@
+{
+  "all_family_dispositions": 15,
+  "baseline": "e43e83d9",
+  "clock_scope": "10-second scheduled collection; normal E032 management after completed-minute bar; no measured broker latency",
+  "evaluated_families": [
+    "EN501",
+    "EN502",
+    "EN503",
+    "EN505"
+  ],
+  "illustrative_cost": {
+    "assumptions": "Illustrative only: buy at 10 rupees, 65 units, total fees 49 rupees; not an attested tariff",
+    "net_if_sold_bid_10_10_rupees": "-42.50",
+    "net_if_sold_bid_9_90_rupees": "-55.50",
+    "premium_rupees": "650",
+    "zero_net_exit_bid_rupees": "10.75384615384615384615384615"
+  },
+  "new_strategies_scored": 0,
+  "predecessor_sha256": {
+    "docs/research/simulation/2026-11-27-expiry-en501/delivery45.json": "b798d9bdc1c30e4b3beb8f5aac128f7879d11ca6aa1457741bbad9119b9d13a5",
+    "docs/research/simulation/2026-11-27-expiry-en501/economics-NIFTY.json": "ce3f35ecd8a54980f20138af6904f38a2da30f987699bc51ae63ec52266d6a8b",
+    "docs/research/simulation/2026-11-27-expiry-en501/economics-SENSEX.json": "c440b493c362ac7e9b5407a5d44c300610314d5f3a73f18ec346e58a95e1851d",
+    "docs/research/simulation/2026-11-27-expiry-en501/opportunity-NIFTY.json": "303cd633bb1d9ff44174444aa0e673052f17fc15576044d5948f96a57dcdf4f9",
+    "docs/research/simulation/2026-11-27-expiry-en501/opportunity-Q.json": "768e62d29d860f8e1f560515abfb312a59d7cbc8cc87f988a2f3a960b145ff7c",
+    "docs/research/simulation/2026-11-27-expiry-en501/opportunity-SENSEX.json": "91305f0269591c5c43901c458e563769598b664cbded1f6daeff3e41f8845d15"
+  },
+  "production_source_diagnostic": {
+    "NIFTY": {
+      "checks": 23640,
+      "dates": 197,
+      "dates_with_raw_signal": 76,
+      "first_failure_or_pass": {
+        "future_disagrees": 19,
+        "low_efficiency": 22273,
+        "no_pullback": 1117,
+        "no_resume": 23,
+        "passed": 107,
+        "stretched": 101
+      },
+      "pass_dates": [
+        "2023-01-25",
+        "2023-02-02",
+        "2023-02-09",
+        "2023-02-16",
+        "2023-03-02",
+        "2023-03-16",
+        "2023-03-29",
+        "2023-04-27",
+        "2023-06-15",
+        "2023-06-22",
+        "2023-06-28",
+        "2023-07-20",
+        "2023-07-27",
+        "2023-08-17",
+        "2023-08-31",
+        "2023-09-07",
+        "2023-09-21",
+        "2023-10-12",
+        "2023-10-19",
+        "2023-12-07",
+        "2023-12-14",
+        "2024-01-11",
+        "2024-02-22",
+        "2024-02-29",
+        "2024-03-28",
+        "2024-04-04",
+        "2024-04-18",
+        "2024-04-25",
+        "2024-05-09",
+        "2024-05-23",
+        "2024-06-06",
+        "2024-06-20",
+        "2024-06-27",
+        "2024-07-11",
+        "2024-07-18",
+        "2024-08-08",
+        "2024-08-14",
+        "2024-08-22",
+        "2024-09-05",
+        "2024-09-12",
+        "2024-09-26",
+        "2024-10-31",
+        "2025-01-02",
+        "2025-02-06",
+        "2025-02-13",
+        "2025-03-06",
+        "2025-03-13",
+        "2025-03-27",
+        "2025-04-17",
+        "2025-05-22",
+        "2025-06-12",
+        "2025-07-03",
+        "2025-08-07",
+        "2025-08-14",
+        "2025-08-21",
+        "2025-08-28",
+        "2025-09-02",
+        "2025-10-14",
+        "2025-11-04",
+        "2025-11-11",
+        "2025-11-18",
+        "2025-11-25",
+        "2025-12-09",
+        "2025-12-16",
+        "2025-12-30",
+        "2026-02-17",
+        "2026-02-24",
+        "2026-03-02",
+        "2026-04-07",
+        "2026-04-21",
+        "2026-05-26",
+        "2026-08-04",
+        "2026-09-01",
+        "2026-09-15",
+        "2026-09-22",
+        "2026-09-29"
+      ],
+      "per_date": {
+        "2023-01-25": {
+          "low_efficiency": 114,
+          "no_pullback": 4,
+          "passed": 2
+        },
+        "2023-02-02": {
+          "low_efficiency": 114,
+          "no_pullback": 4,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2023-02-09": {
+          "low_efficiency": 114,
+          "no_pullback": 5,
+          "passed": 1
+        },
+        "2023-02-16": {
+          "low_efficiency": 103,
+          "no_pullback": 10,
+          "no_resume": 2,
+          "passed": 3,
+          "stretched": 2
+        },
+        "2023-02-23": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2023-03-02": {
+          "low_efficiency": 109,
+          "no_pullback": 10,
+          "passed": 1
+        },
+        "2023-03-09": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2023-03-16": {
+          "future_disagrees": 1,
+          "low_efficiency": 105,
+          "no_pullback": 12,
+          "passed": 2
+        },
+        "2023-03-23": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2023-03-29": {
+          "low_efficiency": 110,
+          "no_pullback": 9,
+          "passed": 1
+        },
+        "2023-04-06": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2023-04-13": {
+          "low_efficiency": 113,
+          "no_pullback": 7
+        },
+        "2023-04-20": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2023-04-27": {
+          "low_efficiency": 112,
+          "no_pullback": 7,
+          "passed": 1
+        },
+        "2023-05-04": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2023-05-11": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2023-05-18": {
+          "future_disagrees": 1,
+          "low_efficiency": 114,
+          "no_pullback": 5
+        },
+        "2023-05-25": {
+          "low_efficiency": 113,
+          "no_pullback": 7
+        },
+        "2023-06-01": {
+          "low_efficiency": 115,
+          "no_pullback": 4,
+          "stretched": 1
+        },
+        "2023-06-08": {
+          "low_efficiency": 113,
+          "no_pullback": 3,
+          "stretched": 4
+        },
+        "2023-06-15": {
+          "low_efficiency": 111,
+          "no_pullback": 7,
+          "passed": 2
+        },
+        "2023-06-22": {
+          "low_efficiency": 107,
+          "no_pullback": 10,
+          "passed": 3
+        },
+        "2023-06-28": {
+          "low_efficiency": 111,
+          "no_pullback": 8,
+          "passed": 1
+        },
+        "2023-07-06": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2023-07-13": {
+          "low_efficiency": 103,
+          "no_pullback": 17
+        },
+        "2023-07-20": {
+          "low_efficiency": 113,
+          "no_pullback": 6,
+          "passed": 1
+        },
+        "2023-07-27": {
+          "low_efficiency": 99,
+          "no_pullback": 17,
+          "passed": 2,
+          "stretched": 2
+        },
+        "2023-08-03": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "no_resume": 1
+        },
+        "2023-08-10": {
+          "low_efficiency": 114,
+          "no_pullback": 6
+        },
+        "2023-08-17": {
+          "low_efficiency": 113,
+          "no_pullback": 6,
+          "passed": 1
+        },
+        "2023-08-24": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2023-08-31": {
+          "low_efficiency": 110,
+          "no_pullback": 8,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2023-09-07": {
+          "low_efficiency": 116,
+          "no_pullback": 2,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2023-09-14": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2023-09-21": {
+          "low_efficiency": 113,
+          "no_pullback": 6,
+          "passed": 1
+        },
+        "2023-09-28": {
+          "low_efficiency": 112,
+          "no_pullback": 7,
+          "stretched": 1
+        },
+        "2023-10-05": {
+          "low_efficiency": 112,
+          "no_pullback": 8
+        },
+        "2023-10-12": {
+          "low_efficiency": 114,
+          "no_pullback": 5,
+          "passed": 1
+        },
+        "2023-10-19": {
+          "low_efficiency": 107,
+          "no_pullback": 10,
+          "no_resume": 2,
+          "passed": 1
+        },
+        "2023-10-26": {
+          "low_efficiency": 113,
+          "no_pullback": 7
+        },
+        "2023-11-02": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2023-11-09": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2023-11-16": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2023-11-23": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2023-11-30": {
+          "low_efficiency": 111,
+          "no_pullback": 8,
+          "stretched": 1
+        },
+        "2023-12-07": {
+          "low_efficiency": 114,
+          "no_pullback": 5,
+          "passed": 1
+        },
+        "2023-12-14": {
+          "future_disagrees": 1,
+          "low_efficiency": 112,
+          "no_pullback": 4,
+          "no_resume": 2,
+          "passed": 1
+        },
+        "2023-12-21": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2023-12-28": {
+          "low_efficiency": 120
+        },
+        "2024-01-04": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2024-01-11": {
+          "low_efficiency": 107,
+          "no_pullback": 6,
+          "passed": 2,
+          "stretched": 5
+        },
+        "2024-01-18": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2024-01-25": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2024-02-01": {
+          "low_efficiency": 120
+        },
+        "2024-02-08": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2024-02-15": {
+          "low_efficiency": 116,
+          "no_pullback": 3,
+          "stretched": 1
+        },
+        "2024-02-22": {
+          "low_efficiency": 111,
+          "no_pullback": 7,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2024-02-29": {
+          "future_disagrees": 1,
+          "low_efficiency": 107,
+          "no_pullback": 4,
+          "no_resume": 2,
+          "passed": 2,
+          "stretched": 4
+        },
+        "2024-03-07": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2024-03-14": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2024-03-21": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2024-03-28": {
+          "low_efficiency": 112,
+          "no_pullback": 7,
+          "passed": 1
+        },
+        "2024-04-04": {
+          "low_efficiency": 114,
+          "no_pullback": 3,
+          "no_resume": 1,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2024-04-10": {
+          "low_efficiency": 114,
+          "no_pullback": 6
+        },
+        "2024-04-18": {
+          "low_efficiency": 114,
+          "no_pullback": 2,
+          "passed": 1,
+          "stretched": 3
+        },
+        "2024-04-25": {
+          "low_efficiency": 112,
+          "no_pullback": 4,
+          "passed": 2,
+          "stretched": 2
+        },
+        "2024-05-02": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2024-05-09": {
+          "low_efficiency": 111,
+          "no_pullback": 8,
+          "passed": 1
+        },
+        "2024-05-16": {
+          "low_efficiency": 110,
+          "no_pullback": 9,
+          "stretched": 1
+        },
+        "2024-05-23": {
+          "low_efficiency": 109,
+          "no_pullback": 9,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2024-05-30": {
+          "low_efficiency": 113,
+          "no_pullback": 7
+        },
+        "2024-06-06": {
+          "low_efficiency": 114,
+          "no_pullback": 4,
+          "no_resume": 1,
+          "passed": 1
+        },
+        "2024-06-13": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2024-06-20": {
+          "low_efficiency": 111,
+          "no_pullback": 8,
+          "passed": 1
+        },
+        "2024-06-27": {
+          "low_efficiency": 107,
+          "no_pullback": 11,
+          "passed": 2
+        },
+        "2024-07-04": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2024-07-11": {
+          "future_disagrees": 1,
+          "low_efficiency": 112,
+          "no_pullback": 5,
+          "no_resume": 1,
+          "passed": 1
+        },
+        "2024-07-18": {
+          "low_efficiency": 107,
+          "no_pullback": 9,
+          "passed": 2,
+          "stretched": 2
+        },
+        "2024-07-25": {
+          "low_efficiency": 113,
+          "no_pullback": 6,
+          "stretched": 1
+        },
+        "2024-08-01": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2024-08-08": {
+          "low_efficiency": 114,
+          "no_pullback": 3,
+          "passed": 3
+        },
+        "2024-08-14": {
+          "low_efficiency": 107,
+          "no_pullback": 10,
+          "no_resume": 2,
+          "passed": 1
+        },
+        "2024-08-22": {
+          "low_efficiency": 105,
+          "no_pullback": 13,
+          "no_resume": 1,
+          "passed": 1
+        },
+        "2024-08-29": {
+          "low_efficiency": 112,
+          "no_pullback": 3,
+          "stretched": 5
+        },
+        "2024-09-05": {
+          "low_efficiency": 117,
+          "no_pullback": 1,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2024-09-12": {
+          "low_efficiency": 101,
+          "no_pullback": 10,
+          "passed": 1,
+          "stretched": 8
+        },
+        "2024-09-19": {
+          "low_efficiency": 120
+        },
+        "2024-09-26": {
+          "low_efficiency": 104,
+          "no_pullback": 12,
+          "passed": 2,
+          "stretched": 2
+        },
+        "2024-10-03": {
+          "low_efficiency": 112,
+          "no_pullback": 8
+        },
+        "2024-10-10": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2024-10-17": {
+          "low_efficiency": 114,
+          "no_pullback": 6
+        },
+        "2024-10-24": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2024-10-31": {
+          "low_efficiency": 104,
+          "no_pullback": 14,
+          "passed": 2
+        },
+        "2024-11-07": {
+          "low_efficiency": 117,
+          "no_pullback": 2,
+          "no_resume": 1
+        },
+        "2024-11-14": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2024-11-21": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2024-11-28": {
+          "future_disagrees": 1,
+          "low_efficiency": 109,
+          "no_pullback": 9,
+          "stretched": 1
+        },
+        "2024-12-05": {
+          "low_efficiency": 109,
+          "no_pullback": 7,
+          "stretched": 4
+        },
+        "2024-12-12": {
+          "future_disagrees": 1,
+          "low_efficiency": 109,
+          "no_pullback": 10
+        },
+        "2024-12-19": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2024-12-26": {
+          "low_efficiency": 119,
+          "stretched": 1
+        },
+        "2025-01-02": {
+          "low_efficiency": 108,
+          "no_pullback": 11,
+          "passed": 1
+        },
+        "2025-01-09": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2025-01-16": {
+          "low_efficiency": 116,
+          "no_pullback": 3,
+          "stretched": 1
+        },
+        "2025-01-23": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2025-01-30": {
+          "low_efficiency": 108,
+          "no_pullback": 12
+        },
+        "2025-02-06": {
+          "low_efficiency": 114,
+          "no_pullback": 4,
+          "passed": 2
+        },
+        "2025-02-13": {
+          "low_efficiency": 112,
+          "no_pullback": 6,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2025-02-20": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2025-02-27": {
+          "low_efficiency": 120
+        },
+        "2025-03-06": {
+          "low_efficiency": 116,
+          "no_pullback": 3,
+          "passed": 1
+        },
+        "2025-03-13": {
+          "low_efficiency": 115,
+          "no_pullback": 4,
+          "passed": 1
+        },
+        "2025-03-20": {
+          "low_efficiency": 110,
+          "no_pullback": 10
+        },
+        "2025-03-27": {
+          "low_efficiency": 114,
+          "no_pullback": 5,
+          "passed": 1
+        },
+        "2025-04-03": {
+          "future_disagrees": 1,
+          "low_efficiency": 116,
+          "no_pullback": 3
+        },
+        "2025-04-09": {
+          "low_efficiency": 120
+        },
+        "2025-04-17": {
+          "low_efficiency": 110,
+          "no_pullback": 8,
+          "passed": 2
+        },
+        "2025-04-24": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2025-04-30": {
+          "future_disagrees": 1,
+          "low_efficiency": 107,
+          "no_pullback": 11,
+          "no_resume": 1
+        },
+        "2025-05-08": {
+          "low_efficiency": 101,
+          "no_pullback": 17,
+          "stretched": 2
+        },
+        "2025-05-15": {
+          "future_disagrees": 1,
+          "low_efficiency": 113,
+          "no_pullback": 4,
+          "stretched": 2
+        },
+        "2025-05-22": {
+          "low_efficiency": 116,
+          "no_pullback": 3,
+          "passed": 1
+        },
+        "2025-05-29": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "stretched": 1
+        },
+        "2025-06-05": {
+          "low_efficiency": 120
+        },
+        "2025-06-12": {
+          "low_efficiency": 90,
+          "no_pullback": 26,
+          "passed": 2,
+          "stretched": 2
+        },
+        "2025-06-19": {
+          "future_disagrees": 1,
+          "low_efficiency": 115,
+          "no_pullback": 2,
+          "stretched": 2
+        },
+        "2025-06-26": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2025-07-03": {
+          "low_efficiency": 96,
+          "no_pullback": 18,
+          "no_resume": 1,
+          "passed": 2,
+          "stretched": 3
+        },
+        "2025-07-10": {
+          "low_efficiency": 112,
+          "no_pullback": 8
+        },
+        "2025-07-17": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2025-07-24": {
+          "low_efficiency": 115,
+          "no_pullback": 2,
+          "stretched": 3
+        },
+        "2025-07-31": {
+          "low_efficiency": 106,
+          "no_pullback": 13,
+          "stretched": 1
+        },
+        "2025-08-07": {
+          "low_efficiency": 107,
+          "no_pullback": 11,
+          "passed": 2
+        },
+        "2025-08-14": {
+          "low_efficiency": 117,
+          "no_pullback": 2,
+          "passed": 1
+        },
+        "2025-08-21": {
+          "low_efficiency": 112,
+          "no_pullback": 7,
+          "passed": 1
+        },
+        "2025-08-28": {
+          "low_efficiency": 110,
+          "no_pullback": 9,
+          "passed": 1
+        },
+        "2025-09-02": {
+          "low_efficiency": 108,
+          "no_pullback": 10,
+          "passed": 2
+        },
+        "2025-09-09": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2025-09-16": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2025-09-23": {
+          "low_efficiency": 115,
+          "no_pullback": 3,
+          "stretched": 2
+        },
+        "2025-09-30": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2025-10-07": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2025-10-14": {
+          "low_efficiency": 108,
+          "no_pullback": 11,
+          "passed": 1
+        },
+        "2025-10-20": {
+          "low_efficiency": 111,
+          "no_pullback": 9
+        },
+        "2025-10-28": {
+          "low_efficiency": 115,
+          "no_pullback": 3,
+          "stretched": 2
+        },
+        "2025-11-04": {
+          "low_efficiency": 115,
+          "no_pullback": 3,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2025-11-11": {
+          "low_efficiency": 106,
+          "no_pullback": 11,
+          "passed": 3
+        },
+        "2025-11-18": {
+          "low_efficiency": 117,
+          "no_pullback": 2,
+          "passed": 1
+        },
+        "2025-11-25": {
+          "low_efficiency": 115,
+          "no_pullback": 4,
+          "passed": 1
+        },
+        "2025-12-02": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2025-12-09": {
+          "low_efficiency": 116,
+          "no_pullback": 3,
+          "passed": 1
+        },
+        "2025-12-16": {
+          "future_disagrees": 1,
+          "low_efficiency": 107,
+          "no_pullback": 11,
+          "passed": 1
+        },
+        "2025-12-23": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2025-12-30": {
+          "low_efficiency": 104,
+          "no_pullback": 15,
+          "passed": 1
+        },
+        "2026-01-06": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-01-13": {
+          "future_disagrees": 1,
+          "low_efficiency": 115,
+          "no_pullback": 4
+        },
+        "2026-01-20": {
+          "low_efficiency": 105,
+          "no_pullback": 14,
+          "stretched": 1
+        },
+        "2026-01-27": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "stretched": 1
+        },
+        "2026-02-03": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2026-02-10": {
+          "low_efficiency": 107,
+          "no_pullback": 12,
+          "stretched": 1
+        },
+        "2026-02-17": {
+          "low_efficiency": 108,
+          "no_pullback": 8,
+          "no_resume": 1,
+          "passed": 2,
+          "stretched": 1
+        },
+        "2026-02-24": {
+          "low_efficiency": 102,
+          "no_pullback": 10,
+          "no_resume": 1,
+          "passed": 1,
+          "stretched": 6
+        },
+        "2026-03-02": {
+          "future_disagrees": 1,
+          "low_efficiency": 99,
+          "no_pullback": 15,
+          "passed": 3,
+          "stretched": 2
+        },
+        "2026-03-10": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-03-17": {
+          "future_disagrees": 1,
+          "low_efficiency": 109,
+          "no_pullback": 10
+        },
+        "2026-03-24": {
+          "low_efficiency": 120
+        },
+        "2026-03-30": {
+          "future_disagrees": 1,
+          "low_efficiency": 110,
+          "no_pullback": 9
+        },
+        "2026-04-07": {
+          "low_efficiency": 113,
+          "no_pullback": 6,
+          "passed": 1
+        },
+        "2026-04-13": {
+          "future_disagrees": 1,
+          "low_efficiency": 110,
+          "no_pullback": 5,
+          "no_resume": 1,
+          "stretched": 3
+        },
+        "2026-04-21": {
+          "low_efficiency": 106,
+          "no_pullback": 12,
+          "passed": 2
+        },
+        "2026-04-28": {
+          "low_efficiency": 120
+        },
+        "2026-05-05": {
+          "future_disagrees": 1,
+          "low_efficiency": 116,
+          "no_pullback": 3
+        },
+        "2026-05-12": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-05-19": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2026-05-26": {
+          "future_disagrees": 1,
+          "low_efficiency": 114,
+          "no_pullback": 3,
+          "passed": 2
+        },
+        "2026-06-02": {
+          "low_efficiency": 110,
+          "no_pullback": 10
+        },
+        "2026-06-09": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-06-16": {
+          "low_efficiency": 120
+        },
+        "2026-06-23": {
+          "low_efficiency": 111,
+          "no_pullback": 8,
+          "stretched": 1
+        },
+        "2026-06-30": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2026-07-07": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2026-07-14": {
+          "low_efficiency": 120
+        },
+        "2026-07-21": {
+          "low_efficiency": 105,
+          "no_pullback": 14,
+          "stretched": 1
+        },
+        "2026-07-28": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2026-08-04": {
+          "low_efficiency": 113,
+          "no_pullback": 5,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2026-08-11": {
+          "low_efficiency": 112,
+          "no_pullback": 7,
+          "no_resume": 1
+        },
+        "2026-08-18": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2026-08-25": {
+          "low_efficiency": 120
+        },
+        "2026-09-01": {
+          "low_efficiency": 104,
+          "no_pullback": 14,
+          "no_resume": 1,
+          "passed": 1
+        },
+        "2026-09-08": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-09-15": {
+          "low_efficiency": 110,
+          "no_pullback": 7,
+          "passed": 1,
+          "stretched": 2
+        },
+        "2026-09-22": {
+          "low_efficiency": 114,
+          "no_pullback": 4,
+          "passed": 2
+        },
+        "2026-09-29": {
+          "low_efficiency": 115,
+          "no_pullback": 4,
+          "passed": 1
+        },
+        "2026-10-06": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2026-10-13": {
+          "low_efficiency": 103,
+          "no_pullback": 17
+        },
+        "2026-10-19": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-10-27": {
+          "low_efficiency": 114,
+          "no_pullback": 6
+        }
+      },
+      "scope": "Production pure twelve-bar signal on existing trade-minute inputs; no runtime sampled-bar parity, option chooser, account or order evaluation"
+    },
+    "SENSEX": {
+      "checks": 7560,
+      "dates": 63,
+      "dates_with_raw_signal": 13,
+      "first_failure_or_pass": {
+        "future_disagrees": 11,
+        "low_efficiency": 7243,
+        "no_pullback": 255,
+        "passed": 20,
+        "stretched": 31
+      },
+      "pass_dates": [
+        "2025-08-26",
+        "2025-10-30",
+        "2025-11-13",
+        "2026-01-22",
+        "2026-02-19",
+        "2026-03-05",
+        "2026-03-12",
+        "2026-04-30",
+        "2026-05-21",
+        "2026-05-27",
+        "2026-06-25",
+        "2026-09-17",
+        "2026-10-01"
+      ],
+      "per_date": {
+        "2025-07-29": {
+          "future_disagrees": 1,
+          "low_efficiency": 109,
+          "no_pullback": 10
+        },
+        "2025-08-05": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2025-08-12": {
+          "future_disagrees": 1,
+          "low_efficiency": 108,
+          "no_pullback": 8,
+          "stretched": 3
+        },
+        "2025-08-19": {
+          "future_disagrees": 2,
+          "low_efficiency": 112,
+          "no_pullback": 6
+        },
+        "2025-08-26": {
+          "low_efficiency": 115,
+          "no_pullback": 3,
+          "passed": 2
+        },
+        "2025-09-04": {
+          "low_efficiency": 120
+        },
+        "2025-09-11": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "stretched": 1
+        },
+        "2025-09-18": {
+          "low_efficiency": 120
+        },
+        "2025-09-25": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2025-10-01": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2025-10-09": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "stretched": 1
+        },
+        "2025-10-16": {
+          "low_efficiency": 115,
+          "no_pullback": 5
+        },
+        "2025-10-23": {
+          "low_efficiency": 113,
+          "no_pullback": 7
+        },
+        "2025-10-30": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "passed": 1
+        },
+        "2025-11-06": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2025-11-13": {
+          "future_disagrees": 1,
+          "low_efficiency": 105,
+          "no_pullback": 8,
+          "passed": 3,
+          "stretched": 3
+        },
+        "2025-11-20": {
+          "low_efficiency": 120
+        },
+        "2025-11-27": {
+          "future_disagrees": 1,
+          "low_efficiency": 105,
+          "no_pullback": 12,
+          "stretched": 2
+        },
+        "2025-12-04": {
+          "low_efficiency": 118,
+          "no_pullback": 1,
+          "stretched": 1
+        },
+        "2025-12-11": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2025-12-18": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2025-12-24": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2026-01-01": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2026-01-08": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        },
+        "2026-01-14": {
+          "low_efficiency": 108,
+          "no_pullback": 12
+        },
+        "2026-01-22": {
+          "low_efficiency": 108,
+          "no_pullback": 10,
+          "passed": 2
+        },
+        "2026-01-29": {
+          "low_efficiency": 114,
+          "no_pullback": 6
+        },
+        "2026-02-05": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2026-02-12": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2026-02-19": {
+          "low_efficiency": 107,
+          "no_pullback": 12,
+          "passed": 1
+        },
+        "2026-02-26": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2026-03-05": {
+          "low_efficiency": 113,
+          "no_pullback": 5,
+          "passed": 1,
+          "stretched": 1
+        },
+        "2026-03-12": {
+          "low_efficiency": 111,
+          "no_pullback": 6,
+          "passed": 3
+        },
+        "2026-03-19": {
+          "low_efficiency": 113,
+          "no_pullback": 7
+        },
+        "2026-03-25": {
+          "low_efficiency": 118,
+          "no_pullback": 2
+        },
+        "2026-04-02": {
+          "low_efficiency": 105,
+          "no_pullback": 11,
+          "stretched": 4
+        },
+        "2026-04-09": {
+          "future_disagrees": 1,
+          "low_efficiency": 115,
+          "no_pullback": 2,
+          "stretched": 2
+        },
+        "2026-04-16": {
+          "low_efficiency": 115,
+          "no_pullback": 4,
+          "stretched": 1
+        },
+        "2026-04-23": {
+          "future_disagrees": 1,
+          "low_efficiency": 115,
+          "no_pullback": 4
+        },
+        "2026-04-30": {
+          "low_efficiency": 116,
+          "no_pullback": 3,
+          "passed": 1
+        },
+        "2026-05-07": {
+          "low_efficiency": 120
+        },
+        "2026-05-14": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-05-21": {
+          "low_efficiency": 115,
+          "no_pullback": 4,
+          "passed": 1
+        },
+        "2026-05-27": {
+          "low_efficiency": 113,
+          "no_pullback": 6,
+          "passed": 1
+        },
+        "2026-06-04": {
+          "low_efficiency": 117,
+          "no_pullback": 2,
+          "stretched": 1
+        },
+        "2026-06-11": {
+          "low_efficiency": 112,
+          "no_pullback": 5,
+          "stretched": 3
+        },
+        "2026-06-18": {
+          "low_efficiency": 120
+        },
+        "2026-06-25": {
+          "low_efficiency": 117,
+          "no_pullback": 2,
+          "passed": 1
+        },
+        "2026-07-02": {
+          "low_efficiency": 114,
+          "no_pullback": 6
+        },
+        "2026-07-09": {
+          "low_efficiency": 120
+        },
+        "2026-07-16": {
+          "low_efficiency": 120
+        },
+        "2026-07-23": {
+          "future_disagrees": 1,
+          "low_efficiency": 111,
+          "no_pullback": 8
+        },
+        "2026-07-30": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2026-08-06": {
+          "low_efficiency": 120
+        },
+        "2026-08-13": {
+          "future_disagrees": 1,
+          "low_efficiency": 117,
+          "no_pullback": 2
+        },
+        "2026-08-20": {
+          "low_efficiency": 120
+        },
+        "2026-08-27": {
+          "low_efficiency": 119,
+          "no_pullback": 1
+        },
+        "2026-09-03": {
+          "low_efficiency": 120
+        },
+        "2026-09-10": {
+          "low_efficiency": 116,
+          "no_pullback": 4
+        },
+        "2026-09-17": {
+          "low_efficiency": 111,
+          "no_pullback": 6,
+          "passed": 1,
+          "stretched": 2
+        },
+        "2026-09-24": {
+          "low_efficiency": 103,
+          "no_pullback": 11,
+          "stretched": 6
+        },
+        "2026-10-01": {
+          "future_disagrees": 1,
+          "low_efficiency": 100,
+          "no_pullback": 17,
+          "passed": 2
+        },
+        "2026-10-08": {
+          "low_efficiency": 117,
+          "no_pullback": 3
+        }
+      },
+      "scope": "Production pure twelve-bar signal on existing trade-minute inputs; no runtime sampled-bar parity, option chooser, account or order evaluation"
+    }
+  },
+  "production_source_sha256": {
+    "C:\\Users\\Urveesh\\Desktop\\Production_Trading-sentinel\\python-engine\\config.py": "7e278cc52b753e80845d5d14469f77bc33363fbe436bbcea6bf0ed3ac594f904",
+    "C:\\Users\\Urveesh\\Desktop\\Production_Trading-sentinel\\python-engine\\expiry_e02.py": "fcc24174ecf7746ea55aad6a2ef1e78bf24eed1089220a61d591a4052420ad47",
+    "C:\\Users\\Urveesh\\Desktop\\Production_Trading-sentinel\\python-engine\\expiry_paper.py": "a415adb11b8b402ee09b4fb8991601da323397d91438a14241b36ada3bf3eceb",
+    "C:\\Users\\Urveesh\\Desktop\\Production_Trading-sentinel\\python-engine\\scheduler_setup.py": "27307094699f1f8be4d20cd47b1ef548566a41e0b990854933ea016ac3992366"
+  },
+  "source_input_hashes": {
+    "NIFTY|2023-01-25": "0550e3dba8b3e0ffe7f394a122c0edd982a17734ce5b82b07a963878f31bfaf9",
+    "NIFTY|2023-02-02": "7a6c3687bb3be25b164f971cca469b00e5b53e107bedbfa3c612f8a277163317",
+    "NIFTY|2023-02-09": "61e8a410bf2b19f71582e245e1738c75d1e3a2c5c8d17bf69c5d4488867b2c21",
+    "NIFTY|2023-02-16": "97544bd77dc27abadd5652f763fcb7a9d494c2d3434c2e05efe2bef38954ab7b",
+    "NIFTY|2023-02-23": "060319a9d863907f45ed411ff73ef3ab4ad1cf1df7449f83bf464b1b2e420bab",
+    "NIFTY|2023-03-02": "8093aa1c5b2a86eb0dff9e884014494729b560b07376f56d54b6b04fe3f89a7f",
+    "NIFTY|2023-03-09": "362be943f211cfad4677ee51efe1982c7c01a3937c8bdd3ab6c3ecfb1e8c9c97",
+    "NIFTY|2023-03-16": "0bcaf4e54f462be9f7f6515ae8e50f3212264901acb3022f24c0d48c69b1c648",
+    "NIFTY|2023-03-23": "cceacb726569e584ee6cad0df3105feb22b168b455b32ffb2ed8109d476e5d63",
+    "NIFTY|2023-03-29": "06786cb6747e7465cfb081d7f03fdf6cc412af66771872664f44b77cb2763e23",
+    "NIFTY|2023-04-06": "568450a7138af816fe7dd16c2c7ae37a9e558c929da7b6ee57237824aa305b7b",
+    "NIFTY|2023-04-13": "974bd1bbbb73cde54be5b03cc699c9489d2d1188f75e8701fc0d46408f625928",
+    "NIFTY|2023-04-20": "4ff452c478a7fb68dbb9c44e5df78a53237437b9c61b9a59638f2bb72f71abc2",
+    "NIFTY|2023-04-27": "8b5f7542334600d954fb29e7078480b9cb317cd1a2018b5a20d0d5f5c63adda0",
+    "NIFTY|2023-05-04": "2354e65134db18e3b571ced99e968510d23d6e86d878c33c22b429cb511d9653",
+    "NIFTY|2023-05-11": "1b9966d0051a899c4a1a289c586b8900ee03d16d642d9e695f30745bf2daecd1",
+    "NIFTY|2023-05-18": "6d58eaa0f98c79cf4f7c893005a8fd18e21710ffbf34c6eca456a507756108b6",
+    "NIFTY|2023-05-25": "51a17faafc01d5e8e42f3b8a05a35214b7f1ef7f9a278b314fec68b3e1a2fa08",
+    "NIFTY|2023-06-01": "cb38a3035fbc8077051b2fb5d69bf8838f68eb1f328d7043b7692b42e199ee04",
+    "NIFTY|2023-06-08": "b31dc3553d9e40f053aa01a96cd22d972392b7d9eb3ea0addaabb9088d25d1ce",
+    "NIFTY|2023-06-15": "160c303e0f6f75494fcac7bb1bfd4968933fc2a1406f54153cf6e47a3ddee2c1",
+    "NIFTY|2023-06-22": "2f94001b030e079e606e002370d171c0961fc0d3371c4c280b25c37d1e9fbdfb",
+    "NIFTY|2023-06-28": "f6f30c165889ccb93fadf599a90a5bd964491c5324fb31d22cc5fae3538f46cb",
+    "NIFTY|2023-07-06": "a6d0a683d706d9c3a33e9aa5fcfbde4fd6d5c7a6c9ae6610947a35b835767d13",
+    "NIFTY|2023-07-13": "78e6d4356d3e30fd469584065fde55fa89fd67e670f2e20f78ded9bfe22c81b2",
+    "NIFTY|2023-07-20": "2fd973d687469d04dc69f07f310ae3f3043fa62501fa34eebd075127c6270db7",
+    "NIFTY|2023-07-27": "26eb73ad43cba4b909130e6d1826f5de0d5777c1e9dbbab6f17f5325fd19074d",
+    "NIFTY|2023-08-03": "29c43429657b650b0a74235e1c03693f26b869139d598c2900b74822af1ec9c7",
+    "NIFTY|2023-08-10": "9e120dfea5191ba8dd7d4214351a3e2885cc319f4fb54154ab447b8e5595a797",
+    "NIFTY|2023-08-17": "788c5012f6b177a2cfb3784e58395c0bd92ac18de6774f3cb12d3439cc965377",
+    "NIFTY|2023-08-24": "24ff1c9efd4404f887b459fa73bef65cd362f573085a8de5374a565c2f13fc4f",
+    "NIFTY|2023-08-31": "7ef844e69f320bd309cdfd0ea766d81bddc9ff118af9102a5d3ea36e4960582c",
+    "NIFTY|2023-09-07": "f92849112181233055d015519a1d9f961313107091cc274408e5540d2df9bc6b",
+    "NIFTY|2023-09-14": "5d9d2469afd46ad6a7c4d01015597910c131e2d0a4cb6091a065fe15f56bf77c",
+    "NIFTY|2023-09-21": "23fc2e749e3a70dbb2bbab1f7095e1bfb29cd762747640ed9b5ad9b23c4e010d",
+    "NIFTY|2023-09-28": "d2944ee4217c06413780128d356993983f06d484b108bde214de6ab6d3284e96",
+    "NIFTY|2023-10-05": "a6030569fec935421845b4d64631fff43efffbb18ae793f6f94a10a56f18b86b",
+    "NIFTY|2023-10-12": "078025cd1773ab354cb9ac1680f2afced301067c4aae5f82abb0ba96969178a4",
+    "NIFTY|2023-10-19": "c6d417af96dc4828c938c84d0cb5971d683912d35edff00b4573865add309ea5",
+    "NIFTY|2023-10-26": "bcfa30ae9905aad9fdbbea6487bc34170d001f388f9576ccc4fd9b4a6ceca722",
+    "NIFTY|2023-11-02": "023b645a4813a4aea698508f770c70813006bb01c89a0b91d9acc282b3f3c9cd",
+    "NIFTY|2023-11-09": "5f36edd813d04e1e7d2f60e069ea9bc77d85ac66734536138d6473630f44ae16",
+    "NIFTY|2023-11-16": "2d9f377d52813436a0f709079990e39a7ce27db80b4a53b16ed32f2d951ba4ff",
+    "NIFTY|2023-11-23": "53389ed863e5ca76a3d76f5df8cb730f5346d9c6bf4eaae7c3987505d7f9a66e",
+    "NIFTY|2023-11-30": "ddb72f4224dd96d44d5747ec2fe3659c62cf57c89cbcc40a040198384273f44e",
+    "NIFTY|2023-12-07": "d92211d5f65bfbaa8abecf6fdf259c32a402fee0e123fcb459df18debbdf800d",
+    "NIFTY|2023-12-14": "973cca125880614d676390d946db0d1e56ee1bd4f3ce36bcd9b16a4564bc9d4e",
+    "NIFTY|2023-12-21": "d00c5dcc25395a1f645caf6936292e2d9ebf770ea189b8831798d1e9eaced69c",
+    "NIFTY|2023-12-28": "9e6d0047e826dac08007aacbbd6a0fe0a894896e14ae4b79b55ba488d843fb4b",
+    "NIFTY|2024-01-04": "1bf4a180d4e55c685745e2b52d6e5c6ad3aa5dcd69999d3721ed82621ce92609",
+    "NIFTY|2024-01-11": "9d5824faf900f4d0b2d44621abd98d4866aa053db19fb926db1da23dc8469da4",
+    "NIFTY|2024-01-18": "7fcf24728a00bfbde82b33cf6ab746a68ac89d50780269d7e822d8b1682612bd",
+    "NIFTY|2024-01-25": "b941362f46504aa045b2c3a6283092b565be51561df5d439da18a2958bce15f4",
+    "NIFTY|2024-02-01": "5c6e261e7cb2f9de2e65c46bea8022921998696a09e598c07e33b6890e189a57",
+    "NIFTY|2024-02-08": "5c7ef41b80e6180af97a5c05bc3e247f55b587a1d17f319f61d660ade9d391bb",
+    "NIFTY|2024-02-15": "142072bfae59772f45dc5e490cbfe7f47d2e4b941a4c54f526420153d06e21bd",
+    "NIFTY|2024-02-22": "e14c5a774a7f0f4394c1863104ad2dd1e6c7021c1f1431749e5a098177125789",
+    "NIFTY|2024-02-29": "d9c7293567545191a00771a970e980f8b3859ee8f93f96e4800a468712c75cb6",
+    "NIFTY|2024-03-07": "da02b7d35a2f8e5097c99f0c33c551495555f1a7d8434049243eb92d716fab9f",
+    "NIFTY|2024-03-14": "10648aa9890ac2ac2867fd5c152fe125b5d72f5a73e3ccf44324301bd26ccb20",
+    "NIFTY|2024-03-21": "b99d230b0d2cb1c1a07f65dcda02b7f3bdb8a6b659962d66ce58eebf31e3c7ae",
+    "NIFTY|2024-03-28": "611743deb2cf1365e77074a5d383acfbc69b427991a386279325a2e98bf562d1",
+    "NIFTY|2024-04-04": "2f4c439c4399f7a401541c62f48988bb17b22dae817b31e4e3dd11d612ef373e",
+    "NIFTY|2024-04-10": "68f667047274e658326feb29876e4cbcd9aee5ef50cc39721ccdf31c230d3b08",
+    "NIFTY|2024-04-18": "0bcdce15603a22f47d020033e7f21e3494f9b276d8d5f24e37c7684d42a6c277",
+    "NIFTY|2024-04-25": "ca0a37c99a84d988bacfaeacb945e76a35298ef86971241a3139ceccdf38992f",
+    "NIFTY|2024-05-02": "e64fa093f7ca23b95b513cf2db1d76ec8162f1cd847fb3038d644c25a2ca3c87",
+    "NIFTY|2024-05-09": "1b0fd4cb3c58bb0ba20eca31590da655254382999cc61b7c78ff74653e853aef",
+    "NIFTY|2024-05-16": "0865ca960bf107eca99a5527593d4417dcf972715996a9f3e446148ed322e6be",
+    "NIFTY|2024-05-23": "18ea20dd29938edb453c1c92fe6d42ce6f6c8ec25daae26294a14c181dcc3632",
+    "NIFTY|2024-05-30": "9a2846cdfc45ae034d4bb55d1990a5bc3bbd28e6b130b12c8b6dc6a05e2a4515",
+    "NIFTY|2024-06-06": "04366da6ade9e0ccb76732dfc750b2bb1f02e2c43bc96d88519a51ed7b3f3145",
+    "NIFTY|2024-06-13": "849009d07e124db5b12186721885926c1b2efed13e6f17143e1a32ad5c1f8724",
+    "NIFTY|2024-06-20": "45f82a4bcc32447011be9b6a6c3984c93f5b81b5ae4abb4d73363cb97a2ad9bc",
+    "NIFTY|2024-06-27": "a0e935aba994bebbdc20100f0364cb1be31c40b97830859e8dcf41add5798ffe",
+    "NIFTY|2024-07-04": "028841e6fb059c00d2110ce62bec6f276d308ea122566bb6f8dfbef9e615ba08",
+    "NIFTY|2024-07-11": "7c198ba7158621c29eb18fdfaaec2bbbcc1f07153ea409d7a3b0b91f0b12526f",
+    "NIFTY|2024-07-18": "114f8c9bc853f9781506fc31f078fd178fc1fe33669a420c275ba671b3a6401e",
+    "NIFTY|2024-07-25": "add064289980cc1876555e1c6aa60b31fbe3ce966eb7eb99db9d0a53eb7dbb4b",
+    "NIFTY|2024-08-01": "67e3ede93438ec554d1196efecae5dad50cf33bdd554c8c6ae00a5cf96a1473b",
+    "NIFTY|2024-08-08": "4aaf3a02d5f4f694e9d447fa0ee84e8e2cb83ed18022399e960c2eba1513f5d7",
+    "NIFTY|2024-08-14": "48c9ba8e0dda7da1945c6fa058c45a1ef6d388179f0f67dd40d290bbd590e74b",
+    "NIFTY|2024-08-22": "424ff5b6b14f46773955bc4f5e5d807caf5b16db9e792369a3a568328a2f86f9",
+    "NIFTY|2024-08-29": "932a905fb43777b20e845528ac2f446f3baa49f1e7b1d5fee90f741a297afb3f",
+    "NIFTY|2024-09-05": "eee961a6f807609af1d5ec3db37a7a72816de4cfa9ec476818114048e8955f07",
+    "NIFTY|2024-09-12": "bc8496a5c0cb219069092591b4724e9ec0845aed016f3fbfa7ac9276dd7cfd5a",
+    "NIFTY|2024-09-19": "cdefe45e701449b67f995705746fa0f55e30e20134fa4f4a70b2d5e3d453c19c",
+    "NIFTY|2024-09-26": "6099e91b20eb8be1e3acb35a2dd1d9cd17396a6e43796c2b9dca8a0f7d60f622",
+    "NIFTY|2024-10-03": "0a4247de1915669d3389d9236e09cf88ffe1152bbc2488f18d5cddfbc379cff1",
+    "NIFTY|2024-10-10": "24b8187030cc0c978d9dc7fbd07ba1361b94e6528061a77420f2557161978fc7",
+    "NIFTY|2024-10-17": "759fc3083914753fc6506350f42bbc4291b955b077dbeb755de00e07f1f840a6",
+    "NIFTY|2024-10-24": "4e61822b35987ded944a865d1f30c0d484454821b7df9be658e1936d7a1ccf1d",
+    "NIFTY|2024-10-31": "53b78a738d8c5932e9f0dffeb0c49afb27430b2ed488a07c673c47078166943b",
+    "NIFTY|2024-11-07": "31d3623d52c6ec58e5dd882fa6a4088193769a95f798eefb09889bbe5d6b169e",
+    "NIFTY|2024-11-14": "d25ddf9033c1540cf13d409e3602845ea0613062a3a53aacbec661d7be5328fb",
+    "NIFTY|2024-11-21": "6ad48d7b9ae6d71b09734823507e7d0deb8f9dfe3475832d0ad6807906b37ef4",
+    "NIFTY|2024-11-28": "fa3b82e3f1dbaa382f155f166426353de8d01816aba638a4622c9cacf5b47975",
+    "NIFTY|2024-12-05": "bb69daee159a0d01ec315a762935a2edeb5b459f73b5da1f87f5571d780ab48c",
+    "NIFTY|2024-12-12": "800b4d43480f0b1864239ecff1f142d75b961b4deb1fee582322db8881aa7b3b",
+    "NIFTY|2024-12-19": "06172d80e7e025c5a1240176a1e27334a48bfdffaac03740bcc8626e7b148499",
+    "NIFTY|2024-12-26": "a310babc5cf33ca65645d2ab2320e804e798012924ec7bc9b2dc01bafb44a554",
+    "NIFTY|2025-01-02": "f60c7bfb44b0dcc879ee86260e5290fa3f7623448a7352929a3ce1abcf7737fa",
+    "NIFTY|2025-01-09": "2fdf7f7c7b187d75889b3f414b7fa52e54a38cb5eaa4c0f430c57c3b8318f6a8",
+    "NIFTY|2025-01-16": "3807194b3ff2da9cdfedc6e0c01ae3b96f4b65fbd0704f9dc151dd5124a83fc5",
+    "NIFTY|2025-01-23": "707b26b006916ecac00eaf5a97a5219628963239bcc417c911b062dc79a71ba8",
+    "NIFTY|2025-01-30": "ce6ae2fb217da00b7cf8b207a4376e85226bf2d34de3bfbd14cf0dc40c9ff460",
+    "NIFTY|2025-02-06": "d1e9f597752426d1d68d698840fe786d8a6a58acf77b5ec844019d6ac932fecb",
+    "NIFTY|2025-02-13": "ae69292274cd111f65aeb30d0f70cd564c837361856674b0f695411fd003fc13",
+    "NIFTY|2025-02-20": "e4b8e1b9c1e14145a34d614b6fc7b06eebfc892ee32fc868decb3d007c46c367",
+    "NIFTY|2025-02-27": "ad29e360224ad368cbd498400cf0aff7b03172e15aed21f0aa150bdea76c8eab",
+    "NIFTY|2025-03-06": "41e7a67d62dc3bc97ae1687cb5c79f37e6079970d83a9097c5a208e151458a77",
+    "NIFTY|2025-03-13": "0faf8dfab0aaacb22516decb89ec1697c49b97acc6ea81f78e29ef549d3bbf88",
+    "NIFTY|2025-03-20": "5cd6e50175cff6b3128daebb8be3624df98cbb06ce6258df320b90f4bd418b98",
+    "NIFTY|2025-03-27": "a4f509389b1ecdf21b93ff072d56adbb0ddb99bbb8d3c13bfc54b8b3a8b15525",
+    "NIFTY|2025-04-03": "e72371e5cde46f8c0d15d8e1bfe7d052084898db768bb4e68e897cdd122c59b0",
+    "NIFTY|2025-04-09": "51cec6451d49bb88ef4b50059ec6e4345351dff5924ee4da8806fd52323b0ea7",
+    "NIFTY|2025-04-17": "9c48de7c0226cafcefcbe43c56733f294de4916ed3385789520e03eb011d6f37",
+    "NIFTY|2025-04-24": "c275e20f5eeac13a171ae6e1f1fc0219008dd99d4799070048df2f565deec558",
+    "NIFTY|2025-04-30": "d30b79aeeabf38a5ee8dddb18649f7539b21064559db3533267d6202610da039",
+    "NIFTY|2025-05-08": "50c391b951a355604877532145063489c680d392980e62d2ccb53731fc74906b",
+    "NIFTY|2025-05-15": "db29d3bc9510703dbfd2d9d112274aa3a6230a8778153cefa788944f3607daea",
+    "NIFTY|2025-05-22": "6494ed0baa5d14b0d6a6f0e42440869abdf0d68a72715f1b6d2099ee71979773",
+    "NIFTY|2025-05-29": "01b906eadd9ca285ec0ea743c28fc2e5c430b853a8e5cfb20365c9218d6bf8eb",
+    "NIFTY|2025-06-05": "47247caf9cef722e86cc3e846779715875e3148d25a2c800c0b75dc12f95abfd",
+    "NIFTY|2025-06-12": "60862239be6169f4c2dad936dd558ec4c76a208a47da80b5068ef6215a0b2db4",
+    "NIFTY|2025-06-19": "f1cbfc771f8ad59368b0b9af211164d3c82321bf1ede9ddb0bb74f60c52398f0",
+    "NIFTY|2025-06-26": "c85e2678714702d3af73acf5e3d4512498b288f42702a981057032e33c79dc72",
+    "NIFTY|2025-07-03": "d1ab20a51a01d90ab101e00cb01993a71b7d0dd6c2d4bd1a8ea9ccddb13b704a",
+    "NIFTY|2025-07-10": "dbf0a746836cf8af492078228a4f9cba4baace1240253ef1d3c63e0c2359093e",
+    "NIFTY|2025-07-17": "8f11179ba82faae6b6841f27aeba29dee576f5821f26f4647587d79b68935fdc",
+    "NIFTY|2025-07-24": "89a91c2ac1b35437d3cc284824b4448d4a2ddae25ce5e0734817096f0d12eab8",
+    "NIFTY|2025-07-31": "1a1838d641d3f66d3142f1556101e4347c2bf6fd56d362da91fadc061e6cfb0c",
+    "NIFTY|2025-08-07": "ecf68a1f04432fd454098726e67fef0c662eff346318b9ac7f527253a39de322",
+    "NIFTY|2025-08-14": "4ef6a8640681c01a0c47c3dd2081d3765bbe9725786aac8fd828f209fbdbdac1",
+    "NIFTY|2025-08-21": "855d0fb01221545d46c20cb4052001e7b277c2b109eaa54a88089779d645f841",
+    "NIFTY|2025-08-28": "a684b01c8de1e36aa72cc2446f3b5f11427fe68716c512b2ae86a50a147ffa67",
+    "NIFTY|2025-09-02": "0df5cb8cbb947deeaf2a47c89c8ae08b1819c03587cb9aab71be44c2e3d29bd4",
+    "NIFTY|2025-09-09": "53d03e690d7b994a80ca9c9fb0cc62954ddf1dc333319b6079ebd51334a97a63",
+    "NIFTY|2025-09-16": "4ff0e3b5e4e499e907cd6f4241d5d129d082af0919744941b026efa299558736",
+    "NIFTY|2025-09-23": "31de10bef8f7b8acd5edf4033ef35ba28a8b11e12027733bf9cc70f80272e289",
+    "NIFTY|2025-09-30": "33bf8338c2bb0f53786c3fdf4e0a8efb8da76a5dd415a30a2287a27714e01dfa",
+    "NIFTY|2025-10-07": "f6c97d2b68c698ab5429baf645b612953493148a5d78c6298cbb0917e667778d",
+    "NIFTY|2025-10-14": "b1d522006f43ebdb67542bcff78318b4cb6fc3907e60ea052630b381fc87ba0d",
+    "NIFTY|2025-10-20": "c1ad73b2b49225c8fea31a9580d1a0c085462a887491929838900ce870e8fa3d",
+    "NIFTY|2025-10-28": "2305db091ef894e8c9c105ec3ce64924af69cf6496f337541bd1258502855c27",
+    "NIFTY|2025-11-04": "466747eac25e1ed30c374202fc70eb4d5aee100c1b9918105e8986b1001d885d",
+    "NIFTY|2025-11-11": "6dfd121e3cd2eefa529acc5366b7eaa3748230e10b973f19a764958175d96bd9",
+    "NIFTY|2025-11-18": "e696dffb04dc994a1226751837b45f560821aee5105786a55218a6981674ae37",
+    "NIFTY|2025-11-25": "0738457a9adcf0dba6e7d79667349ab18b65b953f8e6d695c9ca16091b22401f",
+    "NIFTY|2025-12-02": "671682032a05d35bcc3ce49baa73581b765ca9ce32532af57ae2abcc6a0cef9f",
+    "NIFTY|2025-12-09": "0c1d2bc92ec13bb9d3511f9b1dfc967bd4291ceced678fddeb828fd662f7fab7",
+    "NIFTY|2025-12-16": "c52fdad1d74a4d46314b389ab8e28a2593c2a582058d321e0dc71805e123d3d0",
+    "NIFTY|2025-12-23": "4381bc3f0c55d2e9f0a1f982ef96a2b359759f6999050b2741b946d8344d70b7",
+    "NIFTY|2025-12-30": "45048973de368c65f861e4a075068e0a72864a9051358ab0dfe86b38557fee3a",
+    "NIFTY|2026-01-06": "b2835c31933170ade4f81e6f9be76f8b055c862773847ba9bc3c652ebc416271",
+    "NIFTY|2026-01-13": "bcb287b60abebac514bfa4e936f9453bdb63b881f3284d2293b0eab693a27da2",
+    "NIFTY|2026-01-20": "f93fc34ec142464031267a62c9243294084b30795c76c8dfb2bf138a9ffd04e6",
+    "NIFTY|2026-01-27": "0c0f8292eb7b33a11eab69960996f6134bd35aca77500c941ce94df8aaacbaa1",
+    "NIFTY|2026-02-03": "9b885e07bbf22f8f21326ae82b4c99ac459621a37333ece92c509f68ed6ab8f5",
+    "NIFTY|2026-02-10": "81a717dc8a7da9e52d898f98f1dc9e339e2a0009a4dbf22a193d63c4249b2b4e",
+    "NIFTY|2026-02-17": "fbb63e609809a1198010414d439fe5f601cfe48a9a4a9f4c347c619ade08f775",
+    "NIFTY|2026-02-24": "0861358b4be5be51c7d98009c6e5d3b0830b71163b7d127da4a8766597261c17",
+    "NIFTY|2026-03-02": "7727958a0219e69eb947466b2bc182616f25aa9c14e3ab9dbd7ff6380e3359eb",
+    "NIFTY|2026-03-10": "f04e7f304b86f0207279ec86458f398fb949ead16568a91b7d8bde1e97ed732e",
+    "NIFTY|2026-03-17": "c831ba1af0b17fa3faad40b50602f559695a1bbf353922b043bdf283bde85045",
+    "NIFTY|2026-03-24": "c51c0debd3e136ca83a547ae1895e27b9dece010633604a246dff8794097041b",
+    "NIFTY|2026-03-30": "ec3051cb71b88c5d5d3368268f5578c71367af005c2c98b67fcdb17c398f40a2",
+    "NIFTY|2026-04-07": "4b38b6f94d8ab70dead4ce8c62214d205cd7aedd99d90a5e855ffe46d8ed4ed1",
+    "NIFTY|2026-04-13": "0522a633c10306e421809d4c67cd0d144e561c7102b2253a2a1de5833b1b24f4",
+    "NIFTY|2026-04-21": "31e5bfe34345bca246d433022d2ac406448dbe8495abda6ce67c0050333ac36c",
+    "NIFTY|2026-04-28": "fc25f55abbd5a49a02f3127a040b59848dec152e955b9ac8e5dae5c166396ad0",
+    "NIFTY|2026-05-05": "9ef4fb54522839d5e454b2416b0b77dbc3e91de0e62e80bf5ca1b926daa86927",
+    "NIFTY|2026-05-12": "324702f75a8cc76fbb1e7750d1be98f66ee4c452159cb29e63b4aa67cb0480bb",
+    "NIFTY|2026-05-19": "2a547521bd75654c01fc531b39bafd5e00f2fea9c8c0ba437badb07caedc0fcb",
+    "NIFTY|2026-05-26": "2bb3f3c4025781b20febf737f4f6be92d2c533e335a0773f5e98ef1131856c9f",
+    "NIFTY|2026-06-02": "d3597a252b80318600e8d6a81a59c46664aaee5aac6ccac45c83bf5df4f1a32a",
+    "NIFTY|2026-06-09": "06f196d2a4e28d8772ca27bda270310d7cac50572fd767058d70f6a1104bf5ba",
+    "NIFTY|2026-06-16": "f02795ff0159562233f0d028c63bcaf3c3c451b04c44f99293c35f3955e12282",
+    "NIFTY|2026-06-23": "4fc669a7dd7f3e82e94cb712e061ede216c1bd5b81f11bad99e703ba6d778af6",
+    "NIFTY|2026-06-30": "61305a5541a034ed95b1c673e23473fb6933c62828fe1f98a97078eb3402a8b7",
+    "NIFTY|2026-07-07": "541b351e5c3afec49078b1bff78790c71b9dc1db18e33d6efb9d4966ae7212a6",
+    "NIFTY|2026-07-14": "b56fd72685918d962f188041461bf60eb6c1baa37bd173de35289b35477d4ffc",
+    "NIFTY|2026-07-21": "d9cc95819cadef82337633dea754fbfc95d6130fa18f1ec8a98269ca8b97d18e",
+    "NIFTY|2026-07-28": "e4dfe7bc95e44e3596e80e8a9b33101816af627ac9e46b276961958e51fa91f0",
+    "NIFTY|2026-08-04": "e4c58160feb9ae752c237d5a743e30fe3b53669ea6526f01c999fa9b8e3a99e1",
+    "NIFTY|2026-08-11": "f13894c3c9fcdd662eb18dbe0a510c17bb0407c909b27fffd56d8e2e5fc8804f",
+    "NIFTY|2026-08-18": "e10069e468d4d966050a03d670015160ed9632001fccea626868039e60660b22",
+    "NIFTY|2026-08-25": "0dafa1e070b55fb4d045cc8c2b880ad2bbc903d4e2f41268a41a2501b4bff270",
+    "NIFTY|2026-09-01": "d803e601a055715a70ccf53c78601800cdd2764b901045a1d98009c5adb33117",
+    "NIFTY|2026-09-08": "4ccdfc1ec8e749e3042e9b5b9efbd491ebbcf3fb7a9b2aa50dd5f1d27d005755",
+    "NIFTY|2026-09-15": "208abdcabcca8f055cdab3ff0fbaf598e038e2d3fd136d11f452955aa4f1ee1e",
+    "NIFTY|2026-09-22": "b93764f2c374e22991b4a6b2d16d306c2e5dcc4473a377bb727ea5a055f83b25",
+    "NIFTY|2026-09-29": "af8ee6ee13c645bb5f8de5746b31583818b532e843eb62c4172ed3dd669a1cae",
+    "NIFTY|2026-10-06": "8e90535641ba067779084846b4a35d4a9d8c7183831a811c24e65c78e6882454",
+    "NIFTY|2026-10-13": "4fc6189ca712dd65922f7711b3b040cc80e22d308b81deee90460ece5bc9cb67",
+    "NIFTY|2026-10-19": "5eb88902e75f51328b64fbf5e4943e43755cc48e76d5628cb7f46b62db5f0708",
+    "NIFTY|2026-10-27": "0f457830450ade9aff5b91321c776e1cb36a1a85179bf2da291013076c7ca60b",
+    "SENSEX|2025-07-29": "89057a8d642bc5e61b31f6ef826626559959ef1bf338d3ed68bd2b61e7625f72",
+    "SENSEX|2025-08-05": "ab0283d4dc4f6e2b9e7859d61150ec77fcf459f4b96b14759d798e97500c9966",
+    "SENSEX|2025-08-12": "f96dba73ce692452cde1b416cb9c0958367931bc14ade2fd0a35f29602cf415b",
+    "SENSEX|2025-08-19": "cfc20fbfa5f2efdd19778df9f6da517bf66f0a4873e47f4f235abaa54e058951",
+    "SENSEX|2025-08-26": "2f61bb956d9d7535478ce96a82a91259f0939f47fb4e6cd5dafac9f87fcda5e5",
+    "SENSEX|2025-09-04": "c3551dcf5d3ff652a5168db0fdd43a5c5dd52f2fce7300e99f1380c4c4409cb1",
+    "SENSEX|2025-09-11": "bffc72abae316a7451825b94e36ce64b24db1431200d5a807434140c558ff901",
+    "SENSEX|2025-09-18": "08dcdffe11d98ecf5b31bc69e177afd2a27f3601f1f2973b3fd0ab947d00e1b3",
+    "SENSEX|2025-09-25": "d190d4c76de19cadcb16f24cd4bdb8c3a591abfe5ca5fb676719c76816441ec8",
+    "SENSEX|2025-10-01": "ed938745aad21e803bb57249de38ae6ed4f397da46991a33422e497cbd235268",
+    "SENSEX|2025-10-09": "a3e59372c5e6e347c838221d95a843db0ff5b749df30f409b2bff28d145b0d21",
+    "SENSEX|2025-10-16": "8e4b88accc3ad9ac1e353866bdb9b2c58dbb88bf6d941b841020e8bf676b0550",
+    "SENSEX|2025-10-23": "47fcedbc98b19e215ec9d500cb8be6dc389bca36ed9dec9f3c4a087b294c9845",
+    "SENSEX|2025-10-30": "d2ad0ba3bfda8a8eeffa222082fa775a028320b5c9c5d7969be9a0d0c30e3d98",
+    "SENSEX|2025-11-06": "ac86b002ff52c83e6875481332bc656b6c143aeff50a9c44ebf40ba3cf5a2844",
+    "SENSEX|2025-11-13": "75fa27c852bd2c0cd4d0cc2892d001b16ec34d53b1dd478471030ee9b66a2900",
+    "SENSEX|2025-11-20": "f6c1349fe4d8246af4cc8e8a3a81a9d3e9eab6b17382d1c2dbb1f8a1750f1503",
+    "SENSEX|2025-11-27": "24d9096c0089667951532acee69379dfa4f5b7460a159f787040c6349e719cbc",
+    "SENSEX|2025-12-04": "3381b3f2cf823768fdee84f89e8ae8e99f194669f6295ccbe876c64cf491c3c0",
+    "SENSEX|2025-12-11": "26521a564884f634f8c36bc21b54f06afb025200cb0c07c80925ad45522135bd",
+    "SENSEX|2025-12-18": "c77ac01594e0ab17d79b00bf399024e3d53c9232863e897955a33612904c5a81",
+    "SENSEX|2025-12-24": "96e79b8f21d1eb87baf034d2433e766985675221ee77572ca3464f6e2399c3f6",
+    "SENSEX|2026-01-01": "a864049c2bdccee00d0bb46a6e18d1b8ae7bb01912a3518cec9e9f2ba4c4a8c3",
+    "SENSEX|2026-01-08": "54d4a8e77ad99247d45146d058c31a283b2871d79f6eda0e83f4429e3528a8fd",
+    "SENSEX|2026-01-14": "9ffe2de5ce6abb798222e6111199df46dc489e2389aa05348d6b721aa31c6bc7",
+    "SENSEX|2026-01-22": "9084b882af01657ecea841bafb03bf3d417826df5e05a0ea858f484e91596c16",
+    "SENSEX|2026-01-29": "dc83ca847b96f8b345b8a46d959641486d3536c68e7eba698c9dbdd684c9e86a",
+    "SENSEX|2026-02-05": "4bf10f33e3c5f06a591f5217d1a2ba5e0ff2123fcbc4bc9d4c8e5f39ebf1c32e",
+    "SENSEX|2026-02-12": "fa17124affa32795bddaa72e408ccde1a98f14f6f0036f5c7334ba65e60a73f4",
+    "SENSEX|2026-02-19": "0f689c135448230683f72f94db487392f0cf213530ab9d0f425cbf68d9f7d12a",
+    "SENSEX|2026-02-26": "8c37465fe99e1fcc433add72a922a4f6493e22717bf47b15d30237d749f7a34e",
+    "SENSEX|2026-03-05": "31b9c24ce982fcd2de2cb422d6d63d7123922d4c7363812476b579db5c7bc394",
+    "SENSEX|2026-03-12": "d76edaec08ab687042f840c716c8f2090df4ab0c0127fc760d826d04dc3fb9b0",
+    "SENSEX|2026-03-19": "4544e5ffb4f33c2a18481255308d3109edd1ba60178183d77b6a987006bd82d8",
+    "SENSEX|2026-03-25": "22c4e14151e05c262ea7a9bfb3e1704d5e665ab914170150b0d9f9447c58806a",
+    "SENSEX|2026-04-02": "12b85603939adc04dca23d03d6b70525d9688a8578f29e34d8d32ef4e2b9bb0e",
+    "SENSEX|2026-04-09": "180f84a785b7f8010ea75aecfedbf4fba0691a29238c2e6308c0808ce5525cfb",
+    "SENSEX|2026-04-16": "11971fb8ec0aef2b60605a9cadcfeb839ef163cfafbcec96988d16c042a39b16",
+    "SENSEX|2026-04-23": "25448b2529f85bec176485e10a4876b0af3b4c3cb262b927a7297283887f21ad",
+    "SENSEX|2026-04-30": "d9d0a5d27205f21d405b4d5bcda2ae016894c67b71038111dfd000e79499d153",
+    "SENSEX|2026-05-07": "4c3d9cc27bf360a8008cbdab67130afb9d7571c3e471f071a2ca535745d5ddbc",
+    "SENSEX|2026-05-14": "f8038f9d8001c312da501028c814014d44701649a7ca5eadbadf34a9a1758cfb",
+    "SENSEX|2026-05-21": "1ab886fc17d60d42c201249253c242022542b2ec66b2d61b766d0b2a59efbb0d",
+    "SENSEX|2026-05-27": "4d40c99b58feabbf03591f05e4efc2ced4a29f4d07997684571cc11dda690b9c",
+    "SENSEX|2026-06-04": "b45513510a73895646a9ad69fc3287c0ca95c185ee401a595409aa61d4b13d93",
+    "SENSEX|2026-06-11": "6ea27ae2658626f3853e059103802d99fe5c34a0da7b98cce74ffe3e503140e9",
+    "SENSEX|2026-06-18": "a89cbcb5e4a7519adcb3906c76d538eea6c64f95da79e7fbb240b052a34f0c6f",
+    "SENSEX|2026-06-25": "021ad228ff817a098f6da5ef5e37963efd450899dd7d0cdb7529dae61be7018f",
+    "SENSEX|2026-07-02": "7a20fc5d7f6b5e733bed79a36a1b4cad74db36453b9588ad593ee4bbe63e2e41",
+    "SENSEX|2026-07-09": "8ea99219e5dfa61174ccff6b83d2bb94883ef89dd229cc451a1ed726f103f8a6",
+    "SENSEX|2026-07-16": "3f419002e4b9055e2a4774955e10c3b9b7a17513c296c288a67593e8ccbb41b8",
+    "SENSEX|2026-07-23": "fa54252b86c57d47852d1eba94180f545d10deabf54a937911f842cc446a8acd",
+    "SENSEX|2026-07-30": "ee12893311e7298d5329809fcfb8cf0681a63b589b36f50e1f506ea2d34c3aa2",
+    "SENSEX|2026-08-06": "6e47684e9b45044df3ee23fd216c7a954595cda636e60d37635198053ae870a0",
+    "SENSEX|2026-08-13": "daf41af7552fefc6c565764a25a33eb38e09782119ab9a400f673574a7d9c45a",
+    "SENSEX|2026-08-20": "25f94b4a676783a5ccedbd0c0be618f857f893e394a075b5b2a8fe3ca72a70af",
+    "SENSEX|2026-08-27": "07149711b6cc8046dc1f755375022414988e7b68a918cfd6b783e49c93f2f744",
+    "SENSEX|2026-09-03": "3ad04435a68c910a7ba129c13a947e66e0f4d4856f58283cf1d9cd4b261062fa",
+    "SENSEX|2026-09-10": "53cac2da9cb4f5ba20dcd3fd370c87dea93c12b567948fabb835bc9dc14692cb",
+    "SENSEX|2026-09-17": "b7e90668028c4e59693843969163f9840ef23d40d90af35c34eb559fd1fd5393",
+    "SENSEX|2026-09-24": "9751233a23ef7df30c8164197634892cac8ec710a80133fc2769aa513dc990b1",
+    "SENSEX|2026-10-01": "84439044d92170fc1e7986957e5968f22f82c239a64a774984c77cf5b76aa43f",
+    "SENSEX|2026-10-08": "b4e5181d10438138837319046624e0012376759db15185cc4fa2d732bd562886"
+  },
+  "waterfall": {
+    "NIFTY": {
+      "common": {
+        "adverse": {
+          "dates": 109,
+          "net_2026_paise": -531693,
+          "net_paise": 468689,
+          "no_observed_thesis_fraction": 0.7706422018348624,
+          "waterfall": {
+            "FUNDED": 17,
+            "LIMIT_OR_CAPACITY_NONFILL": 3,
+            "NO_OBSERVED_THESIS": 84,
+            "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 5
+          }
+        },
+        "ordinary": {
+          "dates": 109,
+          "net_2026_paise": -609980,
+          "net_paise": 485848,
+          "no_observed_thesis_fraction": 0.7706422018348624,
+          "waterfall": {
+            "FUNDED": 18,
+            "LIMIT_OR_CAPACITY_NONFILL": 2,
+            "NO_OBSERVED_THESIS": 84,
+            "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 5
+          }
+        }
+      },
+      "full": {
+        "adverse": {
+          "dates": 197,
+          "net_2026_paise": -531900,
+          "net_paise": 5236800,
+          "no_observed_thesis_fraction": 0.7563451776649747,
+          "waterfall": {
+            "FUNDED": 34,
+            "LIMIT_OR_CAPACITY_NONFILL": 3,
+            "NO_OBSERVED_THESIS": 149,
+            "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 11
+          }
+        },
+        "ordinary": {
+          "dates": 197,
+          "net_2026_paise": -610222,
+          "net_paise": 5404550,
+          "no_observed_thesis_fraction": 0.7563451776649747,
+          "waterfall": {
+            "FUNDED": 35,
+            "LIMIT_OR_CAPACITY_NONFILL": 2,
+            "NO_OBSERVED_THESIS": 149,
+            "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 11
+          }
+        }
+      }
+    },
+    "SENSEX": {
+      "common": {
+        "adverse": {
+          "dates": 63,
+          "net_2026_paise": 357729,
+          "net_paise": 1685982,
+          "no_observed_thesis_fraction": 0.9047619047619048,
+          "waterfall": {
+            "FUNDED": 6,
+            "NO_OBSERVED_THESIS": 57
+          }
+        },
+        "ordinary": {
+          "dates": 63,
+          "net_2026_paise": 381902,
+          "net_paise": 1158633,
+          "no_observed_thesis_fraction": 0.9047619047619048,
+          "waterfall": {
+            "FUNDED": 6,
+            "NO_OBSERVED_THESIS": 57
+          }
+        }
+      },
+      "full": {
+        "adverse": {
+          "dates": 63,
+          "net_2026_paise": 357638,
+          "net_paise": 1684589,
+          "no_observed_thesis_fraction": 0.9047619047619048,
+          "waterfall": {
+            "FUNDED": 6,
+            "NO_OBSERVED_THESIS": 57
+          }
+        },
+        "ordinary": {
+          "dates": 63,
+          "net_2026_paise": 381810,
+          "net_paise": 1157729,
+          "no_observed_thesis_fraction": 0.9047619047619048,
+          "waterfall": {
+            "FUNDED": 6,
+            "NO_OBSERVED_THESIS": 57
+          }
+        }
+      }
+    }
+  }
+}
