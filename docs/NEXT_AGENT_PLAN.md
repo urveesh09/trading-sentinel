@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN466 -->
+## record EN466 competing event results
+
+The proposed gain-versus-damage models reached funded windows, with no positive later paired result among the primary variants.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN465 -->
 ## record EN465 contract menu results
 
