@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND44_EN500 -->
+## record EN500 successor disposition
+
+Retain audited P21, L and B references. Actual-volume proof, multi-date received outcomes and capable prospective evidence are absent. No integrated composition or qualification hypothesis advanced.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND44_EN494 -->
 ## record EN494 fitting observation masks
 
