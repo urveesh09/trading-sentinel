@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_RETRY_AND_EXTRA -->
+## freeze EN463 recovery and supplemental controls
+
+The first AR optimizer reached its iteration limit. The completed random-walk evidence is retained; independent AR partitions keep the objective and use a larger deterministic budget. The matched EN461 full stress and independently trained separate-side controls have their own frozen runner.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN474 -->
 ## record EN474 pending fresh evidence
 
