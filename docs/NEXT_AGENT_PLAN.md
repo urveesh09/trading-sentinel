@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EN475 -->
+## record EN475 successor eligibility
+
+Exact B parity is retained. None of the exposed-history auxiliary books advances to a historical mixed-source evaluation. FIFO and value ranking were exercised on genuinely conflicting synthetic reservations.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_EN463 -->
 ## record EN463 within-session drift results
 
