@@ -196,7 +196,7 @@ def bind(t, event, case, plan=None):
         if distance <= 0 or danger <= 0:
             return "PAST_BARRIER", None
         if beta is not None and distance * beta * sp.lot < 3 * fees:
-            return "UNEconomic_GEOMETRY", None
+            return "UNECONOMIC_GEOMETRY", None
         if beta is None:
             return "UNKNOWN_SENSITIVITY_GEOMETRY", None
     minute = int(t.minute[i])
@@ -348,7 +348,7 @@ def replay(t, case, arm, cash, budget, events=None, override=None):
     for order in bank["events"]:
         position = by[order["pid"]]
         rows.append(dict(order, contract=t.symbols[position["j"]], j=int(position["j"]),
-                         action=position["meta14"].get("action39")))
+                         action=None if case.family == 421 else position["meta14"]["action39"]))
     assert bank["cash"] - cash == old_risk.paise(day["net"])
     return dict(day=t.day, opening=cash, budget=budget, cash=bank["cash"], net=bank["cash"] - cash,
                 expenses=bank["buy_fees"] + bank["sell_fixed"] + bank["sell_variable"],

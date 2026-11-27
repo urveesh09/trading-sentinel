@@ -18,9 +18,9 @@ from test_capital39 import oracle
 
 ROOT = HERE.parents[3]
 LOCAL = HERE / "_local"
-ARCHIVE = LOCAL / "ledgers"
+ARCHIVE = LOCAL / "ledgers-v2"
 INDEX = HERE / "first-index.json"
-FREEZE = HERE / "first-freeze.json"
+FREEZE = HERE / "first-freeze-v2.json"
 FILES = ("capital39.py", "test_capital39.py", "engine39.py", "action39.py", "run39.py", "test_action39.py")
 
 
@@ -186,10 +186,10 @@ def prepare():
                 actions.append((t.day, f))
             covered[u][c.id] = dict(counts=counts, fingerprint=digest(actions))
     parity = {u: reference_case(u) for u in evidence}
-    R.atomic(HERE / "first-preflight.json", dict(tests=test, proposal_hashes=proposal, B_parity=parity,
+    R.atomic(HERE / "first-preflight-v2.json", dict(tests=test, proposal_hashes=proposal, B_parity=parity,
                                               actions=covered, tape_days={u: len(days) for u, days in evidence.items()}))
     R.atomic(FREEZE, dict(base=git("rev-parse", "HEAD"),
-                         files={n: R.sha(HERE / n) for n in (*FILES, "first-preflight.json")},
+                         files={n: R.sha(HERE / n) for n in (*FILES, "first-preflight-v2.json")},
                          ancestor=A.run37.ancestor_sources(), evidence=evidence, python=platform.python_version(),
                          registry=[asdict(c) for c in registry], arms=A.ARMS,
                          mandates=A.MANDATES, cash_paise=A.OPENING, security="Existing offline no-network guard"))

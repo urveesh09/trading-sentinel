@@ -17,3 +17,7 @@ Initial checkout and plan read. EN421 proof and EN422 scoring pending. Dev has u
 ## First freeze
 
 EN421 proof commit 5ab7d050. First dispatcher preflight and parity passed. The frozen command is python -B run39.py score 6 in this directory with the scientific Python. Later structural sources are independent and are outside this freeze.
+
+## Replay retry
+
+First freeze f4f9133b. Its score exited 1 in the receipt writer on missing meta14 for an actual B paid addition. Two completed first-attempt books have been preserved in _local/ledgers. The v2 freeze uses an independent _local/ledgers-v2 directory and adds a paid-add verification fixture. No parameters changed.

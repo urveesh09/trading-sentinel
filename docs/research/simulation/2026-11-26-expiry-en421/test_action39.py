@@ -81,6 +81,21 @@ class ActionProof(unittest.TestCase):
             self.assertIn("sell_fill", [event[0] for event in d["journal"]["journal"]])
             self.assertLessEqual(d["risk_peak"], d["budget"])
 
+    def test_archived_paid_add_serializes_without_initial_action_metadata(self):
+        from run39 import reference
+        case = self.cases[0]
+        archive = reference("NIFTY")
+        dates = {z["day"] for z in archive["days"]["ordinary"]
+                 if any(e["side"] == "BUY" and e["pid"] != "C1:0" for e in z["bank"]["events"])}
+        for t in A.run37.books()["NIFTY"]:
+            if t.day in dates:
+                day, _ = A.replay(t, case, "ordinary", A.OPENING, 800000)
+                if any(e["side"] == "BUY" and e["pid"].split(":")[-1] != "0" for e in day["orders"]):
+                    self.assertTrue(all(e["action"] is None for e in day["orders"]))
+                    verify_day(day, t, "ordinary")
+                    return
+        self.fail("No archived paid addition exercised")
+
     def test_research_wallet_floors_and_allowance(self):
         self.assertEqual(A.allowance(A.OPENING, A.OPENING, A.MANDATES["PRIMARY"])[0], 800000)
         self.assertEqual(A.allowance(A.OPENING, A.OPENING, A.MANDATES["FLOOR20000"])[0], 1000000)
