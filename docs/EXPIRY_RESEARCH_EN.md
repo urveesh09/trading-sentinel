@@ -1,3 +1,12 @@
+<!-- EXPIRY_EN421_435_DELIVERY39 -->
+## EN421–EN435 expiry research delivery
+
+Read docs/research/simulation/2026-11-26-expiry-en421/REPORT.md, CHECKPOINT.md, verification.json and delivery.json. All fifteen families have separate outcome commits covering 76 structural cells at their feasible stage. Corrected funded replays verified 182 accepted books, 2,106 paths, 93,414 order prices and 550,326 mark pairs. The 648-file local archive restored and decoded successfully.
+
+No B successor qualified. The EN421 downside proof passed without adding campaigns in the matched replays. Higher-delta SENSEX and first-passage cases were positive on a few modeled dates and failed robustness checks. The NIFTY equal-cap result was driven by sizing and concentrated tails. Conditional data and support gates, partial coverage and remaining controls are listed explicitly.
+
+Dev research only. Production remains on 55b5e942. No live configuration, migration, provider call, push or deployment.
+
 <!-- EXPIRY_EN435_RESULT39 -->
 ## EN435 research outcome
 
