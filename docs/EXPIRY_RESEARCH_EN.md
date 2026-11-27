@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_EN451 -->
+## research: record EN451 quote feasibility
+
+Two historical received-packet caches were inventoried and hashed. EN451's six cells are data-blocked because the sealed evidence lacks earlier eligible calibration dates and measured decision-to-order arrival timing.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_DETERMINISTIC_FREEZE -->
 ## research: freeze EN447 EN449 and price-wait replays
 
