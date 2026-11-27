@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_EN484 -->
+## record EN484 held-state prerequisite
+
+The required EN482 and EN483 input hypotheses have no supported paid result. No held-state model or altered B exit was scored.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN483 -->
 ## record EN483 order-flow feasibility
 
