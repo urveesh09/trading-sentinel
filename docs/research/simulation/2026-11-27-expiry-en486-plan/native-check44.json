@@ -1,0 +1,13 @@
+{
+  "matched_observations": 20,
+  "unique_contract_action_clocks": 8,
+  "dates": [
+    "2025-11-13",
+    "2026-02-10",
+    "2026-07-21"
+  ],
+  "complete_positive_native_bars": 44,
+  "observations_with_complete_bar": 20,
+  "matched_receipt_sha256": "589abc6eb8c66195a7c8c94939dffbaab4faad2e02003d87911b9f6afcb4c33e",
+  "scope": "Schema and interval completeness only; no prices, full lifecycle, volume units or received-depth fills established"
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Local sign-flip mean-null counterexample, not a rerun of the full EN477 selection pipeline",
+  "observations": 5,
+  "local_p_all_positive": 0.03125,
+  "alpha": 0.05,
+  "example_distribution_rupees": [
+    {
+      "value": 100,
+      "probability": 0.9
+    },
+    {
+      "value": -900,
+      "probability": 0.1
+    }
+  ],
+  "null_expected_rupees": 0.0,
+  "probability_of_all_positive": 0.5904900000000001,
+  "lower_bound_on_false_rejection_if_used_as_general_mean_test": 0.5904900000000001,
+  "interpretation": "Sign-flip exactness requires symmetry/invariance. Mean zero alone is insufficient. No historical money changed."
+}

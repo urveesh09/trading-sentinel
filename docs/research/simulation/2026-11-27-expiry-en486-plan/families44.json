@@ -1,0 +1,445 @@
+{
+  "baseline": "4f109aea",
+  "status": "PROPOSAL_NOT_SCORED",
+  "specification": "FAMILIES44.md",
+  "protocol": "PROTOCOL44.md",
+  "maximum_primary_contrasts": 45,
+  "new_trading_policies_scored": 0,
+  "families": [
+    {
+      "id": "EN486",
+      "title": "Native evidence normalization",
+      "kind": "EVIDENCE_REPAIR",
+      "requires": [],
+      "cells": [
+        {
+          "id": "EN486:0001",
+          "parameters": {
+            "parser": "LEGACY"
+          }
+        },
+        {
+          "id": "EN486:0002",
+          "parameters": {
+            "parser": "DECLARED_SCHEMA"
+          }
+        },
+        {
+          "id": "EN486:0003",
+          "parameters": {
+            "parser": "STRICT_INTERVAL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN487",
+      "title": "Recorded-date source recomputation",
+      "kind": "LIFECYCLE_VALIDATION",
+      "requires": [
+        486
+      ],
+      "cells": [
+        {
+          "id": "EN487:0001",
+          "parameters": {
+            "source": "B"
+          }
+        },
+        {
+          "id": "EN487:0002",
+          "parameters": {
+            "source": "L"
+          }
+        },
+        {
+          "id": "EN487:0003",
+          "parameters": {
+            "source": "P21"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN488",
+      "title": "Physical economic uncertainty",
+      "kind": "ECONOMIC_VALIDITY",
+      "requires": [],
+      "cells": [
+        {
+          "id": "EN488:0001",
+          "parameters": {
+            "volume_basis": "RAW_UNITS"
+          }
+        },
+        {
+          "id": "EN488:0002",
+          "parameters": {
+            "volume_basis": "RAW_LOTS"
+          }
+        },
+        {
+          "id": "EN488:0003",
+          "parameters": {
+            "volume_basis": "VERIFIED_ONLY"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN489",
+      "title": "Thesis and expression separation",
+      "kind": "SOURCE_ARCHITECTURE",
+      "requires": [
+        486,
+        488
+      ],
+      "cells": [
+        {
+          "id": "EN489:0001",
+          "parameters": {
+            "policy": "LEGACY_COUPLED"
+          }
+        },
+        {
+          "id": "EN489:0002",
+          "parameters": {
+            "policy": "SEPARATED_B"
+          }
+        },
+        {
+          "id": "EN489:0003",
+          "parameters": {
+            "policy": "SEPARATED_P21"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN490",
+      "title": "Sparse asymmetric evidence",
+      "kind": "INFERENCE_DIAGNOSTIC",
+      "requires": [],
+      "cells": [
+        {
+          "id": "EN490:0001",
+          "parameters": {
+            "method": "LEGACY_SIGN_FLIP"
+          }
+        },
+        {
+          "id": "EN490:0002",
+          "parameters": {
+            "method": "LOSS_BOUND_PROFIT"
+          }
+        },
+        {
+          "id": "EN490:0003",
+          "parameters": {
+            "method": "BOUNDED_UTILITY_PAIR"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN491",
+      "title": "Actual affordable expression",
+      "kind": "EXPRESSION_POLICY",
+      "requires": [
+        488,
+        489
+      ],
+      "cells": [
+        {
+          "id": "EN491:0001",
+          "parameters": {
+            "route": "ORIGINAL"
+          }
+        },
+        {
+          "id": "EN491:0002",
+          "parameters": {
+            "route": "NEAREST_AFFORDABLE_ATM"
+          }
+        },
+        {
+          "id": "EN491:0003",
+          "parameters": {
+            "route": "FRICTION_PER_RESPONSE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN492",
+      "title": "Received-clock source orders",
+      "kind": "EXECUTION_POLICY",
+      "requires": [
+        486,
+        487,
+        488
+      ],
+      "cells": [
+        {
+          "id": "EN492:0001",
+          "parameters": {
+            "order": "SOURCE_LIMIT"
+          }
+        },
+        {
+          "id": "EN492:0002",
+          "parameters": {
+            "order": "FIRST_FRESH_ASK_LIMIT"
+          }
+        },
+        {
+          "id": "EN492:0003",
+          "parameters": {
+            "order": "ONE_REFRESH_SOURCE_CEILING"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN493",
+      "title": "Noncompeting source sleeves",
+      "kind": "PORTFOLIO_DIAGNOSTIC",
+      "requires": [
+        487,
+        488
+      ],
+      "cells": [
+        {
+          "id": "EN493:0001",
+          "parameters": {
+            "pair": "P21_L"
+          }
+        },
+        {
+          "id": "EN493:0002",
+          "parameters": {
+            "pair": "P21_B"
+          }
+        },
+        {
+          "id": "EN493:0003",
+          "parameters": {
+            "pair": "B_L"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN494",
+      "title": "Observe beyond funded orders",
+      "kind": "LEARNING_DIAGNOSTIC",
+      "requires": [
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN494:0001",
+          "parameters": {
+            "mask": "FUNDED_ONLY"
+          }
+        },
+        {
+          "id": "EN494:0002",
+          "parameters": {
+            "mask": "THESIS_INTENTS"
+          }
+        },
+        {
+          "id": "EN494:0003",
+          "parameters": {
+            "mask": "MATCHED_OPPORTUNITIES"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN495",
+      "title": "Received option information",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        486,
+        488,
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN495:0001",
+          "parameters": {
+            "input": "BASELINE"
+          }
+        },
+        {
+          "id": "EN495:0002",
+          "parameters": {
+            "input": "OWN_RESPONSE_RESIDUAL"
+          }
+        },
+        {
+          "id": "EN495:0003",
+          "parameters": {
+            "input": "PEER_EXCLUDING_STRIKE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN496",
+      "title": "Remaining flow information",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        486,
+        488,
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN496:0001",
+          "parameters": {
+            "input": "PRICE_RESPONSE"
+          }
+        },
+        {
+          "id": "EN496:0002",
+          "parameters": {
+            "input": "PRICE_PLUS_SAMPLED_OFI"
+          }
+        },
+        {
+          "id": "EN496:0003",
+          "parameters": {
+            "input": "PRICE_OFI_REPLENISHMENT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN497",
+      "title": "Cross-sectional lead",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        488,
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN497:0001",
+          "parameters": {
+            "basket": "DATED_WEIGHTED"
+          }
+        },
+        {
+          "id": "EN497:0002",
+          "parameters": {
+            "basket": "FIXED_FIT_START"
+          }
+        },
+        {
+          "id": "EN497:0003",
+          "parameters": {
+            "basket": "SECTOR_RESIDUAL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN498",
+      "title": "Received event surprise",
+      "kind": "CONDITIONAL_INFORMATION",
+      "requires": [
+        488,
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN498:0001",
+          "parameters": {
+            "event": "SCHEDULE_ONLY"
+          }
+        },
+        {
+          "id": "EN498:0002",
+          "parameters": {
+            "event": "AUTHENTICATED_SURPRISE"
+          }
+        },
+        {
+          "id": "EN498:0003",
+          "parameters": {
+            "event": "FIRST_RESPONSE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN499",
+      "title": "Supported management and risk",
+      "kind": "CONDITIONAL_MANAGEMENT",
+      "requires": [
+        487,
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN499:0001",
+          "parameters": {
+            "policy": "NATIVE"
+          }
+        },
+        {
+          "id": "EN499:0002",
+          "parameters": {
+            "policy": "ONE_VALUE_CHECK"
+          }
+        },
+        {
+          "id": "EN499:0003",
+          "parameters": {
+            "policy": "CHECK_AND_ONE_PAID_ADD"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN500",
+      "title": "Minimal prospective challenge",
+      "kind": "CONDITIONAL_INTEGRATION",
+      "requires": [
+        487,
+        488,
+        490
+      ],
+      "cells": [
+        {
+          "id": "EN500:0001",
+          "parameters": {
+            "identity": "AUDITED_P21"
+          }
+        },
+        {
+          "id": "EN500:0002",
+          "parameters": {
+            "identity": "AUDITED_L"
+          }
+        },
+        {
+          "id": "EN500:0003",
+          "parameters": {
+            "identity": "SIMPLEST_ELIGIBLE_COMPOSITION"
+          }
+        }
+      ]
+    }
+  ],
+  "not_fifteen_new_alphas": true,
+  "conditional_information_reopenings": [
+    495,
+    496,
+    497,
+    498
+  ]
+}
