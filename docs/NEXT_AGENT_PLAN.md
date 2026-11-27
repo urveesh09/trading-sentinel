@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN437_RESULT40 -->
+## EN437 research outcome
+
+Read docs/research/simulation/2026-11-27-expiry-en436/family-results/EN437.json. Intrinsic-time confirmation expanded decision coverage. Later fillable moves did not cover paid losses across both fills.
+
+Dev research only. No runtime configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN436_RESULT40 -->
 ## EN436 research outcome
 
