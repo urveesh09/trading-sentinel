@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND42_EVIDENCE_FREEZE -->
+## freeze native timing and input feasibility
+
+The sealed minute panels share zero NIFTY/SENSEX dates. The only exact native strike/clock case located for a selected earlier forecast is the NIFTY D40 gate-off intention on October 27. The quote, news and constituent prerequisites are tracked separately.
+
+Dev offline expiry research. No runtime settings, migrations, external publication or Production changes.
+
 <!-- EXPIRY_ROUND42_SECOND_FREEZE -->
 ## freeze bounded candle information and contract experiments
 
