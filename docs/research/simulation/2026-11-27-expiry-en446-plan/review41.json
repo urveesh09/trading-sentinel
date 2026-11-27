@@ -1,0 +1,466 @@
+{
+  "baseline": "172bb7ec",
+  "scope": "integrity, cash arithmetic, archived selector semantics and primary gate receipts; no new policy score",
+  "delivery_files_verified": 47,
+  "archive_sha256": "02c5e20857109de7b809e262dcf78afd3dc32c2469e63318cb71f90c71d084de",
+  "counts": {
+    "decoded_unique_archive_members": 172,
+    "mapped_evidence_files": 200,
+    "day_cash_checks": 109326,
+    "order_cash_checks": 104432,
+    "path_sum_checks": 842
+  },
+  "primary_model_windows": {
+    "ECONOMIC_CALIBRATION": 370
+  },
+  "failed_gate_checks": {
+    "both_positive": 351,
+    "five_funded_dates_each": 340,
+    "ten_campaigns_each": 365
+  },
+  "positive_both_fills_calibration_examples": [
+    {
+      "case": "NIFTY|EN439:0002",
+      "test_start": "2026-06-02",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": true,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 176076,
+          "funded_dates": 7,
+          "campaigns": 7
+        },
+        {
+          "net": 29833,
+          "funded_dates": 7,
+          "campaigns": 7
+        }
+      ]
+    },
+    {
+      "case": "NIFTY|EN439:0003",
+      "test_start": "2025-03-06",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 104495,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 92805,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "NIFTY|EN439:0003",
+      "test_start": "2026-04-28",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 51577,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 34693,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "NIFTY|EN439:0005",
+      "test_start": "2024-04-25",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 105908,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 84475,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "NIFTY|EN439:0006",
+      "test_start": "2024-04-25",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 105908,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 84475,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0001",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 117146,
+          "funded_dates": 2,
+          "campaigns": 3
+        },
+        {
+          "net": 129684,
+          "funded_dates": 2,
+          "campaigns": 3
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0001",
+      "test_start": "2026-06-11",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 53228,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 45835,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0002",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 95686,
+          "funded_dates": 2,
+          "campaigns": 3
+        },
+        {
+          "net": 127930,
+          "funded_dates": 2,
+          "campaigns": 3
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0002",
+      "test_start": "2026-06-11",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 53228,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 45835,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0003",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 213312,
+          "funded_dates": 3,
+          "campaigns": 5
+        },
+        {
+          "net": 181901,
+          "funded_dates": 3,
+          "campaigns": 4
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0003",
+      "test_start": "2026-06-11",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 53228,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 45835,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0003",
+      "test_start": "2026-09-24",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 104545,
+          "funded_dates": 4,
+          "campaigns": 8
+        },
+        {
+          "net": 64410,
+          "funded_dates": 4,
+          "campaigns": 7
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0004",
+      "test_start": "2026-06-11",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 53228,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 45835,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0005",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 175990,
+          "funded_dates": 1,
+          "campaigns": 2
+        },
+        {
+          "net": 162608,
+          "funded_dates": 1,
+          "campaigns": 2
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0005",
+      "test_start": "2026-06-11",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 53228,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 45835,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN439:0006",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 230753,
+          "funded_dates": 2,
+          "campaigns": 3
+        },
+        {
+          "net": 162608,
+          "funded_dates": 1,
+          "campaigns": 2
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN444:0002",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 59746,
+          "funded_dates": 1,
+          "campaigns": 1
+        },
+        {
+          "net": 70360,
+          "funded_dates": 1,
+          "campaigns": 1
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN444:0004",
+      "test_start": "2026-05-07",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 244499,
+          "funded_dates": 2,
+          "campaigns": 4
+        },
+        {
+          "net": 99204,
+          "funded_dates": 2,
+          "campaigns": 3
+        }
+      ]
+    },
+    {
+      "case": "SENSEX|EN444:0004",
+      "test_start": "2026-07-16",
+      "checks": {
+        "both_positive": true,
+        "five_funded_dates_each": false,
+        "ten_campaigns_each": false,
+        "no_unresolved": true
+      },
+      "calibration": [
+        {
+          "net": 18642,
+          "funded_dates": 4,
+          "campaigns": 4
+        },
+        {
+          "net": 29083,
+          "funded_dates": 4,
+          "campaigns": 4
+        }
+      ]
+    }
+  ],
+  "baseline_selector_reproducer": {
+    "predictions": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        200.0,
+        200.0
+      ]
+    ],
+    "archived_self_comparison": [],
+    "positive_vs_zero_reference": [
+      1
+    ],
+    "consequence": "time-contract baseline was cash, not a trading comparator; repair prospective comparisons, do not infer a rescued candidate"
+  },
+  "source_hashes": {
+    "forecast40.py": "0a2ec866cb0b7831eafafd86201b42eb17e0713e111204d2f869e3924c8009cf",
+    "wallet40.py": "6dc1dcd047f67b3c75f05b0bb9db865845e5a966623461320f2d72d534753432",
+    "REPORT.md": "12b87b0d67858108ae74a5e2ecb18174f6d4c8c2c8c4020b56772e021e0c78a7",
+    "ANATOMY.md": "288e79ed558cdd8fd07a29353ebcb5f86120805863f573c2a61c65fa7b4ea9e2",
+    "verification.json": "e2382d7d22e004e89cdbcfe43336d1a9724903c3657c4d7a30d766356f074878",
+    "delivery.json": "66f35c73222b2dc539c36f1c09de1303bc860955d011ee979a44877ce8cb1b82"
+  }
+}

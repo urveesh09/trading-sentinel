@@ -1,0 +1,794 @@
+{
+  "status": "PROPOSAL_NOT_SCORED",
+  "baseline": "172bb7ec",
+  "date": "2026-11-27",
+  "primary_variations": 88,
+  "families": [
+    {
+      "id": "EN446",
+      "title": "Corrected comparison and calibration schedule",
+      "stage": "REPAIR_DIAGNOSTIC",
+      "prerequisites": [],
+      "cells": [
+        {
+          "id": "EN446:0001",
+          "parameters": {
+            "parent": "EN439:0003",
+            "calibration_expiries": 10
+          }
+        },
+        {
+          "id": "EN446:0002",
+          "parameters": {
+            "parent": "EN439:0003",
+            "calibration_expiries": 20
+          }
+        },
+        {
+          "id": "EN446:0003",
+          "parameters": {
+            "parent": "EN439:0003",
+            "calibration_expiries": 30
+          }
+        },
+        {
+          "id": "EN446:0004",
+          "parameters": {
+            "parent": "EN444:0004",
+            "calibration_expiries": 10
+          }
+        },
+        {
+          "id": "EN446:0005",
+          "parameters": {
+            "parent": "EN444:0004",
+            "calibration_expiries": 20
+          }
+        },
+        {
+          "id": "EN446:0006",
+          "parameters": {
+            "parent": "EN444:0004",
+            "calibration_expiries": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN447",
+      "title": "Legal opportunity ceilings",
+      "stage": "ORACLE_DIAGNOSTIC",
+      "prerequisites": [
+        "EN446"
+      ],
+      "cells": [
+        {
+          "id": "EN447:0001",
+          "parameters": {
+            "source": "B",
+            "oracle": "LEGAL_EXIT"
+          }
+        },
+        {
+          "id": "EN447:0002",
+          "parameters": {
+            "source": "B",
+            "oracle": "LEGAL_SIDE_EXIT"
+          }
+        },
+        {
+          "id": "EN447:0003",
+          "parameters": {
+            "source": "ACTIVE",
+            "oracle": "LEGAL_EXIT"
+          }
+        },
+        {
+          "id": "EN447:0004",
+          "parameters": {
+            "source": "ACTIVE",
+            "oracle": "LEGAL_SIDE_EXIT"
+          }
+        },
+        {
+          "id": "EN447:0005",
+          "parameters": {
+            "source": "EN437_CENTRAL",
+            "oracle": "LEGAL_EXIT"
+          }
+        },
+        {
+          "id": "EN447:0006",
+          "parameters": {
+            "source": "EN437_CENTRAL",
+            "oracle": "LEGAL_SIDE_EXIT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN448",
+      "title": "Ordered path state",
+      "stage": "M_CANDIDATE",
+      "prerequisites": [
+        "EN446",
+        "EN447"
+      ],
+      "cells": [
+        {
+          "id": "EN448:0001",
+          "parameters": {
+            "lookback_minutes": 6,
+            "state": "ORDERED"
+          }
+        },
+        {
+          "id": "EN448:0002",
+          "parameters": {
+            "lookback_minutes": 6,
+            "state": "ORDER_REMOVED"
+          }
+        },
+        {
+          "id": "EN448:0003",
+          "parameters": {
+            "lookback_minutes": 12,
+            "state": "ORDERED"
+          }
+        },
+        {
+          "id": "EN448:0004",
+          "parameters": {
+            "lookback_minutes": 12,
+            "state": "ORDER_REMOVED"
+          }
+        },
+        {
+          "id": "EN448:0005",
+          "parameters": {
+            "lookback_minutes": 24,
+            "state": "ORDERED"
+          }
+        },
+        {
+          "id": "EN448:0006",
+          "parameters": {
+            "lookback_minutes": 24,
+            "state": "ORDER_REMOVED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN449",
+      "title": "Value-area acceptance or rejection",
+      "stage": "M_CANDIDATE",
+      "prerequisites": [
+        "EN446",
+        "EN447"
+      ],
+      "cells": [
+        {
+          "id": "EN449:0001",
+          "parameters": {
+            "transition": "ACCEPTANCE",
+            "episode_minutes": 5
+          }
+        },
+        {
+          "id": "EN449:0002",
+          "parameters": {
+            "transition": "ACCEPTANCE",
+            "episode_minutes": 10
+          }
+        },
+        {
+          "id": "EN449:0003",
+          "parameters": {
+            "transition": "ACCEPTANCE",
+            "episode_minutes": 20
+          }
+        },
+        {
+          "id": "EN449:0004",
+          "parameters": {
+            "transition": "REJECTION",
+            "episode_minutes": 5
+          }
+        },
+        {
+          "id": "EN449:0005",
+          "parameters": {
+            "transition": "REJECTION",
+            "episode_minutes": 10
+          }
+        },
+        {
+          "id": "EN449:0006",
+          "parameters": {
+            "transition": "REJECTION",
+            "episode_minutes": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN450",
+      "title": "Direction capture and premium erosion",
+      "stage": "M_CANDIDATE",
+      "prerequisites": [
+        "EN446",
+        "EN447"
+      ],
+      "cells": [
+        {
+          "id": "EN450:0001",
+          "parameters": {
+            "horizon_minutes": 10,
+            "heads": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN450:0002",
+          "parameters": {
+            "horizon_minutes": 10,
+            "heads": "INDEX_PLUS_RESIDUAL"
+          }
+        },
+        {
+          "id": "EN450:0003",
+          "parameters": {
+            "horizon_minutes": 20,
+            "heads": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN450:0004",
+          "parameters": {
+            "horizon_minutes": 20,
+            "heads": "INDEX_PLUS_RESIDUAL"
+          }
+        },
+        {
+          "id": "EN450:0005",
+          "parameters": {
+            "horizon_minutes": 40,
+            "heads": "INDEX_ONLY"
+          }
+        },
+        {
+          "id": "EN450:0006",
+          "parameters": {
+            "horizon_minutes": 40,
+            "heads": "INDEX_PLUS_RESIDUAL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN451",
+      "title": "Executable underlying-option lag",
+      "stage": "Q_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN447"
+      ],
+      "cells": [
+        {
+          "id": "EN451:0001",
+          "parameters": {
+            "maximum_quote_age_seconds": 1,
+            "cushion_C": 1
+          }
+        },
+        {
+          "id": "EN451:0002",
+          "parameters": {
+            "maximum_quote_age_seconds": 1,
+            "cushion_C": 2
+          }
+        },
+        {
+          "id": "EN451:0003",
+          "parameters": {
+            "maximum_quote_age_seconds": 2,
+            "cushion_C": 1
+          }
+        },
+        {
+          "id": "EN451:0004",
+          "parameters": {
+            "maximum_quote_age_seconds": 2,
+            "cushion_C": 2
+          }
+        },
+        {
+          "id": "EN451:0005",
+          "parameters": {
+            "maximum_quote_age_seconds": 5,
+            "cushion_C": 1
+          }
+        },
+        {
+          "id": "EN451:0006",
+          "parameters": {
+            "maximum_quote_age_seconds": 5,
+            "cushion_C": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN452",
+      "title": "Depletion or executed absorption",
+      "stage": "Q_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN447"
+      ],
+      "cells": [
+        {
+          "id": "EN452:0001",
+          "parameters": {
+            "window_seconds": 5,
+            "transition": "DEPLETION_FOLLOW"
+          }
+        },
+        {
+          "id": "EN452:0002",
+          "parameters": {
+            "window_seconds": 5,
+            "transition": "ABSORPTION_FADE"
+          }
+        },
+        {
+          "id": "EN452:0003",
+          "parameters": {
+            "window_seconds": 15,
+            "transition": "DEPLETION_FOLLOW"
+          }
+        },
+        {
+          "id": "EN452:0004",
+          "parameters": {
+            "window_seconds": 15,
+            "transition": "ABSORPTION_FADE"
+          }
+        },
+        {
+          "id": "EN452:0005",
+          "parameters": {
+            "window_seconds": 30,
+            "transition": "DEPLETION_FOLLOW"
+          }
+        },
+        {
+          "id": "EN452:0006",
+          "parameters": {
+            "window_seconds": 30,
+            "transition": "ABSORPTION_FADE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN453",
+      "title": "Nonlinear net payoff hurdle",
+      "stage": "M_CANDIDATE",
+      "prerequisites": [
+        "EN446",
+        "EN448",
+        "EN450"
+      ],
+      "cells": [
+        {
+          "id": "EN453:0001",
+          "parameters": {
+            "model": "REGULARIZED_HURDLE",
+            "features": "OLD_AGGREGATE"
+          }
+        },
+        {
+          "id": "EN453:0002",
+          "parameters": {
+            "model": "REGULARIZED_HURDLE",
+            "features": "ORDERED"
+          }
+        },
+        {
+          "id": "EN453:0003",
+          "parameters": {
+            "model": "REGULARIZED_HURDLE",
+            "features": "ORDERED_PREMIUM"
+          }
+        },
+        {
+          "id": "EN453:0004",
+          "parameters": {
+            "model": "SHALLOW_NONLINEAR_HURDLE",
+            "features": "OLD_AGGREGATE"
+          }
+        },
+        {
+          "id": "EN453:0005",
+          "parameters": {
+            "model": "SHALLOW_NONLINEAR_HURDLE",
+            "features": "ORDERED"
+          }
+        },
+        {
+          "id": "EN453:0006",
+          "parameters": {
+            "model": "SHALLOW_NONLINEAR_HURDLE",
+            "features": "ORDERED_PREMIUM"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN454",
+      "title": "Joint trade object",
+      "stage": "DOWNSTREAM_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN453"
+      ],
+      "cells": [
+        {
+          "id": "EN454:0001",
+          "parameters": {
+            "menu": "FIXED_ITM1_20",
+            "objective": "MEAN_NET"
+          }
+        },
+        {
+          "id": "EN454:0002",
+          "parameters": {
+            "menu": "FIXED_ITM1_20",
+            "objective": "MEAN_MINUS_QUARTER_ES20"
+          }
+        },
+        {
+          "id": "EN454:0003",
+          "parameters": {
+            "menu": "NEAR_10_20",
+            "objective": "MEAN_NET"
+          }
+        },
+        {
+          "id": "EN454:0004",
+          "parameters": {
+            "menu": "NEAR_10_20",
+            "objective": "MEAN_MINUS_QUARTER_ES20"
+          }
+        },
+        {
+          "id": "EN454:0005",
+          "parameters": {
+            "menu": "ALL_10_20_40",
+            "objective": "MEAN_NET"
+          }
+        },
+        {
+          "id": "EN454:0006",
+          "parameters": {
+            "menu": "ALL_10_20_40",
+            "objective": "MEAN_MINUS_QUARTER_ES20"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN455",
+      "title": "Value of waiting",
+      "stage": "DOWNSTREAM_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN453"
+      ],
+      "cells": [
+        {
+          "id": "EN455:0001",
+          "parameters": {
+            "maximum_wait_minutes": 3,
+            "waiting": "PRICE_ONLY"
+          }
+        },
+        {
+          "id": "EN455:0002",
+          "parameters": {
+            "maximum_wait_minutes": 3,
+            "waiting": "INFORMATION_VALUE"
+          }
+        },
+        {
+          "id": "EN455:0003",
+          "parameters": {
+            "maximum_wait_minutes": 6,
+            "waiting": "PRICE_ONLY"
+          }
+        },
+        {
+          "id": "EN455:0004",
+          "parameters": {
+            "maximum_wait_minutes": 6,
+            "waiting": "INFORMATION_VALUE"
+          }
+        },
+        {
+          "id": "EN455:0005",
+          "parameters": {
+            "maximum_wait_minutes": 12,
+            "waiting": "PRICE_ONLY"
+          }
+        },
+        {
+          "id": "EN455:0006",
+          "parameters": {
+            "maximum_wait_minutes": 12,
+            "waiting": "INFORMATION_VALUE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN456",
+      "title": "Campaign-level policy",
+      "stage": "DOWNSTREAM_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN448",
+        "EN450"
+      ],
+      "cells": [
+        {
+          "id": "EN456:0001",
+          "parameters": {
+            "policy": "STATIC_RULE_LIST",
+            "extra_turnover_penalty_C": 0
+          }
+        },
+        {
+          "id": "EN456:0002",
+          "parameters": {
+            "policy": "STATIC_RULE_LIST",
+            "extra_turnover_penalty_C": 1
+          }
+        },
+        {
+          "id": "EN456:0003",
+          "parameters": {
+            "policy": "TWO_STATE_RULE_LIST",
+            "extra_turnover_penalty_C": 0
+          }
+        },
+        {
+          "id": "EN456:0004",
+          "parameters": {
+            "policy": "TWO_STATE_RULE_LIST",
+            "extra_turnover_penalty_C": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN457",
+      "title": "Reachable continuation value",
+      "stage": "DOWNSTREAM_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN448"
+      ],
+      "cells": [
+        {
+          "id": "EN457:0001",
+          "parameters": {
+            "training": "DENSE",
+            "review_minutes": 2
+          }
+        },
+        {
+          "id": "EN457:0002",
+          "parameters": {
+            "training": "DENSE",
+            "review_minutes": 5
+          }
+        },
+        {
+          "id": "EN457:0003",
+          "parameters": {
+            "training": "SOURCE_IMPORTANCE",
+            "review_minutes": 2
+          }
+        },
+        {
+          "id": "EN457:0004",
+          "parameters": {
+            "training": "SOURCE_IMPORTANCE",
+            "review_minutes": 5
+          }
+        },
+        {
+          "id": "EN457:0005",
+          "parameters": {
+            "training": "EARLIER_POLICY_STATES",
+            "review_minutes": 2
+          }
+        },
+        {
+          "id": "EN457:0006",
+          "parameters": {
+            "training": "EARLIER_POLICY_STATES",
+            "review_minutes": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN458",
+      "title": "Fee-efficient batch sizing",
+      "stage": "DOWNSTREAM_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN453"
+      ],
+      "cells": [
+        {
+          "id": "EN458:0001",
+          "parameters": {
+            "lots": 1,
+            "admission": "POSITIVE_MEAN"
+          }
+        },
+        {
+          "id": "EN458:0002",
+          "parameters": {
+            "lots": 1,
+            "admission": "POSITIVE_CONSERVATIVE_ESTIMATE"
+          }
+        },
+        {
+          "id": "EN458:0003",
+          "parameters": {
+            "lots": 2,
+            "admission": "POSITIVE_MEAN"
+          }
+        },
+        {
+          "id": "EN458:0004",
+          "parameters": {
+            "lots": 2,
+            "admission": "POSITIVE_CONSERVATIVE_ESTIMATE"
+          }
+        },
+        {
+          "id": "EN458:0005",
+          "parameters": {
+            "lots": 3,
+            "admission": "POSITIVE_MEAN"
+          }
+        },
+        {
+          "id": "EN458:0006",
+          "parameters": {
+            "lots": 3,
+            "admission": "POSITIVE_CONSERVATIVE_ESTIMATE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN459",
+      "title": "Session and holding boundary",
+      "stage": "COVERAGE_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN448"
+      ],
+      "cells": [
+        {
+          "id": "EN459:0001",
+          "parameters": {
+            "entry_window": "0930_1130",
+            "hold_minutes": 20
+          }
+        },
+        {
+          "id": "EN459:0002",
+          "parameters": {
+            "entry_window": "0930_1130",
+            "hold_minutes": 40
+          }
+        },
+        {
+          "id": "EN459:0003",
+          "parameters": {
+            "entry_window": "1130_1300",
+            "hold_minutes": 20
+          }
+        },
+        {
+          "id": "EN459:0004",
+          "parameters": {
+            "entry_window": "1130_1300",
+            "hold_minutes": 40
+          }
+        },
+        {
+          "id": "EN459:0005",
+          "parameters": {
+            "entry_window": "1300_1505",
+            "hold_minutes": 20
+          }
+        },
+        {
+          "id": "EN459:0006",
+          "parameters": {
+            "entry_window": "1300_1505",
+            "hold_minutes": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "EN460",
+      "title": "Shared-wallet successor challenge",
+      "stage": "INTEGRATION_CONDITIONAL",
+      "prerequisites": [
+        "EN446",
+        "EN453",
+        "EN454",
+        "EN455",
+        "EN456",
+        "EN457",
+        "EN458",
+        "EN459"
+      ],
+      "cells": [
+        {
+          "id": "EN460:0001",
+          "parameters": {
+            "slots": 1,
+            "priority": "B_FIRST"
+          }
+        },
+        {
+          "id": "EN460:0002",
+          "parameters": {
+            "slots": 1,
+            "priority": "INCREMENTAL_NET"
+          }
+        },
+        {
+          "id": "EN460:0003",
+          "parameters": {
+            "slots": 1,
+            "priority": "RESERVED_5000"
+          }
+        },
+        {
+          "id": "EN460:0004",
+          "parameters": {
+            "slots": 2,
+            "priority": "B_FIRST"
+          }
+        },
+        {
+          "id": "EN460:0005",
+          "parameters": {
+            "slots": 2,
+            "priority": "INCREMENTAL_NET"
+          }
+        },
+        {
+          "id": "EN460:0006",
+          "parameters": {
+            "slots": 2,
+            "priority": "RESERVED_5000"
+          }
+        }
+      ]
+    }
+  ],
+  "caution": "Controls/stresses are separate. Prerequisites require completion/support, not automatic alpha. No cross-family Cartesian expansion."
+}
