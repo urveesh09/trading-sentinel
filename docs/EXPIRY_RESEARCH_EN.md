@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND41_R41_HELD_WAIT_POLICY_FREEZE -->
+## research: freeze EN455 EN456 and EN457 policy tests
+
+Information waiting uses earlier-only out-of-fold next-state values with original caps. Nested campaign rule search and continuation on fixed-source reachable states have separate support counts and frozen tests.
+
+Dev expiry research only. No runtime settings, migration, push or deployment.
+
 <!-- EXPIRY_ROUND41_R41_EN449 -->
 ## research: record EN449 acceptance and rejection outcomes
 
