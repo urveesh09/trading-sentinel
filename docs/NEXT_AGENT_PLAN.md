@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND43_GATE_RECOVERY -->
+## repair gate statistic integer overflow
+
+The first historical EN479 evaluation emitted an integer-square overflow warning. The rejected result stays local. The statistic now casts to float64 before squaring or multiplying, and the test includes an explicit large int32 fixture. The gate code and comparison policy were re-frozen before rerun.
+
+Dev offline expiry research. Local Git only. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND43_EN478 -->
 ## record EN478 source management contrasts
 

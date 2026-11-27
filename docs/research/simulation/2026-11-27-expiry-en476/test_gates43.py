@@ -36,3 +36,4 @@ class GateTests(unittest.TestCase):
     def test_exact_joint_event_rank(self):
         self.assertEqual(p_pair(np.ones((5,2))),1/32)
         self.assertEqual(p_pair(np.zeros((5,2))),1)
+        self.assertEqual(p_pair(np.full((5,2), 4_000_000, dtype=np.int32)),1/32)

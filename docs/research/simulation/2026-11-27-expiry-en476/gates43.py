@@ -27,6 +27,7 @@ def flips(n):
 
 
 def p_pair(outcomes):
+    outcomes=np.asarray(outcomes,dtype=np.float64)
     assert outcomes.shape[1] == 2
     normalizer=np.sqrt((outcomes**2).sum(axis=0))
     if (normalizer==0).any():
@@ -89,6 +90,7 @@ def path(net, funded, campaigns, unresolved, first=60, assess=True):
 
 def selected_test(outcomes, rng):
     # Sign flips preserve cross-fill and cross-gate dependence on each day.
+    outcomes=np.asarray(outcomes,dtype=np.float64)
     expected=np.sqrt((outcomes**2).sum(axis=1))
     expected[expected==0]=1.
     observed=(outcomes.sum(axis=1)/expected).min(axis=1)
@@ -166,7 +168,7 @@ def historical():
             history=[doc["days"][arm] for arm in ("ordinary","adverse")]
             dates=[r["day"] for r in history[0]]
             assert dates==[r["day"] for r in history[1]]
-            net=np.array([[round(r["net"]*100) for r in path] for path in history]).T
+            net=np.array([[round(r["net"]*100) for r in path] for path in history],dtype=np.int64).T
             campaigns=np.array([[len(r["groups"]) for r in path] for path in history]).T
             unresolved=np.array([[r["unresolved"] for r in path] for path in history]).T
             fired=path(net,campaigns>0,campaigns,unresolved)
