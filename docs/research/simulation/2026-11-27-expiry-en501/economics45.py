@@ -64,7 +64,7 @@ def period(index, lane):
 
 
 def thesis_count(tape, sp, config, setting):
-    with patch.object(P.R.L4,"spec_of",lambda _:sp), P.scope(tape,setting,config):
+    with patch.object(ENGINE.L4,"spec_of",lambda _:sp), P.scope(tape,setting,config):
         return len(market_plans(tape,"P21",setting))
 
 
@@ -75,7 +75,8 @@ def scan():
         for lane in LANES:
             rows = period(index,lane)
             out[index][lane] = dict(dates=len(rows), source_days=sum(bool(p) for _,_,p in rows),
-                                    source_intents=sum(len(p) for _,_,p in rows))
+                                    source_intents=sum(len(p) for _,_,p in rows),
+                                    market_theses=sum(thesis_count(t,sp,*config_rows()["P21"]) for t,sp,_ in rows))
     return out
 
 
@@ -222,14 +223,14 @@ def build(index):
 
 def main(command,index=None):
     if command == "freeze":
-        write(HERE/"economics-counts.json",scan())
+        write(HERE/"economics-v2-counts.json",scan())
         deps = [ROUND44/"common44.py", ROUND44/"economic44.py", ROUND44/"intent44.py",
                 ROUND44/"economics-freeze.json", ROUND44/"verification44.json",
                 OLD/"economics43.py", OLD/"economics-freeze.json", OLD/"sources43.json",
                 *(OLD/f"economics-{n}-P21.json" for n in INDICES), P.HERE/"engine34.py", P.HERE/"sources34.py"]
-        freeze("economics",[Path(__file__),HERE/"test_economics45.py",HERE/"economics-counts.json",*deps],setup())
+        freeze("economics-v2",[Path(__file__),HERE/"test_economics45.py",HERE/"economics-v2-counts.json",*deps],setup())
         return
-    seal = guard("economics")
+    seal = guard("economics-v2")
     assert seal == json.loads(json.dumps(setup())), "Frozen economics inputs changed"
     rows = build(index)
     # Both native expiry identity and physical lot/tick exist on the November

@@ -1,3 +1,10 @@
+<!-- EXPIRY_ROUND45_ECONOMICS_V2 -->
+## bind EN502 thesis diagnostic to engine
+
+Pre-score inspection corrected the thesis diagnostic to use the existing engine lot-spec hook. The non-monetary smoke now visits every thesis dispatcher lane. The original score policy, cost controls and inputs are unchanged. Use economics-v2-freeze.json for scoring.
+
+Dev offline expiry research, local Git. Rollback is a Dev revert. No runtime settings or migrations.
+
 <!-- EXPIRY_ROUND45_ECONOMICS_FREEZE -->
 ## freeze EN502 dated P21 controls
 
