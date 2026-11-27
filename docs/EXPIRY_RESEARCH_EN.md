@@ -1,3 +1,10 @@
+<!-- EXPIRY_EN436_445_MATCHED_CONTROL_FREEZE40 -->
+## Additional matched control freeze
+
+The supplemental registry binds three controls from the proposal. It uses matched eligible dates for EN438's single residual-off comparison, original safety with fixed or unconditional holds for EN441, and fresh cash at observed sale milestones for EN442. The primary results and family commits stand.
+
+Dev research only. No runtime, configuration, migration, push or deployment.
+
 <!-- EXPIRY_EN436_445_DELIVERY40 -->
 ## EN436–EN445 verified research delivery
 
