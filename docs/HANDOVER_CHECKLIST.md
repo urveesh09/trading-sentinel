@@ -1,3 +1,6 @@
+<!-- EN570_RESULT -->
+EN570 actual menus reopened a three-date NIFTY route pilot. Both alternative routes earned less than nearest observed on the same dates. No SENSEX route price study.
+
 <!-- EN569_RESULT -->
 The paired EN569 NIFTY failure-reversal arm beat original direction at both base arrivals. Three-tick slippage at .25s makes it negative. SENSEX paired evidence remains below the gate.
 

@@ -1,0 +1,1274 @@
+{
+  "batch": "G",
+  "family": "EN570",
+  "fidelity": "TRADE_BAR_PROXY",
+  "money_books_files": "ledgers-G.json",
+  "results": {
+    "NIFTY": {
+      "in|0.25s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          403518
+        ],
+        "bought": 17,
+        "break_even_incremental_round_trip": 37699,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 640886,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 17,
+        "closed_net": 640886,
+        "dates": 3,
+        "fees": 99464,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 317214,
+        "minus_best": 237368,
+        "minus_two": 57638,
+        "observed_marks": 7287,
+        "peak_risk": 984183,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 37370,
+            "net": 179730,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 28732,
+            "net": 403518,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 33362,
+            "net": 57638,
+            "open_lots": 0
+          }
+        },
+        "realized": 640886,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 8,
+          "ENTRY_NONFILL": 1,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 3
+        },
+        "same_clock_control": {
+          "common_buy_premium_delta": 2665650,
+          "common_buys": 10,
+          "common_closed": 10,
+          "common_fees_delta": 7472,
+          "common_net_delta": 593128,
+          "common_same_token": 0,
+          "delta_days": {
+            "NIFTY-2026-09-01": 161610,
+            "NIFTY-2026-10-27": 172698,
+            "NIFTY-2026-11-17": -115594
+          },
+          "intersection_days": 3,
+          "left_only": 7,
+          "near_same_strike": {
+            "count": 9,
+            "dates": 3,
+            "net_delta": null
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": 218714,
+          "right_only": 7,
+          "unresolved_days": []
+        },
+        "stale_or_unusable_marks": 182,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 2111850,
+          "common_buys": 14,
+          "common_closed": 14,
+          "common_fees_delta": 5381,
+          "common_net_delta": 189294,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -51887,
+            "NIFTY-2026-10-27": 5512,
+            "NIFTY-2026-11-17": -88789
+          },
+          "intersection_days": 3,
+          "left_only": 3,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 3,
+            "net_delta": 202663
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -135164,
+          "right_only": 4,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-11-17",
+          57638
+        ]
+      },
+      "in|0.25s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          398518
+        ],
+        "bought": 17,
+        "break_even_incremental_round_trip": 35688,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 606694,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 17,
+        "closed_net": 606694,
+        "dates": 3,
+        "fees": 116431,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 319214,
+        "minus_best": 208176,
+        "minus_two": 34446,
+        "observed_marks": 6988,
+        "peak_risk": 986183,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 43370,
+            "net": 173730,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 33732,
+            "net": 398518,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 39329,
+            "net": 34446,
+            "open_lots": 0
+          }
+        },
+        "realized": 606694,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 8,
+          "ENTRY_NONFILL": 1,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 3
+        },
+        "same_clock_control": {
+          "common_buy_premium_delta": 2665650,
+          "common_buys": 10,
+          "common_closed": 10,
+          "common_fees_delta": 7397,
+          "common_net_delta": 554203,
+          "common_same_token": 0,
+          "delta_days": {
+            "NIFTY-2026-09-01": 148960,
+            "NIFTY-2026-10-27": 161345,
+            "NIFTY-2026-11-17": -137976
+          },
+          "intersection_days": 3,
+          "left_only": 7,
+          "near_same_strike": {
+            "count": 9,
+            "dates": 3,
+            "net_delta": null
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": 172329,
+          "right_only": 7,
+          "unresolved_days": []
+        },
+        "stale_or_unusable_marks": 172,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 2111850,
+          "common_buys": 14,
+          "common_closed": 14,
+          "common_fees_delta": 5329,
+          "common_net_delta": 162371,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -61942,
+            "NIFTY-2026-10-27": 6512,
+            "NIFTY-2026-11-17": -111171
+          },
+          "intersection_days": 3,
+          "left_only": 3,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 3,
+            "net_delta": 185471
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -166601,
+          "right_only": 4,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-11-17",
+          34446
+        ]
+      },
+      "in|0.25s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          397022
+        ],
+        "bought": 17,
+        "break_even_incremental_round_trip": 35389,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 601607,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 17,
+        "closed_net": 601607,
+        "dates": 3,
+        "fees": 99418,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 319811,
+        "minus_best": 204585,
+        "minus_two": 32651,
+        "observed_marks": 6988,
+        "peak_risk": 985482,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 37366,
+            "net": 171934,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 28728,
+            "net": 397022,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 33324,
+            "net": 32651,
+            "open_lots": 0
+          }
+        },
+        "realized": 601607,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 8,
+          "ENTRY_NONFILL": 1,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 3
+        },
+        "same_clock_control": {
+          "common_buy_premium_delta": 2665650,
+          "common_buys": 10,
+          "common_closed": 10,
+          "common_fees_delta": 7402,
+          "common_net_delta": 554198,
+          "common_same_token": 0,
+          "delta_days": {
+            "NIFTY-2026-09-01": 148957,
+            "NIFTY-2026-10-27": 161346,
+            "NIFTY-2026-11-17": -137977
+          },
+          "intersection_days": 3,
+          "left_only": 7,
+          "near_same_strike": {
+            "count": 9,
+            "dates": 3,
+            "net_delta": null
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": 172326,
+          "right_only": 7,
+          "unresolved_days": []
+        },
+        "stale_or_unusable_marks": 172,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 2111850,
+          "common_buys": 14,
+          "common_closed": 14,
+          "common_fees_delta": 5331,
+          "common_net_delta": 162369,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -61943,
+            "NIFTY-2026-10-27": 6811,
+            "NIFTY-2026-11-17": -111173
+          },
+          "intersection_days": 3,
+          "left_only": 3,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 3,
+            "net_delta": 185470
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -166305,
+          "right_only": 4,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-11-17",
+          32651
+        ]
+      },
+      "in|3s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-09-01",
+          237198
+        ],
+        "bought": 18,
+        "break_even_incremental_round_trip": 26787,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 482167,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 18,
+        "closed_net": 482167,
+        "dates": 3,
+        "fees": 104783,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 314258,
+        "minus_best": 244969,
+        "minus_two": 41729,
+        "observed_marks": 7592,
+        "peak_risk": 988050,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 37427,
+            "net": 237198,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 34010,
+            "net": 203240,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 33346,
+            "net": 41729,
+            "open_lots": 0
+          }
+        },
+        "realized": 482167,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 8,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 3
+        },
+        "same_clock_control": {
+          "common_buy_premium_delta": 3354325,
+          "common_buys": 12,
+          "common_closed": 11,
+          "common_fees_delta": 8447,
+          "common_net_delta": 247978,
+          "common_same_token": 0,
+          "delta_days": {
+            "NIFTY-2026-09-01": 260266,
+            "NIFTY-2026-11-17": -17106
+          },
+          "intersection_days": 3,
+          "left_only": 6,
+          "near_same_strike": {
+            "count": 9,
+            "dates": 3,
+            "net_delta": null
+          },
+          "new_loss": [],
+          "new_profit": [
+            "NIFTY-2026-09-01"
+          ],
+          "paired_days": 2,
+          "paired_net": 243160,
+          "right_only": 4,
+          "unresolved_days": [
+            "NIFTY-2026-10-27"
+          ]
+        },
+        "stale_or_unusable_marks": 203,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 1936350,
+          "common_buys": 13,
+          "common_closed": 13,
+          "common_fees_delta": 4554,
+          "common_net_delta": -23729,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -46011,
+            "NIFTY-2026-10-27": -126324,
+            "NIFTY-2026-11-17": 9374
+          },
+          "intersection_days": 3,
+          "left_only": 5,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 3,
+            "net_delta": 3884
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -162961,
+          "right_only": 4,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-11-17",
+          41729
+        ]
+      },
+      "in|3s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-09-01",
+          231198
+        ],
+        "bought": 18,
+        "break_even_incremental_round_trip": 25697,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 462545,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 18,
+        "closed_net": 462545,
+        "dates": 3,
+        "fees": 122780,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 316258,
+        "minus_best": 231347,
+        "minus_two": 35729,
+        "observed_marks": 7588,
+        "peak_risk": 990050,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 43427,
+            "net": 231198,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 40007,
+            "net": 195618,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 39346,
+            "net": 35729,
+            "open_lots": 0
+          }
+        },
+        "realized": 462545,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 8,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 3
+        },
+        "same_clock_control": {
+          "common_buy_premium_delta": 2630225,
+          "common_buys": 11,
+          "common_closed": 10,
+          "common_fees_delta": 6949,
+          "common_net_delta": 363551,
+          "common_same_token": 0,
+          "delta_days": {
+            "NIFTY-2026-09-01": 220041,
+            "NIFTY-2026-11-17": -18106
+          },
+          "intersection_days": 3,
+          "left_only": 7,
+          "near_same_strike": {
+            "count": 9,
+            "dates": 3,
+            "net_delta": null
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 2,
+          "paired_net": 201935,
+          "right_only": 5,
+          "unresolved_days": [
+            "NIFTY-2026-10-27"
+          ]
+        },
+        "stale_or_unusable_marks": 203,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 1936350,
+          "common_buys": 13,
+          "common_closed": 13,
+          "common_fees_delta": 4554,
+          "common_net_delta": -23729,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -47633,
+            "NIFTY-2026-10-27": -126324,
+            "NIFTY-2026-11-17": 8374
+          },
+          "intersection_days": 3,
+          "left_only": 5,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 3,
+            "net_delta": 3884
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -165583,
+          "right_only": 4,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-11-17",
+          35729
+        ]
+      },
+      "in|3s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-09-01",
+          229406
+        ],
+        "bought": 18,
+        "break_even_incremental_round_trip": 25398,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 457167,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 18,
+        "closed_net": 457167,
+        "dates": 3,
+        "fees": 104758,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 316854,
+        "minus_best": 227761,
+        "minus_two": 33934,
+        "observed_marks": 7588,
+        "peak_risk": 989349,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 37419,
+            "net": 229406,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 33998,
+            "net": 193827,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 33341,
+            "net": 33934,
+            "open_lots": 0
+          }
+        },
+        "realized": 457167,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 8,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 3
+        },
+        "same_clock_control": {
+          "common_buy_premium_delta": 2630225,
+          "common_buys": 11,
+          "common_closed": 10,
+          "common_fees_delta": 6952,
+          "common_net_delta": 365498,
+          "common_same_token": 0,
+          "delta_days": {
+            "NIFTY-2026-09-01": 219390,
+            "NIFTY-2026-11-17": -19708
+          },
+          "intersection_days": 3,
+          "left_only": 7,
+          "near_same_strike": {
+            "count": 9,
+            "dates": 3,
+            "net_delta": null
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 2,
+          "paired_net": 199682,
+          "right_only": 5,
+          "unresolved_days": [
+            "NIFTY-2026-10-27"
+          ]
+        },
+        "stale_or_unusable_marks": 203,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 1936350,
+          "common_buys": 13,
+          "common_closed": 13,
+          "common_fees_delta": 4557,
+          "common_net_delta": -21782,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -47632,
+            "NIFTY-2026-10-27": -124377,
+            "NIFTY-2026-11-17": 8073
+          },
+          "intersection_days": 3,
+          "left_only": 5,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 3,
+            "net_delta": 5831
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -163936,
+          "right_only": 4,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-11-17",
+          33934
+        ]
+      },
+      "out|0.25s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          230820
+        ],
+        "bought": 17,
+        "break_even_incremental_round_trip": 24834,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 422172,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 17,
+        "closed_net": 422172,
+        "dates": 3,
+        "fees": 87428,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 167997,
+        "minus_best": 191352,
+        "minus_two": 18120,
+        "observed_marks": 4719,
+        "peak_risk": 356854,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 29330,
+            "net": 18120,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 26580,
+            "net": 230820,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 31518,
+            "net": 173232,
+            "open_lots": 0
+          }
+        },
+        "realized": 422172,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 1
+        },
+        "stale_or_unusable_marks": 185,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": -1294800,
+          "common_buys": 13,
+          "common_closed": 13,
+          "common_fees_delta": -3734,
+          "common_net_delta": -342716,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -213497,
+            "NIFTY-2026-10-27": -167186,
+            "NIFTY-2026-11-17": 26805
+          },
+          "intersection_days": 3,
+          "left_only": 4,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 3,
+            "net_delta": -342716
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -353878,
+          "right_only": 5,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-09-01",
+          18120
+        ]
+      },
+      "out|0.25s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          237173
+        ],
+        "bought": 17,
+        "break_even_incremental_round_trip": 25551,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 434365,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 17,
+        "closed_net": 434365,
+        "dates": 3,
+        "fees": 104485,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 170997,
+        "minus_best": 197192,
+        "minus_two": 24770,
+        "observed_marks": 4697,
+        "peak_risk": 357854,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 35355,
+            "net": 24770,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 31602,
+            "net": 237173,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 37528,
+            "net": 172422,
+            "open_lots": 0
+          }
+        },
+        "realized": 434365,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 1
+        },
+        "stale_or_unusable_marks": 187,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": -1294800,
+          "common_buys": 13,
+          "common_closed": 13,
+          "common_fees_delta": -3711,
+          "common_net_delta": -330714,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -210902,
+            "NIFTY-2026-10-27": -154833,
+            "NIFTY-2026-11-17": 26805
+          },
+          "intersection_days": 3,
+          "left_only": 4,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 3,
+            "net_delta": -330714
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -338930,
+          "right_only": 5,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-09-01",
+          24770
+        ]
+      },
+      "out|0.25s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          235676
+        ],
+        "bought": 17,
+        "break_even_incremental_round_trip": 25252,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 429281,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 17,
+        "closed_net": 429281,
+        "dates": 3,
+        "fees": 87469,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 171896,
+        "minus_best": 193605,
+        "minus_two": 22977,
+        "observed_marks": 4697,
+        "peak_risk": 356854,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 29348,
+            "net": 22977,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 26599,
+            "net": 235676,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 31522,
+            "net": 170628,
+            "open_lots": 0
+          }
+        },
+        "realized": 429281,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 1
+        },
+        "stale_or_unusable_marks": 187,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": -1294800,
+          "common_buys": 13,
+          "common_closed": 13,
+          "common_fees_delta": -3714,
+          "common_net_delta": -330711,
+          "common_same_token": 8,
+          "delta_days": {
+            "NIFTY-2026-09-01": -210900,
+            "NIFTY-2026-10-27": -154535,
+            "NIFTY-2026-11-17": 26804
+          },
+          "intersection_days": 3,
+          "left_only": 4,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 3,
+            "net_delta": -330711
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 3,
+          "paired_net": -338631,
+          "right_only": 5,
+          "unresolved_days": []
+        },
+        "wins": 3,
+        "worst": [
+          "NIFTY-2026-09-01",
+          22977
+        ]
+      },
+      "out|3s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-11-17",
+          58835
+        ],
+        "bought": 16,
+        "break_even_incremental_round_trip": 2384,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 213314,
+            "unresolved": 1
+          }
+        },
+        "campaigns": 15,
+        "closed_net": 35767,
+        "dates": 3,
+        "fees": 79340,
+        "funded": 3,
+        "losses": 1,
+        "max_drawdown": 155574,
+        "minus_best": -23068,
+        "minus_two": 0,
+        "observed_marks": 5102,
+        "peak_risk": 356854,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 29568,
+            "net": -23068,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 23782,
+            "net": 177547,
+            "open_lots": 1
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 5,
+            "fees": 25990,
+            "net": 58835,
+            "open_lots": 0
+          }
+        },
+        "realized": 213314,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 6,
+          "ENTRY_NONFILL": 1,
+          "UNRESOLVED_EXIT": 1
+        },
+        "stale_or_unusable_marks": 4449,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [
+          "NIFTY-2026-10-27"
+        ],
+        "versus_return": {
+          "common_buy_premium_delta": -1417975,
+          "common_buys": 14,
+          "common_closed": 13,
+          "common_fees_delta": -3893,
+          "common_net_delta": -271707,
+          "common_same_token": 7,
+          "delta_days": {
+            "NIFTY-2026-09-01": -306277,
+            "NIFTY-2026-11-17": 26480
+          },
+          "intersection_days": 3,
+          "left_only": 2,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 3,
+            "net_delta": -271707
+          },
+          "new_loss": [
+            "NIFTY-2026-09-01"
+          ],
+          "new_profit": [],
+          "paired_days": 2,
+          "paired_net": -279797,
+          "right_only": 3,
+          "unresolved_days": [
+            "NIFTY-2026-10-27"
+          ]
+        },
+        "wins": 1,
+        "worst": [
+          "NIFTY-2026-09-01",
+          -23068
+        ]
+      },
+      "out|3s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-11-17",
+          53835
+        ],
+        "bought": 16,
+        "break_even_incremental_round_trip": 4333,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 238539,
+            "unresolved": 1
+          }
+        },
+        "campaigns": 15,
+        "closed_net": 64992,
+        "dates": 3,
+        "fees": 94590,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 157574,
+        "minus_best": 11157,
+        "minus_two": 0,
+        "observed_marks": 4536,
+        "peak_risk": 357854,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 35318,
+            "net": 11157,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 28282,
+            "net": 173547,
+            "open_lots": 1
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 5,
+            "fees": 30990,
+            "net": 53835,
+            "open_lots": 0
+          }
+        },
+        "realized": 238539,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 1,
+          "UNRESOLVED_EXIT": 1
+        },
+        "stale_or_unusable_marks": 4445,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [
+          "NIFTY-2026-10-27"
+        ],
+        "versus_return": {
+          "common_buy_premium_delta": -1417975,
+          "common_buys": 13,
+          "common_closed": 12,
+          "common_fees_delta": -3973,
+          "common_net_delta": -313552,
+          "common_same_token": 6,
+          "delta_days": {
+            "NIFTY-2026-09-01": -267674,
+            "NIFTY-2026-11-17": 26480
+          },
+          "intersection_days": 3,
+          "left_only": 3,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 3,
+            "net_delta": -313552
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 2,
+          "paired_net": -241194,
+          "right_only": 4,
+          "unresolved_days": [
+            "NIFTY-2026-10-27"
+          ]
+        },
+        "wins": 2,
+        "worst": [
+          "NIFTY-2026-09-01",
+          11157
+        ]
+      },
+      "out|3s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-11-17",
+          53642
+        ],
+        "bought": 16,
+        "break_even_incremental_round_trip": 4244,
+        "by_year": {
+          "2026": {
+            "dates": 3,
+            "funded_dates": 3,
+            "realized": 234063,
+            "unresolved": 1
+          }
+        },
+        "campaigns": 15,
+        "closed_net": 63658,
+        "dates": 3,
+        "fees": 79067,
+        "funded": 3,
+        "losses": 0,
+        "max_drawdown": 158172,
+        "minus_best": 10016,
+        "minus_two": 0,
+        "observed_marks": 4536,
+        "peak_risk": 356854,
+        "per_date": {
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 29309,
+            "net": 10016,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 5,
+            "fees": 23775,
+            "net": 170405,
+            "open_lots": 1
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 5,
+            "fees": 25983,
+            "net": 53642,
+            "open_lots": 0
+          }
+        },
+        "realized": 234063,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 1,
+          "UNRESOLVED_EXIT": 1
+        },
+        "stale_or_unusable_marks": 4445,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [
+          "NIFTY-2026-10-27"
+        ],
+        "versus_return": {
+          "common_buy_premium_delta": -1417975,
+          "common_buys": 13,
+          "common_closed": 12,
+          "common_fees_delta": -3973,
+          "common_net_delta": -313552,
+          "common_same_token": 6,
+          "delta_days": {
+            "NIFTY-2026-09-01": -267022,
+            "NIFTY-2026-11-17": 27781
+          },
+          "intersection_days": 3,
+          "left_only": 3,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 3,
+            "net_delta": -313552
+          },
+          "new_loss": [],
+          "new_profit": [],
+          "paired_days": 2,
+          "paired_net": -239241,
+          "right_only": 4,
+          "unresolved_days": [
+            "NIFTY-2026-10-27"
+          ]
+        },
+        "wins": 2,
+        "worst": [
+          "NIFTY-2026-09-01",
+          10016
+        ]
+      }
+    }
+  },
+  "support": {
+    "NIFTY": {
+      "in": {
+        "actionable_dates": 3,
+        "changed": 280,
+        "changed_actionable": 15,
+        "covered_dates": 42,
+        "episodes": 15,
+        "new_excursions": 0,
+        "stage": "READY"
+      },
+      "out": {
+        "actionable_dates": 3,
+        "changed": 272,
+        "changed_actionable": 13,
+        "covered_dates": 42,
+        "episodes": 13,
+        "new_excursions": 0,
+        "stage": "READY"
+      }
+    },
+    "SENSEX": {
+      "in": {
+        "actionable_dates": 0,
+        "changed": 7,
+        "changed_actionable": 0,
+        "covered_dates": 3,
+        "episodes": 0,
+        "new_excursions": 0,
+        "stage": "DATA_BLOCKED"
+      },
+      "out": {
+        "actionable_dates": 0,
+        "changed": 10,
+        "changed_actionable": 0,
+        "covered_dates": 3,
+        "episodes": 0,
+        "new_excursions": 0,
+        "stage": "DATA_BLOCKED"
+      }
+    }
+  }
+}
