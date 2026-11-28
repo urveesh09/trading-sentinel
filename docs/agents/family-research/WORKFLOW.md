@@ -42,6 +42,9 @@
    new freezes and limits. A test of management cannot inherit an exit that
    silently overrides it. Do not add conditional families until their learning
    trigger actually occurs.
+   Test in batches of at most three families per tester run, each started
+   fresh from the checkpoint by the controlling session, with the validator
+   run once per batch ([VALIDATOR.md](VALIDATOR.md)).
 7. **Report and retain.** Save lessons, component effects, per-family outcomes,
    controls, trade cases, cash/risk/fees, changed populations, concentration,
    stress results and unchecked evidence. Update CURRENT_STATE and root guides

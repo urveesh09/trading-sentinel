@@ -13117,3 +13117,5 @@ producer will no longer create them.
 - Gold + WK-H per lot (2023 – Aug 2026): +₹8.17 lakh vs +₹6.42 lakh, worst month −₹28k vs −₹38.5k.
 - Forward-paper candidate only: about ₹5 lakh margin (unverified), about 4.7 futures orders a week. A Dev paper shadow and a deploy need the owner's word.
 - No runtime change; Production stays `826f0727`.
+
+FAMILY_TESTER_BATCHING_20261128: the 2026-11-28 EN554-EN563 tester run finished its 16 result commits in one Sonnet xhigh session that averaged ~400k context tokens per call (peak ~660k, 423 calls, no compaction) and exhausted the owner's 5-hour limit during validation. family-tester (Claude and Codex) now works in batches of at most three families per run, stops after a checkpoint, and runs family-validator once per batch; the Claude tester is effort high; validator relay runs use --autocompact 300k. The owner's main Claude controlling session launches each batch fresh from the checkpoint. See docs/agents/family-research/VALIDATOR.md. Verified with check_agents.py. Dev only, not pushed, not deployed. Pending: re-run family-validator for EN554-EN563 (results 1a3d0c76..58d17c72).

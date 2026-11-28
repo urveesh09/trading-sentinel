@@ -3,7 +3,7 @@
 Every family-tester, Codex or Claude, runs the Claude **family-validator**
 (`claude-opus-5-5`, medium, correctness only;
 [role](../../../.claude/agents/family-validator.md)) itself after it finishes a
-family. The owner never has to trigger it. A different model from the tester
+batch (at most three families, see below). The owner never has to trigger it. A different model from the tester
 gives an independent check, and medium effort keeps it cheap.
 
 ## How the tester invokes it
@@ -18,15 +18,30 @@ gives an independent check, and medium effort keeps it cheap.
 CLAUDE_CONFIG_DIR="$HOME/.claude-acct2" \
 node .agents/skills/claude-delegate/scripts/relay.mjs --brief <brief.txt> \
   --cd C:/Users/Urveesh/Desktop/trading-sentinel \
-  --model claude-opus-5-5 --effort medium --timeout 2h
+  --model claude-opus-5-5 --effort medium --autocompact 300k --timeout 2h
 ```
 
 PowerShell: `$env:CLAUDE_CONFIG_DIR = "$HOME\.claude-acct2"; node ...`.
-Use a fresh session per family, which keeps context small. Use
-`--session <sessionId>` only to re-check the same family after a fix. The relay
+Use a fresh session per batch, which keeps context small. Use
+`--session <sessionId>` only to re-check the same batch after a fix. The relay
 blocks `git commit` in the child, so in relay mode the validator leaves fixes
 uncommitted and the tester commits them (see below). Native Windows does not
 sandbox Claude's shell. Never point it at Production.
+
+## Batches and the controlling session
+
+Testing runs in batches of at most three families so no session's context
+grows large. A 10-family run in one session averaged 400k tokens of context
+per call, peaked at 660k, never compacted, and used up the owner's 5-hour
+limit. Asking an agent to "/compact" itself does not work: an agent cannot
+compact itself or its subagents. Fresh sessions per batch are the fix.
+
+The owner's **main controlling Claude session** coordinates: it launches one
+family-tester per batch (subagent, or the relay with `--autocompact 300k`),
+reads the batch report and checkpoint, then launches the next batch fresh
+from the checkpoint. The tester runs the validator once per batch and stops.
+Families that share one freeze or adapter stay in the same batch; the first
+batch may carry the shared freeze/parity commits.
 
 ## Handoff / brief
 
@@ -53,5 +68,5 @@ Return your verdict PASS / FIXED / FAIL and report as the role specifies.
 - **Validator unreachable** (`claude_unavailable`, timeout, empty report): the
   tester reports "validation pending" with the relay result path.
 
-Cap: at most two validator passes per family by default. Record the verdict,
+Cap: at most two validator passes per batch by default. Record the verdict,
 session id and relay result path in the checkpoint.
