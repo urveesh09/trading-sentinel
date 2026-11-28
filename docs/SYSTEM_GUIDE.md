@@ -1,3 +1,6 @@
+<!-- EN554_CARRY_VALIDATION -->
+Independent validation of the carried archives is recorded in CARRY_VALIDATION.md. The EN555-C result applies to the frozen first witness-eligible interpretation. The alternate ten-cue reading remains unpriced, EN554 remains reserved at its next date, and EN563 has no integration score.
+
 <!-- EN567_RESULT -->
 EN567 acceptance before a return reduced the loss under both base arrivals. Both acceptance subgroups lost money. Unknown-gap classification and SENSEX support remain explicit.
 
