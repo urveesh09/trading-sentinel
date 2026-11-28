@@ -1,0 +1,3455 @@
+{
+  "tick|efficient|adverse": {
+    "attempts": {
+      "ENTRY_NONFILL": 1
+    },
+    "attempts_total": 6,
+    "cash": 2965078,
+    "closed_campaigns": 5,
+    "confirmed_cash_delta": -34922,
+    "final_risk": {
+      "exit_reserve": 0,
+      "free": 2964280,
+      "gross_lot_loss": 35720,
+      "loss": 35720,
+      "open_cost": 0,
+      "pending": 0,
+      "pending_exit": 0,
+      "used": 35720
+    },
+    "gross_premium_flow": -9750,
+    "journal": {
+      "config": [
+        3000000,
+        1000000,
+        "FIFO_LOT",
+        1,
+        2360,
+        "ARCHIVED_PROXY",
+        "NFO"
+      ],
+      "journal": [
+        [
+          "buy_intent",
+          "B1",
+          "1",
+          1,
+          171436
+        ],
+        [
+          "buy_fill",
+          "B1",
+          1,
+          164125,
+          2434
+        ],
+        [
+          "sell_intent",
+          "S1",
+          "1",
+          1
+        ],
+        [
+          "sell_fill",
+          "S1",
+          1,
+          160225,
+          308,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B2",
+          "2",
+          1,
+          151602
+        ],
+        [
+          "buy_fill",
+          "B2",
+          1,
+          146250,
+          2426
+        ],
+        [
+          "sell_intent",
+          "S2",
+          "2",
+          1
+        ],
+        [
+          "sell_fill",
+          "S2",
+          1,
+          141700,
+          272,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B3",
+          "3",
+          1,
+          141523
+        ],
+        [
+          "buy_fill",
+          "B3",
+          1,
+          135200,
+          2421
+        ],
+        [
+          "sell_intent",
+          "S3",
+          "3",
+          1
+        ],
+        [
+          "sell_fill",
+          "S3",
+          1,
+          141050,
+          271,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B4",
+          "4",
+          1,
+          156154
+        ],
+        [
+          "cancel",
+          "B4"
+        ],
+        [
+          "buy_intent",
+          "B5",
+          "5",
+          1,
+          127867
+        ],
+        [
+          "buy_fill",
+          "B5",
+          1,
+          123825,
+          2416
+        ],
+        [
+          "sell_intent",
+          "S5",
+          "5",
+          1
+        ],
+        [
+          "sell_fill",
+          "S5",
+          1,
+          121225,
+          233,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B6",
+          "6",
+          1,
+          105431
+        ],
+        [
+          "buy_fill",
+          "B6",
+          1,
+          101075,
+          2406
+        ],
+        [
+          "sell_intent",
+          "S6",
+          "6",
+          1
+        ],
+        [
+          "sell_fill",
+          "S6",
+          1,
+          96525,
+          185,
+          2360
+        ]
+      ],
+      "suspended": false
+    },
+    "open_lots": 0,
+    "opening": 3000000,
+    "orders": [
+      {
+        "arrival": 46804.837984033,
+        "cash": 2833441,
+        "decision": 46801.837984033,
+        "exch": 46804,
+        "fees": 2434,
+        "key": "1",
+        "levels": [
+          [
+            2525,
+            65
+          ]
+        ],
+        "packet": 19139,
+        "premium": 164125,
+        "reason": null,
+        "recv": 46805.088024668,
+        "risk": 168919,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46809.835420612,
+        "cash": 2990998,
+        "decision": 46806.835420612,
+        "exch": 46809,
+        "fees": 2668,
+        "key": "1",
+        "levels": [
+          [
+            2465,
+            65
+          ]
+        ],
+        "packet": 19145,
+        "premium": 160225,
+        "reason": "BID_DIP",
+        "recv": 46809.838513195,
+        "risk": 9002,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46874.336775845,
+        "cash": 2842322,
+        "decision": 46871.336775845,
+        "exch": 46874,
+        "fees": 2426,
+        "key": "2",
+        "levels": [
+          [
+            2250,
+            65
+          ]
+        ],
+        "packet": 19308,
+        "premium": 146250,
+        "reason": null,
+        "recv": 46874.341926313,
+        "risk": 160038,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46879.087474866,
+        "cash": 2981390,
+        "decision": 46876.087474866,
+        "exch": 46879,
+        "fees": 2632,
+        "key": "2",
+        "levels": [
+          [
+            2180,
+            65
+          ]
+        ],
+        "packet": 19315,
+        "premium": 141700,
+        "reason": "BID_DIP",
+        "recv": 46879.342000306,
+        "risk": 18610,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46945.337563404,
+        "cash": 2843769,
+        "decision": 46942.337563404,
+        "exch": 46945,
+        "fees": 2421,
+        "key": "3",
+        "levels": [
+          [
+            2080,
+            65
+          ]
+        ],
+        "packet": 19415,
+        "premium": 135200,
+        "reason": null,
+        "recv": 46945.838447071,
+        "risk": 158591,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46952.090908736,
+        "cash": 2982188,
+        "decision": 46949.090908736,
+        "exch": 46952,
+        "fees": 2631,
+        "key": "3",
+        "levels": [
+          [
+            2170,
+            65
+          ]
+        ],
+        "packet": 19426,
+        "premium": 141050,
+        "reason": "BID_DIP",
+        "recv": 46952.095910742,
+        "risk": 18610,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 47025.340069809,
+        "cash": 2855947,
+        "decision": 47022.340069809,
+        "exch": 47024,
+        "fees": 2416,
+        "key": "5",
+        "levels": [
+          [
+            1905,
+            65
+          ]
+        ],
+        "packet": 19455,
+        "premium": 123825,
+        "reason": null,
+        "recv": 47025.346605442,
+        "risk": 147211,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47028.58579048,
+        "cash": 2974579,
+        "decision": 47025.58579048,
+        "exch": 47028,
+        "fees": 2593,
+        "key": "5",
+        "levels": [
+          [
+            1865,
+            65
+          ]
+        ],
+        "packet": 19461,
+        "premium": 121225,
+        "reason": "BID_DIP",
+        "recv": 47029.08616498,
+        "risk": 26219,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47093.092279421,
+        "cash": 2871098,
+        "decision": 47090.092279421,
+        "exch": 47093,
+        "fees": 2406,
+        "key": "6",
+        "levels": [
+          [
+            1555,
+            65
+          ]
+        ],
+        "packet": 19551,
+        "premium": 101075,
+        "reason": null,
+        "recv": 47093.388558944,
+        "risk": 132060,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47103.09699167,
+        "cash": 2965078,
+        "decision": 47100.09699167,
+        "exch": 47103,
+        "fees": 2545,
+        "key": "6",
+        "levels": [
+          [
+            1485,
+            65
+          ]
+        ],
+        "packet": 19565,
+        "premium": 96525,
+        "reason": "BID_DIP",
+        "recv": 47103.340616099,
+        "risk": 35720,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      }
+    ],
+    "realized_net": -34922,
+    "retained_cash": 2965078,
+    "risk_peak": 177124,
+    "sweep": 0,
+    "total_fees": 25172,
+    "trace": [
+      {
+        "arrival": 46804.837984033,
+        "cue": {
+          "anchor": 46800.838196592,
+          "clock": 46801.837984033,
+          "dip": 5,
+          "limit": 2600,
+          "packet": 19134,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46801.837984033,
+        "exit": {
+          "decided": 46806.835420612,
+          "reason": "BID_DIP"
+        },
+        "key": "1",
+        "limit": 2600,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46806.837984033
+      },
+      {
+        "arrival": 46874.336775845,
+        "cue": {
+          "anchor": 46870.834076781,
+          "clock": 46871.336775845,
+          "dip": 5,
+          "limit": 2295,
+          "packet": 19304,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46871.336775845,
+        "exit": {
+          "decided": 46876.087474866,
+          "reason": "BID_DIP"
+        },
+        "key": "2",
+        "limit": 2295,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46876.336775845
+      },
+      {
+        "arrival": 46945.337563404,
+        "cue": {
+          "anchor": 46941.838622141,
+          "clock": 46942.337563404,
+          "dip": 5,
+          "limit": 2140,
+          "packet": 19410,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46942.337563404,
+        "exit": {
+          "decided": 46949.090908736,
+          "reason": "BID_DIP"
+        },
+        "key": "3",
+        "limit": 2140,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46947.337563404
+      },
+      {
+        "arrival": 47016.839321618,
+        "cue": {
+          "anchor": 47012.841579346,
+          "clock": 47013.839321618,
+          "dip": 5,
+          "limit": 2365,
+          "packet": 19511,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 47013.839321618,
+        "key": "4",
+        "limit": 2365,
+        "lots": 1,
+        "result": "NONFILL",
+        "ttl": 47018.839321618
+      },
+      {
+        "arrival": 47025.340069809,
+        "cue": {
+          "anchor": 47022.091773891,
+          "clock": 47022.340069809,
+          "dip": 5,
+          "limit": 1930,
+          "packet": 19452,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47022.340069809,
+        "exit": {
+          "decided": 47025.58579048,
+          "reason": "BID_DIP"
+        },
+        "key": "5",
+        "limit": 1930,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47027.340069809
+      },
+      {
+        "arrival": 47093.092279421,
+        "cue": {
+          "anchor": 47089.094554035,
+          "clock": 47090.092279421,
+          "dip": 5,
+          "limit": 1585,
+          "packet": 19546,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47090.092279421,
+        "exit": {
+          "decided": 47100.09699167,
+          "reason": "BID_DIP"
+        },
+        "key": "6",
+        "limit": 1585,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47095.092279421
+      }
+    ]
+  },
+  "tick|efficient|ordinary": {
+    "attempts": {},
+    "attempts_total": 6,
+    "cash": 2955867,
+    "closed_campaigns": 6,
+    "confirmed_cash_delta": -44133,
+    "final_risk": {
+      "exit_reserve": 0,
+      "free": 2955867,
+      "gross_lot_loss": 44133,
+      "loss": 44133,
+      "open_cost": 0,
+      "pending": 0,
+      "pending_exit": 0,
+      "used": 44133
+    },
+    "gross_premium_flow": -13650,
+    "journal": {
+      "config": [
+        3000000,
+        1000000,
+        "FIFO_LOT",
+        1,
+        2360,
+        "ARCHIVED_PROXY",
+        "NFO"
+      ],
+      "journal": [
+        [
+          "buy_intent",
+          "B1",
+          "1",
+          1,
+          171436
+        ],
+        [
+          "buy_fill",
+          "B1",
+          1,
+          167375,
+          2435
+        ],
+        [
+          "sell_intent",
+          "S1",
+          "1",
+          1
+        ],
+        [
+          "sell_fill",
+          "S1",
+          1,
+          163800,
+          315,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B2",
+          "2",
+          1,
+          147375
+        ],
+        [
+          "buy_fill",
+          "B2",
+          1,
+          143650,
+          2425
+        ],
+        [
+          "sell_intent",
+          "S2",
+          "2",
+          1
+        ],
+        [
+          "sell_fill",
+          "S2",
+          1,
+          140400,
+          270,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B3",
+          "3",
+          1,
+          136320
+        ],
+        [
+          "buy_fill",
+          "B3",
+          1,
+          132600,
+          2420
+        ],
+        [
+          "sell_intent",
+          "S3",
+          "3",
+          1
+        ],
+        [
+          "sell_fill",
+          "S3",
+          1,
+          133900,
+          257,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B4",
+          "4",
+          1,
+          139247
+        ],
+        [
+          "buy_fill",
+          "B4",
+          1,
+          135525,
+          2421
+        ],
+        [
+          "sell_intent",
+          "S4",
+          "4",
+          1
+        ],
+        [
+          "sell_fill",
+          "S4",
+          1,
+          134875,
+          259,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B5",
+          "5",
+          1,
+          182166
+        ],
+        [
+          "buy_fill",
+          "B5",
+          1,
+          178100,
+          2440
+        ],
+        [
+          "sell_intent",
+          "S5",
+          "5",
+          1
+        ],
+        [
+          "sell_fill",
+          "S5",
+          1,
+          181025,
+          348,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B6",
+          "6",
+          2,
+          85923
+        ],
+        [
+          "buy_fill",
+          "B6",
+          2,
+          165750,
+          2435
+        ],
+        [
+          "sell_intent",
+          "S6",
+          "6",
+          2
+        ],
+        [
+          "sell_fill",
+          "S6",
+          2,
+          155350,
+          298,
+          2360
+        ]
+      ],
+      "suspended": false
+    },
+    "open_lots": 0,
+    "opening": 3000000,
+    "orders": [
+      {
+        "arrival": 46802.087984033,
+        "cash": 2830190,
+        "decision": 46801.837984033,
+        "exch": 46802,
+        "fees": 2435,
+        "key": "1",
+        "levels": [
+          [
+            2575,
+            65
+          ]
+        ],
+        "packet": 19135,
+        "premium": 167375,
+        "reason": null,
+        "recv": 46802.836612492,
+        "risk": 172170,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46805.338024668,
+        "cash": 2991315,
+        "decision": 46805.088024668,
+        "exch": 46805,
+        "fees": 2675,
+        "key": "1",
+        "levels": [
+          [
+            2520,
+            65
+          ]
+        ],
+        "packet": 19140,
+        "premium": 163800,
+        "reason": "BID_DIP",
+        "recv": 46805.840593635,
+        "risk": 8685,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46866.338752383,
+        "cash": 2845240,
+        "decision": 46866.088752383,
+        "exch": 46866,
+        "fees": 2425,
+        "key": "2",
+        "levels": [
+          [
+            2210,
+            65
+          ]
+        ],
+        "packet": 19229,
+        "premium": 143650,
+        "reason": null,
+        "recv": 46866.83497858,
+        "risk": 157120,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46871.337788116,
+        "cash": 2983010,
+        "decision": 46871.087788116,
+        "exch": 46871,
+        "fees": 2630,
+        "key": "2",
+        "levels": [
+          [
+            2160,
+            65
+          ]
+        ],
+        "packet": 19237,
+        "premium": 140400,
+        "reason": "BID_DIP",
+        "recv": 46871.834488186,
+        "risk": 16990,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46932.835738497,
+        "cash": 2847990,
+        "decision": 46932.585738497,
+        "exch": 46933,
+        "fees": 2420,
+        "key": "3",
+        "levels": [
+          [
+            2040,
+            65
+          ]
+        ],
+        "packet": 19398,
+        "premium": 132600,
+        "reason": null,
+        "recv": 46933.835808355,
+        "risk": 154370,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46936.08558141,
+        "cash": 2979273,
+        "decision": 46935.83558141,
+        "exch": 46936,
+        "fees": 2617,
+        "key": "3",
+        "levels": [
+          [
+            2060,
+            65
+          ]
+        ],
+        "packet": 19402,
+        "premium": 133900,
+        "reason": "BID_DIP",
+        "recv": 46936.83657144,
+        "risk": 20727,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46999.586649342,
+        "cash": 2841327,
+        "decision": 46999.336649342,
+        "exch": 46999,
+        "fees": 2421,
+        "key": "4",
+        "levels": [
+          [
+            2085,
+            65
+          ]
+        ],
+        "packet": 19419,
+        "premium": 135525,
+        "reason": null,
+        "recv": 47000.08683499,
+        "risk": 161033,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47004.589783727,
+        "cash": 2973583,
+        "decision": 47004.339783727,
+        "exch": 47004,
+        "fees": 2619,
+        "key": "4",
+        "levels": [
+          [
+            2075,
+            65
+          ]
+        ],
+        "packet": 19426,
+        "premium": 134875,
+        "reason": "BID_DIP",
+        "recv": 47005.086776367,
+        "risk": 26417,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47067.090456417,
+        "cash": 2793043,
+        "decision": 47066.840456417,
+        "exch": 47067,
+        "fees": 2440,
+        "key": "5",
+        "levels": [
+          [
+            2740,
+            65
+          ]
+        ],
+        "packet": 19588,
+        "premium": 178100,
+        "reason": null,
+        "recv": 47068.092543495,
+        "risk": 209317,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 47070.342513,
+        "cash": 2971360,
+        "decision": 47070.092513,
+        "exch": 47070,
+        "fees": 2708,
+        "key": "5",
+        "levels": [
+          [
+            2785,
+            65
+          ]
+        ],
+        "packet": 19592,
+        "premium": 181025,
+        "reason": "BID_DIP",
+        "recv": 47070.344033128,
+        "risk": 28640,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 47131.844541038,
+        "cash": 2803175,
+        "decision": 47131.594541038,
+        "exch": 47132,
+        "fees": 2435,
+        "key": "6",
+        "levels": [
+          [
+            1275,
+            130
+          ]
+        ],
+        "packet": 19605,
+        "premium": 165750,
+        "reason": null,
+        "recv": 47132.344578175,
+        "risk": 201545,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47133.591320491,
+        "cash": 2955867,
+        "decision": 47133.341320491,
+        "exch": 47133,
+        "fees": 2658,
+        "key": "6",
+        "levels": [
+          [
+            1195,
+            130
+          ]
+        ],
+        "packet": 19608,
+        "premium": 155350,
+        "reason": "BID_DIP",
+        "recv": 47134.09023076,
+        "risk": 44133,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      }
+    ],
+    "realized_net": -44133,
+    "retained_cash": 2955867,
+    "risk_peak": 210943,
+    "sweep": 0,
+    "total_fees": 30483,
+    "trace": [
+      {
+        "arrival": 46802.087984033,
+        "cue": {
+          "anchor": 46800.838196592,
+          "clock": 46801.837984033,
+          "dip": 5,
+          "limit": 2600,
+          "packet": 19134,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46801.837984033,
+        "exit": {
+          "decided": 46805.088024668,
+          "reason": "BID_DIP"
+        },
+        "key": "1",
+        "limit": 2600,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46804.087984033
+      },
+      {
+        "arrival": 46866.338752383,
+        "cue": {
+          "anchor": 46865.834979151,
+          "clock": 46866.088752383,
+          "dip": 5,
+          "limit": 2230,
+          "packet": 19228,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46866.088752383,
+        "exit": {
+          "decided": 46871.087788116,
+          "reason": "BID_DIP"
+        },
+        "key": "2",
+        "limit": 2230,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46868.338752383
+      },
+      {
+        "arrival": 46932.835738497,
+        "cue": {
+          "anchor": 46931.839224249,
+          "clock": 46932.585738497,
+          "dip": 5,
+          "limit": 2060,
+          "packet": 19396,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46932.585738497,
+        "exit": {
+          "decided": 46935.83558141,
+          "reason": "BID_DIP"
+        },
+        "key": "3",
+        "limit": 2060,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46934.835738497
+      },
+      {
+        "arrival": 46999.586649342,
+        "cue": {
+          "anchor": 46999.089571719,
+          "clock": 46999.336649342,
+          "dip": 5,
+          "limit": 2105,
+          "packet": 19418,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46999.336649342,
+        "exit": {
+          "decided": 47004.339783727,
+          "reason": "BID_DIP"
+        },
+        "key": "4",
+        "limit": 2105,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47001.586649342
+      },
+      {
+        "arrival": 47067.090456417,
+        "cue": {
+          "anchor": 47065.343847666,
+          "clock": 47066.840456417,
+          "dip": 5,
+          "limit": 2765,
+          "packet": 19587,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 47066.840456417,
+        "exit": {
+          "decided": 47070.092513,
+          "reason": "BID_DIP"
+        },
+        "key": "5",
+        "limit": 2765,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47069.090456417
+      },
+      {
+        "arrival": 47131.844541038,
+        "cue": {
+          "anchor": 47131.088587561,
+          "clock": 47131.594541038,
+          "dip": 5,
+          "limit": 1285,
+          "packet": 19604,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47131.594541038,
+        "exit": {
+          "decided": 47133.341320491,
+          "reason": "BID_DIP"
+        },
+        "key": "6",
+        "limit": 1285,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 47133.844541038
+      }
+    ]
+  },
+  "tick|one|adverse": {
+    "attempts": {
+      "ENTRY_NONFILL": 1
+    },
+    "attempts_total": 6,
+    "cash": 2965078,
+    "closed_campaigns": 5,
+    "confirmed_cash_delta": -34922,
+    "final_risk": {
+      "exit_reserve": 0,
+      "free": 2964280,
+      "gross_lot_loss": 35720,
+      "loss": 35720,
+      "open_cost": 0,
+      "pending": 0,
+      "pending_exit": 0,
+      "used": 35720
+    },
+    "gross_premium_flow": -9750,
+    "journal": {
+      "config": [
+        3000000,
+        1000000,
+        "FIFO_LOT",
+        1,
+        2360,
+        "ARCHIVED_PROXY",
+        "NFO"
+      ],
+      "journal": [
+        [
+          "buy_intent",
+          "B1",
+          "1",
+          1,
+          171436
+        ],
+        [
+          "buy_fill",
+          "B1",
+          1,
+          164125,
+          2434
+        ],
+        [
+          "sell_intent",
+          "S1",
+          "1",
+          1
+        ],
+        [
+          "sell_fill",
+          "S1",
+          1,
+          160225,
+          308,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B2",
+          "2",
+          1,
+          151602
+        ],
+        [
+          "buy_fill",
+          "B2",
+          1,
+          146250,
+          2426
+        ],
+        [
+          "sell_intent",
+          "S2",
+          "2",
+          1
+        ],
+        [
+          "sell_fill",
+          "S2",
+          1,
+          141700,
+          272,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B3",
+          "3",
+          1,
+          141523
+        ],
+        [
+          "buy_fill",
+          "B3",
+          1,
+          135200,
+          2421
+        ],
+        [
+          "sell_intent",
+          "S3",
+          "3",
+          1
+        ],
+        [
+          "sell_fill",
+          "S3",
+          1,
+          141050,
+          271,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B4",
+          "4",
+          1,
+          156154
+        ],
+        [
+          "cancel",
+          "B4"
+        ],
+        [
+          "buy_intent",
+          "B5",
+          "5",
+          1,
+          127867
+        ],
+        [
+          "buy_fill",
+          "B5",
+          1,
+          123825,
+          2416
+        ],
+        [
+          "sell_intent",
+          "S5",
+          "5",
+          1
+        ],
+        [
+          "sell_fill",
+          "S5",
+          1,
+          121225,
+          233,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B6",
+          "6",
+          1,
+          105431
+        ],
+        [
+          "buy_fill",
+          "B6",
+          1,
+          101075,
+          2406
+        ],
+        [
+          "sell_intent",
+          "S6",
+          "6",
+          1
+        ],
+        [
+          "sell_fill",
+          "S6",
+          1,
+          96525,
+          185,
+          2360
+        ]
+      ],
+      "suspended": false
+    },
+    "open_lots": 0,
+    "opening": 3000000,
+    "orders": [
+      {
+        "arrival": 46804.837984033,
+        "cash": 2833441,
+        "decision": 46801.837984033,
+        "exch": 46804,
+        "fees": 2434,
+        "key": "1",
+        "levels": [
+          [
+            2525,
+            65
+          ]
+        ],
+        "packet": 19139,
+        "premium": 164125,
+        "reason": null,
+        "recv": 46805.088024668,
+        "risk": 168919,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46809.835420612,
+        "cash": 2990998,
+        "decision": 46806.835420612,
+        "exch": 46809,
+        "fees": 2668,
+        "key": "1",
+        "levels": [
+          [
+            2465,
+            65
+          ]
+        ],
+        "packet": 19145,
+        "premium": 160225,
+        "reason": "BID_DIP",
+        "recv": 46809.838513195,
+        "risk": 9002,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46874.336775845,
+        "cash": 2842322,
+        "decision": 46871.336775845,
+        "exch": 46874,
+        "fees": 2426,
+        "key": "2",
+        "levels": [
+          [
+            2250,
+            65
+          ]
+        ],
+        "packet": 19308,
+        "premium": 146250,
+        "reason": null,
+        "recv": 46874.341926313,
+        "risk": 160038,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46879.087474866,
+        "cash": 2981390,
+        "decision": 46876.087474866,
+        "exch": 46879,
+        "fees": 2632,
+        "key": "2",
+        "levels": [
+          [
+            2180,
+            65
+          ]
+        ],
+        "packet": 19315,
+        "premium": 141700,
+        "reason": "BID_DIP",
+        "recv": 46879.342000306,
+        "risk": 18610,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46945.337563404,
+        "cash": 2843769,
+        "decision": 46942.337563404,
+        "exch": 46945,
+        "fees": 2421,
+        "key": "3",
+        "levels": [
+          [
+            2080,
+            65
+          ]
+        ],
+        "packet": 19415,
+        "premium": 135200,
+        "reason": null,
+        "recv": 46945.838447071,
+        "risk": 158591,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46952.090908736,
+        "cash": 2982188,
+        "decision": 46949.090908736,
+        "exch": 46952,
+        "fees": 2631,
+        "key": "3",
+        "levels": [
+          [
+            2170,
+            65
+          ]
+        ],
+        "packet": 19426,
+        "premium": 141050,
+        "reason": "BID_DIP",
+        "recv": 46952.095910742,
+        "risk": 18610,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 47025.340069809,
+        "cash": 2855947,
+        "decision": 47022.340069809,
+        "exch": 47024,
+        "fees": 2416,
+        "key": "5",
+        "levels": [
+          [
+            1905,
+            65
+          ]
+        ],
+        "packet": 19455,
+        "premium": 123825,
+        "reason": null,
+        "recv": 47025.346605442,
+        "risk": 147211,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47028.58579048,
+        "cash": 2974579,
+        "decision": 47025.58579048,
+        "exch": 47028,
+        "fees": 2593,
+        "key": "5",
+        "levels": [
+          [
+            1865,
+            65
+          ]
+        ],
+        "packet": 19461,
+        "premium": 121225,
+        "reason": "BID_DIP",
+        "recv": 47029.08616498,
+        "risk": 26219,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47093.092279421,
+        "cash": 2871098,
+        "decision": 47090.092279421,
+        "exch": 47093,
+        "fees": 2406,
+        "key": "6",
+        "levels": [
+          [
+            1555,
+            65
+          ]
+        ],
+        "packet": 19551,
+        "premium": 101075,
+        "reason": null,
+        "recv": 47093.388558944,
+        "risk": 132060,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47103.09699167,
+        "cash": 2965078,
+        "decision": 47100.09699167,
+        "exch": 47103,
+        "fees": 2545,
+        "key": "6",
+        "levels": [
+          [
+            1485,
+            65
+          ]
+        ],
+        "packet": 19565,
+        "premium": 96525,
+        "reason": "BID_DIP",
+        "recv": 47103.340616099,
+        "risk": 35720,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      }
+    ],
+    "realized_net": -34922,
+    "retained_cash": 2965078,
+    "risk_peak": 177124,
+    "sweep": 0,
+    "total_fees": 25172,
+    "trace": [
+      {
+        "arrival": 46804.837984033,
+        "cue": {
+          "anchor": 46800.838196592,
+          "clock": 46801.837984033,
+          "dip": 5,
+          "limit": 2600,
+          "packet": 19134,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46801.837984033,
+        "exit": {
+          "decided": 46806.835420612,
+          "reason": "BID_DIP"
+        },
+        "key": "1",
+        "limit": 2600,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46806.837984033
+      },
+      {
+        "arrival": 46874.336775845,
+        "cue": {
+          "anchor": 46870.834076781,
+          "clock": 46871.336775845,
+          "dip": 5,
+          "limit": 2295,
+          "packet": 19304,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46871.336775845,
+        "exit": {
+          "decided": 46876.087474866,
+          "reason": "BID_DIP"
+        },
+        "key": "2",
+        "limit": 2295,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46876.336775845
+      },
+      {
+        "arrival": 46945.337563404,
+        "cue": {
+          "anchor": 46941.838622141,
+          "clock": 46942.337563404,
+          "dip": 5,
+          "limit": 2140,
+          "packet": 19410,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46942.337563404,
+        "exit": {
+          "decided": 46949.090908736,
+          "reason": "BID_DIP"
+        },
+        "key": "3",
+        "limit": 2140,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46947.337563404
+      },
+      {
+        "arrival": 47016.839321618,
+        "cue": {
+          "anchor": 47012.841579346,
+          "clock": 47013.839321618,
+          "dip": 5,
+          "limit": 2365,
+          "packet": 19511,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 47013.839321618,
+        "key": "4",
+        "limit": 2365,
+        "lots": 1,
+        "result": "NONFILL",
+        "ttl": 47018.839321618
+      },
+      {
+        "arrival": 47025.340069809,
+        "cue": {
+          "anchor": 47022.091773891,
+          "clock": 47022.340069809,
+          "dip": 5,
+          "limit": 1930,
+          "packet": 19452,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47022.340069809,
+        "exit": {
+          "decided": 47025.58579048,
+          "reason": "BID_DIP"
+        },
+        "key": "5",
+        "limit": 1930,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47027.340069809
+      },
+      {
+        "arrival": 47093.092279421,
+        "cue": {
+          "anchor": 47089.094554035,
+          "clock": 47090.092279421,
+          "dip": 5,
+          "limit": 1585,
+          "packet": 19546,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47090.092279421,
+        "exit": {
+          "decided": 47100.09699167,
+          "reason": "BID_DIP"
+        },
+        "key": "6",
+        "limit": 1585,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47095.092279421
+      }
+    ]
+  },
+  "tick|one|ordinary": {
+    "attempts": {},
+    "attempts_total": 6,
+    "cash": 2961254,
+    "closed_campaigns": 6,
+    "confirmed_cash_delta": -38746,
+    "final_risk": {
+      "exit_reserve": 0,
+      "free": 2961254,
+      "gross_lot_loss": 38746,
+      "loss": 38746,
+      "open_cost": 0,
+      "pending": 0,
+      "pending_exit": 0,
+      "used": 38746
+    },
+    "gross_premium_flow": -8450,
+    "journal": {
+      "config": [
+        3000000,
+        1000000,
+        "FIFO_LOT",
+        1,
+        2360,
+        "ARCHIVED_PROXY",
+        "NFO"
+      ],
+      "journal": [
+        [
+          "buy_intent",
+          "B1",
+          "1",
+          1,
+          171436
+        ],
+        [
+          "buy_fill",
+          "B1",
+          1,
+          167375,
+          2435
+        ],
+        [
+          "sell_intent",
+          "S1",
+          "1",
+          1
+        ],
+        [
+          "sell_fill",
+          "S1",
+          1,
+          163800,
+          315,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B2",
+          "2",
+          1,
+          147375
+        ],
+        [
+          "buy_fill",
+          "B2",
+          1,
+          143650,
+          2425
+        ],
+        [
+          "sell_intent",
+          "S2",
+          "2",
+          1
+        ],
+        [
+          "sell_fill",
+          "S2",
+          1,
+          140400,
+          270,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B3",
+          "3",
+          1,
+          136320
+        ],
+        [
+          "buy_fill",
+          "B3",
+          1,
+          132600,
+          2420
+        ],
+        [
+          "sell_intent",
+          "S3",
+          "3",
+          1
+        ],
+        [
+          "sell_fill",
+          "S3",
+          1,
+          133900,
+          257,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B4",
+          "4",
+          1,
+          139247
+        ],
+        [
+          "buy_fill",
+          "B4",
+          1,
+          135525,
+          2421
+        ],
+        [
+          "sell_intent",
+          "S4",
+          "4",
+          1
+        ],
+        [
+          "sell_fill",
+          "S4",
+          1,
+          134875,
+          259,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B5",
+          "5",
+          1,
+          182166
+        ],
+        [
+          "buy_fill",
+          "B5",
+          1,
+          178100,
+          2440
+        ],
+        [
+          "sell_intent",
+          "S5",
+          "5",
+          1
+        ],
+        [
+          "sell_fill",
+          "S5",
+          1,
+          181025,
+          348,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B6",
+          "6",
+          1,
+          85923
+        ],
+        [
+          "buy_fill",
+          "B6",
+          1,
+          82875,
+          2397
+        ],
+        [
+          "sell_intent",
+          "S6",
+          "6",
+          1
+        ],
+        [
+          "sell_fill",
+          "S6",
+          1,
+          77675,
+          149,
+          2360
+        ]
+      ],
+      "suspended": false
+    },
+    "open_lots": 0,
+    "opening": 3000000,
+    "orders": [
+      {
+        "arrival": 46802.087984033,
+        "cash": 2830190,
+        "decision": 46801.837984033,
+        "exch": 46802,
+        "fees": 2435,
+        "key": "1",
+        "levels": [
+          [
+            2575,
+            65
+          ]
+        ],
+        "packet": 19135,
+        "premium": 167375,
+        "reason": null,
+        "recv": 46802.836612492,
+        "risk": 172170,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46805.338024668,
+        "cash": 2991315,
+        "decision": 46805.088024668,
+        "exch": 46805,
+        "fees": 2675,
+        "key": "1",
+        "levels": [
+          [
+            2520,
+            65
+          ]
+        ],
+        "packet": 19140,
+        "premium": 163800,
+        "reason": "BID_DIP",
+        "recv": 46805.840593635,
+        "risk": 8685,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46866.338752383,
+        "cash": 2845240,
+        "decision": 46866.088752383,
+        "exch": 46866,
+        "fees": 2425,
+        "key": "2",
+        "levels": [
+          [
+            2210,
+            65
+          ]
+        ],
+        "packet": 19229,
+        "premium": 143650,
+        "reason": null,
+        "recv": 46866.83497858,
+        "risk": 157120,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46871.337788116,
+        "cash": 2983010,
+        "decision": 46871.087788116,
+        "exch": 46871,
+        "fees": 2630,
+        "key": "2",
+        "levels": [
+          [
+            2160,
+            65
+          ]
+        ],
+        "packet": 19237,
+        "premium": 140400,
+        "reason": "BID_DIP",
+        "recv": 46871.834488186,
+        "risk": 16990,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 46932.835738497,
+        "cash": 2847990,
+        "decision": 46932.585738497,
+        "exch": 46933,
+        "fees": 2420,
+        "key": "3",
+        "levels": [
+          [
+            2040,
+            65
+          ]
+        ],
+        "packet": 19398,
+        "premium": 132600,
+        "reason": null,
+        "recv": 46933.835808355,
+        "risk": 154370,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46936.08558141,
+        "cash": 2979273,
+        "decision": 46935.83558141,
+        "exch": 46936,
+        "fees": 2617,
+        "key": "3",
+        "levels": [
+          [
+            2060,
+            65
+          ]
+        ],
+        "packet": 19402,
+        "premium": 133900,
+        "reason": "BID_DIP",
+        "recv": 46936.83657144,
+        "risk": 20727,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 46999.586649342,
+        "cash": 2841327,
+        "decision": 46999.336649342,
+        "exch": 46999,
+        "fees": 2421,
+        "key": "4",
+        "levels": [
+          [
+            2085,
+            65
+          ]
+        ],
+        "packet": 19419,
+        "premium": 135525,
+        "reason": null,
+        "recv": 47000.08683499,
+        "risk": 161033,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47004.589783727,
+        "cash": 2973583,
+        "decision": 47004.339783727,
+        "exch": 47004,
+        "fees": 2619,
+        "key": "4",
+        "levels": [
+          [
+            2075,
+            65
+          ]
+        ],
+        "packet": 19426,
+        "premium": 134875,
+        "reason": "BID_DIP",
+        "recv": 47005.086776367,
+        "risk": 26417,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47067.090456417,
+        "cash": 2793043,
+        "decision": 47066.840456417,
+        "exch": 47067,
+        "fees": 2440,
+        "key": "5",
+        "levels": [
+          [
+            2740,
+            65
+          ]
+        ],
+        "packet": 19588,
+        "premium": 178100,
+        "reason": null,
+        "recv": 47068.092543495,
+        "risk": 209317,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 47070.342513,
+        "cash": 2971360,
+        "decision": 47070.092513,
+        "exch": 47070,
+        "fees": 2708,
+        "key": "5",
+        "levels": [
+          [
+            2785,
+            65
+          ]
+        ],
+        "packet": 19592,
+        "premium": 181025,
+        "reason": "BID_DIP",
+        "recv": 47070.344033128,
+        "risk": 28640,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 65
+      },
+      {
+        "arrival": 47131.844541038,
+        "cash": 2886088,
+        "decision": 47131.594541038,
+        "exch": 47132,
+        "fees": 2397,
+        "key": "6",
+        "levels": [
+          [
+            1275,
+            65
+          ]
+        ],
+        "packet": 19605,
+        "premium": 82875,
+        "reason": null,
+        "recv": 47132.344578175,
+        "risk": 116272,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 65
+      },
+      {
+        "arrival": 47133.591320491,
+        "cash": 2961254,
+        "decision": 47133.341320491,
+        "exch": 47133,
+        "fees": 2509,
+        "key": "6",
+        "levels": [
+          [
+            1195,
+            65
+          ]
+        ],
+        "packet": 19608,
+        "premium": 77675,
+        "reason": "BID_DIP",
+        "recv": 47134.09023076,
+        "risk": 38746,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 65
+      }
+    ],
+    "realized_net": -38746,
+    "retained_cash": 2961254,
+    "risk_peak": 210943,
+    "sweep": 0,
+    "total_fees": 30296,
+    "trace": [
+      {
+        "arrival": 46802.087984033,
+        "cue": {
+          "anchor": 46800.838196592,
+          "clock": 46801.837984033,
+          "dip": 5,
+          "limit": 2600,
+          "packet": 19134,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46801.837984033,
+        "exit": {
+          "decided": 46805.088024668,
+          "reason": "BID_DIP"
+        },
+        "key": "1",
+        "limit": 2600,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46804.087984033
+      },
+      {
+        "arrival": 46866.338752383,
+        "cue": {
+          "anchor": 46865.834979151,
+          "clock": 46866.088752383,
+          "dip": 5,
+          "limit": 2230,
+          "packet": 19228,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46866.088752383,
+        "exit": {
+          "decided": 46871.087788116,
+          "reason": "BID_DIP"
+        },
+        "key": "2",
+        "limit": 2230,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46868.338752383
+      },
+      {
+        "arrival": 46932.835738497,
+        "cue": {
+          "anchor": 46931.839224249,
+          "clock": 46932.585738497,
+          "dip": 5,
+          "limit": 2060,
+          "packet": 19396,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46932.585738497,
+        "exit": {
+          "decided": 46935.83558141,
+          "reason": "BID_DIP"
+        },
+        "key": "3",
+        "limit": 2060,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 46934.835738497
+      },
+      {
+        "arrival": 46999.586649342,
+        "cue": {
+          "anchor": 46999.089571719,
+          "clock": 46999.336649342,
+          "dip": 5,
+          "limit": 2105,
+          "packet": 19418,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46999.336649342,
+        "exit": {
+          "decided": 47004.339783727,
+          "reason": "BID_DIP"
+        },
+        "key": "4",
+        "limit": 2105,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47001.586649342
+      },
+      {
+        "arrival": 47067.090456417,
+        "cue": {
+          "anchor": 47065.343847666,
+          "clock": 47066.840456417,
+          "dip": 5,
+          "limit": 2765,
+          "packet": 19587,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 47066.840456417,
+        "exit": {
+          "decided": 47070.092513,
+          "reason": "BID_DIP"
+        },
+        "key": "5",
+        "limit": 2765,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47069.090456417
+      },
+      {
+        "arrival": 47131.844541038,
+        "cue": {
+          "anchor": 47131.088587561,
+          "clock": 47131.594541038,
+          "dip": 5,
+          "limit": 1285,
+          "packet": 19604,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47131.594541038,
+        "exit": {
+          "decided": 47133.341320491,
+          "reason": "BID_DIP"
+        },
+        "key": "6",
+        "limit": 1285,
+        "lots": 1,
+        "result": "FUNDED",
+        "ttl": 47133.844541038
+      }
+    ]
+  },
+  "tick|two|adverse": {
+    "attempts": {
+      "ENTRY_NONFILL": 1
+    },
+    "attempts_total": 6,
+    "cash": 2953757,
+    "closed_campaigns": 5,
+    "confirmed_cash_delta": -46243,
+    "final_risk": {
+      "exit_reserve": 0,
+      "free": 2947441,
+      "gross_lot_loss": 52559,
+      "loss": 52559,
+      "open_cost": 0,
+      "pending": 0,
+      "pending_exit": 0,
+      "used": 52559
+    },
+    "gross_premium_flow": -19500,
+    "journal": {
+      "config": [
+        3000000,
+        1000000,
+        "FIFO_LOT",
+        1,
+        2360,
+        "ARCHIVED_PROXY",
+        "NFO"
+      ],
+      "journal": [
+        [
+          "buy_intent",
+          "B1",
+          "1",
+          2,
+          171436
+        ],
+        [
+          "buy_fill",
+          "B1",
+          2,
+          328250,
+          2508
+        ],
+        [
+          "sell_intent",
+          "S1",
+          "1",
+          2
+        ],
+        [
+          "sell_fill",
+          "S1",
+          2,
+          320450,
+          615,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B2",
+          "2",
+          2,
+          151602
+        ],
+        [
+          "buy_fill",
+          "B2",
+          2,
+          292500,
+          2492
+        ],
+        [
+          "sell_intent",
+          "S2",
+          "2",
+          2
+        ],
+        [
+          "sell_fill",
+          "S2",
+          2,
+          283400,
+          544,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B3",
+          "3",
+          2,
+          141523
+        ],
+        [
+          "buy_fill",
+          "B3",
+          2,
+          270400,
+          2482
+        ],
+        [
+          "sell_intent",
+          "S3",
+          "3",
+          2
+        ],
+        [
+          "sell_fill",
+          "S3",
+          2,
+          282100,
+          542,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B4",
+          "4",
+          2,
+          156154
+        ],
+        [
+          "cancel",
+          "B4"
+        ],
+        [
+          "buy_intent",
+          "B5",
+          "5",
+          2,
+          127867
+        ],
+        [
+          "buy_fill",
+          "B5",
+          2,
+          247650,
+          2472
+        ],
+        [
+          "sell_intent",
+          "S5",
+          "5",
+          2
+        ],
+        [
+          "sell_fill",
+          "S5",
+          2,
+          242450,
+          466,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B6",
+          "6",
+          2,
+          105431
+        ],
+        [
+          "buy_fill",
+          "B6",
+          2,
+          202150,
+          2451
+        ],
+        [
+          "sell_intent",
+          "S6",
+          "6",
+          2
+        ],
+        [
+          "sell_fill",
+          "S6",
+          2,
+          193050,
+          371,
+          2360
+        ]
+      ],
+      "suspended": false
+    },
+    "open_lots": 0,
+    "opening": 3000000,
+    "orders": [
+      {
+        "arrival": 46804.837984033,
+        "cash": 2669242,
+        "decision": 46801.837984033,
+        "exch": 46804,
+        "fees": 2508,
+        "key": "1",
+        "levels": [
+          [
+            2525,
+            130
+          ]
+        ],
+        "packet": 19139,
+        "premium": 328250,
+        "reason": null,
+        "recv": 46805.088024668,
+        "risk": 335478,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 46809.835420612,
+        "cash": 2986717,
+        "decision": 46806.835420612,
+        "exch": 46809,
+        "fees": 2975,
+        "key": "1",
+        "levels": [
+          [
+            2465,
+            130
+          ]
+        ],
+        "packet": 19145,
+        "premium": 320450,
+        "reason": "BID_DIP",
+        "recv": 46809.838513195,
+        "risk": 13283,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 46874.336775845,
+        "cash": 2691725,
+        "decision": 46871.336775845,
+        "exch": 46874,
+        "fees": 2492,
+        "key": "2",
+        "levels": [
+          [
+            2250,
+            130
+          ]
+        ],
+        "packet": 19308,
+        "premium": 292500,
+        "reason": null,
+        "recv": 46874.341926313,
+        "risk": 312995,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 46879.087474866,
+        "cash": 2972221,
+        "decision": 46876.087474866,
+        "exch": 46879,
+        "fees": 2904,
+        "key": "2",
+        "levels": [
+          [
+            2180,
+            130
+          ]
+        ],
+        "packet": 19315,
+        "premium": 283400,
+        "reason": "BID_DIP",
+        "recv": 46879.342000306,
+        "risk": 27779,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 46945.337563404,
+        "cash": 2699339,
+        "decision": 46942.337563404,
+        "exch": 46945,
+        "fees": 2482,
+        "key": "3",
+        "levels": [
+          [
+            2080,
+            130
+          ]
+        ],
+        "packet": 19415,
+        "premium": 270400,
+        "reason": null,
+        "recv": 46945.838447071,
+        "risk": 305381,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 46952.090908736,
+        "cash": 2978537,
+        "decision": 46949.090908736,
+        "exch": 46952,
+        "fees": 2902,
+        "key": "3",
+        "levels": [
+          [
+            2170,
+            130
+          ]
+        ],
+        "packet": 19426,
+        "premium": 282100,
+        "reason": "BID_DIP",
+        "recv": 46952.095910742,
+        "risk": 27779,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 47025.340069809,
+        "cash": 2728415,
+        "decision": 47022.340069809,
+        "exch": 47024,
+        "fees": 2472,
+        "key": "5",
+        "levels": [
+          [
+            1905,
+            130
+          ]
+        ],
+        "packet": 19455,
+        "premium": 247650,
+        "reason": null,
+        "recv": 47025.346605442,
+        "risk": 282621,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47028.58579048,
+        "cash": 2968039,
+        "decision": 47025.58579048,
+        "exch": 47028,
+        "fees": 2826,
+        "key": "5",
+        "levels": [
+          [
+            1865,
+            130
+          ]
+        ],
+        "packet": 19461,
+        "premium": 242450,
+        "reason": "BID_DIP",
+        "recv": 47029.08616498,
+        "risk": 38277,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47093.092279421,
+        "cash": 2763438,
+        "decision": 47090.092279421,
+        "exch": 47093,
+        "fees": 2451,
+        "key": "6",
+        "levels": [
+          [
+            1555,
+            130
+          ]
+        ],
+        "packet": 19551,
+        "premium": 202150,
+        "reason": null,
+        "recv": 47093.388558944,
+        "risk": 247598,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47103.09699167,
+        "cash": 2953757,
+        "decision": 47100.09699167,
+        "exch": 47103,
+        "fees": 2731,
+        "key": "6",
+        "levels": [
+          [
+            1485,
+            130
+          ]
+        ],
+        "packet": 19565,
+        "premium": 193050,
+        "reason": "BID_DIP",
+        "recv": 47103.340616099,
+        "risk": 52559,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      }
+    ],
+    "realized_net": -46243,
+    "retained_cash": 2953757,
+    "risk_peak": 347592,
+    "sweep": 0,
+    "total_fees": 26743,
+    "trace": [
+      {
+        "arrival": 46804.837984033,
+        "cue": {
+          "anchor": 46800.838196592,
+          "clock": 46801.837984033,
+          "dip": 5,
+          "limit": 2600,
+          "packet": 19134,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46801.837984033,
+        "exit": {
+          "decided": 46806.835420612,
+          "reason": "BID_DIP"
+        },
+        "key": "1",
+        "limit": 2600,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 46806.837984033
+      },
+      {
+        "arrival": 46874.336775845,
+        "cue": {
+          "anchor": 46870.834076781,
+          "clock": 46871.336775845,
+          "dip": 5,
+          "limit": 2295,
+          "packet": 19304,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46871.336775845,
+        "exit": {
+          "decided": 46876.087474866,
+          "reason": "BID_DIP"
+        },
+        "key": "2",
+        "limit": 2295,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 46876.336775845
+      },
+      {
+        "arrival": 46945.337563404,
+        "cue": {
+          "anchor": 46941.838622141,
+          "clock": 46942.337563404,
+          "dip": 5,
+          "limit": 2140,
+          "packet": 19410,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46942.337563404,
+        "exit": {
+          "decided": 46949.090908736,
+          "reason": "BID_DIP"
+        },
+        "key": "3",
+        "limit": 2140,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 46947.337563404
+      },
+      {
+        "arrival": 47016.839321618,
+        "cue": {
+          "anchor": 47012.841579346,
+          "clock": 47013.839321618,
+          "dip": 5,
+          "limit": 2365,
+          "packet": 19511,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 47013.839321618,
+        "key": "4",
+        "limit": 2365,
+        "lots": 2,
+        "result": "NONFILL",
+        "ttl": 47018.839321618
+      },
+      {
+        "arrival": 47025.340069809,
+        "cue": {
+          "anchor": 47022.091773891,
+          "clock": 47022.340069809,
+          "dip": 5,
+          "limit": 1930,
+          "packet": 19452,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47022.340069809,
+        "exit": {
+          "decided": 47025.58579048,
+          "reason": "BID_DIP"
+        },
+        "key": "5",
+        "limit": 1930,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 47027.340069809
+      },
+      {
+        "arrival": 47093.092279421,
+        "cue": {
+          "anchor": 47089.094554035,
+          "clock": 47090.092279421,
+          "dip": 5,
+          "limit": 1585,
+          "packet": 19546,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47090.092279421,
+        "exit": {
+          "decided": 47100.09699167,
+          "reason": "BID_DIP"
+        },
+        "key": "6",
+        "limit": 1585,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 47095.092279421
+      }
+    ]
+  },
+  "tick|two|ordinary": {
+    "attempts": {},
+    "attempts_total": 6,
+    "cash": 2950831,
+    "closed_campaigns": 6,
+    "confirmed_cash_delta": -49169,
+    "final_risk": {
+      "exit_reserve": 0,
+      "free": 2950556,
+      "gross_lot_loss": 49444,
+      "loss": 49444,
+      "open_cost": 0,
+      "pending": 0,
+      "pending_exit": 0,
+      "used": 49444
+    },
+    "gross_premium_flow": -16900,
+    "journal": {
+      "config": [
+        3000000,
+        1000000,
+        "FIFO_LOT",
+        1,
+        2360,
+        "ARCHIVED_PROXY",
+        "NFO"
+      ],
+      "journal": [
+        [
+          "buy_intent",
+          "B1",
+          "1",
+          2,
+          171436
+        ],
+        [
+          "buy_fill",
+          "B1",
+          2,
+          334750,
+          2511
+        ],
+        [
+          "sell_intent",
+          "S1",
+          "1",
+          2
+        ],
+        [
+          "sell_fill",
+          "S1",
+          2,
+          327600,
+          629,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B2",
+          "2",
+          2,
+          147375
+        ],
+        [
+          "buy_fill",
+          "B2",
+          2,
+          287300,
+          2489
+        ],
+        [
+          "sell_intent",
+          "S2",
+          "2",
+          2
+        ],
+        [
+          "sell_fill",
+          "S2",
+          2,
+          280800,
+          539,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B3",
+          "3",
+          2,
+          136320
+        ],
+        [
+          "buy_fill",
+          "B3",
+          2,
+          265200,
+          2479
+        ],
+        [
+          "sell_intent",
+          "S3",
+          "3",
+          2
+        ],
+        [
+          "sell_fill",
+          "S3",
+          2,
+          267800,
+          514,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B4",
+          "4",
+          2,
+          139247
+        ],
+        [
+          "buy_fill",
+          "B4",
+          2,
+          271050,
+          2482
+        ],
+        [
+          "sell_intent",
+          "S4",
+          "4",
+          2
+        ],
+        [
+          "sell_fill",
+          "S4",
+          2,
+          269750,
+          518,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B5",
+          "5",
+          2,
+          182166
+        ],
+        [
+          "buy_fill",
+          "B5",
+          2,
+          356200,
+          2520
+        ],
+        [
+          "sell_intent",
+          "S5",
+          "5",
+          2
+        ],
+        [
+          "sell_fill",
+          "S5",
+          2,
+          362050,
+          695,
+          2360
+        ],
+        [
+          "buy_intent",
+          "B6",
+          "6",
+          2,
+          85923
+        ],
+        [
+          "buy_fill",
+          "B6",
+          2,
+          165750,
+          2435
+        ],
+        [
+          "sell_intent",
+          "S6",
+          "6",
+          2
+        ],
+        [
+          "sell_fill",
+          "S6",
+          2,
+          155350,
+          298,
+          2360
+        ]
+      ],
+      "suspended": false
+    },
+    "open_lots": 0,
+    "opening": 3000000,
+    "orders": [
+      {
+        "arrival": 46802.087984033,
+        "cash": 2662739,
+        "decision": 46801.837984033,
+        "exch": 46802,
+        "fees": 2511,
+        "key": "1",
+        "levels": [
+          [
+            2575,
+            130
+          ]
+        ],
+        "packet": 19135,
+        "premium": 334750,
+        "reason": null,
+        "recv": 46802.836612492,
+        "risk": 341981,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 46805.338024668,
+        "cash": 2987350,
+        "decision": 46805.088024668,
+        "exch": 46805,
+        "fees": 2989,
+        "key": "1",
+        "levels": [
+          [
+            2520,
+            130
+          ]
+        ],
+        "packet": 19140,
+        "premium": 327600,
+        "reason": "BID_DIP",
+        "recv": 46805.840593635,
+        "risk": 12650,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 46866.338752383,
+        "cash": 2697561,
+        "decision": 46866.088752383,
+        "exch": 46866,
+        "fees": 2489,
+        "key": "2",
+        "levels": [
+          [
+            2210,
+            130
+          ]
+        ],
+        "packet": 19229,
+        "premium": 287300,
+        "reason": null,
+        "recv": 46866.83497858,
+        "risk": 307159,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 46871.337788116,
+        "cash": 2975462,
+        "decision": 46871.087788116,
+        "exch": 46871,
+        "fees": 2899,
+        "key": "2",
+        "levels": [
+          [
+            2160,
+            130
+          ]
+        ],
+        "packet": 19237,
+        "premium": 280800,
+        "reason": "BID_DIP",
+        "recv": 46871.834488186,
+        "risk": 24538,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 46932.835738497,
+        "cash": 2707783,
+        "decision": 46932.585738497,
+        "exch": 46933,
+        "fees": 2479,
+        "key": "3",
+        "levels": [
+          [
+            2040,
+            130
+          ]
+        ],
+        "packet": 19398,
+        "premium": 265200,
+        "reason": null,
+        "recv": 46933.835808355,
+        "risk": 296937,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 46936.08558141,
+        "cash": 2972709,
+        "decision": 46935.83558141,
+        "exch": 46936,
+        "fees": 2874,
+        "key": "3",
+        "levels": [
+          [
+            2060,
+            130
+          ]
+        ],
+        "packet": 19402,
+        "premium": 267800,
+        "reason": "BID_DIP",
+        "recv": 46936.83657144,
+        "risk": 27291,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 46999.586649342,
+        "cash": 2699177,
+        "decision": 46999.336649342,
+        "exch": 46999,
+        "fees": 2482,
+        "key": "4",
+        "levels": [
+          [
+            2085,
+            130
+          ]
+        ],
+        "packet": 19419,
+        "premium": 271050,
+        "reason": null,
+        "recv": 47000.08683499,
+        "risk": 305543,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47004.589783727,
+        "cash": 2966049,
+        "decision": 47004.339783727,
+        "exch": 47004,
+        "fees": 2878,
+        "key": "4",
+        "levels": [
+          [
+            2075,
+            130
+          ]
+        ],
+        "packet": 19426,
+        "premium": 269750,
+        "reason": "BID_DIP",
+        "recv": 47005.086776367,
+        "risk": 33951,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47067.090456417,
+        "cash": 2607329,
+        "decision": 47066.840456417,
+        "exch": 47067,
+        "fees": 2520,
+        "key": "5",
+        "levels": [
+          [
+            2740,
+            130
+          ]
+        ],
+        "packet": 19588,
+        "premium": 356200,
+        "reason": null,
+        "recv": 47068.092543495,
+        "risk": 397391,
+        "side": "BUY",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 47070.342513,
+        "cash": 2966324,
+        "decision": 47070.092513,
+        "exch": 47070,
+        "fees": 3055,
+        "key": "5",
+        "levels": [
+          [
+            2785,
+            130
+          ]
+        ],
+        "packet": 19592,
+        "premium": 362050,
+        "reason": "BID_DIP",
+        "recv": 47070.344033128,
+        "risk": 33951,
+        "side": "SELL",
+        "token": 11624194,
+        "units": 130
+      },
+      {
+        "arrival": 47131.844541038,
+        "cash": 2798139,
+        "decision": 47131.594541038,
+        "exch": 47132,
+        "fees": 2435,
+        "key": "6",
+        "levels": [
+          [
+            1275,
+            130
+          ]
+        ],
+        "packet": 19605,
+        "premium": 165750,
+        "reason": null,
+        "recv": 47132.344578175,
+        "risk": 206856,
+        "side": "BUY",
+        "token": 11624962,
+        "units": 130
+      },
+      {
+        "arrival": 47133.591320491,
+        "cash": 2950831,
+        "decision": 47133.341320491,
+        "exch": 47133,
+        "fees": 2658,
+        "key": "6",
+        "levels": [
+          [
+            1195,
+            130
+          ]
+        ],
+        "packet": 19608,
+        "premium": 155350,
+        "reason": "BID_DIP",
+        "recv": 47134.09023076,
+        "risk": 49444,
+        "side": "SELL",
+        "token": 11624962,
+        "units": 130
+      }
+    ],
+    "realized_net": -49169,
+    "retained_cash": 2950831,
+    "risk_peak": 403003,
+    "sweep": 0,
+    "total_fees": 32269,
+    "trace": [
+      {
+        "arrival": 46802.087984033,
+        "cue": {
+          "anchor": 46800.838196592,
+          "clock": 46801.837984033,
+          "dip": 5,
+          "limit": 2600,
+          "packet": 19134,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46801.837984033,
+        "exit": {
+          "decided": 46805.088024668,
+          "reason": "BID_DIP"
+        },
+        "key": "1",
+        "limit": 2600,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 46804.087984033
+      },
+      {
+        "arrival": 46866.338752383,
+        "cue": {
+          "anchor": 46865.834979151,
+          "clock": 46866.088752383,
+          "dip": 5,
+          "limit": 2230,
+          "packet": 19228,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46866.088752383,
+        "exit": {
+          "decided": 46871.087788116,
+          "reason": "BID_DIP"
+        },
+        "key": "2",
+        "limit": 2230,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 46868.338752383
+      },
+      {
+        "arrival": 46932.835738497,
+        "cue": {
+          "anchor": 46931.839224249,
+          "clock": 46932.585738497,
+          "dip": 5,
+          "limit": 2060,
+          "packet": 19396,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 46932.585738497,
+        "exit": {
+          "decided": 46935.83558141,
+          "reason": "BID_DIP"
+        },
+        "key": "3",
+        "limit": 2060,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 46934.835738497
+      },
+      {
+        "arrival": 46999.586649342,
+        "cue": {
+          "anchor": 46999.089571719,
+          "clock": 46999.336649342,
+          "dip": 5,
+          "limit": 2105,
+          "packet": 19418,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 46999.336649342,
+        "exit": {
+          "decided": 47004.339783727,
+          "reason": "BID_DIP"
+        },
+        "key": "4",
+        "limit": 2105,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 47001.586649342
+      },
+      {
+        "arrival": 47067.090456417,
+        "cue": {
+          "anchor": 47065.343847666,
+          "clock": 47066.840456417,
+          "dip": 5,
+          "limit": 2765,
+          "packet": 19587,
+          "reason": "tick",
+          "token": 11624194
+        },
+        "decision": 47066.840456417,
+        "exit": {
+          "decided": 47070.092513,
+          "reason": "BID_DIP"
+        },
+        "key": "5",
+        "limit": 2765,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 47069.090456417
+      },
+      {
+        "arrival": 47131.844541038,
+        "cue": {
+          "anchor": 47131.088587561,
+          "clock": 47131.594541038,
+          "dip": 5,
+          "limit": 1285,
+          "packet": 19604,
+          "reason": "tick",
+          "token": 11624962
+        },
+        "decision": 47131.594541038,
+        "exit": {
+          "decided": 47133.341320491,
+          "reason": "BID_DIP"
+        },
+        "key": "6",
+        "limit": 1285,
+        "lots": 2,
+        "result": "FUNDED",
+        "ttl": 47133.844541038
+      }
+    ]
+  }
+}
