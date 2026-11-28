@@ -1,3 +1,10 @@
+<!-- EN529_RESULT49 -->
+## EN529 received-depth follow-up result
+
+Bid and spread-aware exits aliased on the 84 matched cohort instances. Early deterioration exits cut some large gains.
+See docs/research/simulation/2026-11-28-expiry-en553/EN529.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN527_RESULT49 -->
 ## EN527 received-depth follow-up result
 
