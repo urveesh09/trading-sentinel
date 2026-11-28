@@ -24,6 +24,20 @@ Verified in Dev on base 0f00576a (tester checks; **no validator verdict**):
 * Freezes made before this change bind the old engine file hashes. Verify
   those studies from their own commits.
 
+### Fix before any family freeze: U is the double (K + C) - P
+
+The first extension commit (2d8af1ca) emitted U as exact paise / 100. The EN574
+Day-0 witness then matched every break but only 35 of 42 dates: 7 first
+returns came earlier. Each is an exact tie (U equal to the edge in paise). The
+frozen witness was computed as the double (K + C) - P, whose rounding of about
+1e-11 rupee made those ties read as not yet returned. K + (C - P), paise / 100
+and exact paise each miss the same 7 dates; (K + C) - P matches all 42.
+
+U's close is now that left-to-right double; `round(close * 100)` still gives
+exact paise, and a policy declares which it compares. This changes only the
+parity tape. After the fix: 30 old and 12 parity tests pass, both parity gates
+pass, and the 3,816-book digest is unchanged.
+
 Dev research on branch codex/production-correction-hedge-p0. The parent of
 this work was 585b022f. See git log for this package's delivery commit.
 The [plan](PLAN.md) covers scope and rollback. To run a family, follow

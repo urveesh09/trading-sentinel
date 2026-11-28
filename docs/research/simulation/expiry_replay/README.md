@@ -155,7 +155,10 @@ session, with `native_seconds` 1, `availability_lag` 1 and no future. A
 
 * `view.spot` is U(e) = K + CE - PE from positive-volume closes aged 0 or 1 s.
   It is **close-only**: open, high and low are None and it cannot be
-  aggregated. U(e) is visible from e+1.
+  aggregated. U(e) is visible from e+1. Its close is the double
+  (K + CE) - PE evaluated left to right; `round(close * 100)` is the exact
+  value in paise. The two readings differ only against an exactly tying price,
+  so a policy must declare which it compares.
 * `view.parity` gives the strike, the 09:15 one-minute index open in paise and
   the two strike-K tokens from 09:16:00; before that it is None.
 * `view.minute_index` is the one-minute index token. Ask for it at width 60;

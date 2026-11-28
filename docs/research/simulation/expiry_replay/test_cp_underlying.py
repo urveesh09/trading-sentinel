@@ -90,7 +90,15 @@ class Underlying(Fixture):
         for bar in tape.raw[tape.spot]:
             self.assertEqual((bar.open, bar.high, bar.low, bar.volume, bar.start), (None,) * 4 + (bar.end - 1,))
         self.assertEqual(BarView(tape, 33305, 1, True).latest(tape.spot).end, 33304)
+        self.assertEqual(tape.parity["open"], 105.0)
         self.assertEqual(BarView(tape, 33306, 1, True).latest(tape.spot).end, 33305)
+
+    def test_underlying_is_the_left_to_right_double(self):
+        # (100 + 0.35) - 0.2 and 100 + (0.35 - 0.2) are different doubles.
+        rows = legs_and_minutes() + [option(100, "CE", 33380, 0.35), option(100, "PE", 33380, 0.2)]
+        value = self.tape(rows).raw[1][-1].close
+        self.assertEqual((value, round(value * 100)), ((100 + 0.35) - 0.2, 10015))
+        self.assertNotEqual(value, 100.15)
 
     def test_strike_needs_both_legs_before_0916_and_ties_go_lower(self):
         rows = legs_and_minutes()

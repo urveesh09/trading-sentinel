@@ -6,6 +6,10 @@ bar ending at e, else the one ending at e-1. U is close-only: it has no open,
 high or low and cannot be aggregated. With the one-second availability lag,
 U(e) is visible from e+1.
 
+U's close is the double (K + C) - P of the stored source doubles, evaluated left
+to right. round(close * 100) gives its exact value in paise. The two readings
+differ only when comparing U with another price that ties it exactly.
+
 The lane reads a mixed snapshot holding one expiry's 1 s option rows and that
 day's one-minute index rows. Any other row is refused, so a native 1 s index
 cannot reach a policy. The one-minute index keeps its own 60 s width and is
@@ -112,16 +116,18 @@ def choose_strike(options, open_paise):
     return min(eligible, key=lambda k: (abs(paise(k) - open_paise), k)), eligible
 
 
-def parity_series(call, put, strike_paise):
-    """Ascending {bar-end second: U in paise} from closes aged zero or one second."""
-    c = {bar.end: paise(bar.close) for bar in call if traded(bar)}
-    p = {bar.end: paise(bar.close) for bar in put if traded(bar)}
+def parity_series(call, put, strike):
+    """Ascending {bar-end second: (strike + C) - P} from closes aged zero or one second."""
+    c = {bar.end: bar.close for bar in call if traded(bar)}
+    p = {bar.end: bar.close for bar in put if traded(bar)}
+    for price in (strike, *c.values(), *p.values()):
+        paise(price)  # refuse a source price that is not on a paisa grid
     series = {}
     for end in sorted({e + age for e in (*c, *p) for age in (0, 1)}):
         calls = c.get(end, c.get(end - 1))
         puts = p.get(end, p.get(end - 1))
         if calls is not None and puts is not None:
-            value = strike_paise + calls - puts
+            value = strike + calls - puts
             if value <= 0:
                 raise ValueError("Parity underlying is not positive")
             series[end] = value
@@ -154,11 +160,11 @@ class ParityBarTape(BarTape):
             self.meta[token] = dict(type=key[1], expiry=spec.date, strike=key[0])
             self.raw[token] = options[key]
         ce, pe = tokens[strike, "CE"], tokens[strike, "PE"]
-        series = parity_series(self.raw[ce], self.raw[pe], paise(strike))
+        series = parity_series(self.raw[ce], self.raw[pe], strike)
         if not series:
             raise ValueError("DATA_BLOCKED: the chosen legs never printed together")
         self.raw[UNDERLYING_TOKEN] = tuple(
-            Bar(end - 1, end, None, None, None, value / 100, None) for end, value in series.items())
+            Bar(end - 1, end, None, None, None, value, None) for end, value in series.items())
         self.meta[UNDERLYING_TOKEN] = dict(type="index", expiry="", strike=0,
                                            source="CALL_PUT_PARITY_CLOSE_ONLY")
         self.meta[MINUTE_TOKEN] = dict(type="index_minute", expiry="", strike=0,
@@ -167,8 +173,8 @@ class ParityBarTape(BarTape):
         self.spot, self.future, self.minute = UNDERLYING_TOKEN, None, MINUTE_TOKEN
         self.starts = {t: tuple(bar.start for bar in rows) for t, rows in self.raw.items()}
         self.registration = {t: rows[0].end + spec.availability_lag for t, rows in self.raw.items()}
-        self.parity = MappingProxyType(dict(strike=strike, open_paise=open_paise, ce=ce, pe=pe,
-                                            eligible_strikes=len(eligible)))
+        self.parity = MappingProxyType(dict(strike=strike, open=opening.open, open_paise=open_paise,
+                                            ce=ce, pe=pe, eligible_strikes=len(eligible)))
         self.aggregate = lru_cache(maxsize=256)(self.aggregate)
 
     def aggregate(self, token, width, full):

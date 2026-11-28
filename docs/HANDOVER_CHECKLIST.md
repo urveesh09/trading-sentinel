@@ -1,3 +1,8 @@
+<!-- EN574_ENGINE_U -->
+## EN574 engine fix: parity underlying uses the specified double form (Dev only)
+
+The parity tape now emits U as the left-to-right double (K + CE) - PE, which the frozen Day-0 witness used; exact-paise U read 7 of its first returns earlier, each an exact price tie. `round(close * 100)` still gives exact paise. Tester checks: 42 engine tests, both parity gates and the unchanged 3,816-book trade-bar digest. [Engine checkpoint](research/simulation/expiry_replay/CHECKPOINT.md). No validator verdict; no runtime, setting, push or deployment change.
+
 <!-- EN574_ENGINE -->
 ## EN574 engine extension: parity underlying and last-print buy stress (Dev only)
 
