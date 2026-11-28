@@ -469,6 +469,11 @@ read-only sandbox) via the codex-delegate relay; thread id in
 --reviewer codex. Contract: docs/agents/family-research/CODEX_VERIFIER.md.
 The Codex family-verifier role now covers relay mode. Its model field stays
 gpt-6.2-astra for native Codex use; the relay passes gpt-6.2-sol.
+New Claude agent family-validator (claude-opus-5-5/medium) runs after
+family-tester: correctness only (re-run gates, match the frozen spec, check
+causality, recompute money). It fixes only clear defects as separate commits
+and returns PASS/FIXED/FAIL. The tester invokes it, or emits a
+VALIDATION PENDING handoff when it cannot launch subagents.
 
 <!-- EXPIRY_AMENDMENT47_SESSION_RISK -->
 ## Owner amendment: session risk replaces fixed P21 ticket caps
