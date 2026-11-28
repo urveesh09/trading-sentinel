@@ -1,3 +1,6 @@
+<!-- EN573_RESULT -->
+Morning, midday and all-day NIFTY process added trading and produced negative base net. The common six-intent cap displaced 196 matched afternoon reference buys per primary arrival.
+
 <!-- EN572_RESULT -->
 The EN572 native and minute-shadow cues rarely coincide exactly. The two supported NIFTY direction choices both lost at the ordinary and adverse base arrival settings after fees.
 
