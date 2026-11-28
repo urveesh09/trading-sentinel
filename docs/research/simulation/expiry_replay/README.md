@@ -162,3 +162,14 @@ fill at the deadline is allowed. Both independent audits check the interval.
 `BarView.recent` returns a bounded causal slice of available completed bars.
 For an index-only study, the Breeze snapshot flag `--spot-and-options` binds
 the canonical index stream and expiring options and omits futures.
+
+For a fill-sensitive S exit, pass the optional `filled_exit_policy` to
+`simulate`. Its factory receives the entry-time `BarView` and immutable
+`FilledBarPosition` carrying actual paid premium, fees, quantity and clock.
+It returns a function of the later available view and the shared fee-net
+modeled sale value. The original stop, target and flat checks retain
+priority. The policy is responsible for its own freshness bound on the
+quoted mark. `matched_bar_purchase` isolates an archived model purchase,
+checks the reproduced token, packet, quantity, price, fee and clocks, and
+then applies that exit against the same tape in a fresh wallet. Report
+isolated exit attribution separately from whole-book opportunity cost.

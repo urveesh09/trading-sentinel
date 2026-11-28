@@ -1,3 +1,6 @@
+<!-- EN571_RESULT -->
+EN571 compared 197 and 198 identical primary model buys and complete wallets. Both stall overlays worsened net under both base arrivals. The shared engine README documents its optional fill-aware callback and matched-buy helper.
+
 <!-- EN572_H_FREEZE -->
 The native-minute clock census and matched-direction gate admitted NIFTY EN572. All three additional NIFTY session-window arms passed. SENSEX common-direction support spans two dates and its afternoon reference has only nine viable actions, so the affected H comparisons remain unpriced.
 
