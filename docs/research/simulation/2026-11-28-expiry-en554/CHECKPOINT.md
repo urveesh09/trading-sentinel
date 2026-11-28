@@ -106,6 +106,18 @@ full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
 
 | EN559-C adverse boundary | 872.60 / 866.24 | 7,535.48 / 6,689.94 | one 812.60 / 806.24 both; full 7,475.48 / 6,629.94 both | whole books below C0 reference by 1,088.85 / 1,101.84 (one) and 3,487.91 / 2,917.07 (full) |
 
+| EN560-B deadline | 1,118.06 / 1,121.33 | 8,121.36 / 7,216.68 | one 1,058.06 / 1,061.33 both; full 8,061.36 / 7,156.68 both | below reference in every base book |
+| EN560-C deadline if damaged | 1,815.47 / 1,841.44 | 12,318.79 / 11,537.36 | one 1,755.47 / 1,781.44 both; full 12,258.79 / 11,477.36 both | whole book below at one lot (-145.98 / -126.64), above at full (+1,295.40 / +1,930.35) |
+
+EN560 paired identical buys (delta against C0, 0.25s / 3s): B one lot
+-976.37 / -885.54, full -4,664.52 / -3,791.95 (1 loss saved, 2 recoveries
+cut). C one +214.09 / +207.60, full +1,998.16 / +1,842.46: it changes exactly
+one purchase per book, the 13:27:49 put that C0 stopped out. That is one
+trade of one date. Read with EN555-B: the reclaim premise was below plain
+retest both as an entry (EN555-B) and as an exit (EN560-B); they are one
+premise, not two confirmations. No unknown or not-applicable deadline states
+occurred on November 17.
+
 EN559 paired identical buys (base fee, delta against C0, 0.25s / 3s): C one
 lot -1,067.19 / -1,125.58, full -2,877.21 / -2,569.05 (2 losses saved, 2
 recoveries cut, 2 unchanged per book); reused EN541 B: one -1,693.24 /

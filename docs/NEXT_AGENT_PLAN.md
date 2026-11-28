@@ -1,3 +1,14 @@
+<!-- EN560_RESULT50 -->
+## EN560 result: unproven-thesis deadline (one exposed expiry)
+
+Exiting at break+120s without a reclaim (EN560-B) was below plain retest in
+every base book and on identical buys (one lot -976.37 / -885.54 rupees),
+cutting two recoveries to save one loss. The value-damaged variant (EN560-C)
+changed one purchase per book (a stopped-out put): paired +214.09 / +207.60
+one lot, whole one-lot book still slightly below the reference. Report with
+EN555-B: one reclaim premise, not two confirmations. EN560-Q.json: 576
+audited order rows, 144 paired books.
+
 <!-- EN559_RESULT50 -->
 ## EN559 result: looser adverse boundary still hurts plain retest
 
