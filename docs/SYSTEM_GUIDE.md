@@ -1,3 +1,6 @@
+<!-- EN566_RESULT -->
+EN566 reached materially different rolling episodes. The rolling-range wallet lost across all six NIFTY execution scenarios. SENSEX changed-cue support was inadequate.
+
 <!-- EN565_RESULT -->
 EN565 scored 42 exposed NIFTY dates in the shared one-lot S lane. Plain return and all first breaks lost. The opposite arm was positive at both base delays and slipped below zero with the 3s fee stress.
 
