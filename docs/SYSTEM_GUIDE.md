@@ -1,3 +1,10 @@
+<!-- EN524_RESULT49 -->
+## EN524 received-depth follow-up result
+
+All three full-size fade and rejection contrasts lost in both arrival scenarios under C0.
+See docs/research/simulation/2026-11-28-expiry-en553/EN524.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN522_RESULT49 -->
 ## EN522 received-depth follow-up result
 
