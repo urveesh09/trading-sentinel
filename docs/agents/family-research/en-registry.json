@@ -8,7 +8,7 @@
   "result": "EN01-EN05 - shared-doc entries (honest expiry exits + 12:47 warm-up in Dev; put gate / size / runner arms fail their frozen rules, E03.2 unchanged; NIFTY 2023 exam prepared, waits for the owner's word); full engine suite 6,465…",
   "result_source": "commit 68fa87f6 (2026-11-17)",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 22
+  "mention_files": 23
  },
  {
   "id": "EN2",
@@ -118,7 +118,7 @@
   "result": "EN11 fast stop, EN22 no premium stop | Both can worsen results. Recovering after a stop does not prove the original decision was wrong. | Index-thesis stops are tested with instrument/exit factorial controls, not imposed across B.",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 26
+  "mention_files": 28
  },
  {
   "id": "EN12",
@@ -140,7 +140,7 @@
   "result": "EN13/EN32/EN244 range fades | Direction can be useful while the cheap-option/cost/target combination loses. ATM affordability and regime matter. | EN424 reruns the actual entry events in a different monetization domain and…",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 20
+  "mention_files": 24
  },
  {
   "id": "EN14",
@@ -162,7 +162,7 @@
   "result": "EN15 | Constituent breadth leads the index (15-min signal) | hit 45.4% | | | FAIL",
   "result_source": "docs/research/simulation/2026-11-17-expiry-en/ANATOMY3.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 17
+  "mention_files": 21
  },
  {
   "id": "EN16",
@@ -239,7 +239,7 @@
   "result": "EN11 fast stop, EN22 no premium stop | Both can worsen results. Recovering after a stop does not prove the original decision was wrong. | Index-thesis stops are tested with instrument/exit factorial controls, not imposed across B.",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 8
+  "mention_files": 10
  },
  {
   "id": "EN23",
@@ -250,7 +250,7 @@
   "result": "EN23 | Last-half-hour intraday momentum (own book) | +2,815 | −3,049 | −1,176 | FAIL",
   "result_source": "docs/research/simulation/2026-11-17-expiry-en/ANATOMY3.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 9
+  "mention_files": 13
  },
  {
   "id": "EN24",
@@ -327,7 +327,7 @@
   "result": "EN14/EN30 second push | Sometimes beats chasing, not robust new-data profitability. | EN427 distinguishes fresh confirmed leg events from remembered failed signals; no inherited alpha assumption.",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 21
+  "mention_files": 25
  },
  {
   "id": "EN31",
@@ -338,7 +338,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 11
+  "mention_files": 13
  },
  {
   "id": "EN32",
@@ -349,7 +349,7 @@
   "result": "EN13/EN32/EN244 range fades | Direction can be useful while the cheap-option/cost/target combination loses. ATM affordability and regime matter. | EN424 reruns the actual entry events in a different monetization domain and…",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 13
+  "mention_files": 17
  },
  {
   "id": "EN33",
@@ -492,7 +492,7 @@
   "result": "EN45 failed escape to VWAP | FAIL | NIFTY −10,898 on 136 tickets (null −8,405, so worse than random); SENSEX −2,270. The VWAP target was reached 32 times (+1,551), but 38 continued breaks (−7,748) and 65 clock exits (−4,262)…",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en41/ANATOMY5.md",
   "first_folder": "2026-11-18-expiry-en41",
-  "mention_files": 8
+  "mention_files": 12
  },
  {
   "id": "EN46",
@@ -767,7 +767,7 @@
   "result": "EN70 recorder minute bars | PARITY NOT ESTABLISHED | Volumes match exactly (median ratio 1.00), and closes agree exactly on most bars (99.7% under Rs 5). But only 83.2% agree within Rs 0.10 overall (56% at Rs 20–100): one…",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en56/ANATOMY6.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 15
+  "mention_files": 17
  },
  {
   "id": "EN71",
@@ -822,7 +822,7 @@
   "result": "EN75/EN83 OI/option-level information | Some side information was reported, but no robust net strategy; public OI does not identify seller intent. | No new seller-OI/gamma-squeeze story. EN432 asks for actual dynamic…",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-18-expiry-en71",
-  "mention_files": 15
+  "mention_files": 18
  },
  {
   "id": "EN76",
@@ -976,7 +976,7 @@
   "result": "EN89, better entry price. -3,531.18 / -3,296.83 on 31 parents.",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en86/LESSONS8.md",
   "first_folder": "2026-11-18-expiry-en86",
-  "mention_files": 7
+  "mention_files": 12
  },
  {
   "id": "EN90",
@@ -1174,7 +1174,7 @@
   "result": "EN107 second sources | INCONCLUSIVE — support | Synthetic forward and basis add nothing or hurt; SENSEX cannot form thresholds",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en96/ANATOMY9.md",
   "first_folder": "2026-11-18-expiry-en96",
-  "mention_files": 4
+  "mention_files": 6
  },
  {
   "id": "EN108",
@@ -2681,7 +2681,7 @@
   "result": "EN13/EN32/EN244 range fades | Direction can be useful while the cheap-option/cost/target combination loses. ATM affordability and regime matter. | EN424 reruns the actual entry events in a different monetization domain and…",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-24-expiry-en241",
-  "mention_files": 16
+  "mention_files": 20
  },
  {
   "id": "EN245",
@@ -2703,7 +2703,7 @@
   "result": "EN246 | Directional state fixes a real routing ambiguity;modest matched gain,remaining losses and wallet attrition",
   "result_source": "docs/research/simulation/2026-11-24-expiry-en246/LESSONS24.md",
   "first_folder": "2026-11-24-expiry-en246",
-  "mention_files": 26
+  "mention_files": 27
  },
  {
   "id": "EN247",
@@ -2736,7 +2736,7 @@
   "result": "EN249 | Held pullbacks can earn in the new sample (up to ₹577.18),but only one campaign;NO_HOLD is an alias,not an independent control",
   "result_source": "docs/research/simulation/2026-11-24-expiry-en246/LESSONS24.md",
   "first_folder": "2026-11-24-expiry-en246",
-  "mention_files": 7
+  "mention_files": 12
  },
  {
   "id": "EN250",
@@ -3022,7 +3022,7 @@
   "result": "EN275 no chase | Different fill models can select different dates; activity improvements can vanish in a real account. | Report common exact entry/quantity tranches, exclusive fill P&L and actual continuous cash.",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-24-expiry-en261-proposal",
-  "mention_files": 37
+  "mention_files": 39
  },
  {
   "id": "EN276",
@@ -3066,7 +3066,7 @@
   "result": "EN279's purpose is attribution, not a new market edge.",
   "result_source": "docs/research/simulation/2026-11-24-expiry-en279/LESSONS27.md",
   "first_folder": "2026-11-24-expiry-en279",
-  "mention_files": 18
+  "mention_files": 19
  },
  {
   "id": "EN280",
@@ -3110,7 +3110,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-24-expiry-en279",
-  "mention_files": 6
+  "mention_files": 11
  },
  {
   "id": "EN284",
@@ -4232,7 +4232,7 @@
   "result": "EN385 Failed break then durable reclaim | 4 | SCORED | -11,260.48 / -10,121.43 | -7,546.78 / -6,848.32",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en381/REPORT.md",
   "first_folder": "2026-11-26-expiry-en381",
-  "mention_files": 5
+  "mention_files": 9
  },
  {
   "id": "EN386",
@@ -4903,7 +4903,7 @@
   "result": "EN446 checked another 1,792 linear predictions against an independent solve.",
   "result_source": "docs/research/simulation/2026-11-27-expiry-en446/REPORT.md",
   "first_folder": "2026-11-27-expiry-en446",
-  "mention_files": 20
+  "mention_files": 23
  },
  {
   "id": "EN447",
@@ -5277,7 +5277,7 @@
   "result": "EN480 | Two received sessions, zero joins to the sealed B/L reference dates. Zero exact positive-volume matches for 254 historical order observations in the finer-bar evidence. | No executable B/L wallet result.",
   "result_source": "docs/research/simulation/2026-11-27-expiry-en476/REPORT.md",
   "first_folder": "2026-11-27-expiry-en476",
-  "mention_files": 9
+  "mention_files": 13
  },
  {
   "id": "EN481",
@@ -5530,7 +5530,7 @@
   "result": "EN503 | All allowed entry clocks under one observed route, native source comparison, randomized controls, minute stress and one received expiry | On NIFTY, 9 of 794 ordinary +20% hindsight episodes matched P21's clock and side.…",
   "result_source": "docs/research/simulation/2026-11-27-expiry-en501/REPORT.md",
   "first_folder": "2026-11-27-expiry-en501",
-  "mention_files": 14
+  "mention_files": 16
  },
  {
   "id": "EN504",
@@ -5893,7 +5893,7 @@
   "result": "EN536 | The frozen midpoint worsened range rejection. The exact archived no-add P21 one-lot purchase joined to C0 under each delay. Both exit policies gained on that one setup.",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en553/REPORT.md",
   "first_folder": "2026-11-27-expiry-en516-plan",
-  "mention_files": 18
+  "mention_files": 20
  },
  {
   "id": "EN537",
@@ -5948,7 +5948,7 @@
   "result": "EN541's result includes ₹106.36 / ₹3,596.20 on identical EN524 re-entry purchases.",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en553/REPORT.md",
   "first_folder": "2026-11-27-expiry-en516-plan",
-  "mention_files": 23
+  "mention_files": 25
  },
  {
   "id": "EN542",
@@ -6091,7 +6091,7 @@
   "result": "EN554 registration only, money DATA_BLOCKED at reserved November 23",
   "result_source": "commit 5943927a (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 36
+  "mention_files": 39
  },
  {
   "id": "EN555",
@@ -6102,7 +6102,7 @@
   "result": "EN555 reclaim lagged plain retest; band touch mixed across size",
   "result_source": "commit 8b9e6ef4 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 26
+  "mention_files": 29
  },
  {
   "id": "EN556",
@@ -6124,7 +6124,7 @@
   "result": "EN557 tighter limit bought no cheaper one lot; first packet aliases",
   "result_source": "commit bd57d251 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 12
+  "mention_files": 15
  },
  {
   "id": "EN558",
@@ -6157,7 +6157,7 @@
   "result": "EN560 reclaim deadline lagged; damaged-value variant rests on one trade",
   "result_source": "commit ac183ab4 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 11
+  "mention_files": 13
  },
  {
   "id": "EN561",
@@ -6168,7 +6168,7 @@
   "result": "EN561 range and no-target exits depend on single campaigns",
   "result_source": "commit b0c651b8 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 16
+  "mention_files": 18
  },
  {
   "id": "EN562",
@@ -6179,7 +6179,7 @@
   "result": "EN562 ten-second polling lowers the exposed retest median and tail",
   "result_source": "commit 6037ca85 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 20
+  "mention_files": 23
  },
  {
   "id": "EN563",
@@ -6190,7 +6190,7 @@
   "result": "EN563 count-only collision receipt, integration SUPPORT_BLOCKED",
   "result_source": "commit 81302e38 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 25
+  "mention_files": 28
  },
  {
   "id": "EN564",
@@ -6201,7 +6201,7 @@
   "result": "EN564 prices no strategy. It delivered the as-of source, deadline support,",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 17
+  "mention_files": 24
  },
  {
   "id": "EN565",
@@ -6212,7 +6212,7 @@
   "result": "EN565 first break | âˆ’16,128.75 | âˆ’21,823.37 | Lost under all six assumptions",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 9
+  "mention_files": 13
  },
  {
   "id": "EN566",
@@ -6223,7 +6223,7 @@
   "result": "EN566 rolling range | âˆ’11,112.20 | âˆ’7,718.61 | More distinct episodes and still negative",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 9
+  "mention_files": 11
  },
  {
   "id": "EN567",
@@ -6234,7 +6234,7 @@
   "result": "EN567 non-accepted retest | âˆ’17,260.46 | âˆ’14,427.53 | No paid continuation lead",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 8
+  "mention_files": 10
  },
  {
   "id": "EN568",
@@ -6245,7 +6245,7 @@
   "result": "EN568 directional trend context | +596.90 | +872.31 | Loses without its two best dates",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 8
+  "mention_files": 11
  },
  {
   "id": "EN569",
@@ -6256,7 +6256,7 @@
   "result": "EN569 opposite after deep failure | +2,562.67 | +2,091.62 | Loses without its two best dates",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 8
+  "mention_files": 11
  },
  {
   "id": "EN570",
@@ -6267,7 +6267,7 @@
   "result": "EN570's count stage reopened prices only on three dates with supported",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 13
+  "mention_files": 16
  },
  {
   "id": "EN571",
@@ -6278,7 +6278,7 @@
   "result": "EN571 paid stall, matched delta | âˆ’6,234.46 | âˆ’9,552.86 | Whole-book effect is worse",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 10
+  "mention_files": 12
  },
  {
   "id": "EN572",
@@ -6289,7 +6289,7 @@
   "result": "EN572 confirmed directional change | âˆ’10,988.52 | âˆ’10,924.06 | Both choices lost",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 10
+  "mention_files": 12
  },
  {
   "id": "EN573",
@@ -6300,6 +6300,116 @@
   "result": "EN573's single all-day wallet had already consumed six intents at 196",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 9
+  "mention_files": 12
+ },
+ {
+  "id": "EN574",
+  "number": 574,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN574–EN583: stop buying the breakout and test the failed counter-day probe",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 12
+ },
+ {
+  "id": "EN575",
+  "number": 575,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN575 — Does the afternoon probe-failure sign transfer?",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 7
+ },
+ {
+  "id": "EN576",
+  "number": 576,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN576 — Counter-day probe fade: paid transfer (S1)",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 7
+ },
+ {
+  "id": "EN577",
+  "number": 577,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN577 — Is the probe necessary? Random-clock and pullback nulls, and a carry",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 6
+ },
+ {
+  "id": "EN578",
+  "number": 578,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN578 — Fade at the breach or after the return?",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 5
+ },
+ {
+  "id": "EN579",
+  "number": 579,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN579 — Execution at deployable speed: latency and ceiling",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 5
+ },
+ {
+  "id": "EN580",
+  "number": 580,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN580 — Identical-purchase exit contract",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 5
+ },
+ {
+  "id": "EN581",
+  "number": 581,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN581 — Aligned entry: does the money survive when the cue's own prints cannot set the price?",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 6
+ },
+ {
+  "id": "EN582",
+  "number": 582,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN582 — SENSEX replication of frozen S1",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 6
+ },
+ {
+  "id": "EN583",
+  "number": 583,
+  "tag": "NO_RESULT_LINE",
+  "what": "EN574–EN583: stop buying the breakout and test the failed counter-day probe",
+  "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+  "result": "",
+  "result_source": "",
+  "first_folder": "2026-11-28-expiry-en574-plan",
+  "mention_files": 11
  }
 ]

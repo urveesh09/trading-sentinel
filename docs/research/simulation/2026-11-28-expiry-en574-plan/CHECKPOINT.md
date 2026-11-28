@@ -41,6 +41,6 @@ metadata, positive-volume counts and the 09:15 open for the strike check. The
 ## Next
 
 Batch I with a fresh family-tester: EN574 (separate `engine:` commit, every
-blocking test, C3), then C2 and EN575. EN575 falsifies the premise if T ≤ 0 on
-T1; then stop EN576–EN583 and leave C1 sealed. Never open C1 except through
-EN583's triggers, and at most once (C4).
+blocking test, C3), then C2 and EN575. A T1 result of T ≤ 0 falsifies the
+premise in EN575; then stop EN576–EN583 and leave C1 sealed. Never open C1
+except through the triggers in EN583, and at most once (C4).
