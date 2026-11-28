@@ -1,3 +1,6 @@
+<!-- EN564_AUDIT_EN571_MATCH -->
+The shared bar executor now exposes a read-only confirmed purchase to optional exit overlays and can replay an isolated identical buy. Current callers keep their callback contract. The Q audit also rejects tampered deadline-anchored cues. Thirty mechanics tests pass.
+
 <!-- EN564_ROSTER -->
 EN564 registered the intersection of the second-data presence list and
 affirmatively exposed session cohorts. 211 dated sessions may be sealed.

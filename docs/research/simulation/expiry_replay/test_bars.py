@@ -12,7 +12,7 @@ import sqlite3
 import struct
 
 from .audit import audit_bars
-from .bar_replay import BarRules, simulate
+from .bar_replay import BarRules, matched_bar_purchase, simulate
 from .bar_snapshot import snapshot
 from .bars import BarSession, BarTape, BarView, INTERVAL
 from .engine import Intent, Settings, View
@@ -120,6 +120,27 @@ class TradeBars(TestCase):
         row["trace"][0]["entry_deadline"] = 120.9
         with self.assertRaisesRegex(ValueError, "buy window"):
             audit_bars(tape, settings, rules, row)
+
+    def test_matched_buy_and_filled_exit_state(self):
+        tape = BarTape(breeze_fixture(self.path))
+        rules = BarRules(1, 1)
+        base = simulate(tape, self.cfg, rules, funded_signal, period=1)
+        buy = base["orders"][0]
+        intent = funded_signal(BarView(tape, 120, 1, True))
+        def overlay(view, pos):
+            self.assertEqual((view.clock, pos.entered, pos.units, pos.premium, pos.fees),
+                             (buy["proxy_open"], buy["proxy_open"], buy["units"], buy["premium"], buy["fees"]))
+            def exit_check(now, value):
+                if now.clock == pos.entered + 3:
+                    self.assertEqual(value, 960)
+                    return "FIXTURE_OVERLAY"
+            return exit_check
+        match = matched_bar_purchase(tape, self.cfg, rules, 120, intent, buy, filled_exit_policy=overlay)
+        audit_bars(tape, self.cfg, rules, match)
+        self.assertEqual(match["orders"][0], buy)
+        self.assertEqual(match["trace"][0]["exit"]["reason"], "FIXTURE_OVERLAY")
+        with self.assertRaisesRegex(ValueError, "Matched bar purchase differs"):
+            matched_bar_purchase(tape, self.cfg, rules, 120, intent, buy | {"fees": -1})
 
     def test_missing_sale_carries_inventory_and_cash(self):
         tape = BarTape(breeze_fixture(self.path, volume_end=125))

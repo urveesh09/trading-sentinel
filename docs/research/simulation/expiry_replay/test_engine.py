@@ -118,6 +118,9 @@ class Dispatch(TestCase):
                 self.assertEqual(row["trace"][0]["cue"]["intent"]["anchor"], 100)
             else:
                 self.assertEqual(row["attempts"], {"NO_ENTRY_HEADROOM": 1})
+        row["trace"][0]["cue"]["intent"]["anchor"] = 101
+        with self.assertRaisesRegex(ValueError, "anchor"):
+            audit(tape, self.settings, row)
         with self.assertRaisesRegex(ValueError, "deadline"):
             Intent(3, 110, "invalid", entry_deadline=float("nan"))
 

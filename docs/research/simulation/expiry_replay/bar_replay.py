@@ -45,7 +45,30 @@ def price_proxy(rupees, tick, slippage, buy):
     return max(price, 0)
 
 
-def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, exit_policy=None):
+@dataclass(frozen=True)
+class FilledBarPosition:
+    intent: Intent
+    entered: int
+    units: int
+    premium: int
+    fees: int
+
+    @property
+    def cost(self):
+        return self.premium + self.fees
+
+
+def marked_sale(view, token, units, tariff, rules):
+    """Known, one-lot fee-net liquidation price model. Freshness is caller-specific."""
+    mark = view.latest(token)
+    if mark is None:
+        return None
+    gross = price_proxy(mark.close, view.tick, rules.slippage_ticks, False)*units
+    return gross-tariff.all(gross, False) if gross > 0 else None
+
+
+def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, exit_policy=None,
+             filled_exit_policy=None):
     """One wallet per date and arm; open bars serve as explicit proxy fill prices."""
     cfg, cal, fee = tape_settings, tape.spec.calendar, tape.spec.tariff
     if cfg.sizing != "one" or cfg.sale_mode != "whole" or cfg.exit_same_receipt_batch:
@@ -53,6 +76,8 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
     if cfg.delay + tape.spec.native_seconds > cal.last_sale - cal.flat:
         raise ValueError("Bar liquidation needs arrival and next-open headroom")
     bank = Ledger(cfg.opening, cfg.allowance, "FIFO_LOT", 1, fee.fixed, fee.label, tape.spec.underlying)
+    if exit_policy is not None and filled_exit_policy is not None:
+        raise ValueError("Choose a single bar exit callback contract")
     orders, trace, refused = [], [], Counter()
     peak, ready, reset = 0, cal.entry_open, cal.entry_open
     tick = tape.spec.tick_paise
@@ -109,7 +134,9 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
         bank.record("buy_fill", "B" + key, 1, paid, charge)
         orders.append(order("BUY", key, intent.token, i, bar, clock, arrival, paid, charge, fee.lot, bank))
         attempt["result"] = "FUNDED"
-        exit_clock, reason = _exit(tape, cfg, rules, intent, i, paid + charge, paid, period, phase, exit_policy)
+        position = FilledBarPosition(intent, bar.start, fee.lot, paid, charge)
+        exit_clock, reason = _exit(tape, cfg, rules, position, period, phase, exit_policy,
+                                   filled_exit_policy)
         attempt["exit"] = dict(decided=exit_clock, reason=reason)
         sale_arrival = exit_clock + cfg.delay
         for j, future in tape.openings(intent.token, sale_arrival, cal.last_sale):
@@ -134,25 +161,43 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
     return account_result(bank, orders, trace, refused, peak)
 
 
-def _exit(tape, cfg, rules, intent, index, cost, premium, period, phase, exit_policy):
+def matched_bar_purchase(tape, settings, rules, clock, intent, buy, *, period=1, phase=0,
+                         filled_exit_policy=None):
+    """Isolate an observed model purchase and preserve its executable identity."""
+    row = simulate(tape, settings, rules, lambda v: intent if v.clock == clock else None,
+                   period=period, phase=phase, filled_exit_policy=filled_exit_policy)
+    fields = ("token", "packet", "proxy_open", "decision", "arrival", "premium", "fees", "units")
+    orders = row["orders"]
+    if not orders or orders[0]["side"] != "BUY" or any(orders[0][f] != buy[f] for f in fields):
+        raise ValueError("Matched bar purchase differs from the reference")
+    return row
+
+
+def _exit(tape, cfg, rules, position, period, phase, exit_policy, filled_exit_policy):
     fee = tape.spec.tariff
-    entry = tape.raw[intent.token][index]
+    intent, started = position.intent, position.entered
     flat = tape.spec.calendar.flat
-    end = min(entry.start + cfg.hold, flat)
+    end = min(started + cfg.hold, flat)
+    check = (filled_exit_policy(BarView(tape, started, rules.feature_seconds, rules.full_bins), position)
+             if filled_exit_policy is not None else None)
     # Keep features and cadence explicit. Decisions use available closes, not
     # intrabar touches. No assumption about high versus low order is needed.
-    start = floor(entry.start) + 1
+    start = floor(started) + 1
     for clock in range(start + (phase - start) % period, ceil(end), period):
         view = BarView(tape, clock, rules.feature_seconds, rules.full_bins)
         mark = view.latest(intent.token)
-        if mark is not None and mark.start >= entry.start and mark.observed_end + tape.spec.availability_lag > clock - period:
+        if mark is not None and mark.start >= started and mark.observed_end + tape.spec.availability_lag > clock - period:
             gross = price_proxy(mark.close, tape.spec.tick_paise, rules.slippage_ticks, False) * fee.lot
-            net = gross - fee.all(gross, False) - cost
-            if 100 * net <= -cfg.stop_percent * premium:
+            net = gross - fee.all(gross, False) - position.cost
+            if 100 * net <= -cfg.stop_percent * position.premium:
                 return clock, "NET_STOP"
-            if cfg.target_percent is not None and 100 * net >= cfg.target_percent * premium:
+            if cfg.target_percent is not None and 100 * net >= cfg.target_percent * position.premium:
                 return clock, "NET_TARGET"
-        if exit_policy is not None and (reason := exit_policy(view, intent, entry.start)):
+        if exit_policy is not None and (reason := exit_policy(view, intent, started)):
+            return clock, reason
+        if check is not None and (reason := check(view, marked_sale(
+            view, intent.token, position.units, fee, rules
+        ))):
             return clock, reason
     return end, "FLAT" if end == flat else f"H{cfg.hold:g}"
 

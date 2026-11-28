@@ -1,7 +1,7 @@
 """Independent reconciliation of retained order and cash records."""
 from collections import defaultdict
 from itertools import zip_longest
-from math import inf, nextafter
+from math import inf, isfinite, nextafter
 
 
 def require(ok, message):
@@ -27,6 +27,8 @@ def verify_execution(tape, settings, row):
         deadline = cue["intent"].get("entry_deadline")
         last_entry = min(attempt["arrival"] + settings.ttl, calendar.flat)
         if deadline is not None:
+            anchor = cue["intent"].get("anchor")
+            require(anchor is None or isfinite(anchor) and anchor <= decision, "Invalid intent anchor")
             require(decision < deadline and attempt["arrival"] <= deadline, "Invalid intent deadline")
             last_entry = min(last_entry, deadline)
         require(cue["clock"] == decision and calendar.entry_open <= decision < calendar.entry_end
