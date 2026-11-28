@@ -1,0 +1,2969 @@
+{
+  "cohorts": {},
+  "dispositions": {
+    "REF": "REFERENCE"
+  },
+  "exposure": "NIFTY 2026-11-17 exposed received-depth tape only",
+  "family": "REF",
+  "opened": [
+    "REF"
+  ],
+  "records": {
+    "REF|full|adverse|adaptive5": {
+      "reuse": "EN527-Q.json#retest|full|adverse|extra_fee",
+      "row_sha256": "9d56393380d35b0263ef756b03f7daaed0d45fdb159dde88a0981097864d8616"
+    },
+    "REF|full|adverse|base": {
+      "reuse": "EN527-Q.json#retest|full|adverse|base",
+      "row_sha256": "962698a98249e64d9bbf953e5a7d2d1f152a2b52294c0a4e1d0b694ea9fe1224"
+    },
+    "REF|full|adverse|pure5": {
+      "attempts": {},
+      "cash": 3954701,
+      "closed_campaigns": 6,
+      "drawdown": 535516,
+      "feasibility": {
+        "intents": 6,
+        "receipts": [
+          {
+            "base_reserve": 142158,
+            "feasible": true,
+            "key": "1",
+            "limit": 2180,
+            "lots": 6,
+            "required": 870606,
+            "room": 1000000,
+            "stressed_reserve": 142241
+          },
+          {
+            "base_reserve": 115397,
+            "feasible": true,
+            "key": "2",
+            "limit": 1770,
+            "lots": 8,
+            "required": 946560,
+            "room": 1000000,
+            "stressed_reserve": 115460
+          },
+          {
+            "base_reserve": 120925,
+            "feasible": true,
+            "key": "3",
+            "limit": 1855,
+            "lots": 8,
+            "required": 990776,
+            "room": 1000000,
+            "stressed_reserve": 120987
+          },
+          {
+            "base_reserve": 97514,
+            "feasible": true,
+            "key": "4",
+            "limit": 1495,
+            "lots": 8,
+            "required": 803496,
+            "room": 893722,
+            "stressed_reserve": 97577
+          },
+          {
+            "base_reserve": 110047,
+            "feasible": true,
+            "key": "5",
+            "limit": 1685,
+            "lots": 5,
+            "required": 565035,
+            "room": 650254,
+            "stressed_reserve": 110147
+          },
+          {
+            "base_reserve": 171164,
+            "feasible": true,
+            "key": "6",
+            "limit": 2620,
+            "lots": 3,
+            "required": 522570,
+            "room": 650254,
+            "stressed_reserve": 171330
+          }
+        ],
+        "refused": 0
+      },
+      "fee_treatment": "PURE_PLUS5_FROZEN",
+      "final_risk": {
+        "exit_reserve": 0,
+        "free": 2650254,
+        "gross_lot_loss": 349746,
+        "loss": 349746,
+        "open_cost": 0,
+        "pending": 0,
+        "pending_exit": 0,
+        "used": 349746
+      },
+      "gross_premium_flow": 1000675,
+      "journal": {
+        "config": [
+          3000000,
+          1000000,
+          "FIFO_LOT",
+          1,
+          2860,
+          "PURE_PLUS5_FROZEN",
+          "NFO"
+        ],
+        "journal": [
+          [
+            "buy_intent",
+            "B1",
+            "1",
+            6,
+            142241
+          ],
+          [
+            "buy_fill",
+            "B1",
+            6,
+            793650,
+            3217
+          ],
+          [
+            "sell_intent",
+            "S1.19668",
+            "1",
+            6
+          ],
+          [
+            "sell_fill",
+            "S1.19668",
+            6,
+            1271400,
+            2442,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B2",
+            "2",
+            8,
+            115460
+          ],
+          [
+            "buy_fill",
+            "B2",
+            8,
+            852800,
+            3244
+          ],
+          [
+            "sell_intent",
+            "S2.19947",
+            "2",
+            8
+          ],
+          [
+            "sell_fill",
+            "S2.19947",
+            8,
+            1261000,
+            2422,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B3",
+            "3",
+            8,
+            120987
+          ],
+          [
+            "buy_fill",
+            "B3",
+            8,
+            821600,
+            3230
+          ],
+          [
+            "sell_intent",
+            "S3.21296",
+            "3",
+            8
+          ],
+          [
+            "sell_fill",
+            "S3.21296",
+            8,
+            722800,
+            1388,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B4",
+            "4",
+            8,
+            97577
+          ],
+          [
+            "buy_fill",
+            "B4",
+            8,
+            676000,
+            3164
+          ],
+          [
+            "sell_intent",
+            "S4.21703",
+            "4",
+            8
+          ],
+          [
+            "sell_fill",
+            "S4.21703",
+            8,
+            439400,
+            844,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B5",
+            "5",
+            5,
+            110147
+          ],
+          [
+            "buy_fill",
+            "B5",
+            5,
+            507000,
+            3088
+          ],
+          [
+            "sell_intent",
+            "S5.22475",
+            "5",
+            5
+          ],
+          [
+            "sell_fill",
+            "S5.22475",
+            5,
+            758875,
+            1457,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B6",
+            "6",
+            3,
+            171330
+          ],
+          [
+            "buy_fill",
+            "B6",
+            3,
+            454025,
+            3065
+          ],
+          [
+            "sell_intent",
+            "S6.23577",
+            "6",
+            3
+          ],
+          [
+            "sell_fill",
+            "S6.23577",
+            3,
+            652275,
+            1253,
+            2860
+          ]
+        ],
+        "suspended": false
+      },
+      "observed_marks": 2213,
+      "open_lots": 0,
+      "opening": 3000000,
+      "orders": [
+        {
+          "arrival": 46916.337425165,
+          "cash": 2203133,
+          "decision": 46913.337425165,
+          "exch": 46916,
+          "fees": 3217,
+          "key": "1",
+          "levels": [
+            [
+              2035,
+              390
+            ]
+          ],
+          "packet": 19372,
+          "premium": 793650,
+          "reason": null,
+          "recv": 46916.843477877,
+          "risk": 814027,
+          "side": "BUY",
+          "token": 11624194,
+          "units": 390
+        },
+        {
+          "arrival": 47127.343106489,
+          "cash": 3469231,
+          "decision": 47124.343106489,
+          "exch": 47127,
+          "fees": 5302,
+          "key": "1",
+          "levels": [
+            [
+              3260,
+              390
+            ]
+          ],
+          "packet": 19668,
+          "premium": 1271400,
+          "reason": "NET_TARGET",
+          "recv": 47127.837717759,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11624194,
+          "units": 390
+        },
+        {
+          "arrival": 47297.843072887,
+          "cash": 2613187,
+          "decision": 47294.843072887,
+          "exch": 47297,
+          "fees": 3244,
+          "key": "2",
+          "levels": [
+            [
+              1640,
+              520
+            ]
+          ],
+          "packet": 19911,
+          "premium": 852800,
+          "reason": null,
+          "recv": 47298.093124149,
+          "risk": 878924,
+          "side": "BUY",
+          "token": 11623682,
+          "units": 520
+        },
+        {
+          "arrival": 47322.343956861,
+          "cash": 3868905,
+          "decision": 47319.343956861,
+          "exch": 47322,
+          "fees": 5282,
+          "key": "2",
+          "levels": [
+            [
+              2425,
+              520
+            ]
+          ],
+          "packet": 19947,
+          "premium": 1261000,
+          "reason": "NET_TARGET",
+          "recv": 47322.586301013,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11623682,
+          "units": 520
+        },
+        {
+          "arrival": 47813.589592388,
+          "cash": 3044075,
+          "decision": 47810.589592388,
+          "exch": 47813,
+          "fees": 3230,
+          "key": "3",
+          "levels": [
+            [
+              1580,
+              520
+            ]
+          ],
+          "packet": 20616,
+          "premium": 821600,
+          "reason": null,
+          "recv": 47814.095623277,
+          "risk": 847710,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 520
+        },
+        {
+          "arrival": 48297.095623277,
+          "cash": 3762627,
+          "decision": 48294.095623277,
+          "exch": 48297,
+          "fees": 4248,
+          "key": "3",
+          "levels": [
+            [
+              1390,
+              520
+            ]
+          ],
+          "packet": 21296,
+          "premium": 722800,
+          "reason": "H480",
+          "recv": 48297.343600432,
+          "risk": 106278,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 520
+        },
+        {
+          "arrival": 48472.347824512,
+          "cash": 3083463,
+          "decision": 48469.347824512,
+          "exch": 48472,
+          "fees": 3164,
+          "key": "4",
+          "levels": [
+            [
+              1300,
+              520
+            ]
+          ],
+          "packet": 21480,
+          "premium": 676000,
+          "reason": null,
+          "recv": 48472.421892824,
+          "risk": 808322,
+          "side": "BUY",
+          "token": 11623170,
+          "units": 520
+        },
+        {
+          "arrival": 48619.097480879,
+          "cash": 3519159,
+          "decision": 48616.097480879,
+          "exch": 48619,
+          "fees": 3704,
+          "key": "4",
+          "levels": [
+            [
+              845,
+              520
+            ]
+          ],
+          "packet": 21703,
+          "premium": 439400,
+          "reason": "NET_STOP",
+          "recv": 48619.344813678,
+          "risk": 349746,
+          "side": "SELL",
+          "token": 11623170,
+          "units": 520
+        },
+        {
+          "arrival": 48953.345247954,
+          "cash": 3009071,
+          "decision": 48950.345247954,
+          "exch": 48953,
+          "fees": 3088,
+          "key": "5",
+          "levels": [
+            [
+              1560,
+              325
+            ]
+          ],
+          "packet": 22193,
+          "premium": 507000,
+          "reason": null,
+          "recv": 48953.602513247,
+          "risk": 874134,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 325
+        },
+        {
+          "arrival": 49140.845151428,
+          "cash": 3763629,
+          "decision": 49137.845151428,
+          "exch": 49141,
+          "fees": 4317,
+          "key": "5",
+          "levels": [
+            [
+              2335,
+              325
+            ]
+          ],
+          "packet": 22475,
+          "premium": 758875,
+          "reason": "NET_TARGET",
+          "recv": 49141.346837401,
+          "risk": 349746,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 325
+        },
+        {
+          "arrival": 49421.350949543,
+          "cash": 3306539,
+          "decision": 49418.350949543,
+          "exch": 49421,
+          "fees": 3065,
+          "key": "6",
+          "levels": [
+            [
+              2325,
+              65
+            ],
+            [
+              2330,
+              130
+            ]
+          ],
+          "packet": 22887,
+          "premium": 454025,
+          "reason": null,
+          "recv": 49421.84879382,
+          "risk": 815416,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 195
+        },
+        {
+          "arrival": 49904.84879382,
+          "cash": 3954701,
+          "decision": 49901.84879382,
+          "exch": 49904,
+          "fees": 4113,
+          "key": "6",
+          "levels": [
+            [
+              3345,
+              195
+            ]
+          ],
+          "packet": 23577,
+          "premium": 652275,
+          "reason": "H480",
+          "recv": 49905.346267792,
+          "risk": 349746,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 195
+        }
+      ],
+      "realized_net": 954701,
+      "retained_cash": 3477351,
+      "risk_peak": 990776,
+      "sweep": 477350,
+      "total_fees": 45974,
+      "trace": [
+        {
+          "arrival": 46916.337425165,
+          "boundary": 25449.35,
+          "cross": 46844.086791311,
+          "cue": {
+            "anchor": 46844.086791311,
+            "clock": 46913.337425165,
+            "dip": 1,
+            "limit": 2180,
+            "packet": 19366,
+            "reason": "retest",
+            "token": 11624194
+          },
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "exit": {
+            "decided": 47124.343106489,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 292
+          },
+          "key": "1",
+          "limit": 2180,
+          "lots": 6,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 46918.337425165
+        },
+        {
+          "arrival": 47297.843072887,
+          "boundary": 25410.65,
+          "cross": 47238.588476189,
+          "cue": {
+            "anchor": 47238.588476189,
+            "clock": 47294.843072887,
+            "dip": 1,
+            "limit": 1770,
+            "packet": 19905,
+            "reason": "retest",
+            "token": 11623682
+          },
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "exit": {
+            "decided": 47319.343956861,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 31
+          },
+          "key": "2",
+          "limit": 1770,
+          "lots": 8,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 47299.843072887
+        },
+        {
+          "arrival": 47813.589592388,
+          "boundary": 25389.7,
+          "cross": 47754.341635271,
+          "cue": {
+            "anchor": 47754.341635271,
+            "clock": 47810.589592388,
+            "dip": 1,
+            "limit": 1855,
+            "packet": 20611,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "exit": {
+            "decided": 48294.095623277,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 675
+          },
+          "key": "3",
+          "limit": 1855,
+          "lots": 8,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 47815.589592388
+        },
+        {
+          "arrival": 48472.347824512,
+          "boundary": 25371.55,
+          "cross": 48425.09404078,
+          "cue": {
+            "anchor": 48425.09404078,
+            "clock": 48469.347824512,
+            "dip": 1,
+            "limit": 1495,
+            "packet": 21475,
+            "reason": "retest",
+            "token": 11623170
+          },
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "exit": {
+            "decided": 48616.097480879,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_STOP",
+            "usable_marks": 219
+          },
+          "key": "4",
+          "limit": 1495,
+          "lots": 8,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 48474.347824512
+        },
+        {
+          "arrival": 48953.345247954,
+          "boundary": 25394.35,
+          "cross": 48945.343659487,
+          "cue": {
+            "anchor": 48945.343659487,
+            "clock": 48950.345247954,
+            "dip": 1,
+            "limit": 1685,
+            "packet": 22188,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "exit": {
+            "decided": 49137.845151428,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 278
+          },
+          "key": "5",
+          "limit": 1685,
+          "lots": 5,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 48955.345247954
+        },
+        {
+          "arrival": 49421.350949543,
+          "boundary": 25420.75,
+          "cross": 49394.092931964,
+          "cue": {
+            "anchor": 49394.092931964,
+            "clock": 49418.350949543,
+            "dip": 1,
+            "limit": 2620,
+            "packet": 22882,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "exit": {
+            "decided": 49901.84879382,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 686
+          },
+          "key": "6",
+          "limit": 2620,
+          "lots": 3,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 49423.350949543
+        }
+      ],
+      "unknown_marks": 0
+    },
+    "REF|full|ordinary|adaptive5": {
+      "reuse": "EN527-Q.json#retest|full|ordinary|extra_fee",
+      "row_sha256": "642496e2f4c4018ca2d858f84faf6cab0639f4fd184f22309c05b79d054ff8ca"
+    },
+    "REF|full|ordinary|base": {
+      "reuse": "EN527-Q.json#retest|full|ordinary|base",
+      "row_sha256": "6e80ca5ade6a628afdb0900d485c7f992319cf3f113ae02f8d2f6db0415b14cb"
+    },
+    "REF|full|ordinary|pure5": {
+      "attempts": {},
+      "cash": 4096339,
+      "closed_campaigns": 6,
+      "drawdown": 554388,
+      "feasibility": {
+        "intents": 6,
+        "receipts": [
+          {
+            "base_reserve": 142158,
+            "feasible": true,
+            "key": "1",
+            "limit": 2180,
+            "lots": 6,
+            "required": 870606,
+            "room": 1000000,
+            "stressed_reserve": 142241
+          },
+          {
+            "base_reserve": 115397,
+            "feasible": true,
+            "key": "2",
+            "limit": 1770,
+            "lots": 8,
+            "required": 946560,
+            "room": 1000000,
+            "stressed_reserve": 115460
+          },
+          {
+            "base_reserve": 120925,
+            "feasible": true,
+            "key": "3",
+            "limit": 1855,
+            "lots": 8,
+            "required": 990776,
+            "room": 1000000,
+            "stressed_reserve": 120987
+          },
+          {
+            "base_reserve": 97514,
+            "feasible": true,
+            "key": "4",
+            "limit": 1495,
+            "lots": 8,
+            "required": 803496,
+            "room": 880716,
+            "stressed_reserve": 97577
+          },
+          {
+            "base_reserve": 110047,
+            "feasible": true,
+            "key": "5",
+            "limit": 1685,
+            "lots": 5,
+            "required": 565035,
+            "room": 634634,
+            "stressed_reserve": 110147
+          },
+          {
+            "base_reserve": 171164,
+            "feasible": true,
+            "key": "6",
+            "limit": 2620,
+            "lots": 3,
+            "required": 522570,
+            "room": 634634,
+            "stressed_reserve": 171330
+          }
+        ],
+        "refused": 0
+      },
+      "fee_treatment": "PURE_PLUS5_FROZEN",
+      "final_risk": {
+        "exit_reserve": 0,
+        "free": 2634634,
+        "gross_lot_loss": 365366,
+        "loss": 365366,
+        "open_cost": 0,
+        "pending": 0,
+        "pending_exit": 0,
+        "used": 365366
+      },
+      "gross_premium_flow": 1142700,
+      "journal": {
+        "config": [
+          3000000,
+          1000000,
+          "FIFO_LOT",
+          1,
+          2860,
+          "PURE_PLUS5_FROZEN",
+          "NFO"
+        ],
+        "journal": [
+          [
+            "buy_intent",
+            "B1",
+            "1",
+            6,
+            142241
+          ],
+          [
+            "buy_fill",
+            "B1",
+            6,
+            797550,
+            3219
+          ],
+          [
+            "sell_intent",
+            "S1.19665",
+            "1",
+            6
+          ],
+          [
+            "sell_fill",
+            "S1.19665",
+            6,
+            1251900,
+            2404,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B2",
+            "2",
+            8,
+            115460
+          ],
+          [
+            "buy_fill",
+            "B2",
+            8,
+            865800,
+            3250
+          ],
+          [
+            "sell_intent",
+            "S2.19965",
+            "2",
+            8
+          ],
+          [
+            "sell_fill",
+            "S2.19965",
+            8,
+            1417325,
+            2722,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B3",
+            "3",
+            8,
+            120987
+          ],
+          [
+            "buy_fill",
+            "B3",
+            8,
+            834600,
+            3236
+          ],
+          [
+            "sell_intent",
+            "S3.21289",
+            "3",
+            8
+          ],
+          [
+            "sell_fill",
+            "S3.21289",
+            8,
+            722800,
+            1388,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B4",
+            "4",
+            8,
+            97577
+          ],
+          [
+            "buy_fill",
+            "B4",
+            8,
+            683800,
+            3168
+          ],
+          [
+            "sell_intent",
+            "S4.21700",
+            "4",
+            8
+          ],
+          [
+            "sell_fill",
+            "S4.21700",
+            8,
+            444600,
+            854,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B5",
+            "5",
+            5,
+            110147
+          ],
+          [
+            "buy_fill",
+            "B5",
+            5,
+            523250,
+            3096
+          ],
+          [
+            "sell_intent",
+            "S5.22491",
+            "5",
+            5
+          ],
+          [
+            "sell_fill",
+            "S5.22491",
+            5,
+            828750,
+            1592,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B6",
+            "6",
+            3,
+            171330
+          ],
+          [
+            "buy_fill",
+            "B6",
+            3,
+            447525,
+            3062
+          ],
+          [
+            "sell_intent",
+            "S6.23570",
+            "6",
+            3
+          ],
+          [
+            "sell_fill",
+            "S6.23570",
+            3,
+            629850,
+            1210,
+            2860
+          ]
+        ],
+        "suspended": false
+      },
+      "observed_marks": 2251,
+      "open_lots": 0,
+      "opening": 3000000,
+      "orders": [
+        {
+          "arrival": 46913.587425165,
+          "cash": 2199231,
+          "decision": 46913.337425165,
+          "exch": 46913,
+          "fees": 3219,
+          "key": "1",
+          "levels": [
+            [
+              2045,
+              390
+            ]
+          ],
+          "packet": 19367,
+          "premium": 797550,
+          "reason": null,
+          "recv": 46913.863763383,
+          "risk": 817929,
+          "side": "BUY",
+          "token": 11624194,
+          "units": 390
+        },
+        {
+          "arrival": 47124.593106489,
+          "cash": 3445867,
+          "decision": 47124.343106489,
+          "exch": 47124,
+          "fees": 5264,
+          "key": "1",
+          "levels": [
+            [
+              3210,
+              390
+            ]
+          ],
+          "packet": 19665,
+          "premium": 1251900,
+          "reason": "NET_TARGET",
+          "recv": 47125.088123135,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11624194,
+          "units": 390
+        },
+        {
+          "arrival": 47295.093072887,
+          "cash": 2576817,
+          "decision": 47294.843072887,
+          "exch": 47294,
+          "fees": 3250,
+          "key": "2",
+          "levels": [
+            [
+              1665,
+              520
+            ]
+          ],
+          "packet": 19906,
+          "premium": 865800,
+          "reason": null,
+          "recv": 47295.343088605,
+          "risk": 891930,
+          "side": "BUY",
+          "token": 11623682,
+          "units": 520
+        },
+        {
+          "arrival": 47336.08765316,
+          "cash": 3988560,
+          "decision": 47335.83765316,
+          "exch": 47336,
+          "fees": 5582,
+          "key": "2",
+          "levels": [
+            [
+              2730,
+              65
+            ],
+            [
+              2725,
+              455
+            ]
+          ],
+          "packet": 19965,
+          "premium": 1417325,
+          "reason": "NET_TARGET",
+          "recv": 47336.346773371,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11623682,
+          "units": 520
+        },
+        {
+          "arrival": 47810.839592388,
+          "cash": 3150724,
+          "decision": 47810.589592388,
+          "exch": 47810,
+          "fees": 3236,
+          "key": "3",
+          "levels": [
+            [
+              1605,
+              520
+            ]
+          ],
+          "packet": 20612,
+          "premium": 834600,
+          "reason": null,
+          "recv": 47811.089752017,
+          "risk": 860716,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 520
+        },
+        {
+          "arrival": 48291.339752017,
+          "cash": 3869276,
+          "decision": 48291.089752017,
+          "exch": 48291,
+          "fees": 4248,
+          "key": "3",
+          "levels": [
+            [
+              1390,
+              520
+            ]
+          ],
+          "packet": 21289,
+          "premium": 722800,
+          "reason": "H480",
+          "recv": 48291.346172578,
+          "risk": 119284,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 520
+        },
+        {
+          "arrival": 48469.597824512,
+          "cash": 3182308,
+          "decision": 48469.347824512,
+          "exch": 48470,
+          "fees": 3168,
+          "key": "4",
+          "levels": [
+            [
+              1315,
+              520
+            ]
+          ],
+          "packet": 21477,
+          "premium": 683800,
+          "reason": null,
+          "recv": 48470.601660087,
+          "risk": 829132,
+          "side": "BUY",
+          "token": 11623170,
+          "units": 520
+        },
+        {
+          "arrival": 48616.347480879,
+          "cash": 3623194,
+          "decision": 48616.097480879,
+          "exch": 48616,
+          "fees": 3714,
+          "key": "4",
+          "levels": [
+            [
+              855,
+              520
+            ]
+          ],
+          "packet": 21700,
+          "premium": 444600,
+          "reason": "NET_STOP",
+          "recv": 48616.84170096,
+          "risk": 365366,
+          "side": "SELL",
+          "token": 11623170,
+          "units": 520
+        },
+        {
+          "arrival": 48950.595247954,
+          "cash": 3096848,
+          "decision": 48950.345247954,
+          "exch": 48951,
+          "fees": 3096,
+          "key": "5",
+          "levels": [
+            [
+              1610,
+              325
+            ]
+          ],
+          "packet": 22190,
+          "premium": 523250,
+          "reason": null,
+          "recv": 48951.647500725,
+          "risk": 906012,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 325
+        },
+        {
+          "arrival": 49151.596292891,
+          "cash": 3921146,
+          "decision": 49151.346292891,
+          "exch": 49151,
+          "fees": 4452,
+          "key": "5",
+          "levels": [
+            [
+              2550,
+              325
+            ]
+          ],
+          "packet": 22491,
+          "premium": 828750,
+          "reason": "NET_TARGET",
+          "recv": 49151.596378029,
+          "risk": 365366,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 325
+        },
+        {
+          "arrival": 49418.600949543,
+          "cash": 3470559,
+          "decision": 49418.350949543,
+          "exch": 49418,
+          "fees": 3062,
+          "key": "6",
+          "levels": [
+            [
+              2295,
+              195
+            ]
+          ],
+          "packet": 22883,
+          "premium": 447525,
+          "reason": null,
+          "recv": 49418.845437695,
+          "risk": 824533,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 195
+        },
+        {
+          "arrival": 49899.095437695,
+          "cash": 4096339,
+          "decision": 49898.845437695,
+          "exch": 49898,
+          "fees": 4070,
+          "key": "6",
+          "levels": [
+            [
+              3230,
+              195
+            ]
+          ],
+          "packet": 23570,
+          "premium": 629850,
+          "reason": "H480",
+          "recv": 49899.103378967,
+          "risk": 365366,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 195
+        }
+      ],
+      "realized_net": 1096339,
+      "retained_cash": 3548170,
+      "risk_peak": 990776,
+      "sweep": 548169,
+      "total_fees": 46361,
+      "trace": [
+        {
+          "arrival": 46913.587425165,
+          "boundary": 25449.35,
+          "cross": 46844.086791311,
+          "cue": {
+            "anchor": 46844.086791311,
+            "clock": 46913.337425165,
+            "dip": 1,
+            "limit": 2180,
+            "packet": 19366,
+            "reason": "retest",
+            "token": 11624194
+          },
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "exit": {
+            "decided": 47124.343106489,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 297
+          },
+          "key": "1",
+          "limit": 2180,
+          "lots": 6,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 46915.587425165
+        },
+        {
+          "arrival": 47295.093072887,
+          "boundary": 25410.65,
+          "cross": 47238.588476189,
+          "cue": {
+            "anchor": 47238.588476189,
+            "clock": 47294.843072887,
+            "dip": 1,
+            "limit": 1770,
+            "packet": 19905,
+            "reason": "retest",
+            "token": 11623682
+          },
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "exit": {
+            "decided": 47335.83765316,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 58
+          },
+          "key": "2",
+          "limit": 1770,
+          "lots": 8,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 47297.093072887
+        },
+        {
+          "arrival": 47810.839592388,
+          "boundary": 25389.7,
+          "cross": 47754.341635271,
+          "cue": {
+            "anchor": 47754.341635271,
+            "clock": 47810.589592388,
+            "dip": 1,
+            "limit": 1855,
+            "packet": 20611,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "exit": {
+            "decided": 48291.089752017,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 676
+          },
+          "key": "3",
+          "limit": 1855,
+          "lots": 8,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 47812.839592388
+        },
+        {
+          "arrival": 48469.597824512,
+          "boundary": 25371.55,
+          "cross": 48425.09404078,
+          "cue": {
+            "anchor": 48425.09404078,
+            "clock": 48469.347824512,
+            "dip": 1,
+            "limit": 1495,
+            "packet": 21475,
+            "reason": "retest",
+            "token": 11623170
+          },
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "exit": {
+            "decided": 48616.097480879,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_STOP",
+            "usable_marks": 222
+          },
+          "key": "4",
+          "limit": 1495,
+          "lots": 8,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 48471.597824512
+        },
+        {
+          "arrival": 48950.595247954,
+          "boundary": 25394.35,
+          "cross": 48945.343659487,
+          "cue": {
+            "anchor": 48945.343659487,
+            "clock": 48950.345247954,
+            "dip": 1,
+            "limit": 1685,
+            "packet": 22188,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "exit": {
+            "decided": 49151.346292891,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 300
+          },
+          "key": "5",
+          "limit": 1685,
+          "lots": 5,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 48952.595247954
+        },
+        {
+          "arrival": 49418.600949543,
+          "boundary": 25420.75,
+          "cross": 49394.092931964,
+          "cue": {
+            "anchor": 49394.092931964,
+            "clock": 49418.350949543,
+            "dip": 1,
+            "limit": 2620,
+            "packet": 22882,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "exit": {
+            "decided": 49898.845437695,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 686
+          },
+          "key": "6",
+          "limit": 2620,
+          "lots": 3,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 49420.600949543
+        }
+      ],
+      "unknown_marks": 0
+    },
+    "REF|one|adverse|adaptive5": {
+      "reuse": "EN527-Q.json#retest|one|adverse|extra_fee",
+      "row_sha256": "0f91c369871bd69aac22c6f105ba6743ede1a64419eee9ba12f0114e245ad2fe"
+    },
+    "REF|one|adverse|base": {
+      "reuse": "EN527-Q.json#retest|one|adverse|base",
+      "row_sha256": "52469e7493743c81460ca9c98e97a7a6829db02490ae2cc3fe67912b2f9e8ff9"
+    },
+    "REF|one|adverse|pure5": {
+      "attempts": {},
+      "cash": 3190808,
+      "closed_campaigns": 6,
+      "drawdown": 78054,
+      "feasibility": {
+        "intents": 6,
+        "receipts": [
+          {
+            "base_reserve": 144124,
+            "feasible": true,
+            "key": "1",
+            "limit": 2180,
+            "lots": 1,
+            "required": 147484,
+            "room": 1000000,
+            "stressed_reserve": 144624
+          },
+          {
+            "base_reserve": 117462,
+            "feasible": true,
+            "key": "2",
+            "limit": 1770,
+            "lots": 1,
+            "required": 120822,
+            "room": 1000000,
+            "stressed_reserve": 117962
+          },
+          {
+            "base_reserve": 122989,
+            "feasible": true,
+            "key": "3",
+            "limit": 1855,
+            "lots": 1,
+            "required": 126349,
+            "room": 1000000,
+            "stressed_reserve": 123489
+          },
+          {
+            "base_reserve": 99579,
+            "feasible": true,
+            "key": "4",
+            "limit": 1495,
+            "lots": 1,
+            "required": 102939,
+            "room": 981710,
+            "stressed_reserve": 100079
+          },
+          {
+            "base_reserve": 111934,
+            "feasible": true,
+            "key": "5",
+            "limit": 1685,
+            "lots": 1,
+            "required": 115294,
+            "room": 948542,
+            "stressed_reserve": 112434
+          },
+          {
+            "base_reserve": 172737,
+            "feasible": true,
+            "key": "6",
+            "limit": 2620,
+            "lots": 1,
+            "required": 176097,
+            "room": 948542,
+            "stressed_reserve": 173237
+          }
+        ],
+        "refused": 0
+      },
+      "fee_treatment": "PURE_PLUS5_FROZEN",
+      "final_risk": {
+        "exit_reserve": 0,
+        "free": 2948542,
+        "gross_lot_loss": 51458,
+        "loss": 51458,
+        "open_cost": 0,
+        "pending": 0,
+        "pending_exit": 0,
+        "used": 51458
+      },
+      "gross_premium_flow": 227175,
+      "journal": {
+        "config": [
+          3000000,
+          1000000,
+          "FIFO_LOT",
+          1,
+          2860,
+          "PURE_PLUS5_FROZEN",
+          "NFO"
+        ],
+        "journal": [
+          [
+            "buy_intent",
+            "B1",
+            "1",
+            1,
+            144624
+          ],
+          [
+            "buy_fill",
+            "B1",
+            1,
+            132275,
+            2920
+          ],
+          [
+            "sell_intent",
+            "S1.19668",
+            "1",
+            1
+          ],
+          [
+            "sell_fill",
+            "S1.19668",
+            1,
+            211900,
+            407,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B2",
+            "2",
+            1,
+            117962
+          ],
+          [
+            "buy_fill",
+            "B2",
+            1,
+            106600,
+            2908
+          ],
+          [
+            "sell_intent",
+            "S2.19968",
+            "2",
+            1
+          ],
+          [
+            "sell_fill",
+            "S2.19968",
+            1,
+            166075,
+            319,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B3",
+            "3",
+            1,
+            123489
+          ],
+          [
+            "buy_fill",
+            "B3",
+            1,
+            102700,
+            2906
+          ],
+          [
+            "sell_intent",
+            "S3.21296",
+            "3",
+            1
+          ],
+          [
+            "sell_fill",
+            "S3.21296",
+            1,
+            90350,
+            174,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B4",
+            "4",
+            1,
+            100079
+          ],
+          [
+            "buy_fill",
+            "B4",
+            1,
+            84500,
+            2898
+          ],
+          [
+            "sell_intent",
+            "S4.21695",
+            "4",
+            1
+          ],
+          [
+            "sell_fill",
+            "S4.21695",
+            1,
+            57200,
+            110,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B5",
+            "5",
+            1,
+            112434
+          ],
+          [
+            "buy_fill",
+            "B5",
+            1,
+            101400,
+            2906
+          ],
+          [
+            "sell_intent",
+            "S5.22495",
+            "5",
+            1
+          ],
+          [
+            "sell_fill",
+            "S5.22495",
+            1,
+            162825,
+            313,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B6",
+            "6",
+            1,
+            173237
+          ],
+          [
+            "buy_fill",
+            "B6",
+            1,
+            151125,
+            2928
+          ],
+          [
+            "sell_intent",
+            "S6.23577",
+            "6",
+            1
+          ],
+          [
+            "sell_fill",
+            "S6.23577",
+            1,
+            217425,
+            418,
+            2860
+          ]
+        ],
+        "suspended": false
+      },
+      "observed_marks": 2246,
+      "open_lots": 0,
+      "opening": 3000000,
+      "orders": [
+        {
+          "arrival": 46916.337425165,
+          "cash": 2864805,
+          "decision": 46913.337425165,
+          "exch": 46916,
+          "fees": 2920,
+          "key": "1",
+          "levels": [
+            [
+              2035,
+              65
+            ]
+          ],
+          "packet": 19372,
+          "premium": 132275,
+          "reason": null,
+          "recv": 46916.843477877,
+          "risk": 138055,
+          "side": "BUY",
+          "token": 11624194,
+          "units": 65
+        },
+        {
+          "arrival": 47127.343106489,
+          "cash": 3073438,
+          "decision": 47124.343106489,
+          "exch": 47127,
+          "fees": 3267,
+          "key": "1",
+          "levels": [
+            [
+              3260,
+              65
+            ]
+          ],
+          "packet": 19668,
+          "premium": 211900,
+          "reason": "NET_TARGET",
+          "recv": 47127.837717759,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11624194,
+          "units": 65
+        },
+        {
+          "arrival": 47297.843072887,
+          "cash": 2963930,
+          "decision": 47294.843072887,
+          "exch": 47297,
+          "fees": 2908,
+          "key": "2",
+          "levels": [
+            [
+              1640,
+              65
+            ]
+          ],
+          "packet": 19911,
+          "premium": 106600,
+          "reason": null,
+          "recv": 47298.093124149,
+          "risk": 112368,
+          "side": "BUY",
+          "token": 11623682,
+          "units": 65
+        },
+        {
+          "arrival": 47338.83765316,
+          "cash": 3126826,
+          "decision": 47335.83765316,
+          "exch": 47339,
+          "fees": 3179,
+          "key": "2",
+          "levels": [
+            [
+              2555,
+              65
+            ]
+          ],
+          "packet": 19968,
+          "premium": 166075,
+          "reason": "NET_TARGET",
+          "recv": 47339.343471975,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11623682,
+          "units": 65
+        },
+        {
+          "arrival": 47813.589592388,
+          "cash": 3021220,
+          "decision": 47810.589592388,
+          "exch": 47813,
+          "fees": 2906,
+          "key": "3",
+          "levels": [
+            [
+              1580,
+              65
+            ]
+          ],
+          "packet": 20616,
+          "premium": 102700,
+          "reason": null,
+          "recv": 47814.095623277,
+          "risk": 108466,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 48297.095623277,
+          "cash": 3108536,
+          "decision": 48294.095623277,
+          "exch": 48297,
+          "fees": 3034,
+          "key": "3",
+          "levels": [
+            [
+              1390,
+              65
+            ]
+          ],
+          "packet": 21296,
+          "premium": 90350,
+          "reason": "H480",
+          "recv": 48297.343600432,
+          "risk": 18290,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 48472.347824512,
+          "cash": 3021138,
+          "decision": 48469.347824512,
+          "exch": 48472,
+          "fees": 2898,
+          "key": "4",
+          "levels": [
+            [
+              1300,
+              65
+            ]
+          ],
+          "packet": 21480,
+          "premium": 84500,
+          "reason": null,
+          "recv": 48472.421892824,
+          "risk": 108548,
+          "side": "BUY",
+          "token": 11623170,
+          "units": 65
+        },
+        {
+          "arrival": 48612.346272129,
+          "cash": 3075368,
+          "decision": 48609.346272129,
+          "exch": 48612,
+          "fees": 2970,
+          "key": "4",
+          "levels": [
+            [
+              880,
+              65
+            ]
+          ],
+          "packet": 21695,
+          "premium": 57200,
+          "reason": "NET_STOP",
+          "recv": 48612.602087176,
+          "risk": 51458,
+          "side": "SELL",
+          "token": 11623170,
+          "units": 65
+        },
+        {
+          "arrival": 48953.345247954,
+          "cash": 2971062,
+          "decision": 48950.345247954,
+          "exch": 48953,
+          "fees": 2906,
+          "key": "5",
+          "levels": [
+            [
+              1560,
+              65
+            ]
+          ],
+          "packet": 22193,
+          "premium": 101400,
+          "reason": null,
+          "recv": 48953.602513247,
+          "risk": 158624,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 49154.346292891,
+          "cash": 3130714,
+          "decision": 49151.346292891,
+          "exch": 49154,
+          "fees": 3173,
+          "key": "5",
+          "levels": [
+            [
+              2505,
+              65
+            ]
+          ],
+          "packet": 22495,
+          "premium": 162825,
+          "reason": "NET_TARGET",
+          "recv": 49154.593913743,
+          "risk": 51458,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 49421.350949543,
+          "cash": 2976661,
+          "decision": 49418.350949543,
+          "exch": 49421,
+          "fees": 2928,
+          "key": "6",
+          "levels": [
+            [
+              2325,
+              65
+            ]
+          ],
+          "packet": 22887,
+          "premium": 151125,
+          "reason": null,
+          "recv": 49421.84879382,
+          "risk": 208371,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 49904.84879382,
+          "cash": 3190808,
+          "decision": 49901.84879382,
+          "exch": 49904,
+          "fees": 3278,
+          "key": "6",
+          "levels": [
+            [
+              3345,
+              65
+            ]
+          ],
+          "packet": 23577,
+          "premium": 217425,
+          "reason": "H480",
+          "recv": 49905.346267792,
+          "risk": 51458,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 65
+        }
+      ],
+      "realized_net": 190808,
+      "retained_cash": 3095404,
+      "risk_peak": 227555,
+      "sweep": 95404,
+      "total_fees": 36367,
+      "trace": [
+        {
+          "arrival": 46916.337425165,
+          "boundary": 25449.35,
+          "cross": 46844.086791311,
+          "cue": {
+            "anchor": 46844.086791311,
+            "clock": 46913.337425165,
+            "dip": 1,
+            "limit": 2180,
+            "packet": 19366,
+            "reason": "retest",
+            "token": 11624194
+          },
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "exit": {
+            "decided": 47124.343106489,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 292
+          },
+          "key": "1",
+          "limit": 2180,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 46918.337425165
+        },
+        {
+          "arrival": 47297.843072887,
+          "boundary": 25410.65,
+          "cross": 47238.588476189,
+          "cue": {
+            "anchor": 47238.588476189,
+            "clock": 47294.843072887,
+            "dip": 1,
+            "limit": 1770,
+            "packet": 19905,
+            "reason": "retest",
+            "token": 11623682
+          },
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "exit": {
+            "decided": 47335.83765316,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 53
+          },
+          "key": "2",
+          "limit": 1770,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 47299.843072887
+        },
+        {
+          "arrival": 47813.589592388,
+          "boundary": 25389.7,
+          "cross": 47754.341635271,
+          "cue": {
+            "anchor": 47754.341635271,
+            "clock": 47810.589592388,
+            "dip": 1,
+            "limit": 1855,
+            "packet": 20611,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "exit": {
+            "decided": 48294.095623277,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 675
+          },
+          "key": "3",
+          "limit": 1855,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 47815.589592388
+        },
+        {
+          "arrival": 48472.347824512,
+          "boundary": 25371.55,
+          "cross": 48425.09404078,
+          "cue": {
+            "anchor": 48425.09404078,
+            "clock": 48469.347824512,
+            "dip": 1,
+            "limit": 1495,
+            "packet": 21475,
+            "reason": "retest",
+            "token": 11623170
+          },
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "exit": {
+            "decided": 48609.346272129,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_STOP",
+            "usable_marks": 210
+          },
+          "key": "4",
+          "limit": 1495,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 48474.347824512
+        },
+        {
+          "arrival": 48953.345247954,
+          "boundary": 25394.35,
+          "cross": 48945.343659487,
+          "cue": {
+            "anchor": 48945.343659487,
+            "clock": 48950.345247954,
+            "dip": 1,
+            "limit": 1685,
+            "packet": 22188,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "exit": {
+            "decided": 49151.346292891,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 297
+          },
+          "key": "5",
+          "limit": 1685,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 48955.345247954
+        },
+        {
+          "arrival": 49421.350949543,
+          "boundary": 25420.75,
+          "cross": 49394.092931964,
+          "cue": {
+            "anchor": 49394.092931964,
+            "clock": 49418.350949543,
+            "dip": 1,
+            "limit": 2620,
+            "packet": 22882,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "exit": {
+            "decided": 49901.84879382,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 686
+          },
+          "key": "6",
+          "limit": 2620,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 49423.350949543
+        }
+      ],
+      "unknown_marks": 0
+    },
+    "REF|one|ordinary|adaptive5": {
+      "reuse": "EN527-Q.json#retest|one|ordinary|extra_fee",
+      "row_sha256": "c670a87abe08f3ced19e366cd9469e653ade35eb3820b2c44e278b4b45eba9a6"
+    },
+    "REF|one|ordinary|base": {
+      "reuse": "EN527-Q.json#retest|one|ordinary|base",
+      "row_sha256": "240867accb13bc39ee39357522fd33abe139561e45fc02cdf5a5d2489a543a66"
+    },
+    "REF|one|ordinary|pure5": {
+      "attempts": {},
+      "cash": 3190145,
+      "closed_campaigns": 6,
+      "drawdown": 80335,
+      "feasibility": {
+        "intents": 6,
+        "receipts": [
+          {
+            "base_reserve": 144124,
+            "feasible": true,
+            "key": "1",
+            "limit": 2180,
+            "lots": 1,
+            "required": 147484,
+            "room": 1000000,
+            "stressed_reserve": 144624
+          },
+          {
+            "base_reserve": 117462,
+            "feasible": true,
+            "key": "2",
+            "limit": 1770,
+            "lots": 1,
+            "required": 120822,
+            "room": 1000000,
+            "stressed_reserve": 117962
+          },
+          {
+            "base_reserve": 122989,
+            "feasible": true,
+            "key": "3",
+            "limit": 1855,
+            "lots": 1,
+            "required": 126349,
+            "room": 1000000,
+            "stressed_reserve": 123489
+          },
+          {
+            "base_reserve": 99579,
+            "feasible": true,
+            "key": "4",
+            "limit": 1495,
+            "lots": 1,
+            "required": 102939,
+            "room": 980084,
+            "stressed_reserve": 100079
+          },
+          {
+            "base_reserve": 111934,
+            "feasible": true,
+            "key": "5",
+            "limit": 1685,
+            "lots": 1,
+            "required": 115294,
+            "room": 947886,
+            "stressed_reserve": 112434
+          },
+          {
+            "base_reserve": 172737,
+            "feasible": true,
+            "key": "6",
+            "limit": 2620,
+            "lots": 1,
+            "required": 176097,
+            "room": 947886,
+            "stressed_reserve": 173237
+          }
+        ],
+        "refused": 0
+      },
+      "fee_treatment": "PURE_PLUS5_FROZEN",
+      "final_risk": {
+        "exit_reserve": 0,
+        "free": 2947886,
+        "gross_lot_loss": 52114,
+        "loss": 52114,
+        "open_cost": 0,
+        "pending": 0,
+        "pending_exit": 0,
+        "used": 52114
+      },
+      "gross_premium_flow": 226525,
+      "journal": {
+        "config": [
+          3000000,
+          1000000,
+          "FIFO_LOT",
+          1,
+          2860,
+          "PURE_PLUS5_FROZEN",
+          "NFO"
+        ],
+        "journal": [
+          [
+            "buy_intent",
+            "B1",
+            "1",
+            1,
+            144624
+          ],
+          [
+            "buy_fill",
+            "B1",
+            1,
+            132925,
+            2920
+          ],
+          [
+            "sell_intent",
+            "S1.19665",
+            "1",
+            1
+          ],
+          [
+            "sell_fill",
+            "S1.19665",
+            1,
+            208650,
+            401,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B2",
+            "2",
+            1,
+            117962
+          ],
+          [
+            "buy_fill",
+            "B2",
+            1,
+            108225,
+            2909
+          ],
+          [
+            "sell_intent",
+            "S2.19965",
+            "2",
+            1
+          ],
+          [
+            "sell_fill",
+            "S2.19965",
+            1,
+            177450,
+            341,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B3",
+            "3",
+            1,
+            123489
+          ],
+          [
+            "buy_fill",
+            "B3",
+            1,
+            104325,
+            2907
+          ],
+          [
+            "sell_intent",
+            "S3.21289",
+            "3",
+            1
+          ],
+          [
+            "sell_fill",
+            "S3.21289",
+            1,
+            90350,
+            174,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B4",
+            "4",
+            1,
+            100079
+          ],
+          [
+            "buy_fill",
+            "B4",
+            1,
+            85475,
+            2899
+          ],
+          [
+            "sell_intent",
+            "S4.21691",
+            "4",
+            1
+          ],
+          [
+            "sell_fill",
+            "S4.21691",
+            1,
+            59150,
+            114,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B5",
+            "5",
+            1,
+            112434
+          ],
+          [
+            "buy_fill",
+            "B5",
+            1,
+            104650,
+            2907
+          ],
+          [
+            "sell_intent",
+            "S5.22491",
+            "5",
+            1
+          ],
+          [
+            "sell_fill",
+            "S5.22491",
+            1,
+            165750,
+            318,
+            2860
+          ],
+          [
+            "buy_intent",
+            "B6",
+            "6",
+            1,
+            173237
+          ],
+          [
+            "buy_fill",
+            "B6",
+            1,
+            149175,
+            2927
+          ],
+          [
+            "sell_intent",
+            "S6.23570",
+            "6",
+            1
+          ],
+          [
+            "sell_fill",
+            "S6.23570",
+            1,
+            209950,
+            403,
+            2860
+          ]
+        ],
+        "suspended": false
+      },
+      "observed_marks": 2242,
+      "open_lots": 0,
+      "opening": 3000000,
+      "orders": [
+        {
+          "arrival": 46913.587425165,
+          "cash": 2864155,
+          "decision": 46913.337425165,
+          "exch": 46913,
+          "fees": 2920,
+          "key": "1",
+          "levels": [
+            [
+              2045,
+              65
+            ]
+          ],
+          "packet": 19367,
+          "premium": 132925,
+          "reason": null,
+          "recv": 46913.863763383,
+          "risk": 138705,
+          "side": "BUY",
+          "token": 11624194,
+          "units": 65
+        },
+        {
+          "arrival": 47124.593106489,
+          "cash": 3069544,
+          "decision": 47124.343106489,
+          "exch": 47124,
+          "fees": 3261,
+          "key": "1",
+          "levels": [
+            [
+              3210,
+              65
+            ]
+          ],
+          "packet": 19665,
+          "premium": 208650,
+          "reason": "NET_TARGET",
+          "recv": 47125.088123135,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11624194,
+          "units": 65
+        },
+        {
+          "arrival": 47295.093072887,
+          "cash": 2958410,
+          "decision": 47294.843072887,
+          "exch": 47294,
+          "fees": 2909,
+          "key": "2",
+          "levels": [
+            [
+              1665,
+              65
+            ]
+          ],
+          "packet": 19906,
+          "premium": 108225,
+          "reason": null,
+          "recv": 47295.343088605,
+          "risk": 113994,
+          "side": "BUY",
+          "token": 11623682,
+          "units": 65
+        },
+        {
+          "arrival": 47336.08765316,
+          "cash": 3132659,
+          "decision": 47335.83765316,
+          "exch": 47336,
+          "fees": 3201,
+          "key": "2",
+          "levels": [
+            [
+              2730,
+              65
+            ]
+          ],
+          "packet": 19965,
+          "premium": 177450,
+          "reason": "NET_TARGET",
+          "recv": 47336.346773371,
+          "risk": 0,
+          "side": "SELL",
+          "token": 11623682,
+          "units": 65
+        },
+        {
+          "arrival": 47810.839592388,
+          "cash": 3025427,
+          "decision": 47810.589592388,
+          "exch": 47810,
+          "fees": 2907,
+          "key": "3",
+          "levels": [
+            [
+              1605,
+              65
+            ]
+          ],
+          "packet": 20612,
+          "premium": 104325,
+          "reason": null,
+          "recv": 47811.089752017,
+          "risk": 110092,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 48291.339752017,
+          "cash": 3112743,
+          "decision": 48291.089752017,
+          "exch": 48291,
+          "fees": 3034,
+          "key": "3",
+          "levels": [
+            [
+              1390,
+              65
+            ]
+          ],
+          "packet": 21289,
+          "premium": 90350,
+          "reason": "H480",
+          "recv": 48291.346172578,
+          "risk": 19916,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 48469.597824512,
+          "cash": 3024369,
+          "decision": 48469.347824512,
+          "exch": 48470,
+          "fees": 2899,
+          "key": "4",
+          "levels": [
+            [
+              1315,
+              65
+            ]
+          ],
+          "packet": 21477,
+          "premium": 85475,
+          "reason": null,
+          "recv": 48470.601660087,
+          "risk": 111150,
+          "side": "BUY",
+          "token": 11623170,
+          "units": 65
+        },
+        {
+          "arrival": 48609.596272129,
+          "cash": 3080545,
+          "decision": 48609.346272129,
+          "exch": 48609,
+          "fees": 2974,
+          "key": "4",
+          "levels": [
+            [
+              910,
+              65
+            ]
+          ],
+          "packet": 21691,
+          "premium": 59150,
+          "reason": "NET_STOP",
+          "recv": 48609.84258954,
+          "risk": 52114,
+          "side": "SELL",
+          "token": 11623170,
+          "units": 65
+        },
+        {
+          "arrival": 48950.595247954,
+          "cash": 2972988,
+          "decision": 48950.345247954,
+          "exch": 48951,
+          "fees": 2907,
+          "key": "5",
+          "levels": [
+            [
+              1610,
+              65
+            ]
+          ],
+          "packet": 22190,
+          "premium": 104650,
+          "reason": null,
+          "recv": 48951.647500725,
+          "risk": 162531,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 49151.596292891,
+          "cash": 3135560,
+          "decision": 49151.346292891,
+          "exch": 49151,
+          "fees": 3178,
+          "key": "5",
+          "levels": [
+            [
+              2550,
+              65
+            ]
+          ],
+          "packet": 22491,
+          "premium": 165750,
+          "reason": "NET_TARGET",
+          "recv": 49151.596378029,
+          "risk": 52114,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 49418.600949543,
+          "cash": 2983458,
+          "decision": 49418.350949543,
+          "exch": 49418,
+          "fees": 2927,
+          "key": "6",
+          "levels": [
+            [
+              2295,
+              65
+            ]
+          ],
+          "packet": 22883,
+          "premium": 149175,
+          "reason": null,
+          "recv": 49418.845437695,
+          "risk": 207076,
+          "side": "BUY",
+          "token": 11624450,
+          "units": 65
+        },
+        {
+          "arrival": 49899.095437695,
+          "cash": 3190145,
+          "decision": 49898.845437695,
+          "exch": 49898,
+          "fees": 3263,
+          "key": "6",
+          "levels": [
+            [
+              3230,
+              65
+            ]
+          ],
+          "packet": 23570,
+          "premium": 209950,
+          "reason": "H480",
+          "recv": 49899.103378967,
+          "risk": 52114,
+          "side": "SELL",
+          "token": 11624450,
+          "units": 65
+        }
+      ],
+      "realized_net": 190145,
+      "retained_cash": 3095073,
+      "risk_peak": 228211,
+      "sweep": 95072,
+      "total_fees": 36380,
+      "trace": [
+        {
+          "arrival": 46913.587425165,
+          "boundary": 25449.35,
+          "cross": 46844.086791311,
+          "cue": {
+            "anchor": 46844.086791311,
+            "clock": 46913.337425165,
+            "dip": 1,
+            "limit": 2180,
+            "packet": 19366,
+            "reason": "retest",
+            "token": 11624194
+          },
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "exit": {
+            "decided": 47124.343106489,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 297
+          },
+          "key": "1",
+          "limit": 2180,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 46915.587425165
+        },
+        {
+          "arrival": 47295.093072887,
+          "boundary": 25410.65,
+          "cross": 47238.588476189,
+          "cue": {
+            "anchor": 47238.588476189,
+            "clock": 47294.843072887,
+            "dip": 1,
+            "limit": 1770,
+            "packet": 19905,
+            "reason": "retest",
+            "token": 11623682
+          },
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "exit": {
+            "decided": 47335.83765316,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 58
+          },
+          "key": "2",
+          "limit": 1770,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 47297.093072887
+        },
+        {
+          "arrival": 47810.839592388,
+          "boundary": 25389.7,
+          "cross": 47754.341635271,
+          "cue": {
+            "anchor": 47754.341635271,
+            "clock": 47810.589592388,
+            "dip": 1,
+            "limit": 1855,
+            "packet": 20611,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "exit": {
+            "decided": 48291.089752017,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 676
+          },
+          "key": "3",
+          "limit": 1855,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 47812.839592388
+        },
+        {
+          "arrival": 48469.597824512,
+          "boundary": 25371.55,
+          "cross": 48425.09404078,
+          "cue": {
+            "anchor": 48425.09404078,
+            "clock": 48469.347824512,
+            "dip": 1,
+            "limit": 1495,
+            "packet": 21475,
+            "reason": "retest",
+            "token": 11623170
+          },
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "exit": {
+            "decided": 48609.346272129,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_STOP",
+            "usable_marks": 213
+          },
+          "key": "4",
+          "limit": 1495,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": -1,
+          "ttl": 48471.597824512
+        },
+        {
+          "arrival": 48950.595247954,
+          "boundary": 25394.35,
+          "cross": 48945.343659487,
+          "cue": {
+            "anchor": 48945.343659487,
+            "clock": 48950.345247954,
+            "dip": 1,
+            "limit": 1685,
+            "packet": 22188,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "exit": {
+            "decided": 49151.346292891,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "NET_TARGET",
+            "usable_marks": 300
+          },
+          "key": "5",
+          "limit": 1685,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 48952.595247954
+        },
+        {
+          "arrival": 49418.600949543,
+          "boundary": 25420.75,
+          "cross": 49394.092931964,
+          "cue": {
+            "anchor": 49394.092931964,
+            "clock": 49418.350949543,
+            "dip": 1,
+            "limit": 2620,
+            "packet": 22882,
+            "reason": "retest",
+            "token": 11624450
+          },
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "exit": {
+            "decided": 49898.845437695,
+            "missing_depth_marks": 0,
+            "noise_pairs": null,
+            "prior_noise": null,
+            "reason": "H480",
+            "usable_marks": 686
+          },
+          "key": "6",
+          "limit": 2620,
+          "lots": 1,
+          "midpoint": null,
+          "result": "FUNDED",
+          "side": 1,
+          "ttl": 49420.600949543
+        }
+      ],
+      "unknown_marks": 0
+    }
+  }
+}

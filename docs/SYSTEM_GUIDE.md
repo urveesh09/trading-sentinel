@@ -1,3 +1,12 @@
+<!-- EN554_REFERENCE50 -->
+## EN554-EN563 shared plain-retest reference records
+
+REF-Q.json: 12 records. Base and adaptive +5 reuse the archived EN527 plain
+retest rows by hash; the new pure +5 (frozen intents) records keep all
+intents feasible. Audit: 144 order rows on both audits, 48 exit decisions
+rebuilt. One lot base net 1,961.45 / 1,968.08 rupees (0.25s / 3s); full
+11,023.39 / 9,607.01. One exposed November 17 expiry; not new evidence.
+
 <!-- EN554_FREEZES50 -->
 ## EN555-EN562 money freezes opened after count-only gates
 

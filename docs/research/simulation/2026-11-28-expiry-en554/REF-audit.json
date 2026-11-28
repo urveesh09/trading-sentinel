@@ -1,0 +1,14 @@
+{
+  "PASS": true,
+  "family": "REF",
+  "result_blob": {
+    "docs/research/simulation/2026-11-28-expiry-en554/REF-Q.json": "66ac19e1bb76b0301a6c1d03666711758c4e9da4"
+  },
+  "scope": "Separate checks written by the same agent; not an independent reviewer.",
+  "totals": {
+    "ancestor_audit_orders": 144,
+    "books": 12,
+    "exit_decisions_rebuilt": 48,
+    "own_audit_orders": 144
+  }
+}
