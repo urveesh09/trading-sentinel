@@ -1,0 +1,48 @@
+{
+  "amendment": "3c6da18f",
+  "dependencies": {
+    "docs/research/simulation/2026-11-27-expiry-en501/delivery45.json": "c35acaa315d7ea673821fb773cdcc9b38c6db10e",
+    "docs/research/simulation/2026-11-27-expiry-en516-plan/FAMILIES46.md": "1c201e39658488c22dc5f61b74561cd4a7e63239",
+    "docs/research/simulation/2026-11-27-expiry-en516-plan/PROTOCOL46.md": "aedc1ceadd7d34838fa229aaf6df461c621a3cd7",
+    "docs/research/simulation/2026-11-28-expiry-budget-amendment/AMENDMENT47.md": "e7238f59945c450b63ca0e172cf32dfcd44002b4",
+    "docs/research/simulation/2026-11-28-expiry-budget-amendment/families47.json": "6fbd2965cdc501d43b2ebd0abc2475271a9dfd04",
+    "docs/research/simulation/2026-11-28-expiry-en516/EN518-Q.json": "16eadae2a24f2cc3bd7943755a60406345ab3a7c",
+    "docs/research/simulation/2026-11-28-expiry-en516/EN521-Q.json": "0d43476224dae3bcfe292523f294e6d807f95a38",
+    "docs/research/simulation/2026-11-28-expiry-en516/PLAN.md": "8463bfcc51a74d1ed6ed9ac6041462562cc08ffd",
+    "docs/research/simulation/2026-11-28-expiry-en516/common46.py": "4faefae2a56d48ab9e149415b8b75909aa10a84d",
+    "docs/research/simulation/2026-11-28-expiry-en516/controls46.py": "b16ae09e0da9368de746b7e5e1117bec17d06102",
+    "docs/research/simulation/2026-11-28-expiry-en516/reactive-freeze.json": "d84504b1c977081c26d1a4051b9c0fadd3801674"
+  },
+  "proposal": "c67cefae",
+  "python": "3.11.9",
+  "settings": {
+    "comparisons": [
+      "LTP",
+      "ASK",
+      "same_clock_side_shuffle",
+      "plus_5_fixed_per_order"
+    ],
+    "cue_counts": {
+      "ASK": 219,
+      "LTP": 211,
+      "fee_stress_friction": 144,
+      "fee_stress_sustained": 155,
+      "same_clock_side_shuffle": 200
+    },
+    "fixed_fee_extra_paise": 500,
+    "inputs": {
+      "exported_manifest": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec",
+      "instruments": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+      "packet": "54f6bcf9f1fa9e35bd56ffee397c57f5b949a5517304f9a092110b10e2e3f5e7"
+    },
+    "marker_controls": "two round-trip frictions of displacement, sustained on a later distinct exchange-stamped event at least one second apart, exact same C0 execution/exit",
+    "scope": "exposed outcome sensitivity after principal pilot; no threshold or policy selection",
+    "seed": 20261128,
+    "tariff": {
+      "buy_rate": 0.0004504351799999995,
+      "fixed": 2360,
+      "sell_rate": 0.0019204351800000553
+    },
+    "valuation": "trade or offer used only as cue, every purchase and exit uses later displayed depth"
+  }
+}
