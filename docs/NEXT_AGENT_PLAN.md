@@ -1,3 +1,10 @@
+<!-- EN525_RESULT49 -->
+## EN525 received-depth follow-up result
+
+Rejection lost under both arrivals. Option confirmation lost at the early arrival and did not fill at the later one.
+See docs/research/simulation/2026-11-28-expiry-en553/EN525.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN524_RESULT49 -->
 ## EN524 received-depth follow-up result
 
