@@ -1,3 +1,14 @@
+## EN551 Same-input native resolution comparison (2026-11-28)
+
+Restricted to the same genuine trade-second archive and listed series.
+November 17 has 3,647 fresh joint index/futures second clocks in 7,200,
+660/720 ten-second end clocks and 109/120 minute end clocks under the
+five-second endpoint rule. Only 12 of the ten-second joint intervals
+contain observations in every leaf, and no joint minute does. November 9
+shows the same afternoon counts in both snapshots. Partial and wrong-expiry
+cases stay explicit, and November 19/23 are metadata only. These are
+availability counts on matching inputs, separate from received depth or money.
+
 ## EN549 Causal second dispatch (2026-11-28)
 
 On retained trade-seconds, November 17 supplies one fixed-feature E03.2
