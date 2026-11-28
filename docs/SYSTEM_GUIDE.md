@@ -1,3 +1,14 @@
+<!-- EN561_RESULT50 -->
+## EN561 result: range projection and no-target exits rest on single trades
+
+The fixed range-projection target (EN561-B) beat C0 on identical buys and
+its whole books beat the reference (one lot 2,042.55 / 2,269.75 against
+1,961.45 / 1,968.08), but one campaign supplies it: without the largest
+trade it trails the reference in all four base books. No target (EN561-C)
+holds about 480s, helps identical buys, trails in three of four whole books
+and is negative without its largest campaign. Lowest-priority diagnostic;
+no runner transfer or distance search. EN561-Q.json: 576 audited orders.
+
 <!-- EN560_RESULT50 -->
 ## EN560 result: unproven-thesis deadline (one exposed expiry)
 

@@ -1,0 +1,21 @@
+{
+  "PASS": true,
+  "family": "EN561",
+  "result_blob": {
+    "docs/research/simulation/2026-11-28-expiry-en554/EN561-Q.json": "e0a6ca085599745870773b8c5ffbf34cd7a7ec00"
+  },
+  "scope": "Separate checks written by the same agent; not an independent reviewer.",
+  "totals": {
+    "ancestor_audit_orders": 576,
+    "books": 168,
+    "cue_rules_rebuilt": 144,
+    "exit_decisions_rebuilt": 168,
+    "own_audit_orders": 576,
+    "paired_books": 144,
+    "pure_refused_intents": 0
+  },
+  "verifier_blob": {
+    "docs/research/simulation/2026-11-28-expiry-en554/verify554.py": "88db521a093fd8de881c3184bf8eb731c9258a79"
+  },
+  "verifier_version": 2
+}

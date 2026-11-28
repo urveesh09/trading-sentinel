@@ -109,6 +109,18 @@ full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
 | EN560-B deadline | 1,118.06 / 1,121.33 | 8,121.36 / 7,216.68 | one 1,058.06 / 1,061.33 both; full 8,061.36 / 7,156.68 both | below reference in every base book |
 | EN560-C deadline if damaged | 1,815.47 / 1,841.44 | 12,318.79 / 11,537.36 | one 1,755.47 / 1,781.44 both; full 12,258.79 / 11,477.36 both | whole book below at one lot (-145.98 / -126.64), above at full (+1,295.40 / +1,930.35) |
 
+| EN561-B range target | 2,042.55 / 2,269.75 | 12,457.13 / 14,005.56 | one pure 1,982.55 / 2,209.75; adaptive 1,641.95 / 2,209.75; full 12,397.13 / 13,945.56 both | above reference in every base book on identical buys (+81.10 / +301.67 one; +1,433.74 / +4,398.55 full), but one campaign: without its largest it is below the reference without its largest in all four base books |
+| EN561-C no target | 1,732.88 / 1,830.34 | 10,005.75 / 10,829.08 | one pure 1,672.88 / 1,770.34; adaptive 2,222.50 / 1,721.68; full 9,945.75 / 10,769.08 both | identical buys above C0, whole book below reference in 3 of 4 (longer holds displace later entries); without largest campaign negative in every base book; median hold about 480s vs 205s |
+
+EN561 paired identical buys (delta against C0, 0.25s / 3s): B one lot
++81.10 / +301.67 (1 winner extended, 1 recovery cut), full +1,433.74 /
++4,398.55; C one +677.95 / +937.45, full +3,201.59 / +6,182.61, financed by
+cut winners (negative deltas -677.94 / -441.15 one, -4,933.75 / -2,283.60
+full). No target had been reached before any fill. Duration and
+concentration, not a new predictive edge. The adaptive +5 one-lot 0.25s C
+book is higher than its base book because fee-sensitive stops changed paths;
+that is not a better price assumption.
+
 EN560 paired identical buys (delta against C0, 0.25s / 3s): B one lot
 -976.37 / -885.54, full -4,664.52 / -3,791.95 (1 loss saved, 2 recoveries
 cut). C one +214.09 / +207.60, full +1,998.16 / +1,842.46: it changes exactly
