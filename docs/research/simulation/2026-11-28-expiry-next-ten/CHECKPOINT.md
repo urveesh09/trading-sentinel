@@ -8,11 +8,18 @@ Read PLAN, REVIEW48, FAMILIES48, PROTOCOL48 and SOURCES48. Their ten work
 families include nine explicit resumptions, not a fabricated new generation.
 The only new identifier is EN553; check drift before allocating beyond it.
 No trading-family implementation or money score has begun in this slice.
-`PROPOSAL48.json` binds all local payloads and the accepted delivery. Seal once
+`PROPOSAL48-v2.json` binds all local payloads and the accepted delivery. Seal once
 with `python -B validate48.py --seal`, then verify with `python -B validate48.py`.
 It checks references/identity and the seven-priority/two-partial lineage;
 it is not an independent methodological approval. A changed proposal needs a
 preserved old manifest and an explicit revision, not an overwritten green light.
+
+Post-commit blob comparison found that v1 hashed the Windows CRLF working
+`review48.json`, while Git stores LF. All counts/rules are unchanged. V1 is
+retained as superseded; v2 normalizes owned text to the committed LF contract
+and writes future JSON with explicit LF. Check every v2 payload against Git
+blobs after commit, not only against the local files. This is proposal artifact
+portability, not a market score or a repaired trading-policy result.
 
 Verified on the accepted prior study:95 tests, existing financial verifier
 (554 Q /404 M /12 S witnesses), delivery manifest14 family commits. New

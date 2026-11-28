@@ -9,6 +9,10 @@ Start with [review](REVIEW48.md), [ten families](FAMILIES48.md),
 [checkpoint](CHECKPOINT.md). [review48.json](review48.json) is count-only
 diagnosis, not a market P&L score.
 
+Use `PROPOSAL48-v2.json` for the current proposal identity. V1 remains as the
+superseded Windows newline receipt; there was no change to strategy rules or
+observed counts. Checkpoint records the portability correction.
+
 | Work slot | Family | Status / question |
 |---|---|---|
 | 1 | EN553 | New: rolling causal watchlist versus two frozen contracts |

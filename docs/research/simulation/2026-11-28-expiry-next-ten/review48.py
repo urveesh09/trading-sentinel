@@ -75,5 +75,5 @@ if __name__ == "__main__":
         if destination.exists():
             assert json.loads(destination.read_text()) == result
         else:
-            destination.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+            destination.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(result, indent=2))

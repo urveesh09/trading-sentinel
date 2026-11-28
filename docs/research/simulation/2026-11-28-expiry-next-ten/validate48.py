@@ -35,9 +35,11 @@ def validate():
     assert diagnostic["registered_options"] == 82 and diagnostic["fixed_reactive_watch_count"] == 2
     assert sum(diagnostic["dispositions"].values()) == 37
     files = {p.name: digest(p) for p in sorted(HERE.iterdir())
-             if p.is_file() and p.name != "PROPOSAL48.json"}
+             if p.is_file() and p.name != "PROPOSAL48-v2.json"}
     return dict(kind="UNSCORED_PROPOSAL_IDENTITY_NOT_GREEN_LIGHT",
-                base_delivery="0e3cd1fb", families=FAMILIES,
+                base_delivery="0e3cd1fb", proposal_revision=2,
+                supersedes="PROPOSAL48.json: Windows working-tree newline identity only",
+                families=FAMILIES,
                 new_ids=["EN553"], resumed_status_counts=actual,
                 wallet_rupees=30000, session_loss_rupees=10000,
                 risk_scope="shared_session", candidate_fixed_ticket_cap_rupees=None,
@@ -48,11 +50,11 @@ def validate():
 
 
 if __name__ == "__main__":
-    manifest = HERE / "PROPOSAL48.json"
+    manifest = HERE / "PROPOSAL48-v2.json"
     current = validate()
     if "--seal" in sys.argv:
         assert not manifest.exists(), "Preserve proposal identity; revise explicitly"
-        manifest.write_text(json.dumps(current, indent=2) + "\n", encoding="utf-8")
+        manifest.write_text(json.dumps(current, indent=2) + "\n", encoding="utf-8", newline="\n")
     else:
         assert json.loads(manifest.read_text()) == current
     print(f"10 proposed work families; 1 new / 9 resumed; {len(current['files_sha256'])} payloads; no market score")
