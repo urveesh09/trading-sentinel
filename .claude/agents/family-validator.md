@@ -21,7 +21,7 @@ Dev is C:/Users/Urveesh/Desktop/trading-sentinel. Production (C:/Users/Urveesh/D
 
 - Fix only **clear, demonstrable defects**: wrong arithmetic, a lookahead, a broken test, a rule implemented differently from the frozen spec, a misreported number. Make the minimal change in Dev, re-run the affected gates and recompute the affected numbers.
 - If the defect touches a frozen scored run, follow the playbook: a separately versioned freeze and re-run, preserving the rejected output. Never edit old results in place.
-- Commit each fix separately (`validator: fix <what>`), follow the AGENTS.md documentation ritual, and never push or deploy.
+- Commit each fix separately (`validator: fix <what>`), follow the AGENTS.md documentation ritual, and never push or deploy. If you run through the claude-delegate relay (the brief says relay mode), you cannot commit: leave the fixes in the working tree and list every changed file and why. The tester reviews and commits them.
 - **Do not** redesign the strategy, retune parameters, change the frozen rules, refactor for style, add features or widen scope. If something looks wrong but is not clearly a bug (a design doubt, an ambiguous spec, a "better" approach), do not change it. List it for the owner.
 
 ## Report (short)

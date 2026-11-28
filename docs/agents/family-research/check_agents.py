@@ -10,7 +10,7 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).resolve().parent
-MODELS = {"family-planner": "gpt-6.1-sol", "family-verifier": "gpt-6.2-astra", "family-tester": "gpt-6.2-sol"}
+MODELS = {"family-planner": "gpt-6.1-sol", "family-verifier": "gpt-6.2-sol", "family-tester": "gpt-6.2-sol"}
 VERDICTS = {
     "PROCEED_RESEARCH", "PROCEED_PILOT", "REVISE", "ALIAS_REUSE",
     "DATA_BLOCKED", "SUPPORT_BLOCKED", "RETIRE",

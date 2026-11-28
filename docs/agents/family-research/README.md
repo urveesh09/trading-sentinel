@@ -5,8 +5,8 @@ Three Codex custom agents for research:
 | Role | Model / effort | Responsibility |
 |---|---|---|
 | `family-planner` | `gpt-6.1-sol` / high | Investigate, design meaningful families, explain their incremental value |
-| `family-verifier` | `gpt-6.2-astra` / high | Independently challenge novelty, feasibility, economics and evidence |
-| Claude `family-tester` / `family-validator` | `claude-sonnet-5-5` xhigh / `claude-opus-5-5` medium | Tester builds and tests; validator then checks correctness only (gates, spec match, causality, recomputed money), fixes clear defects, returns PASS/FIXED/FAIL ([.claude/agents/family-validator.md](../../../.claude/agents/family-validator.md)) |
+| `family-verifier` | `gpt-6.2-sol` / high | Independently challenge novelty, feasibility, economics and evidence |
+| Claude `family-tester` / `family-validator` | `claude-sonnet-5-5` xhigh / `claude-opus-5-5` medium | Tester builds and tests; validator then checks correctness only (gates, spec match, causality, recomputed money), fixes clear defects, returns PASS/FIXED/FAIL. Both testers invoke it themselves via [VALIDATOR.md](VALIDATOR.md) |
 | Codex `family-verifier` for Claude-made families | `gpt-6.2-sol` / high, persistent thread | Claude planner dispatches via [CODEX_VERIFIER.md](CODEX_VERIFIER.md) and reports |
 | Claude `family-verifier` (default reviewer) | `claude-opus-5-5` / high, persistent session | Same role, run by Claude via [CLAUDE_VERIFIER.md](CLAUDE_VERIFIER.md); Codex planner dispatches and reports |
 | `family-tester` | `gpt-6.2-sol` / high | Implement, replay, reconcile and commit authorized family tests |
