@@ -1,3 +1,9 @@
+<!-- EN564_ROSTER -->
+EN564 registered the intersection of the second-data presence list and
+affirmatively exposed session cohorts. 211 dated sessions may be sealed.
+Sixty-five unknown-exposure sessions and two reserved sessions remain closed.
+Coverage and per-arm support are next. This registration has no P&L.
+
 <!-- EN564_ENGINE_DEADLINE -->
 The shared expiry replay accepts an optional per-intent buy deadline in both
 lanes and a bounded as-of bar window. EN564 uses an index/option-only snapshot.
