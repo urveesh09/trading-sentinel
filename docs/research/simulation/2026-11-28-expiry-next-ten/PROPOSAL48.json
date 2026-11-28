@@ -1,0 +1,48 @@
+{
+  "kind": "UNSCORED_PROPOSAL_IDENTITY_NOT_GREEN_LIGHT",
+  "base_delivery": "0e3cd1fb",
+  "families": [
+    "EN553",
+    "EN522",
+    "EN524",
+    "EN525",
+    "EN527",
+    "EN529",
+    "EN536",
+    "EN538",
+    "EN541",
+    "EN542"
+  ],
+  "new_ids": [
+    "EN553"
+  ],
+  "resumed_status_counts": {
+    "UNOPENED_PRIORITY": 7,
+    "PARTIAL_CONTROL_ONLY": 2
+  },
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "files_sha256": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "BANNER48.md": "1ae6cc952ec3a7633f85473183380bfdb26fb1c5ef18dbb8d1c4cb7c521d227d",
+    "CHECKPOINT.md": "21a7f26f4a86f9f33e40880305e2e9d5e49eefff07f75cc70e153b0eaf223a33",
+    "FAMILIES48.md": "80e444e328d6da16947a4672dc0b041136144c6be0ed52ccbb24cd4ed92f76d3",
+    "PLAN.md": "49b105fa333c8c2a9f3693cd3527b2c2e7c8b181163a91941dfe7ea3f154058e",
+    "PROTOCOL48.md": "5eafc55914ae8b74de04a5c81d4ae7432cd629a02daf40ddad7f680278c735b0",
+    "README.md": "a56ddbd21b0727f80e56e314c6c5b28fc507e6e0aaeff5a9688fb64d16f5196b",
+    "review48.json": "1cf1f0c4e730bb64d9148d1e217a4f42b9c6eafee3fce8e1263284eb4def4d01",
+    "REVIEW48.md": "d4b7fd71e0d683d1e433e553baf42e16c1d481f919ccf957269eaac2ec5e0f50",
+    "review48.py": "fdec0f8e580f6154332e68efc49b8299d748547dd90175fade224a34108b05ae",
+    "SOURCES48.md": "c5add4c17a1caf85df87e1c227d84adfc3b241b4b4555691f9b4c90221264684",
+    "validate48.py": "74208fcbcdf4401052aa7e3328ed9c19c897310cb0eba39ee7adef8b580081a0"
+  },
+  "local_links_checked": 6,
+  "accepted_delivery_sha256": "4c78fd27102dc6680b7ee5f0facbee632dac1ad77d722d499bef05d95f4fa806",
+  "independent_custom_agent_review": "PENDING",
+  "reserved_outcomes_opened": false,
+  "pushed": false,
+  "deployed": false,
+  "production_edit": false
+}

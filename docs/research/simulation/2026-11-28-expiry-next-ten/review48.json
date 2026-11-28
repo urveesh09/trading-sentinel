@@ -1,0 +1,36 @@
+{
+  "kind": "EXPOSED_Q_COUNT_ONLY_NOT_A_POLICY_REPLAY",
+  "input_receipt": {
+    "packet": "54f6bcf9f1fa9e35bd56ffee397c57f5b949a5517304f9a092110b10e2e3f5e7",
+    "instruments": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+    "exported_manifest": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec"
+  },
+  "prior_delivery_commit": "0e3cd1fb",
+  "dispositions": {
+    "DIAGNOSTIC": 5,
+    "SCOPED_PILOT": 8,
+    "UNOPENED_PRIORITY": 9,
+    "SUPPORT_BLOCKED": 8,
+    "PARTIAL_CONTROL_ONLY": 2,
+    "DATA_BLOCKED": 2,
+    "PARENT_BLOCKED": 2,
+    "SCOPED_REPLAY": 1
+  },
+  "registered_options": 82,
+  "fixed_reactive_watch_count": 2,
+  "option_symbols": [
+    "NIFTY26N1725500CE",
+    "NIFTY26N1725400PE"
+  ],
+  "morning_valid_receipts_before_0945": {
+    "index": 10534,
+    "future": 2590,
+    "option_tokens": 82
+  },
+  "anchor_diagnostic": {
+    "threshold_crossings_with_running_anchor": 70
+  },
+  "corrected_sustained_cues": 186,
+  "repeated_confirmation_observations": 137,
+  "limits": "Counts do not prove prediction, every morning interval, fills or new net. No reserved dates or new money read."
+}

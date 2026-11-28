@@ -4,6 +4,18 @@ Read current AGENTS.md and the four root guides before trusting this snapshot.
 Changes go to `C:/Users/Urveesh/Desktop/trading-sentinel`; Production at
 `C:/Users/Urveesh/Desktop/Production_Trading-sentinel` is not an experiment folder.
 
+## Next ten proposed after delivery0e3cd1fb
+
+[Review and next-ten plan](../../research/simulation/2026-11-28-expiry-next-ten/README.md):
+seven priority and two partial questions resume their old IDs; only EN553
+(rolling causal event watchlist) is new. This supersedes an assumption that all
+37 slots failed:23 were conditional, including9 explicitly priority-deferred.
+The accepted95 tests, financial verifier and delivery manifest pass again.
+Only exposed-date count/metadata diagnostics were added; no new money score.
+Full family-verifier review and executable implementation freeze remain next.
+Owner budget and reserved cohorts are unchanged. Do not allocate EN554+ until
+checking for intervening work.
+
 ## Accepted EN516–552 execution
 
 The current [delivery](../../research/simulation/2026-11-28-expiry-en516/REPORT.md)
