@@ -1,3 +1,6 @@
+<!-- EN567_RESULT -->
+EN567 acceptance before a return reduced the loss under both base arrivals. Both acceptance subgroups lost money. Unknown-gap classification and SENSEX support remain explicit.
+
 <!-- EN566_RESULT -->
 EN566 reached materially different rolling episodes. The rolling-range wallet lost across all six NIFTY execution scenarios. SENSEX changed-cue support was inadequate.
 
