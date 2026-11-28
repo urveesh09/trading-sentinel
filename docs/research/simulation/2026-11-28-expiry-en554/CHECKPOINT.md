@@ -38,8 +38,13 @@ manifest.json}. Hashes are in foundation-freeze.json settings.
       rows byte-identical. The independent reconstruction printed raw reclaim
       and band state counts (13, 24) during that smoke, after RULES.md was
       fixed; no definition changed afterwards.
-- [ ] Foundation freeze committed.
-- [ ] Committed parity receipt.
+- [x] Foundation freeze committed: 1a3d0c76 (262 bound files).
+- [x] Parity PASS (parity.json, committed next): 48 EN527 rows byte
+      identical (sha256 22f09563...), preflight identical, EN541 exit port
+      96 decisions / 96 paired / 16 whole books identical, 460 orders on
+      both audits, independent source reconstruction (26 breaks, 20
+      returns) and 48+48 archived cue/buy parity; test49 6, tests46 95,
+      deliver49 verify 5,664 rows, witness49 144 witnesses.
 - [ ] Count-only receipts, witnesses, harness, ledger.
 - [ ] Family freezes, scores, verification.
 - [ ] EN554 registration and EN563 receipt commits.

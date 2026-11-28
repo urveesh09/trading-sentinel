@@ -1,3 +1,16 @@
+<!-- EN554_PARITY50 -->
+## EN554-EN563 execution: November 17 parity PASS
+
+The new dated adapter and serialization layer rebuild the accepted EN527-Q
+ledgers byte for byte: 48 rows (break, retest, retest_bid and opposites;
+both arrivals, sizes and archived fee arms), identical preflight witnesses,
+and the confirmed-boundary port reproduces archived EN541 decisions, paired
+and whole books. Both audits agree on 460 orders; tests46 (95), test49 (6),
+the 5,664-row delivery audit and 144 retest witnesses pass. Serialized episode
+fields equal an independent raw-array reconstruction. This is reproduction
+of accepted results, not new strategy evidence. Count-only stages open next.
+No runtime, setting, Production, push or deploy change.
+
 <!-- EN554_FOUNDATION50 -->
 ## EN554-EN563 execution: foundation freeze (research only)
 

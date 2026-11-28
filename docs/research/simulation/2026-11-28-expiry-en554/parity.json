@@ -1,0 +1,90 @@
+{
+  "PASS": true,
+  "ancestor_audit_orders": 460,
+  "ancestor_checks": [
+    {
+      "args": [
+        "-m",
+        "unittest",
+        "test49"
+      ],
+      "exit_code": 0,
+      "folder": "docs/research/simulation/2026-11-28-expiry-en553",
+      "tail": [
+        "----------------------------------------------------------------------",
+        "",
+        "OK",
+        "Ran 6 tests"
+      ]
+    },
+    {
+      "args": [
+        "tests46.py"
+      ],
+      "exit_code": 0,
+      "folder": "docs/research/simulation/2026-11-28-expiry-en516",
+      "tail": [
+        "----------------------------------------------------------------------",
+        "",
+        "OK",
+        "Ran 95 tests"
+      ]
+    },
+    {
+      "args": [
+        "deliver49.py",
+        "verify"
+      ],
+      "exit_code": 0,
+      "folder": "docs/research/simulation/2026-11-28-expiry-en553",
+      "tail": [
+        "Verified 10 family commits and 5664 order rows"
+      ]
+    },
+    {
+      "args": [
+        "witness49.py"
+      ],
+      "exit_code": 0,
+      "folder": "docs/research/simulation/2026-11-28-expiry-en553",
+      "tail": [
+        "{'retest_entry_witnesses': {'break': 48, 'retest_bid': 48, 'retest': 48}, 'p21_matched_control': {'ordinary': {'buy_packet': 24223, 'buy_premium': 109200, 'native_net': 23242, 'c0_net': 31351}, 'adverse': {'buy_packet': 24228, 'buy_premium': 111475, 'native_net': 14803, 'c0_net': 32644}}, 'alias': {'EN529:bid:spread': {'paired': 84, 'different': 0}, 'EN538:trail_friction:noise': {'paired': 76, 'different': 0}, 'EN542:whole:sliced': {'paired': 42, 'different': 0}, 'EN542:whole:early': {'paired': 42, 'different': 0}, 'EN542:whole:incremental': {'paired': 42, 'different': 0}}}"
+      ]
+    }
+  ],
+  "archived_cue_buy_parity": {
+    "break_buys": 16,
+    "break_cues": 48,
+    "retest_buys": 48,
+    "retest_cues": 48
+  },
+  "archived_sha256": "22f095632f38fc46889cab84d69a6d9a55846f862cd0d12fa613a8f6ac753127",
+  "en527_bytes_identical": true,
+  "en527_sha256": "22f095632f38fc46889cab84d69a6d9a55846f862cd0d12fa613a8f6ac753127",
+  "en541_exit_port": {
+    "decision_rows": 96,
+    "full_books": 16,
+    "paired_books": 96
+  },
+  "own_audit_orders": 460,
+  "preflight_identical": true,
+  "retest_and_break_rows": 16,
+  "rows": 48,
+  "source_witness": {
+    "base": {
+      "band_states": 24,
+      "crosses": 26,
+      "episodes": 26,
+      "reclaim_states": 13,
+      "returns": 20
+    },
+    "extra_fee": {
+      "band_states": 24,
+      "crosses": 26,
+      "episodes": 26,
+      "reclaim_states": 13,
+      "returns": 20
+    }
+  },
+  "stage": "parity"
+}
