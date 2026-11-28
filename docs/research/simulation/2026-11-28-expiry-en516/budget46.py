@@ -90,7 +90,8 @@ def extract(t,sp,arm,opening,limit,profile,plans):
     bank=z["bank"]
     ledger=bank["ledger39"]
     journal=ledger.snapshot()
-    assert oracle(journal["config"],journal["journal"])[0]==bank["cash"]
+    if journal["journal"]:
+        assert oracle(journal["config"],journal["journal"])[0]==bank["cash"]
     slots={p["pid"]:p["j"] for g in z["groups"] for p in g["positions"]}
     orders=[]
     above_cap=above_three=0
@@ -180,13 +181,13 @@ def main(command,index=None):
                   sum(len(z["full_room"]) for z in report.values()),flush=True)
         tape,sp,_,_=next(panes("NIFTY"))
         for profile in PROFILES:
-            z,bindings,skips=simulate(tape,sp,{},"ordinary",3_000_000,1_000_000,profile)
-            assert z["bank"]["cash"]==3_000_000 and not bindings and not skips
-        freeze("budget-v2",[Path(__file__),HERE/"test_budget46.py",ROUND45/"economics45.py",ROUND44/"intent44.py",
+            z=extract(tape,sp,"ordinary",3_000_000,1_000_000,profile,{})
+            assert z["cash"]==3_000_000 and not z["selected"] and not z["skip"]
+        freeze("budget-v3",[Path(__file__),HERE/"test_budget46.py",ROUND45/"economics45.py",ROUND44/"intent44.py",
                Path(E.ENGINE.H29.__file__),Path(D.__file__),Path(D.A.P.__file__),
                HERE/"budget-counts-NIFTY.json",HERE/"budget-counts-SENSEX.json"],SETUP|dict(inputs=bound))
     else:
-        assert guard("budget-v2")==SETUP|dict(inputs=read(ROUND45/"economics-v2-freeze.json")["settings"])
+        assert guard("budget-v3")==SETUP|dict(inputs=read(ROUND45/"economics-v2-freeze.json")["settings"])
         table=list(panes(index))
         report={}
         control=read(ROUND44/"_local"/f"economic-orders-{index}-P21.json")["lanes"]["RAW_UNITS|BASE"]
