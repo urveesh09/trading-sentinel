@@ -1,0 +1,5241 @@
+{
+  "archive": "C:\\Users\\Urveesh\\sentinel-operations\\breeze-history-20261029\\data\\breeze-history.sqlite",
+  "cohorts": {
+    "C1": 52,
+    "D0": 42,
+    "SX": 63,
+    "T1": 52
+  },
+  "repeat_copy_identical": {
+    "NIFTY-2024-01-11": true,
+    "NIFTY-2026-11-17": true
+  },
+  "scope": "Copy-only mixed snapshots. C1 rows are copied and counted only: no U, probe or forward move was built from them. This file is the committed C1 seal register.",
+  "sessions": {
+    "NIFTY-2024-01-04": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 33506,
+          "rows": 43013,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "e6c813d155413e5a05708d9aee97fdfa278b85b875738dc2d1c3e39a700fe3ea",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "4169252e9d29b5064148c83ee4f4212972c2850b7b19c8eda541a3396b325c2c",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-01-11": {
+      "availability": {
+        "index": {
+          "first": "09:08:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 383,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 35425,
+          "rows": 43462,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "bf0be053dea2eb4223782fbd00cc3a2b85199d036ff755bbf4c0e5baf3327bdd",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "b853f8280818512ed7f69dc9f04405436b2aa1233cecaa8ceff65bfe1b57a488",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-01-18": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 31725,
+          "rows": 41962,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "089abe365e3da206cee29bf00f3be8b1e25b0ce7382ee1bbf6c40d14d64ace16",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "086038dd46636f55fbdc21fc674c374a176476302f8a57242ca94928e579833f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-01-25": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26350,
+          "rows": 40570,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "e4d273f5bab5ba4a835e60efe160db464ca53ad2c9cffdbe8691a17108201907",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "ff5bd1bd1bb1f41ebb0495ca1c09a3d865ede9bf5c0aa6dfdafc2126eb7370eb",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-02-01": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 30845,
+          "rows": 41807,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "6108785ac6896f9326a2960f7df5afa3f2e08f4bc1014f8a8e98fb2a1e32ed4c",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "920d6173d44359b9754d772ae2572d677e36161d0545c7b5c307fcbd64711107",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-02-08": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 33115,
+          "rows": 42757,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "cbf8600a7078c1d9801c8c0fc9411fe4224bb9162c19ae1160232a61b4d1c744",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "a49bd3782b993894b59ed6a12d33dc3287ca6c2f9fe6cc9c4465999617624508",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-02-15": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 33562,
+          "rows": 42485,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "4579ac231e130787f949636f873fd84e1f61d0eca9d710c820d473e93fde2256",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "1113950f5df42e8e0203eba9c23a5835d6607bdc8d0f16063c0e80722416ec5c",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-02-22": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 35273,
+          "rows": 43333,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "eebaed4f604356e35a1407230a27a2570b01835026f6e3fd91f8991c2deb4a58",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "48f921a53de139eee6719d293bef603e3718199153e42babf12db8e58b4a82b7",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-02-29": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 32831,
+          "rows": 42903,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "2298f4c96d21078572e9575bbdfc92854e1e781abd6ba19e05ee449e96ac43e2",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "7831082a29d64cc8866195005935043316adbc801e0cd1cca9c1891f6fa27e18",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-03-07": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 35436,
+          "rows": 43367,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "5c5c55754790f26b78d91ab130096a8c42e1a61569b8364834c2db43e35faf2c",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "7bef92e1d643592b1dbc5ed5dbe03eaae8c3deb63617e01a89a4e8505949c52e",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-03-14": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 31780,
+          "rows": 42368,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "fc31b63f2f0626da166b6b8f63af1d89ec6178019aaaddf83cc29f2d391fdba0",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "659b4d3e50456b8a6b8970f49581d79a8c782dc15c19269b73a5b419acb1d1a5",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-03-21": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 32774,
+          "rows": 42342,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "92df6e274e28ae76b64fb5d5ea23ea05f7d61504bbd2911d9d531a0e817bcdfa",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "cacbcb0b224e0409a2b0dcfcf81661a7f12710d367fa10bf8a358ed324a1de35",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-03-28": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 28321,
+          "rows": 41111,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "2d34d8ede201389db98cc7144da9f68012d04283ed467c2f11feb9b05f00d8ea",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "32561886b118ab164e479d044430728f292158920dde7ef652d27287d29e81c3",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-04-04": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 31446,
+          "rows": 42380,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "81acaf6c79383ce2b16b5557270fcb47b0b6d70d1725e438e2d35fe66b802f52",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "fe7b3ce78827d1cbeb51ba44e162f8c25095ad61ea3051a43c2aa127ae13bd5d",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-04-10": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 35491,
+          "rows": 43222,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "2aa33fed13ae1bf0ce21591eadc3aeb429cca9f7154154c8edc6f88e37cdc36b",
+      "exposure": "EXPOSED",
+      "lot_units": 50,
+      "manifest_sha256": "9ef8b1cfbd1f594dde0fe33b00577fd6c4d8cb814527d9b12c68f2616b14b1f8",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-04-25": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 33156,
+          "rows": 42284,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "e43811ecbac248d3803bc9e8efee3d7904a62d12f49866d4489cec930609897f",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 50,
+      "manifest_sha256": "b25cc3736fa70ef0e973ab1b9c05b51f8c44f9d8177db5a98413a6c8a3a8ad0b",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-05-02": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 35795,
+          "rows": 42953,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "5eec07de0120e4d03f01fae11526b05f172647f2656a247d0b4f5f49cc729c43",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "50d9713d654c167c12cc2757671141cffe3d50c526d6022f3ddb7154ea583169",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-05-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 36359,
+          "rows": 43366,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "bd971ca944b8a6b8fcdb5ba9075c7c56d0fc5321ddfaf644cbf2223c1df5ecee",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "a2c8a31fbf53bb887d4ec50f2fa81a7409afb5e283e536eee254a0601b5d05b2",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-05-16": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 34257,
+          "rows": 42871,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "fa1bc7f679927194f0a106b5effa335549aace2e02e5e55abee4ca6f0e37edf3",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "e5f050ada9818dbb65249f3a261ed9c69108987e12e8ba8bf4018cff50de932e",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-05-23": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 34062,
+          "rows": 43039,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "f514c3d585ccb77fe3d7d87a86ea3565364120f43b2669ee2b81f8e9cb8892f0",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "4a4485565485554d5ae77630b488711e7eec87829e31177da8f751601a65c3ef",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-05-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 41226,
+          "rows": 41226,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "f3d541ff9a955e9d0ca0dd25354de9e34b5aa1b8febffa943a1c36a3c8d04b2b",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "4aa922e39fa8ab726bb7385296e25ebd9cd0c35cccf96f83fe10f3323af91b64",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-06-06": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 33371,
+          "rows": 42512,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "daaaeebd263d31dfbd99c77dbd9981755382f2de941bd533b1e2a449c2d998c6",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "36dfa5a06247386e7d37ef785e75b37bec9ee0d207930960d538580d4fa4deff",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-06-13": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 36545,
+          "rows": 43894,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "0f7cd551437b3eb2e636dc3bfde9d435159f809fa71359a75c1f36b5d1382fd1",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "2a387a6056d4d89d9289af9bf885ae20ccaa8e89d01e973a0b277228261cfb07",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-06-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 40908,
+          "rows": 40908,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "f8f49e857478ef247744c09e25cdf42e60e13dba4337bbc897e163ea5c4d4d9a",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "dff09ecb7945c88bc084e14c85fa67163a4e443a83b5fc35dde9b6eab7931196",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-06-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 31417,
+          "rows": 42397,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "19ab1ff52a5d3cf0f77b7ae33c07ab4c5c4947ab38d23ddc7307faceb3a1b513",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "c3d2bc00f845a5f3f17f9e3d93b2d1f4c0a7c2c27eaaa7d41f50ba5bb5a91f23",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-07-04": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 39790,
+          "rows": 44715,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "28a831d7469ff180a9c262e5e2aac60ae4363390d15b6d3a4b2f7eec6cec0571",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "a006eb1f01ec09e4fac0c7886619dcfa8debf23c9f3bbc878c3ddf042632dd43",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-07-11": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "11:28:56",
+          "positive_volume_rows": 13193,
+          "rows": 14955,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "24bbe854b1135a9cf67832ff93875ed237affa4a20ce4ddd24c37a37c0f87518",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "715af8667c67af5aa7dd5f34916b033cfc01348983752371296473303c89c7dd",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-07-18": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 39396,
+          "rows": 44673,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "09da807d5c6e39df14dc8aed0f8c438f833b6a9bc0120618bdde950da28e3202",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "ec0112d03dbff195a67eae2eee6977c799f975b48d9db8c293338f26477f1a3a",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-07-25": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 38483,
+          "rows": 44536,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "47333b4d541faa5bf052682b6c14f8517007d8f6dd02900fb3f7acbfab50aa10",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "0d8740bcce5cbd0a117cf76618edeb0693e4582080fa24323096afc16b42de55",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-08-01": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 40613,
+          "rows": 44811,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "8c00f92bf1b122d1a1e2051ba0b5189ef8583b3bc8e1c6c6708b405796adb7a9",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "769a908a9e7bbeafd721d593cb240901d69247d1fea63316c5c1c13462c2e1ba",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-08-08": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 39512,
+          "rows": 44529,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "97acfab22fca9315a486cc5e64c3a86d5eba74755291dadf5f098afd428e1fd9",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "9e1a2097866cc77cf36ac6c1397d00361a64ce0c32fd7d9e4b1d966951876de8",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-08-14": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 41276,
+          "rows": 44863,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "a4bdb26dca53b73d00152bbbe12451f4e2765b40db4b98e53e2461959a5594cb",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "0300966859199ca0db0bf179e8fa58381d50a72661420368616278e15f5c500b",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-08-22": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 40822,
+          "rows": 44786,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "a7029e406c161137ad655d590cd332e061e284a6923318259af5083de8dd0b7f",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "49bcf6349db7cd5dab51ca20fa1431a5350a39721b02b1e82ff13840685af3d1",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-08-29": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 39661,
+          "rows": 44750,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "84172de2814999ffe0b5c3689628d7730588b274e69dce4def9fa9e0798c24a5",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "aaaba25927435dff7c1b7aab748cb3012f2bc267517b690bb435ba038dd8eaad",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-09-05": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 40684,
+          "rows": 44825,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "cf9893fb1098c2a6845dd46412900b391867bd50989e1f7d251356298bd82d61",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "b3faa3e2389e9df3cb73b2d49c15ebfb5385722976532e14b12a9debe71eaf92",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-09-12": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 40613,
+          "rows": 44781,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "d84504851f7d4799dc705e47bf03925640b3ab9f43fdd3d59990cbd45d6aafb9",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "c036960ab69eaa29513f30cf04c6e3553c8dbe437f6ca47a4a50f01708a80bbc",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-09-19": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25719,
+          "rows": 43188,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "cf9ef683764e041b358efb7574a8548e4f1580084bcfbb93890b8b9e115d0d3c",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "668181e4081056af61b8fe84f459961676457e1d33ef6e4bded380e0139fa80f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-09-26": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25605,
+          "rows": 43305,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "d9b66152a5e485e5bfab48d952d949a5efe4de11b7973c884073e813df3d29c6",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "05adaa06c8e1f24459eb477e73225fb2145c857389f547c89f886e8814125c75",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-10-03": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 31606,
+          "rows": 43470,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "e02c3aa3c3e4c7ae86913ac325eb5150c3b0ff72ceeaf9217a691e7d716f729f",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "5686d001da6cccdac3fa71d997fdd1e32d9a767166151b34009809b58e4b834e",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-10-10": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 22378,
+          "rows": 39871,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "bbb8c07690157a0e9993fd3b3d4fd3b7dc07e851603190a536ddf6de8a0fab8a",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "7e5f2a96984b7cf6d539571c04d3bf76b0826af7690c088e90de8a066f087baa",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-10-17": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 17361,
+          "rows": 36214,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "508b7e41b4933a3ffcafb28ae88a0a8eec1ad0ee30c0dfff685e3c0256292497",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "4f958907233fafde66f95dc33d455964c973118dc5cdc0a2f18f4dff2243abc9",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-10-24": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 20493,
+          "rows": 38460,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "3c68e013f4c21beb9af0ed4371be212d7eac8e5a134af818b85bf141ff5e73bd",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "06ef153078f1f9507132b6049b06a81698efae1661a18a4ff381c7eca0f2fdfd",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-10-31": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 18301,
+          "rows": 37327,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "2fdbeaff1ef2dcf3a1e4dd2e3db92256ffedb61181577b166e3c69157c59889b",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "1739a03d89ec66498c7a6b120b9a892b6edf6dbd654ecad7b929bf7ae31d7ebf",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-11-07": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 18054,
+          "rows": 35978,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "7e8b4dd2b6503adb94d81dd53dbdca50ae0aad09219b718a650f650bdc9832f4",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "83f4ce28a3c770b7b7751d3a48b9c0c7fc7732ced7f703a9baa000088d17df48",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-11-14": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 17149,
+          "rows": 35788,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "833e1032fb41baf5bc8414f099ebdb3e3e3c485e12e6b6c59999b829e2c5b0c3",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "4f4c6dd14049c19e513ea478e00c484c16e2541d91cac48ebfaec6a283d232a6",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-11-21": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 17106,
+          "rows": 35903,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "e039bbbed6ea56db7a4697081f1d2fa83ee6fc15cdab4d1c378ce2b3a8c68602",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "a2b93dbc21caad9ad96038dc6450577d50a1920254ce109da9a14d3a093be1bc",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-11-28": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 18595,
+          "rows": 35931,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "81e95c228ef3ea4872c6823649cbf698020572dac1f339a7850a02b4b42c1c06",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "aeab0d602143df205bc2f47dc6c0f545d4a54b62577633d7b8f65adddc3c7403",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-12-05": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 17082,
+          "rows": 35531,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "65f22909880231d96c91c659996e4ef7ed306b2acafcdb79149cea48982b2d6b",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "76d2e13e05e66463542f21d2241ad5d1312139fccff595b61e36770d621e81c8",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-12-12": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 19395,
+          "rows": 37982,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "e10b2c5264489174e27db5dc7f4c965f8926515ba474faef5b03b7eb379a6e6e",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "1b71ce4d9f1ffcfff32c461887a30b115a88d5a015b89cc463d2d94242ccde0c",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-12-19": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 18431,
+          "rows": 35440,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "a1e29d8cb7b6e01895e3d93330274d927060b85e04e107a8a970458fa3a16f79",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "18bc810f61d5ab01532a17e82a691afae978a8007323175ad7278f0c9314e747",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2024-12-26": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 17880,
+          "rows": 35804,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "20d9ef2c0c1bfc4b0cfb4b2ad9a10616e31b849ca0debb365ea1d034227ed213",
+      "exposure": "EXPOSED",
+      "lot_units": 25,
+      "manifest_sha256": "d2d01d23f8eec9a891e2e70154bed33bea226d2f7539504510edb92dcb97fbb0",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-01-02": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 18256,
+          "rows": 37396,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "b48e38138123c6ca3d6843eebe2a05ebfd90a7ded2815f0b767380a0f1e0499c",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "be17a3fa00094ad0c61dbb998282fc7f2a4a2d40253cd30dbd152ae526236b77",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-01-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 20619,
+          "rows": 38078,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "3fdbe512b4b147b97129dbf2fe829b090992003ee8c760b1153b96d976047829",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "e34f8ef6865a38116c0f7893a4bda721446d79d18e6fd7c8db3572d33d473cf6",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-01-16": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 18723,
+          "rows": 38763,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "e829432449591af45af290c8e957a97c6b6a919b11b79db034a0ac68ee84ab2d",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "d4a6e192b0dffbaee98416bb0fe6c4242cc1e340e25a80902f343e5550363219",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-01-23": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 24149,
+          "rows": 42758,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "956b0f8a53d4859cdf97b5b3a7f056d53107a8f671054b1a7f54becd94fbba44",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "b16e7caafb7e5b8bd6349e7168492298689c2e692fb5263983d7b6e0d63fdbde",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-01-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 20587,
+          "rows": 39566,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "371ec8530c0b126ac6d9297ce8c4553441075fda696dd2cf3cfcc584cb2e7494",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 25,
+      "manifest_sha256": "ab692df2b2eb1a1b268850e0f141b466bb0b8184e153e4d05aef9f135e94e94f",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-02-06": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 21193,
+          "rows": 39494,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "c412c5999aa853f12ee77d4059d3f1b18f893dec8ff2099be5e0e72fc1dce3f4",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "040939be4eb4623fb91badeb33fe3157187a9dac7794173f7ef598fadac962c8",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-02-13": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 20275,
+          "rows": 38941,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "4dcc8d7c620c85c5c1eacf125e28fca11bd47ba6b10c7ecf53c784a4d29396a8",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "88bb749c8a9684a31651c38afb23ecb860bb355d16dec57a9923b349acea2276",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-02-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:57",
+          "positive_volume_rows": 18244,
+          "rows": 37660,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "021fc7e404827f038488242ed2239ca457ee0c3d82a390a6e4d52da7dcc0d11b",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "adea34129b4812b6e3049831d494ffcf24fa054a2afe748d9028476501d5fd12",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-02-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 18593,
+          "rows": 36701,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "20d578145c2917e5e00a7d91849c42d635b53f0787a0a37574a00232b27548cc",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "61d84329b62c84eeaf9348247a93d5f0c1006d2193717bf0fbfd5a099bb96033",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-03-06": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 20012,
+          "rows": 38917,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "bf68b6502a1fec14302886177999fc11c3fa458c1bda584bbe052831d462bc00",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "652a4a3113d12bbefc9ed58b685920fefb662fa33bf148f7f32e378dfec4994a",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-03-13": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 19331,
+          "rows": 38284,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "1ba98610c675c13bb5a762aeb114bf06525c5d4785c63293354e4aff88741ab1",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "dcb76ad29f2ad4228a847f440efca0ebbf0b7ded7b4e535cffea351546b25146",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-03-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 20168,
+          "rows": 38328,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "b1ef4a92127233f7ef3393c1c6da215cc1dd0df6ae706bd73002cf771817942f",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "c2b90f4d696f865437221044dc005ad67548a5ce781e4886eb6cd62e831247de",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-03-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 19542,
+          "rows": 37980,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "55edcf16ed9ef3150829e484358e04f0a622990228bc127827e3ead51f01045a",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "97b20c6d27778fe28c6be52be1a948356e0064f60f19ff97f767f3a83b6ad90c",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-04-03": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 18449,
+          "rows": 38346,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "728ee2eddb08e944414139a94459fd5d76cee1ad2fa04fe0507567e2b9b3947b",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "34b826687f1ae4a5fe6aa293c0043c576a8a204a8ac074d2eadeb416270b31b1",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-04-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 19923,
+          "rows": 38270,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "a7b3c62989480abfa78ffb9f0e12aae7e17808a5d38d2f5d53f79c23341bf2a6",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "bfcfee56e525d67140d76b17987e38496d6579a5d3ad86409dfab6a75928e127",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-04-17": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 19158,
+          "rows": 37682,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "515389a6123252d2da0fcbaceab8c6139876c8e21b2527aba3ffdd4396ebb9ac",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "ffa3209d4da53adbe3701ca68ad9e6a90c96afeb8e2d68f4361baf0864b41aa4",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-04-24": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 17537,
+          "rows": 36048,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "a47af02801fcc7aa12e3457ccdfc2a7666af0300024efdcf0aa4b6a24ff9fa7e",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "aeb44d6db2b2d62413e9c6ddc37cfac3cecb9d311e3ae4b4d05fccf36f2cb406",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-04-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27210,
+          "rows": 44839,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "fa12e909e6df2863ab74bf8dce085f20442104735bbc7db7bc3e54600a6629e9",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "eaf192ad75bbf12237e73496ad6e274c0b97c4b11d2fd370a170aec98437d8f9",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-05-08": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27473,
+          "rows": 44825,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "d05bf4a8fef55e7494b1cb07deb2d35f08335d2b3113d0130ab9be8869123b6c",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "9fd61ee3d072ef13d469e18a6a86354580435836ca4a949bcebf26fa89e84bef",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-05-15": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26830,
+          "rows": 44611,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "868f038c028385c026bf295a9541fe84c87178e8429c3f6948cb4e4e9f140240",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "f3be4b56789dcd601eacf4ca3f1800e85f371bdab020b57c71712683f7d6e743",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-05-22": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26579,
+          "rows": 44247,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "0625f4af1a54950bf7a4f7afa8daa53303cb4aeabe1b4e0e7e3a4ea4eb21bcce",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "8d770cf9e72885e82dd9e2a8f355454b1a5e163cc794b531a52ea0370f37e09f",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-05-29": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26956,
+          "rows": 44721,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "3b09373bdc3183d150eb97cee98770b05474483fc9b3ba358f4abed3cc0882b2",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "31fba1b5fbf5bb350cd65c104db5cfe8e7c71ccad3e66e989ff16765c05c739a",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-06-05": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27078,
+          "rows": 44832,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "4b8379072031189d2f5e3d6b5852a43cfb750ae3bb65da7846df9af82d71cae4",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "c88806ddeff8352adff349a2c86974c67d1f4dc07ed68b9d11c68c0cdb2ce978",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-06-12": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26745,
+          "rows": 44524,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "1eefd29d122fbdfc70287366694e3142acc752ff53aee54751317bcf7af7a648",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "44c16c8a4776f8d1a4b5fd7a72adededee712990fc7ff043f00482111741073f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-06-19": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 27126,
+          "rows": 44874,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "1e12cccb7477635b31910a793a469ea0f1565fd18d6affbffe390cf93fad889f",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "1bd9e1e012f759f14ce035888958a4377ce6aa1d55413a8ae33def0479a0aaee",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-06-26": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26750,
+          "rows": 44514,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "6ddd70cd4d8c54bbd193e2645fbb2a2dca21bfb1ae753f8ac355f5dee75a05b8",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "f4e5dc2d0c24ebd6f009b88fc40b54b9f38c62f0d01bb94fa1106f9ae8bd2374",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-07-03": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26950,
+          "rows": 44865,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "8ceecc7bfe63823198c0c470af38aa44e8d936058151ca790f4b1dea17979a67",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "f259a4d7548e5f1a5451c119bac8ee5d09737e7d526682bf1cd81ad428392e72",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-07-10": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27061,
+          "rows": 44888,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "350e86240a10115a7195007c14d49da4f720e9fc0b4c2c96009a76b3bef2ee84",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "61ad2b601dede66883c48c69d12e61ce261636cf671104631f8d885c046d05c5",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-07-17": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27071,
+          "rows": 44750,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "f4bb72bbc740dbe6b2dad16cf4a7dd345c242a655dc223d560f3bc8058aafd14",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "467d80562754687abbe229344e40d67fa63be31bc24d6d6c91c3bea4b89bca6f",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-07-24": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26980,
+          "rows": 44681,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "63cad554f417dd3f4dfd549404a056b85b0f73b874ebef5c6dabecedb754c84f",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "14c40ff303385266619a634d2f278e1bcb368cfccd1acb05352ead5edc06070d",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-07-31": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26714,
+          "rows": 44492,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "08d7eeaaeaffd72ddddc63a194f5989ae2e0135be0be9bc8df93995fa544fe18",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "9c0f7155db7c5fb79251ad649557b6d042a67fc33c564dc0582058432094b5fa",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-08-07": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 27180,
+          "rows": 43378,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "3b98d055060467ff73a50f8092477967465cb7a6ade19f8ef0584a6c7bab304d",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "bae0a2c3161e7830a281d7ffb91400cf3c56a4001903f2c4396bee254681a24d",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-08-14": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27073,
+          "rows": 44914,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "f063496cf19a5c38a9830ff33926c89d440d663284401f70ec7247af49a03a0e",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "4bbb52c4238d88561ff446f35e4b636a281884647e7a9e609216b5fb542ff8eb",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-08-21": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 27111,
+          "rows": 44876,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "8ef8452b43e6cda7ef6c5e56916927a1b19527eeba00a350ba20eee3eb677361",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "9c973939e9073b7d00914234b3cb8db529327862378ccff0d12aa16eb3ff8f04",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-08-28": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27047,
+          "rows": 44760,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "e9df4fa9fbce593bdfde3616896118c98a6ade51215a1993d243497cab81080f",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "0a342708f357021d5a68dfc06775ad0576dcf5752864c4adce103e2fa29c387a",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-09-02": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 27049,
+          "rows": 44859,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "b1575508049d0b6166c62bf1a0ca847096923d60a53eb54cee5204ea38dc938c",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "acc9a3b86f206e28abc7ed174068b8307e687bc0f8ad47ccd80d2e06c9c36eeb",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-09-09": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26413,
+          "rows": 44513,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "7d0ac480846a528a4a88c1cf28417b3370088c15d5a975aa9f015decf635d52e",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "7b0f3badcc46fee1f30514e7f40fa030eef1f0f79337eb0a6a5705371b5982cd",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-09-16": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26396,
+          "rows": 44505,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "aaa8ba08383c380ee1bd899e4c97003934a1c20f06e6a489bdadee049caa1b04",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "769d76de15a7f04a3b1a7d29cbb4fc867aba10c9df8ac32ae97c03528bd2fe10",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-09-23": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 27045,
+          "rows": 27045,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "7bd471d5b5605d05ab15383b7efb5637e56bae1f537457e1f4e022f5916c399c",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "a3437c7c0c665e622d99345fabf72cb81d6caf285d56f94ff63c78d9bddeb915",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-09-30": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26701,
+          "rows": 44460,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "c0a3abece66377deddb18baf59a01eea0fe682ef64883171668e90899c4a4992",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "a04792893cce740f6489f38361a668d176a3fb0326ed3ebce9c6d52132a99465",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-10-07": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26532,
+          "rows": 44548,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "b03c1a87e723bead0e85d95a7ff423d9b7e88d1b083b5424f144d093cf763ed8",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "f0d47e0ca69e3c51e98282e3d7464c508ae894836033c3d993e6a7beeecb50e0",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-10-14": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 376,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26502,
+          "rows": 37461,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "9029ba4e05a764f3b642ee0d0fded394c9ab61b325e9f97ccd5bdd561f1c0ff3",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "c0d97c904b7c666d6d67c995194f2ab7b3f371debf80f15a3f25eddf832c6fee",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-10-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26285,
+          "rows": 44473,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "6dc7795455c8ea4fa1be144d00e33c859ed9b7b395bf69a7823dd02a74abb503",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "d1ca9b83b6b3466a2d8bf62b7d5f0c29b27baca708b4a298601f533382158055",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-10-28": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25880,
+          "rows": 44229,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "483565fc7fc8abc3e33ae3cf632bdaf04aa9efae0566d8d89eaec858157324d7",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "3518db8a3c181fc0e654a1269271c0be67c4b0f385c616d2587a0ebdd91fcfb2",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-11-04": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26660,
+          "rows": 44630,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "0bcfa86c5864ccd74061204d99dfb8d00bc2b67276ca6c1fcfdce0fda4236079",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "b138ce902b647ba3430883eac2e320b73d90069bfc6b41c3773c612b426cf61b",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-11-11": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25999,
+          "rows": 44538,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "6ffc815e6be1672a7803fe8800da02748bc4cca11fc2f817ae57dfad232d2c97",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "769be583d8c642e678e38c7ba6e34ba7e99e0b27cb76d6b56d66a510615f9549",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-11-18": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26481,
+          "rows": 44567,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "8c2c5f0b18a860f5b5e26dd8b5583adf6a5865bf898522ff51e86017d7230dd9",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "3b94a1e0dcd175c41b15c4f2213a974a77804433ead668766ae0bdb30d614203",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-11-25": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26320,
+          "rows": 44417,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "5bc37a3d1e1f902ac0a196d4b9c3570eddd631eea7520f52e7a64471ee0d54ec",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "ac36e30c89de83c53d931cf5bcf44185b7b74d0ebf12cbbfd13b0a1667340c44",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-12-02": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26291,
+          "rows": 44485,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "de38de709107feb48f8230c3ad54185cbc19d98f35be4b6804228fc21681401a",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "682433bb2b2bf01d0a114bb6095b138a68d693c04ed841c3ed1c9f21666f25d6",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-12-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26368,
+          "rows": 44510,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "a9c47501a6458be3b5c395156a55571249bace69feaeb6d630cb046c48f8ac35",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "3a9080734ab796de021eb9d881fcd586ff6d3f5bbf097ffabbac33250d7aa7e0",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-12-16": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26348,
+          "rows": 44432,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "e65fe1ae8e91a4a32d79d3bf299c0079297d3277be359af2ff41229f4105c95e",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "285966d023a332620293333d0f727521d559b29b8397eea405d60b9bc8ea95ba",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-12-23": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26809,
+          "rows": 44598,
+          "series": 2
+        }
+      },
+      "cohort": "T1",
+      "database_sha256": "3377f9ab949b1f4519af538247386b4aa0efdf8d6906bb458238fbf6d1526ec1",
+      "exposure": "EXPOSED",
+      "lot_units": 75,
+      "manifest_sha256": "80837959f62cc4263c5d04f8e5e75925881d3e553cf03f2340cf3d60a890d1d2",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2025-12-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25989,
+          "rows": 44441,
+          "series": 2
+        }
+      },
+      "cohort": "C1",
+      "database_sha256": "dc47eeb956c33e6d0cf43b5f2f802adc3f087cec8de0a3fa84de9fcfc4bae65d",
+      "exposure": "PROSPECTIVE",
+      "lot_units": 75,
+      "manifest_sha256": "8891d9e0e67e66824e0ff057b7e18e1bcdf47770847d85df74d06c7dbb3361fc",
+      "option_rows_vs_en564": "count-only",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-01-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26331,
+          "rows": 44438,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "0360cf89a64960bc1d2413a97a47dd7f8167559fe8da127647eaaeb54930083b",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "bae7087a4978ff48a8c76a836e4b0712848fcb56a5ad2b07f4df2d1aca7f9340",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-01-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25736,
+          "rows": 44199,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "259d24418400f3a95d908a810872bd9bf0045efdf08bac8e13846d043776c6aa",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "b91153e06e1b9ca356790d326b38e583689f6100097640930c67e6c899789e98",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-02-03": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 15204,
+          "rows": 35890,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "de769f3a6f75b725c337974d92ff64b71e7efa6d2828a7bedc6afbc55403de78",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "a278c75ce1348228dd3f6522502c7a27b4a7d224ebeb24ff070a605febb433bf",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-02-10": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26598,
+          "rows": 44579,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "dbe87bbbe1e9167b134a9db113b1bdd6a7c993cf27d80a5a27d545cc8cd25907",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "956e090a209d29d1f1de0fd6b027931572a93b52b363f237c80a38989f9b41e8",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-02-17": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26099,
+          "rows": 44449,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "9336380f55975f9945ed129fd0f33bff9921bfeb898d8f1b7baae85adc9ab80a",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "e6300726ab41ec6954865d24566ffe3bce37ffea3b7e046804345afe722f707b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-02-24": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26356,
+          "rows": 44186,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "14af57723c61e5c2000edd8b670ed99061428bd4ebccb6a9b5ddfa85dc420334",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "21332e39da68c9ad7afcf7ba3e8be6e9681252f2db9703758c65590fcb6ee47b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-03-02": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26427,
+          "rows": 44054,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "46a091597642f03834e1f48226a2664dce081eb480e7c5754f290ef0a5633c2b",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "b7637991c57f79bcbb76688a2d1866fd3fdab813e6de931f581ee52304d373dd",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-03-10": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26292,
+          "rows": 44267,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "8e815d1ec4f00ee75d3f1814777ea7235673c7430400c7853f034faac70a09cf",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "924b6c2e61508061d802cfc63cb1515aeea3ef076e85a2dff66e0789ecff4933",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-03-17": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26053,
+          "rows": 44134,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "67879564d34c4194d997b90c43b25c2af5c23a54a601125a84c2d1f9324edc33",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "3c4ebf645c7e1a90d786aab6b84a2c7080b87c19b1128a0e915fff69576e9f62",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-03-24": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26123,
+          "rows": 44162,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "21364c0a4b79c5b2de693163bec4edd82b4ff8b3b839b2a73aa9246fac18aed3",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "07bfc6ff7b2dfb23c30d21c75ff3f594648539c5cf3fd3a77809910f4fad786f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-03-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26236,
+          "rows": 44186,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "f70920a8b771bdfa81e3589c131d7f77f5db0c4419d9ea3d44132860f3aec9bf",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "3e021a0e8ebed30a378e390e4e4ae3f6b3e98879b921ecc056daa6ad4cf4a7b9",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-04-07": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26547,
+          "rows": 44335,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "2db3246451cefbe6c714ad9c9c62aa3aa833638063a206a6dcab1e1fd4d071a3",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "983a4cf61ad4d38e972529b5ebc31654266fb7d0dd1a737c865164e914df3109",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-04-13": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26163,
+          "rows": 44449,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "c818173f0e5d5d6d619a173f3b8eb29597e95c4e9fa0e8e80f3a77d232fe1027",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "a2df781ad763329bab145bb8eaf15536c691dc6cb5393a7db2afb760e2bf5c55",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-04-21": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26538,
+          "rows": 44335,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "f5992ddf54ab6a7241ab9a3e6fbe4baa2d7019b75b1a7fbeb45c32db147a8f57",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "e6d79d15e165d4f38cb027f7f47e281550c49e9ea690c475f1c4f009c58c8b75",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-04-28": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25240,
+          "rows": 44223,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "c972a36150dc26f4b3a6cf7f0b0032287463441e5401af4802edbd0b005b9a98",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "d271183dfbc7914cff3c82841f9d249b9586951e35157b52c38f83094a24d3cf",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-05-05": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25846,
+          "rows": 44367,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "111d4635e48f3881a69bce12a33f331588472219c101cc1431a6c426c7b9f733",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "bf66a2c1f6291fde776185a67f0f3ddf3cfa13a8a140b0bace1a8d2490405969",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-05-12": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26543,
+          "rows": 44402,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "4c7c6108b918f46d28a82982abfaf1879ef20c3899a69c1624e9aa2af5b369ff",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "c974b8a8541abee0a8df32fc6d3b04c68ca8f569577b5c37df001fca9446217d",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-05-19": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26470,
+          "rows": 44503,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "ea8421de5805e34a8f809a678896138233a10816f98af0cf01d7650b624aa121",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "b47556b8deeaf21ee6243eb618bfa6ecd17cb2b705103b2a609ae81eb3c04a5c",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-05-26": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26569,
+          "rows": 44468,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "359a16692c0236a8d389ec34f58c809a33e78d0e54a03284bf2efce35bbc4ef0",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "464153d89cff705d2abd01410e245ea45d42561cd289f70904be03b6510663b6",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-06-02": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26050,
+          "rows": 44163,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "28f7f59e503fd693c97e543f967db720e54b0171b9e72d852bbb3e5c1f1f61e7",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "bb260e44028e0288c9aadc0f0a773c61200a1f72ed4664fcad15c7ee44150037",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-06-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26570,
+          "rows": 44531,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "87a3ade5c0c808bc420246bcf35996bd185c913a3342aee743c41c95c9e56f4d",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "62f3e51bd6b86a0fd85f72310b3c34e03b831024bd3de17dc31556892ac206a8",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-06-16": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26642,
+          "rows": 44485,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "226a1750d62413aae4cde0dc140bab41e87ec744bd1fe479f5b6c6ed008cc1b5",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "2d0d0a3c08c8fa8a18a3a456ea48c4051979d1296ce8dc8ebd4504420068bf05",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-06-23": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 26518,
+          "rows": 44265,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "96916c5c2baca89dbfacd4e9bc126df3db37f9505353daabff68e0899c49e137",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "5f8c555d975aed3a16191d0eb50afe75e8cb7421a74aede05c03d6a8f7e2621b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-06-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26586,
+          "rows": 44401,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "e49b91872367772daef584c1a3b5961c5c11a004d6e886734db466d83c69af9d",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "b49f2b1052112c2a6870b810c67df3753230e4481c6661aa667a3410b1101350",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-07-07": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26711,
+          "rows": 44590,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "2bb73d672adc1a9bec24211ded17e2d85bd0725872e79dcc558959ea0ce9acdf",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "1a677b4a72b594571c900beb2962dea5e424a91a97a3a2f352050dbab8a6949e",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-07-14": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 25371,
+          "rows": 44372,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "b254b8d0ef915f2fec487d9ba1377a3a737900f0b425f99163e880d05591bf50",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "66ede17c7f23f1838c7e58129e9dcffa666c42c5c9922e2e586fec2897d55473",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-07-21": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26321,
+          "rows": 44541,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "ef9b1e36ee87f60e08be96bb852a5c3d483abf6959fa170394bd5242fb5a69e6",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "26b90ab5bc4560a50f9272fe0704530cd30704ffef2bb617e558721be37d5e3d",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-07-28": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 26543,
+          "rows": 44550,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "a021da2eeb0a399088a6206d0c85e56dba7e798e68371795e4ee84fa232bff24",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "e1981f4610e0f9b37090de2a26ba13c613b5f813684e7d84f8beb948f52d7eaa",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-08-04": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 27226,
+          "rows": 45640,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "40b3e431e573e693eb9a3329a4fe1792ce2857b60023b9cf910ff31efe8ebf22",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "fecb2ccafada5bed1ebf8143047c9273784d47aadb5599f7764b39150d8beed9",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-08-11": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:39:59",
+          "positive_volume_rows": 27223,
+          "rows": 45798,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "af4b24882897b6bc2658d11df7ce3d52ee627258cd0b36538e7644a6f57bf7af",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "469ca930db955e46d7067f1b5267b0103e5fe7c0edc1df3677ad29c14813ccaf",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-08-18": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 27009,
+          "rows": 45652,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "87ec89b6f5af90ee9e2de2afa7370c5599c003b9b3979c8d95b6d1a0eaba828f",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "8520098bf897ab37d79b555c4b8860ff4ceaf8582411a8291c4f30a91a89d6ae",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-08-25": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 27222,
+          "rows": 45637,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "ac7f5ecca2a4e25d42c038b1f9c7d118f07017e648add3c7b06fd8ac079fc9c0",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "0fe358e577af52e0eef6974bac79ac8edf21388a0087fc81d8952b3172923182",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-09-01": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 34036,
+          "rows": 56963,
+          "series": 3
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "367a7b08e9e97511faa491b18adc68e5601b429cdb5aa474ad940f7f229b7311",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "a37ead4e275572b6d80f547983aadfd6d34d87b89a569737893dd8a3abede5ff",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-09-08": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 27252,
+          "rows": 45790,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "bd2165208511d7507e8ebfe0b4db4020f11c0b4160e5f95c6071778305d8645a",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "3cffcd04612de3bae25122e87f2d582389e050acc28dd1a27f3e72e14f204b8b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-09-15": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 26099,
+          "rows": 44453,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "7577cad51b2c84272627d2765d2223ef45e7801fa1d409bb41d9810e5bb1b8e1",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "322bd42c14961ddc6747676f997d3b67c99460efcd222465fd3b13506c0cee0c",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-09-22": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 33838,
+          "rows": 56785,
+          "series": 3
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "de4a4802d5cbf886f237e423f66a9e397db676ae38e43bb460b1bf97ed634fa8",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "14aec20987329a827927651729b6f0e4b364c1fc751727fe4e32a27c49931ad5",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-09-29": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 27130,
+          "rows": 45338,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "98d3037da3d74b88008b6e1ef661b95db886592c1633bf8019691a145a5a1c49",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "cd067afd2617dd0899ce5120762f2aba4e8569fa672d0d815b0ec0487d3c25f9",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-10-06": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 27233,
+          "rows": 45715,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "3a6c2bc37acf2fd3c73f9f1f9d1e7d810e65b66bd6e884a362a80de1f223fce0",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "84d0f63e3b08b99644a37e144fccb5268f46ecab415db63f72d1753d94253a2d",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-10-13": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:28:00",
+          "positive_volume_rows": 0,
+          "rows": 370,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 26346,
+          "rows": 40433,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "6da2468afe392b20250000d3920efdc900223641c5b2c01768a8d8226826437f",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "ade1f6cac9dc871692212b8e22e9b6ec188b39e098dc35625226a2106ca42771",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-10-19": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:29:00",
+          "positive_volume_rows": 0,
+          "rows": 371,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:58",
+          "positive_volume_rows": 27150,
+          "rows": 41571,
+          "series": 2
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "823fa7d7ae1186714d52f844edfbf971e3af6669842bc523802d54f21ea09923",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "d523a5b6b20c4aa42ee1f914d4ac13f8fb69e1b6c9851bd1488ace84234f96b7",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-10-27": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:28:00",
+          "positive_volume_rows": 0,
+          "rows": 370,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 354240,
+          "rows": 546527,
+          "series": 42
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "6467bf46cbacfba811c01fbfe6f8c0e19cdd9aef1c3858c764411ceb0b331a76",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "d8d0456f629fd6eda2250e7ad4124b63f2673948b733d81cbde3f91d626b96a6",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "NIFTY-2026-11-17": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:28:00",
+          "positive_volume_rows": 0,
+          "rows": 370,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 481201,
+          "rows": 712315,
+          "series": 42
+        }
+      },
+      "cohort": "D0",
+      "database_sha256": "56e424ac8bcf5aa96e33913a6a797a68ac9be959abe1f4b3619c9a1e3879a02b",
+      "exposure": "EXPOSED",
+      "lot_units": 65,
+      "manifest_sha256": "d4e43cf1ccc0847abd918e2210805000d84babfcadf16acabe21ff1af43efd88",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-07-29": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:29:00",
+          "positive_volume_rows": 0,
+          "rows": 375,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 29634,
+          "rows": 32013,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "e0326527d6dd1931d8ab878790c1d27e08ccb75728cc2a163cc53ebb449b6997",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "cf56c4fdce6a242ab75ee9366f7db4194900fe36c1b7c5e6491e98d48111a1c2",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-08-05": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:29:00",
+          "positive_volume_rows": 0,
+          "rows": 381,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 41744,
+          "rows": 42303,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "37a5836a65c932f2ad7768d77e346f42bdc06f9b2d75bc182448741503ccb07c",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "0deb276c8ee113abf7263e3b9ee3efef64da17c04f0b9785a057bf55a14d7fc7",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-08-12": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 38551,
+          "rows": 38909,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "9d8d20aeeb28394a848d38f54b41508484ba9f7555994021f07efb8fec4d5007",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "4e953c7a63be11de4401abe5a93302dc77f2cdca4cd363932314738c6b4ab589",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-08-19": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 38773,
+          "rows": 39349,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "c604869a3a4c42ff39b078d80791b74248fa33623f070f71e52e17081b26d937",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "672c49211d7f5e818e39db17dfcc2075945bdfcb8759cec2f7845b769ea2f02f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-08-26": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:29:00",
+          "positive_volume_rows": 0,
+          "rows": 375,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 42336,
+          "rows": 42964,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "9deb175f82ad8c018013b20ea38d1e0dd70be19dfbcae53434d1e7a27a183b40",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "2a03411d40b4be4e991a9d3863257d0d58499f2011cb869cba821d83bd3667bb",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-09-04": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 37036,
+          "rows": 40733,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "18a7af328db3524c720fc7cb54860cbbe735ced7d1b807864ea44c25c5c4ad2e",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "1a7c74c853c0b4766f48afa3a9a9b90f90aee761cc8d267ffaec47f020034436",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-09-11": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 41460,
+          "rows": 42225,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "a15e5b9c255c0f2b6a482ac46580f58c8a715547370e79507d0375e1bb9af3a1",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "4e421ce003712f40a8ce7fee94144f8e76e544a210d0b92592fef71ecc8b56c2",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-09-18": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 43797,
+          "rows": 44013,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "fc3611e7ac4cd2b78dc8764c604d782e66c9c49676b70e328fd4ad010f49abb9",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "75118fb9bea27ac8f4fbc65f06cea6a2013fc0c56a66b3226dedd4cde97f596f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-09-25": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:20",
+          "last": "15:29:59",
+          "positive_volume_rows": 43533,
+          "rows": 43848,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "e1cc737f441f3f0ad27615da1aaff2e193a0655813bc35a66dd2216e58c5479f",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "96cf7a32c87b5ef70161499a42bbaa0265ba1737caa6e0dfa6aaa25b2f9c30c5",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-10-01": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 376,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 36641,
+          "rows": 43146,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "7a2d118a9aa04c0c73d5dd8f45c61a72e2335f61e06b039cbf0961a07ce914f9",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "a9489654b1d287b4431318d765d379ff424a0ed59fe4e336cbf8eb7a6af577bb",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-10-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 43937,
+          "rows": 44287,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "f823af2ef448636ab6a02bfaf641b037766cb66a478b2f9a1e86d6fb9e46f343",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "fe4bf250c79110b6ec7f9bfbc3f3640fa1c35be0e0d8874e34d8f63b4badd174",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-10-16": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 358,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "09:44:01",
+          "positive_volume_rows": 3449,
+          "rows": 3459,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "9a81781311751fd38be744d3536d56e46c5cf749811625e75761e8327fda2f08",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "abe7df50c6328a482ea8c8656867702d854513f0d6ad582a66d073562c201427",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-10-23": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 44052,
+          "rows": 44512,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "5d1f4d299d8310f10837cd49864e54c50ae06d1e913cd3d7ced9ef5f110ade3b",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "74922ae3e975f9b64eb7ee4aca2b7f1390d193248c5fd85233f83775aa821181",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-10-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 42774,
+          "rows": 43015,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "2f85a92dbe3d0ba82f2cb7b0b7b13a9911d3333465f243ed2f9eb2e3285554f5",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "01bb13523564507f72f47ab09a22d1dac3fe6a696cbd134bac9adac97f661c19",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-11-06": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44034,
+          "rows": 44265,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "268b4623935cd0aadab6be0fbe78fb70aca5547905c9c44715a116e39641691f",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "1d7cb07da7254829c5a94255ba40d175e6ba99171d225d74505d94718d31ac1f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-11-13": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 43741,
+          "rows": 44046,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "2cfcd9e72e0fe3dd7a00ed66f1055273cb6d292b0ce112b960359bbbe2226f55",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "da3ffc69b64b63b3eb011baff9650ac59ef7838a6c96a73e31df278bea456aae",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-11-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44115,
+          "rows": 44554,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "333b7df8602f76f9c87a59721fed1963e5124b5aaed5ea39553cbd59f69dea3c",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "95573e3180912cb34853bf0481158cb72fd7a2d040c52b890486c3ecf774af53",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-11-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44398,
+          "rows": 44590,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "e7816f09e579a555627fffc42f9f5a8362a61c189256546ab5bcbad30f51b6b2",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "abf068d68505b1f202e26ac28b891f6a5d9d0cf3a9c6092d83a87460b9083d4e",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-12-04": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 44330,
+          "rows": 44766,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "a7fe0967121e38d329a618ec01eba46115d8e5094be4624f405fceb30e88c578",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "9be683220f33a35492debd23fba67ac895866be905af39656dc620e8721596db",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-12-11": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44109,
+          "rows": 44473,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "3794120cdc83f3df542b62199b02552261502a882dcda71d9909a2d10f6383ae",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "53c2a83ff705a305c1ec8c6f147b620670bcfb0cb49aaa85924d51e2039395ea",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-12-18": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 44345,
+          "rows": 44518,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "c15352ae87477914d6cad7d28c65073c27a11b3e24342bf5a5b918d0c14a1f35",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "a1a01d57188793b8e52c417181541ab5f656428054980699df25e5d6108a352a",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2025-12-24": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 391,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44553,
+          "rows": 44659,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "1f4596159ae43fcaf7ae902cdbfbe126e87708f4d6b8bd1ab956a623cb6d4b8c",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "6173cd1f54c530965375b261c6b1744d6445a2381aedb8153db9f0824699b12a",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-01-01": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44613,
+          "rows": 44728,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "2a684d9a9de7a47c1131ef07a80454b81a868262949a274d8236b0b72db23a70",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "e95a7b8557b73449dd07d08c4e194e8c8e5cfa099817068eb50a824313fcc7af",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-01-08": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 42501,
+          "rows": 43256,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "88b1de41fc3a932a99708e25ea1dcc495c8108302b3606dd145a2bebfc3901bc",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "d9f8bc3d857e20ae85c3ce0ade76f036a43c877e0b81435dc66f0de584cf9bd4",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-01-14": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 44177,
+          "rows": 44580,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "1d95814233d1beb9f77212b3b473324a31c1fdbdf44e2961328d1c7f2fc3db4a",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "105e271c570e32d33335f1d2431cb98d3922b554d26bd8bdd13077901974c788",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-01-22": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44136,
+          "rows": 44324,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "3dc4106b8d2561bea579f3d5d9a3d65ba5bc84a793f1c728243fbfbc32a3639e",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "ad993ca6f98bcd1ce1ab5ad782f8233bc481beefccbada029ff07bb666d5afb4",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-01-29": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 43664,
+          "rows": 44384,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "902754d2c9654076f789baf08ecd9c1162c2ec7cf5f98d7e29005c2044be322f",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "d2263a2256a6ebd3391db98cc7bf93f1db344e788b900848fbb399b432b43da9",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-02-05": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 43999,
+          "rows": 44607,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "a4ba4eb96e10be64bef6eca25c78e3758879db676239b8c8d990414971663fdf",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "b35f9ab1ead1939050c70c4b656a6d7a8be732c0e697ea0e31c639291befc02b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-02-12": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 44288,
+          "rows": 44654,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "832e6cd567d8981483b4a96202dc1b1315bb50bd302d0e5598682d658a09639f",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "bccbffd896875d085035168cd4bd3508ea4002a9146961d36923c254fbfd372e",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-02-19": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 36820,
+          "rows": 44515,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "f30f4e66ef278d12c8092be659e98159a21631ce2ae5be550a915600c70893fd",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "0295d2c348e3d0987b7cdeb649c482871441bcbfa69ed7fc87d907b6fb70f69d",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-02-26": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 43578,
+          "rows": 43820,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "0a6f28bd991e982c0dc20dc137d9f4973e249215e175b618d5b06c6d41f581b9",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "f3c24ad6d3291850abdd1b2ff49115210946b545d6889c247a6a0555a15570d4",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-03-05": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 43108,
+          "rows": 43138,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "29b070357a2a597d8bac89c62b5637a0145a44fe15f22c08a8bf64dd7eb2f5fb",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "6a2bcd02f4d635d454400ecea3dbe8c9c630bc83917e21728b87fad8a1628144",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-03-12": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 42919,
+          "rows": 42952,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "17e80af9733a59bb3d41235879b06232f3cb205f5dc8ca24c65d3a4379a0efb4",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "5f974a3a702c755b382e2a56c6b17ed5b4bb8773a4de5765dd0deb6bbabc3668",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-03-19": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:02",
+          "last": "15:29:59",
+          "positive_volume_rows": 43682,
+          "rows": 44308,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "ecb06ad1231220c6ba97bf3f0f980ff99192125c2af5d0169c8afa92245fe529",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "2fc6cc327430e245ad506dea05bc439e59c89e050d746fde98bf11313ab52ad4",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-03-25": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 34009,
+          "rows": 44407,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "2d3f90457214e26409194422cd21cce3bfb64891f7643893c136d98db28eda62",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "e8e706a47a4336326ce6c976ee8c2ca0ac36af914510fc84d5a41a8d977ac68e",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-04-02": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:30:00",
+          "positive_volume_rows": 40341,
+          "rows": 44445,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "183b85072bdded5965036e43c42a8a8ee9df9912160d4c8bcabb760bbf82e4e1",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "beaaf4146ea3e5f4352adfa950032bc563d7aab5ead51c99ea4ce82c7ac3a5dd",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-04-09": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 41598,
+          "rows": 43273,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "f8eb57edf879111909938ae3580c21315163f94c1a4b65b27208410370bc2afc",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "352067b54db38ff6a85e1a982d50d3adf0f22131915354e7d9f390949e201313",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-04-16": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 41304,
+          "rows": 44299,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "fb83ec78464a4a482993c9fbb2cbef700b1ac3ec7887e4b7a306f2f928f11052",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "7cea367dc93c92b4a1c2374f3b1f7a1b713ccf275d84996db603b0a6be4d4082",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-04-23": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:02",
+          "last": "15:29:59",
+          "positive_volume_rows": 44017,
+          "rows": 44346,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "847e6fb4ba95ebd94128dcb7234860808b25327405f86b4d31b8808f18a497b6",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "d244578273a2a0018f563bee35c4cd6d8bca9dd881383935f5efd977d6c1f8c4",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-04-30": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:02",
+          "last": "15:30:00",
+          "positive_volume_rows": 43376,
+          "rows": 44172,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "0eb40a5b1f0551a387bff660cacca78bce2d7717d315f1fbf438676f96c2e403",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "6cdb1045e08fe58bcf8676bca85fe928242aa3ffeeae303ab4515466a0595a53",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-05-07": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:30:00",
+          "positive_volume_rows": 43104,
+          "rows": 43609,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "a187d2b82e766a5c2998928ca1ac4594af3fa8f3a497543a7e4192fd8e88f3c6",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "aacdff6411c6519c37d525d2eec7a5c991f3b8b8e5ffa8143d5919cbe42dd14a",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-05-14": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 41986,
+          "rows": 44012,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "75460573da5bf4658ddfac20ffd5225135e7263790ebd77905749c3c52474bb0",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "57cbbe8c4acc9591cc0d23242ae52d6954af3743b18bf168c8dd1c734c09a7d2",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-05-21": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:04",
+          "last": "15:29:59",
+          "positive_volume_rows": 42201,
+          "rows": 43809,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "c6e4f7cb0b520fa8bfa929a1cc470b0ae0ef5ac8219f415478300489f79795df",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "045f751a2c69e3c5e1e85c7ac5b34eaa553fdf71bfefc7bdbaee5ab74d8f8f38",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-05-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 44417,
+          "rows": 44565,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "c4b10fcf7a2e1f7c64ee6aa8ff7ddc9628b910f7c484a888c1df56be74ed0aab",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "e3a01b799388ac7f55bb8be5264feddf2d121257d934a51125b57e79b9a6ac37",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-06-04": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 42143,
+          "rows": 44480,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "9b0c8ec5d6a0e1afc4d2deac31435253eb5b33d5a0f1156ab54e6eeb36e307f5",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "6d80557ffb39670a6d2770a0296e5c19b80f220c93612b1b35e5cfe61ad2d7c3",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-06-11": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 42163,
+          "rows": 43826,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "741724ea6bd5295da3faa39faf02506f61cdaa74f5f9fc4ddff0160be32ec6d5",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "5ef26c5d925491a86c337fa762a130c14824705d8d0c46378055207b50a95c1b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-06-18": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 44001,
+          "rows": 44297,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "2af61e1d32c05abfbad20644351d11d4b75b6c43f07467f979826c4a187600d9",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "32cac2df513e153f3fd0f3cea4ca72235fd685d5b034c803efafcfb72a13c3a3",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-06-25": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:30:00",
+          "positive_volume_rows": 43767,
+          "rows": 43959,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "15fdfb0c9ea442b03de7e25882dd4538820f726987fd1c6a7b8ebb69aa7f098e",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "94642ef6ef15c606c2ffb66abfdcd0bbffb8db0723617fe927e2093fa1223879",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-07-02": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:02",
+          "last": "15:30:00",
+          "positive_volume_rows": 43604,
+          "rows": 44063,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "8a2f7fcdc84b1dd21c51de66f8f7039d56ddad5a57f5a796b1f8d59a64b71493",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "3c1a089d6e8e94c9d63bd5d35711ad0a80a9cab7de5aa37623a52d6f1d12b76f",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-07-09": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:02",
+          "last": "15:30:00",
+          "positive_volume_rows": 43061,
+          "rows": 43918,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "522b61ccd6ac25faca1407f70b73acc587dcafae71d6d869cd58c08382f08415",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "830b19d89fb669ed95e839ec64c0823cd61be3fdf4863640ed65d3c396a73ade",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-07-16": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 44249,
+          "rows": 44393,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "4f19b7cfbdd4d7cbe797bb62616541b5c060a64c0bed88e8d030799e92637aff",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "157899d6840222a4a4f5cc0c4f74ab4c19c37cd1e3415bd56f263eeb10be5573",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-07-23": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:29:59",
+          "positive_volume_rows": 43560,
+          "rows": 43815,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "ec1b22394abe33e3206c1ec5925fdc6078d2afc3269fc03d2ce2f1c7f2058d1d",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "ce985f96a09b5bc2d1fe02b889e63fc3d1b967052aaab643135ce16da27438e5",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-07-30": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:29:59",
+          "positive_volume_rows": 44056,
+          "rows": 44261,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "87659ee9972c356bdeb6307eab0ed2ca96dbecbe7be5de09ffff4e4562183f9c",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "3d0e8b64b2d02f8327fd3e052fcafc947d02b20aa57e0705494c300069822573",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-08-06": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:02",
+          "last": "15:39:59",
+          "positive_volume_rows": 44341,
+          "rows": 44494,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "a6c88561025d955ab0bb05fa90b7575190158add454c366d6916bc6efdc3a9ee",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "e054cf1cc3b14bdd673406af6e69e0ad08afaca60eabd419934a57bf1bfbeae0",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-08-13": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:39:59",
+          "positive_volume_rows": 44899,
+          "rows": 45240,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "a980ab9738241cc50726f172cd590ece73fff5652e6b8465f37e8b833f64117b",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "d4b0c7a86e2ad77cb4e475bfb3f78264dc0d989fb39ff495c227052e1a85625b",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-08-20": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 45617,
+          "rows": 45797,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "70626d4927baf3e50b0d5779f66ffa3d29d7103bec1bd0ac5bc9de47fddc68b7",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "a2a81594065be43331f1a55695f6cb5082f5b21d88d2ede5d7eb2aa6f2334032",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-08-27": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:03",
+          "last": "15:39:59",
+          "positive_volume_rows": 44584,
+          "rows": 45591,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "c08ea6f6dadb3c0a4d4251fdc74bd65ee1e0e309a2beb789419f1e5ce82e7260",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "dc951c94571f50a0703f2b180fbd5bd23044d91c21c449eaedec1034edd2c3a8",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-09-03": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:39:59",
+          "positive_volume_rows": 44627,
+          "rows": 45324,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "f815bba8354eb568f0084be258dd246c82de5125d966a8959a8caf8e8e8a6a4f",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "307ea3d88b1c8e1e0d9e9c13c2adb7df01a6c116df7a47ffa4a0beb16a9ffd12",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-09-10": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:01",
+          "last": "15:39:59",
+          "positive_volume_rows": 42397,
+          "rows": 42551,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "64c6a26246015570ab39e159582e533710dca3d39c377763713f977a32fdacd5",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "60e9773508f1cfd51393f3ba41481a13335c2ef95bd27aa85ce78cbc2275d363",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-09-17": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:03",
+          "last": "15:39:59",
+          "positive_volume_rows": 42170,
+          "rows": 43039,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "03d5ce3828d2b3b8ae73d4dc4d3251248f17af73cc2718e78eba951c12a4b2e7",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "f58e47f3c7b10f2d4f04ef09fd71cfaf5059d6190c94599a94c736cc62fb2a00",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-09-24": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 45004,
+          "rows": 45907,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "69cd3390ef9fdb06ab89816387c8316e73d97fedb2091b2f6ca4b073725424a4",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "ab457a8de38d62fdb2d44bf99ef11992694a49f015f5593980264439a6cec606",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-10-01": {
+      "availability": {
+        "index": {
+          "first": "09:15:00",
+          "last": "15:39:00",
+          "positive_volume_rows": 0,
+          "rows": 385,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 55966,
+          "rows": 56943,
+          "series": 3
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "35e1fae42557ecd19821adbce25ef93f3305988ef81e81267cee750de3f22f46",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "9c6afe5ab7cb4c7f2eb6641297046729ee98988395f0f3611aff65a9f9a657b7",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    },
+    "SENSEX-2026-10-08": {
+      "availability": {
+        "index": {
+          "first": "09:09:00",
+          "last": "15:30:00",
+          "positive_volume_rows": 0,
+          "rows": 382,
+          "series": 1
+        },
+        "option": {
+          "first": "09:15:00",
+          "last": "15:39:59",
+          "positive_volume_rows": 36478,
+          "rows": 45649,
+          "series": 2
+        }
+      },
+      "cohort": "SX",
+      "database_sha256": "62f65b93af490060780e384fcb453c6fd0d211690ce5234860106f118e53634d",
+      "exposure": "EXPOSED",
+      "lot_units": 20,
+      "manifest_sha256": "6d1f07c90618cf67a7b1fc1f4cec6ecc56c403a6a762fad372a612ae7a527d87",
+      "option_rows_vs_en564": "identical",
+      "tick_paise": 5
+    }
+  }
+}

@@ -1,3 +1,8 @@
+<!-- EN574_CHECKPOINT -->
+## EN574 checkpoint: stopped in progress; EN575 not started (Dev only)
+
+[Checkpoint](research/simulation/2026-11-28-expiry-en574/CHECKPOINT.md) and [resume note](research/simulation/2026-11-28-expiry-en574/INHERITANCE.md). The shared-engine parity extension and the exact 42-date Day-0 probe witness pass; the witness needs the rounding-dependent double form at 7 exact ties. Remaining in EN574: study tests, both minute-stamp gates, census report, boundary check, probe origin and results commit. No family is complete, no 2024-25 or SENSEX probe or outcome was built, nothing was priced and no validator ran (the owner will validate later). C1 stays sealed; one copy-only repeat of C1 date 2024-01-11 without the prospective flag is disclosed there.
+
 <!-- EN574_ENGINE_U -->
 ## EN574 engine fix: parity underlying uses the specified double form (Dev only)
 

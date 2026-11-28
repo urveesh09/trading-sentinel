@@ -1,5 +1,15 @@
 # Verified navigation checkpoint — 2026-11-28
 
+## Latest tester handoff: EN574 in progress, EN575 not started
+
+Batch I stopped at the owner's request. Read the
+[checkpoint](../../research/simulation/2026-11-28-expiry-en574/CHECKPOINT.md)
+and [inheritance note](../../research/simulation/2026-11-28-expiry-en574/INHERITANCE.md)
+before continuing. Done: opt-in engine extension (2d8af1ca, 01e89bb9) and the
+exact Day-0 probe witness. No family is complete, no T1 outcome was read, and no
+validator ran. C1 stays sealed; one disclosed copy-only slip is in the
+checkpoint.
+
 ## Latest planner handoff: EN574–EN583 (supersedes the EN564 planning snapshot below)
 
 EN564–573 were implemented and delivered after the snapshot below was written
