@@ -1,6 +1,6 @@
-"""Save a Claude family-verifier relay result verbatim next to its proposal packet.
+"""Save a Claude or Codex family-verifier relay result verbatim next to its proposal packet.
 
-Extracts the REVIEW_MD / REVIEW_JSON blocks from claude-delegate's result.json,
+Extracts the REVIEW_MD / REVIEW_JSON blocks from claude-delegate's or codex-delegate's result.json,
 writes them unchanged, records relay metadata, updates the local persistent
 verifier session file and validates the packets with check_agents.py.
 No model call, no network.
@@ -16,7 +16,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-SESSION_FILE = ROOT / ".codex" / "claude-verifier-session.json"
+SESSION_FILES = {"claude": ROOT / ".codex" / "claude-verifier-session.json",
+                 "codex": ROOT / ".claude" / "codex-verifier-session.json"}
 sys.path.insert(0, str(HERE))
 from check_agents import validate_packets  # noqa: E402
 
@@ -35,6 +36,7 @@ def main():
     parser.add_argument("--result", type=Path, required=True, help="relay result.json")
     parser.add_argument("--proposal", type=Path, required=True, help="proposal packet .json")
     parser.add_argument("--round", type=int, required=True)
+    parser.add_argument("--reviewer", choices=sorted(SESSION_FILES), default="claude")
     args = parser.parse_args()
 
     result = json.loads(args.result.read_text(encoding="utf-8"))
@@ -45,9 +47,10 @@ def main():
     review_json = json.loads(extract(final, "REVIEW_JSON"))
 
     out = args.proposal.resolve().parent
-    md_path = out / f"CLAUDE_REVIEW_R{args.round}.md"
-    json_path = out / f"claude-review-r{args.round}.json"
-    meta_path = out / f"claude-verifier-run-r{args.round}.json"
+    tag = args.reviewer
+    md_path = out / f"{tag.upper()}_REVIEW_R{args.round}.md"
+    json_path = out / f"{tag}-review-r{args.round}.json"
+    meta_path = out / f"{tag}-verifier-run-r{args.round}.json"
     for path in (md_path, json_path, meta_path):
         if path.exists():
             raise SystemExit(f"Refusing to overwrite {path}; use a new round")
@@ -56,6 +59,7 @@ def main():
     json_path.write_text(json.dumps(review_json, indent=2) + "\n", encoding="utf-8", newline="\n")
     keep = {k: result.get(k) for k in ("status", "sessionId", "resultSubtype", "readOnly",
                                        "readOnlyViolation", "permissionMode", "claudeVersion",
+                                       "codexVersion", "threadId", "sandbox", "session",
                                        "model", "effort", "resumed", "totalCostUsd", "numTurns",
                                        "usage")}
     keep["relay_result"] = str(args.result.resolve())
@@ -63,12 +67,14 @@ def main():
 
     check = validate_packets(args.proposal, json_path)
 
+    session_id = result.get("sessionId") or result.get("threadId")
+    SESSION_FILE = SESSION_FILES[args.reviewer]
     session = {}
     if SESSION_FILE.exists():
         session = json.loads(SESSION_FILE.read_text(encoding="utf-8"))
-    if result.get("sessionId"):
-        if session.get("sessionId") != result["sessionId"]:
-            session = {"sessionId": result["sessionId"], "started": date.today().isoformat(),
+    if session_id:
+        if session.get("sessionId") != session_id:
+            session = {"sessionId": session_id, "started": date.today().isoformat(),
                        "reviews": []}
         session["reviews"].append(check["proposal_sha256"])
         SESSION_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -76,7 +82,7 @@ def main():
 
     verdicts = {f["id"]: f["verdict"] for f in review_json["families"]}
     print(json.dumps({"saved": [str(md_path), str(json_path), str(meta_path)],
-                      "verdicts": verdicts, "sessionId": result.get("sessionId"),
+                      "verdicts": verdicts, "sessionId": session_id,
                       "readOnlyViolation": result.get("readOnlyViolation"),
                       "packet_check": check}, indent=2))
 

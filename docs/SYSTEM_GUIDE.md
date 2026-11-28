@@ -462,6 +462,13 @@ Sonnet xhigh). Skills codex-delegate and claude-delegate are installed in
 .agents/skills from amElnagdy/delegate-skills@48b53d33. Verified: agent config
 check, 13 packet tests and an offline dry run of the saver. No live Claude
 review has run yet. Only in Dev; not pushed or deployed.
+Reverse direction (same date): the Claude Code family-planner sends its
+proposals to one persistent Codex verifier thread (gpt-6.2-sol/high,
+read-only sandbox) via the codex-delegate relay; thread id in
+.claude/codex-verifier-session.json (untracked). The saver takes
+--reviewer codex. Contract: docs/agents/family-research/CODEX_VERIFIER.md.
+The Codex family-verifier role now covers relay mode. Its model field stays
+gpt-6.2-astra for native Codex use; the relay passes gpt-6.2-sol.
 
 <!-- EXPIRY_AMENDMENT47_SESSION_RISK -->
 ## Owner amendment: session risk replaces fixed P21 ticket caps

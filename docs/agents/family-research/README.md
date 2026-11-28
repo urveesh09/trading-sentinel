@@ -6,6 +6,7 @@ Three Codex custom agents for research:
 |---|---|---|
 | `family-planner` | `gpt-6.1-sol` / high | Investigate, design meaningful families, explain their incremental value |
 | `family-verifier` | `gpt-6.2-astra` / high | Independently challenge novelty, feasibility, economics and evidence |
+| Codex `family-verifier` for Claude-made families | `gpt-6.2-sol` / high, persistent thread | Claude planner dispatches via [CODEX_VERIFIER.md](CODEX_VERIFIER.md) and reports |
 | Claude `family-verifier` (default reviewer) | `claude-opus-5-5` / high, persistent session | Same role, run by Claude via [CLAUDE_VERIFIER.md](CLAUDE_VERIFIER.md); Codex planner dispatches and reports |
 | `family-tester` | `gpt-6.2-sol` / high | Implement, replay, reconcile and commit authorized family tests |
 
