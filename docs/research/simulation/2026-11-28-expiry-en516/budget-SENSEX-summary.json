@@ -1,0 +1,177 @@
+{
+  "raw_sha256": "51d869d5eb9a3401c85bd58d914b66ba319759dc7a7afd07021215bbc58b7ff8",
+  "results": {
+    "adverse": {
+      "budget_one_lot": {
+        "above_cap": 0,
+        "above_three": 0,
+        "buys": 12,
+        "cash_close_drawdown": 64142,
+        "ending_retained": 3725706,
+        "fees": 62389,
+        "funded": 6,
+        "gross": 1513800,
+        "lost_funded": [],
+        "negative": 2,
+        "net": 1451411,
+        "new_funded": [],
+        "peak": 555185,
+        "per_year": {
+          "2025": 1258456,
+          "2026": 192955
+        },
+        "positive": 4,
+        "sweep": 725705,
+        "unresolved": 0,
+        "without_top": {
+          "1": 766991,
+          "2": 237439,
+          "5": -77030
+        },
+        "worst": -64142
+      },
+      "full_remaining": {
+        "above_cap": 6,
+        "above_three": 6,
+        "buys": 6,
+        "cash_close_drawdown": 480095,
+        "ending_retained": 5661549,
+        "fees": 45903,
+        "funded": 6,
+        "gross": 5369000,
+        "lost_funded": [],
+        "negative": 2,
+        "net": 5323097,
+        "new_funded": [],
+        "peak": 997368,
+        "per_year": {
+          "2025": 4418513,
+          "2026": 904584
+        },
+        "positive": 4,
+        "sweep": 2661548,
+        "unresolved": 0,
+        "without_top": {
+          "1": 3300732,
+          "2": 1326530,
+          "5": -550160
+        },
+        "worst": -480095
+      },
+      "half_initial": {
+        "above_cap": 9,
+        "above_three": 5,
+        "buys": 9,
+        "cash_close_drawdown": 242408,
+        "ending_retained": 4711045,
+        "fees": 54910,
+        "funded": 6,
+        "gross": 3477000,
+        "lost_funded": [],
+        "negative": 2,
+        "net": 3422090,
+        "new_funded": [],
+        "peak": 911430,
+        "per_year": {
+          "2025": 2729923,
+          "2026": 692167
+        },
+        "positive": 4,
+        "sweep": 1711045,
+        "unresolved": 0,
+        "without_top": {
+          "1": 2158284,
+          "2": 898420,
+          "5": -279800
+        },
+        "worst": -242408
+      }
+    },
+    "ordinary": {
+      "budget_one_lot": {
+        "above_cap": 0,
+        "above_three": 0,
+        "buys": 10,
+        "cash_close_drawdown": 62042,
+        "ending_retained": 3558492,
+        "fees": 51616,
+        "funded": 6,
+        "gross": 1168600,
+        "lost_funded": [],
+        "negative": 2,
+        "net": 1116984,
+        "new_funded": [],
+        "peak": 550683,
+        "per_year": {
+          "2025": 856228,
+          "2026": 260756
+        },
+        "positive": 4,
+        "sweep": 558492,
+        "unresolved": 0,
+        "without_top": {
+          "1": 410282,
+          "2": 138837,
+          "5": -72731
+        },
+        "worst": -62042
+      },
+      "full_remaining": {
+        "above_cap": 6,
+        "above_three": 6,
+        "buys": 6,
+        "cash_close_drawdown": 463299,
+        "ending_retained": 5161789,
+        "fees": 44422,
+        "funded": 6,
+        "gross": 4368000,
+        "lost_funded": [],
+        "negative": 2,
+        "net": 4323578,
+        "new_funded": [],
+        "peak": 997368,
+        "per_year": {
+          "2025": 3363849,
+          "2026": 959729
+        },
+        "positive": 4,
+        "sweep": 2161789,
+        "unresolved": 0,
+        "without_top": {
+          "1": 2255060,
+          "2": 1242857,
+          "5": -515773
+        },
+        "worst": -463299
+      },
+      "half_initial": {
+        "above_cap": 8,
+        "above_three": 5,
+        "buys": 8,
+        "cash_close_drawdown": 234010,
+        "ending_retained": 4525095,
+        "fees": 48911,
+        "funded": 6,
+        "gross": 3099100,
+        "lost_funded": [],
+        "negative": 2,
+        "net": 3050189,
+        "new_funded": [],
+        "peak": 906228,
+        "per_year": {
+          "2025": 2315167,
+          "2026": 735022
+        },
+        "positive": 4,
+        "sweep": 1525094,
+        "unresolved": 0,
+        "without_top": {
+          "1": 1375607,
+          "2": 611989,
+          "5": -262606
+        },
+        "worst": -234010
+      }
+    }
+  }
+}

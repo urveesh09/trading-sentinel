@@ -1,0 +1,189 @@
+{
+  "raw_sha256": "a5d9d012e91870079cfcab4535ad85c98c7cf2a56f4b3812faffd52e056a972c",
+  "results": {
+    "adverse": {
+      "budget_one_lot": {
+        "above_cap": 0,
+        "above_three": 0,
+        "buys": 27,
+        "cash_close_drawdown": 301007,
+        "ending_retained": 3027587,
+        "fees": 134170,
+        "funded": 18,
+        "gross": 490350,
+        "lost_funded": [],
+        "negative": 13,
+        "net": 356180,
+        "new_funded": [
+          "2026-02-24"
+        ],
+        "peak": 587044,
+        "per_year": {
+          "2024": 0,
+          "2025": 657187,
+          "2026": -301007
+        },
+        "positive": 5,
+        "sweep": 328593,
+        "unresolved": 0,
+        "without_top": {
+          "1": 108494,
+          "2": -125825,
+          "5": -420182
+        },
+        "worst": -89721
+      },
+      "full_remaining": {
+        "above_cap": 19,
+        "above_three": 19,
+        "buys": 22,
+        "cash_close_drawdown": 2328250,
+        "ending_retained": 2538232,
+        "fees": 137786,
+        "funded": 18,
+        "gross": 1542500,
+        "lost_funded": [],
+        "negative": 11,
+        "net": 1404714,
+        "new_funded": [
+          "2026-02-24"
+        ],
+        "peak": 999682,
+        "per_year": {
+          "2024": 0,
+          "2025": 3732964,
+          "2026": -2328250
+        },
+        "positive": 7,
+        "sweep": 1866482,
+        "unresolved": 0,
+        "without_top": {
+          "1": -92042,
+          "2": -1087739,
+          "5": -2811422
+        },
+        "worst": -541861
+      },
+      "half_initial": {
+        "above_cap": 25,
+        "above_three": 15,
+        "buys": 25,
+        "cash_close_drawdown": 1364075,
+        "ending_retained": 2998308,
+        "fees": 140384,
+        "funded": 18,
+        "gross": 1501075,
+        "lost_funded": [],
+        "negative": 11,
+        "net": 1360691,
+        "new_funded": [
+          "2026-02-24"
+        ],
+        "peak": 991815,
+        "per_year": {
+          "2024": 0,
+          "2025": 2724766,
+          "2026": -1364075
+        },
+        "positive": 7,
+        "sweep": 1362383,
+        "unresolved": 0,
+        "without_top": {
+          "1": 176549,
+          "2": -461769,
+          "5": -1658518
+        },
+        "worst": -330561
+      }
+    },
+    "ordinary": {
+      "budget_one_lot": {
+        "above_cap": 0,
+        "above_three": 0,
+        "buys": 29,
+        "cash_close_drawdown": 366019,
+        "ending_retained": 3042527,
+        "fees": 144153,
+        "funded": 18,
+        "gross": 595225,
+        "lost_funded": [],
+        "negative": 12,
+        "net": 451072,
+        "new_funded": [],
+        "peak": 582917,
+        "per_year": {
+          "2024": 0,
+          "2025": 817091,
+          "2026": -366019
+        },
+        "positive": 6,
+        "sweep": 408545,
+        "unresolved": 0,
+        "without_top": {
+          "1": 60801,
+          "2": -132712,
+          "5": -454428
+        },
+        "worst": -161576
+      },
+      "full_remaining": {
+        "above_cap": 19,
+        "above_three": 19,
+        "buys": 23,
+        "cash_close_drawdown": 2235921,
+        "ending_retained": 2597472,
+        "fees": 142435,
+        "funded": 18,
+        "gross": 1573300,
+        "lost_funded": [],
+        "negative": 12,
+        "net": 1430865,
+        "new_funded": [],
+        "peak": 999307,
+        "per_year": {
+          "2024": 0,
+          "2025": 3666786,
+          "2026": -2235921
+        },
+        "positive": 6,
+        "sweep": 1833393,
+        "unresolved": 0,
+        "without_top": {
+          "1": -109729,
+          "2": -1016378,
+          "5": -2818726
+        },
+        "worst": -523984
+      },
+      "half_initial": {
+        "above_cap": 25,
+        "above_three": 15,
+        "buys": 25,
+        "cash_close_drawdown": 1305815,
+        "ending_retained": 3057221,
+        "fees": 140119,
+        "funded": 18,
+        "gross": 1560375,
+        "lost_funded": [],
+        "negative": 12,
+        "net": 1420256,
+        "new_funded": [],
+        "peak": 986613,
+        "per_year": {
+          "2024": 0,
+          "2025": 2726071,
+          "2026": -1305815
+        },
+        "positive": 6,
+        "sweep": 1363035,
+        "unresolved": 0,
+        "without_top": {
+          "1": 195645,
+          "2": -476401,
+          "5": -1633885
+        },
+        "worst": -307170
+      }
+    }
+  }
+}
