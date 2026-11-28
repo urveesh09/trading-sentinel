@@ -1,3 +1,10 @@
+<!-- EN536_RESULT49 -->
+## EN536 received-depth follow-up result
+
+The EN525 midpoint exit worsened the matched result. Archived native P21 and C0 had exact one-lot buy joins.
+See docs/research/simulation/2026-11-28-expiry-en553/EN536.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN529_RESULT49 -->
 ## EN529 received-depth follow-up result
 
