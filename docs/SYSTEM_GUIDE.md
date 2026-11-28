@@ -1,3 +1,16 @@
+<!-- EN562_RESULT50 -->
+## EN562 result: retained-state decision cadence (one exposed expiry)
+
+Synthetic harness 17/17, then all twelve phases. At 1s the median phase stays
+near event-driven (full 0.25s median 10,369.85 against 11,023.39). At 10s
+full-size medians are 9,507.11 / 4,209.23 rupees (0.25s / 3s) against
+11,023.39 / 9,607.01, worst 3,105.79 / 2,235.28; one lot medians 1,906.16 /
+1,370.61 against about 1,965. Misses came from both polling (price above the
+original ceiling at the check) and arrival non-fills; one winner is also
+displaced by account path. Exits stayed event-driven, which favors polling.
+Implementation feasibility only; no live cadence change. EN562-Q.json: 1,586
+audited orders, 1,920 schedule cue dispositions rebuilt.
+
 <!-- EN561_RESULT50 -->
 ## EN561 result: range projection and no-target exits rest on single trades
 

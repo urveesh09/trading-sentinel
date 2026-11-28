@@ -1,0 +1,1079 @@
+{
+  "books": {
+    "10s|full|adverse": {
+      "median_admitted_wait": 5.153718168001433,
+      "median_funded_outside_reference": 1.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:DEARER": 4,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.909750973998598,
+          "net": 510166
+        },
+        "p1": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.402988785001071,
+          "net": 425155
+        },
+        "p2": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.4024120880021655,
+          "net": 414091
+        },
+        "p3": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 6.4024120880021655,
+          "net": 416692
+        },
+        "p4": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 5.150612972502131,
+          "net": 371947
+        },
+        "p5": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 3.0364912234981603,
+          "net": 1103299
+        },
+        "p6": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 2
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 4.03649122349816,
+          "net": 871583
+        },
+        "p7": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 3,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:DEARER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 5.03649122349816,
+          "net": 890905
+        },
+        "p8": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 3
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 6.03649122349816,
+          "net": 238442
+        },
+        "p9": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 3
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 5.156823363500735,
+          "net": 223528
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": {
+          "median": 1.0,
+          "most": 1
+        },
+        "ARRIVAL:NONFILL": {
+          "median": 0.0,
+          "most": 1
+        },
+        "FUNDED:CHEAPER": {
+          "median": 1.5,
+          "most": 3
+        },
+        "FUNDED:DEARER": {
+          "median": 2.0,
+          "most": 4
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 1.0,
+          "most": 2
+        },
+        "MONITORING:ABOVE_CEILING_AT_CHECK": {
+          "median": 0.0,
+          "most": 1
+        }
+      }
+    },
+    "10s|full|ordinary": {
+      "median_admitted_wait": 4.593552098000146,
+      "median_funded_outside_reference": 1.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 3,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:DEARER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.909750973998598,
+          "net": 930850
+        },
+        "p1": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 2
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 2.150612972502131,
+          "net": 581025
+        },
+        "p2": {
+          "classes": {
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 3.150612972502131,
+          "net": 528272
+        },
+        "p3": {
+          "classes": {
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.150612972502131,
+          "net": 550304
+        },
+        "p4": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 2,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 5.150612972502131,
+          "net": 310579
+        },
+        "p5": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 3.0364912234981603,
+          "net": 1266455
+        },
+        "p6": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 4.03649122349816,
+          "net": 1211395
+        },
+        "p7": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 5.03649122349816,
+          "net": 1255810
+        },
+        "p8": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 6.03649122349816,
+          "net": 1006216
+        },
+        "p9": {
+          "classes": {
+            "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1,
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 5.156823363500735,
+          "net": 970573
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "ACCOUNT_PATH:BUSY_COOLDOWN_OR_PRIOR_ANCHOR": {
+          "median": 1.0,
+          "most": 1
+        },
+        "ARRIVAL:NONFILL": {
+          "median": 0.0,
+          "most": 1
+        },
+        "FUNDED:CHEAPER": {
+          "median": 2.5,
+          "most": 4
+        },
+        "FUNDED:DEARER": {
+          "median": 1.0,
+          "most": 3
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 0.5,
+          "most": 2
+        },
+        "MONITORING:ABOVE_CEILING_AT_CHECK": {
+          "median": 0.0,
+          "most": 1
+        }
+      }
+    },
+    "10s|one|adverse": {
+      "median_admitted_wait": 5.032579828999587,
+      "median_funded_outside_reference": 0.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:DEARER": 4,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.909750973998598,
+          "net": 125520
+        },
+        "p1": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 2
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 2.150612972502131,
+          "net": 137555
+        },
+        "p2": {
+          "classes": {
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 3.150612972502131,
+          "net": 131061
+        },
+        "p3": {
+          "classes": {
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 2,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.150612972502131,
+          "net": 131386
+        },
+        "p4": {
+          "classes": {
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.153463767001085,
+          "net": 142755
+        },
+        "p5": {
+          "classes": {
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 3,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.532579828999587,
+          "net": 202328
+        },
+        "p6": {
+          "classes": {
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 2
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.532579828999587,
+          "net": 188349
+        },
+        "p7": {
+          "classes": {
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 3,
+            "FUNDED:SAME_PRICE": 2
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:DEARER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 6.532579828999587,
+          "net": 178597
+        },
+        "p8": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 3,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 7.532579828999587,
+          "net": 136567
+        },
+        "p9": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:DEARER": 4
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:DEARER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 7.03649122349816,
+          "net": 131373
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "ARRIVAL:NONFILL": {
+          "median": 0.0,
+          "most": 1
+        },
+        "FUNDED:CHEAPER": {
+          "median": 1.5,
+          "most": 4
+        },
+        "FUNDED:DEARER": {
+          "median": 2.5,
+          "most": 4
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 1.0,
+          "most": 2
+        },
+        "MONITORING:ABOVE_CEILING_AT_CHECK": {
+          "median": 0.0,
+          "most": 1
+        }
+      }
+    },
+    "10s|one|ordinary": {
+      "median_admitted_wait": 5.032579828999587,
+      "median_funded_outside_reference": 0.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 3,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:DEARER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.909750973998598,
+          "net": 195778
+        },
+        "p1": {
+          "classes": {
+            "ARRIVAL:NONFILL": 1,
+            "FUNDED:CHEAPER": 2,
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 2
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "ARRIVAL:NONFILL",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 2.150612972502131,
+          "net": 140462
+        },
+        "p2": {
+          "classes": {
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 1,
+          "median_admitted_wait": 3.150612972502131,
+          "net": 123468
+        },
+        "p3": {
+          "classes": {
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.150612972502131,
+          "net": 142419
+        },
+        "p4": {
+          "classes": {
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 2,
+            "MONITORING:ABOVE_CEILING_AT_CHECK": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "MONITORING:ABOVE_CEILING_AT_CHECK",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.153463767001085,
+          "net": 141774
+        },
+        "p5": {
+          "classes": {
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 4.532579828999587,
+          "net": 207190
+        },
+        "p6": {
+          "classes": {
+            "FUNDED:CHEAPER": 5,
+            "FUNDED:DEARER": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 5.532579828999587,
+          "net": 207520
+        },
+        "p7": {
+          "classes": {
+            "FUNDED:CHEAPER": 5,
+            "FUNDED:DEARER": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:CHEAPER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:CHEAPER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 6.532579828999587,
+          "net": 207846
+        },
+        "p8": {
+          "classes": {
+            "FUNDED:CHEAPER": 3,
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 7.532579828999587,
+          "net": 191910
+        },
+        "p9": {
+          "classes": {
+            "FUNDED:CHEAPER": 4,
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 1
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:CHEAPER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:CHEAPER",
+            "EN527:1:47700:60958:11624450": "FUNDED:DEARER",
+            "EN527:1:48900:65704:11624450": "FUNDED:CHEAPER",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 7.03649122349816,
+          "net": 189322
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "ARRIVAL:NONFILL": {
+          "median": 0.0,
+          "most": 1
+        },
+        "FUNDED:CHEAPER": {
+          "median": 3.5,
+          "most": 5
+        },
+        "FUNDED:DEARER": {
+          "median": 1.0,
+          "most": 3
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 0.5,
+          "most": 2
+        },
+        "MONITORING:ABOVE_CEILING_AT_CHECK": {
+          "median": 0.0,
+          "most": 1
+        }
+      }
+    },
+    "1s|full|adverse": {
+      "median_admitted_wait": 0.4046382065007492,
+      "median_funded_outside_reference": 0.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 4
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.650612972502131,
+          "net": 943793
+        },
+        "p0.5": {
+          "classes": {
+            "FUNDED:SAME_PRICE": 6
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.15866344049936743,
+          "net": 960701
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "FUNDED:DEARER": {
+          "median": 1.0,
+          "most": 2
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 5.0,
+          "most": 6
+        }
+      }
+    },
+    "1s|full|ordinary": {
+      "median_admitted_wait": 0.4046382065007492,
+      "median_funded_outside_reference": 0.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 5
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.650612972502131,
+          "net": 1091302
+        },
+        "p0.5": {
+          "classes": {
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:SAME_PRICE": 5
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.15866344049936743,
+          "net": 982669
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "FUNDED:CHEAPER": {
+          "median": 0.5,
+          "most": 1
+        },
+        "FUNDED:DEARER": {
+          "median": 0.5,
+          "most": 1
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 5.0,
+          "most": 5
+        }
+      }
+    },
+    "1s|one|adverse": {
+      "median_admitted_wait": 0.4046382065007492,
+      "median_funded_outside_reference": 0.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "FUNDED:DEARER": 2,
+            "FUNDED:SAME_PRICE": 4
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:DEARER"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.650612972502131,
+          "net": 193231
+        },
+        "p0.5": {
+          "classes": {
+            "FUNDED:SAME_PRICE": 6
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.15866344049936743,
+          "net": 196808
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "FUNDED:DEARER": {
+          "median": 1.0,
+          "most": 2
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 5.0,
+          "most": 6
+        }
+      }
+    },
+    "1s|one|ordinary": {
+      "median_admitted_wait": 0.4046382065007492,
+      "median_funded_outside_reference": 0.0,
+      "phases": {
+        "p0": {
+          "classes": {
+            "FUNDED:DEARER": 1,
+            "FUNDED:SAME_PRICE": 5
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:DEARER",
+            "EN527:-1:47220:58900:11623682": "FUNDED:SAME_PRICE",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.650612972502131,
+          "net": 194847
+        },
+        "p0.5": {
+          "classes": {
+            "FUNDED:CHEAPER": 1,
+            "FUNDED:SAME_PRICE": 5
+          },
+          "episodes": {
+            "EN527:-1:46800:57330:11624194": "FUNDED:SAME_PRICE",
+            "EN527:-1:47220:58900:11623682": "FUNDED:CHEAPER",
+            "EN527:-1:48420:63630:11623170": "FUNDED:SAME_PRICE",
+            "EN527:1:47700:60958:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:48900:65704:11624450": "FUNDED:SAME_PRICE",
+            "EN527:1:49380:67491:11624450": "FUNDED:SAME_PRICE"
+          },
+          "funded_outside_reference": 0,
+          "median_admitted_wait": 0.15866344049936743,
+          "net": 196473
+        }
+      },
+      "reference_funded": 6,
+      "summary": {
+        "FUNDED:CHEAPER": {
+          "median": 0.5,
+          "most": 1
+        },
+        "FUNDED:DEARER": {
+          "median": 0.5,
+          "most": 1
+        },
+        "FUNDED:SAME_PRICE": {
+          "median": 5.0,
+          "most": 5
+        }
+      }
+    }
+  },
+  "result_blob": {
+    "docs/research/simulation/2026-11-28-expiry-en554/EN562-Q.json": "439ba5855742c7a271ca4a5673fa36925377d165"
+  }
+}

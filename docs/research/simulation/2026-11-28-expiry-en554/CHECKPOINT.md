@@ -112,6 +112,29 @@ full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
 | EN561-B range target | 2,042.55 / 2,269.75 | 12,457.13 / 14,005.56 | one pure 1,982.55 / 2,209.75; adaptive 1,641.95 / 2,209.75; full 12,397.13 / 13,945.56 both | above reference in every base book on identical buys (+81.10 / +301.67 one; +1,433.74 / +4,398.55 full), but one campaign: without its largest it is below the reference without its largest in all four base books |
 | EN561-C no target | 1,732.88 / 1,830.34 | 10,005.75 / 10,829.08 | one pure 1,672.88 / 1,770.34; adaptive 2,222.50 / 1,721.68; full 9,945.75 / 10,769.08 both | identical buys above C0, whole book below reference in 3 of 4 (longer holds displace later entries); without largest campaign negative in every base book; median hold about 480s vs 205s |
 
+EN562 phases (median / worst net across the group's phases, base fee, 0.25s ; 3s;
+reference in brackets; never a best phase):
+
+| Group | one lot | full size |
+| --- | --- | --- |
+| 1s (2 phases) | 1,956.60 / 1,948.47 [1,961.45] ; 1,950.19 / 1,932.31 [1,968.08] | 10,369.85 / 9,826.69 [11,023.39] ; 9,522.47 / 9,437.93 [9,607.01] |
+| 10s (10 phases) | 1,906.16 / 1,234.68 [1,961.45] ; 1,370.61 / 1,255.20 [1,968.08] | 9,507.11 / 3,105.79 [11,023.39] ; 4,209.23 / 2,235.28 [9,607.01] |
+
+Pure and adaptive +5 (median / worst): 1s one 1,896.60 / 1,888.47 and
+1,890.19 / 1,872.31 pure, 1,546.27 / 1,538.14 and 1,890.19 / 1,872.31
+adaptive; 10s full pure 8,729.24 / 3,055.79 and 4,169.23 / 2,185.28 (four
+pure intents refused at the higher reserve across phases), adaptive
+9,447.11 / 3,055.79 and 4,169.23 / 2,185.28. No phase lost money. Funded:
+1s 6; 10s median 6 (0.25s) / 5 (3s), fewest 5 / 4. Per reference episode
+(EN562-misses.json): 10s admitted wait median about 5s; misses from polling
+(above the original ceiling at check) and from arrival non-fills each hit at
+most one reference episode per phase. The 3s full-size fall is mostly two
+reference winners: the 13:08 put (+4,006.74) is lost in 7 of 10 phases (4
+arrival non-fills, 3 above ceiling) and the 13:35 call (+2,454.70) is refused
+as busy in 9 phases after the account path shifts. No expiry or stale-at-check
+losses occurred on this tape. Exits stayed event-driven in all arms (an
+optimism for polled arms). No ceiling was raised. Not a live-cadence change.
+
 EN561 paired identical buys (delta against C0, 0.25s / 3s): B one lot
 +81.10 / +301.67 (1 winner extended, 1 recovery cut), full +1,433.74 /
 +4,398.55; C one +677.95 / +937.45, full +3,201.59 / +6,182.61, financed by
