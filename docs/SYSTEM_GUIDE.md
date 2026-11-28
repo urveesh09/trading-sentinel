@@ -1,3 +1,21 @@
+<!-- EN554_DELIVERY50 -->
+## EN554-EN563 delivery: exposed-date diagnostics, validation pending
+
+Study docs/research/simulation/2026-11-28-expiry-en554/. Money-tested with
+their own result commits: EN555, EN556, EN557 (tight limit only), EN558,
+EN559, EN560, EN561, EN562; shared reference commit. EN557 first-packet is an
+alias. EN554 is registration only (money DATA_BLOCKED, batch suspended at the
+reserved November 23). EN563 is a count-only ledger (integration
+SUPPORT_BLOCKED). 23 new policies plus reference, 288 whole-book records,
+delivery554.json binds commits, frozen inputs and audits. Findings on one
+exposed expiry: reclaim entry, one-buy-per-excursion, ATM/ITM at full size,
+the looser boundary and the reclaim deadline were below plain retest; the
+tight limit bought no cheaper lot; range targets rest on one campaign; 10s
+polling lowered the retest median. No successor or qualification. Independent
+family-validator verdicts are recorded in the study checkpoint. Dev only: no
+runtime, setting, migration, data acquisition, Production change, push or
+deploy. Atlas unchanged (315 runtime modules).
+
 <!-- EN562_RESULT50 -->
 ## EN562 result: retained-state decision cadence (one exposed expiry)
 

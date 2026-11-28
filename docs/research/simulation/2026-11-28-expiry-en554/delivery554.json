@@ -1,0 +1,277 @@
+{
+  "attribution": {
+    "docs/research/simulation/2026-11-28-expiry-en554/attribution.json": "4cadbeb9322fc9b13e69417fd3e102e4761060c4"
+  },
+  "audit_totals": {
+    "EN555": {
+      "ancestor_audit_orders": 386,
+      "books": 138,
+      "cue_rules_rebuilt": 144,
+      "exit_decisions_rebuilt": 152,
+      "own_audit_orders": 386,
+      "pure_refused_intents": 1,
+      "reset_cohort_books": 114
+    },
+    "EN556": {
+      "ancestor_audit_orders": 120,
+      "books": 12,
+      "cue_rules_rebuilt": 60,
+      "dedup_intents_checked": 60,
+      "exit_decisions_rebuilt": 40,
+      "own_audit_orders": 120,
+      "pure_refused_intents": 0
+    },
+    "EN557": {
+      "ancestor_audit_orders": 272,
+      "books": 92,
+      "cue_rules_rebuilt": 72,
+      "exit_decisions_rebuilt": 113,
+      "own_audit_orders": 272,
+      "pure_refused_intents": 0,
+      "reset_cohort_books": 80
+    },
+    "EN558": {
+      "ancestor_audit_orders": 484,
+      "books": 144,
+      "cue_rules_rebuilt": 144,
+      "exit_decisions_rebuilt": 194,
+      "own_audit_orders": 484,
+      "pure_refused_intents": 0,
+      "reset_cohort_books": 120
+    },
+    "EN559": {
+      "ancestor_audit_orders": 336,
+      "books": 108,
+      "cue_rules_rebuilt": 72,
+      "exit_decisions_rebuilt": 96,
+      "own_audit_orders": 336,
+      "paired_books": 96,
+      "pure_refused_intents": 0
+    },
+    "EN560": {
+      "ancestor_audit_orders": 576,
+      "books": 168,
+      "cue_rules_rebuilt": 144,
+      "exit_decisions_rebuilt": 168,
+      "own_audit_orders": 576,
+      "paired_books": 144,
+      "pure_refused_intents": 0
+    },
+    "EN561": {
+      "ancestor_audit_orders": 576,
+      "books": 168,
+      "cue_rules_rebuilt": 144,
+      "exit_decisions_rebuilt": 168,
+      "own_audit_orders": 576,
+      "paired_books": 144,
+      "pure_refused_intents": 0
+    },
+    "EN562": {
+      "ancestor_audit_orders": 1586,
+      "books": 144,
+      "cue_rules_rebuilt": 864,
+      "exit_decisions_rebuilt": 530,
+      "own_audit_orders": 1586,
+      "pure_refused_intents": 4,
+      "schedule_cues_rebuilt": 1920
+    },
+    "REF": {
+      "ancestor_audit_orders": 144,
+      "books": 12,
+      "exit_decisions_rebuilt": 48,
+      "own_audit_orders": 144
+    }
+  },
+  "base_head": "4e3552be",
+  "new_policies": 23,
+  "proposal_sha256": "5db3913ce4a5a2fb1ad4f5d426288ce3f3eb4e4d0d3290f7c2cb4f13b8621b0a",
+  "receipts": {
+    "EN554_registration_only": {
+      "commit": "5943927a6be3d196558d3e8871cfe99d437d3c27",
+      "files": {
+        "EN554-REGISTRATION.md": "6c8490f17229b9a7f1825ffb93227b802f145ad9",
+        "EN554-registration.json": "e3a51b7f948f4f393f43050c685c12208377f26b"
+      }
+    },
+    "EN563_count_only_receipt": {
+      "commit": "81302e38cf0fbf2b346027548f04186fae9c20f2",
+      "files": {
+        "EN563-ledger.json": "b3676cb85ec365a1a963fd74375350a4aecb1ddb"
+      }
+    },
+    "counts": {
+      "commit": "156a87aff5a959aad69f418a8aca2467f9e90cf7",
+      "files": {
+        "EN555-counts.json": "128f9be729adcfce40c837ce046777698cd77354",
+        "EN556-counts.json": "d38bf41d34e993d88c19ab1d40adaffb73f6a476",
+        "EN557-counts.json": "ad77a91cb8a3618841dc56517598b89302a0bdb6",
+        "EN558-witness.json": "1cf30ec309701750b6fa73eb5be9d6b5755dfaa0",
+        "EN559-witness.json": "d5392fde2b99b7e59295d90fc9c344feb48dc2bd",
+        "EN560-witness.json": "a430207a9ff3d75ca29bdf4bbc2ef83f130d6bf3",
+        "EN561-witness.json": "cadc0b942c5353e559e91f0d3a0d8848e5185f56",
+        "EN562-harness.json": "da8567b247d40c97a85dcb99edc278481f0a09b5",
+        "count-witness.json": "a04ee97c643811ac0126a633845bb251f93030ca",
+        "countcheck554.py": "28e559bb3b48eeb6c044daadbe48da05656fffdb"
+      }
+    },
+    "foundation": {
+      "commit": "1a3d0c76286bdca6a737bca7a8828a1d4a8bd0dc",
+      "files": {
+        "RULES.md": "e71df1c0f0327cabf0f7e5cbab840991f8d87dcc",
+        "adapter554.py": "d5a4ef291363bdc0971aa1033f53eeb09e7132eb",
+        "audit554.py": "aa55515b35040ced698b06811da82e9f4fe4b766",
+        "book554.py": "2857e387a5cbf037b4b371219ad5a8c4449248b8",
+        "compare554.py": "e0993c9f636d37b0e77715e1ccc32896a9b910ac",
+        "foundation-freeze.json": "a4bbdac18d27e6d42cd8150df4a33ac121d60d09",
+        "harness554.py": "bd28b00c5c7780155b65461d4ee4862c736a78d8",
+        "money554.py": "59d6ba93467abf0a9bd426510d8c49d606789cda",
+        "source554.py": "d033b4731c6264d92520109e73f0918337e51dbd",
+        "study554.py": "a8be7161027ab723e42cab8ea13b7a5dd015cf1a",
+        "test554.py": "df170180dbf82b4e05edcf92c1a0adc61e076002",
+        "witness554.py": "d8227fc26e95054be913f01108e7f3d4c7237c43"
+      }
+    },
+    "money_freezes": {
+      "commit": "7ea670613201364ac85f11e9cd9f6ba03b1b242f",
+      "files": {
+        "family-freeze-EN555.json": "129368b2a5e4e626a599a4e489e040a8ec9e64a0",
+        "family-freeze-EN556.json": "b2c553e69f6aaf1eca52514efc6a05df295c12ed",
+        "family-freeze-EN557.json": "983155a6afb058ce18901ac52cfe942cce911c56",
+        "family-freeze-EN558.json": "9440c6d68b5a21d77e1fa1b57af58fb3ba5e2602",
+        "family-freeze-EN559.json": "c9770b3cc3486f02f498ca80ea714aa45112eb2a",
+        "family-freeze-EN560.json": "d2e80be038e64c70db0f34efdb6f5f8b9b76c246",
+        "family-freeze-EN561.json": "e694e9a0d5e9fb8780ac337743160f7a025b4b48",
+        "family-freeze-EN562.json": "21744638eeb3bd649b2d45ddf271524f3e9637c6",
+        "family-freeze-REF.json": "c56a283d38480c8810ece60b0da9c98b888d6896"
+      }
+    },
+    "parity": {
+      "commit": "58eec6a2141b73da0403c176b83fe0a7bac9b699",
+      "files": {
+        "parity.json": "547ca89ae17753881891d1b8ab86b66552cace49",
+        "source-states.json": "a4d2d1bda365847397e35b26f106ceabb75457ca"
+      }
+    }
+  },
+  "reference_policies": 1,
+  "results": {
+    "EN555": {
+      "commit": "8b9e6ef473a01ae69ec006f938bf17e8a511aa9c",
+      "files": {
+        "EN555-Q.json": "8e93dce28e4c45a7a7e4a95e888f79f9a0107066",
+        "EN555-audit.json": "0beefa978e8c4cd0ef11fad57df4b9c6f7744a0c",
+        "verify554.py": "88db521a093fd8de881c3184bf8eb731c9258a79"
+      },
+      "opened": [
+        "EN555-B",
+        "EN555-C"
+      ]
+    },
+    "EN556": {
+      "commit": "0314128bc817316471406939119c156ae937cbbd",
+      "files": {
+        "EN556-Q.json": "c3c8bffbca32ae0fe13c6e04829833a7b3209b60",
+        "EN556-audit.json": "cf09ccc73de46c966a00fb852fcd8090c493adf5"
+      },
+      "opened": [
+        "EN556-DEDUP"
+      ]
+    },
+    "EN557": {
+      "commit": "bd57d2515a5ab07ab39a0bf9a5a265b08c3dfab0",
+      "files": {
+        "EN557-Q.json": "f27a20071c194b510f5b00b69a7adb7b4ae056bf",
+        "EN557-audit.json": "36b35e1db47837abff80bc0d1524efc03c8c780a"
+      },
+      "opened": [
+        "EN557-B"
+      ]
+    },
+    "EN558": {
+      "commit": "3f2143f9e510c53680d738111324755435aade97",
+      "files": {
+        "EN558-Q.json": "930afaec6d527768fc6c19dff62b8f414106df5f",
+        "EN558-audit.json": "8769ff170dfa25e0a2f565ae0e4f858218f9326e",
+        "EN558-decomposition.json": "9638b043c849bfc9ee41e16e6bab0a4c13a7591d",
+        "decompose558.py": "3a711abc0bfad89d2ad0ff5b92316e728bf17042"
+      },
+      "opened": [
+        "EN558-ATM",
+        "EN558-ITM1"
+      ]
+    },
+    "EN559": {
+      "commit": "4e5ab71d15abd72ed7c8feece7d8f65182e00f9d",
+      "files": {
+        "EN559-Q.json": "4bd312cae3c30f5623bf5a263092e42a0dc458b8",
+        "EN559-audit.json": "1d3be14f6dc06f6ae30d9fd87935f469611910ec"
+      },
+      "opened": [
+        "EN559-C"
+      ]
+    },
+    "EN560": {
+      "commit": "ac183ab4310594f0e2fe9413f48d6a0d3843deae",
+      "files": {
+        "EN560-Q.json": "ab99da675846218417f6812e918ade1ab06f7a77",
+        "EN560-audit.json": "b38f91878c8cce2190ee01233e1642670d40b77c"
+      },
+      "opened": [
+        "EN560-B",
+        "EN560-C"
+      ]
+    },
+    "EN561": {
+      "commit": "b0c651b8731b7584cd20b8c48d16fe7b4a78a342",
+      "files": {
+        "EN561-Q.json": "e0a6ca085599745870773b8c5ffbf34cd7a7ec00",
+        "EN561-audit.json": "be57df5327d510ffcc25049e5a8d0993a65b9c56"
+      },
+      "opened": [
+        "EN561-B",
+        "EN561-C"
+      ]
+    },
+    "EN562": {
+      "commit": "6037ca8522031c9c8bcde8bd71b012c0433ebf8f",
+      "files": {
+        "EN562-Q.json": "439ba5855742c7a271ca4a5673fa36925377d165",
+        "EN562-audit.json": "bcf944a527a23bfa6c9fabe3f477bfbaefcba13a",
+        "EN562-misses.json": "32d11f17ec58e0411ba1edb918f327b44c6d1fae",
+        "misses562.py": "b92561ad1e5f94155d0de62d227cffe5b91d3b9a"
+      },
+      "opened": [
+        "EN562-1s-p0",
+        "EN562-1s-p0.5",
+        "EN562-10s-p0",
+        "EN562-10s-p1",
+        "EN562-10s-p2",
+        "EN562-10s-p3",
+        "EN562-10s-p4",
+        "EN562-10s-p5",
+        "EN562-10s-p6",
+        "EN562-10s-p7",
+        "EN562-10s-p8",
+        "EN562-10s-p9"
+      ]
+    },
+    "REF": {
+      "commit": "dd43eaf22261154cfae3abb85a6c4a34afa34dc9",
+      "files": {
+        "REF-Q.json": "66ac19e1bb76b0301a6c1d03666711758c4e9da4",
+        "REF-audit.json": "85abab7e2db2600bc505ff67112ab4fc1196c4db"
+      },
+      "opened": [
+        "REF"
+      ]
+    }
+  },
+  "scope": "One exposed NIFTY 2026-11-17 received-depth expiry. Offline Dev research only.",
+  "study": "EN554-EN563",
+  "unscored": {
+    "EN554": "money DATA_BLOCKED; registration only",
+    "EN557_C": "ALIAS_REUSE of the 2s TTL result",
+    "EN563": "count-only ledger; integration SUPPORT_BLOCKED"
+  },
+  "whole_book_records": 288
+}
