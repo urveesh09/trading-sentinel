@@ -1,3 +1,6 @@
+<!-- EN572_RESULT -->
+The EN572 native and minute-shadow cues rarely coincide exactly. The two supported NIFTY direction choices both lost at the ordinary and adverse base arrival settings after fees.
+
 <!-- EN571_RESULT -->
 EN571 compared 197 and 198 identical primary model buys and complete wallets. Both stall overlays worsened net under both base arrivals. The shared engine README documents its optional fill-aware callback and matched-buy helper.
 
