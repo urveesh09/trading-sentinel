@@ -1,3 +1,6 @@
+<!-- EN565_RESULT -->
+EN565 scored 42 exposed NIFTY dates in the shared one-lot S lane. Plain return and all first breaks lost. The opposite arm was positive at both base delays and slipped below zero with the 3s fee stress.
+
 <!-- EN565_F_FREEZE -->
 Batch F froze six NIFTY arms, the six declared execution scenarios and the already-exposed session inputs before scoring. The SENSEX reference has only nine potentially fundable cues, so its dependent comparisons remain unpriced.
 
