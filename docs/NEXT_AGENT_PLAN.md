@@ -1,3 +1,6 @@
+<!-- EN568_RESULT -->
+EN568 trend-conditioned NIFTY retests earned modest positive base totals. Both become losses without their best two dates. The complementary stream lost in all six scenarios.
+
 <!-- EN568_G_FREEZE -->
 Batch G froze the 42 NIFTY context and failed-break cases. A same-clock gate found 302 paired NIFTY actions over 31 dates and five SENSEX actions over two dates. Each of the two EN570 route contrasts qualified on three NIFTY calendar dates before any route was priced.
 

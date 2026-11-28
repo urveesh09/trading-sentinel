@@ -1,0 +1,4467 @@
+{
+  "batch": "G",
+  "family": "EN568",
+  "fidelity": "TRADE_BAR_PROXY",
+  "money_books_files": "ledgers-G.json",
+  "results": {
+    "NIFTY": {
+      "nontrend|0.25s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          398006
+        ],
+        "bought": 193,
+        "break_even_incremental_round_trip": 0,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 42,
+            "realized": -2214743,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 193,
+        "closed_net": -2214743,
+        "dates": 42,
+        "fees": 1037593,
+        "funded": 42,
+        "losses": 33,
+        "max_drawdown": 614351,
+        "minus_best": -2612749,
+        "minus_two": -2894002,
+        "observed_marks": 66351,
+        "peak_risk": 996880,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 2,
+            "fees": 9492,
+            "net": -11442,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 6,
+            "fees": 33085,
+            "net": -264810,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 2,
+            "fees": 9498,
+            "net": -12748,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 5,
+            "fees": 26365,
+            "net": -235340,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 6,
+            "fees": 34092,
+            "net": -368192,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 1,
+            "fees": 4740,
+            "net": -5390,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 5,
+            "fees": 26458,
+            "net": -17358,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 6,
+            "fees": 34696,
+            "net": -85071,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 6,
+            "fees": 30669,
+            "net": -271169,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 6,
+            "fees": 33641,
+            "net": -404141,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 4,
+            "fees": 25547,
+            "net": 281253,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 6,
+            "fees": 31294,
+            "net": 183856,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 2,
+            "fees": 9584,
+            "net": -29084,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 4,
+            "fees": 18992,
+            "net": -22567,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 6,
+            "fees": 32451,
+            "net": -524826,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 4,
+            "fees": 21143,
+            "net": 16557,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 5,
+            "fees": 23810,
+            "net": -39735,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 5,
+            "fees": 25904,
+            "net": -249179,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 6,
+            "fees": 32052,
+            "net": -18077,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 3,
+            "fees": 14209,
+            "net": -15509,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 6,
+            "fees": 30874,
+            "net": -2599,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 6,
+            "fees": 31997,
+            "net": 89228,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 5,
+            "fees": 25626,
+            "net": -138726,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 6,
+            "fees": 37860,
+            "net": 225390,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 4,
+            "fees": 20595,
+            "net": -2720,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 5,
+            "fees": 27412,
+            "net": -67387,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 5,
+            "fees": 25599,
+            "net": -145849,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 5,
+            "fees": 24875,
+            "net": -98975,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 4,
+            "fees": 19179,
+            "net": -25354,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 5,
+            "fees": 30119,
+            "net": -112669,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 5,
+            "fees": 25647,
+            "net": -135497,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 3,
+            "fees": 15490,
+            "net": -69115,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 32283,
+            "net": 231617,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 5,
+            "fees": 25961,
+            "net": -13611,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 1,
+            "fees": 4754,
+            "net": -5729,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 6,
+            "fees": 35397,
+            "net": 47153,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 6,
+            "fees": 35708,
+            "net": -259308,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 6,
+            "fees": 36143,
+            "net": -53368,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 1,
+            "fees": 4757,
+            "net": -6382,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 1,
+            "fees": 4756,
+            "net": -5731,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 32944,
+            "net": 398006,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 31895,
+            "net": 29855,
+            "open_lots": 0
+          }
+        },
+        "realized": -2214743,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 81,
+          "ENTRY_NONFILL": 41,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 7,
+          "SIZE_CASH_OR_LIMIT": 12
+        },
+        "stale_or_unusable_marks": 861,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 177,
+          "common_closed": 177,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 177,
+          "delta_days": {
+            "NIFTY-2026-01-20": 0,
+            "NIFTY-2026-01-27": 0,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 0,
+            "NIFTY-2026-02-17": 0,
+            "NIFTY-2026-02-24": 0,
+            "NIFTY-2026-03-02": -237483,
+            "NIFTY-2026-03-10": 182839,
+            "NIFTY-2026-03-17": -88118,
+            "NIFTY-2026-03-24": 0,
+            "NIFTY-2026-03-30": -20894,
+            "NIFTY-2026-04-07": 0,
+            "NIFTY-2026-04-13": 0,
+            "NIFTY-2026-04-21": 0,
+            "NIFTY-2026-04-28": 0,
+            "NIFTY-2026-05-05": 157146,
+            "NIFTY-2026-05-12": 0,
+            "NIFTY-2026-05-19": 0,
+            "NIFTY-2026-05-26": -76186,
+            "NIFTY-2026-06-02": 5702,
+            "NIFTY-2026-06-09": -49248,
+            "NIFTY-2026-06-16": 0,
+            "NIFTY-2026-06-23": 8995,
+            "NIFTY-2026-06-30": 0,
+            "NIFTY-2026-07-07": 0,
+            "NIFTY-2026-07-14": -162609,
+            "NIFTY-2026-07-21": -68566,
+            "NIFTY-2026-07-28": 0,
+            "NIFTY-2026-08-04": 0,
+            "NIFTY-2026-08-11": 0,
+            "NIFTY-2026-08-18": 0,
+            "NIFTY-2026-08-25": 0,
+            "NIFTY-2026-09-01": 0,
+            "NIFTY-2026-09-08": -46370,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": -35888,
+            "NIFTY-2026-09-29": 0,
+            "NIFTY-2026-10-06": 0,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 0,
+            "NIFTY-2026-10-27": 0,
+            "NIFTY-2026-11-17": -116572
+          },
+          "intersection_days": 42,
+          "left_only": 16,
+          "near_same_strike": {
+            "count": 108,
+            "dates": 26,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-03-02",
+            "NIFTY-2026-05-26",
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-07-14",
+            "NIFTY-2026-09-08"
+          ],
+          "new_profit": [
+            "NIFTY-2026-05-05"
+          ],
+          "paired_days": 42,
+          "paired_net": -547252,
+          "right_only": 20,
+          "unresolved_days": []
+        },
+        "wins": 9,
+        "worst": [
+          "NIFTY-2026-04-28",
+          -524826
+        ]
+      },
+      "nontrend|0.25s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          392006
+        ],
+        "bought": 193,
+        "break_even_incremental_round_trip": 0,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 42,
+            "realized": -2399961,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 193,
+        "closed_net": -2399961,
+        "dates": 42,
+        "fees": 1230611,
+        "funded": 42,
+        "losses": 33,
+        "max_drawdown": 618351,
+        "minus_best": -2791967,
+        "minus_two": -3069220,
+        "observed_marks": 65529,
+        "peak_risk": 998880,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 2,
+            "fees": 11492,
+            "net": -13442,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 6,
+            "fees": 39085,
+            "net": -270810,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 2,
+            "fees": 11500,
+            "net": -13775,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 5,
+            "fees": 31365,
+            "net": -240340,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 6,
+            "fees": 40092,
+            "net": -374517,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 1,
+            "fees": 5740,
+            "net": -6390,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 5,
+            "fees": 31458,
+            "net": -22358,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 6,
+            "fees": 40696,
+            "net": -91071,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 6,
+            "fees": 36661,
+            "net": -281061,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 6,
+            "fees": 39641,
+            "net": -410141,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 4,
+            "fees": 29547,
+            "net": 277253,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 6,
+            "fees": 37299,
+            "net": 180451,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 2,
+            "fees": 11592,
+            "net": -26867,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 4,
+            "fees": 22996,
+            "net": -24946,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 6,
+            "fees": 38451,
+            "net": -530826,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 4,
+            "fees": 25143,
+            "net": 12557,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 5,
+            "fees": 28817,
+            "net": -41492,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 5,
+            "fees": 30902,
+            "net": -254827,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 6,
+            "fees": 38051,
+            "net": -24726,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 3,
+            "fees": 17209,
+            "net": -18509,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 6,
+            "fees": 36881,
+            "net": -5031,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 6,
+            "fees": 37999,
+            "net": 84201,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 5,
+            "fees": 30628,
+            "net": -142753,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 6,
+            "fees": 43865,
+            "net": 221985,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 4,
+            "fees": 24595,
+            "net": -6720,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 5,
+            "fees": 32412,
+            "net": -72387,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 5,
+            "fees": 30593,
+            "net": -154093,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 5,
+            "fees": 29872,
+            "net": -105272,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 4,
+            "fees": 23138,
+            "net": -50438,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 5,
+            "fees": 35121,
+            "net": -117346,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 5,
+            "fees": 30647,
+            "net": -140497,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 3,
+            "fees": 18490,
+            "net": -72115,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 38303,
+            "net": 235672,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 5,
+            "fees": 30961,
+            "net": -18611,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 1,
+            "fees": 5754,
+            "net": -6729,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 6,
+            "fees": 41400,
+            "net": 42775,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 6,
+            "fees": 41708,
+            "net": -265308,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 6,
+            "fees": 42143,
+            "net": -59368,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 1,
+            "fees": 5759,
+            "net": -6409,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 1,
+            "fees": 5756,
+            "net": -6731,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 38944,
+            "net": 392006,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 37905,
+            "net": 29045,
+            "open_lots": 0
+          }
+        },
+        "realized": -2399961,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 81,
+          "ENTRY_NONFILL": 41,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 7,
+          "SIZE_CASH_OR_LIMIT": 12
+        },
+        "stale_or_unusable_marks": 850,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 177,
+          "common_closed": 177,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 177,
+          "delta_days": {
+            "NIFTY-2026-01-20": 0,
+            "NIFTY-2026-01-27": 0,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 0,
+            "NIFTY-2026-02-17": 0,
+            "NIFTY-2026-02-24": 0,
+            "NIFTY-2026-03-02": -236483,
+            "NIFTY-2026-03-10": 182839,
+            "NIFTY-2026-03-17": -91362,
+            "NIFTY-2026-03-24": 0,
+            "NIFTY-2026-03-30": -20894,
+            "NIFTY-2026-04-07": 0,
+            "NIFTY-2026-04-13": 0,
+            "NIFTY-2026-04-21": 0,
+            "NIFTY-2026-04-28": 0,
+            "NIFTY-2026-05-05": 158146,
+            "NIFTY-2026-05-12": 0,
+            "NIFTY-2026-05-19": 0,
+            "NIFTY-2026-05-26": -76186,
+            "NIFTY-2026-06-02": 6702,
+            "NIFTY-2026-06-09": -49248,
+            "NIFTY-2026-06-16": 0,
+            "NIFTY-2026-06-23": 8373,
+            "NIFTY-2026-06-30": 0,
+            "NIFTY-2026-07-07": 0,
+            "NIFTY-2026-07-14": -162609,
+            "NIFTY-2026-07-21": -68566,
+            "NIFTY-2026-07-28": 0,
+            "NIFTY-2026-08-04": 0,
+            "NIFTY-2026-08-11": 0,
+            "NIFTY-2026-08-18": 0,
+            "NIFTY-2026-08-25": 0,
+            "NIFTY-2026-09-01": 0,
+            "NIFTY-2026-09-08": -45370,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": -35266,
+            "NIFTY-2026-09-29": 0,
+            "NIFTY-2026-10-06": 0,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 0,
+            "NIFTY-2026-10-27": 0,
+            "NIFTY-2026-11-17": -116572
+          },
+          "intersection_days": 42,
+          "left_only": 16,
+          "near_same_strike": {
+            "count": 108,
+            "dates": 26,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-03-02",
+            "NIFTY-2026-05-26",
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-07-14",
+            "NIFTY-2026-09-08"
+          ],
+          "new_profit": [
+            "NIFTY-2026-05-05"
+          ],
+          "paired_days": 42,
+          "paired_net": -546496,
+          "right_only": 20,
+          "unresolved_days": []
+        },
+        "wins": 9,
+        "worst": [
+          "NIFTY-2026-04-28",
+          -530826
+        ]
+      },
+      "nontrend|0.25s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          390211
+        ],
+        "bought": 174,
+        "break_even_incremental_round_trip": 0,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 37,
+            "realized": -2225506,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 174,
+        "closed_net": -2225506,
+        "dates": 42,
+        "fees": 945006,
+        "funded": 37,
+        "losses": 27,
+        "max_drawdown": 619548,
+        "minus_best": -2615717,
+        "minus_two": -2891773,
+        "observed_marks": 62912,
+        "peak_risk": 998231,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 2,
+            "fees": 9490,
+            "net": -13715,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 6,
+            "fees": 33079,
+            "net": -272604,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 4,
+            "fees": 21065,
+            "net": -99065,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 6,
+            "fees": 34098,
+            "net": -370148,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 5,
+            "fees": 26455,
+            "net": -23855,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 6,
+            "fees": 34662,
+            "net": -107462,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 6,
+            "fees": 30654,
+            "net": -282854,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 6,
+            "fees": 33635,
+            "net": -411935,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 4,
+            "fees": 25544,
+            "net": 276056,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 6,
+            "fees": 31294,
+            "net": 178656,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 2,
+            "fees": 9590,
+            "net": -27465,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 1,
+            "fees": 4763,
+            "net": -7038,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 6,
+            "fees": 32446,
+            "net": -532621,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 4,
+            "fees": 21141,
+            "net": 11359,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 4,
+            "fees": 19003,
+            "net": -27128,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 5,
+            "fees": 25895,
+            "net": -256320,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 5,
+            "fees": 26391,
+            "net": 48359,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 6,
+            "fees": 30877,
+            "net": -6827,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 6,
+            "fees": 31997,
+            "net": 83378,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 4,
+            "fees": 20898,
+            "net": -137248,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 6,
+            "fees": 37858,
+            "net": 220192,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 3,
+            "fees": 15445,
+            "net": -104170,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 5,
+            "fees": 27410,
+            "net": -73885,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 4,
+            "fees": 20701,
+            "net": -140626,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 5,
+            "fees": 24865,
+            "net": -106765,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 3,
+            "fees": 14362,
+            "net": -41662,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 5,
+            "fees": 30116,
+            "net": -118841,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 5,
+            "fees": 25643,
+            "net": -141993,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 3,
+            "fees": 15489,
+            "net": -73014,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 32298,
+            "net": 233877,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 4,
+            "fees": 21015,
+            "net": -23290,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 6,
+            "fees": 35395,
+            "net": 40980,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 6,
+            "fees": 35701,
+            "net": -267101,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 6,
+            "fees": 36138,
+            "net": -61163,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 1,
+            "fees": 4754,
+            "net": -7029,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 32939,
+            "net": 390211,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 31900,
+            "net": 27250,
+            "open_lots": 0
+          }
+        },
+        "realized": -2225506,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 75,
+          "ENTRY_NONFILL": 60,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 7,
+          "SIZE_CASH_OR_LIMIT": 12
+        },
+        "stale_or_unusable_marks": 835,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 158,
+          "common_closed": 158,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 158,
+          "delta_days": {
+            "NIFTY-2026-01-20": 0,
+            "NIFTY-2026-01-27": 0,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 0,
+            "NIFTY-2026-02-17": 0,
+            "NIFTY-2026-02-24": 0,
+            "NIFTY-2026-03-02": -236184,
+            "NIFTY-2026-03-10": 182840,
+            "NIFTY-2026-03-17": -91361,
+            "NIFTY-2026-03-24": 0,
+            "NIFTY-2026-03-30": -20896,
+            "NIFTY-2026-04-07": 0,
+            "NIFTY-2026-04-13": 0,
+            "NIFTY-2026-04-21": 0,
+            "NIFTY-2026-04-28": 0,
+            "NIFTY-2026-05-05": 158444,
+            "NIFTY-2026-05-12": 0,
+            "NIFTY-2026-05-19": 0,
+            "NIFTY-2026-05-26": 0,
+            "NIFTY-2026-06-02": 0,
+            "NIFTY-2026-06-09": -49248,
+            "NIFTY-2026-06-16": 0,
+            "NIFTY-2026-06-23": 8672,
+            "NIFTY-2026-06-30": 0,
+            "NIFTY-2026-07-07": 0,
+            "NIFTY-2026-07-14": -162610,
+            "NIFTY-2026-07-21": -68565,
+            "NIFTY-2026-07-28": 0,
+            "NIFTY-2026-08-04": 0,
+            "NIFTY-2026-08-11": 0,
+            "NIFTY-2026-08-18": 0,
+            "NIFTY-2026-08-25": 0,
+            "NIFTY-2026-09-01": 0,
+            "NIFTY-2026-09-08": -66189,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": -35568,
+            "NIFTY-2026-09-29": 0,
+            "NIFTY-2026-10-06": 0,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 0,
+            "NIFTY-2026-10-27": 0,
+            "NIFTY-2026-11-17": -116574
+          },
+          "intersection_days": 42,
+          "left_only": 16,
+          "near_same_strike": {
+            "count": 103,
+            "dates": 25,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-03-02",
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-07-14",
+            "NIFTY-2026-09-08"
+          ],
+          "new_profit": [
+            "NIFTY-2026-05-05"
+          ],
+          "paired_days": 42,
+          "paired_net": -497239,
+          "right_only": 18,
+          "unresolved_days": []
+        },
+        "wins": 10,
+        "worst": [
+          "NIFTY-2026-04-28",
+          -532621
+        ]
+      },
+      "nontrend|3s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          329564
+        ],
+        "bought": 194,
+        "break_even_incremental_round_trip": 0,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 42,
+            "realized": -1435774,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 194,
+        "closed_net": -1435774,
+        "dates": 42,
+        "fees": 1043174,
+        "funded": 42,
+        "losses": 30,
+        "max_drawdown": 603216,
+        "minus_best": -1765338,
+        "minus_two": -2063843,
+        "observed_marks": 67751,
+        "peak_risk": 988881,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 2,
+            "fees": 9491,
+            "net": -11116,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 6,
+            "fees": 33411,
+            "net": -122136,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 2,
+            "fees": 9498,
+            "net": -12423,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 5,
+            "fees": 26346,
+            "net": -242146,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 6,
+            "fees": 34117,
+            "net": -348717,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 1,
+            "fees": 4740,
+            "net": -5715,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 5,
+            "fees": 25860,
+            "net": -70385,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 6,
+            "fees": 34604,
+            "net": -144454,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 5,
+            "fees": 28895,
+            "net": 54955,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 5,
+            "fees": 26385,
+            "net": -580510,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 4,
+            "fees": 25520,
+            "net": 298505,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 6,
+            "fees": 31278,
+            "net": 190372,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 2,
+            "fees": 9586,
+            "net": -26811,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 2,
+            "fees": 9508,
+            "net": -12433,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 5,
+            "fees": 27069,
+            "net": -360519,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 5,
+            "fees": 26500,
+            "net": 54425,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 5,
+            "fees": 23804,
+            "net": -42979,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 5,
+            "fees": 25707,
+            "net": -154732,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 6,
+            "fees": 32608,
+            "net": 71067,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 4,
+            "fees": 18918,
+            "net": -20868,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 6,
+            "fees": 30866,
+            "net": -28591,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 6,
+            "fees": 32004,
+            "net": 101571,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 5,
+            "fees": 25617,
+            "net": -144892,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 6,
+            "fees": 37832,
+            "net": 222493,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 4,
+            "fees": 20582,
+            "net": -18957,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 5,
+            "fees": 27498,
+            "net": 39452,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 5,
+            "fees": 25712,
+            "net": -105012,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 6,
+            "fees": 29672,
+            "net": -113197,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 4,
+            "fees": 19182,
+            "net": -25032,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 5,
+            "fees": 30110,
+            "net": -98360,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 5,
+            "fees": 25638,
+            "net": -135813,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 5,
+            "fees": 25446,
+            "net": -23496,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 32366,
+            "net": 283209,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 4,
+            "fees": 21048,
+            "net": -4148,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 1,
+            "fees": 4754,
+            "net": -5079,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 6,
+            "fees": 35382,
+            "net": 37743,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 6,
+            "fees": 35732,
+            "net": -226832,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 6,
+            "fees": 36165,
+            "net": -29340,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 2,
+            "fees": 9516,
+            "net": -12116,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 2,
+            "fees": 9530,
+            "net": -15705,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 32811,
+            "net": 329564,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 31866,
+            "net": 23384,
+            "open_lots": 0
+          }
+        },
+        "realized": -1435774,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 85,
+          "ENTRY_NONFILL": 41,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 6,
+          "SIZE_CASH_OR_LIMIT": 8
+        },
+        "stale_or_unusable_marks": 990,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 180,
+          "common_closed": 180,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 180,
+          "delta_days": {
+            "NIFTY-2026-01-20": 0,
+            "NIFTY-2026-01-27": 0,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 0,
+            "NIFTY-2026-02-17": 0,
+            "NIFTY-2026-02-24": 5374,
+            "NIFTY-2026-03-02": -258743,
+            "NIFTY-2026-03-10": 50744,
+            "NIFTY-2026-03-17": 127354,
+            "NIFTY-2026-03-24": 0,
+            "NIFTY-2026-03-30": -4644,
+            "NIFTY-2026-04-07": 0,
+            "NIFTY-2026-04-13": 0,
+            "NIFTY-2026-04-21": 0,
+            "NIFTY-2026-04-28": 0,
+            "NIFTY-2026-05-05": 167198,
+            "NIFTY-2026-05-12": 0,
+            "NIFTY-2026-05-19": 0,
+            "NIFTY-2026-05-26": 0,
+            "NIFTY-2026-06-02": 5704,
+            "NIFTY-2026-06-09": -60634,
+            "NIFTY-2026-06-16": 0,
+            "NIFTY-2026-06-23": 9968,
+            "NIFTY-2026-06-30": 0,
+            "NIFTY-2026-07-07": 0,
+            "NIFTY-2026-07-14": -131159,
+            "NIFTY-2026-07-21": -58886,
+            "NIFTY-2026-07-28": 0,
+            "NIFTY-2026-08-04": 0,
+            "NIFTY-2026-08-11": 0,
+            "NIFTY-2026-08-18": 0,
+            "NIFTY-2026-08-25": 0,
+            "NIFTY-2026-09-01": 0,
+            "NIFTY-2026-09-08": -51890,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": 121943,
+            "NIFTY-2026-09-29": 0,
+            "NIFTY-2026-10-06": 0,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 0,
+            "NIFTY-2026-10-27": 0,
+            "NIFTY-2026-11-17": -8971
+          },
+          "intersection_days": 42,
+          "left_only": 14,
+          "near_same_strike": {
+            "count": 111,
+            "dates": 26,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-03-02",
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-09-08"
+          ],
+          "new_profit": [
+            "NIFTY-2026-03-17",
+            "NIFTY-2026-05-05",
+            "NIFTY-2026-09-22"
+          ],
+          "paired_days": 42,
+          "paired_net": -86642,
+          "right_only": 18,
+          "unresolved_days": []
+        },
+        "wins": 12,
+        "worst": [
+          "NIFTY-2026-03-24",
+          -580510
+        ]
+      },
+      "nontrend|3s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          321942
+        ],
+        "bought": 194,
+        "break_even_incremental_round_trip": 0,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 42,
+            "realized": -1706561,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 194,
+        "closed_net": -1706561,
+        "dates": 42,
+        "fees": 1235961,
+        "funded": 42,
+        "losses": 30,
+        "max_drawdown": 602701,
+        "minus_best": -2028503,
+        "minus_two": -2323008,
+        "observed_marks": 66289,
+        "peak_risk": 983025,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 2,
+            "fees": 11491,
+            "net": -13116,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 6,
+            "fees": 39389,
+            "net": -139814,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 2,
+            "fees": 11500,
+            "net": -13450,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 5,
+            "fees": 31346,
+            "net": -247146,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 6,
+            "fees": 40131,
+            "net": -347906,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 1,
+            "fees": 5740,
+            "net": -6715,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 5,
+            "fees": 30860,
+            "net": -75385,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 6,
+            "fees": 39326,
+            "net": -257076,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 5,
+            "fees": 33909,
+            "net": 57091,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 5,
+            "fees": 31395,
+            "net": -579995,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 4,
+            "fees": 29520,
+            "net": 294505,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 6,
+            "fees": 37303,
+            "net": 197347,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 2,
+            "fees": 11590,
+            "net": -27190,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 2,
+            "fees": 11509,
+            "net": -14109,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 5,
+            "fees": 32069,
+            "net": -365519,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 5,
+            "fees": 31500,
+            "net": 49425,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 5,
+            "fees": 28812,
+            "net": -43762,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 5,
+            "fees": 30710,
+            "net": -159085,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 6,
+            "fees": 38607,
+            "net": 64418,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 4,
+            "fees": 22918,
+            "net": -24868,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 6,
+            "fees": 36863,
+            "net": -35888,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 6,
+            "fees": 38004,
+            "net": 95246,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 5,
+            "fees": 30616,
+            "net": -150541,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 6,
+            "fees": 43830,
+            "net": 215845,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 4,
+            "fees": 24582,
+            "net": -22957,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 5,
+            "fees": 32498,
+            "net": 34452,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 5,
+            "fees": 30712,
+            "net": -110012,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 6,
+            "fees": 35678,
+            "net": -115953,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 4,
+            "fees": 23182,
+            "net": -29357,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 5,
+            "fees": 35112,
+            "net": -103037,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 5,
+            "fees": 30638,
+            "net": -140813,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 5,
+            "fees": 30439,
+            "net": -32064,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 38369,
+            "net": 278831,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 4,
+            "fees": 25048,
+            "net": -8148,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 1,
+            "fees": 5753,
+            "net": -6728,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 6,
+            "fees": 41389,
+            "net": 34986,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 6,
+            "fees": 41732,
+            "net": -232832,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 6,
+            "fees": 42165,
+            "net": -35340,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 2,
+            "fees": 11518,
+            "net": -13468,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 2,
+            "fees": 11534,
+            "net": -15759,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 38808,
+            "net": 321942,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 37866,
+            "net": 17384,
+            "open_lots": 0
+          }
+        },
+        "realized": -1706561,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 85,
+          "ENTRY_NONFILL": 41,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 6,
+          "SIZE_CASH_OR_LIMIT": 10
+        },
+        "stale_or_unusable_marks": 919,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 180,
+          "common_closed": 180,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 180,
+          "delta_days": {
+            "NIFTY-2026-01-20": 0,
+            "NIFTY-2026-01-27": 0,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 0,
+            "NIFTY-2026-02-17": 0,
+            "NIFTY-2026-02-24": 6374,
+            "NIFTY-2026-03-02": -258743,
+            "NIFTY-2026-03-10": -44552,
+            "NIFTY-2026-03-17": 128354,
+            "NIFTY-2026-03-24": 0,
+            "NIFTY-2026-03-30": -4644,
+            "NIFTY-2026-04-07": 0,
+            "NIFTY-2026-04-13": 0,
+            "NIFTY-2026-04-21": 0,
+            "NIFTY-2026-04-28": 0,
+            "NIFTY-2026-05-05": 168198,
+            "NIFTY-2026-05-12": 0,
+            "NIFTY-2026-05-19": 0,
+            "NIFTY-2026-05-26": 0,
+            "NIFTY-2026-06-02": 6704,
+            "NIFTY-2026-06-09": -60634,
+            "NIFTY-2026-06-16": 0,
+            "NIFTY-2026-06-23": 8698,
+            "NIFTY-2026-06-30": 0,
+            "NIFTY-2026-07-07": 0,
+            "NIFTY-2026-07-14": -131159,
+            "NIFTY-2026-07-21": -58886,
+            "NIFTY-2026-07-28": 0,
+            "NIFTY-2026-08-04": 0,
+            "NIFTY-2026-08-11": 0,
+            "NIFTY-2026-08-18": 0,
+            "NIFTY-2026-08-25": 0,
+            "NIFTY-2026-09-01": 0,
+            "NIFTY-2026-09-08": -50890,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": 121943,
+            "NIFTY-2026-09-29": 0,
+            "NIFTY-2026-10-06": 0,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 0,
+            "NIFTY-2026-10-27": 0,
+            "NIFTY-2026-11-17": -9971
+          },
+          "intersection_days": 42,
+          "left_only": 14,
+          "near_same_strike": {
+            "count": 111,
+            "dates": 26,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-03-02",
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-09-08"
+          ],
+          "new_profit": [
+            "NIFTY-2026-03-17",
+            "NIFTY-2026-05-05",
+            "NIFTY-2026-09-22"
+          ],
+          "paired_days": 42,
+          "paired_net": -179208,
+          "right_only": 18,
+          "unresolved_days": []
+        },
+        "wins": 12,
+        "worst": [
+          "NIFTY-2026-03-24",
+          -579995
+        ]
+      },
+      "nontrend|3s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-10-27",
+          318204
+        ],
+        "bought": 178,
+        "break_even_incremental_round_trip": 0,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 38,
+            "realized": -1661239,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 178,
+        "closed_net": -1661239,
+        "dates": 42,
+        "fees": 964764,
+        "funded": 38,
+        "losses": 26,
+        "max_drawdown": 604196,
+        "minus_best": -1979443,
+        "minus_two": -2272753,
+        "observed_marks": 64565,
+        "peak_risk": 982622,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 2,
+            "fees": 9490,
+            "net": -13715,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 6,
+            "fees": 33383,
+            "net": -141608,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 5,
+            "fees": 26342,
+            "net": -248642,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 6,
+            "fees": 34123,
+            "net": -349698,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 5,
+            "fees": 25856,
+            "net": -76881,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 6,
+            "fees": 33320,
+            "net": -258870,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 5,
+            "fees": 28903,
+            "net": 55597,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 5,
+            "fees": 26389,
+            "net": -581489,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 4,
+            "fees": 25515,
+            "net": 293310,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 6,
+            "fees": 31297,
+            "net": 195553,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 2,
+            "fees": 9588,
+            "net": -27788,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 1,
+            "fees": 4763,
+            "net": -7363,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 5,
+            "fees": 27068,
+            "net": -364418,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 5,
+            "fees": 26494,
+            "net": 47931,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 4,
+            "fees": 19061,
+            "net": -38236,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 5,
+            "fees": 25706,
+            "net": -160581,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 6,
+            "fees": 32601,
+            "net": 62624,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 6,
+            "fees": 30856,
+            "net": -37681,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 6,
+            "fees": 32001,
+            "net": 94749,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 5,
+            "fees": 25611,
+            "net": -152686,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 5,
+            "fees": 33069,
+            "net": 222056,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 4,
+            "fees": 20578,
+            "net": -24153,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 5,
+            "fees": 27494,
+            "net": 32956,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 4,
+            "fees": 20329,
+            "net": -64529,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 6,
+            "fees": 29674,
+            "net": -117749,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 3,
+            "fees": 14405,
+            "net": -19930,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 5,
+            "fees": 30109,
+            "net": -104534,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 5,
+            "fees": 25633,
+            "net": -142308,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 3,
+            "fees": 15491,
+            "net": -73991,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 6,
+            "fees": 32362,
+            "net": 277038,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 4,
+            "fees": 21043,
+            "net": -8043,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 6,
+            "fees": 35381,
+            "net": 33194,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 6,
+            "fees": 35725,
+            "net": -234625,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 6,
+            "fees": 36161,
+            "net": -37136,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 1,
+            "fees": 4758,
+            "net": -6383,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 2,
+            "fees": 9528,
+            "net": -17003,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 6,
+            "fees": 32796,
+            "net": 318204,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 6,
+            "fees": 31861,
+            "net": 15589,
+            "open_lots": 0
+          }
+        },
+        "realized": -1661239,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 82,
+          "ENTRY_NONFILL": 57,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 6,
+          "SIZE_CASH_OR_LIMIT": 10
+        },
+        "stale_or_unusable_marks": 941,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 166,
+          "common_closed": 166,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 166,
+          "delta_days": {
+            "NIFTY-2026-01-20": 0,
+            "NIFTY-2026-01-27": 0,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 0,
+            "NIFTY-2026-02-17": 0,
+            "NIFTY-2026-02-24": 0,
+            "NIFTY-2026-03-02": -258744,
+            "NIFTY-2026-03-10": -44851,
+            "NIFTY-2026-03-17": 128652,
+            "NIFTY-2026-03-24": 0,
+            "NIFTY-2026-03-30": -4644,
+            "NIFTY-2026-04-07": 0,
+            "NIFTY-2026-04-13": 0,
+            "NIFTY-2026-04-21": 0,
+            "NIFTY-2026-04-28": 0,
+            "NIFTY-2026-05-05": 168497,
+            "NIFTY-2026-05-12": 0,
+            "NIFTY-2026-05-19": 0,
+            "NIFTY-2026-05-26": 0,
+            "NIFTY-2026-06-02": 0,
+            "NIFTY-2026-06-09": -60634,
+            "NIFTY-2026-06-16": 0,
+            "NIFTY-2026-06-23": 8997,
+            "NIFTY-2026-06-30": 0,
+            "NIFTY-2026-07-07": 0,
+            "NIFTY-2026-07-14": -131159,
+            "NIFTY-2026-07-21": -11907,
+            "NIFTY-2026-07-28": 0,
+            "NIFTY-2026-08-04": 0,
+            "NIFTY-2026-08-11": 0,
+            "NIFTY-2026-08-18": 0,
+            "NIFTY-2026-08-25": 0,
+            "NIFTY-2026-09-01": 0,
+            "NIFTY-2026-09-08": -50591,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": 121943,
+            "NIFTY-2026-09-29": 0,
+            "NIFTY-2026-10-06": 0,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 0,
+            "NIFTY-2026-10-27": 0,
+            "NIFTY-2026-11-17": -10272
+          },
+          "intersection_days": 42,
+          "left_only": 12,
+          "near_same_strike": {
+            "count": 109,
+            "dates": 26,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-03-02",
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-09-08"
+          ],
+          "new_profit": [
+            "NIFTY-2026-03-17",
+            "NIFTY-2026-05-05",
+            "NIFTY-2026-09-22"
+          ],
+          "paired_days": 42,
+          "paired_net": -144713,
+          "right_only": 15,
+          "unresolved_days": []
+        },
+        "wins": 12,
+        "worst": [
+          "NIFTY-2026-03-24",
+          -581489
+        ]
+      },
+      "trend|0.25s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-03-02",
+          237483
+        ],
+        "bought": 30,
+        "break_even_incremental_round_trip": 1990,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 21,
+            "realized": 59690,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 30,
+        "closed_net": 59690,
+        "dates": 42,
+        "fees": 164560,
+        "funded": 21,
+        "losses": 13,
+        "max_drawdown": 267610,
+        "minus_best": -177793,
+        "minus_two": -353990,
+        "observed_marks": 9612,
+        "peak_risk": 921958,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 1,
+            "fees": 5568,
+            "net": -147593,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 2,
+            "fees": 10656,
+            "net": -77281,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 1,
+            "fees": 6267,
+            "net": 237483,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 2,
+            "fees": 12059,
+            "net": -92659,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 3,
+            "fees": 15948,
+            "net": -12048,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 1,
+            "fees": 7103,
+            "net": 176197,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 1,
+            "fees": 5421,
+            "net": -90246,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 1,
+            "fees": 5424,
+            "net": -166624,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 2,
+            "fees": 12250,
+            "net": 154475,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 1,
+            "fees": 4727,
+            "net": -5702,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 1,
+            "fees": 4828,
+            "net": -22378,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 1,
+            "fees": 4770,
+            "net": -8995,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 1,
+            "fees": 5779,
+            "net": 8846,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 1,
+            "fees": 4993,
+            "net": 13857,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 1,
+            "fees": 4777,
+            "net": -10952,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 1,
+            "fees": 5194,
+            "net": -40619,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 1,
+            "fees": 6280,
+            "net": 46370,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 2,
+            "fees": 9905,
+            "net": -13480,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 1,
+            "fees": 4899,
+            "net": -35124,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 2,
+            "fees": 11509,
+            "net": 9616,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 3,
+            "fees": 16203,
+            "net": 136547,
+            "open_lots": 0
+          }
+        },
+        "realized": 59690,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+          "ENTRY_NONFILL": 7,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 1
+        },
+        "stale_or_unusable_marks": 164,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 17,
+          "common_closed": 17,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 17,
+          "delta_days": {
+            "NIFTY-2026-01-20": 11442,
+            "NIFTY-2026-01-27": 117217,
+            "NIFTY-2026-02-03": 12748,
+            "NIFTY-2026-02-10": 235340,
+            "NIFTY-2026-02-17": 290911,
+            "NIFTY-2026-02-24": 5390,
+            "NIFTY-2026-03-02": 17358,
+            "NIFTY-2026-03-10": 175251,
+            "NIFTY-2026-03-17": 171003,
+            "NIFTY-2026-03-24": 404141,
+            "NIFTY-2026-03-30": -125950,
+            "NIFTY-2026-04-07": -183856,
+            "NIFTY-2026-04-13": 29084,
+            "NIFTY-2026-04-21": 22567,
+            "NIFTY-2026-04-28": 524826,
+            "NIFTY-2026-05-05": 50343,
+            "NIFTY-2026-05-12": 39735,
+            "NIFTY-2026-05-19": 82555,
+            "NIFTY-2026-05-26": 96366,
+            "NIFTY-2026-06-02": 15509,
+            "NIFTY-2026-06-09": -69027,
+            "NIFTY-2026-06-16": -89228,
+            "NIFTY-2026-06-23": 138726,
+            "NIFTY-2026-06-30": -225390,
+            "NIFTY-2026-07-07": 2720,
+            "NIFTY-2026-07-14": -86376,
+            "NIFTY-2026-07-21": 91140,
+            "NIFTY-2026-07-28": 98975,
+            "NIFTY-2026-08-04": 14402,
+            "NIFTY-2026-08-11": 112669,
+            "NIFTY-2026-08-18": 94878,
+            "NIFTY-2026-08-25": 69115,
+            "NIFTY-2026-09-01": -231617,
+            "NIFTY-2026-09-08": 13611,
+            "NIFTY-2026-09-15": 5729,
+            "NIFTY-2026-09-22": -96521,
+            "NIFTY-2026-09-29": 224184,
+            "NIFTY-2026-10-06": 53368,
+            "NIFTY-2026-10-13": 6382,
+            "NIFTY-2026-10-19": 5731,
+            "NIFTY-2026-10-27": -388390,
+            "NIFTY-2026-11-17": -9880
+          },
+          "intersection_days": 42,
+          "left_only": 13,
+          "near_same_strike": {
+            "count": 13,
+            "dates": 10,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-09-22"
+          ],
+          "new_profit": [
+            "NIFTY-2026-07-21"
+          ],
+          "paired_days": 42,
+          "paired_net": 1727181,
+          "right_only": 180,
+          "unresolved_days": []
+        },
+        "wins": 8,
+        "worst": [
+          "NIFTY-2026-05-19",
+          -166624
+        ]
+      },
+      "trend|0.25s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-03-02",
+          236483
+        ],
+        "bought": 30,
+        "break_even_incremental_round_trip": 1076,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 21,
+            "realized": 32285,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 30,
+        "closed_net": 32285,
+        "dates": 42,
+        "fees": 194565,
+        "funded": 21,
+        "losses": 13,
+        "max_drawdown": 267610,
+        "minus_best": -204198,
+        "minus_two": -379395,
+        "observed_marks": 9477,
+        "peak_risk": 922958,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 1,
+            "fees": 6568,
+            "net": -148593,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 2,
+            "fees": 12650,
+            "net": -82525,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 1,
+            "fees": 7267,
+            "net": 236483,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 2,
+            "fees": 14059,
+            "net": -94659,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 3,
+            "fees": 18951,
+            "net": -13426,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 1,
+            "fees": 8103,
+            "net": 175197,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 1,
+            "fees": 6421,
+            "net": -91246,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 1,
+            "fees": 6424,
+            "net": -167624,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 2,
+            "fees": 14250,
+            "net": 152475,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 1,
+            "fees": 5727,
+            "net": -6702,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 1,
+            "fees": 5828,
+            "net": -23378,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 1,
+            "fees": 5773,
+            "net": -8373,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 1,
+            "fees": 6779,
+            "net": 7846,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 1,
+            "fees": 5993,
+            "net": 12857,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 1,
+            "fees": 5782,
+            "net": -9357,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 1,
+            "fees": 6194,
+            "net": -41619,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 1,
+            "fees": 7280,
+            "net": 45370,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 2,
+            "fees": 11905,
+            "net": -15480,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 1,
+            "fees": 5899,
+            "net": -36124,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 2,
+            "fees": 13509,
+            "net": 7616,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 3,
+            "fees": 19203,
+            "net": 133547,
+            "open_lots": 0
+          }
+        },
+        "realized": 32285,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+          "ENTRY_NONFILL": 7,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 1
+        },
+        "stale_or_unusable_marks": 160,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 17,
+          "common_closed": 17,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 17,
+          "delta_days": {
+            "NIFTY-2026-01-20": 13442,
+            "NIFTY-2026-01-27": 122217,
+            "NIFTY-2026-02-03": 13775,
+            "NIFTY-2026-02-10": 240340,
+            "NIFTY-2026-02-17": 291992,
+            "NIFTY-2026-02-24": 6390,
+            "NIFTY-2026-03-02": 22358,
+            "NIFTY-2026-03-10": 179251,
+            "NIFTY-2026-03-17": 176273,
+            "NIFTY-2026-03-24": 410141,
+            "NIFTY-2026-03-30": -122950,
+            "NIFTY-2026-04-07": -180451,
+            "NIFTY-2026-04-13": 26867,
+            "NIFTY-2026-04-21": 24946,
+            "NIFTY-2026-04-28": 530826,
+            "NIFTY-2026-05-05": 54343,
+            "NIFTY-2026-05-12": 41492,
+            "NIFTY-2026-05-19": 87203,
+            "NIFTY-2026-05-26": 101015,
+            "NIFTY-2026-06-02": 18509,
+            "NIFTY-2026-06-09": -67595,
+            "NIFTY-2026-06-16": -84201,
+            "NIFTY-2026-06-23": 142753,
+            "NIFTY-2026-06-30": -221985,
+            "NIFTY-2026-07-07": 6720,
+            "NIFTY-2026-07-14": -82376,
+            "NIFTY-2026-07-21": 98384,
+            "NIFTY-2026-07-28": 105272,
+            "NIFTY-2026-08-04": 41081,
+            "NIFTY-2026-08-11": 117346,
+            "NIFTY-2026-08-18": 98878,
+            "NIFTY-2026-08-25": 72115,
+            "NIFTY-2026-09-01": -235672,
+            "NIFTY-2026-09-08": 18611,
+            "NIFTY-2026-09-15": 6729,
+            "NIFTY-2026-09-22": -93521,
+            "NIFTY-2026-09-29": 229184,
+            "NIFTY-2026-10-06": 59368,
+            "NIFTY-2026-10-13": 6409,
+            "NIFTY-2026-10-19": 6731,
+            "NIFTY-2026-10-27": -384390,
+            "NIFTY-2026-11-17": -12070
+          },
+          "intersection_days": 42,
+          "left_only": 13,
+          "near_same_strike": {
+            "count": 13,
+            "dates": 10,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-09-22"
+          ],
+          "new_profit": [
+            "NIFTY-2026-07-21"
+          ],
+          "paired_days": 42,
+          "paired_net": 1885750,
+          "right_only": 180,
+          "unresolved_days": []
+        },
+        "wins": 8,
+        "worst": [
+          "NIFTY-2026-05-19",
+          -167624
+        ]
+      },
+      "trend|0.25s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-03-02",
+          236184
+        ],
+        "bought": 28,
+        "break_even_incremental_round_trip": 2349,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 20,
+            "realized": 65772,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 28,
+        "closed_net": 65772,
+        "dates": 42,
+        "fees": 154903,
+        "funded": 20,
+        "losses": 12,
+        "max_drawdown": 267610,
+        "minus_best": -170412,
+        "minus_two": -345311,
+        "observed_marks": 9435,
+        "peak_risk": 921958,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 1,
+            "fees": 5567,
+            "net": -148892,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 1,
+            "fees": 5741,
+            "net": -47666,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 1,
+            "fees": 6266,
+            "net": 236184,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 2,
+            "fees": 12057,
+            "net": -95257,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 3,
+            "fees": 15950,
+            "net": -14325,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 1,
+            "fees": 7101,
+            "net": 174899,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 1,
+            "fees": 5420,
+            "net": -91545,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 1,
+            "fees": 5423,
+            "net": -167923,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 2,
+            "fees": 12249,
+            "net": 151876,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 1,
+            "fees": 4827,
+            "net": -23677,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 1,
+            "fees": 4772,
+            "net": -8672,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 1,
+            "fees": 5778,
+            "net": 7547,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 1,
+            "fees": 4992,
+            "net": 12558,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 1,
+            "fees": 4780,
+            "net": -9655,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 1,
+            "fees": 5192,
+            "net": -41917,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 1,
+            "fees": 6280,
+            "net": 45070,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 2,
+            "fees": 9903,
+            "net": -16078,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 1,
+            "fees": 4897,
+            "net": -36422,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 2,
+            "fees": 11508,
+            "net": 7017,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 3,
+            "fees": 16200,
+            "net": 132650,
+            "open_lots": 0
+          }
+        },
+        "realized": 65772,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+          "ENTRY_NONFILL": 9,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 1
+        },
+        "stale_or_unusable_marks": 158,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 15,
+          "common_closed": 15,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 15,
+          "delta_days": {
+            "NIFTY-2026-01-20": 13715,
+            "NIFTY-2026-01-27": 123712,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 99065,
+            "NIFTY-2026-02-17": 322482,
+            "NIFTY-2026-02-24": 0,
+            "NIFTY-2026-03-02": 23855,
+            "NIFTY-2026-03-10": 195045,
+            "NIFTY-2026-03-17": 177168,
+            "NIFTY-2026-03-24": 411935,
+            "NIFTY-2026-03-30": -122053,
+            "NIFTY-2026-04-07": -178656,
+            "NIFTY-2026-04-13": 27465,
+            "NIFTY-2026-04-21": 7038,
+            "NIFTY-2026-04-28": 532621,
+            "NIFTY-2026-05-05": 55540,
+            "NIFTY-2026-05-12": 27128,
+            "NIFTY-2026-05-19": 88397,
+            "NIFTY-2026-05-26": 103517,
+            "NIFTY-2026-06-02": 0,
+            "NIFTY-2026-06-09": -66098,
+            "NIFTY-2026-06-16": -83378,
+            "NIFTY-2026-06-23": 137248,
+            "NIFTY-2026-06-30": -220192,
+            "NIFTY-2026-07-07": 104170,
+            "NIFTY-2026-07-14": -81178,
+            "NIFTY-2026-07-21": 84619,
+            "NIFTY-2026-07-28": 106765,
+            "NIFTY-2026-08-04": 32007,
+            "NIFTY-2026-08-11": 118841,
+            "NIFTY-2026-08-18": 100076,
+            "NIFTY-2026-08-25": 73014,
+            "NIFTY-2026-09-01": -233877,
+            "NIFTY-2026-09-08": 2171,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": -92626,
+            "NIFTY-2026-09-29": 230679,
+            "NIFTY-2026-10-06": 61163,
+            "NIFTY-2026-10-13": 0,
+            "NIFTY-2026-10-19": 7029,
+            "NIFTY-2026-10-27": -383194,
+            "NIFTY-2026-11-17": -11174
+          },
+          "intersection_days": 42,
+          "left_only": 13,
+          "near_same_strike": {
+            "count": 12,
+            "dates": 9,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-09-22"
+          ],
+          "new_profit": [
+            "NIFTY-2026-07-21"
+          ],
+          "paired_days": 42,
+          "paired_net": 1794039,
+          "right_only": 161,
+          "unresolved_days": []
+        },
+        "wins": 8,
+        "worst": [
+          "NIFTY-2026-05-19",
+          -167923
+        ]
+      },
+      "trend|3s/1tick/0paise": {
+        "best": [
+          "NIFTY-2026-03-02",
+          255287
+        ],
+        "bought": 30,
+        "break_even_incremental_round_trip": 2908,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 22,
+            "realized": 87231,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 30,
+        "closed_net": 87231,
+        "dates": 42,
+        "fees": 162369,
+        "funded": 22,
+        "losses": 15,
+        "max_drawdown": 267610,
+        "minus_best": -168056,
+        "minus_two": -349121,
+        "observed_marks": 9199,
+        "peak_risk": 921958,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 1,
+            "fees": 5561,
+            "net": -128736,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 2,
+            "fees": 10660,
+            "net": -73060,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 1,
+            "fees": 4724,
+            "net": -5374,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 1,
+            "fees": 6338,
+            "net": 255287,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 1,
+            "fees": 5894,
+            "net": -4919,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 3,
+            "fees": 15942,
+            "net": -14317,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 1,
+            "fees": 7110,
+            "net": 181065,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 1,
+            "fees": 5419,
+            "net": -77894,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 1,
+            "fees": 5477,
+            "net": -120527,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 2,
+            "fees": 12273,
+            "net": 158352,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 2,
+            "fees": 9451,
+            "net": -10426,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 1,
+            "fees": 4830,
+            "net": -21080,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 1,
+            "fees": 4768,
+            "net": -9968,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 1,
+            "fees": 5717,
+            "net": -14817,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 1,
+            "fees": 4993,
+            "net": 13207,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 1,
+            "fees": 4777,
+            "net": -9977,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 1,
+            "fees": 5191,
+            "net": -41266,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 1,
+            "fees": 6285,
+            "net": 51890,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 2,
+            "fees": 9885,
+            "net": -30035,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 1,
+            "fees": 4895,
+            "net": -36420,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 2,
+            "fees": 11492,
+            "net": 2808,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 2,
+            "fees": 10687,
+            "net": 23438,
+            "open_lots": 0
+          }
+        },
+        "realized": 87231,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 6,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 1
+        },
+        "stale_or_unusable_marks": 151,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 17,
+          "common_closed": 17,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 17,
+          "delta_days": {
+            "NIFTY-2026-01-20": 11116,
+            "NIFTY-2026-01-27": -6600,
+            "NIFTY-2026-02-03": 12423,
+            "NIFTY-2026-02-10": 242146,
+            "NIFTY-2026-02-17": 275657,
+            "NIFTY-2026-02-24": 5715,
+            "NIFTY-2026-03-02": 66929,
+            "NIFTY-2026-03-10": 190279,
+            "NIFTY-2026-03-17": 58082,
+            "NIFTY-2026-03-24": 580510,
+            "NIFTY-2026-03-30": -122084,
+            "NIFTY-2026-04-07": -190372,
+            "NIFTY-2026-04-13": 26811,
+            "NIFTY-2026-04-21": 12433,
+            "NIFTY-2026-04-28": 360519,
+            "NIFTY-2026-05-05": 34879,
+            "NIFTY-2026-05-12": 42979,
+            "NIFTY-2026-05-19": 34205,
+            "NIFTY-2026-05-26": 87285,
+            "NIFTY-2026-06-02": 16146,
+            "NIFTY-2026-06-09": -53123,
+            "NIFTY-2026-06-16": -101571,
+            "NIFTY-2026-06-23": 144892,
+            "NIFTY-2026-06-30": -222493,
+            "NIFTY-2026-07-07": 18957,
+            "NIFTY-2026-07-14": -185428,
+            "NIFTY-2026-07-21": 59333,
+            "NIFTY-2026-07-28": 113197,
+            "NIFTY-2026-08-04": 15055,
+            "NIFTY-2026-08-11": 98360,
+            "NIFTY-2026-08-18": 94547,
+            "NIFTY-2026-08-25": 23496,
+            "NIFTY-2026-09-01": -283209,
+            "NIFTY-2026-09-08": 4148,
+            "NIFTY-2026-09-15": 5079,
+            "NIFTY-2026-09-22": 54165,
+            "NIFTY-2026-09-29": 190412,
+            "NIFTY-2026-10-06": 29340,
+            "NIFTY-2026-10-13": 12116,
+            "NIFTY-2026-10-19": 15705,
+            "NIFTY-2026-10-27": -326756,
+            "NIFTY-2026-11-17": -8917
+          },
+          "intersection_days": 42,
+          "left_only": 13,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 9,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-07-14"
+          ],
+          "new_profit": [
+            "NIFTY-2026-07-21"
+          ],
+          "paired_days": 42,
+          "paired_net": 1436363,
+          "right_only": 181,
+          "unresolved_days": []
+        },
+        "wins": 7,
+        "worst": [
+          "NIFTY-2026-01-27",
+          -128736
+        ]
+      },
+      "trend|3s/1tick/500paise": {
+        "best": [
+          "NIFTY-2026-03-02",
+          254287
+        ],
+        "bought": 30,
+        "break_even_incremental_round_trip": 1281,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 22,
+            "realized": 38416,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 30,
+        "closed_net": 38416,
+        "dates": 42,
+        "fees": 192334,
+        "funded": 22,
+        "losses": 15,
+        "max_drawdown": 267610,
+        "minus_best": -215871,
+        "minus_two": -395936,
+        "observed_marks": 9098,
+        "peak_risk": 922958,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 1,
+            "fees": 6561,
+            "net": -129736,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 2,
+            "fees": 12669,
+            "net": -70519,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 1,
+            "fees": 5724,
+            "net": -6374,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 1,
+            "fees": 7338,
+            "net": 254287,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 1,
+            "fees": 6894,
+            "net": -5919,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 3,
+            "fees": 18953,
+            "net": -11803,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 1,
+            "fees": 8110,
+            "net": 180065,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 1,
+            "fees": 6419,
+            "net": -78894,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 1,
+            "fees": 6417,
+            "net": -152667,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 2,
+            "fees": 14273,
+            "net": 156352,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 2,
+            "fees": 11451,
+            "net": -12426,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 1,
+            "fees": 5830,
+            "net": -22080,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 1,
+            "fees": 5773,
+            "net": -8698,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 1,
+            "fees": 6717,
+            "net": -15817,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 1,
+            "fees": 5993,
+            "net": 12207,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 1,
+            "fees": 5777,
+            "net": -10977,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 1,
+            "fees": 6191,
+            "net": -42266,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 1,
+            "fees": 7285,
+            "net": 50890,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 2,
+            "fees": 11885,
+            "net": -32035,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 1,
+            "fees": 5895,
+            "net": -37420,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 2,
+            "fees": 13492,
+            "net": 808,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 2,
+            "fees": 12687,
+            "net": 21438,
+            "open_lots": 0
+          }
+        },
+        "realized": 38416,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 6,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 1
+        },
+        "stale_or_unusable_marks": 150,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 17,
+          "common_closed": 17,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 17,
+          "delta_days": {
+            "NIFTY-2026-01-20": 13116,
+            "NIFTY-2026-01-27": 10078,
+            "NIFTY-2026-02-03": 13450,
+            "NIFTY-2026-02-10": 247146,
+            "NIFTY-2026-02-17": 277387,
+            "NIFTY-2026-02-24": 6715,
+            "NIFTY-2026-03-02": 70929,
+            "NIFTY-2026-03-10": 206605,
+            "NIFTY-2026-03-17": 59460,
+            "NIFTY-2026-03-24": 579995,
+            "NIFTY-2026-03-30": -119084,
+            "NIFTY-2026-04-07": -197347,
+            "NIFTY-2026-04-13": 27190,
+            "NIFTY-2026-04-21": 14109,
+            "NIFTY-2026-04-28": 365519,
+            "NIFTY-2026-05-05": 39879,
+            "NIFTY-2026-05-12": 43762,
+            "NIFTY-2026-05-19": 6418,
+            "NIFTY-2026-05-26": 91934,
+            "NIFTY-2026-06-02": 19146,
+            "NIFTY-2026-06-09": -46826,
+            "NIFTY-2026-06-16": -95246,
+            "NIFTY-2026-06-23": 150541,
+            "NIFTY-2026-06-30": -215845,
+            "NIFTY-2026-07-07": 22957,
+            "NIFTY-2026-07-14": -181428,
+            "NIFTY-2026-07-21": 63333,
+            "NIFTY-2026-07-28": 115953,
+            "NIFTY-2026-08-04": 18380,
+            "NIFTY-2026-08-11": 103037,
+            "NIFTY-2026-08-18": 98547,
+            "NIFTY-2026-08-25": 32064,
+            "NIFTY-2026-09-01": -278831,
+            "NIFTY-2026-09-08": 8148,
+            "NIFTY-2026-09-15": 6728,
+            "NIFTY-2026-09-22": 54922,
+            "NIFTY-2026-09-29": 195412,
+            "NIFTY-2026-10-06": 35340,
+            "NIFTY-2026-10-13": 13468,
+            "NIFTY-2026-10-19": 15759,
+            "NIFTY-2026-10-27": -321134,
+            "NIFTY-2026-11-17": -5917
+          },
+          "intersection_days": 42,
+          "left_only": 13,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 9,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-07-14"
+          ],
+          "new_profit": [
+            "NIFTY-2026-07-21"
+          ],
+          "paired_days": 42,
+          "paired_net": 1565769,
+          "right_only": 181,
+          "unresolved_days": []
+        },
+        "wins": 7,
+        "worst": [
+          "NIFTY-2026-05-19",
+          -152667
+        ]
+      },
+      "trend|3s/3tick/0paise": {
+        "best": [
+          "NIFTY-2026-03-02",
+          253988
+        ],
+        "bought": 27,
+        "break_even_incremental_round_trip": 1820,
+        "by_year": {
+          "2026": {
+            "dates": 42,
+            "funded_dates": 20,
+            "realized": 49141,
+            "unresolved": 0
+          }
+        },
+        "campaigns": 27,
+        "closed_net": 49141,
+        "dates": 42,
+        "fees": 148134,
+        "funded": 20,
+        "losses": 13,
+        "max_drawdown": 267610,
+        "minus_best": -204847,
+        "minus_two": -384613,
+        "observed_marks": 9086,
+        "peak_risk": 921958,
+        "per_date": {
+          "NIFTY-2026-01-20": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-01-27": {
+            "buys": 1,
+            "fees": 5560,
+            "net": -130035,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-03": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-10": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-17": {
+            "buys": 2,
+            "fees": 10668,
+            "net": -71118,
+            "open_lots": 0
+          },
+          "NIFTY-2026-02-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-02": {
+            "buys": 1,
+            "fees": 6337,
+            "net": 253988,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-10": {
+            "buys": 1,
+            "fees": 5893,
+            "net": -6218,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-17": {
+            "buys": 3,
+            "fees": 15951,
+            "net": -12701,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-24": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-03-30": {
+            "buys": 1,
+            "fees": 7109,
+            "net": 179766,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-21": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-04-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-05": {
+            "buys": 1,
+            "fees": 5419,
+            "net": -79194,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-12": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-19": {
+            "buys": 1,
+            "fees": 5416,
+            "net": -152966,
+            "open_lots": 0
+          },
+          "NIFTY-2026-05-26": {
+            "buys": 2,
+            "fees": 12271,
+            "net": 155754,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-02": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-09": {
+            "buys": 1,
+            "fees": 4829,
+            "net": -22379,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-16": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-23": {
+            "buys": 1,
+            "fees": 4772,
+            "net": -8997,
+            "open_lots": 0
+          },
+          "NIFTY-2026-06-30": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-07": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-14": {
+            "buys": 1,
+            "fees": 5716,
+            "net": -16116,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-21": {
+            "buys": 1,
+            "fees": 4993,
+            "net": 11907,
+            "open_lots": 0
+          },
+          "NIFTY-2026-07-28": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-04": {
+            "buys": 1,
+            "fees": 4776,
+            "net": -11276,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-11": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-18": {
+            "buys": 1,
+            "fees": 5190,
+            "net": -42565,
+            "open_lots": 0
+          },
+          "NIFTY-2026-08-25": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-01": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-08": {
+            "buys": 1,
+            "fees": 6284,
+            "net": 50591,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-15": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-22": {
+            "buys": 2,
+            "fees": 9883,
+            "net": -32633,
+            "open_lots": 0
+          },
+          "NIFTY-2026-09-29": {
+            "buys": 1,
+            "fees": 4894,
+            "net": -37719,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-06": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-13": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-19": {
+            "buys": 0,
+            "fees": 0,
+            "net": 0,
+            "open_lots": 0
+          },
+          "NIFTY-2026-10-27": {
+            "buys": 2,
+            "fees": 11489,
+            "net": 211,
+            "open_lots": 0
+          },
+          "NIFTY-2026-11-17": {
+            "buys": 2,
+            "fees": 10684,
+            "net": 20841,
+            "open_lots": 0
+          }
+        },
+        "realized": 49141,
+        "refusal": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+          "ENTRY_NONFILL": 9,
+          "NO_FRESH_COMPLETED_OPTION_BAR": 1
+        },
+        "stale_or_unusable_marks": 147,
+        "support": "SUPPORTED_PILOT",
+        "uncovered_days": [],
+        "unresolved": [],
+        "versus_return": {
+          "common_buy_premium_delta": 0,
+          "common_buys": 14,
+          "common_closed": 14,
+          "common_fees_delta": 0,
+          "common_net_delta": 0,
+          "common_same_token": 14,
+          "delta_days": {
+            "NIFTY-2026-01-20": 13715,
+            "NIFTY-2026-01-27": 11573,
+            "NIFTY-2026-02-03": 0,
+            "NIFTY-2026-02-10": 248642,
+            "NIFTY-2026-02-17": 278580,
+            "NIFTY-2026-02-24": 0,
+            "NIFTY-2026-03-02": 72125,
+            "NIFTY-2026-03-10": 207801,
+            "NIFTY-2026-03-17": 60354,
+            "NIFTY-2026-03-24": 581489,
+            "NIFTY-2026-03-30": -118188,
+            "NIFTY-2026-04-07": -195553,
+            "NIFTY-2026-04-13": 27788,
+            "NIFTY-2026-04-21": 7363,
+            "NIFTY-2026-04-28": 364418,
+            "NIFTY-2026-05-05": 41372,
+            "NIFTY-2026-05-12": 38236,
+            "NIFTY-2026-05-19": 7615,
+            "NIFTY-2026-05-26": 93130,
+            "NIFTY-2026-06-02": 0,
+            "NIFTY-2026-06-09": -45332,
+            "NIFTY-2026-06-16": -94749,
+            "NIFTY-2026-06-23": 152686,
+            "NIFTY-2026-06-30": -222056,
+            "NIFTY-2026-07-07": 24153,
+            "NIFTY-2026-07-14": -180231,
+            "NIFTY-2026-07-21": 64529,
+            "NIFTY-2026-07-28": 117749,
+            "NIFTY-2026-08-04": 8654,
+            "NIFTY-2026-08-11": 104534,
+            "NIFTY-2026-08-18": 99743,
+            "NIFTY-2026-08-25": 73991,
+            "NIFTY-2026-09-01": -277038,
+            "NIFTY-2026-09-08": 8043,
+            "NIFTY-2026-09-15": 0,
+            "NIFTY-2026-09-22": 56116,
+            "NIFTY-2026-09-29": 196906,
+            "NIFTY-2026-10-06": 37136,
+            "NIFTY-2026-10-13": 6383,
+            "NIFTY-2026-10-19": 17003,
+            "NIFTY-2026-10-27": -317993,
+            "NIFTY-2026-11-17": -5020
+          },
+          "intersection_days": 42,
+          "left_only": 13,
+          "near_same_strike": {
+            "count": 11,
+            "dates": 9,
+            "net_delta": 0
+          },
+          "new_loss": [
+            "NIFTY-2026-06-09",
+            "NIFTY-2026-07-14"
+          ],
+          "new_profit": [
+            "NIFTY-2026-07-21"
+          ],
+          "paired_days": 42,
+          "paired_net": 1565667,
+          "right_only": 167,
+          "unresolved_days": []
+        },
+        "wins": 7,
+        "worst": [
+          "NIFTY-2026-05-19",
+          -152966
+        ]
+      }
+    }
+  },
+  "support": {
+    "NIFTY": {
+      "nontrend": {
+        "actionable_dates": 42,
+        "changed": 42,
+        "changed_actionable": 0,
+        "covered_dates": 42,
+        "episodes": 423,
+        "new_excursions": 0,
+        "stage": "READY"
+      },
+      "trend": {
+        "actionable_dates": 24,
+        "changed": 437,
+        "changed_actionable": 0,
+        "covered_dates": 42,
+        "episodes": 41,
+        "new_excursions": 0,
+        "stage": "READY"
+      }
+    },
+    "SENSEX": {
+      "nontrend": {
+        "actionable_dates": 3,
+        "changed": 2,
+        "changed_actionable": 0,
+        "covered_dates": 3,
+        "episodes": 7,
+        "new_excursions": 0,
+        "stage": "UNDERPOWERED"
+      },
+      "trend": {
+        "actionable_dates": 2,
+        "changed": 8,
+        "changed_actionable": 0,
+        "covered_dates": 3,
+        "episodes": 2,
+        "new_excursions": 0,
+        "stage": "UNDERPOWERED"
+      }
+    }
+  }
+}
