@@ -7,6 +7,34 @@ Use `docs/RESEARCH_TESTING_METHOD.md` for exposure and freeze rules. A productio
 behavior claim requires verified deployment evidence. Research implementation
 runs in Dev with frozen inputs and no broker/network execution.
 
+## Token budget (read first; correctness rules below still apply)
+
+The EN554-EN563 round spent a 5-hour limit on ten families scored on one exposed
+date, and wrote about 5,000 new lines of per-round scripts. Work this way instead:
+
+1. **Power gate before code.** From the proposal and the data inventory, count
+   independent exposed expiry dates and expected trades per arm. If an arm has
+   fewer than the proposal's declared minimum (default: 3 dates and 10 trades),
+   do not build a money harness. Run the count-only gate, record
+   UNDERPOWERED/DATA_BLOCKED with the counts, and move on. Single-date money
+   results are diagnostics, never family verdicts.
+2. **Reuse, don't re-read.** Import the predecessor round's adapter, book, money,
+   audit and delivery modules by path and extend them with small new modules.
+   Copy a file only to change frozen behavior, and record that in the freeze.
+   Read a predecessor file only for the function you need (grep, then
+   offset/limit). Never read whole ledgers, archives or prior reports.
+3. **Read narrowly at start.** Read the governing proposal, its resolution,
+   the predecessor CHECKPOINT's resume section and this playbook. Read
+   CURRENT_STATE, INHERITANCE and the root guides by grep for the
+   families in scope, not end to end.
+4. **Quiet commands.** Write results to JSON files and print one-line
+   summaries (`| tail -20`). Never print full replays, diffs of generated
+   artifacts, or long test logs. Run targeted tests while developing and the
+   full gate once per batch.
+5. **Batch discipline.** At most three families per run (see VALIDATOR.md).
+   Shared freeze and parity commits go in the first batch. Guide updates are
+   one or two lines per commit, written with the verified doc-prefix helper.
+
 ## Before money
 
 - Use Git history, predecessor delivery manifests and checkpoints to identify
