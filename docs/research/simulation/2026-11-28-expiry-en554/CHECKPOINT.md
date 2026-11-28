@@ -342,7 +342,48 @@ After scoring started:
 
 ## Validator
 
-Pending (see below once run).
+**No verdict for any family.** Batch A's relay run (session
+17ef027c-d6dd-43d5-a016-3f47a6ee531e, claude-opus-5-5, run folder
+`%TEMP%\delegate-relay\trading-sentinel-2026-11-28T09-43-19-026Z-1932`,
+brief-pass1) started 15:13:19, logged its last event 15:25:39 (53 model calls,
+peak context 154k) and left no result.json; no relay process existed at 15:27
+and the batch A tester was no longer listed. Cause not established. Without
+result.json the requested --autocompact value is unconfirmed. Earlier
+validator attempts also ended without a verdict. Batches B-D were not started
+and wait for the owner (usage concern).
+
+## Controller checks (2026-11-28; not a validator verdict)
+
+Run by the controlling session after the lost relay:
+
+- test554 28 OK; harness554 17/17; `deliver554.py verify` OK;
+  `deliver554.py replay` 22 commands exit 0, committed receipts reproduced
+  (15:28:55-15:33:14), tree unchanged. This is the tester's own code, so it
+  shows repeatability, not independence.
+- `controller_checks/` imports no study module. Run
+  `reference_check.py`, `first_quote_check.py` and
+  `independent_money_check.py` with `python -I -B`. They read the committed
+  ledgers, the accepted EN527-Q.json and the raw November 17 received depth:
+  328 whole books (280 here, 48 EN527 reference/controls), 3,610 orders.
+  Checked: fill at the recorded packet and best levels in displayed size,
+  frozen arrival delay, buy within 2s, lot/tick, no reused displayed level,
+  one position, sold by 15:14, cash/net/50% sweep recomputed, buy exposure
+  equal to ledger risk, at most six intents, and (over 1,805 buys and 1,805
+  sells) no fill passing over an earlier two-sided quote after arrival with at
+  least one lot (buys at or below the recorded limit). No discrepancy. The
+  highest post-purchase exposure recomputed was 9,974.45. The 280 study books'
+  own risk_peak field, which includes pending orders and was read, not
+  recomputed, is at most 9,987.20.
+  All base-fee headline net figures for the new arms, reference and first-break
+  and opposite controls reproduce.
+- The checker's first run flagged one buy at 10,049.45. That was a checker
+  bug (the +5 stress sell-fee reserve applied to a base arm). The ledger's
+  9,974.45 is correct.
+- Not covered: whether cues and exits follow the frozen rules using only
+  earlier data; fee amounts (taken from ledgers, unverified proxy); count
+  gates; EN554 registration; EN563 ledger; stress-arm table values; the
+  EN555-C reading (24 cues, about 10 first-in-band-only); verify554.py v2
+  strictness; the EN562 event-driven-exit reading.
 
 ## Running processes
 

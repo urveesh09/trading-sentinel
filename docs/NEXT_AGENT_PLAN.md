@@ -1,3 +1,14 @@
+<!-- EN554_CONTROLLER50 -->
+## EN554-EN563 controller checks; validation still pending (2026-11-28)
+No family has a family-validator verdict: batch A's relay ended without one and
+batches B-D were not started. Separate controller checks
+(docs/research/simulation/2026-11-28-expiry-en554/controller_checks/) matched
+3,610 modeled orders in 328 books against raw November 17 received depth with no
+discrepancy and reproduced the base-fee net totals; the tester's tests and full
+replay also reproduced. They do not test cue/exit rule conformance or signal
+causality, fee amounts, count gates, EN554 or EN563. One exposed expiry, no
+successor. Dev only, not pushed or deployed. See the study CHECKPOINT.md.
+
 <!-- EN554_BATCHPLAN50 -->
 ## EN554-EN563 validation batches A-D (all families still validation pending)
 
