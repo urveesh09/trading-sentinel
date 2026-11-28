@@ -1,3 +1,6 @@
+<!-- EN565_F_FREEZE -->
+Batch F froze six NIFTY arms, the six declared execution scenarios and the already-exposed session inputs before scoring. The SENSEX reference has only nine potentially fundable cues, so its dependent comparisons remain unpriced.
+
 <!-- EN564_BRIDGE -->
 EN564 established a causal trade-bar retest bridge and a fixed strict coverage mode on 42 NIFTY and three SENSEX sessions. Independent SQLite and prefix checks passed. See docs/research/simulation/2026-11-28-expiry-en564/BRIDGE.md. EN564 prices no new policy.
 
