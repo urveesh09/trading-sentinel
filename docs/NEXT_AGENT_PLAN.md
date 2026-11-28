@@ -1,3 +1,13 @@
+<!-- EN553_EXIT_FREEZE49 -->
+## Fixed-purchase exit and liquidation freeze
+
+Frozen EN529/536/538/541 cohorts and decision activation and EN542 sized
+liquidation cohorts live in the same documented Dev study. EN536 nominates
+the EN525 rejection midpoint before net selection. EN538 uses the named
+EN550 trail overlay with received bid marks. These are exposed cohorts and
+the exit freeze introduces no Production code, settings or migration. The
+five entry result ledgers already reconcile on their actual packet fills.
+
 <!-- EN553_ENTRY_FREEZE49 -->
 ## Received-depth follow-up freeze for EN553 and nine resumed questions
 
