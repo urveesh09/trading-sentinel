@@ -1,0 +1,912 @@
+{
+  "amendment": "OWNER_SESSION_RISK_20261128",
+  "baseline": "c67cefae",
+  "candidate": {
+    "default_allocation": "REMAINING_SESSION_ALLOWANCE",
+    "fixed_ticket_cap_paise": null,
+    "inherited_one_third_free_cash_cap": false,
+    "inherited_three_lot_cap": false,
+    "initial_and_add_share_one_budget": true,
+    "one_lot_controls_are_not_candidate_limits": true,
+    "opening_wallet_paise": 3000000,
+    "permanent_wallet_floor_paise": null,
+    "shared_session_loss_max_paise": 1000000,
+    "sweep_fraction": 0.5,
+    "trade_bar_seconds_supported_without_depth_claim": true
+  },
+  "families": [
+    {
+      "contrasts": [
+        {
+          "id": "EN516:0001",
+          "name": "FIRST_FAILURE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN516:0002",
+          "name": "ALL_FAILED_PREDICATES",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN516:0003",
+          "name": "COUNT_ONLY_GATE_ABLATION",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN516",
+      "role": "ACTIVITY_CLOCK_ECONOMICS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Trace exactly why each expiry produced no order"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN517:0001",
+          "name": "CURRENT_CLOCKS",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN517:0002",
+          "name": "ONE_SECOND_SUPPORTED_POLL",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN517:0003",
+          "name": "ACTUAL_FRESH_EVENT",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN517",
+      "role": "ACTIVITY_CLOCK_ECONOMICS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Measure where automation's time is actually spent"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN518:0001",
+          "name": "FIRST_UP_FIRST_DOWN",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN518:0002",
+          "name": "TWO_SPREAD_RISE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN518:0003",
+          "name": "FRICTION_SCALED",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN518",
+      "role": "ACTIVITY_CLOCK_ECONOMICS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Test the owner's literal fast-entry/first-dip idea"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN519:0001",
+          "name": "ONE_LOT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN519:0002",
+          "name": "TWO_IF_AFFORDABLE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN519:0003",
+          "name": "FIXED_FEE_FIVE_PERCENT",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN519",
+      "role": "ACTIVITY_CLOCK_ECONOMICS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Find the smallest economically meaningful trade"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN520:0001",
+          "name": "FIRST_OBSERVED_CUE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN520:0002",
+          "name": "TEN_SECONDS_LATER",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN520:0003",
+          "name": "NEXT_COMPLETE_MINUTE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN520",
+      "role": "ACTIVITY_CLOCK_ECONOMICS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "How long do profitable opportunities remain observable and fundable?"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN521:0001",
+          "name": "BID_DISPLACEMENT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN521:0002",
+          "name": "TWO_FRESH_OBSERVATIONS",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN521:0003",
+          "name": "UNDERLYING_ALIGNS",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN521",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Executable option momentum rather than index-pattern matching"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN522:0001",
+          "name": "OPENING_BREAK",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN522:0002",
+          "name": "ACCEPTED_BREAK",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN522:0003",
+          "name": "OPTION_BID_CONFIRMS",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN522",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Opening inventory imbalance that lasts beyond the first burst"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN523:0001",
+          "name": "RAW_E032_PULLBACK",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN523:0002",
+          "name": "COMPLETED_TREND_FRESH_CROSS",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN523:0003",
+          "name": "CROSS_AND_PAID_BID_RISE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN523",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Trend participation without requiring a pullback"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN524:0001",
+          "name": "OPPOSITE_FIRST_MOVE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN524:0002",
+          "name": "REENTER_OLD_LEVEL",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN524:0003",
+          "name": "OPPOSING_BID_CONFIRMS",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN524",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Reversal only after the former move has demonstrably failed"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN525:0001",
+          "name": "RANGE_TOUCH",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN525:0002",
+          "name": "FRESH_RANGE_REJECTION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN525:0003",
+          "name": "REJECTION_AND_OPTION_BID",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN525",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "A sideways move must pay for two crossings of the spread"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN526:0001",
+          "name": "REALIZED_EXPANSION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN526:0002",
+          "name": "QUOTED_IMPLIED_CONTEXT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN526:0003",
+          "name": "REMAINING_VALUE_INNOVATION",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN526",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Buy expansion only if the option has not already priced it away"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN527:0001",
+          "name": "FIRST_BREAK",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN527:0002",
+          "name": "FIRST_CAUSAL_RETEST",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN527:0003",
+          "name": "BID_HOLDS_DURING_RETEST",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN527",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "A retest is useful only if it changes the entry economics"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN528:0001",
+          "name": "SINGLE_DISPLACEMENT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN528:0002",
+          "name": "TWO_DEPTH_STATES",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN528:0003",
+          "name": "OBSERVED_REPLENISHMENT",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN528",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Distinguish a sustained burst from a single empty-book print"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN529:0001",
+          "name": "LTP_DIRECTION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN529:0002",
+          "name": "BID_DIRECTION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN529:0003",
+          "name": "SUPPORTED_MICROPRICE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN529",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Use quote structure to avoid false 'rises' and false 'falls'"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN530:0001",
+          "name": "UNDERLYING_ONLY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN530:0002",
+          "name": "LEAVE_OWN_OUT_PEERS",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN530:0003",
+          "name": "PEER_AND_TERM",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN530",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Independent peer options, excluding the option being bought"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN531:0001",
+          "name": "INDEX_FUTURES_ONLY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN531:0002",
+          "name": "DATED_BASKET",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN531:0003",
+          "name": "BASKET_SECTOR_RESIDUAL",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN531",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Constituent/sector innovation that options have not absorbed"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN532:0001",
+          "name": "ORIGINAL_LIMIT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN532:0002",
+          "name": "LOCAL_VALUE_LIMIT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN532:0003",
+          "name": "CANCEL_DISAPPEARED_LAG",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN532",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Underlying-to-option repricing that survives our actual arrival"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN533:0001",
+          "name": "SCHEDULE_ONLY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN533:0002",
+          "name": "AUTHENTIC_SURPRISE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN533:0003",
+          "name": "FIRST_RECEIVED_REACTION",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN533",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Authentic information arrival, not a story selected after the candle"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN534:0001",
+          "name": "HARD_CONJUNCTION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN534:0002",
+          "name": "NATIVE_DIRECT_NET",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN534:0003",
+          "name": "SOURCE_CALIBRATED_NET",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN534",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Replace a pile of confirmations with calibrated incremental evidence"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN535:0001",
+          "name": "FIXED_POLICY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN535:0002",
+          "name": "CAUSAL_STATE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN535:0003",
+          "name": "INDEPENDENT_CHANNEL_STATE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN535",
+      "role": "NATIVE_ENTRY_INFORMATION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Adapt to continuation versus reversal without hindsight regime labels"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN536:0001",
+          "name": "P21_NATIVE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN536:0002",
+          "name": "NEW_ENTRY_C0",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN536:0003",
+          "name": "NEW_ENTRY_SUPPORTED_EXIT",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN536",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Jointly test entry and exit instead of training for a different trade"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN537:0001",
+          "name": "NATIVE_LOSS_CLOCK",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN537:0002",
+          "name": "FRESH_BID_LOSS_CLOCK",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN537:0003",
+          "name": "TWO_FRESH_LOSS_READS",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN537",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Detect real loss promptly without pretending every dip is damage"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN538:0001",
+          "name": "TWO_SPREAD_TRAIL",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN538:0002",
+          "name": "PRIOR_NOISE_TRAIL",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN538:0003",
+          "name": "NATIVE_SOURCE_TRAIL",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN538",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Noise-aware trailing rather than selling every small retreat"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN539:0001",
+          "name": "NATIVE_TARGET_RUNNER",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN539:0002",
+          "name": "CONFIRMED_OUTLAY_RECOVERY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN539:0003",
+          "name": "SELL_ALL_SAME_THRESHOLD",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN539",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Bank principal while keeping only a paid, whole-lot tail"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN540:0001",
+          "name": "NATIVE_HOLD",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN540:0002",
+          "name": "ARCHIVED_STALL",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN540:0003",
+          "name": "STALL_AND_INFORMATION_DAMAGE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN540",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Exit stagnation only when continuation has weakened economically"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN541:0001",
+          "name": "PREMIUM_STOP",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN541:0002",
+          "name": "FRESH_STRUCTURAL_FAILURE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN541:0003",
+          "name": "FAILURE_AND_INDEPENDENT_REVERSAL",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN541",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Exit when the underlying thesis fails while the option quote still looks fine"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN542:0001",
+          "name": "CURRENT_SELL_POLICY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN542:0002",
+          "name": "BOUNDED_DEPTH_SWEEP",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN542:0003",
+          "name": "BOUNDED_REPRICE_RETRY",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN542",
+      "role": "JOINT_ACTION_AND_EXITS",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Make an exit request executable without hiding its cost"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN543:0001",
+          "name": "ORIGINAL_SIZE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN543:0002",
+          "name": "ONE_LOT",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN543:0003",
+          "name": "CALIBRATED_BOUNDED_SIZE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN543",
+      "role": "CAPITAL_AND_COMPOSITION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Size a supported trade using defensible downside, not enthusiasm"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN544:0001",
+          "name": "ORIGINAL_GAIN_ADD",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN544:0002",
+          "name": "NO_ADD",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN544:0003",
+          "name": "SUPPORTED_MARGINAL_ADD",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN544",
+      "role": "CAPITAL_AND_COMPOSITION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Add only to a still-positive marginal opportunity"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN545:0001",
+          "name": "P21_ONLY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN545:0002",
+          "name": "ONE_ACTIVE_POLICY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN545:0003",
+          "name": "ONE_SHARED_WALLET_COMPOSITION",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN545",
+      "role": "CAPITAL_AND_COMPOSITION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Assemble the smallest complete policy and test the actual objective"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN546:0001",
+          "name": "FULL_REMAINING",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN546:0002",
+          "name": "HALF_FIRST",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN546:0003",
+          "name": "CALIBRATED_FRACTION",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN546",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Shared session allocation"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN547:0001",
+          "name": "LEGACY_REFERENCE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN547:0002",
+          "name": "SESSION_EXPRESSION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN547:0003",
+          "name": "SESSION_EXPRESSION_AND_SIZE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN547",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Effective-cap propagation"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN548:0001",
+          "name": "ORIGINAL_OTM",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN548:0002",
+          "name": "AFFORDABLE_ATM",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN548:0003",
+          "name": "SUPPORTED_NEARER_ITM",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN548",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Newly affordable contracts"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN549:0001",
+          "name": "MINUTE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN549:0002",
+          "name": "TEN_SECONDS",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN549:0003",
+          "name": "ONE_SECOND",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN549",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "One-second coherent decisions"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN550:0001",
+          "name": "NATIVE_MINUTE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN550:0002",
+          "name": "SUPPORTED_SECOND",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN550:0003",
+          "name": "TWO_OBSERVATIONS",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN550",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "One-second loss and trail checks"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN551:0001",
+          "name": "GENUINE_ONE_SECOND",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN551:0002",
+          "name": "DERIVED_TEN_SECONDS",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN551:0003",
+          "name": "DERIVED_MINUTE",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN551",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Matched native resolution"
+    },
+    {
+      "contrasts": [
+        {
+          "id": "EN552:0001",
+          "name": "BUDGET_ONLY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN552:0002",
+          "name": "BUDGET_AND_FASTER_POLICY",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "EN552:0003",
+          "name": "STAGED_AND_FASTER_POLICY",
+          "status": "NOT_RUN"
+        }
+      ],
+      "effective_amendment": "OWNER_SESSION_RISK_20261128",
+      "id": "EN552",
+      "role": "BUDGET_AND_ONE_SECOND_EXTENSION",
+      "status": "PROPOSED_NOT_RUN",
+      "title": "Budget and timing integration"
+    }
+  ],
+  "historical_controls": "Keep exact original caps, clocks, fees and ledger; never silently overwrite",
+  "mandatory_all_family_scoring": false,
+  "maximum_primary_contrasts": 111,
+  "new_strategies_scored": 0,
+  "prior_proposal_sha256": "c0a203931f4e62384cdf6fa7489022d08fd52e80f9bec6c733f92f1f8c06ad9a"
+}

@@ -1,0 +1,401 @@
+{
+  "complete_requests_do_not_mean_gap_free_seconds": true,
+  "fidelity": "S genuine one-second trade OHLCV/OI; not received Q or exchange fills",
+  "nonexpiry_same_day_recordings": [
+    "SENSEX|2026-11-23"
+  ],
+  "observation_status": "All monetary exposure/holdout claims need a separate exposure ledger; no new holdout claimed",
+  "overlapping_dates": {
+    "NIFTY|2026-11-09": [
+      {
+        "complete_requests": false,
+        "same_day_expiry": true,
+        "snapshot": "2026-11-24-expiry-en246-review"
+      },
+      {
+        "complete_requests": true,
+        "same_day_expiry": true,
+        "snapshot": "2026-11-25-expiry-en329-plan"
+      }
+    ]
+  },
+  "partial_expiry_cases": [
+    "NIFTY|2026-10-27",
+    "SENSEX|2026-11-12"
+  ],
+  "request_complete_expiry_cases": [
+    "NIFTY|2026-11-03",
+    "NIFTY|2026-11-09",
+    "NIFTY|2026-11-17",
+    "NIFTY|2026-11-23",
+    "SENSEX|2026-11-05",
+    "SENSEX|2026-11-19"
+  ],
+  "scope": "Metadata and aggregate row/time counts only. No newly reserved prices or strategy returns read.",
+  "snapshots": [
+    {
+      "db": "docs/research/simulation/2026-11-24-expiry-en246-review/_local/candles-1second.sqlite",
+      "db_sha256": "e28375e0cccbfc6bf575f059e046e2a6fb8f8a4aaaf70754c383d809f25718aa",
+      "manifest": "docs/research/simulation/2026-11-24-expiry-en246-review/archive24.json",
+      "manifest_sha256": "cd7d8b1a141085722002a5337c6b706287a32c448d440bb59ebd411d6e652f4c",
+      "published_sql_validation": {
+        "invalid_ohlc": 0,
+        "negative_oi": 0,
+        "negative_price": 0,
+        "negative_volume": 0,
+        "null_ohlc": 0,
+        "rows": 3074195
+      },
+      "sessions": [
+        {
+          "date": "2026-11-23",
+          "groups": [
+            {
+              "expiry": "2026-11-23",
+              "first": "2026-11-23 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-23 15:39:59",
+              "rows": 14007
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-23 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-23 15:29:32",
+              "rows": 22145
+            },
+            {
+              "expiry": "2026-11-23",
+              "first": "2026-11-23 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-23 15:39:59",
+              "rows": 655615
+            }
+          ],
+          "index": "NIFTY",
+          "option_expiry": "2026-11-23",
+          "request_windows_complete": true,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-11-23",
+          "groups": [
+            {
+              "expiry": "2026-11-26",
+              "first": "2026-11-23 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-23 15:39:57",
+              "rows": 594
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-23 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-23 15:29:31",
+              "rows": 21033
+            },
+            {
+              "expiry": "2026-11-26",
+              "first": "2026-11-23 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-23 15:39:59",
+              "rows": 405339
+            }
+          ],
+          "index": "SENSEX",
+          "option_expiry": "2026-11-26",
+          "request_windows_complete": true,
+          "same_day_expiry": false
+        },
+        {
+          "date": "2026-11-17",
+          "groups": [
+            {
+              "expiry": "2026-11-23",
+              "first": "2026-11-17 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-17 15:39:59",
+              "rows": 13284
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-17 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-17 15:28:11",
+              "rows": 22083
+            },
+            {
+              "expiry": "2026-11-17",
+              "first": "2026-11-17 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-17 15:39:59",
+              "rows": 712315
+            }
+          ],
+          "index": "NIFTY",
+          "option_expiry": "2026-11-17",
+          "request_windows_complete": true,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-11-19",
+          "groups": [
+            {
+              "expiry": "2026-11-26",
+              "first": "2026-11-19 09:15:04",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-19 15:39:50",
+              "rows": 673
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-19 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-19 15:29:39",
+              "rows": 20613
+            },
+            {
+              "expiry": "2026-11-19",
+              "first": "2026-11-19 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-19 15:39:59",
+              "rows": 783088
+            }
+          ],
+          "index": "SENSEX",
+          "option_expiry": "2026-11-19",
+          "request_windows_complete": true,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-11-09",
+          "groups": [
+            {
+              "expiry": "2026-11-23",
+              "first": "2026-11-09 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-09 15:39:58",
+              "rows": 13535
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-09 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-09 15:28:22",
+              "rows": 22092
+            },
+            {
+              "expiry": "2026-11-09",
+              "first": "2026-11-09 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-09 15:39:59",
+              "rows": 367779
+            }
+          ],
+          "index": "NIFTY",
+          "option_expiry": "2026-11-09",
+          "request_windows_complete": false,
+          "same_day_expiry": true
+        }
+      ],
+      "study": "2026-11-24-expiry-en246-review"
+    },
+    {
+      "db": "docs/research/simulation/2026-11-25-expiry-en329-plan/_local/candles-1second.sqlite",
+      "db_sha256": "292a71540484eecd47fbad2550fd42202aae625cd1c7a4e1365c833767135af4",
+      "manifest": "docs/research/simulation/2026-11-25-expiry-en329-plan/archive32.json",
+      "manifest_sha256": "efa1e97ebde840231292b9ef83e97e70bb98971fb16a59cb3fbc3d0e21b5233f",
+      "published_sql_validation": {
+        "invalid_ohlc": 0,
+        "negative_oi": 0,
+        "negative_price": 0,
+        "negative_volume": 0,
+        "null_ohlc": 0,
+        "rows": 3806684
+      },
+      "sessions": [
+        {
+          "date": "2026-11-09",
+          "groups": [
+            {
+              "expiry": "2026-11-23",
+              "first": "2026-11-09 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-09 15:39:58",
+              "rows": 13535
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-09 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-09 15:28:22",
+              "rows": 22092
+            },
+            {
+              "expiry": "2026-11-09",
+              "first": "2026-11-09 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-09 15:39:59",
+              "rows": 757872
+            }
+          ],
+          "index": "NIFTY",
+          "option_expiry": "2026-11-09",
+          "request_windows_complete": true,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-11-12",
+          "groups": [
+            {
+              "expiry": "2026-11-26",
+              "first": "2026-11-12 09:15:01",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-12 15:39:50",
+              "rows": 741
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-12 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-12 15:29:10",
+              "rows": 20089
+            },
+            {
+              "expiry": "2026-11-12",
+              "first": "2026-11-12 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-12 15:39:59",
+              "rows": 805141
+            }
+          ],
+          "index": "SENSEX",
+          "option_expiry": "2026-11-12",
+          "request_windows_complete": false,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-11-03",
+          "groups": [
+            {
+              "expiry": "2026-11-23",
+              "first": "2026-11-03 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-03 15:39:59",
+              "rows": 14314
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-03 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-03 15:29:38",
+              "rows": 22171
+            },
+            {
+              "expiry": "2026-11-03",
+              "first": "2026-11-03 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-03 15:39:59",
+              "rows": 739811
+            }
+          ],
+          "index": "NIFTY",
+          "option_expiry": "2026-11-03",
+          "request_windows_complete": true,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-11-05",
+          "groups": [
+            {
+              "expiry": "2026-11-26",
+              "first": "2026-11-05 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-11-05 15:39:55",
+              "rows": 1664
+            },
+            {
+              "expiry": "",
+              "first": "2026-11-05 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-11-05 15:28:20",
+              "rows": 21203
+            },
+            {
+              "expiry": "2026-11-05",
+              "first": "2026-11-05 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-11-05 15:39:59",
+              "rows": 805163
+            }
+          ],
+          "index": "SENSEX",
+          "option_expiry": "2026-11-05",
+          "request_windows_complete": true,
+          "same_day_expiry": true
+        },
+        {
+          "date": "2026-10-27",
+          "groups": [
+            {
+              "expiry": "2026-10-27",
+              "first": "2026-10-27 09:15:00",
+              "interval": "1second",
+              "kind": "future",
+              "last": "2026-10-27 15:39:53",
+              "rows": 14279
+            },
+            {
+              "expiry": "",
+              "first": "2026-10-27 09:15:00",
+              "interval": "1second",
+              "kind": "index",
+              "last": "2026-10-27 15:28:09",
+              "rows": 22082
+            },
+            {
+              "expiry": "2026-10-27",
+              "first": "2026-10-27 09:15:00",
+              "interval": "1second",
+              "kind": "option",
+              "last": "2026-10-27 15:39:59",
+              "rows": 546527
+            }
+          ],
+          "index": "NIFTY",
+          "option_expiry": "2026-10-27",
+          "request_windows_complete": false,
+          "same_day_expiry": true
+        }
+      ],
+      "study": "2026-11-25-expiry-en329-plan"
+    }
+  ]
+}

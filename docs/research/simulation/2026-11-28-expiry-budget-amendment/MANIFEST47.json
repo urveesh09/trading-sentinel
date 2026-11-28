@@ -1,0 +1,21 @@
+{
+  "baseline": "c67cefae",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "ADDITIONAL_FAMILIES47.md": "3fe34214b0aab4f99b8ad31365f56068a73e37f8590399c0a9e7bd6a3d35d12a",
+    "AMENDMENT47.md": "bc27e2422fa564cbe31270cce3c677c9775e1ffe3f12ac8b958dbd2efca89687",
+    "BANNER47.md": "d360b3c14aed0004cb2ce8524b0423e64657037e38c02a80bc0fd3271f047cca",
+    "PLAN_SLICE.md": "ead8c9ed23c946fd9d7300f10740aed74c29ca672aa86a713c3e038ed49fb03a",
+    "README.md": "0db156f1cd95c37a6d147dfd3c34edb4675bcbe8aafe0296c2ba1b9c48d0b323",
+    "VERIFICATION47.md": "a83e6a0a05203c786724efbcfbb409c6b8162e4831a0e5b097593ea9f9a3f5c8",
+    "contracts47.py": "6e2b371a4e217b76917d2caa09e8f3f6ac8dd9863c5a436272fbcc25597ed3d1",
+    "families47.json": "e5d7fe6a5a21242cac3d6808daf88a807759a32f865080a8c753abe8bab5f49e",
+    "inventory47.json": "6cd94b690932385309284b7fda4fd0581a223b466e237343e924f12d9ec9cdc1",
+    "inventory47.py": "562401261b75317cb678115711dc3d46ef8a41f7e7d543c072d7691ec48c19f5",
+    "registry47.py": "b1027423da24d74c4274c523ef446ba8fbdc9f3fc2a083ae5e09de3febf1aecc",
+    "test_contracts47.py": "fd954d01af47ae813666b11348003dc6eeb5cf514da56392431774c658617de0",
+    "validate47.py": "5f3b5c5ce8b4b947be026c5d47fe95d58617cfd4f555a9ced3bbde32a99b7a16"
+  },
+  "kind": "OWNER_CAPITAL_AND_S_DATA_AMENDMENT",
+  "new_strategies_scored": 0
+}
