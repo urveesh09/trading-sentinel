@@ -1,0 +1,4991 @@
+{
+  "selected_mode": {
+    "NIFTY": "STRICT",
+    "SENSEX": "STRICT"
+  },
+  "sessions": {
+    "NIFTY-2024-01-04": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-01-11": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-01-18": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-01-25": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-02-01": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-02-08": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-02-15": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-02-22": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-02-29": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-03-07": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-03-14": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-03-21": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-03-28": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-04-04": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-04-10": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-04-25": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-05-02": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-05-09": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-05-16": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-05-23": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-05-30": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-06-06": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-06-13": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-06-20": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-06-27": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-07-04": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-07-11": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-07-18": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-07-25": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-08-01": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-08-08": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-08-14": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-08-22": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-08-29": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-09-05": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-09-12": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-09-19": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-09-26": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-10-03": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-10-10": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-10-17": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-10-24": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-10-31": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-11-07": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-11-14": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-11-21": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-11-28": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-12-05": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-12-12": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-12-19": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2024-12-26": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-01-02": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-01-09": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-01-16": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-01-23": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-01-30": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-02-06": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-02-13": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-02-20": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-02-27": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-03-06": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-03-13": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-03-20": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-03-27": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-04-03": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-04-09": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-04-17": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-04-24": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-04-30": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-05-08": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-05-15": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-05-22": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-05-29": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-06-05": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-06-12": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-06-19": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-06-26": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-07-03": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-07-10": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-07-17": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-07-24": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-07-31": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-08-07": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-08-14": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-08-21": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-08-28": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-09-02": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-09-09": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-09-16": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-09-23": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-09-30": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-10-07": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-10-14": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-10-20": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-10-28": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-11-04": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-11-11": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-11-18": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-11-25": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-12-02": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-12-09": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-12-16": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-12-23": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2025-12-30": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2026-01-06": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2026-01-13": {
+      "index": "NIFTY",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "NIFTY-2026-01-20": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22236,
+          "right": "CE",
+          "strike": 25600.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22202,
+          "right": "PE",
+          "strike": 25600.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22496,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 98,
+            "multiple": 0,
+            "pair": 98,
+            "right": 98
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-01-27": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22110,
+          "right": "CE",
+          "strike": 25100.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22089,
+          "right": "PE",
+          "strike": 25100.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22498,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 119
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 108,
+            "right": 108
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 79,
+            "multiple": 0,
+            "pair": 79,
+            "right": 79
+          }
+        }
+      }
+    },
+    "NIFTY-2026-02-03": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33304,
+          "first_observed": 33303,
+          "native_rows": 21667,
+          "right": "CE",
+          "strike": 26250.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33312,
+          "first_observed": 33302,
+          "native_rows": 14223,
+          "right": "PE",
+          "strike": 26250.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22499,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 27,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 22,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 38,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 38,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 42,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 42,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-02-10": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22293,
+          "right": "CE",
+          "strike": 25900.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22286,
+          "right": "PE",
+          "strike": 25900.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-02-17": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22228,
+          "right": "CE",
+          "strike": 25650.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22221,
+          "right": "PE",
+          "strike": 25650.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22494,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 97,
+            "multiple": 0,
+            "pair": 97,
+            "right": 97
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 79,
+            "multiple": 0,
+            "pair": 79,
+            "right": 79
+          }
+        }
+      }
+    },
+    "NIFTY-2026-02-24": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22153,
+          "right": "CE",
+          "strike": 25650.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22033,
+          "right": "PE",
+          "strike": 25650.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22496,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 87,
+            "multiple": 0,
+            "pair": 87,
+            "right": 87
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-03-02": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22025,
+          "right": "CE",
+          "strike": 24700.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22029,
+          "right": "PE",
+          "strike": 24700.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22499,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-03-10": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22134,
+          "right": "CE",
+          "strike": 24300.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22133,
+          "right": "PE",
+          "strike": 24300.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22497,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 79,
+            "multiple": 0,
+            "pair": 79,
+            "right": 79
+          }
+        }
+      }
+    },
+    "NIFTY-2026-03-17": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22078,
+          "right": "CE",
+          "strike": 23450.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22056,
+          "right": "PE",
+          "strike": 23450.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22497,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 108,
+            "right": 109
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-03-24": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22074,
+          "right": "CE",
+          "strike": 22850.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22088,
+          "right": "PE",
+          "strike": 22850.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-03-30": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22099,
+          "right": "CE",
+          "strike": 22550.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22087,
+          "right": "PE",
+          "strike": 22550.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-04-07": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22143,
+          "right": "CE",
+          "strike": 22850.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22192,
+          "right": "PE",
+          "strike": 22850.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-04-13": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22219,
+          "right": "CE",
+          "strike": 23600.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22230,
+          "right": "PE",
+          "strike": 23600.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-04-21": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22122,
+          "right": "CE",
+          "strike": 24350.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22213,
+          "right": "PE",
+          "strike": 24350.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22493,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 108,
+            "multiple": 0,
+            "pair": 108,
+            "right": 108
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 79,
+            "multiple": 0,
+            "pair": 79,
+            "right": 79
+          }
+        }
+      }
+    },
+    "NIFTY-2026-04-28": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22107,
+          "right": "CE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22116,
+          "right": "PE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22496,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 108,
+            "right": 109
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 109,
+            "multiple": 0,
+            "pair": 109,
+            "right": 109
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 77,
+            "multiple": 0,
+            "pair": 77,
+            "right": 77
+          }
+        }
+      }
+    },
+    "NIFTY-2026-05-05": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22185,
+          "right": "CE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22182,
+          "right": "PE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22499,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 119,
+            "multiple": 0,
+            "pair": 119,
+            "right": 119
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 110,
+            "multiple": 0,
+            "pair": 110,
+            "right": 110
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 79,
+            "multiple": 0,
+            "pair": 79,
+            "right": 79
+          }
+        }
+      }
+    },
+    "NIFTY-2026-05-12": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22221,
+          "right": "CE",
+          "strike": 23700.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22181,
+          "right": "PE",
+          "strike": 23700.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-05-19": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22251,
+          "right": "CE",
+          "strike": 23700.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22252,
+          "right": "PE",
+          "strike": 23700.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-05-26": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22240,
+          "right": "CE",
+          "strike": 24000.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22228,
+          "right": "PE",
+          "strike": 24000.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-06-02": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22042,
+          "right": "CE",
+          "strike": 23250.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22121,
+          "right": "PE",
+          "strike": 23250.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-06-09": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22272,
+          "right": "CE",
+          "strike": 23250.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22259,
+          "right": "PE",
+          "strike": 23250.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-06-16": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22252,
+          "right": "CE",
+          "strike": 23900.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22233,
+          "right": "PE",
+          "strike": 23900.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-06-23": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22139,
+          "right": "CE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22126,
+          "right": "PE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22496,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 97,
+            "multiple": 0,
+            "pair": 97,
+            "right": 97
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-06-30": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22225,
+          "right": "CE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22176,
+          "right": "PE",
+          "strike": 24050.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-07-07": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22296,
+          "right": "CE",
+          "strike": 24450.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22294,
+          "right": "PE",
+          "strike": 24450.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-07-14": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22186,
+          "right": "CE",
+          "strike": 24100.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22186,
+          "right": "PE",
+          "strike": 24100.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 119
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 119
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-07-21": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22273,
+          "right": "CE",
+          "strike": 24200.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 22268,
+          "right": "PE",
+          "strike": 24200.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 89,
+            "right": 89
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 89,
+            "right": 89
+          }
+        }
+      }
+    },
+    "NIFTY-2026-07-28": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22277,
+          "right": "CE",
+          "strike": 23950.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22273,
+          "right": "PE",
+          "strike": 23950.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-08-04": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22837,
+          "right": "CE",
+          "strike": 24650.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22803,
+          "right": "PE",
+          "strike": 24650.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-08-11": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33305,
+          "first_observed": 33303,
+          "native_rows": 22885,
+          "right": "CE",
+          "strike": 24600.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33303,
+          "native_rows": 22913,
+          "right": "PE",
+          "strike": 24600.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22499,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-08-18": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22822,
+          "right": "CE",
+          "strike": 24200.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22830,
+          "right": "PE",
+          "strike": 24200.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 89,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 89,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-08-25": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22823,
+          "right": "CE",
+          "strike": 24200.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22814,
+          "right": "PE",
+          "strike": 24200.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-09-01": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 45003,
+          "first_observed": 45002,
+          "native_rows": 11224,
+          "right": "PE",
+          "strike": 23950.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22865,
+          "right": "CE",
+          "strike": 24100.0,
+          "tail": true,
+          "token": 3
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22874,
+          "right": "PE",
+          "strike": 24100.0,
+          "tail": true,
+          "token": 4
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 29,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 29,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-09-08": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22882,
+          "right": "CE",
+          "strike": 23750.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22908,
+          "right": "PE",
+          "strike": 23750.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-09-15": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22781,
+          "right": "CE",
+          "strike": 23600.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 21672,
+          "right": "PE",
+          "strike": 23600.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22500,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-09-22": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22764,
+          "right": "CE",
+          "strike": 23450.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22785,
+          "right": "PE",
+          "strike": 23450.0,
+          "tail": true,
+          "token": 3
+        },
+        {
+          "first_active": 45003,
+          "first_observed": 45002,
+          "native_rows": 11236,
+          "right": "CE",
+          "strike": 23500.0,
+          "tail": true,
+          "token": 4
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 29,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 29,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-09-29": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22653,
+          "right": "CE",
+          "strike": 22750.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22685,
+          "right": "PE",
+          "strike": 22750.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-10-06": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22870,
+          "right": "CE",
+          "strike": 22600.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22845,
+          "right": "PE",
+          "strike": 22600.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22501,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-10-13": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 21437,
+          "right": "CE",
+          "strike": 22350.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 18996,
+          "right": "PE",
+          "strike": 22350.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22095,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 118,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-10-19": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 19865,
+          "right": "CE",
+          "strike": 23150.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 21706,
+          "right": "PE",
+          "strike": 23150.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 22147,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 119,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 0,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-10-27": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 2091,
+          "right": "CE",
+          "strike": 22200.0,
+          "tail": false,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 12075,
+          "right": "PE",
+          "strike": 22200.0,
+          "tail": false,
+          "token": 3
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 1180,
+          "right": "CE",
+          "strike": 22250.0,
+          "tail": false,
+          "token": 4
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 11289,
+          "right": "PE",
+          "strike": 22250.0,
+          "tail": false,
+          "token": 5
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 6323,
+          "right": "CE",
+          "strike": 22300.0,
+          "tail": false,
+          "token": 6
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 12316,
+          "right": "PE",
+          "strike": 22300.0,
+          "tail": false,
+          "token": 7
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 5336,
+          "right": "CE",
+          "strike": 22350.0,
+          "tail": false,
+          "token": 8
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 12321,
+          "right": "PE",
+          "strike": 22350.0,
+          "tail": false,
+          "token": 9
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 11221,
+          "right": "CE",
+          "strike": 22400.0,
+          "tail": false,
+          "token": 10
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 13016,
+          "right": "PE",
+          "strike": 22400.0,
+          "tail": false,
+          "token": 11
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 10409,
+          "right": "CE",
+          "strike": 22450.0,
+          "tail": false,
+          "token": 12
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 13433,
+          "right": "PE",
+          "strike": 22450.0,
+          "tail": false,
+          "token": 13
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 15339,
+          "right": "CE",
+          "strike": 22500.0,
+          "tail": false,
+          "token": 14
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 13966,
+          "right": "PE",
+          "strike": 22500.0,
+          "tail": false,
+          "token": 15
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 16065,
+          "right": "CE",
+          "strike": 22550.0,
+          "tail": false,
+          "token": 16
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 15247,
+          "right": "PE",
+          "strike": 22550.0,
+          "tail": false,
+          "token": 17
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 16749,
+          "right": "CE",
+          "strike": 22600.0,
+          "tail": false,
+          "token": 18
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 15829,
+          "right": "PE",
+          "strike": 22600.0,
+          "tail": false,
+          "token": 19
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 16746,
+          "right": "CE",
+          "strike": 22650.0,
+          "tail": false,
+          "token": 20
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 16228,
+          "right": "PE",
+          "strike": 22650.0,
+          "tail": false,
+          "token": 21
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 22261,
+          "right": "CE",
+          "strike": 22700.0,
+          "tail": true,
+          "token": 22
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 21692,
+          "right": "PE",
+          "strike": 22700.0,
+          "tail": true,
+          "token": 23
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 16615,
+          "right": "CE",
+          "strike": 22750.0,
+          "tail": false,
+          "token": 24
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33302,
+          "native_rows": 16648,
+          "right": "PE",
+          "strike": 22750.0,
+          "tail": false,
+          "token": 25
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 16475,
+          "right": "CE",
+          "strike": 22800.0,
+          "tail": false,
+          "token": 26
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 16827,
+          "right": "PE",
+          "strike": 22800.0,
+          "tail": false,
+          "token": 27
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 15282,
+          "right": "CE",
+          "strike": 22850.0,
+          "tail": false,
+          "token": 28
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 15833,
+          "right": "PE",
+          "strike": 22850.0,
+          "tail": false,
+          "token": 29
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 14887,
+          "right": "CE",
+          "strike": 22900.0,
+          "tail": false,
+          "token": 30
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 15810,
+          "right": "PE",
+          "strike": 22900.0,
+          "tail": false,
+          "token": 31
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 14420,
+          "right": "CE",
+          "strike": 22950.0,
+          "tail": false,
+          "token": 32
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33303,
+          "native_rows": 15093,
+          "right": "PE",
+          "strike": 22950.0,
+          "tail": false,
+          "token": 33
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 13988,
+          "right": "CE",
+          "strike": 23000.0,
+          "tail": false,
+          "token": 34
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 15317,
+          "right": "PE",
+          "strike": 23000.0,
+          "tail": false,
+          "token": 35
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 13317,
+          "right": "CE",
+          "strike": 23050.0,
+          "tail": false,
+          "token": 36
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 9588,
+          "right": "PE",
+          "strike": 23050.0,
+          "tail": false,
+          "token": 37
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 12834,
+          "right": "CE",
+          "strike": 23100.0,
+          "tail": false,
+          "token": 38
+        },
+        {
+          "first_active": 33304,
+          "first_observed": 33303,
+          "native_rows": 9938,
+          "right": "PE",
+          "strike": 23100.0,
+          "tail": false,
+          "token": 39
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 11894,
+          "right": "CE",
+          "strike": 23150.0,
+          "tail": false,
+          "token": 40
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 2925,
+          "right": "PE",
+          "strike": 23150.0,
+          "tail": false,
+          "token": 41
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 12148,
+          "right": "CE",
+          "strike": 23200.0,
+          "tail": false,
+          "token": 42
+        },
+        {
+          "first_active": 33304,
+          "first_observed": 33303,
+          "native_rows": 5556,
+          "right": "PE",
+          "strike": 23200.0,
+          "tail": false,
+          "token": 43
+        }
+      ],
+      "spot_native_rows": 22082,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 64,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 64,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 90,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 90,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "NIFTY-2026-11-17": {
+      "increment": 50,
+      "index": "NIFTY",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33303,
+          "native_rows": 4238,
+          "right": "CE",
+          "strike": 24800.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 16269,
+          "right": "PE",
+          "strike": 24800.0,
+          "tail": true,
+          "token": 3
+        },
+        {
+          "first_active": 33304,
+          "first_observed": 33302,
+          "native_rows": 1165,
+          "right": "CE",
+          "strike": 24850.0,
+          "tail": true,
+          "token": 4
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 15573,
+          "right": "PE",
+          "strike": 24850.0,
+          "tail": true,
+          "token": 5
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 5272,
+          "right": "CE",
+          "strike": 24900.0,
+          "tail": true,
+          "token": 6
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 16460,
+          "right": "PE",
+          "strike": 24900.0,
+          "tail": true,
+          "token": 7
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 3866,
+          "right": "CE",
+          "strike": 24950.0,
+          "tail": true,
+          "token": 8
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 15558,
+          "right": "PE",
+          "strike": 24950.0,
+          "tail": true,
+          "token": 9
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 15198,
+          "right": "CE",
+          "strike": 25000.0,
+          "tail": true,
+          "token": 10
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 17111,
+          "right": "PE",
+          "strike": 25000.0,
+          "tail": true,
+          "token": 11
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 9543,
+          "right": "CE",
+          "strike": 25050.0,
+          "tail": true,
+          "token": 12
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 16207,
+          "right": "PE",
+          "strike": 25050.0,
+          "tail": true,
+          "token": 13
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 17940,
+          "right": "CE",
+          "strike": 25100.0,
+          "tail": true,
+          "token": 14
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 17674,
+          "right": "PE",
+          "strike": 25100.0,
+          "tail": true,
+          "token": 15
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 18403,
+          "right": "CE",
+          "strike": 25150.0,
+          "tail": true,
+          "token": 16
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 17832,
+          "right": "PE",
+          "strike": 25150.0,
+          "tail": true,
+          "token": 17
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 21792,
+          "right": "CE",
+          "strike": 25200.0,
+          "tail": true,
+          "token": 18
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 18546,
+          "right": "PE",
+          "strike": 25200.0,
+          "tail": true,
+          "token": 19
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22007,
+          "right": "CE",
+          "strike": 25250.0,
+          "tail": true,
+          "token": 20
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 19112,
+          "right": "PE",
+          "strike": 25250.0,
+          "tail": true,
+          "token": 21
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22309,
+          "right": "CE",
+          "strike": 25300.0,
+          "tail": true,
+          "token": 22
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 19907,
+          "right": "PE",
+          "strike": 25300.0,
+          "tail": true,
+          "token": 23
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 22197,
+          "right": "CE",
+          "strike": 25350.0,
+          "tail": true,
+          "token": 24
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 20731,
+          "right": "PE",
+          "strike": 25350.0,
+          "tail": true,
+          "token": 25
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 21970,
+          "right": "CE",
+          "strike": 25400.0,
+          "tail": true,
+          "token": 26
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 21609,
+          "right": "PE",
+          "strike": 25400.0,
+          "tail": true,
+          "token": 27
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 21705,
+          "right": "CE",
+          "strike": 25450.0,
+          "tail": true,
+          "token": 28
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22115,
+          "right": "PE",
+          "strike": 25450.0,
+          "tail": true,
+          "token": 29
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 21071,
+          "right": "CE",
+          "strike": 25500.0,
+          "tail": true,
+          "token": 30
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22249,
+          "right": "PE",
+          "strike": 25500.0,
+          "tail": true,
+          "token": 31
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 20222,
+          "right": "CE",
+          "strike": 25550.0,
+          "tail": true,
+          "token": 32
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22069,
+          "right": "PE",
+          "strike": 25550.0,
+          "tail": true,
+          "token": 33
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 18851,
+          "right": "CE",
+          "strike": 25600.0,
+          "tail": true,
+          "token": 34
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 21842,
+          "right": "PE",
+          "strike": 25600.0,
+          "tail": true,
+          "token": 35
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 17832,
+          "right": "CE",
+          "strike": 25650.0,
+          "tail": true,
+          "token": 36
+        },
+        {
+          "first_active": 33316,
+          "first_observed": 33315,
+          "native_rows": 19018,
+          "right": "PE",
+          "strike": 25650.0,
+          "tail": true,
+          "token": 37
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33302,
+          "native_rows": 17389,
+          "right": "CE",
+          "strike": 25700.0,
+          "tail": true,
+          "token": 38
+        },
+        {
+          "first_active": 33304,
+          "first_observed": 33303,
+          "native_rows": 18128,
+          "right": "PE",
+          "strike": 25700.0,
+          "tail": true,
+          "token": 39
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 15921,
+          "right": "CE",
+          "strike": 25750.0,
+          "tail": true,
+          "token": 40
+        },
+        {
+          "first_active": 33332,
+          "first_observed": 33324,
+          "native_rows": 9852,
+          "right": "PE",
+          "strike": 25750.0,
+          "tail": true,
+          "token": 41
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 16170,
+          "right": "CE",
+          "strike": 25800.0,
+          "tail": true,
+          "token": 42
+        },
+        {
+          "first_active": 33309,
+          "first_observed": 33307,
+          "native_rows": 9392,
+          "right": "PE",
+          "strike": 25800.0,
+          "tail": true,
+          "token": 43
+        }
+      ],
+      "spot_native_rows": 22083,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {
+            "features": 90,
+            "multiple": 90,
+            "pair": 90,
+            "right": 90
+          },
+          "STRICT": {
+            "features": 90,
+            "multiple": 90,
+            "pair": 90,
+            "right": 90
+          }
+        }
+      }
+    },
+    "SENSEX-2025-07-29": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-08-05": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-08-12": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-08-19": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-08-26": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-09-04": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-09-11": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-09-18": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-09-25": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-10-01": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-10-09": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-10-16": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-10-23": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-10-30": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-11-06": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-11-13": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-11-20": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-11-27": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-12-04": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-12-11": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-12-18": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2025-12-24": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-01-01": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-01-08": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-01-14": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-01-22": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-01-29": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-02-05": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-02-12": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-02-19": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-02-26": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-03-05": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-03-12": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-03-19": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-03-25": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-04-02": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-04-09": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-04-16": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-04-23": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-04-30": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-05-07": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-05-14": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-05-21": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-05-27": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-06-04": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-06-11": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-06-18": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-06-25": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-07-02": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-07-09": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-07-16": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-07-23": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-07-30": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-08-06": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-08-13": {
+      "index": "SENSEX",
+      "reason": "Need one index, same-expiry options and an unambiguous declared future, if used",
+      "status": "NO_VALID_SPOT_OR_OPTION"
+    },
+    "SENSEX-2026-08-20": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33302,
+          "native_rows": 22835,
+          "right": "CE",
+          "strike": 77500.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33303,
+          "first_observed": 33303,
+          "native_rows": 22962,
+          "right": "PE",
+          "strike": 77500.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 9508,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 1,
+            "multiple": 0,
+            "pair": 1,
+            "right": 1
+          },
+          "STRICT": {}
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-08-27": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33307,
+          "first_observed": 33306,
+          "native_rows": 22802,
+          "right": "CE",
+          "strike": 77600.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33305,
+          "native_rows": 22789,
+          "right": "PE",
+          "strike": 77600.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 9716,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 5,
+            "multiple": 0,
+            "pair": 5,
+            "right": 5
+          },
+          "STRICT": {}
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-09-03": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33304,
+          "first_observed": 33303,
+          "native_rows": 22734,
+          "right": "CE",
+          "strike": 76900.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33305,
+          "first_observed": 33305,
+          "native_rows": 22590,
+          "right": "PE",
+          "strike": 76900.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 9641,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 3,
+            "multiple": 0,
+            "pair": 3,
+            "right": 3
+          },
+          "STRICT": {}
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-09-10": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33303,
+          "first_observed": 33303,
+          "native_rows": 21883,
+          "right": "CE",
+          "strike": 74800.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33307,
+          "first_observed": 33306,
+          "native_rows": 20668,
+          "right": "PE",
+          "strike": 74800.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 9740,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 4,
+            "multiple": 0,
+            "pair": 4,
+            "right": 4
+          },
+          "STRICT": {}
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-09-17": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33307,
+          "first_observed": 33305,
+          "native_rows": 21540,
+          "right": "CE",
+          "strike": 74200.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33306,
+          "first_observed": 33305,
+          "native_rows": 21499,
+          "right": "PE",
+          "strike": 74200.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 9545,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 1,
+            "multiple": 0,
+            "pair": 1,
+            "right": 1
+          },
+          "STRICT": {}
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-09-24": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22925,
+          "right": "CE",
+          "strike": 74200.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22982,
+          "right": "PE",
+          "strike": 74200.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 10768,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 48,
+            "multiple": 0,
+            "pair": 48,
+            "right": 48
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 19,
+            "multiple": 0,
+            "pair": 19,
+            "right": 19
+          },
+          "STRICT": {
+            "features": 9,
+            "multiple": 0,
+            "pair": 9,
+            "right": 9
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-10-01": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 45002,
+          "first_observed": 45002,
+          "native_rows": 11323,
+          "right": "CE",
+          "strike": 71800.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22806,
+          "right": "CE",
+          "strike": 72200.0,
+          "tail": true,
+          "token": 3
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22814,
+          "right": "PE",
+          "strike": 72200.0,
+          "tail": true,
+          "token": 4
+        }
+      ],
+      "spot_native_rows": 10774,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 120,
+            "pair": 120,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 43,
+            "multiple": 43,
+            "pair": 43,
+            "right": 43
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 19,
+            "multiple": 19,
+            "pair": 19,
+            "right": 19
+          },
+          "STRICT": {
+            "features": 7,
+            "multiple": 7,
+            "pair": 7,
+            "right": 7
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    },
+    "SENSEX-2026-10-08": {
+      "increment": null,
+      "index": "SENSEX",
+      "option_series": [
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22771,
+          "right": "CE",
+          "strike": 72700.0,
+          "tail": true,
+          "token": 2
+        },
+        {
+          "first_active": 33302,
+          "first_observed": 33302,
+          "native_rows": 22878,
+          "right": "PE",
+          "strike": 72700.0,
+          "tail": true,
+          "token": 3
+        }
+      ],
+      "spot_native_rows": 10771,
+      "status": "OBSERVED",
+      "windows": {
+        "afternoon": {
+          "OBSERVED_PARTIAL": {
+            "features": 120,
+            "multiple": 0,
+            "pair": 100,
+            "right": 120
+          },
+          "STRICT": {
+            "features": 42,
+            "multiple": 0,
+            "pair": 36,
+            "right": 42
+          }
+        },
+        "midday": {
+          "OBSERVED_PARTIAL": {
+            "features": 19,
+            "multiple": 0,
+            "pair": 17,
+            "right": 19
+          },
+          "STRICT": {
+            "features": 7,
+            "multiple": 0,
+            "pair": 6,
+            "right": 7
+          }
+        },
+        "morning": {
+          "OBSERVED_PARTIAL": {},
+          "STRICT": {}
+        }
+      }
+    }
+  },
+  "summary": {
+    "NIFTY": {
+      "OBSERVED_PARTIAL": {
+        "afternoon": {
+          "any_covered": 42,
+          "at_least_10": 42,
+          "median_clocks": 120.0,
+          "multiple": 4
+        },
+        "midday": {
+          "any_covered": 42,
+          "at_least_10": 42,
+          "median_clocks": 120.0,
+          "multiple": 4
+        },
+        "morning": {
+          "any_covered": 42,
+          "at_least_10": 42,
+          "median_clocks": 90.0,
+          "multiple": 2
+        }
+      },
+      "STRICT": {
+        "afternoon": {
+          "any_covered": 42,
+          "at_least_10": 42,
+          "median_clocks": 120.0,
+          "multiple": 4
+        },
+        "midday": {
+          "any_covered": 42,
+          "at_least_10": 42,
+          "median_clocks": 120.0,
+          "multiple": 4
+        },
+        "morning": {
+          "any_covered": 42,
+          "at_least_10": 42,
+          "median_clocks": 90.0,
+          "multiple": 2
+        }
+      }
+    },
+    "SENSEX": {
+      "OBSERVED_PARTIAL": {
+        "afternoon": {
+          "any_covered": 8,
+          "at_least_10": 3,
+          "median_clocks": 4.5,
+          "multiple": 1
+        },
+        "midday": {
+          "any_covered": 3,
+          "at_least_10": 3,
+          "median_clocks": 0.0,
+          "multiple": 1
+        },
+        "morning": {
+          "any_covered": 0,
+          "at_least_10": 0,
+          "median_clocks": 0.0,
+          "multiple": 0
+        }
+      },
+      "STRICT": {
+        "afternoon": {
+          "any_covered": 3,
+          "at_least_10": 3,
+          "median_clocks": 0.0,
+          "multiple": 1
+        },
+        "midday": {
+          "any_covered": 3,
+          "at_least_10": 0,
+          "median_clocks": 0.0,
+          "multiple": 1
+        },
+        "morning": {
+          "any_covered": 0,
+          "at_least_10": 0,
+          "median_clocks": 0.0,
+          "multiple": 0
+        }
+      }
+    }
+  }
+}

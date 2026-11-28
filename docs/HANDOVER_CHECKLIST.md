@@ -1,3 +1,6 @@
+<!-- EN564_BRIDGE -->
+EN564 established a causal trade-bar retest bridge and a fixed strict coverage mode on 42 NIFTY and three SENSEX sessions. Independent SQLite and prefix checks passed. See docs/research/simulation/2026-11-28-expiry-en564/BRIDGE.md. EN564 prices no new policy.
+
 <!-- EN564_AUDIT_EN571_MATCH -->
 The shared bar executor now exposes a read-only confirmed purchase to optional exit overlays and can replay an isolated identical buy. Current callers keep their callback contract. The Q audit also rejects tampered deadline-anchored cues. Thirty mechanics tests pass.
 
