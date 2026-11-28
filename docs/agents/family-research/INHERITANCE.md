@@ -1,5 +1,14 @@
 # Family research inheritance
 
+Latest [five-carry/ten-new handoff](../../research/simulation/2026-11-28-expiry-en564-plan/README.md)
+uses the shared expiry_replay engine and actual Claude planning review, with
+separate S timing/direction and Q execution claims. Read its EVIDENCE and
+REVIEW_RESOLUTION before reusing the old EN554 planning snapshot: old scores
+exist but their family-validator verdicts remain pending. EN565 opposite ceilings,
+phase1 availability, missingness-aware acceptance and the true old trend-gate
+formula were corrected in the new proposal. Unknown historical menus/units
+remain gates. No new strategy result or successor was established by that plan.
+
 This is a source map and judgment record, not synthetic memory of every chat
 or a claim to have independently rebuilt all old models. Read the linked
 primary artifacts and actual implementation for the issue being investigated.

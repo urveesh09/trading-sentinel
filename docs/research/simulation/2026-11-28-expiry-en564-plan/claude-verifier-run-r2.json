@@ -1,0 +1,53 @@
+{
+  "status": "completed",
+  "sessionId": "6286b6c6-1a92-432c-8e4c-aad5d79a4a77",
+  "resultSubtype": "success",
+  "readOnly": true,
+  "readOnlyViolation": false,
+  "permissionMode": "plan",
+  "claudeVersion": "2.1.332 (Claude Code)",
+  "codexVersion": null,
+  "threadId": null,
+  "sandbox": null,
+  "session": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "resumed": true,
+  "totalCostUsd": 6.744029599999999,
+  "numTurns": 5,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 46672,
+    "cache_read_input_tokens": 640424,
+    "output_tokens": 10797,
+    "output_tokens_details": {
+      "thinking_tokens": 3692
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 46672,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 7299,
+        "cache_read_input_tokens": 179222,
+        "cache_creation_input_tokens": 5639,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5639
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "relay_result": "C:\\Users\\Urveesh\\AppData\\Local\\Temp\\sentinel-family-review-en564-r2\\result.json"
+}

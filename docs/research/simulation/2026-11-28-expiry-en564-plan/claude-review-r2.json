@@ -1,0 +1,156 @@
+{
+  "proposal_document_sha256": "2ac0f9f5493690f9a396eea6ffef6365a4c74ddba7f854caa05f5decbd83c7e8",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN564",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Infrastructure bridge with phase-1 R-S, a declared coverage-mode rule, disclosed 1s executor freshness, a common 09:30 calendar, and an opt-in deadline extension with parity. Batch E is independent of old A-D validation. No alpha claim.",
+      "checked_evidence": [
+        "PROPOSAL-R2 sections 3.1a-3.4, EN564 and section 5",
+        "ISSUES_R2 V3, V4, V5, V8, V13 and V14",
+        "R1 reads in this session of bar_replay, bars, workflow and engine Settings/Intent"
+      ],
+      "unchecked": [
+        "SHA256 not recomputed and packet-r2.json not opened",
+        "planner-run 27 tests and 24-book parity not rerun",
+        "dated lot, tick and increment table not built"
+      ],
+      "next_action": "Batch E: engine commit with the not-after deadline, tests and parity; R-S freeze with an independent prefix witness; Nov17 S/Q diagnostic; exposure, coverage-mode, menu and dated-unit census."
+    },
+    {
+      "id": "EN565",
+      "verdict": "PROCEED_PILOT",
+      "reason": "V2 resolved with an action-clock opposite ceiling. V1 resolved as scoped: a full-menu policy wallet with no pure direction claim, plus fixed near-menu and same-strike reporting cohorts. V6 selection disclosed.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN565 and section 3.1a",
+        "ISSUES_R2 V1, V2 and V6",
+        "R1 read of source554.opposite_at action-clock pricing"
+      ],
+      "unchecked": [
+        "actual menu breadth and exposure per date",
+        "historical index coverage"
+      ],
+      "next_action": "After E, count-only with cohort membership fixed at the contract-selection clock and shared across arms (C1). Money only if the 3-date/10-episode gate passes; claims limited per V1."
+    },
+    {
+      "id": "EN566",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Phase-1 rolling 60s segments ending at t-1 nest R-S at minute refreshes, so the 59s recency confound is removed. The same coverage mode applies; unique-excursion gates are kept.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN566",
+        "ISSUES_R2 V4",
+        "R1 read of the bar_cues phase grid and BarView latest/observed"
+      ],
+      "unchecked": [
+        "SENSEX coverage under either mode",
+        "synthetic nesting test not yet written"
+      ],
+      "next_action": "Count-only, with the synthetic nesting-identity test, unique excursion IDs and changed actionable episodes per index; price only if the gate passes."
+    },
+    {
+      "id": "EN567",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The three-way partition ACCEPTED / NOT_ACCEPTED_COMPLETE / UNDETERMINED_GAP stops data gaps from posing as negative acceptance. Pre-return acceptance stays distinct from the EN555 reclaim.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN567",
+        "ISSUES_R2 V10"
+      ],
+      "unchecked": [
+        "gap frequency per date",
+        "EN202 source"
+      ],
+      "next_action": "Count-only per complement, with UNDETERMINED_GAP reported separately; then matched-episode and whole-book pricing if the gate passes."
+    },
+    {
+      "id": "EN568",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The planner corrected the inherited identity: the old gate was ER > b+w (that is, above .70) with futures signs and hysteresis. The new index-only ER of at least .60 is a fixed, unproven partition with no inherited profit.",
+      "checked_evidence": [
+        "signals22.router_states lines 574-594 (raw TREND when E > b + w and same-signed moves, two confirmations, 3-minute gap)",
+        "PROPOSAL-R2 EN568",
+        "ISSUES_R2 V11"
+      ],
+      "unchecked": [
+        "plans23.trend_events and hooks26.trend_holds not read",
+        "ER partition counts per index"
+      ],
+      "next_action": "Count-only for both subsets per index; price if the gate passes; no threshold variation."
+    },
+    {
+      "id": "EN569",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Both arms now use their own fresh close at the failure clock times 1.01, with tokens frozen. Failure must be available strictly before min(break+120s, 15:00), anchored at the break clock, and a gap ends the episode.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN569",
+        "ISSUES_R2 V2 and V7"
+      ],
+      "unchecked": [
+        "failure-event frequency",
+        "EN244, EN536 and EN541 sources"
+      ],
+      "next_action": "Count-only with gap, equal-clock and menu-absence synthetic tests; cohorts per C1; price only if the gate passes."
+    },
+    {
+      "id": "EN570",
+      "verdict": "DATA_BLOCKED",
+      "reason": "Route money requires an actual census of distinct routes and common episodes plus evidenced dated increments; neither exists yet. The proposal correctly limits the current stage to counting.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN570 and section 3.1a",
+        "ISSUES_R2 V1 evidence limits",
+        "R1 metadata-presence row-count review"
+      ],
+      "unchecked": [
+        "actual distinct strikes per right per date",
+        "exposure of the dense-menu dates",
+        "dated strike increments"
+      ],
+      "next_action": "Count-only census in batch E; reopen as a pilot restricted to the qualifying dates only if there are at least 3 dates and 10 distinct-route actionable episodes per comparison."
+    },
+    {
+      "id": "EN571",
+      "verdict": "PROCEED_PILOT",
+      "reason": "An opt-in position-aware S exit callback with confirmed premium, fees and units, plus an S matched-purchase evaluator, removes the private fee reconstruction. The reopening of retired early profit-taking is scoped to a stall plus a fee-positive condition.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN571",
+        "ISSUES_R2 V9",
+        "R1 read of the bar_replay._exit callback signature"
+      ],
+      "unchecked": [
+        "extension not yet implemented or tested",
+        "EN304, EN305, EN559 and EN560 sources"
+      ],
+      "next_action": "After the extension engine commit passes parity and tests, count causal action witnesses on funded R-S purchases, then matched-purchase pricing, then whole books."
+    },
+    {
+      "id": "EN572",
+      "verdict": "PROCEED_PILOT",
+      "reason": "No conceptual novelty is claimed: core40.event_episodes already used minute-close directional change. The only reopening basis is the native 1s event and action contract, a cheap symmetric falsification, so the stage is narrowed to include an alias check.",
+      "checked_evidence": [
+        "core40.event_episodes lines 212-237 (minute closes from 13:00 to 15:00, 20-minute reset, episode thresholds)",
+        "PROPOSAL-R2 EN572",
+        "ISSUES_R2 V12"
+      ],
+      "unchecked": [
+        "core40.episode_thresholds not read",
+        "1s event frequency"
+      ],
+      "next_action": "Count-only including the fraction of 1s events a minute-close implementation with the same frozen delta would confirm (alias threshold predeclared in the freeze); if near-identical, label ALIAS to EN437 and stop; otherwise price the paired arms."
+    },
+    {
+      "id": "EN573",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A common 09:30-15:00 calendar with policy-enforced windows and hash parity for the afternoon arm fixes the reference identity. Window net is declared a policy result with its moneyness distribution, not a causal time effect.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN573 and section 3.1a",
+        "ISSUES_R2 V8 and V1",
+        "R1 read of the Calendar defaults and the bar_cues first-clock constraint"
+      ],
+      "unchecked": [
+        "morning index and option coverage",
+        "EN44, EN531 and EN421-435 sources"
+      ],
+      "next_action": "Per-window count-only with the afternoon cue/intent hash-parity proof and moneyness strata; price only if the gate passes."
+    }
+  ]
+}

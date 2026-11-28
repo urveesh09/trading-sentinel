@@ -1,0 +1,1789 @@
+{
+  "source": "C:\\Users\\Urveesh\\sentinel-operations\\breeze-history-20261029\\data\\breeze-history.sqlite",
+  "exists": true,
+  "scope": "metadata only; no outcome or eligibility claim",
+  "schema": [
+    [
+      0,
+      "kind",
+      "TEXT",
+      0,
+      null,
+      1
+    ],
+    [
+      1,
+      "underlying",
+      "TEXT",
+      0,
+      null,
+      2
+    ],
+    [
+      2,
+      "expiry",
+      "TEXT",
+      0,
+      null,
+      3
+    ],
+    [
+      3,
+      "strike",
+      "REAL",
+      0,
+      null,
+      4
+    ],
+    [
+      4,
+      "opt",
+      "TEXT",
+      0,
+      null,
+      5
+    ],
+    [
+      5,
+      "interval",
+      "TEXT",
+      0,
+      null,
+      6
+    ],
+    [
+      6,
+      "datetime",
+      "TEXT",
+      0,
+      null,
+      7
+    ],
+    [
+      7,
+      "open",
+      "REAL",
+      0,
+      null,
+      0
+    ],
+    [
+      8,
+      "high",
+      "REAL",
+      0,
+      null,
+      0
+    ],
+    [
+      9,
+      "low",
+      "REAL",
+      0,
+      null,
+      0
+    ],
+    [
+      10,
+      "close",
+      "REAL",
+      0,
+      null,
+      0
+    ],
+    [
+      11,
+      "volume",
+      "REAL",
+      0,
+      null,
+      0
+    ],
+    [
+      12,
+      "oi",
+      "REAL",
+      0,
+      null,
+      0
+    ]
+  ],
+  "presence": [
+    {
+      "index": "NIFTY",
+      "date": "2024-01-04",
+      "rows": 43013,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-01-11",
+      "rows": 43462,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-01-18",
+      "rows": 41962,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-01-25",
+      "rows": 40570,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-02-01",
+      "rows": 41807,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-02-08",
+      "rows": 42757,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-02-15",
+      "rows": 42485,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-02-22",
+      "rows": 43333,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-02-29",
+      "rows": 42903,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-03-07",
+      "rows": 43367,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-03-14",
+      "rows": 42368,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-03-21",
+      "rows": 42342,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-03-28",
+      "rows": 41111,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-04-04",
+      "rows": 42380,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-04-10",
+      "rows": 43222,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-04-25",
+      "rows": 42284,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-05-02",
+      "rows": 42953,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-05-09",
+      "rows": 43366,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-05-16",
+      "rows": 42871,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-05-23",
+      "rows": 43039,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-05-30",
+      "rows": 41226,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-06-06",
+      "rows": 42512,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-06-13",
+      "rows": 43894,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-06-20",
+      "rows": 40908,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-06-27",
+      "rows": 42397,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-07-04",
+      "rows": 44715,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-07-11",
+      "rows": 14955,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-07-18",
+      "rows": 44673,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-07-25",
+      "rows": 44536,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-08-01",
+      "rows": 44811,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-08-08",
+      "rows": 44529,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-08-14",
+      "rows": 44863,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-08-22",
+      "rows": 44786,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-08-29",
+      "rows": 44750,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-09-05",
+      "rows": 44825,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-09-12",
+      "rows": 44781,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-09-19",
+      "rows": 43188,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-09-26",
+      "rows": 43305,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-10-03",
+      "rows": 43470,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-10-10",
+      "rows": 39871,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-10-17",
+      "rows": 36214,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-10-24",
+      "rows": 38460,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-10-31",
+      "rows": 37327,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-11-07",
+      "rows": 35978,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-11-14",
+      "rows": 35788,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-11-21",
+      "rows": 35903,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-11-28",
+      "rows": 35931,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-12-05",
+      "rows": 35531,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-12-12",
+      "rows": 37982,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-12-19",
+      "rows": 35440,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2024-12-26",
+      "rows": 35804,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-01-02",
+      "rows": 37396,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-01-09",
+      "rows": 38078,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-01-16",
+      "rows": 38763,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-01-23",
+      "rows": 42758,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-01-30",
+      "rows": 39566,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-02-06",
+      "rows": 39494,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-02-13",
+      "rows": 38941,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-02-20",
+      "rows": 37660,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-02-27",
+      "rows": 36701,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-03-06",
+      "rows": 38917,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-03-13",
+      "rows": 38284,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-03-20",
+      "rows": 38328,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-03-27",
+      "rows": 37980,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-04-03",
+      "rows": 38346,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-04-09",
+      "rows": 38270,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-04-17",
+      "rows": 37682,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-04-24",
+      "rows": 36048,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-04-30",
+      "rows": 44839,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-05-08",
+      "rows": 44825,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-05-15",
+      "rows": 44611,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-05-22",
+      "rows": 44247,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-05-29",
+      "rows": 44721,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-06-05",
+      "rows": 44832,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-06-12",
+      "rows": 44524,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-06-19",
+      "rows": 44874,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-06-26",
+      "rows": 44514,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-07-03",
+      "rows": 44865,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-07-10",
+      "rows": 44888,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-07-17",
+      "rows": 44750,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-07-24",
+      "rows": 44681,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-07-31",
+      "rows": 44492,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-08-07",
+      "rows": 43378,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-08-14",
+      "rows": 44914,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-08-21",
+      "rows": 44876,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-08-28",
+      "rows": 44760,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-09-02",
+      "rows": 44859,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-09-09",
+      "rows": 44513,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-09-16",
+      "rows": 44505,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-09-23",
+      "rows": 27045,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-09-30",
+      "rows": 44460,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-10-07",
+      "rows": 44548,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-10-14",
+      "rows": 37461,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-10-20",
+      "rows": 44473,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-10-28",
+      "rows": 44229,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-11-04",
+      "rows": 44630,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-11-11",
+      "rows": 44538,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-11-18",
+      "rows": 44567,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-11-25",
+      "rows": 44417,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-12-02",
+      "rows": 44485,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-12-09",
+      "rows": 44510,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-12-16",
+      "rows": 44432,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-12-23",
+      "rows": 44598,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2025-12-30",
+      "rows": 44441,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-01-06",
+      "rows": 44562,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-01-13",
+      "rows": 44301,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-01-20",
+      "rows": 44438,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-01-27",
+      "rows": 44199,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-02-03",
+      "rows": 35890,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-02-10",
+      "rows": 44579,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-02-17",
+      "rows": 44449,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-02-24",
+      "rows": 44186,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-03-02",
+      "rows": 44054,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-03-10",
+      "rows": 44267,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-03-17",
+      "rows": 44134,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-03-24",
+      "rows": 44162,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-03-30",
+      "rows": 44186,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-04-07",
+      "rows": 44335,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-04-13",
+      "rows": 44449,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-04-21",
+      "rows": 44335,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-04-28",
+      "rows": 44223,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-05-05",
+      "rows": 44367,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-05-12",
+      "rows": 44402,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-05-19",
+      "rows": 44503,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-05-26",
+      "rows": 44468,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-06-02",
+      "rows": 44163,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-06-09",
+      "rows": 44531,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-06-16",
+      "rows": 44485,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-06-23",
+      "rows": 44265,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-06-30",
+      "rows": 44401,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-07-07",
+      "rows": 44590,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-07-14",
+      "rows": 44372,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-07-21",
+      "rows": 44541,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-07-28",
+      "rows": 44550,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-08-04",
+      "rows": 45640,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-08-11",
+      "rows": 45798,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-08-18",
+      "rows": 45652,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-08-25",
+      "rows": 45637,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-09-01",
+      "rows": 56963,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-09-08",
+      "rows": 45790,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-09-15",
+      "rows": 44453,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-09-22",
+      "rows": 56785,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-09-29",
+      "rows": 45338,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-10-06",
+      "rows": 45715,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-10-13",
+      "rows": 40433,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-10-19",
+      "rows": 41571,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-10-27",
+      "rows": 546527,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-11-03",
+      "rows": 739811,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-11-09",
+      "rows": 757872,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-11-17",
+      "rows": 712315,
+      "reserved": false
+    },
+    {
+      "index": "NIFTY",
+      "date": "2026-11-23",
+      "rows": 655615,
+      "reserved": true
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-05-31",
+      "rows": 31097,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-06-07",
+      "rows": 25444,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-06-14",
+      "rows": 25012,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-06-21",
+      "rows": 17724,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-06-28",
+      "rows": 22481,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-07-05",
+      "rows": 41120,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-07-12",
+      "rows": 38116,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-07-19",
+      "rows": 32784,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-07-26",
+      "rows": 38603,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-08-02",
+      "rows": 4371,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-08-09",
+      "rows": 23801,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-08-23",
+      "rows": 40403,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-08-30",
+      "rows": 21018,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-09-06",
+      "rows": 31296,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-09-13",
+      "rows": 35643,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-09-20",
+      "rows": 36364,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-09-27",
+      "rows": 34785,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-10-04",
+      "rows": 26448,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-10-11",
+      "rows": 42043,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-10-18",
+      "rows": 33252,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-10-25",
+      "rows": 39143,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-10-31",
+      "rows": 43104,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-11-08",
+      "rows": 30132,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-11-14",
+      "rows": 33040,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-11-29",
+      "rows": 37958,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-12-06",
+      "rows": 34049,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-12-13",
+      "rows": 17928,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-12-20",
+      "rows": 20733,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2024-12-27",
+      "rows": 38632,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-01-03",
+      "rows": 37859,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-01-07",
+      "rows": 21794,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-01-14",
+      "rows": 29331,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-01-21",
+      "rows": 34826,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-01-28",
+      "rows": 35270,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-02-04",
+      "rows": 35991,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-02-11",
+      "rows": 36471,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-02-18",
+      "rows": 23190,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-02-25",
+      "rows": 16160,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-03-04",
+      "rows": 35737,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-03-18",
+      "rows": 22488,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-03-25",
+      "rows": 14278,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-04-01",
+      "rows": 36263,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-04-08",
+      "rows": 23933,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-04-15",
+      "rows": 33565,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-04-22",
+      "rows": 33049,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-04-29",
+      "rows": 12818,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-05-06",
+      "rows": 44182,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-05-13",
+      "rows": 42549,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-05-20",
+      "rows": 41045,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-05-27",
+      "rows": 43182,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-06-03",
+      "rows": 42700,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-06-10",
+      "rows": 42923,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-06-17",
+      "rows": 35925,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-06-24",
+      "rows": 32808,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-07-01",
+      "rows": 43276,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-07-08",
+      "rows": 43951,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-07-15",
+      "rows": 34360,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-07-22",
+      "rows": 42925,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-07-29",
+      "rows": 32013,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-08-05",
+      "rows": 42303,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-08-12",
+      "rows": 38909,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-08-19",
+      "rows": 39349,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-08-26",
+      "rows": 42964,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-09-04",
+      "rows": 40733,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-09-11",
+      "rows": 42225,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-09-18",
+      "rows": 44013,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-09-25",
+      "rows": 43848,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-10-01",
+      "rows": 43146,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-10-09",
+      "rows": 44287,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-10-16",
+      "rows": 3459,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-10-23",
+      "rows": 44512,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-10-30",
+      "rows": 43015,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-11-06",
+      "rows": 44265,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-11-13",
+      "rows": 44046,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-11-20",
+      "rows": 44554,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-11-27",
+      "rows": 44590,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-12-04",
+      "rows": 44766,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-12-11",
+      "rows": 44473,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-12-18",
+      "rows": 44518,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2025-12-24",
+      "rows": 44659,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-01-01",
+      "rows": 44728,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-01-08",
+      "rows": 43256,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-01-14",
+      "rows": 44580,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-01-22",
+      "rows": 44324,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-01-29",
+      "rows": 44384,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-02-05",
+      "rows": 44607,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-02-12",
+      "rows": 44654,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-02-19",
+      "rows": 44515,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-02-26",
+      "rows": 43820,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-03-05",
+      "rows": 43138,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-03-12",
+      "rows": 42952,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-03-19",
+      "rows": 44308,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-03-25",
+      "rows": 44407,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-04-02",
+      "rows": 44445,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-04-09",
+      "rows": 43273,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-04-16",
+      "rows": 44299,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-04-23",
+      "rows": 44346,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-04-30",
+      "rows": 44172,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-05-07",
+      "rows": 43609,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-05-14",
+      "rows": 44012,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-05-21",
+      "rows": 43809,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-05-27",
+      "rows": 44565,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-06-04",
+      "rows": 44480,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-06-11",
+      "rows": 43826,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-06-18",
+      "rows": 44297,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-06-25",
+      "rows": 43959,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-07-02",
+      "rows": 44063,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-07-09",
+      "rows": 43918,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-07-16",
+      "rows": 44393,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-07-23",
+      "rows": 43815,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-07-30",
+      "rows": 44261,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-08-06",
+      "rows": 44494,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-08-13",
+      "rows": 45240,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-08-20",
+      "rows": 45797,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-08-27",
+      "rows": 45591,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-09-03",
+      "rows": 45324,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-09-10",
+      "rows": 42551,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-09-17",
+      "rows": 43039,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-09-24",
+      "rows": 45907,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-10-01",
+      "rows": 56943,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-10-08",
+      "rows": 45649,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-10-15",
+      "rows": 40096,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-10-22",
+      "rows": 45086,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-10-29",
+      "rows": 42169,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-11-05",
+      "rows": 805163,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-11-12",
+      "rows": 805141,
+      "reserved": false
+    },
+    {
+      "index": "SENSEX",
+      "date": "2026-11-19",
+      "rows": 783088,
+      "reserved": true
+    }
+  ],
+  "presence_counts": {
+    "NIFTY": 151,
+    "SENSEX": 127
+  },
+  "reserved_present": [
+    "NIFTY|2026-11-23",
+    "SENSEX|2026-11-19"
+  ]
+}

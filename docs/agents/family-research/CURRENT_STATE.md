@@ -1,5 +1,20 @@
 # Verified navigation checkpoint — 2026-11-28
 
+## Latest planner handoff: five carries + EN564–EN573
+
+[Reviewed fifteen-slot plan](../../research/simulation/2026-11-28-expiry-en564-plan/README.md)
+supersedes the old planning-only snapshot below. Base b8b523ad. EN554–EN563 was
+implemented/scored in its supported stages, but **no old family-validator
+verdict is claimed**; current EN554 CHECKPOINT/controller checks govern.
+Carry EN554,555,561,562,563 unchanged (saved prior review reused), with remaining
+old validation work explicit. Ten new shared-engine families EN564–573 received
+actual Claude Opus5.5 high review: nine limited pilots; EN570 money data-blocked.
+Read PROPOSAL-R2 + REVIEW_RESOLUTION, especially C1 cohort clocks and C2 event
+alias count. Metadata confirms151/127 S-date presence, not eligibility; two
+reserved dates stay closed.27 shared tests,24-book parity and old delivery
+manifest rechecked. No new policy score, acquisition, export, runtime change,
+push, deploy or Production change. This is planning evidence, not a successor.
+
 Read current AGENTS.md and the four root guides before trusting this snapshot.
 Changes go to `C:/Users/Urveesh/Desktop/trading-sentinel`; Production at
 `C:/Users/Urveesh/Desktop/Production_Trading-sentinel` is not an experiment folder.

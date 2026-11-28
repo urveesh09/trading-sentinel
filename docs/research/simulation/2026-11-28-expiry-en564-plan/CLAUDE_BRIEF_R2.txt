@@ -1,0 +1,23 @@
+Continue same persistent family-verifier session, claude2, read-only. This is the SECOND/FINAL focused planning review. No shell, edits, tests, scores, data exports, protected outcomes or delegation. Proposal and reviews R1 are preserved.
+
+New substantive document: C:/Users/Urveesh/Desktop/trading-sentinel/docs/research/simulation/2026-11-28-expiry-en564-plan/PROPOSAL-R2.md
+SHA256 2ac0f9f5493690f9a396eea6ffef6365a4c74ddba7f854caa05f5decbd83c7e8
+packet-r2.json beside it. Base HEAD still b8b523ad. Read ISSUES_R2.md first, then R2 once. Do not re-read packet mechanism text duplicating the document. Exactly EN564..573 in review JSON; unchanged carries not newly reviewed or validated.
+
+All14 findings have explicit dispositions. V2 action-clock opposite ceiling and both failure arms; V3 one pre-money per-index strict-or-fixed partial coverage mode (54/60, endpoints/gaps retained), no filled gaps; V4 phase1 with rolling windows nesting; V5 true engine1s freshness/gap skips disclosed; V6 first-break selection disclosed; V7 expiry/anchor explicit; V8 common09:30calendar+afternoon hash parity; V9 position-aware S exit callback + matched-purchase extension; V10 three-way missingness partition; V13 dated tables gate money; V14 E independent of old pending validation,≤276 dates and31464book ceiling.
+
+V1 is a bounded disagreement on the REMEDY, not denial of the problem. Do not turn an inference from aggregate row counts into a universal two-strike trading filter. R2 keeps the implementable full-menu wallet estimand, and explicitly forbids pure direction/time claims from it. It preregisters same-strike/near-menu (within2 evidencedincrements) paired attribution cohorts and all moneyness/menu strata, with unsupported claims if support lacks. Never use return-time cohort facts to filter executable earlier first-break trades. EN570 remains monetary DATA_BLOCKED pending actual menu census, not assumed many-strike history. Judge if this scoped estimand/disclosure repairs identification without an arbitrary new trading gate. No cohort is a P&L-selected router.
+
+V11 deeper code check corrected an inherited identity error: plans23.trend_events->signals22.router_states uses raw ER>b+w, so b=.60/w=.10 is ER>.70, futures signs/two-confirmations/3minute hysteresis. New index-only ER>=.60 is explicitly different/unproven, cannot inherit old profits. V12 actual core40.event_episodes already is minute directional change/overshoot with20min reset. EN572 admits no concept novelty; sole reopening is actual native1s causal event/action contract, no forecast model or overshoot fit. Opposite/continuation explicit and event-clock/six-intent concentration reported. You may read those bounded functions if needed; don't reopen allold experiments.
+
+R1 relay readOnlyViolation=true because **planner** updated EVIDENCE.md with verification/lineage notes while it ran, proposal/packet unchanged. Preserved receipt and explanation in ISSUES_R2; no clean-tree claim for R1. All R2 files are now prepared before dispatch; planner will make no writes during R2. No new market scoring, runtime/source change, protected input, or owner risk/authorization change.27tests/24bookparity and old manifest verify were executed by planner, not you. You cannot recompute hashes without shell; disclose honestly.
+
+Budget: at most30 turns, preferably≤15 evidence reads. Focused delta review, not another broad review/research effort. Read bounded missing role requirements only if needed. Return CONCISE: issue resolution table,10stage-specific verdicts, remaining hard defect vs preference, checked/unchecked. Avoid repeating all R1 narratives. A green is only the specified count/mechanics/pilot scope. Don't overstate profit or certify old results. If disagreement remains, record both positions and narrow the permitted stage rather than endless exchanges.
+
+End exactly two blocks with nothing after:
+<<<REVIEW_MD
+Concise final reconsideration, identity/session/newhash, resolutions/unresolved, per-family verdicts/conditions, actually checked/unchecked. No financial-success claim.
+REVIEW_MD>>>
+<<<REVIEW_JSON
+proposal_document_sha256 2ac0f9f5493690f9a396eea6ffef6365a4c74ddba7f854caa05f5decbd83c7e8, qualified_profit false, families exactly EN564..573; each id/verdict/reason/checked_evidence nonemptyarray/unchecked nonemptyarray/next_action. Allowed PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE. DATA_BLOCKED IS ALLOWED (as helper accepted in R1). No fences.
+REVIEW_JSON>>>

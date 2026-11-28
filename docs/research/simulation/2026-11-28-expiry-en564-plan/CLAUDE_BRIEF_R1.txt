@@ -1,0 +1,24 @@
+You are family-verifier for Trading Sentinel. Continue persistent reviewer session on claude2. Read .claude/agents/family-verifier.md as your role; read bounded updated root guide prefixes and docs/agents/family-research/WORKFLOW.md, current planner last shared-engine instruction and current testing playbook. Read-only: Read/Glob/Grep only, no edits, shell, scoring, outcome access, exports, delegation or commits. This is a planning review, NOT the missing EN554 family-validator verdict.
+
+Owner explicitly requests fifteen slots including unfinished work, shared multi-date testing, and Claude review only for NEW/materially changed families. Base HEAD b8b523ad.
+Proposal C:/Users/Urveesh/Desktop/trading-sentinel/docs/research/simulation/2026-11-28-expiry-en564-plan/PROPOSAL.md
+SHA256 e83467645b6d7cf11b514183dc86d69e6da0f54a230e18365a5170286e381a2d
+Packet packet.json beside it; EVIDENCE.md and metadata-presence.json same folder.
+
+Five carried slots EN554/555/561/562/563 are UNCHANGED old designs, not new policy reviews: reuse old R2 review, preserve their pending result-validation/blocked stages. No automatic rescoring. Review packet contains only ten NEW IDs EN564–573. Give exactly one verdict for each new ID. May flag carry scope ambiguity if concrete, but do not waste quota re-verifying old rules or markets.
+
+First read proposal fully (roughly 600 lines), EVIDENCE and relevant shared engine README/CHECKPOINT/engine.Settings/Intent and bar_replay._exit/simulate, bars.BarView, workflow.arm_callbacks. Inspect EN554 source554.generate/band_state and checkpoint controller limitations narrowly. Need independent nearest-prior check: old ANATOMY4 EN30/31/32 and LESSONS23/LESSONS26 relevant sections, lineage43 retirement list. Read no giant ledgers or raw protected inputs. No request to re-audit all500 old experiments. Planner ran27 shared mechanics tests and metadata-only date presence151/127; that is not your independent execution. Say what remains unchecked.
+
+Challenge: stage value, duplicate/retired branches and reopening justification, explicit S vs Q claim, sparse two-right menu and dated units, native gaps/complete aggregates, R-S causal availability/selection/break/return/expiry semantics, six-intent/shared cash support and benchmark identity; extension needs; honest reachable count gates; no implicit fresh data. New source is deliberately nearest-observed S not exact Q EN527, and C-S net target differs from archived Q C0. No new models/profit qualification here. Review small structural hypotheses, do not require guaranteed profits to allow a bounded learning experiment.
+
+Review economics and implementation specificity. In particular: rolling 300/660s windows, pre-return acceptance rather than post-return reclaim, context complementation, same-clock failure direction, contract chooser isolation, positive-net stall and needed S matched-purchase helper, directional-change causal extreme/threshold resets, and windows with one six-intent ledger. All18 new priced policies+1ref, up to278 dates before exposure/coverage pruning,6scenarios=31692 max records; this is ceiling, counts-only can block. At most3families per later tester/validator batch. No new code/score in planner task.
+
+Budget this review: max60 turns, no repetitive whole-root dumps. Focus on load-bearing design defects and whether each defined next stage is worthwhile. Return stage-limited verdicts and exact repairs; do not invent PASS for old implementation. If a choice is low-value preference versus hard causality/risk defect distinguish it. One focused revision available after this, not endless new family expansion.
+
+End final with exactly two blocks, no text after:
+<<<REVIEW_MD
+Full review per REVIEW_TEMPLATE, actual identity/session, exacthash, issue table with IDs/severity, per-family verdict/justification/checked/unchecked/next action, research only.
+REVIEW_MD>>>
+<<<REVIEW_JSON
+Packet per PACKETS.md: proposal_document_sha256 e83467645b6d7cf11b514183dc86d69e6da0f54a230e18365a5170286e381a2d, qualified_profit false, families EN564..EN573 each id/verdict/reason/checked_evidence nonemptyarray/unchecked nonemptyarray/next_action. Verdict one of PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE. Exactly10 IDs, no carried family IDs in this JSON.
+REVIEW_JSON>>>

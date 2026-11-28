@@ -1,0 +1,271 @@
+{
+  "document": "PROPOSAL.md",
+  "document_sha256": "e83467645b6d7cf11b514183dc86d69e6da0f54a230e18365a5170286e381a2d",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN564",
+      "question": "Shared causal source and execution-contract bridge",
+      "mechanism": "**Question/mechanism.** Can the shared engine carry the actual cue, expiry and\nexit contract before we interpret money? This repairs infrastructure reuse,\nnot market prediction. Closest prior: EN554's frozen rules and pending audit,\nshared EN527/EN541 parity; repeated private engines caused interpretation bugs.\n\n**Contrasts/stage.** (A) Preserve exact archived Q entry stream/C0 under the\nexplicit legacy same-receipt convention; require shared executor parity, reuse\nexisting 24-book parity rather than rescore. (B) Implement R-S above through\n`make_bar_entry`, with a separately written prefix witness. (C) Prefix-truncate\nthe already exposed Nov17 S/Q streams at declared clocks and compare detection\ntimestamps/menus/targets; differences are measurement differences, not errors\nto tune away. No new money contrast in this family.\n\n**Needed extension.** Per-intent not-after entry time in both dispatchers and\naudits (opt-in, legacy default unchanged). Preserve anchor and expiry in serialized\nIntent, reject at deadline, cancel before a later available open. Build syntax,\nfull dispatch, synthetic gap/prefix, fee/risk and already-closed-deadline tests;\nrun all27 shared mechanics tests and24-book parity. BarView cannot be assumed\nto enforce a security boundary: no direct future/raw access in policy modules.\nWitness reconstructs five/eleven completed bars independently. Retain the\nrange/K/token/ceiling/return identity, not just a boolean signal cache.\n\n**Gate/falsification.** Any future suffix changes a prefix decision, Q parity\nfailure, episode surviving gap, hidden2.5k clamp or entry after its deadline\nblocks all dependent money. A correct bridge cannot establish retest alpha.\nDelivery: BRIDGE.md, engine extension SHA, parity and synthetic witness receipts.\nNo side effects on deployed code; engine changes separate `engine:` commit.",
+      "nearest_prior": [
+        "EN527",
+        "EN554",
+        "EN562"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN564; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "archived Q executor parity",
+        "causal R-S implementation and per-intent deadline",
+        "S/Q prefix diagnostic without new money"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN565",
+      "question": "Broad-date paid retest replication",
+      "mechanism": "**Question.** Was the Nov17 advantage a day/contract/fill accident? Closest:\nEN527, unchanged EN554 Q replication, EN14/EN30 second-wave failures, EN503\nreachability. New premise: multi-date genuine seconds with explicit nearest-\nobserved contracts and completed event sequence, not a new minute feature model.\n\n**Three arms.** R-S plain return/C-S; first outward break/C-S using the same\npreselected token and break ceiling; simultaneous opposite right at the R-S\nreturn, frozen from the same original selection clock with its own break-time\nceiling. Opposite is missing if its right was unobserved/unaffordable, never\nsubstituted by a later winning strike. Each arm gets its own dated session\nwallet. Also join common episode/one-lot pairs to separate cheaper price from\ndifferent fill populations. Do not compare sums across unequal coverage.\n\n**Data/gate.** S dates and default support gate per index. No futures, OI or\ncomplete option chain requirement. Q results are separate exposed diagnostics,\nnot added to S profit. Primary learning is retest−first-break and retest−opposite\nper same eligible date plus common-episode net after costs. If broad retests\nlose or fail to beat both controls, price improvement alone does not justify\nan alpha claim. Stop retest-only refinements, retain transparent pipeline/source\ndiagnosis. No sweep of return depth or time horizons to rescue a negative.\n\n**Tests/delivery.** Distinct dates, no duplicate source archives, unavailable\nopposite, nonfill consumed intent, matching physical units and cost/exposure\ndecomposition. REPLICATION.md plus date-level waterfall and paired ledger.",
+      "nearest_prior": [
+        "EN527",
+        "EN554",
+        "EN14",
+        "EN30",
+        "EN503"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN565; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "plain return",
+        "first outward break",
+        "simultaneous opposite at return"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN566",
+      "question": "Rolling completed-range source rather than minute restart",
+      "mechanism": "**Question.** Is the one-minute selection/refractory design hiding valid\nopportunities? Closest EN553 rolling *contract menu*, EN437 event actions and\nEN562 decision cadence. Those changed watches or downstream polls. This changes\nwhen the setup's range is constructed; entry/exit polling remains1s.\n\n**Two source arms.** Reuse R-S selection once per60s; contrast refresh every10s\nusing the preceding300 complete one-second index bars and660 for ten adjacent\n60s true ranges, aligned to the refresh clock and ending≤t−1s. Freeze that\nrange/K/pair until the next refresh if unbroken. After the earliest break keep\nits range fixed until its return/120s expiry; do not replace an active episode\nwith a more favorable range. Same global120s refractory after any emitted\nbreak; no overlapping watches or concurrent campaigns. Contracts reselect only\nat setup refresh. Same C-S, ceiling, cutoffs, cash and six intents.\n\n**Gate.** Independently prove identical-prefix updates, new episode count and\nunique excursion IDs before money; default≥3 dates/10 changed actionable\nepisodes. Report detection delay, changed range, changed expression and cash-\nslot displacement separately, not just activity. If refresh merely duplicates\nthe same excursions or raises turnover without net improvement, retire it;\ndo not sweep1/2/5/15s refreshes. This is an S timing pilot, not faster Q fills.",
+      "nearest_prior": [
+        "EN553",
+        "EN437",
+        "EN562"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN566; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "60s range setup",
+        "10s rolling completed-range setup"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN567",
+      "question": "Accepted excursion versus momentary breach",
+      "mechanism": "**Question.** Is buying the return after a briefly crossed boundary the wrong\nthesis? Closest EN555 waited for post-return reclaim and lost; EN202 confirmation\non *adds* also lost. This tests **pre-return** acceptance, not another delayed\nreclaim buy. Same R-S return clock, token/ceiling and exits in every comparison.\n\n**Arms.** Unconditional R-S; retain only episodes that, after the original break\nand strictly before their first return, have3 consecutive native one-second\nindex closes beyond edge+d×K, including the break close if eligible; complement\nepisodes lacking that evidence. Consecutive means adjacent source intervals,\nall available before return, no stale repeated trade synthesized as updates.\nNo buying after an arbitrary3s wait and no requiring a future maximum excursion.\nBoth complements are reported; no choosing the profitable subgroup afterward.\n\n**Mechanism/gate.** Separates accepted auction continuation from stop-run-like\nbreaches without asserting manipulation. Default changed-date/action gate for\neach complement; if partition is nearly identical, label ALIAS/UNDERPOWERED.\nCompare per-episode gross/cost and whole session affordability. A regime split\nthat only changes lot affordability is not entry information. Falsified when\naccepted breaks have no paid advantage in either execution sensitivity or all\ngain comes from one date. No2/4/5s search. Save ACCEPTANCE.md and witnesses.",
+      "nearest_prior": [
+        "EN555",
+        "EN202"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN567; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "plain return",
+        "three pre-return outward closes",
+        "complementary episodes"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN568",
+      "question": "Source-specific trend context and its complement",
+      "mechanism": "**Question.** Does the successful persistent-trend lesson transfer to retests,\nor is a return better in the complementary context? Closest EN241/243/L and\nEN275 were trend streams; EN568 cannot inherit their published profits.\n\n**Arms.** Baseline R-S; at original break retain a retest iff ten adjacent\ncompleted minute closes give efficiency\n`abs(c10−c0)/sum(abs(ci−ci−1)) >= .60` and d×(c10−c0)>0; complementary retests.\nUse eleven known closes, zero denominator→not-trend. Context is frozen at\nbreak and never recomputed after the return. No futures/ADX/OI/news. The\nstrict60% value is a predeclared old trend premise, not fitted on new money.\n\n**Gate/learning.** Both groups' coverage and defaults; matched buys/costs and\nsession-account paths. Do not infer that opposite-context trades should be\nflipped or that an index is always trending. Falsify transfer if the trend\nsubset fails paid controls across dates/years or only hides losing dates by\nabstention. No context classifier or threshold optimization. Save CONTEXT.md;\na complementary result is as useful as a positive trend result.",
+      "nearest_prior": [
+        "EN241",
+        "EN243",
+        "EN275"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN568; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "plain return",
+        "prior 0.60 persistent same-direction trend",
+        "complementary context"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN569",
+      "question": "Confirmed failed-break direction at the same clock",
+      "mechanism": "**Question.** Are deep failed breakouts a better opposite-direction source,\nrather than cheaper continuation? Closest EN31 one flip, EN244/536 losing\nrange fades and EN541 source-dependent exit; new premise is the frozen\nbreak→return sequence on many actual seconds, no unconditional range midpoint.\n\n**Two new paired arms plus reused R-S.** After first return within120s, wait\nfor earliest available1s index close d×(price−edge)≤−K while the episode is valid.\nAt that **same failure clock**, buy original direction versus the frozen opposite\nright, each with its own original break ceiling. One intent per episode; never\nexit and immediately reverse an existing book. Whole-book arms are standalone,\nnot added into R-S. Use C-S in both; no midpoint target or special tighter stop.\nIf damage was already true at first return, clock is that return, not earlier.\n\n**Gate/learning.** Compare paired gross direction and fees separately; opposite\nmay be more expensive or unfillable so common/exclusive routes matter. A\nbetter opposite direction that still loses after fees is not a trade lead.\nStop when both sides are uneconomic; no delayed second flip or retry rescue.\nSynthetic tests for gap, equal-clock rights and original-menu absence. Save\nFAILED_BREAK.md. This is a distinct source, not the EN555 opposite result reused.",
+      "nearest_prior": [
+        "EN31",
+        "EN244",
+        "EN536",
+        "EN541"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN569; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "R-S control reused",
+        "continuation at confirmed failure",
+        "opposite at same failure clock"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN570",
+      "question": "Available physical contract routes on broad-date retests",
+      "mechanism": "**Question.** How much of the nearest-observed R-S result is physical\nexpression? Closest EN558 ATM/ITM were weaker at full size on one Q date;\nEN476/502 dated units materially changed economics. New premise: historical\none-lot S routes, same causal source, not unlimited-depth sizing.\n\n**Three routes.** R-S nearest observed strike; nearest strictly OTM within four\ndated strike increments; nearest observed ATM-or-ITM (d×(strike−spot)≤0).\nChoose at the original setup clock, by absolute distance/tie rule as above.\nFreeze each token and its own break-time1% ceiling. No missing-strike interpolation\nor selecting the cheaper contract after the return. If dated strike increments\ncannot be evidenced, OTM-four-step route is blocked, not inferred from gaps in\na sparse downloaded menu. Original R-S is unaffected. All routes require\naffordable one physical lot under10k; no separate fixed2.5k budget.\n\n**Gate/attribution.** Default actionable support and count common/exclusive\nepisodes. Report equal lots as unequal capital, premium return, costs and\nabsolute net. A route that earns more solely from larger one-lot premium is\nexpression/exposure, not new prediction. No full-size S claim or Greek/volume\ncost proxy. If common-route support is poor, record missing evidence rather\nthan completing the chain theoretically. Save CONTRACTS.md.",
+      "nearest_prior": [
+        "EN558",
+        "EN476",
+        "EN502"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN570; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "nearest observed",
+        "nearest OTM within four evidenced increments",
+        "nearest observed ATM-or-ITM"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN571",
+      "question": "Profitable continuation stall, with the loss-cut control",
+      "mechanism": "**Question.** Does thesis-aware banking protect modest gains without cutting\nthe recoveries that EN559/560 sacrificed? Closest EN304/305 stall improvements\nwere concentrated; EN560's value condition helped differently by size. New\npremise: same-source, broad-date S matched purchases, fixed causal index state.\n\n**Two new exit overlays.** C-S baseline reused. Freeze break K. Starting at the\nactual fill, track running favorable available index close in direction d and\nits last strict-improvement observation time. Once no favorable improvement\nfor60s and retreat from that extreme≥K, (A) request exit; (B) request exit only\nwhen the then-known one-lot marked sale at the registered proxy less all fees\nexceeds actual paid cost. Both retain original stop/target/480s/flat. No mark\nwhen latest option/index endpoint is>5s old. Missing evidence gives no new\noverlay action, not forced retention of an otherwise triggered safety exit.\n\n**Implementation/stage.** Matched purchases first, then whole books to measure\nslot/cash displacement. Shared `matched_purchase` currently serves Q; a small\nopt-in S matched-purchase evaluator needs separate parity/tests before paired\ncash results. Preserve entry quantity, arrival, price, cost and market path;\nfuture buys from the baseline cannot finance an isolated matched purchase.\nAn independent comparator may report only future signed marks before that\nextension, not label them strategy P&L. Exit-cue prefix, equal high, timestamps,\nfee-positive condition and gap tests mandatory. Default causal action support\ngate. Stop if recovered losers cut outweigh banked gains or if only a single\ncampaign supplies improvement. No30/90s stall sweep or trail-size fitting.",
+      "nearest_prior": [
+        "EN304",
+        "EN305",
+        "EN559",
+        "EN560"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN571; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "C-S reused",
+        "causal stalled-index retreat",
+        "same stall with positive net mark"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN572",
+      "question": "Price-event source independent of range crossings",
+      "mechanism": "**Question.** Are we repeatedly optimizing a source that only observes a small\nset of ranges? Closest EN437/EN60 simple event/impulse entries lost; this replaces\nfixed clock/momentum bursts with an explicitly observed hysteresis state, not\na claim those failures disappeared. Research inspiration: directional-change\nevent representation; import neither FX returns nor its future-overshoot rules.\n\n**Two opposing entry arms.** At12:50 seed with the latest available index close,\nten-minute ATR from eleven complete minutes, delta=max(.05,ATR). Track both running\nhigh/low until the first displacement≥delta from the seed establishes a direction\n(no entry). Thereafter, in an up state, update running high and confirm a down\ndirectional change only when a later known close falls≥the frozen delta from it;\nmirror for down state. Confirmation timestamp is the known close's availability,\nnever the hindsight extreme. At confirmation reset the extreme to current close\nand re-freeze delta from then-known ATR for the next leg. Gaps>5s clear state;\nreseed only after valid warmup. Track state even while the wallet is occupied,\nbut do not retain occupied-state signals for later entry.\n\nFrom13:00–15:00 at each new confirmation, choose the R-S nearest-observed menu\nthen and buy either the new direction or its opposite (separate wallets),1%\nceiling from current fresh option close. One intent/event, same6-intent cap,\n60s cooldown, C-S and risk. No forecast of how long an overshoot will last,\nno future pivot labels and no fitting delta. This source need not return to\na five-minute boundary. A missing opposite is explicit. Default support gate;\nmeasure aggregate date-wise paid continuation versus reversal, turnover/fees\nand delayed entries. If neither pays, retire this fixed hysteresis premise;\ndo not open a hundred threshold mutations. Save PRICE_EVENTS.md.",
+      "nearest_prior": [
+        "EN437",
+        "EN60"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN572; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "fixed ATR directional-change continuation",
+        "opposite on identical observed events"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    },
+    {
+      "id": "EN573",
+      "question": "Morning, midday and afternoon in an actual shared session",
+      "mechanism": "**Question.** Is inactivity a policy time-window choice? Closest EN44/531 morning\nbreak had weak support; EN421–435 morning/midday used different candle sources.\nNew premise: portable R-S retest on many real seconds and supported historical\nmenus. More trading is not an acceptance criterion.\n\n**Four predeclared arms.** R-S afternoon13:00–15:00 reused; morning09:30–11:00;\nmidday11:00–13:00; all three09:30–15:00 through one chronological wallet and\none six-intent count. Each window source starts flat with no earlier-window\nsetup. For all-day, do **not** reset cash, refractory, pending positions or\nintent count at11:00/13:00. Reset unbroken setup selection normally, and let\nan existing active episode keep its boundary until120s expiry (but never admit\nafter15:00). Same original max hold/stop/target/flat for every window, so a\nlate-morning purchase can exit after11:00. A standalone morning window ends\nnew admissions at11:00 but may exit later; state this in its manifest.\n\n**Gate/extension.** Many recorded menus may not exist in the morning. Prove\nsource+option warmup and coverage independently per window before money.\nNo future opening-ATM contract registration and no afternoon subscription\nbackfill. The engine's default `first_bar/last_bar` and calendar are explicitly\nset; reject inherited13:00 gates. All-day opportunity cost is the source clock\nwaterfall, not a sum of three independent books. Fixed source, no learned time\npicker. Stop if additional windows lose after fees or displace larger valid\nafternoon gains. Save SESSION_WINDOWS.md and shared-wallet intent audit.",
+      "nearest_prior": [
+        "EN44",
+        "EN531",
+        "EN421",
+        "EN435"
+      ],
+      "difference": "Exact new lane/source/stage contract in PROPOSAL.md EN573; no carried-family re-review",
+      "data_support": "Exposed-only dated S roster; Q Nov17 separate. See common coverage, quantities and gates. No reserved reads.",
+      "contrasts": [
+        "afternoon reused",
+        "morning",
+        "midday",
+        "all windows in one wallet"
+      ],
+      "falsification": "Family-specific stop conditions in the substantive section; no profitable parameter rescue or prospective-profit claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "../expiry_replay/README.md",
+        "../expiry_replay/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/CHECKPOINT.md",
+        "../2026-11-28-expiry-en554/source554.py"
+      ]
+    }
+  ],
+  "carried_families": [
+    "EN554",
+    "EN555",
+    "EN561",
+    "EN562",
+    "EN563"
+  ],
+  "carried_review": "../2026-11-28-expiry-en554-plan/claude-review-r2.json"
+}

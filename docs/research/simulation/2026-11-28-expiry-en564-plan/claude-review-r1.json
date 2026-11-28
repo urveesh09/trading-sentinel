@@ -1,0 +1,171 @@
+{
+  "proposal_document_sha256": "e83467645b6d7cf11b514183dc86d69e6da0f54a230e18365a5170286e381a2d",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN564",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Infrastructure bridge with honest gates and no alpha claim. Archived Q parity reuse, the opt-in per-intent deadline extension and a count-only exposure, coverage, menu-class and dated-lot census can proceed in batch E now. The R-S freeze (B) and the S/Q prefix diagnostic (C) wait for the focused revision of R-S items V1-V5.",
+      "checked_evidence": [
+        "PROPOSAL.md sections 3.1-3.4 and EN564",
+        "expiry_replay README and CHECKPOINT (engine PASS ecf9a087, 24-book parity recorded)",
+        "bar_replay.simulate lines 48-130: expiry=min(arrival+ttl, flat), no per-intent deadline",
+        "engine.Settings and Intent fields",
+        "workflow.arm_callbacks and execute: fresh policy closure per session and arm; count returns raw cues only",
+        "bars.BarTape and BarView causal observed/latest and registration at first bar end plus lag"
+      ],
+      "unchecked": [
+        "planner-run 27 tests and parity not rerun by reviewer",
+        "SHA256 not recomputed",
+        "capital.py and audit_bars not read",
+        "dated lot and tick table not reconstructed"
+      ],
+      "next_action": "Batch E: engine commit with opt-in not-after deadline, its tests, 27 tests and 24-book parity rerun; count-only census per date of exposure, V3 coverage rule, menu class and signed moneyness, and dated lot and tick. Freeze R-S only after the revision resolves V1-V5."
+    },
+    {
+      "id": "EN565",
+      "verdict": "REVISE",
+      "reason": "The opposite arm keeps a break-time ceiling although the opposite premium has risen by about delta times K by the return, so it is structurally unfillable or adverse-selected (archived Q opposite_at priced at the action clock). On sparse-menu dates, nearest-observed retest versus opposite compares asymmetric moneyness. The first-break control is adverse-selected by the 1 percent ceiling plus next-open pricing.",
+      "checked_evidence": [
+        "source554.generate lines 130-237 break, return and refractory shape",
+        "source554.opposite_at lines 115-119 uses the action-clock quote ceiling",
+        "metadata-presence.json rows: under 100k option rows on all but eight dates",
+        "ANATOMY4 EN30 fresh-data random-side null",
+        "bar_replay.price_proxy and fill loop lines 41-46 and 87-97"
+      ],
+      "unchecked": [
+        "actual menu breadth per date (row-count inference only)",
+        "historical index 1s coverage",
+        "exposure registers",
+        "EN14 and EN503 sources"
+      ],
+      "next_action": "Revise: set the opposite ceiling to its own fresh (5s or less) close at the decision clock times 1.01, rounded down to the tick, with the token frozen; add the V1 causal moneyness band (within 2 dated strike increments, else UNAVAILABLE_MENU) and menu-class stratification; report break-arm fill and ceiling-refusal rates per scenario; predeclare the V3 coverage rule. Count-only may run in batch E meanwhile."
+    },
+    {
+      "id": "EN566",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Clean source-timing contrast with unique-excursion and changed-episode gates and an honest retire rule. Feasibility risk from 300 and 660 consecutive complete seconds on SENSEX. As written, the contrast mixes refresh cadence with a range about 59s fresher than R-S at hh:mm:00.",
+      "checked_evidence": [
+        "bars.aggregate clock-aligned bins and strict completeness lines 166-181",
+        "README real-data strict-bin counts (SENSEX 79 complete minutes on 2026-11-05)",
+        "PROPOSAL EN566 and R-S t-1s rule"
+      ],
+      "unchecked": [
+        "historical 1s index coverage",
+        "EN553, EN437 and EN562 sources"
+      ],
+      "next_action": "Count-only first, with unique excursion IDs and changed actionable episodes per index. Adopt R-S phase 1 (hh:mm:01) so the 10s arm nests R-S, or state the confound. Price only if 3 or more dates and 10 or more changed episodes."
+    },
+    {
+      "id": "EN567",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Pre-return acceptance partition of R-S episodes, distinct from EN555 post-return reclaim and EN202 adds; cheap because R-S fills are reused. Data gaps would otherwise push episodes into the complement and correlate acceptance with data density.",
+      "checked_evidence": [
+        "PROPOSAL EN567",
+        "source554 reclaim_state and band_state lines 248-273 for the nearest-prior distinction",
+        "bars.Bar native 1s structure"
+      ],
+      "unchecked": [
+        "EN202 source",
+        "seconds-gap frequency per date"
+      ],
+      "next_action": "Count-only first with a three-way partition: ACCEPTED, NOT_ACCEPTED_COMPLETE and UNDETERMINED_GAP. Apply the per-complement gate, then priced matched-episode and whole-book comparison."
+    },
+    {
+      "id": "EN568",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Causal frozen-at-break context and complement, no threshold search. The 0.60 gate was selected among 0.50, 0.55 and 0.60 in EN241/EN275 on overlapping exposed 2023-2026 expiries, so it is not independent. EN275 lost on SENSEX and was delay-sensitive.",
+      "checked_evidence": [
+        "LESSONS23 lines 1-39 and 56-58 (gates 0.55 and 0.60, one-date concentration)",
+        "LESSONS26 lines 10-31 and 54 (EN275 gate 0.60, SENSEX loses, one-minute delay negative)",
+        "PROPOSAL EN568 formula"
+      ],
+      "unchecked": [
+        "exact EN241/EN275 efficiency formula source",
+        "EN243 and EN275 code"
+      ],
+      "next_action": "Count-only first for both subsets per index. Cite the exact EN275 formula and source to claim identity; label the gate as inherited exposed selection; report per index and per menu class."
+    },
+    {
+      "id": "EN569",
+      "verdict": "REVISE",
+      "reason": "Its primary contrast buys the opposite right at the failure clock with a break-time ceiling, after the opposite premium rose by about delta times 2K, so the contrast is structurally nonfillable. The episode validity window and anchor are undefined. The opposite-versus-continuation comparison is moneyness-asymmetric on sparse menus.",
+      "checked_evidence": [
+        "source554.opposite_at action-clock ceiling",
+        "PROPOSAL EN569 text",
+        "ANATOMY4 EN31 (accepted reversal once in 248 afternoons; blind flip a coin toss)",
+        "bar_replay fill and ceiling logic"
+      ],
+      "unchecked": [
+        "EN244, EN536 and EN541 sources",
+        "menu breadth per date"
+      ],
+      "next_action": "Revise: price both arms from their own fresh close at the failure clock times 1.01, rounded down to the tick; failure no later than break plus 120s and before 15:00, gap ends the episode, anchor is the break clock; apply the V1 band and stratification. Then count-only."
+    },
+    {
+      "id": "EN570",
+      "verdict": "DATA_BLOCKED",
+      "reason": "The route contrast needs at least two observed strikes per right near spot. Option row counts imply dense menus only on exposed NIFTY 2026-10-27, 11-03, 11-09 and 11-17 and SENSEX 2026-11-05 and 11-12. On about 270 other dates the routes alias or are unavailable.",
+      "checked_evidence": [
+        "metadata-presence.json: 546k-806k rows on eight dates (two reserved), under 100k elsewhere",
+        "README: 42 option series on Nov17 NIFTY and Nov05 SENSEX",
+        "metadata_inventory.py query (same-expiry option 1s rows)",
+        "ANATOMY4 EN32 contract-route prior"
+      ],
+      "unchecked": [
+        "actual series count per date",
+        "exposure status of 10-27, 11-03, 11-09 and 11-12",
+        "dated strike increments"
+      ],
+      "next_action": "Count-only menu census in batch E: distinct-token common episodes per route on exposed dense dates. Reopen as a dense-date pilot with its claim limited to Oct-Nov 2026 only if 3 or more dates and 10 or more episodes; otherwise record DATA_BLOCKED."
+    },
+    {
+      "id": "EN571",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Thesis-aware stall exit with a loss-cut control, on matched purchases. It needs the opt-in S matched-purchase extension. The bar exit callback receives only view, intent and entry clock, with no paid cost or tariff. It reopens the LINEAGE43-retired early profit taking without stating why.",
+      "checked_evidence": [
+        "bar_replay._exit lines 133-153 and exit_policy signature at line 151",
+        "BarView exposes no tariff",
+        "LINEAGE43 retirement list lines 38-46",
+        "LINEAGE43 EN279-313 row (stall an unproven reference)"
+      ],
+      "unchecked": [
+        "EN304, EN305, EN559 and EN560 sources",
+        "matched_purchase Q implementation"
+      ],
+      "next_action": "After an engine commit adding the opt-in S matched-purchase evaluator, with position premium and fee access in the exit callback, its tests and parity: count causal action witnesses on funded R-S purchases, then price. Add an explicit reopening statement."
+    },
+    {
+      "id": "EN572",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Symmetric paired continuation and reversal arms at identical causal events and contracts, with current-close ceilings for both. A cheap decisive falsification with an honest retire rule. Priors are strongly negative (EN30 coin toss, EN60 and EN437 losses), and the retirement-list short-horizon candle prediction is not cited.",
+      "checked_evidence": [
+        "ANATOMY4 EN30 lesson",
+        "LINEAGE43 retirement list",
+        "bar_cues first-before-entry_open support lines 22-38",
+        "PROPOSAL EN572"
+      ],
+      "unchecked": [
+        "EN60 and EN437 sources",
+        "directional-change event frequency per date"
+      ],
+      "next_action": "Count-only first with event clock distribution and six-intent concentration. Add the reopening basis and an explicit continuation-side definition; V3 warmup rule; price only if the gate passes."
+    },
+    {
+      "id": "EN573",
+      "verdict": "REVISE",
+      "reason": "On sparse-menu dates the morning contract is near the opening ATM while afternoon contracts have drifted, so the window contrast is mechanically confounded with moneyness. The calendar is session-level, so reusing the afternoon R-S under a 09:30 calendar must be proven. Morning warmup and coverage are unknown.",
+      "checked_evidence": [
+        "evidence.Calendar defaults (entry_open 13:00, entry_end 15:00)",
+        "bar_cues start and first constraint",
+        "bar_replay shared wallet and six-intent enforcement lines 55-86",
+        "metadata-presence row counts"
+      ],
+      "unchecked": [
+        "morning index and option coverage",
+        "EN44, EN531 and EN421-435 sources"
+      ],
+      "next_action": "Revise: apply the V1 moneyness band and menu-class stratification; use one 09:30-15:00 calendar with policy-enforced windows and prove the afternoon arm cue-stream hash equals the common R-S reference; then per-window count-only."
+    }
+  ]
+}
