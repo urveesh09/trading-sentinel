@@ -1,3 +1,14 @@
+## EN523 No-pullback continuation (2026-11-28)
+
+From 12-minute received-sample histories, raw E03.2 supplies one C0 cue
+with +₹384.96 ordinary and a nonfill in adverse. The fresh no-pullback
+crossing supplies eight cues with −₹441.12 / −₹556.86. Seven option-confirmed
+crossings returned −₹506.11 / −₹556.86. This scope preserves the original
+wall-clock ATR/efficiency and changes only the continuation cue before C0.
+One adverse campaign fills for both alternatives. The ordinary pilot loses
+both before and after modeled fees. Exact historic P21 and the P21 C0 control
+are separately named and this exposed test does not justify replacing them.
+
 ## EN521 Executable bid momentum (2026-11-28)
 
 The one-date C0 net was +₹666.04 / +₹997.61 for bid displacement,
