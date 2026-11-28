@@ -1,3 +1,15 @@
+<!-- EN556_RESULT50 -->
+## EN556 result: one buy per canonical excursion (one exposed expiry)
+
+The 26 emitted breaks form 5 excursions and the six archived plain-retest
+campaigns came from 3 of them, so they are not six independent tries. One
+intent per excursion was below the reference in every base book: one lot
+1,093.54 / 1,242.72 against 1,961.45 / 1,968.08; full 6,444.22 / 7,381.51
+against 11,023.39 / 9,607.01. It removed more winning than losing money.
+This corrects activity and independence claims; it does not say dedup is
+wrong in general. EN556-Q.json: 120 audited order rows, 60 excursion intents
+rebuilt on a second path.
+
 <!-- EN555_RESULT50 -->
 ## EN555 result: reclaim and band-touch entries (one exposed expiry)
 

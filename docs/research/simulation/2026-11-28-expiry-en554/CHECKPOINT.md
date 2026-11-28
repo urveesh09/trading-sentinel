@@ -97,6 +97,14 @@ full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
 | --- | --- | --- | --- | --- |
 | EN555-B reclaim | -16.17 / 517.72 | -2,203.62 / 2,123.04 | one -76.17 / 487.72 both; full pure -149.68 / 2,093.04 (1 intent refused at higher reserve), adaptive -2,126.51 / 2,093.04 | below reference in every base book; on common one-lot episodes dearer on 7/7 at 0.25s; direction positive at C0 exit on only 2/7 at 0.25s |
 | EN555-C band touch | 1,625.95 / 1,564.62 | 12,117.14 / 14,749.69 | one 1,565.95 / 1,504.62 pure, 1,611.36 / 1,504.62 adaptive; full 12,057.14 / 14,689.69 both | below reference at one lot, above at full size (size/path effect, not price); common one-lot episodes mostly dearer and lower net than A |
+| EN556 dedup | 1,093.54 / 1,242.72 (5 buys) | 6,444.22 / 7,381.51 (5 buys) | one pure 1,043.54 / 1,192.72; adaptive 975.42 / 1,144.06 | below reference in every base book (-867.91 / -725.36 one lot; -4,579.17 / -2,225.50 full). 11 cues refused as consumed. One-lot 0.25s removes winners +641.15 and +560.15 and loser -311.98, adds +200.08 and -178.67. Corrects independence: six archived campaigns came from three excursions |
+| EN557-B tight limit | 1,961.45 / 1,968.08 | 11,333.61 / 8,054.98 | one pure 1,901.45 / 1,908.08; adaptive 1,560.85 / 1,908.08; full pure 11,273.61 / 8,004.98 | never cheaper at one lot: all six admitted buys identical; reset cohort pays the same price on all 17 / 16 common fills and misses one losing 3s fill (-174.81). Full-size differences are sizing (+310.22 at 0.25s) and one added 3s non-fill that removes +1,920.72 (net -1,552.03) |
+| EN557-C | no money | | | ALIAS_REUSE of A: first post-arrival packet equals the 2s TTL result |
+
+EN557 price report (plain retest cohort, one lot, 17 fills): break ceiling
+minus decision ask 0.00-3.15, median 0.70; decision ask minus VWAP median
+0.00 at 0.25s (never paid above the decision ask) and +0.10 at 3s (7 of 17
+paid above it, worst 0.25).
 - [ ] Attribution, delivery manifest, validator.
 
 ## Pre-freeze fixture corrections (no scored output existed)
