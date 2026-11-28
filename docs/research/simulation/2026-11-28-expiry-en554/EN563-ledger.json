@@ -1,0 +1,734 @@
+{
+  "integration": {
+    "reasons": [
+      "Fewer than two newly eligible Q dates with funded retests (zero exist)",
+      "No frozen P21 adapter proven on this quote lane for a combined account"
+    ],
+    "status": "SUPPORT_BLOCKED"
+  },
+  "ledgers": {
+    "full|adverse": {
+      "p21_archived_standalone": {
+        "buy_clock": 50404.592622547,
+        "funded": true,
+        "lots": 1,
+        "sell_clock": 51184.101096995
+      },
+      "p21_claims": [
+        {
+          "blockers": [
+            "SHARED_SIX_INTENT_CAP"
+          ],
+          "claim_window": [
+            50401,
+            50406.0
+          ],
+          "clock": 50401,
+          "displaced_only_by_cap": true,
+          "disposition": "DISPLACED",
+          "fits_room": true,
+          "free_cash": 2652254,
+          "overlaps_retest_claim": [],
+          "p21_one_lot_claim": 118196,
+          "retest_cooling_at_cue": [],
+          "retest_intents_before": 6,
+          "retest_open_at_cue": [],
+          "room": 652254,
+          "sixth_retest_intent_time": "13:43:38.351",
+          "source": "P21",
+          "time": "14:00:01.000",
+          "used_allowance": 347746
+        }
+      ],
+      "p21_cue_first_among_first_six": false,
+      "retest_cues_after_last_intent": 12,
+      "retest_intents": [
+        {
+          "arrival": 46916.337425165,
+          "cooldown_until": 47187.837717759,
+          "decision": 46913.337425165,
+          "lots": 6,
+          "n": 1,
+          "occupied_until": 47127.837717759,
+          "reserved_claim": 867108,
+          "source": "EN527",
+          "time": "13:01:53.337",
+          "ttl": 46918.337425165
+        },
+        {
+          "arrival": 47297.843072887,
+          "cooldown_until": 47382.586301013,
+          "decision": 47294.843072887,
+          "lots": 8,
+          "n": 2,
+          "occupied_until": 47322.586301013,
+          "reserved_claim": 942056,
+          "source": "EN527",
+          "time": "13:08:14.843",
+          "ttl": 47299.843072887
+        },
+        {
+          "arrival": 47813.589592388,
+          "cooldown_until": 48357.343600432,
+          "decision": 47810.589592388,
+          "lots": 8,
+          "n": 3,
+          "occupied_until": 48297.343600432,
+          "reserved_claim": 986280,
+          "source": "EN527",
+          "time": "13:16:50.590",
+          "ttl": 47815.589592388
+        },
+        {
+          "arrival": 48472.347824512,
+          "cooldown_until": 48679.344813678,
+          "decision": 48469.347824512,
+          "lots": 8,
+          "n": 4,
+          "occupied_until": 48619.344813678,
+          "reserved_claim": 798992,
+          "source": "EN527",
+          "time": "13:27:49.348",
+          "ttl": 48474.347824512
+        },
+        {
+          "arrival": 48953.345247954,
+          "cooldown_until": 49201.346837401,
+          "decision": 48950.345247954,
+          "lots": 5,
+          "n": 5,
+          "occupied_until": 49141.346837401,
+          "reserved_claim": 562035,
+          "source": "EN527",
+          "time": "13:35:50.345",
+          "ttl": 48955.345247954
+        },
+        {
+          "arrival": 49421.350949543,
+          "cooldown_until": 49965.346267792,
+          "decision": 49418.350949543,
+          "lots": 3,
+          "n": 6,
+          "occupied_until": 49905.346267792,
+          "reserved_claim": 520572,
+          "source": "EN527",
+          "time": "13:43:38.351",
+          "ttl": 49423.350949543
+        }
+      ]
+    },
+    "full|ordinary": {
+      "p21_archived_standalone": {
+        "buy_clock": 50401.343312338,
+        "funded": true,
+        "lots": 1,
+        "sell_clock": 51181.350187714
+      },
+      "p21_claims": [
+        {
+          "blockers": [
+            "SHARED_SIX_INTENT_CAP"
+          ],
+          "claim_window": [
+            50401,
+            50403.25
+          ],
+          "clock": 50401,
+          "displaced_only_by_cap": true,
+          "disposition": "DISPLACED",
+          "fits_room": true,
+          "free_cash": 2636634,
+          "overlaps_retest_claim": [],
+          "p21_one_lot_claim": 118196,
+          "retest_cooling_at_cue": [],
+          "retest_intents_before": 6,
+          "retest_open_at_cue": [],
+          "room": 636634,
+          "sixth_retest_intent_time": "13:43:38.351",
+          "source": "P21",
+          "time": "14:00:01.000",
+          "used_allowance": 363366
+        }
+      ],
+      "p21_cue_first_among_first_six": false,
+      "retest_cues_after_last_intent": 12,
+      "retest_intents": [
+        {
+          "arrival": 46913.587425165,
+          "cooldown_until": 47185.088123135,
+          "decision": 46913.337425165,
+          "lots": 6,
+          "n": 1,
+          "occupied_until": 47125.088123135,
+          "reserved_claim": 867108,
+          "source": "EN527",
+          "time": "13:01:53.337",
+          "ttl": 46915.587425165
+        },
+        {
+          "arrival": 47295.093072887,
+          "cooldown_until": 47396.346773371,
+          "decision": 47294.843072887,
+          "lots": 8,
+          "n": 2,
+          "occupied_until": 47336.346773371,
+          "reserved_claim": 942056,
+          "source": "EN527",
+          "time": "13:08:14.843",
+          "ttl": 47297.093072887
+        },
+        {
+          "arrival": 47810.839592388,
+          "cooldown_until": 48351.346172578,
+          "decision": 47810.589592388,
+          "lots": 8,
+          "n": 3,
+          "occupied_until": 48291.346172578,
+          "reserved_claim": 986280,
+          "source": "EN527",
+          "time": "13:16:50.590",
+          "ttl": 47812.839592388
+        },
+        {
+          "arrival": 48469.597824512,
+          "cooldown_until": 48676.84170096,
+          "decision": 48469.347824512,
+          "lots": 8,
+          "n": 4,
+          "occupied_until": 48616.84170096,
+          "reserved_claim": 798992,
+          "source": "EN527",
+          "time": "13:27:49.348",
+          "ttl": 48471.597824512
+        },
+        {
+          "arrival": 48950.595247954,
+          "cooldown_until": 49211.596378029,
+          "decision": 48950.345247954,
+          "lots": 5,
+          "n": 5,
+          "occupied_until": 49151.596378029,
+          "reserved_claim": 562035,
+          "source": "EN527",
+          "time": "13:35:50.345",
+          "ttl": 48952.595247954
+        },
+        {
+          "arrival": 49418.600949543,
+          "cooldown_until": 49959.103378967,
+          "decision": 49418.350949543,
+          "lots": 3,
+          "n": 6,
+          "occupied_until": 49899.103378967,
+          "reserved_claim": 520572,
+          "source": "EN527",
+          "time": "13:43:38.351",
+          "ttl": 49420.600949543
+        }
+      ]
+    },
+    "one|adverse": {
+      "p21_archived_standalone": {
+        "buy_clock": 50404.592622547,
+        "funded": true,
+        "lots": 1,
+        "sell_clock": 51184.101096995
+      },
+      "p21_claims": [
+        {
+          "blockers": [
+            "SHARED_SIX_INTENT_CAP"
+          ],
+          "claim_window": [
+            50401,
+            50406.0
+          ],
+          "clock": 50401,
+          "displaced_only_by_cap": true,
+          "disposition": "DISPLACED",
+          "fits_room": true,
+          "free_cash": 2950542,
+          "overlaps_retest_claim": [],
+          "p21_one_lot_claim": 118196,
+          "retest_cooling_at_cue": [],
+          "retest_intents_before": 6,
+          "retest_open_at_cue": [],
+          "room": 950542,
+          "sixth_retest_intent_time": "13:43:38.351",
+          "source": "P21",
+          "time": "14:00:01.000",
+          "used_allowance": 49458
+        }
+      ],
+      "p21_cue_first_among_first_six": false,
+      "retest_cues_after_last_intent": 12,
+      "retest_intents": [
+        {
+          "arrival": 46916.337425165,
+          "cooldown_until": 47187.837717759,
+          "decision": 46913.337425165,
+          "lots": 1,
+          "n": 1,
+          "occupied_until": 47127.837717759,
+          "reserved_claim": 146484,
+          "source": "EN527",
+          "time": "13:01:53.337",
+          "ttl": 46918.337425165
+        },
+        {
+          "arrival": 47297.843072887,
+          "cooldown_until": 47399.343471975,
+          "decision": 47294.843072887,
+          "lots": 1,
+          "n": 2,
+          "occupied_until": 47339.343471975,
+          "reserved_claim": 119822,
+          "source": "EN527",
+          "time": "13:08:14.843",
+          "ttl": 47299.843072887
+        },
+        {
+          "arrival": 47813.589592388,
+          "cooldown_until": 48357.343600432,
+          "decision": 47810.589592388,
+          "lots": 1,
+          "n": 3,
+          "occupied_until": 48297.343600432,
+          "reserved_claim": 125349,
+          "source": "EN527",
+          "time": "13:16:50.590",
+          "ttl": 47815.589592388
+        },
+        {
+          "arrival": 48472.347824512,
+          "cooldown_until": 48672.602087176,
+          "decision": 48469.347824512,
+          "lots": 1,
+          "n": 4,
+          "occupied_until": 48612.602087176,
+          "reserved_claim": 101939,
+          "source": "EN527",
+          "time": "13:27:49.348",
+          "ttl": 48474.347824512
+        },
+        {
+          "arrival": 48953.345247954,
+          "cooldown_until": 49214.593913743,
+          "decision": 48950.345247954,
+          "lots": 1,
+          "n": 5,
+          "occupied_until": 49154.593913743,
+          "reserved_claim": 114294,
+          "source": "EN527",
+          "time": "13:35:50.345",
+          "ttl": 48955.345247954
+        },
+        {
+          "arrival": 49421.350949543,
+          "cooldown_until": 49965.346267792,
+          "decision": 49418.350949543,
+          "lots": 1,
+          "n": 6,
+          "occupied_until": 49905.346267792,
+          "reserved_claim": 175097,
+          "source": "EN527",
+          "time": "13:43:38.351",
+          "ttl": 49423.350949543
+        }
+      ]
+    },
+    "one|ordinary": {
+      "p21_archived_standalone": {
+        "buy_clock": 50401.343312338,
+        "funded": true,
+        "lots": 1,
+        "sell_clock": 51181.350187714
+      },
+      "p21_claims": [
+        {
+          "blockers": [
+            "SHARED_SIX_INTENT_CAP"
+          ],
+          "claim_window": [
+            50401,
+            50403.25
+          ],
+          "clock": 50401,
+          "displaced_only_by_cap": true,
+          "disposition": "DISPLACED",
+          "fits_room": true,
+          "free_cash": 2949886,
+          "overlaps_retest_claim": [],
+          "p21_one_lot_claim": 118196,
+          "retest_cooling_at_cue": [],
+          "retest_intents_before": 6,
+          "retest_open_at_cue": [],
+          "room": 949886,
+          "sixth_retest_intent_time": "13:43:38.351",
+          "source": "P21",
+          "time": "14:00:01.000",
+          "used_allowance": 50114
+        }
+      ],
+      "p21_cue_first_among_first_six": false,
+      "retest_cues_after_last_intent": 12,
+      "retest_intents": [
+        {
+          "arrival": 46913.587425165,
+          "cooldown_until": 47185.088123135,
+          "decision": 46913.337425165,
+          "lots": 1,
+          "n": 1,
+          "occupied_until": 47125.088123135,
+          "reserved_claim": 146484,
+          "source": "EN527",
+          "time": "13:01:53.337",
+          "ttl": 46915.587425165
+        },
+        {
+          "arrival": 47295.093072887,
+          "cooldown_until": 47396.346773371,
+          "decision": 47294.843072887,
+          "lots": 1,
+          "n": 2,
+          "occupied_until": 47336.346773371,
+          "reserved_claim": 119822,
+          "source": "EN527",
+          "time": "13:08:14.843",
+          "ttl": 47297.093072887
+        },
+        {
+          "arrival": 47810.839592388,
+          "cooldown_until": 48351.346172578,
+          "decision": 47810.589592388,
+          "lots": 1,
+          "n": 3,
+          "occupied_until": 48291.346172578,
+          "reserved_claim": 125349,
+          "source": "EN527",
+          "time": "13:16:50.590",
+          "ttl": 47812.839592388
+        },
+        {
+          "arrival": 48469.597824512,
+          "cooldown_until": 48669.84258954,
+          "decision": 48469.347824512,
+          "lots": 1,
+          "n": 4,
+          "occupied_until": 48609.84258954,
+          "reserved_claim": 101939,
+          "source": "EN527",
+          "time": "13:27:49.348",
+          "ttl": 48471.597824512
+        },
+        {
+          "arrival": 48950.595247954,
+          "cooldown_until": 49211.596378029,
+          "decision": 48950.345247954,
+          "lots": 1,
+          "n": 5,
+          "occupied_until": 49151.596378029,
+          "reserved_claim": 114294,
+          "source": "EN527",
+          "time": "13:35:50.345",
+          "ttl": 48952.595247954
+        },
+        {
+          "arrival": 49418.600949543,
+          "cooldown_until": 49959.103378967,
+          "decision": 49418.350949543,
+          "lots": 1,
+          "n": 6,
+          "occupied_until": 49899.103378967,
+          "reserved_claim": 175097,
+          "source": "EN527",
+          "time": "13:43:38.351",
+          "ttl": 49420.600949543
+        }
+      ]
+    }
+  },
+  "merged_causal_order": [
+    [
+      "EN527",
+      "13:01:53.337"
+    ],
+    [
+      "EN527",
+      "13:08:14.843"
+    ],
+    [
+      "EN527",
+      "13:16:50.590"
+    ],
+    [
+      "EN527",
+      "13:19:56.105"
+    ],
+    [
+      "EN527",
+      "13:27:49.348"
+    ],
+    [
+      "EN527",
+      "13:30:43.092"
+    ],
+    [
+      "EN527",
+      "13:35:50.345"
+    ],
+    [
+      "EN527",
+      "13:43:38.351"
+    ],
+    [
+      "P21",
+      "14:00:01.000"
+    ],
+    [
+      "EN527",
+      "14:05:54.349"
+    ],
+    [
+      "EN527",
+      "14:08:24.844"
+    ],
+    [
+      "EN527",
+      "14:18:45.346"
+    ],
+    [
+      "EN527",
+      "14:24:33.847"
+    ],
+    [
+      "EN527",
+      "14:26:06.352"
+    ],
+    [
+      "EN527",
+      "14:29:16.352"
+    ],
+    [
+      "EN527",
+      "14:36:16.590"
+    ],
+    [
+      "EN527",
+      "14:42:52.387"
+    ],
+    [
+      "EN527",
+      "14:45:08.847"
+    ],
+    [
+      "EN527",
+      "14:51:54.352"
+    ],
+    [
+      "EN527",
+      "14:54:38.600"
+    ],
+    [
+      "EN527",
+      "14:59:30.600"
+    ]
+  ],
+  "p21_cues": [
+    {
+      "adds": 0,
+      "clock": 50401,
+      "contract": "NIFTY:2026-11-17:25500.0:1",
+      "expiry_date": "2026-11-17",
+      "limit": 1745,
+      "lots": 1,
+      "source": "P21",
+      "time": "14:00:01.000",
+      "token": 11624962
+    }
+  ],
+  "p21_expression_refusals": [],
+  "retest_cues": [
+    {
+      "clock": 46913.337425165,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "episode_expiry": 46964.086791311,
+      "limit": 2180,
+      "source": "EN527",
+      "time": "13:01:53.337",
+      "token": 11624194
+    },
+    {
+      "clock": 47294.843072887,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "episode_expiry": 47358.588476189,
+      "limit": 1770,
+      "source": "EN527",
+      "time": "13:08:14.843",
+      "token": 11623682
+    },
+    {
+      "clock": 47810.589592388,
+      "episode": "EN527:1:47700:60958:11624450",
+      "episode_expiry": 47874.341635271,
+      "limit": 1855,
+      "source": "EN527",
+      "time": "13:16:50.590",
+      "token": 11624450
+    },
+    {
+      "clock": 47996.104966616,
+      "episode": "EN527:-1:47940:61836:11623682",
+      "episode_expiry": 48094.097965838,
+      "limit": 2935,
+      "source": "EN527",
+      "time": "13:19:56.105",
+      "token": 11623682
+    },
+    {
+      "clock": 48469.347824512,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "episode_expiry": 48545.09404078,
+      "limit": 1495,
+      "source": "EN527",
+      "time": "13:27:49.348",
+      "token": 11623170
+    },
+    {
+      "clock": 48643.091847331,
+      "episode": "EN527:1:48600:64374:11624450",
+      "episode_expiry": 48731.346808655,
+      "limit": 1715,
+      "source": "EN527",
+      "time": "13:30:43.092",
+      "token": 11624450
+    },
+    {
+      "clock": 48950.345247954,
+      "episode": "EN527:1:48900:65704:11624450",
+      "episode_expiry": 49065.343659487,
+      "limit": 1685,
+      "source": "EN527",
+      "time": "13:35:50.345",
+      "token": 11624450
+    },
+    {
+      "clock": 49418.350949543,
+      "episode": "EN527:1:49380:67491:11624450",
+      "episode_expiry": 49514.092931964,
+      "limit": 2620,
+      "source": "EN527",
+      "time": "13:43:38.351",
+      "token": 11624450
+    },
+    {
+      "clock": 50754.348928108,
+      "episode": "EN527:1:50700:72882:11624962",
+      "episode_expiry": 50867.591294477,
+      "limit": 1805,
+      "source": "EN527",
+      "time": "14:05:54.349",
+      "token": 11624962
+    },
+    {
+      "clock": 50904.844226281,
+      "episode": "EN527:1:50880:73449:11624962",
+      "episode_expiry": 51010.845369305,
+      "limit": 2340,
+      "source": "EN527",
+      "time": "14:08:24.844",
+      "token": 11624962
+    },
+    {
+      "clock": 51525.345865791,
+      "episode": "EN527:-1:51420:75663:11624194",
+      "episode_expiry": 51567.35015881,
+      "limit": 1140,
+      "source": "EN527",
+      "time": "14:18:45.346",
+      "token": 11624194
+    },
+    {
+      "clock": 51873.846538443,
+      "episode": "EN527:1:51720:76930:11624962",
+      "episode_expiry": 51885.345506301,
+      "limit": 1690,
+      "source": "EN527",
+      "time": "14:24:33.847",
+      "token": 11624962
+    },
+    {
+      "clock": 51966.351883124,
+      "episode": "EN527:1:51960:77730:11624962",
+      "episode_expiry": 52085.849688755,
+      "limit": 1805,
+      "source": "EN527",
+      "time": "14:26:06.352",
+      "token": 11624962
+    },
+    {
+      "clock": 52156.352497694,
+      "episode": "EN527:1:52140:78483:11624962",
+      "episode_expiry": 52275.345440548,
+      "limit": 1795,
+      "source": "EN527",
+      "time": "14:29:16.352",
+      "token": 11624962
+    },
+    {
+      "clock": 52576.590306471,
+      "episode": "EN527:-1:52500:80082:11624194",
+      "episode_expiry": 52677.845987133,
+      "limit": 1195,
+      "source": "EN527",
+      "time": "14:36:16.590",
+      "token": 11624194
+    },
+    {
+      "clock": 52972.386933026,
+      "episode": "EN527:-1:52920:81729:11624194",
+      "episode_expiry": 53090.596381601,
+      "limit": 1255,
+      "source": "EN527",
+      "time": "14:42:52.387",
+      "token": 11624194
+    },
+    {
+      "clock": 53108.847406644,
+      "episode": "EN527:-1:53100:82274:11624194",
+      "episode_expiry": 53227.101385595,
+      "limit": 1535,
+      "source": "EN527",
+      "time": "14:45:08.847",
+      "token": 11624194
+    },
+    {
+      "clock": 53514.352001385,
+      "episode": "EN527:-1:53460:83710:11623682",
+      "episode_expiry": 53587.35187486,
+      "limit": 780,
+      "source": "EN527",
+      "time": "14:51:54.352",
+      "token": 11623682
+    },
+    {
+      "clock": 53678.600048469,
+      "episode": "EN527:1:53640:84487:11624962",
+      "episode_expiry": 53782.350981173,
+      "limit": 745,
+      "source": "EN527",
+      "time": "14:54:38.600",
+      "token": 11624962
+    },
+    {
+      "clock": 53970.599675537,
+      "episode": "EN527:-1:53940:85658:11623682",
+      "episode_expiry": 54077.352972793,
+      "limit": 570,
+      "source": "EN527",
+      "time": "14:59:30.600",
+      "token": 11623682
+    }
+  ],
+  "stage": "count-only; no combined book and no combined money"
+}

@@ -1,3 +1,16 @@
+<!-- EN563_RECEIPT50 -->
+## EN563 count-only collision ledger (integration SUPPORT_BLOCKED)
+
+EN563-ledger.json (study 2026-11-28-expiry-en554). Verified in all four base
+retest books: plain EN527 uses its sixth shared intent at 13:43:38.351.
+P21's only November 17 cue, 14:00:01 NIFTY 25500 CE at 17.45, is displaced
+by the shared six-intent cap alone: the book was flat, out of cooldown and
+had room of 6,366-9,505 rupees for a 1,181.96-rupee one-lot claim; no claim
+windows overlap. P21 standalone (archived) did fill it. Plain retest also
+raised 12 cues after the sixth intent. No combined book or money; no
+per-source quota. Integration waits for two new funded Q dates and a frozen
+P21 adapter. Receipt only, not a tested family result.
+
 <!-- EN554_COUNTS50 -->
 ## EN555-EN562 count-only freeze inputs (no money)
 
