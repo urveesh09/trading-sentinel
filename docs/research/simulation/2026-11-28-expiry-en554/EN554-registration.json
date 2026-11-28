@@ -1,0 +1,191 @@
+{
+  "adapter_requirements": {
+    "evidence": [
+      "Registered packet and its SHA256",
+      "Dated instrument catalogue and export manifest",
+      "Uniform lot and tick; strike increment from the catalogue",
+      "Eleven completed index minutes with edges and gaps of at most 5s",
+      "Original-contract quotes at selection, break, return, arrival and exit tail",
+      "Dated terminal calendar and tariff receipt",
+      "Owner usage authorization"
+    ],
+    "parity_precondition": "Byte-identical November 17 EN527 ledgers (parity.json) on this adapter",
+    "spec_fields": [
+      "date",
+      "underlying",
+      "index_name",
+      "lot_units",
+      "tick_paise",
+      "strike_increment",
+      "otm_strikes",
+      "packet",
+      "packet_sha256",
+      "instruments",
+      "export_manifest",
+      "calendar",
+      "tariff",
+      "exposed"
+    ]
+  },
+  "batch_state": "SUSPENDED_AT_POSITION_1",
+  "direction_control": "Plain retest minus retest_opposite beside plain retest minus first break [C2]",
+  "eligibility_ledger": [
+    {
+      "committed_received_quote_receipt": false,
+      "expiry": "2026-11-23",
+      "in_committed_trade_second_preregistration": true,
+      "index": "NIFTY",
+      "opened": false,
+      "outcome_read": false,
+      "position": 1,
+      "reserved": true,
+      "status": "RESERVED_AWAIT_OWNER"
+    },
+    {
+      "committed_received_quote_receipt": false,
+      "expiry": "2026-12-01",
+      "in_committed_trade_second_preregistration": false,
+      "index": "NIFTY",
+      "opened": false,
+      "outcome_read": false,
+      "position": 2,
+      "reserved": false,
+      "status": "NOT_YET_OCCURRED"
+    }
+  ],
+  "eligible_new_dates": 0,
+  "family": "EN554",
+  "later_positions": "Positions after the last catalogue-registered expiry are not enumerated: no committed dated catalogue covers them.",
+  "ledger_sources": [
+    "Nov 17 dated instrument catalogue (registered later NIFTY expiries)",
+    "2026-11-24-expiry-en246-review/archive24.json session identities only",
+    "2026-11-27-expiry-en476/received43.json committed received-quote receipts: 2026-11-16, 2026-11-17",
+    "RESERVED set in the new adapter (matches data24.py and seconds46.py)"
+  ],
+  "management_note": "Management secondaries use identical buys and are never added to primary wallet P&L.",
+  "membership_rule": "Fixed by November 17 activation or alias disposition, never by a money sign [C1].",
+  "money": "DATA_BLOCKED",
+  "not_replaced_by": "Trade seconds never substitute for received quotes.",
+  "primary": {
+    "batch": "Next ten eligible NIFTY expiries in chronological order after 2026-11-17; descriptive replication, no significance or qualification",
+    "comparator": "Unchanged first break on the same supported NIFTY dates",
+    "decision": "No improvement means a non-positive mean paired difference in either arrival over the fixed batch",
+    "estimand": "Per-date paired net difference retest minus first break at one lot, separately for 0.25s and 3s arrival",
+    "id": "EN554-PRIMARY",
+    "missing_rule": "Missing or unresolved days are reported separately, never zeroed into the mean; any unresolved arm blocks a complete-batch improvement claim",
+    "policy": "Unchanged plain EN527 retest + C0, one lot, shared 30,000 / 10,000 account",
+    "zero_rule": "Covered no-cue and no-fill dates contribute the actual policy result (zero where nothing filled)"
+  },
+  "registered_on": "2026-11-28",
+  "secondary_roster": [
+    {
+      "basis": "Required by the proposal",
+      "id": "EN554-SEC-FIRSTBREAK",
+      "member": true,
+      "rule": "Exact first-break source (primary comparator)"
+    },
+    {
+      "basis": "Required by the proposal",
+      "id": "EN554-SEC-OPPOSITE",
+      "member": true,
+      "rule": "retest_opposite as emitted by sources49: own token, cue, ceiling, non-fill; reported as plain retest minus opposite [C2]"
+    },
+    {
+      "basis": "Required by the proposal",
+      "id": "EN554-SEC-FULL",
+      "member": true,
+      "rule": "Plain retest and first break at supported full size"
+    },
+    {
+      "basis": "Required by the proposal",
+      "id": "EN554-SEC-PURE5",
+      "member": true,
+      "rule": "Plus 5 rupees per order, frozen intents with feasibility receipts"
+    },
+    {
+      "basis": "Required by the proposal",
+      "id": "EN554-SEC-ADAPTIVE5",
+      "member": true,
+      "rule": "Plus 5 rupees per order, fee-sensitive decisions regenerated"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN555-B",
+      "management_identical_buys": false,
+      "member": true,
+      "rule": "Reclaim: distance > K after the return, before break+120s"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN555-C",
+      "management_identical_buys": false,
+      "member": true,
+      "rule": "Band touch [0, K] with an earlier distinct state above K"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN557-B",
+      "management_identical_buys": false,
+      "member": true,
+      "rule": "min(break ceiling, return one-percent ceiling)"
+    },
+    {
+      "basis": "ALIAS_REUSE:A first packet equals the 2s TTL result",
+      "id": "EN557-C",
+      "management_identical_buys": false,
+      "member": false,
+      "rule": "First supported post-arrival packet only"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN558-ATM",
+      "management_identical_buys": false,
+      "member": true,
+      "rule": "Dated ATM route selected strictly before setup"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN558-ITM1",
+      "management_identical_buys": false,
+      "member": true,
+      "rule": "Dated one-step ITM route selected strictly before setup"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN559-C",
+      "management_identical_buys": true,
+      "member": true,
+      "rule": "Confirmed adverse boundary using K (identical buys)"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN560-B",
+      "management_identical_buys": true,
+      "member": true,
+      "rule": "break+120s unproven-thesis deadline (identical buys)"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN560-C",
+      "management_identical_buys": true,
+      "member": true,
+      "rule": "Same deadline only when sellable value is below entry (identical buys)"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN561-B",
+      "management_identical_buys": true,
+      "member": true,
+      "rule": "Range projection target instead of +50 percent (identical buys)"
+    },
+    {
+      "basis": "ACTIVE",
+      "id": "EN561-C",
+      "management_identical_buys": true,
+      "member": true,
+      "rule": "No profit target (identical buys)"
+    }
+  ],
+  "stage": "registration only",
+  "suspension": "Position 1 (2026-11-23) is reserved. It is neither opened nor skipped. Whether eligible received-depth data exists for it was not established: no committed receipt lists it and no acquisition or export folder was searched."
+}

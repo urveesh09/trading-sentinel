@@ -1,3 +1,15 @@
+<!-- EN554_REGISTRATION50 -->
+## EN554 registration only (money DATA_BLOCKED)
+
+EN554-REGISTRATION.md and .json (study 2026-11-28-expiry-en554) register the
+unchanged plain EN527+C0 primary against first break at one lot, the full
+secondary roster including retest_opposite, adapter input requirements and the
+eligibility ledger. Secondary membership follows activation or alias counts:
+EN557-C is excluded as an alias. Chronological position 1 is the reserved
+November 23 NIFTY expiry: RESERVED_AWAIT_OWNER, batch suspended, zero of ten
+eligible dates; December 1 has not occurred. No reserved or new-date outcome
+was read and no acquisition folder searched. Registration receipt only.
+
 <!-- EN563_RECEIPT50 -->
 ## EN563 count-only collision ledger (integration SUPPORT_BLOCKED)
 
