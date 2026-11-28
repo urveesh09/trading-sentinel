@@ -103,6 +103,24 @@ class TradeBars(TestCase):
         self.assertEqual(row["attempts"], {"ENTRY_NONFILL": 1})
         audit_bars(tape, cfg, BarRules(10, 1), row)
 
+    def test_per_intent_entry_deadline_and_recent_view(self):
+        tape = BarTape(breeze_fixture(self.path))
+        settings, rules = replace(self.cfg, delay=.25), BarRules(1, 1)
+        for deadline, expected in ((120, 0), (120.2, 0), (120.9, 1), (121, 1)):
+            def entry(view):
+                if intent := funded_signal(view):
+                    self.assertEqual([bar.end for bar in view.recent(view.spot, 2)], [117, 118, 119])
+                    return replace(intent, anchor=120, entry_deadline=deadline)
+            row = simulate(tape, settings, rules, entry, period=1)
+            audit_bars(tape, settings, rules, row)
+            self.assertEqual(len(row["trace"]), expected)
+            self.assertEqual(bool(row["orders"]), deadline == 121)
+            if expected:
+                self.assertEqual((row["trace"][0]["ttl"], row["trace"][0]["anchor"]), (deadline, 120))
+        row["trace"][0]["entry_deadline"] = 120.9
+        with self.assertRaisesRegex(ValueError, "buy window"):
+            audit_bars(tape, settings, rules, row)
+
     def test_missing_sale_carries_inventory_and_cash(self):
         tape = BarTape(breeze_fixture(self.path, volume_end=125))
         row = simulate(tape, self.cfg, BarRules(1, 1), funded_signal, period=1)
@@ -119,6 +137,10 @@ class TradeBars(TestCase):
         digest_before = digest(self.path)
         sha = snapshot(self.path, mirror, [(opts["underlying"], opts["day"])], 1)
         self.assertEqual(digest(self.path), digest_before)
+        narrow = self.path.with_name("spot-and-options.sqlite")
+        indexed_hash = snapshot(self.path, narrow, [(opts["underlying"], opts["day"])], 1,
+                                spot_and_options=True)
+        self.assertEqual(indexed_hash, sha)
         manifest = asdict(replace(session, database=File(mirror, sha)))
         manifest["database"]["path"] = mirror.name
         write_new(self.path.with_name("session.json"), manifest | {"format": "breeze-sqlite-v1"})

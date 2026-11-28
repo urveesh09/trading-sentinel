@@ -83,16 +83,25 @@ def allow_session(spec, allow_prospective):
         raise PermissionError("Prospective replay requires an explicitly authorized run")
 
 
-def read_rows(conn, spec):
+def read_rows(conn, spec, *, spot_and_options=False):
     """Read one requested date and declared native interval from a sealed snapshot."""
     fields = "kind, expiry, strike, opt, datetime, open, high, low, close, volume"
     order = " ORDER BY kind, expiry, strike, opt, datetime"
     limits = spec.underlying, spec.date, spec.date + " 23:59:59"
     clauses = "underlying=? AND datetime>=? AND datetime<=?"
-    rows = conn.execute(f"SELECT {fields} FROM candles WHERE {clauses} AND interval=?"
-                        " AND kind IN ('option', 'index', 'future')"
-                        " AND (kind <> 'option' OR expiry=?)" + order,
-                        (*limits, INTERVAL[spec.native_seconds], spec.date)).fetchall()
+    if spot_and_options:
+        interval = INTERVAL[spec.native_seconds]
+        index_where = "kind='index' AND expiry='' AND strike=0 AND opt='' AND interval=?"
+        option_where = "kind='option' AND expiry=? AND interval=?"
+        rows = conn.execute(f"SELECT {fields} FROM candles WHERE {clauses} AND {index_where}" + order,
+                            (*limits, interval)).fetchall()
+        rows.extend(conn.execute(f"SELECT {fields} FROM candles WHERE {clauses} AND {option_where}" + order,
+                                 (*limits, spec.date, interval)))
+    else:
+        rows = conn.execute(f"SELECT {fields} FROM candles WHERE {clauses} AND interval=?"
+                            " AND kind IN ('option', 'index', 'future')"
+                            " AND (kind <> 'option' OR expiry=?)" + order,
+                            (*limits, INTERVAL[spec.native_seconds], spec.date)).fetchall()
     if spec.native_seconds == 10 and not any(row[0] == "option" for row in rows):
         known = conn.execute("SELECT 1 FROM sqlite_master WHERE name='expiry_ten_second_v2'").fetchone()
         if known:
@@ -221,6 +230,14 @@ class BarView:
 
     def bars(self, token, width=None):
         return self._tape.observed(token, self.clock, self.width if width is None else width, full=self.full)
+
+    def recent(self, token, lookback, width=None):
+        """Available bars ending within the requested span, including its lower endpoint."""
+        if not isfinite(lookback) or lookback <= 0:
+            raise ValueError("Bar lookback must be positive and finite")
+        ends, bars = self._tape.aggregate(token, self.width if width is None else width, self.full)
+        available = self.clock - self._tape.spec.availability_lag
+        return bars[bisect_left(ends, available - lookback):bisect_right(ends, available)]
 
     def latest(self, token, width=None):
         width = self.width if width is None else width

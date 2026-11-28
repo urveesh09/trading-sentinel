@@ -155,3 +155,10 @@ The two parity commands need the local November 17 artifacts identified in the
 [EN553 checkpoint](../2026-11-28-expiry-en553/CHECKPOINT.md). They reproduce old
 exposed engine controls and do not score a new policy. See [verification and
 handover](CHECKPOINT.md) for results, data availability and scope.
+
+An opt-in `Intent.entry_deadline` further caps a buy's lifetime in either
+lane. An order cannot be requested at or after the deadline. A later eligible
+fill at the deadline is allowed. Both independent audits check the interval.
+`BarView.recent` returns a bounded causal slice of available completed bars.
+For an index-only study, the Breeze snapshot flag `--spot-and-options` binds
+the canonical index stream and expiring options and omits futures.

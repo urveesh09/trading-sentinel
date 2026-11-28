@@ -24,9 +24,14 @@ def verify_execution(tape, settings, row):
         cue = attempt["cue"]
         token, decision = cue["intent"]["token"], attempt["decision"]
         calendar = tape.spec.calendar
+        deadline = cue["intent"].get("entry_deadline")
+        last_entry = min(attempt["arrival"] + settings.ttl, calendar.flat)
+        if deadline is not None:
+            require(decision < deadline and attempt["arrival"] <= deadline, "Invalid intent deadline")
+            last_entry = min(last_entry, deadline)
         require(cue["clock"] == decision and calendar.entry_open <= decision < calendar.entry_end
                 and attempt["arrival"] == decision + settings.delay
-                and attempt["ttl"] == min(attempt["arrival"] + settings.ttl, calendar.flat),
+                and attempt["ttl"] == last_entry,
                 "Entry interval disagrees with the replay settings")
         for buy in (True, False):
             if not buy and attempt["result"] != "FUNDED":
@@ -186,8 +191,14 @@ def audit_bars(tape, settings, rules, row):
     require(len(fills) == len(row["orders"]), "Trade bars can fill only one lot per side")
     for attempt in row["trace"]:
         token, clock = attempt["token"], attempt["decision"]
+        deadline = attempt.get("entry_deadline")
+        last_entry = min(attempt["arrival"] + settings.ttl, cal.flat)
+        if deadline is not None:
+            require(attempt["anchor"] <= clock < deadline and attempt["arrival"] <= deadline,
+                    "Invalid bar intent deadline or anchor")
+            last_entry = min(last_entry, deadline)
         require(cal.entry_open <= clock < cal.entry_end and attempt["arrival"] == clock + settings.delay
-                and attempt["ttl"] == min(attempt["arrival"] + settings.ttl, cal.flat), "Invalid buy window")
+                and attempt["ttl"] == last_entry, "Invalid buy window")
         for side in ("BUY", "SELL"):
             buy = side == "BUY"
             if not buy and attempt["result"] != "FUNDED":

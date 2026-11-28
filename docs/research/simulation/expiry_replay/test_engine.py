@@ -106,6 +106,21 @@ class Dispatch(TestCase):
         self.assertEqual(row["orders"], [])
         self.assertEqual(row["trace"][0]["result"], "NONFILL")
 
+    def test_per_intent_entry_deadline(self):
+        tape = Tape(synthetic(self.folder, [fixture_row(100), fixture_row(101), fixture_row(105)]))
+        for deadline, funded in ((100, False), (100.2, False), (100.9, False), (101, True)):
+            cue = Cue(100, 0, Intent(3, 110, "deadline", anchor=100, entry_deadline=deadline))
+            row = replay_cues(tape, [cue], self.settings)
+            audit(tape, self.settings, row)
+            self.assertEqual(bool(row["orders"]), funded)
+            if deadline > 100.25:
+                self.assertEqual(row["trace"][0]["ttl"], deadline)
+                self.assertEqual(row["trace"][0]["cue"]["intent"]["anchor"], 100)
+            else:
+                self.assertEqual(row["attempts"], {"NO_ENTRY_HEADROOM": 1})
+        with self.assertRaisesRegex(ValueError, "deadline"):
+            Intent(3, 110, "invalid", entry_deadline=float("nan"))
+
     def test_expired_and_stale_packets_do_not_fill(self):
         _, row = self.score([fixture_row(100), fixture_row(101, exch=95), fixture_row(103)])
         self.assertEqual(row["orders"], [])

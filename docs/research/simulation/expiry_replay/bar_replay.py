@@ -71,7 +71,9 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
             continue
         arrival = clock + cfg.delay
         expiry = min(arrival + cfg.ttl, cal.flat)
-        if expiry < arrival:
+        if intent.entry_deadline is not None:
+            expiry = min(expiry, intent.entry_deadline)
+        if expiry < arrival or intent.entry_deadline is not None and clock >= intent.entry_deadline:
             refused["NO_ENTRY_HEADROOM"] += 1
             continue
         key = str(len(trace) + 1)
@@ -83,6 +85,8 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
         peak = max(peak, bank.amounts()["used"])
         attempt = dict(key=key, token=intent.token, label=intent.label, decision=clock, arrival=arrival,
                        ttl=expiry, limit=intent.limit, lots=1, result="NONFILL")
+        if intent.entry_deadline is not None:
+            attempt.update(entry_deadline=intent.entry_deadline, anchor=anchor)
         trace.append(attempt)
         for i, bar in tape.openings(intent.token, arrival, expiry):
             if bar.start <= clock:

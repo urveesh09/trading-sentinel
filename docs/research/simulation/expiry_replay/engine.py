@@ -50,6 +50,14 @@ class Intent:
     anchor: float | None = None
     boundary: float | None = None
     direction: int = 0
+    entry_deadline: float | None = None
+
+    def __post_init__(self):
+        if self.entry_deadline is not None and (
+            type(self.entry_deadline) not in (int, float) or not isfinite(self.entry_deadline)
+            or self.entry_deadline < 0
+        ):
+            raise ValueError("Entry deadline must be a finite session clock")
 
 
 @dataclass(frozen=True)
@@ -276,12 +284,17 @@ class Book:
         units = lots * self.fee.lot
         arrival = when + self.settings.delay
         ttl = min(arrival + self.settings.ttl, self.calendar.flat)
-        if arrival > ttl:
+        if intent.entry_deadline is not None:
+            ttl = min(ttl, intent.entry_deadline)
+        if arrival > ttl or intent.entry_deadline is not None and when >= intent.entry_deadline:
             self.refused["NO_ENTRY_HEADROOM"] += 1
             return
         self.bank.record("buy_intent", "B" + key, key, lots, reserve(lots, intent.limit, self.fee))
         self.peak = max(self.peak, self.bank.amounts()["used"])
-        row = dict(key=key, cue=asdict(cue), decision=when, arrival=arrival, ttl=ttl,
+        recorded = asdict(cue)
+        if intent.entry_deadline is None:
+            del recorded["intent"]["entry_deadline"]
+        row = dict(key=key, cue=recorded, decision=when, arrival=arrival, ttl=ttl,
                    lots=lots, limit=intent.limit, result="NONFILL")
         self.trace.append(row)
         for quote in self.tape.events(intent.token, arrival, nextafter(ttl, inf)):

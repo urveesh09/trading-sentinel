@@ -1,3 +1,8 @@
+<!-- EN564_ENGINE_DEADLINE -->
+The shared expiry replay accepts an optional per-intent buy deadline in both
+lanes and a bounded as-of bar window. EN564 uses an index/option-only snapshot.
+29 mechanics tests pass. No runtime, configuration or migration impact.
+
 <!-- EN564_PLANNER51 -->
 ## Reviewed expiry family plan: five carries, ten new shared-engine studies
 
