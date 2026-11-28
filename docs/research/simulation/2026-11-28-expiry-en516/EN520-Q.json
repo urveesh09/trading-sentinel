@@ -1,0 +1,2691 @@
+{
+  "fixed_clock_side_shuffle": [
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19135,
+          "buy_recv": 46802.836612492,
+          "executable_snapshots": 685,
+          "first_damage": 47045.8366777,
+          "first_target": null,
+          "hindsight_best": [
+            -5116,
+            46803.586721393,
+            19136
+          ],
+          "last_supported_recv": 47281.588727587,
+          "price_ceiling": 2600,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24925644600443775
+        },
+        "next_minute": {
+          "buy_packet": 19219,
+          "buy_recv": 46860.343596607,
+          "executable_snapshots": 601,
+          "first_damage": 47067.341138624,
+          "first_target": null,
+          "hindsight_best": [
+            -208,
+            46907.584281007,
+            19295
+          ],
+          "last_supported_recv": 47281.588727587,
+          "price_ceiling": 2600,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24925644600443775
+        },
+        "ten_seconds": {
+          "buy_packet": 19148,
+          "buy_recv": 46812.839371172,
+          "executable_snapshots": 672,
+          "first_damage": 47050.834498454,
+          "first_target": null,
+          "hindsight_best": [
+            -2183,
+            46821.345140408,
+            19161
+          ],
+          "last_supported_recv": 47281.588727587,
+          "price_ceiling": 2600,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24925644600443775
+        }
+      },
+      "clock": 46801.837984033,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19204,
+          "buy_recv": 46803.836576615,
+          "executable_snapshots": 688,
+          "first_damage": null,
+          "first_target": 47027.087014917,
+          "hindsight_best": [
+            108183,
+            47262.836737241,
+            19861
+          ],
+          "last_supported_recv": 47282.090308522,
+          "price_ceiling": 1990,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49650444800499827
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 46802.58681297,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19894,
+          "buy_recv": 47283.094403051,
+          "executable_snapshots": 655,
+          "first_damage": null,
+          "first_target": 47319.343956861,
+          "hindsight_best": [
+            255174,
+            47531.092059865,
+            20237
+          ],
+          "last_supported_recv": 47762.342292644,
+          "price_ceiling": 3795,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4967175479978323
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 19909,
+          "buy_recv": 47293.092674754,
+          "executable_snapshots": 640,
+          "first_damage": null,
+          "first_target": 47317.84038567,
+          "hindsight_best": [
+            272082,
+            47531.092059865,
+            20237
+          ],
+          "last_supported_recv": 47762.342292644,
+          "price_ceiling": 3795,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4967175479978323
+        }
+      },
+      "clock": 47282.839010192,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19829,
+          "buy_recv": 47289.092120591,
+          "executable_snapshots": 662,
+          "first_damage": 47346.346424443,
+          "first_target": null,
+          "hindsight_best": [
+            -980,
+            47294.843072887,
+            19838
+          ],
+          "last_supported_recv": 47767.592477365,
+          "price_ceiling": 995,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7508587050033384
+        },
+        "next_minute": {
+          "buy_packet": 19897,
+          "buy_recv": 47340.342165694,
+          "executable_snapshots": 594,
+          "first_damage": 47526.340700716,
+          "first_target": null,
+          "hindsight_best": [
+            6835,
+            47767.091625515,
+            20490
+          ],
+          "last_supported_recv": 47767.592477365,
+          "price_ceiling": 995,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7508587050033384
+        },
+        "ten_seconds": {
+          "buy_packet": 19844,
+          "buy_recv": 47299.841855696,
+          "executable_snapshots": 647,
+          "first_damage": 47346.346424443,
+          "first_target": null,
+          "hindsight_best": [
+            -5198,
+            47300.341510924,
+            19845
+          ],
+          "last_supported_recv": 47767.592477365,
+          "price_ceiling": 995,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7508587050033384
+        }
+      },
+      "clock": 47288.34333607,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 20553,
+          "buy_recv": 47765.839347384,
+          "executable_snapshots": 676,
+          "first_damage": null,
+          "first_target": 47889.091385657,
+          "hindsight_best": [
+            115003,
+            47978.841258598,
+            20855
+          ],
+          "last_supported_recv": 48244.593208177,
+          "price_ceiling": 4060,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7497048959994572
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 20567,
+          "buy_recv": 47775.837887403,
+          "executable_snapshots": 662,
+          "first_damage": null,
+          "first_target": 47814.095623277,
+          "hindsight_best": [
+            120856,
+            47978.841258598,
+            20855
+          ],
+          "last_supported_recv": 48244.593208177,
+          "price_ceiling": 4060,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7497048959994572
+        }
+      },
+      "clock": 47765.342913073,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 20496,
+          "buy_recv": 47771.588276332,
+          "executable_snapshots": 695,
+          "first_damage": 47899.598652638,
+          "first_target": null,
+          "hindsight_best": [
+            -4220,
+            47773.83803681,
+            20500
+          ],
+          "last_supported_recv": 48249.593267906,
+          "price_ceiling": 975,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7469820240003173
+        },
+        "next_minute": {
+          "buy_packet": 20566,
+          "buy_recv": 47820.59325573,
+          "executable_snapshots": 625,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            15,
+            47833.590835841,
+            20585
+          ],
+          "last_supported_recv": 48249.593267906,
+          "price_ceiling": 975,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7469820240003173
+        },
+        "ten_seconds": {
+          "buy_packet": 20511,
+          "buy_recv": 47781.591109008,
+          "executable_snapshots": 680,
+          "first_damage": 47932.589893595,
+          "first_target": null,
+          "hindsight_best": [
+            -3564,
+            47782.089642928,
+            20512
+          ],
+          "last_supported_recv": 48249.593267906,
+          "price_ceiling": 975,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7469820240003173
+        }
+      },
+      "clock": 47770.34024993,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21232,
+          "buy_recv": 48246.600430816,
+          "executable_snapshots": 715,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            35974,
+            48433.594364275,
+            21508
+          ],
+          "last_supported_recv": 48725.342551524,
+          "price_ceiling": 5410,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.0047803749985178
+        },
+        "next_minute": {
+          "buy_packet": 21317,
+          "buy_recv": 48300.346109882,
+          "executable_snapshots": 629,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            36950,
+            48433.594364275,
+            21508
+          ],
+          "last_supported_recv": 48725.342551524,
+          "price_ceiling": 5410,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.0047803749985178
+        },
+        "ten_seconds": {
+          "buy_packet": 21246,
+          "buy_recv": 48256.591722319,
+          "executable_snapshots": 701,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            33048,
+            48433.594364275,
+            21508
+          ],
+          "last_supported_recv": 48725.342551524,
+          "price_ceiling": 5410,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.0047803749985178
+        }
+      },
+      "clock": 48245.347331899,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21197,
+          "buy_recv": 48254.345250978,
+          "executable_snapshots": 674,
+          "first_damage": null,
+          "first_target": 48615.592079915,
+          "hindsight_best": [
+            8802,
+            48615.592079915,
+            21711
+          ],
+          "last_supported_recv": 48733.347764244,
+          "price_ceiling": 665,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24654404000466457
+        },
+        "next_minute": {
+          "buy_packet": 21262,
+          "buy_recv": 48300.346109882,
+          "executable_snapshots": 609,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            8477,
+            48615.592079915,
+            21711
+          ],
+          "last_supported_recv": 48733.347764244,
+          "price_ceiling": 665,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24654404000466457
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 48253.594308284,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21951,
+          "buy_recv": 48727.844624665,
+          "executable_snapshots": 665,
+          "first_damage": 49138.593827912,
+          "first_target": null,
+          "hindsight_best": [
+            52682,
+            48807.098077576,
+            22055
+          ],
+          "last_supported_recv": 49206.595850267,
+          "price_ceiling": 4330,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4975445870004478
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 48727.093394854,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21873,
+          "buy_recv": 48734.096432511,
+          "executable_snapshots": 671,
+          "first_damage": null,
+          "first_target": 49136.345464729,
+          "hindsight_best": [
+            21110,
+            49153.096732543,
+            22462
+          ],
+          "last_supported_recv": 49213.103828468,
+          "price_ceiling": 780,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7384695999935502
+        },
+        "next_minute": {
+          "buy_packet": 21936,
+          "buy_recv": 48780.352908728,
+          "executable_snapshots": 608,
+          "first_damage": null,
+          "first_target": 49067.347221416,
+          "hindsight_best": [
+            29239,
+            49153.096732543,
+            22462
+          ],
+          "last_supported_recv": 49213.103828468,
+          "price_ceiling": 780,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7384695999935502
+        },
+        "ten_seconds": {
+          "buy_packet": 21887,
+          "buy_recv": 48744.095200322,
+          "executable_snapshots": 657,
+          "first_damage": null,
+          "first_target": 49101.843451614,
+          "hindsight_best": [
+            23061,
+            49153.096732543,
+            22462
+          ],
+          "last_supported_recv": 49213.103828468,
+          "price_ceiling": 780,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7384695999935502
+        }
+      },
+      "clock": 48733.842298068,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 22619,
+          "buy_recv": 49209.09816796,
+          "executable_snapshots": 670,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            7459,
+            49254.355122948,
+            22682
+          ],
+          "last_supported_recv": 49687.355300442,
+          "price_ceiling": 3090,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7422422119998373
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 22633,
+          "buy_recv": 49219.346636045,
+          "executable_snapshots": 656,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            15913,
+            49254.355122948,
+            22682
+          ],
+          "last_supported_recv": 49687.355300442,
+          "price_ceiling": 3090,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7422422119998373
+        }
+      },
+      "clock": 49208.097542654,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 22548,
+          "buy_recv": 49216.350677922,
+          "executable_snapshots": 669,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            9729,
+            49391.092875101,
+            22791
+          ],
+          "last_supported_recv": 49695.351177451,
+          "price_ceiling": 965,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7428736400033813
+        },
+        "next_minute": {
+          "buy_packet": 22612,
+          "buy_recv": 49260.352284921,
+          "executable_snapshots": 604,
+          "first_damage": null,
+          "first_target": 49367.844060727,
+          "hindsight_best": [
+            18183,
+            49391.092875101,
+            22791
+          ],
+          "last_supported_recv": 49695.351177451,
+          "price_ceiling": 965,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7428736400033813
+        },
+        "ten_seconds": {
+          "buy_packet": 22564,
+          "buy_recv": 49226.350559764,
+          "executable_snapshots": 653,
+          "first_damage": null,
+          "first_target": 49377.843974938,
+          "hindsight_best": [
+            16557,
+            49391.092875101,
+            22791
+          ],
+          "last_supported_recv": 49695.351177451,
+          "price_ceiling": 965,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7428736400033813
+        }
+      },
+      "clock": 49216.094051091,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23291,
+          "buy_recv": 49688.847197525,
+          "executable_snapshots": 694,
+          "first_damage": 49900.852306623,
+          "first_target": null,
+          "hindsight_best": [
+            11127,
+            49732.415862754,
+            23345
+          ],
+          "last_supported_recv": 50167.847141477,
+          "price_ceiling": 2475,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5071845369966468
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 23304,
+          "buy_recv": 49698.844506361,
+          "executable_snapshots": 681,
+          "first_damage": 49894.353087256,
+          "first_target": null,
+          "hindsight_best": [
+            9177,
+            49732.415862754,
+            23345
+          ],
+          "last_supported_recv": 50167.847141477,
+          "price_ceiling": 2475,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5071845369966468
+        }
+      },
+      "clock": 49688.354326014,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23223,
+          "buy_recv": 49699.348983524,
+          "executable_snapshots": 666,
+          "first_damage": null,
+          "first_target": 49863.354303378,
+          "hindsight_best": [
+            64863,
+            50168.352538721,
+            23875
+          ],
+          "last_supported_recv": 50178.346157288,
+          "price_ceiling": 1035,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49834907300100895
+        },
+        "next_minute": {
+          "buy_packet": 23280,
+          "buy_recv": 49740.351584906,
+          "executable_snapshots": 609,
+          "first_damage": null,
+          "first_target": 49832.10052606,
+          "hindsight_best": [
+            67789,
+            50168.352538721,
+            23875
+          ],
+          "last_supported_recv": 50178.346157288,
+          "price_ceiling": 1035,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49834907300100895
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 49698.844506361,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23990,
+          "buy_recv": 50171.850324714,
+          "executable_snapshots": 682,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            12965,
+            50493.843707562,
+            24442
+          ],
+          "last_supported_recv": 50651.093922924,
+          "price_ceiling": 1020,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5020306049991632
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 24004,
+          "buy_recv": 50181.850572365,
+          "executable_snapshots": 668,
+          "first_damage": null,
+          "first_target": 50315.344965019,
+          "hindsight_best": [
+            16542,
+            50493.843707562,
+            24442
+          ],
+          "last_supported_recv": 50651.093922924,
+          "price_ceiling": 1020,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5020306049991632
+        }
+      },
+      "clock": 50171.595953529,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23895,
+          "buy_recv": 50181.850572365,
+          "executable_snapshots": 696,
+          "first_damage": 50485.846437695,
+          "first_target": null,
+          "hindsight_best": [
+            -4726,
+            50247.84534112,
+            23990
+          ],
+          "last_supported_recv": 50661.093792542,
+          "price_ceiling": 2165,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5053518089989666
+        },
+        "next_minute": {
+          "buy_packet": 23948,
+          "buy_recv": 50220.351300064,
+          "executable_snapshots": 643,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            14783,
+            50247.84534112,
+            23990
+          ],
+          "last_supported_recv": 50661.093792542,
+          "price_ceiling": 2165,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5053518089989666
+        },
+        "ten_seconds": {
+          "buy_packet": 23909,
+          "buy_recv": 50191.850345663,
+          "executable_snapshots": 682,
+          "first_damage": 50494.344909125,
+          "first_target": null,
+          "hindsight_best": [
+            -174,
+            50247.84534112,
+            23990
+          ],
+          "last_supported_recv": 50661.093792542,
+          "price_ceiling": 2165,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5053518089989666
+        }
+      },
+      "clock": 50181.599144351,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 24674,
+          "buy_recv": 50652.84382701,
+          "executable_snapshots": 659,
+          "first_damage": 50793.844820971,
+          "first_target": null,
+          "hindsight_best": [
+            -1974,
+            50687.095737358,
+            24724
+          ],
+          "last_supported_recv": 51131.591081885,
+          "price_ceiling": 1130,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5039142919995356
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 24688,
+          "buy_recv": 50662.622218831,
+          "executable_snapshots": 645,
+          "first_damage": 50820.605251408,
+          "first_target": null,
+          "hindsight_best": [
+            2253,
+            50687.095737358,
+            24724
+          ],
+          "last_supported_recv": 51131.591081885,
+          "price_ceiling": 1130,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5039142919995356
+        }
+      },
+      "clock": 50652.094996177,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 24595,
+          "buy_recv": 50664.099625684,
+          "executable_snapshots": 656,
+          "first_damage": null,
+          "first_target": 50823.600119118,
+          "hindsight_best": [
+            57622,
+            50943.347048985,
+            24974
+          ],
+          "last_supported_recv": 51143.349439369,
+          "price_ceiling": 1715,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49139122199994745
+        },
+        "next_minute": {
+          "buy_packet": 24646,
+          "buy_recv": 50700.347660028,
+          "executable_snapshots": 605,
+          "first_damage": null,
+          "first_target": 50767.094862501,
+          "hindsight_best": [
+            70953,
+            50943.347048985,
+            24974
+          ],
+          "last_supported_recv": 51143.349439369,
+          "price_ceiling": 1715,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49139122199994745
+        },
+        "ten_seconds": {
+          "buy_packet": 24609,
+          "buy_recv": 50674.098044051,
+          "executable_snapshots": 642,
+          "first_damage": null,
+          "first_target": 50823.600119118,
+          "hindsight_best": [
+            56647,
+            50943.347048985,
+            24974
+          ],
+          "last_supported_recv": 51143.349439369,
+          "price_ceiling": 1715,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49139122199994745
+        }
+      },
+      "clock": 50663.840830591,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 25339,
+          "buy_recv": 51135.345172553,
+          "executable_snapshots": 679,
+          "first_damage": null,
+          "first_target": 51227.345925663,
+          "hindsight_best": [
+            44483,
+            51481.095371071,
+            25814
+          ],
+          "last_supported_recv": 51614.593326057,
+          "price_ceiling": 670,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2501834430004237
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 25353,
+          "buy_recv": 51145.345685701,
+          "executable_snapshots": 665,
+          "first_damage": null,
+          "first_target": 51227.345925663,
+          "hindsight_best": [
+            44808,
+            51481.095371071,
+            25814
+          ],
+          "last_supported_recv": 51614.593326057,
+          "price_ceiling": 670,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2501834430004237
+        }
+      },
+      "clock": 51134.8435095,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 25258,
+          "buy_recv": 51148.346151103,
+          "executable_snapshots": 666,
+          "first_damage": 51243.094777473,
+          "first_target": null,
+          "hindsight_best": [
+            -5409,
+            51149.350252794,
+            25259
+          ],
+          "last_supported_recv": 51627.60245107,
+          "price_ceiling": 2390,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4917477279959712
+        },
+        "next_minute": {
+          "buy_packet": 25305,
+          "buy_recv": 51180.351172525,
+          "executable_snapshots": 619,
+          "first_damage": 51419.098923259,
+          "first_target": null,
+          "hindsight_best": [
+            -3420,
+            51181.350187714,
+            25307
+          ],
+          "last_supported_recv": 51627.60245107,
+          "price_ceiling": 2390,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4917477279959712
+        },
+        "ten_seconds": {
+          "buy_packet": 25274,
+          "buy_recv": 51159.345724965,
+          "executable_snapshots": 650,
+          "first_damage": 51244.599258229,
+          "first_target": null,
+          "hindsight_best": [
+            -3450,
+            51159.847087061,
+            25275
+          ],
+          "last_supported_recv": 51627.60245107,
+          "price_ceiling": 2390,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4917477279959712
+        }
+      },
+      "clock": 51148.094198798,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 26024,
+          "buy_recv": 51618.59859568,
+          "executable_snapshots": 698,
+          "first_damage": 51768.34991727,
+          "first_target": null,
+          "hindsight_best": [
+            5797,
+            51667.098161398,
+            26099
+          ],
+          "last_supported_recv": 52096.844954996,
+          "price_ceiling": 1225,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.9999448360031238
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 26040,
+          "buy_recv": 51628.600600214,
+          "executable_snapshots": 682,
+          "first_damage": 51779.845387529,
+          "first_target": null,
+          "hindsight_best": [
+            8399,
+            51667.098161398,
+            26099
+          ],
+          "last_supported_recv": 52096.844954996,
+          "price_ceiling": 1225,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.9999448360031238
+        }
+      },
+      "clock": 51617.844899832,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 25927,
+          "buy_recv": 51629.600571799,
+          "executable_snapshots": 707,
+          "first_damage": null,
+          "first_target": 51779.595816544,
+          "hindsight_best": [
+            21986,
+            51962.096491021,
+            26415
+          ],
+          "last_supported_recv": 52109.097771155,
+          "price_ceiling": 1420,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2479834240002674
+        },
+        "next_minute": {
+          "buy_packet": 25969,
+          "buy_recv": 51660.356264704,
+          "executable_snapshots": 664,
+          "first_damage": null,
+          "first_target": 51743.094898652,
+          "hindsight_best": [
+            31415,
+            51962.096491021,
+            26415
+          ],
+          "last_supported_recv": 52109.097771155,
+          "price_ceiling": 1420,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2479834240002674
+        },
+        "ten_seconds": {
+          "buy_packet": 25942,
+          "buy_recv": 51640.592234307,
+          "executable_snapshots": 692,
+          "first_damage": null,
+          "first_target": 51773.356038029,
+          "hindsight_best": [
+            23286,
+            51962.096491021,
+            26415
+          ],
+          "last_supported_recv": 52109.097771155,
+          "price_ceiling": 1420,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2479834240002674
+        }
+      },
+      "clock": 51629.345754579,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 26726,
+          "buy_recv": 52100.096264697,
+          "executable_snapshots": 684,
+          "first_damage": null,
+          "first_target": 52560.358380286,
+          "hindsight_best": [
+            13941,
+            52561.8455786,
+            27388
+          ],
+          "last_supported_recv": 52579.340509078,
+          "price_ceiling": 1000,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2613455570026417
+        },
+        "next_minute": {
+          "buy_packet": 26784,
+          "buy_recv": 52140.354401212,
+          "executable_snapshots": 626,
+          "first_damage": null,
+          "first_target": 52279.347194844,
+          "hindsight_best": [
+            23695,
+            52561.8455786,
+            27388
+          ],
+          "last_supported_recv": 52579.340509078,
+          "price_ceiling": 1000,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2613455570026417
+        },
+        "ten_seconds": {
+          "buy_packet": 26740,
+          "buy_recv": 52110.09714108,
+          "executable_snapshots": 670,
+          "first_damage": null,
+          "first_target": 52312.347168904,
+          "hindsight_best": [
+            17517,
+            52561.8455786,
+            27388
+          ],
+          "last_supported_recv": 52579.340509078,
+          "price_ceiling": 1000,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2613455570026417
+        }
+      },
+      "clock": 52099.601854635,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 26638,
+          "buy_recv": 52111.846281041,
+          "executable_snapshots": 689,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            10274,
+            52157.595759563,
+            26702
+          ],
+          "last_supported_recv": 52590.593832578,
+          "price_ceiling": 1650,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.252697812000406
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 52110.84653039,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 27412,
+          "buy_recv": 52581.341450308,
+          "executable_snapshots": 670,
+          "first_damage": null,
+          "first_target": 52989.846887731,
+          "hindsight_best": [
+            16839,
+            52991.376151456,
+            27990
+          ],
+          "last_supported_recv": 53059.35189939,
+          "price_ceiling": 1145,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7383338069994352
+        },
+        "next_minute": {
+          "buy_packet": 27468,
+          "buy_recv": 52620.355943056,
+          "executable_snapshots": 614,
+          "first_damage": null,
+          "first_target": 52989.846887731,
+          "hindsight_best": [
+            21391,
+            52991.376151456,
+            27990
+          ],
+          "last_supported_recv": 53059.35189939,
+          "price_ceiling": 1145,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7383338069994352
+        },
+        "ten_seconds": {
+          "buy_packet": 27425,
+          "buy_recv": 52591.840196211,
+          "executable_snapshots": 657,
+          "first_damage": null,
+          "first_target": 52989.846887731,
+          "hindsight_best": [
+            18139,
+            52991.376151456,
+            27990
+          ],
+          "last_supported_recv": 53059.35189939,
+          "price_ceiling": 1145,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7383338069994352
+        }
+      },
+      "clock": 52580.090233197,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 27332,
+          "buy_recv": 52593.093474458,
+          "executable_snapshots": 650,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            6097,
+            52634.101309717,
+            27389
+          ],
+          "last_supported_recv": 53072.352017832,
+          "price_ceiling": 1385,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4881753999943612
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 52592.840193232,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28093,
+          "buy_recv": 53067.351835358,
+          "executable_snapshots": 688,
+          "first_damage": null,
+          "first_target": 53103.356778958,
+          "hindsight_best": [
+            58992,
+            53470.348796293,
+            28672
+          ],
+          "last_supported_recv": 53545.850730514,
+          "price_ceiling": 1265,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5002674419956747
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 53066.350997956,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 27984,
+          "buy_recv": 53073.353463456,
+          "executable_snapshots": 663,
+          "first_damage": 53205.097101151,
+          "first_target": null,
+          "hindsight_best": [
+            -5234,
+            53074.350735147,
+            27985
+          ],
+          "last_supported_recv": 53552.599988357,
+          "price_ceiling": 1240,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5010638540043146
+        },
+        "next_minute": {
+          "buy_packet": 28023,
+          "buy_recv": 53100.352969321,
+          "executable_snapshots": 624,
+          "first_damage": 53216.609458787,
+          "first_target": null,
+          "hindsight_best": [
+            -5531,
+            53101.35125008,
+            28024
+          ],
+          "last_supported_recv": 53552.599988357,
+          "price_ceiling": 1240,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5010638540043146
+        },
+        "ten_seconds": {
+          "buy_packet": 27999,
+          "buy_recv": 53084.347503363,
+          "executable_snapshots": 648,
+          "first_damage": 53210.097215726,
+          "first_target": null,
+          "hindsight_best": [
+            -4242,
+            53086.347052459,
+            28002
+          ],
+          "last_supported_recv": 53552.599988357,
+          "price_ceiling": 1240,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5010638540043146
+        }
+      },
+      "clock": 53073.101052211,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28785,
+          "buy_recv": 53547.852352966,
+          "executable_snapshots": 694,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            6026,
+            54000.855489933,
+            29444
+          ],
+          "last_supported_recv": 54026.097875236,
+          "price_ceiling": 1845,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5047918109994498
+        },
+        "next_minute": {
+          "buy_packet": 28833,
+          "buy_recv": 53580.350183072,
+          "executable_snapshots": 646,
+          "first_damage": null,
+          "first_target": 53957.601583352,
+          "hindsight_best": [
+            23909,
+            54000.855489933,
+            29444
+          ],
+          "last_supported_recv": 54026.097875236,
+          "price_ceiling": 1845,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5047918109994498
+        },
+        "ten_seconds": {
+          "buy_packet": 28800,
+          "buy_recv": 53557.849361539,
+          "executable_snapshots": 678,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            10904,
+            54000.855489933,
+            29444
+          ],
+          "last_supported_recv": 54026.097875236,
+          "price_ceiling": 1845,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5047918109994498
+        }
+      },
+      "clock": 53546.602667047,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28648,
+          "buy_recv": 53553.600198629,
+          "executable_snapshots": 689,
+          "first_damage": 53911.355374022,
+          "first_target": null,
+          "hindsight_best": [
+            5560,
+            53725.099253851,
+            28887
+          ],
+          "last_supported_recv": 54033.104866458,
+          "price_ceiling": 655,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24499323700001696
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 53553.349859695,
+      "token": 11624962
+    }
+  ],
+  "p21": [
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 24223,
+          "buy_recv": 50401.343312338,
+          "executable_snapshots": 672,
+          "first_damage": null,
+          "first_target": 50822.097981156,
+          "hindsight_best": [
+            36866,
+            50828.595195457,
+            24826
+          ],
+          "last_supported_recv": 50880.352184333,
+          "price_ceiling": 1745,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.6478156669982127
+        },
+        "next_minute": {
+          "buy_packet": 24312,
+          "buy_recv": 50460.348311586,
+          "executable_snapshots": 583,
+          "first_damage": null,
+          "first_target": 50815.763598313,
+          "hindsight_best": [
+            45320,
+            50828.595195457,
+            24826
+          ],
+          "last_supported_recv": 50880.352184333,
+          "price_ceiling": 1745,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.6478156669982127
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 50401,
+      "token": 11624962
+    }
+  ],
+  "tick": [
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19135,
+          "buy_recv": 46802.836612492,
+          "executable_snapshots": 685,
+          "first_damage": 47045.8366777,
+          "first_target": null,
+          "hindsight_best": [
+            -5116,
+            46803.586721393,
+            19136
+          ],
+          "last_supported_recv": 47281.588727587,
+          "price_ceiling": 2600,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24925644600443775
+        },
+        "next_minute": {
+          "buy_packet": 19219,
+          "buy_recv": 46860.343596607,
+          "executable_snapshots": 601,
+          "first_damage": 47067.341138624,
+          "first_target": null,
+          "hindsight_best": [
+            -208,
+            46907.584281007,
+            19295
+          ],
+          "last_supported_recv": 47281.588727587,
+          "price_ceiling": 2600,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24925644600443775
+        },
+        "ten_seconds": {
+          "buy_packet": 19148,
+          "buy_recv": 46812.839371172,
+          "executable_snapshots": 672,
+          "first_damage": 47050.834498454,
+          "first_target": null,
+          "hindsight_best": [
+            -2183,
+            46821.345140408,
+            19161
+          ],
+          "last_supported_recv": 47281.588727587,
+          "price_ceiling": 2600,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24925644600443775
+        }
+      },
+      "clock": 46801.837984033,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19204,
+          "buy_recv": 46803.836576615,
+          "executable_snapshots": 688,
+          "first_damage": null,
+          "first_target": 47027.087014917,
+          "hindsight_best": [
+            108183,
+            47262.836737241,
+            19861
+          ],
+          "last_supported_recv": 47282.090308522,
+          "price_ceiling": 1990,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.49650444800499827
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 46802.58681297,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19894,
+          "buy_recv": 47283.094403051,
+          "executable_snapshots": 655,
+          "first_damage": null,
+          "first_target": 47319.343956861,
+          "hindsight_best": [
+            255174,
+            47531.092059865,
+            20237
+          ],
+          "last_supported_recv": 47762.342292644,
+          "price_ceiling": 3795,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4967175479978323
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 19909,
+          "buy_recv": 47293.092674754,
+          "executable_snapshots": 640,
+          "first_damage": null,
+          "first_target": 47317.84038567,
+          "hindsight_best": [
+            272082,
+            47531.092059865,
+            20237
+          ],
+          "last_supported_recv": 47762.342292644,
+          "price_ceiling": 3795,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.4967175479978323
+        }
+      },
+      "clock": 47282.839010192,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 19829,
+          "buy_recv": 47289.092120591,
+          "executable_snapshots": 662,
+          "first_damage": 47346.346424443,
+          "first_target": null,
+          "hindsight_best": [
+            -980,
+            47294.843072887,
+            19838
+          ],
+          "last_supported_recv": 47767.592477365,
+          "price_ceiling": 995,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7508587050033384
+        },
+        "next_minute": {
+          "buy_packet": 19897,
+          "buy_recv": 47340.342165694,
+          "executable_snapshots": 594,
+          "first_damage": 47526.340700716,
+          "first_target": null,
+          "hindsight_best": [
+            6835,
+            47767.091625515,
+            20490
+          ],
+          "last_supported_recv": 47767.592477365,
+          "price_ceiling": 995,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7508587050033384
+        },
+        "ten_seconds": {
+          "buy_packet": 19844,
+          "buy_recv": 47299.841855696,
+          "executable_snapshots": 647,
+          "first_damage": 47346.346424443,
+          "first_target": null,
+          "hindsight_best": [
+            -5198,
+            47300.341510924,
+            19845
+          ],
+          "last_supported_recv": 47767.592477365,
+          "price_ceiling": 995,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7508587050033384
+        }
+      },
+      "clock": 47288.34333607,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 20554,
+          "buy_recv": 47766.342279946,
+          "executable_snapshots": 677,
+          "first_damage": null,
+          "first_target": 47889.091385657,
+          "hindsight_best": [
+            115003,
+            47978.841258598,
+            20855
+          ],
+          "last_supported_recv": 48245.595413654,
+          "price_ceiling": 4065,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24393372999475105
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 20568,
+          "buy_recv": 47776.344012881,
+          "executable_snapshots": 663,
+          "first_damage": null,
+          "first_target": 47814.095623277,
+          "hindsight_best": [
+            120856,
+            47978.841258598,
+            20855
+          ],
+          "last_supported_recv": 48245.595413654,
+          "price_ceiling": 4065,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24393372999475105
+        }
+      },
+      "clock": 47765.839347384,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 20496,
+          "buy_recv": 47771.588276332,
+          "executable_snapshots": 695,
+          "first_damage": 47899.598652638,
+          "first_target": null,
+          "hindsight_best": [
+            -4220,
+            47773.83803681,
+            20500
+          ],
+          "last_supported_recv": 48249.593267906,
+          "price_ceiling": 975,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7469820240003173
+        },
+        "next_minute": {
+          "buy_packet": 20566,
+          "buy_recv": 47820.59325573,
+          "executable_snapshots": 625,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            15,
+            47833.590835841,
+            20585
+          ],
+          "last_supported_recv": 48249.593267906,
+          "price_ceiling": 975,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7469820240003173
+        },
+        "ten_seconds": {
+          "buy_packet": 20511,
+          "buy_recv": 47781.591109008,
+          "executable_snapshots": 680,
+          "first_damage": 47932.589893595,
+          "first_target": null,
+          "hindsight_best": [
+            -3564,
+            47782.089642928,
+            20512
+          ],
+          "last_supported_recv": 48249.593267906,
+          "price_ceiling": 975,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7469820240003173
+        }
+      },
+      "clock": 47770.34024993,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21238,
+          "buy_recv": 48250.590377071,
+          "executable_snapshots": 715,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            34999,
+            48433.594364275,
+            21508
+          ],
+          "last_supported_recv": 48729.846109746,
+          "price_ceiling": 5425,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24366259499947773
+        },
+        "next_minute": {
+          "buy_packet": 21317,
+          "buy_recv": 48300.346109882,
+          "executable_snapshots": 635,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            36950,
+            48433.594364275,
+            21508
+          ],
+          "last_supported_recv": 48729.846109746,
+          "price_ceiling": 5425,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24366259499947773
+        },
+        "ten_seconds": {
+          "buy_packet": 21252,
+          "buy_recv": 48260.589971362,
+          "executable_snapshots": 701,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            32397,
+            48433.594364275,
+            21508
+          ],
+          "last_supported_recv": 48729.846109746,
+          "price_ceiling": 5425,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24366259499947773
+        }
+      },
+      "clock": 48250.089772341,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21194,
+          "buy_recv": 48251.592607758,
+          "executable_snapshots": 673,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            8477,
+            48615.592079915,
+            21711
+          ],
+          "last_supported_recv": 48730.092333249,
+          "price_ceiling": 670,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.9980449350041454
+        },
+        "next_minute": {
+          "buy_packet": 21262,
+          "buy_recv": 48300.346109882,
+          "executable_snapshots": 604,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            8477,
+            48615.592079915,
+            21711
+          ],
+          "last_supported_recv": 48730.092333249,
+          "price_ceiling": 670,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.9980449350041454
+        },
+        "ten_seconds": {
+          "buy_packet": 21208,
+          "buy_recv": 48261.593520795,
+          "executable_snapshots": 659,
+          "first_damage": null,
+          "first_target": 48615.592079915,
+          "hindsight_best": [
+            9127,
+            48615.592079915,
+            21711
+          ],
+          "last_supported_recv": 48730.092333249,
+          "price_ceiling": 670,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.9980449350041454
+        }
+      },
+      "clock": 48251.090378184,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21960,
+          "buy_recv": 48734.858093589,
+          "executable_snapshots": 665,
+          "first_damage": 49138.593827912,
+          "first_target": 48807.098077576,
+          "hindsight_best": [
+            55934,
+            48807.098077576,
+            22055
+          ],
+          "last_supported_recv": 49213.103828468,
+          "price_ceiling": 4280,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7384695999935502
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 48733.842298068,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 21875,
+          "buy_recv": 48736.098611164,
+          "executable_snapshots": 670,
+          "first_damage": null,
+          "first_target": 49136.345464729,
+          "hindsight_best": [
+            20785,
+            49153.096732543,
+            22462
+          ],
+          "last_supported_recv": 49214.343936916,
+          "price_ceiling": 785,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.754468965002161
+        },
+        "next_minute": {
+          "buy_packet": 21936,
+          "buy_recv": 48780.352908728,
+          "executable_snapshots": 609,
+          "first_damage": null,
+          "first_target": 49067.347221416,
+          "hindsight_best": [
+            29239,
+            49153.096732543,
+            22462
+          ],
+          "last_supported_recv": 49214.343936916,
+          "price_ceiling": 785,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.754468965002161
+        },
+        "ten_seconds": {
+          "buy_packet": 21889,
+          "buy_recv": 48746.094910984,
+          "executable_snapshots": 656,
+          "first_damage": null,
+          "first_target": 49111.844009472,
+          "hindsight_best": [
+            22411,
+            49153.096732543,
+            22462
+          ],
+          "last_supported_recv": 49214.343936916,
+          "price_ceiling": 785,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.754468965002161
+        }
+      },
+      "clock": 48735.098405881,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 22548,
+          "buy_recv": 49216.350677922,
+          "executable_snapshots": 669,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            9729,
+            49391.092875101,
+            22791
+          ],
+          "last_supported_recv": 49695.351177451,
+          "price_ceiling": 965,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7428736400033813
+        },
+        "next_minute": {
+          "buy_packet": 22612,
+          "buy_recv": 49260.352284921,
+          "executable_snapshots": 604,
+          "first_damage": null,
+          "first_target": 49367.844060727,
+          "hindsight_best": [
+            18183,
+            49391.092875101,
+            22791
+          ],
+          "last_supported_recv": 49695.351177451,
+          "price_ceiling": 965,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7428736400033813
+        },
+        "ten_seconds": {
+          "buy_packet": 22564,
+          "buy_recv": 49226.350559764,
+          "executable_snapshots": 653,
+          "first_damage": null,
+          "first_target": 49377.843974938,
+          "hindsight_best": [
+            16557,
+            49391.092875101,
+            22791
+          ],
+          "last_supported_recv": 49695.351177451,
+          "price_ceiling": 965,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7428736400033813
+        }
+      },
+      "clock": 49216.094051091,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 22633,
+          "buy_recv": 49219.346636045,
+          "executable_snapshots": 669,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            15913,
+            49254.355122948,
+            22682
+          ],
+          "last_supported_recv": 49697.348390322,
+          "price_ceiling": 2955,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7479685120051727
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 49218.096358834,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23305,
+          "buy_recv": 49699.348983524,
+          "executable_snapshots": 694,
+          "first_damage": 49894.353087256,
+          "first_target": null,
+          "hindsight_best": [
+            9177,
+            49732.415862754,
+            23345
+          ],
+          "last_supported_recv": 50177.84438228,
+          "price_ceiling": 2460,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 1.0001240809942828
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 23317,
+          "buy_recv": 49709.352691474,
+          "executable_snapshots": 682,
+          "first_damage": 49900.852306623,
+          "first_target": null,
+          "hindsight_best": [
+            15029,
+            49732.415862754,
+            23345
+          ],
+          "last_supported_recv": 50177.84438228,
+          "price_ceiling": 2460,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 1.0001240809942828
+        }
+      },
+      "clock": 49698.844506361,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23232,
+          "buy_recv": 49705.355017623,
+          "executable_snapshots": 666,
+          "first_damage": null,
+          "first_target": 49832.10052606,
+          "hindsight_best": [
+            68759,
+            50181.599144351,
+            23894
+          ],
+          "last_supported_recv": 50183.846214238,
+          "price_ceiling": 1015,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 1.0047858609977993
+        },
+        "next_minute": {
+          "buy_packet": 23280,
+          "buy_recv": 49740.351584906,
+          "executable_snapshots": 618,
+          "first_damage": null,
+          "first_target": 49832.10052606,
+          "hindsight_best": [
+            70384,
+            50181.599144351,
+            23894
+          ],
+          "last_supported_recv": 50183.846214238,
+          "price_ceiling": 1015,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 1.0047858609977993
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 49704.851000099,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 24009,
+          "buy_recv": 50184.84980298,
+          "executable_snapshots": 681,
+          "first_damage": null,
+          "first_target": 50483.845083632,
+          "hindsight_best": [
+            15241,
+            50493.843707562,
+            24442
+          ],
+          "last_supported_recv": 50664.099625684,
+          "price_ceiling": 980,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.25666857499891194
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 50184.356294259,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 23905,
+          "buy_recv": 50189.846430198,
+          "executable_snapshots": 695,
+          "first_damage": 50494.344909125,
+          "first_target": null,
+          "hindsight_best": [
+            -2125,
+            50247.84534112,
+            23990
+          ],
+          "last_supported_recv": 50668.092909635,
+          "price_ceiling": 2125,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5080643010005588
+        },
+        "next_minute": {
+          "buy_packet": 23948,
+          "buy_recv": 50220.351300064,
+          "executable_snapshots": 652,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            14783,
+            50247.84534112,
+            23990
+          ],
+          "last_supported_recv": 50668.092909635,
+          "price_ceiling": 2125,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5080643010005588
+        },
+        "ten_seconds": {
+          "buy_packet": 23918,
+          "buy_recv": 50199.848337505,
+          "executable_snapshots": 681,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            6979,
+            50247.84534112,
+            23990
+          ],
+          "last_supported_recv": 50668.092909635,
+          "price_ceiling": 2125,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5080643010005588
+        }
+      },
+      "clock": 50188.600973936,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 24699,
+          "buy_recv": 50670.091893981,
+          "executable_snapshots": 658,
+          "first_damage": 50822.344877804,
+          "first_target": null,
+          "hindsight_best": [
+            3554,
+            50687.095737358,
+            24724
+          ],
+          "last_supported_recv": 51148.346151103,
+          "price_ceiling": 1050,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 1.0027919490021304
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 50669.348943052,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 24605,
+          "buy_recv": 50671.094082832,
+          "executable_snapshots": 656,
+          "first_damage": null,
+          "first_target": 50823.600119118,
+          "hindsight_best": [
+            57947,
+            50943.347048985,
+            24974
+          ],
+          "last_supported_recv": 51150.093747615,
+          "price_ceiling": 1710,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.25481417099945247
+        },
+        "next_minute": {
+          "buy_packet": 24646,
+          "buy_recv": 50700.347660028,
+          "executable_snapshots": 615,
+          "first_damage": null,
+          "first_target": 50767.094862501,
+          "hindsight_best": [
+            70953,
+            50943.347048985,
+            24974
+          ],
+          "last_supported_recv": 51150.093747615,
+          "price_ceiling": 1710,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.25481417099945247
+        },
+        "ten_seconds": {
+          "buy_packet": 24619,
+          "buy_recv": 50681.095707091,
+          "executable_snapshots": 642,
+          "first_damage": null,
+          "first_target": 50792.100291901,
+          "hindsight_best": [
+            67702,
+            50943.347048985,
+            24974
+          ],
+          "last_supported_recv": 51150.093747615,
+          "price_ceiling": 1710,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.25481417099945247
+        }
+      },
+      "clock": 50670.348561786,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 25360,
+          "buy_recv": 51150.350686161,
+          "executable_snapshots": 681,
+          "first_damage": null,
+          "first_target": 51227.345925663,
+          "hindsight_best": [
+            43832,
+            51481.095371071,
+            25814
+          ],
+          "last_supported_recv": 51629.345754579,
+          "price_ceiling": 680,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24878404199989745
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 51149.594538621,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 25274,
+          "buy_recv": 51159.345724965,
+          "executable_snapshots": 664,
+          "first_damage": 51244.599258229,
+          "first_target": null,
+          "hindsight_best": [
+            -3450,
+            51159.847087061,
+            25275
+          ],
+          "last_supported_recv": 51637.596946169,
+          "price_ceiling": 2300,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5016019500035327
+        },
+        "next_minute": {
+          "buy_packet": 25305,
+          "buy_recv": 51180.351172525,
+          "executable_snapshots": 633,
+          "first_damage": 51419.098923259,
+          "first_target": null,
+          "hindsight_best": [
+            -3420,
+            51181.350187714,
+            25307
+          ],
+          "last_supported_recv": 51637.596946169,
+          "price_ceiling": 2300,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5016019500035327
+        },
+        "ten_seconds": {
+          "buy_packet": 25288,
+          "buy_recv": 51169.351173189,
+          "executable_snapshots": 649,
+          "first_damage": 51287.843516449,
+          "first_target": null,
+          "hindsight_best": [
+            -4082,
+            51171.357148676,
+            25292
+          ],
+          "last_supported_recv": 51637.596946169,
+          "price_ceiling": 2300,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.5016019500035327
+        }
+      },
+      "clock": 51158.098548119,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 26050,
+          "buy_recv": 51634.852427306,
+          "executable_snapshots": 696,
+          "first_damage": 51779.845387529,
+          "first_target": null,
+          "hindsight_best": [
+            7423,
+            51667.098161398,
+            26099
+          ],
+          "last_supported_recv": 52114.097997514,
+          "price_ceiling": 1200,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.0011484159986139275
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 51634.09914593,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 25946,
+          "buy_recv": 51643.844852482,
+          "executable_snapshots": 707,
+          "first_damage": null,
+          "first_target": 51779.595816544,
+          "hindsight_best": [
+            22311,
+            51962.096491021,
+            26415
+          ],
+          "last_supported_recv": 52122.592760921,
+          "price_ceiling": 1415,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.002245271003630478
+        },
+        "next_minute": {
+          "buy_packet": 25969,
+          "buy_recv": 51660.356264704,
+          "executable_snapshots": 683,
+          "first_damage": null,
+          "first_target": 51743.094898652,
+          "hindsight_best": [
+            31415,
+            51962.096491021,
+            26415
+          ],
+          "last_supported_recv": 52122.592760921,
+          "price_ceiling": 1415,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.002245271003630478
+        },
+        "ten_seconds": {
+          "buy_packet": 25959,
+          "buy_recv": 51653.603827945,
+          "executable_snapshots": 694,
+          "first_damage": null,
+          "first_target": 51768.095931625,
+          "hindsight_best": [
+            25237,
+            51962.096491021,
+            26415
+          ],
+          "last_supported_recv": 52122.592760921,
+          "price_ceiling": 1415,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.002245271003630478
+        }
+      },
+      "clock": 51642.595006192,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 26748,
+          "buy_recv": 52115.097444045,
+          "executable_snapshots": 681,
+          "first_damage": null,
+          "first_target": 52312.347168904,
+          "hindsight_best": [
+            18818,
+            52561.8455786,
+            27388
+          ],
+          "last_supported_recv": 52594.348784226,
+          "price_ceiling": 925,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2475863110012142
+        },
+        "next_minute": {
+          "buy_packet": 26784,
+          "buy_recv": 52140.354401212,
+          "executable_snapshots": 645,
+          "first_damage": null,
+          "first_target": 52279.347194844,
+          "hindsight_best": [
+            23695,
+            52561.8455786,
+            27388
+          ],
+          "last_supported_recv": 52594.348784226,
+          "price_ceiling": 925,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2475863110012142
+        },
+        "ten_seconds": {
+          "buy_packet": 26762,
+          "buy_recv": 52125.102697876,
+          "executable_snapshots": 667,
+          "first_damage": null,
+          "first_target": 52287.595595216,
+          "hindsight_best": [
+            23045,
+            52561.8455786,
+            27388
+          ],
+          "last_supported_recv": 52594.348784226,
+          "price_ceiling": 925,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.2475863110012142
+        }
+      },
+      "clock": 52114.596370537,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 26657,
+          "buy_recv": 52124.843638887,
+          "executable_snapshots": 692,
+          "first_damage": 52508.097231422,
+          "first_target": null,
+          "hindsight_best": [
+            5072,
+            52157.595759563,
+            26702
+          ],
+          "last_supported_recv": 52604.346750398,
+          "price_ceiling": 1730,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.004902284999843687
+        },
+        "next_minute": {
+          "buy_packet": 26678,
+          "buy_recv": 52140.354401212,
+          "executable_snapshots": 671,
+          "first_damage": 52561.354398539,
+          "first_target": null,
+          "hindsight_best": [
+            6047,
+            52157.595759563,
+            26702
+          ],
+          "last_supported_recv": 52604.346750398,
+          "price_ceiling": 1730,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.004902284999843687
+        },
+        "ten_seconds": {
+          "buy_packet": 26671,
+          "buy_recv": 52134.847192417,
+          "executable_snapshots": 678,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            7673,
+            52157.595759563,
+            26702
+          ],
+          "last_supported_recv": 52604.346750398,
+          "price_ceiling": 1730,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.004902284999843687
+        }
+      },
+      "clock": 52124.351652683,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 27443,
+          "buy_recv": 52604.346750398,
+          "executable_snapshots": 671,
+          "first_damage": null,
+          "first_target": 52989.846887731,
+          "hindsight_best": [
+            20415,
+            52991.376151456,
+            27990
+          ],
+          "last_supported_recv": 53083.34765349,
+          "price_ceiling": 1090,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.0021229980047792196
+        },
+        "next_minute": {
+          "buy_packet": 27468,
+          "buy_recv": 52620.355943056,
+          "executable_snapshots": 646,
+          "first_damage": null,
+          "first_target": 52989.846887731,
+          "hindsight_best": [
+            21391,
+            52991.376151456,
+            27990
+          ],
+          "last_supported_recv": 53083.34765349,
+          "price_ceiling": 1090,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.0021229980047792196
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 52603.349776488,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 27352,
+          "buy_recv": 52607.097265858,
+          "executable_snapshots": 649,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            2520,
+            52634.101309717,
+            27389
+          ],
+          "last_supported_recv": 53085.351516935,
+          "price_ceiling": 1440,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7502114950038958
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "buy_packet": 27366,
+          "buy_recv": 52617.355548431,
+          "executable_snapshots": 635,
+          "first_damage": null,
+          "first_target": null,
+          "hindsight_best": [
+            3821,
+            52634.101309717,
+            27389
+          ],
+          "last_supported_recv": 53085.351516935,
+          "price_ceiling": 1440,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7502114950038958
+        }
+      },
+      "clock": 52606.10172843,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28116,
+          "buy_recv": 53084.347503363,
+          "executable_snapshots": 692,
+          "first_damage": null,
+          "first_target": 53118.351220743,
+          "hindsight_best": [
+            49237,
+            53470.348796293,
+            28672
+          ],
+          "last_supported_recv": 53563.850997716,
+          "price_ceiling": 1395,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24573835900082486
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 53084.096736075,
+      "token": 11624194
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28003,
+          "buy_recv": 53087.34888923,
+          "executable_snapshots": 662,
+          "first_damage": 53206.59740613,
+          "first_target": null,
+          "hindsight_best": [
+            -6515,
+            53088.094702252,
+            28004
+          ],
+          "last_supported_recv": 53565.609654912,
+          "price_ceiling": 1135,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7373975470036385
+        },
+        "next_minute": {
+          "buy_packet": 28023,
+          "buy_recv": 53100.352969321,
+          "executable_snapshots": 642,
+          "first_damage": 53216.609458787,
+          "first_target": null,
+          "hindsight_best": [
+            -5531,
+            53101.35125008,
+            28024
+          ],
+          "last_supported_recv": 53565.609654912,
+          "price_ceiling": 1135,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7373975470036385
+        },
+        "ten_seconds": {
+          "buy_packet": 28019,
+          "buy_recv": 53097.346015757,
+          "executable_snapshots": 646,
+          "first_damage": 53215.104186515,
+          "first_target": null,
+          "hindsight_best": [
+            -6834,
+            53098.346296265,
+            28020
+          ],
+          "last_supported_recv": 53565.609654912,
+          "price_ceiling": 1135,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7373975470036385
+        }
+      },
+      "clock": 53086.347052459,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28669,
+          "buy_recv": 53568.596376224,
+          "executable_snapshots": 689,
+          "first_damage": 53836.597809098,
+          "first_target": null,
+          "hindsight_best": [
+            683,
+            53725.099253851,
+            28887
+          ],
+          "last_supported_recv": 54047.101712815,
+          "price_ceiling": 730,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24650021600245964
+        },
+        "next_minute": {
+          "buy_packet": 28686,
+          "buy_recv": 53580.350183072,
+          "executable_snapshots": 671,
+          "first_damage": 53836.597809098,
+          "first_target": null,
+          "hindsight_best": [
+            358,
+            53725.099253851,
+            28887
+          ],
+          "last_supported_recv": 54047.101712815,
+          "price_ceiling": 730,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24650021600245964
+        },
+        "ten_seconds": {
+          "buy_packet": 28682,
+          "buy_recv": 53577.599263254,
+          "executable_snapshots": 676,
+          "first_damage": 53838.098970436,
+          "first_target": null,
+          "hindsight_best": [
+            1008,
+            53725.099253851,
+            28887
+          ],
+          "last_supported_recv": 54047.101712815,
+          "price_ceiling": 730,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.24650021600245964
+        }
+      },
+      "clock": 53567.348213031,
+      "token": 11624962
+    },
+    {
+      "arms": {
+        "immediate": {
+          "buy_packet": 28818,
+          "buy_recv": 53570.848094395,
+          "executable_snapshots": 693,
+          "first_damage": null,
+          "first_target": 53954.350170649,
+          "hindsight_best": [
+            25535,
+            54000.855489933,
+            29444
+          ],
+          "last_supported_recv": 54049.099090995,
+          "price_ceiling": 1545,
+          "status": "LATER_BID",
+          "tail_gap_seconds": 0.7489750210006605
+        },
+        "next_minute": {
+          "status": "ENTRY_NONFILL"
+        },
+        "ten_seconds": {
+          "status": "ENTRY_NONFILL"
+        }
+      },
+      "clock": 53569.848066016,
+      "token": 11624194
+    }
+  ]
+}
