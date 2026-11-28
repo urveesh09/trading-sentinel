@@ -1,5 +1,29 @@
 # Shared expiry replay handover
 
+## Extension 2026-11-28: parity underlying and last-print buy stress (EN574)
+
+Opt-in additions for [EN574](../2026-11-28-expiry-en574/PLAN.md):
+`cp_underlying.py`, `bar_snapshot.mixed_snapshot`,
+`BarRules.no_better_than_last`, a recorded decision close audited by
+`audit_bars`, `BarView.parity` and `BarView.minute_index`, session dispatch in
+`workflow.py`, and `test_cp_underlying.py`. See the engine guide.
+
+Verified in Dev on base 0f00576a (tester checks; **no validator verdict**):
+
+* `unittest test_engine test_bars` 30 OK before and after;
+  `test_cp_underlying` 11 OK. They cover leg age and zero volume, strike
+  eligibility and tie, later-bar independence of U, 09:16 and minute-bar
+  visibility, the prospective flag, copy-only repeatable snapshots, refusal of
+  a native 1 s index, the stress in both dispatcher and audit, an unchanged
+  native default and the workflow path.
+* Quote parity 24 books / 256 orders and raw parity 401 chunks / 158,831
+  packets pass before and after.
+* Trade-bar identity: every locally retained EN564 F/G/H native book (3,816
+  books, 27,659 orders) rebuilt by `observations`/`book` equals the saved JSON
+  before and after, same digest `0560cd26eb7cc6b811e2c6ca005abd29...`.
+* Freezes made before this change bind the old engine file hashes. Verify
+  those studies from their own commits.
+
 Dev research on branch codex/production-correction-hedge-p0. The parent of
 this work was 585b022f. See git log for this package's delivery commit.
 The [plan](PLAN.md) covers scope and rollback. To run a family, follow

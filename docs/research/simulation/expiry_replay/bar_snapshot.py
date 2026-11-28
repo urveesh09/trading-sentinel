@@ -48,6 +48,51 @@ def snapshot(source, target, sessions, native, *, allow_prospective=False, spot_
     return digest(target)
 
 
+def mixed_snapshot(source, target, underlying, day, *, exposure="EXPOSED", allow_prospective=False):
+    """Copy one expiry's 1 s option rows and that day's one-minute index rows.
+
+    Rows move by INSERT ... SELECT inside SQLite, so no price passes through
+    Python. Only row counts per kind are read back, which is all that a sealed
+    cohort may reveal. A native 1 s index is never copied.
+    """
+    target = permitted(target)
+    if target.exists():
+        raise FileExistsError(target.name)
+    if underlying not in ("NIFTY", "SENSEX") or date.fromisoformat(day).isoformat() != day:
+        raise ValueError("Expected a dated NIFTY or SENSEX session")
+    allow_session(SimpleNamespace(underlying=underlying, date=day, exposure=exposure), allow_prospective)
+    fields = "kind, underlying, expiry, strike, opt, interval, datetime, open, high, low, close, volume"
+    window = (underlying, day, day + " 23:59:59")
+    tmp = None
+    try:
+        with NamedTemporaryFile(dir=target.parent, delete=False) as handle:
+            tmp = Path(handle.name)
+        with closing(sqlite3.connect(tmp.resolve().as_uri(), uri=True)) as db:
+            db.execute("ATTACH DATABASE ? AS src", (Path(source).resolve().as_uri() + "?mode=ro",))
+            with db:
+                db.execute("""CREATE TABLE main.candles (
+                    kind TEXT, underlying TEXT, expiry TEXT, strike REAL, opt TEXT, interval TEXT,
+                    datetime TEXT, open REAL, high REAL, low REAL, close REAL, volume REAL,
+                    PRIMARY KEY(kind, underlying, expiry, strike, opt, interval, datetime))""")
+                db.execute(f"INSERT INTO main.candles SELECT {fields} FROM src.candles"
+                           " WHERE kind='option' AND underlying=? AND expiry=? AND interval='1second'"
+                           " AND datetime>=? AND datetime<=? ORDER BY strike, opt, datetime",
+                           (underlying, day, day, day + " 23:59:59"))
+                db.execute(f"INSERT INTO main.candles SELECT {fields} FROM src.candles"
+                           " WHERE kind='index' AND underlying=? AND expiry='' AND strike=0 AND opt=''"
+                           " AND interval='1minute' AND datetime>=? AND datetime<=? ORDER BY datetime",
+                           window)
+                counts = dict(db.execute("SELECT kind, count(*) FROM main.candles GROUP BY kind"))
+                if not counts.get("option") or not counts.get("index"):
+                    raise ValueError(f"Missing option seconds or minute index for {underlying} {day}")
+            db.execute("DETACH DATABASE src")
+        os.link(tmp, target)
+    finally:
+        if tmp is not None:
+            tmp.unlink()
+    return digest(target), counts
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--source", required=True, type=Path)

@@ -143,10 +143,38 @@ These are declared experiment settings.
 }
 ```
 
+## Parity underlying for minute-index expiries (opt-in)
+
+For an expiry with one-second option bars but only a one-minute index, use the
+`breeze-parity-u-v1` session format. Build its mixed snapshot with
+`bar_snapshot.mixed_snapshot(source, target, underlying, day)`: it copies that
+expiry's 1 s option rows and the day's one-minute index rows inside SQLite and
+refuses an existing target. The manifest has the same fields as a native bar
+session, with `native_seconds` 1, `availability_lag` 1 and no future. A
+`PROSPECTIVE` snapshot or tape needs the explicit prospective flag.
+
+* `view.spot` is U(e) = K + CE - PE from positive-volume closes aged 0 or 1 s.
+  It is **close-only**: open, high and low are None and it cannot be
+  aggregated. U(e) is visible from e+1.
+* `view.parity` gives the strike, the 09:15 one-minute index open in paise and
+  the two strike-K tokens from 09:16:00; before that it is None.
+* `view.minute_index` is the one-minute index token. Ask for it at width 60;
+  a bar is visible only after its end plus the lag.
+* The tape refuses any other row, so a native 1 s index cannot reach a policy.
+  Parity and native sessions cannot share a study.
+
+`"bar_rules": {"feature_seconds": 1, "slippage_ticks": 1,
+"no_better_than_last": true}` opts into the buy stress: the fill is the higher
+of the next-open proxy and the decision close rounded up to the tick plus
+slippage. Above the ceiling, the next eligible bar within the TTL is tried,
+else nonfill. Sales are unchanged. With that rule, or on a parity tape, every
+attempt records `decision_close`, and `audit_bars` rebuilds both. It works on
+native-width bars only. Without it, native ledgers are unchanged.
+
 ## Verification and data status
 
 ```powershell
-python -B -W error::RuntimeWarning -m unittest "$m.test_engine" "$m.test_bars"
+python -B -W error::RuntimeWarning -m unittest "$m.test_engine" "$m.test_bars" "$m.test_cp_underlying"
 python -B -W error::RuntimeWarning -m "$m.parity"
 python -B -W error::RuntimeWarning -m "$m.raw_parity"
 ```

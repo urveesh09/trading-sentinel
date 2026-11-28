@@ -13,10 +13,19 @@ class BarRules:
     feature_seconds: int
     slippage_ticks: int
     full_bins: bool = True
+    # Opt-in buy stress: never fill better than the decision close plus slippage.
+    no_better_than_last: bool = False
 
     def __post_init__(self):
         if type(self.slippage_ticks) is not int or self.slippage_ticks < 1 or type(self.full_bins) is not bool:
             raise ValueError("Bar proxies need one or more slippage ticks and a coverage rule")
+        if type(self.no_better_than_last) is not bool:
+            raise ValueError("The no-better-than-last-print rule is on or off")
+
+
+def records_decision_close(tape, rules):
+    """Opt-in: attempts keep the leg close known at the decision clock."""
+    return rules.no_better_than_last or getattr(tape, "record_decision_close", False)
 
 
 def bar_cues(tape, enter, rules, *, period, phase=0, first=None):
@@ -75,6 +84,9 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
         raise ValueError("Trade bars support one lot and whole sales without quote controls")
     if cfg.delay + tape.spec.native_seconds > cal.last_sale - cal.flat:
         raise ValueError("Bar liquidation needs arrival and next-open headroom")
+    records = records_decision_close(tape, rules)
+    if records and rules.feature_seconds != tape.spec.native_seconds:
+        raise ValueError("Decision closes need native-width feature bars")
     bank = Ledger(cfg.opening, cfg.allowance, "FIFO_LOT", 1, fee.fixed, fee.label, tape.spec.underlying)
     if exit_policy is not None and filled_exit_policy is not None:
         raise ValueError("Choose a single bar exit callback contract")
@@ -112,11 +124,15 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
                        ttl=expiry, limit=intent.limit, lots=1, result="NONFILL")
         if intent.entry_deadline is not None:
             attempt.update(entry_deadline=intent.entry_deadline, anchor=anchor)
+        if records:
+            attempt["decision_close"] = visible.close
+        last_print = (price_proxy(visible.close, tick, rules.slippage_ticks, True)
+                      if rules.no_better_than_last else 0)
         trace.append(attempt)
         for i, bar in tape.openings(intent.token, arrival, expiry):
             if bar.start <= clock:
                 continue
-            buy = price_proxy(bar.open, tick, rules.slippage_ticks, True)
+            buy = max(price_proxy(bar.open, tick, rules.slippage_ticks, True), last_print)
             if buy <= intent.limit:
                 break
             if cfg.fill_mode == "first_packet":

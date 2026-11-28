@@ -224,6 +224,17 @@ class BarView:
         return self._tape.spec.tick_paise
 
     @property
+    def parity(self):
+        """Strike and opening reference of a parity-underlying tape, from 09:16. Else None."""
+        reveal = getattr(self._tape, "reveal_parity", None)
+        return None if reveal is None else reveal(self.clock)
+
+    @property
+    def minute_index(self):
+        """The 60 s index token of a parity-underlying tape, else None."""
+        return getattr(self._tape, "minute", None)
+
+    @property
     def options(self):
         return MappingProxyType({t: MappingProxyType(m) for t, m in self._tape.options.items()
                                  if self._tape.registration[t] <= self.clock})

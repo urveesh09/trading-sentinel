@@ -1,3 +1,8 @@
+<!-- EN574_ENGINE -->
+## EN574 engine extension: parity underlying and last-print buy stress (Dev only)
+
+The shared expiry engine has an opt-in put-call-parity underlying (U = K + CE - PE, close-only) built from copy-only mixed snapshots, plus an opt-in no-better-than-last-print buy rule with an audited decision close. [Plan](research/simulation/2026-11-28-expiry-en574/PLAN.md), [engine checkpoint](research/simulation/expiry_replay/CHECKPOINT.md). Tester checks: 30 old and 11 new tests, quote and raw parity, and 3,816 retained EN564 trade-bar books identical before and after. No validator verdict; no runtime, setting, push or deployment change.
+
 <!-- EN574_PLANNER -->
 ## Claude-reviewed next-ten expiry plan: EN574–EN583
 

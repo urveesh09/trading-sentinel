@@ -16,6 +16,7 @@ import numpy as np
 from .audit import audit, audit_bars
 from .bar_replay import BarRules, bar_cues, simulate
 from .bars import BarSession, BarTape
+from .cp_underlying import FORMAT as PARITY_FORMAT, ParityBarTape, ParitySession
 from .engine import Settings, decisions, replay
 from .evidence import Session, Tape
 
@@ -63,6 +64,19 @@ def committed(path):
         raise ValueError(f"Commit the exact freeze before scoring: {name}")
 
 
+def read_session(path):
+    kind = read(path).get("format")
+    if kind == PARITY_FORMAT:
+        return ParitySession.read(path)
+    return (BarSession if kind == "breeze-sqlite-v1" else Session).read(path)
+
+
+def tape_class(session):
+    if isinstance(session, ParitySession):
+        return ParityBarTape
+    return BarTape if isinstance(session, BarSession) else Tape
+
+
 def plan_at(path):
     path = permitted(path)
     row = read(path)
@@ -74,13 +88,14 @@ def plan_at(path):
             or any(not name or "|" in name for name in row["arms"])):
         raise ValueError("Declare a family, dated sessions and named arms")
     manifests = [permitted(path.parent / name) for name in row["sessions"]]
-    sessions = [(p, (BarSession if read(p).get("format") == "breeze-sqlite-v1" else Session).read(p))
-                for p in manifests]
+    sessions = [(p, read_session(p)) for p in manifests]
     ids = [(s.underlying, s.date) for _, s in sessions]
     if len(ids) != len(set(ids)):
         raise ValueError("Duplicate sessions cannot supply independent evidence")
     if len({isinstance(spec, BarSession) for _, spec in sessions}) != 1:
         raise ValueError("Use separate studies for received depth and trade bars")
+    if len({isinstance(spec, ParitySession) for _, spec in sessions}) != 1:
+        raise ValueError("Use separate studies for a parity underlying and a native index")
     return path, row, sessions
 
 
@@ -157,7 +172,7 @@ def execute(plan, *, count=False, allow_prospective=False):
     results = {}
     for _, session in sessions:
         bars = isinstance(session, BarSession)
-        tape = (BarTape if bars else Tape)(session, allow_prospective=allow_prospective)
+        tape = tape_class(session)(session, allow_prospective=allow_prospective)
         coverage = tape.coverage() if count else None
         for arm_name, arm in row["arms"].items():
             fee_add = arm.get("fee_add", 0)

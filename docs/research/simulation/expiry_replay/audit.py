@@ -191,8 +191,19 @@ def audit_bars(tape, settings, rules, row):
     cal = tape.spec.calendar
     fills = {(o["key"], o["side"]): o for o in row["orders"]}
     require(len(fills) == len(row["orders"]), "Trade bars can fill only one lot per side")
+    stressed = rules.no_better_than_last
+    records = stressed or getattr(tape, "record_decision_close", False)
+    require(not records or rules.feature_seconds == tape.spec.native_seconds,
+            "Decision closes need native-width feature bars")
     for attempt in row["trace"]:
         token, clock = attempt["token"], attempt["decision"]
+        if records:
+            # Rebuilt from native rows, without the view used by the dispatcher.
+            known = [bar for bar in tape.raw[token] if bar.end <= clock - tape.spec.availability_lag]
+            require(bool(known) and attempt.get("decision_close") == known[-1].close,
+                    "Recorded decision close differs from the latest completed close")
+        else:
+            require("decision_close" not in attempt, "Decision close recorded without its opt-in rule")
         deadline = attempt.get("entry_deadline")
         last_entry = min(attempt["arrival"] + settings.ttl, cal.flat)
         if deadline is not None:
@@ -216,6 +227,10 @@ def audit_bars(tape, settings, rules, row):
                 rounding = ROUND_CEILING if buy else ROUND_FLOOR
                 shift = rules.slippage_ticks if buy else -rules.slippage_ticks
                 price = (int(raw_ticks.to_integral_value(rounding=rounding)) + shift) * tick
+                if buy and stressed:
+                    last_ticks = (Decimal(str(attempt["decision_close"])) * 100 / tick).to_integral_value(
+                        rounding=ROUND_CEILING)
+                    price = max(price, (int(last_ticks) + rules.slippage_ticks) * tick)
                 if 0 < price and (not buy or price <= attempt["limit"]):
                     expected = index, bar.start, price * fee.lot
                     break
