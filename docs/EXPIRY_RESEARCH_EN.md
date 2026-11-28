@@ -1,3 +1,18 @@
+<!-- EN553_DELIVERY49 -->
+## Ten-family received-depth research delivery
+
+Completed ten separate family result commits in docs/research/simulation/2026-11-28-expiry-en553. The manifest binds
+all ten, two pre-score freezes and 5,664 independently reconciled order rows.
+Six new and 95 prior mechanics tests pass. Plain EN527 retest earned positive
+net with one lot and full supported size at both delays on November 17, the
+sole exposed receipt date. Confirmed EN541 boundary failure helped EN524
+re-entry but reduced EN527 gains. Morning confirmation was inactive and
+whole-position liquidation fit every observed sale. No repeatability claim.
+
+Use the study REPORT and CHECKPOINT, raw family ledgers and delivery49.json.
+The atlas was regenerated and still indexes 315 runtime modules. Dev
+research only. No settings, migration, Production change, push or deploy.
+
 <!-- EN542_RESULT49 -->
 ## EN542 received-depth follow-up result
 

@@ -4,7 +4,20 @@ Read current AGENTS.md and the four root guides before trusting this snapshot.
 Changes go to `C:/Users/Urveesh/Desktop/trading-sentinel`; Production at
 `C:/Users/Urveesh/Desktop/Production_Trading-sentinel` is not an experiment folder.
 
-## Next ten proposed after delivery0e3cd1fb
+## Latest ten-family received-depth delivery
+
+The [results](../../research/simulation/2026-11-28-expiry-en553/REPORT.md)
+and [checkpoint](../../research/simulation/2026-11-28-expiry-en553/CHECKPOINT.md)
+close the ten-family study from 12922aa4. Ten local family commits preserve all
+scores and inactive arms. November 17 NIFTY is the sole exposed receipt date.
+EN527 plain retest gained at both modeled delays, both sizes and +₹5/order.
+EN541's confirmed boundary exit helped EN524 re-entry but reduced plain
+retest gains. No supported general trailing or watchlist improvement.
+The 95 predecessor and six new mechanics tests pass; 5,664 order rows
+reconcile. Keep the two mechanism leads distinct and the reserved days
+unopened. No successor, push or deployment.
+
+## Historical proposal after delivery0e3cd1fb
 
 [Review and next-ten plan](../../research/simulation/2026-11-28-expiry-next-ten/README.md):
 seven priority and two partial questions resume their old IDs; only EN553

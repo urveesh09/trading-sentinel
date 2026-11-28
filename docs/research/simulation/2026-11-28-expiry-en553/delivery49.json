@@ -1,0 +1,175 @@
+{
+  "families": {
+    "EN522": {
+      "audit": {
+        "books": 16,
+        "orders": 32
+      },
+      "commit": "a23e164c99ab47e9dde2e8f5b3120361e8861d74",
+      "files": {
+        "EN522-Q.json": "e8fd8717c1dcde92da2d1fff02b1b3565233a22d",
+        "EN522.md": "2454b9e51b804677d5896b5a4f0ea86f9a5b31a2"
+      }
+    },
+    "EN524": {
+      "audit": {
+        "books": 48,
+        "orders": 368
+      },
+      "commit": "1be7d5a268c07ecf43873880de89278d8024385a",
+      "files": {
+        "EN524-Q.json": "d9e38972f3b2166b85902ac0758f8a6ccc6c033b",
+        "EN524.md": "420654da0f4a477757ffd59ce0659b52c65ddbc2"
+      }
+    },
+    "EN525": {
+      "audit": {
+        "books": 48,
+        "orders": 324
+      },
+      "commit": "23f670ea9f24cb82d4c8fba1769a255ed5305196",
+      "files": {
+        "EN525-Q.json": "f3401d9c566f95381a973990d451bc17263742e4",
+        "EN525.md": "bedd30b11ff4fa27e1acfb6b6ce6bf17b3b433ba"
+      }
+    },
+    "EN527": {
+      "audit": {
+        "books": 48,
+        "orders": 460
+      },
+      "commit": "2f3ba4f2b2efb8116035c9f359dbdad28b2d80e5",
+      "files": {
+        "EN527-Q.json": "7ac366b3c3157d63d23a464e2b9cd64fdfac644c",
+        "EN527.md": "b032fcedd9b3930241f73bd50957751dfbd7ae67"
+      }
+    },
+    "EN529": {
+      "audit": {
+        "books": 432,
+        "orders": 1392
+      },
+      "commit": "5999b2693f4d4eb733dedc61236f7453589dc9d0",
+      "files": {
+        "EN529-Q.json": "270243322bea9f08668f9f6d45a36b5dbfa09294",
+        "EN529.md": "7e22d34fdbc2770537b4bb320e7c55ca13d6c7e3"
+      }
+    },
+    "EN536": {
+      "audit": {
+        "books": 96,
+        "orders": 304
+      },
+      "commit": "0880a7a0273011939e92e80351ab3b5c3caa0333",
+      "files": {
+        "EN536-Q.json": "7475bc646445f05143baba314dd167e7d302b157",
+        "EN536.md": "17eba5f0b79c5e8f6aa4b0ce34cae67c3b1205a8"
+      }
+    },
+    "EN538": {
+      "audit": {
+        "books": 228,
+        "orders": 456
+      },
+      "commit": "699e93b1ffd197dbfc95b03437c10051a9a510d3",
+      "files": {
+        "EN538-Q.json": "35a2d8ce99d0ce7f801373b0756c415795625294",
+        "EN538.md": "f266a89517b27696c5a1053fcbbe95c6d844403e"
+      }
+    },
+    "EN541": {
+      "audit": {
+        "books": 420,
+        "orders": 1416
+      },
+      "commit": "e7e9a254073a2337c2e22ef4fd7a751e2011c624",
+      "files": {
+        "EN541-Q.json": "7f0be7240a8d2a07c9878d8a3d4cc88f57ff3206",
+        "EN541.md": "a6231032d5d397161c61567c17d97712330caa10"
+      }
+    },
+    "EN542": {
+      "audit": {
+        "books": 216,
+        "orders": 672
+      },
+      "commit": "c7001c4ca9755b5068fb8a278f8636c8fbebe8d1",
+      "files": {
+        "EN542-Q.json": "53879569648afaa1451e7f8d15d39aab2a268cde",
+        "EN542.md": "8f2d322114e7dbec9fdf1b38cd9d3b9eca7dbba8"
+      }
+    },
+    "EN553": {
+      "audit": {
+        "books": 24,
+        "orders": 240
+      },
+      "commit": "e14a684ec502ab7e05980374d68efb48f75948aa",
+      "files": {
+        "EN553-Q.json": "31ae569d0099bd29ebc182457e583d3be894081e",
+        "EN553.md": "a64d46a59dabd142510e82d21408e4dd0ea4e197"
+      }
+    }
+  },
+  "freezer_commits": {
+    "entry": "7ebbd524",
+    "exit": "9538b6c3"
+  },
+  "model_scope": "One exposed received-depth expiry. Offline Dev only.",
+  "proposal": "12922aa4",
+  "settings": {
+    "arrival_seconds": {
+      "adverse": 3.0,
+      "ordinary": 0.25
+    },
+    "date": "2026-11-17",
+    "exposed": true,
+    "extra_fixed_paise": 500,
+    "families": [
+      "EN553",
+      "EN522",
+      "EN524",
+      "EN525",
+      "EN527"
+    ],
+    "inputs": {
+      "exported_manifest": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec",
+      "instruments": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+      "packet": "54f6bcf9f1fa9e35bd56ffee397c57f5b949a5517304f9a092110b10e2e3f5e7"
+    },
+    "locked_thesis": "EN525 rejection for midpoint factorial; EN524 fade/reentry for boundary",
+    "lot_units": 65,
+    "opening_paise": 3000000,
+    "position": "FIFO confirmed principal; profits quarantined; 50 percent sweep when flat",
+    "session_risk_paise": 1000000,
+    "size_profiles": [
+      "one",
+      "full"
+    ],
+    "tariff": {
+      "base": {
+        "buy_rate": 0.0004504351799999995,
+        "fixed": 2360,
+        "sell_rate": 0.0019204351800000553
+      },
+      "extra_fee": {
+        "buy_rate": 0.0004504351799999995,
+        "fixed": 2860,
+        "sell_rate": 0.0019204351800000553
+      }
+    }
+  },
+  "summary_files": {
+    "CHECKPOINT.md": "e0d25a372c82c43d610d3c4b11d565b1361d3fb8",
+    "REPORT.md": "85c08c49d0248777b7dd850c0b604a6cc0fbf2ed",
+    "attribution.json": "a02a47164d550ebcfc0699809df9087be58c9df2",
+    "compare49.py": "3e43908d9f87888b015dc54510b392712104487b",
+    "deliver49.py": "d6692d878f18376f1a169621ca0a95b5f5e65b10",
+    "witness.json": "edbcb8035d5c58fc24e68b6b81a306cb68680522",
+    "witness49.py": "067f99fcc9a1168dbe334d3a47c2513fe7019539"
+  },
+  "tests": {
+    "new": 6,
+    "prior": 95
+  }
+}

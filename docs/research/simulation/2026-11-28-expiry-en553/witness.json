@@ -1,0 +1,43 @@
+{
+  "alias": {
+    "EN529:bid:spread": {
+      "different": 0,
+      "paired": 84
+    },
+    "EN538:trail_friction:noise": {
+      "different": 0,
+      "paired": 76
+    },
+    "EN542:whole:early": {
+      "different": 0,
+      "paired": 42
+    },
+    "EN542:whole:incremental": {
+      "different": 0,
+      "paired": 42
+    },
+    "EN542:whole:sliced": {
+      "different": 0,
+      "paired": 42
+    }
+  },
+  "p21_matched_control": {
+    "adverse": {
+      "buy_packet": 24228,
+      "buy_premium": 111475,
+      "c0_net": 32644,
+      "native_net": 14803
+    },
+    "ordinary": {
+      "buy_packet": 24223,
+      "buy_premium": 109200,
+      "c0_net": 31351,
+      "native_net": 23242
+    }
+  },
+  "retest_entry_witnesses": {
+    "break": 48,
+    "retest": 48,
+    "retest_bid": 48
+  }
+}
