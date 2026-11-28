@@ -1,3 +1,16 @@
+## EN518 Reactive rise and first dip (2026-11-28)
+
+One-sided price changes on a real bid can still produce churn after crossing
+the spread. On November 17 the one-tick rise/first-dip rule earned gross
+−₹84.50 / −₹97.50 before fees, then net −₹387.46 / −₹349.22 (ordinary/adverse).
+Two-spread entry gave −₹362.00 / −₹349.22. The P21-context restriction also
+lost, −₹188.26 / −₹313.11. Friction-sized entry and retreat gave +₹638.26 /
++₹479.02, on six and four closed campaigns. This is one exposed expiry.
+The same-cue C0 controls gave +₹563.49 / −₹1,102.07 with changed subsequent
+entries, illustrating management interaction. Costs, failed attempts,
+packet witnesses and order clocks are retained separately. No booked
+campaign had unresolved exposure.
+
 ## EN517 Fixed-feature reaction clocks (2026-11-28)
 
 The archived P21 cue was available at 14:00:01. A one-second phase-zero
