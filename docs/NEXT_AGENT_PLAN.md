@@ -1,3 +1,19 @@
+<!-- EN554_FOUNDATION50 -->
+## EN554-EN563 execution: foundation freeze (research only)
+
+Study docs/research/simulation/2026-11-28-expiry-en554/ implements the
+reviewed PROPOSAL-R2 (SHA256 5db3913c...) in new files: a dated NIFTY
+received-depth adapter, EN527 source port with serialized episode fields, a
+parameterized book port with the registered variants, a second-path rule
+witness, an independent audit, a synthetic cadence harness and 28 tests.
+RULES.md is the executable freeze with the five R2 clarifications.
+Plan slice and gates: PLAN.md there. Parity (byte-identical November 17
+EN527 ledgers) must pass and be committed before any count or money stage.
+No new count or score yet. No runtime code, setting, migration, data
+acquisition, Production change, push or deployment. Reserved November 19
+SENSEX and November 23 NIFTY stay unopened. Atlas regenerated: 315 runtime
+modules, no change (research files under docs/ are not indexed).
+
 <!-- EN554_PLANNER50 -->
 ## Claude-reviewed next-ten expiry proposal
 
