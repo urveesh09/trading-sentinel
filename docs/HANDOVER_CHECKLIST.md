@@ -1,3 +1,16 @@
+## EN547 effective P21 cap propagation (2026-11-28)
+
+Candidate money and selection now reach the chooser, reserve and native
+minute initial/add consumers. The full ordinary NIFTY replay funded ten call
+and nine put initial orders, including six late initials above three lots.
+Its largest order was 23 lots. NIFTY half produced three paid adds above
+three lots per scenario. Published-rate legacy comparisons stay frozen.
+Opening cash can fall below the prior permanent floors. There is a
+₹10,000 maximum modeled session commitment including fees and pending buys.
+No revised labels, candidate portfolio or faster P21 integration were
+scored. The documented first two budget starts failed in validation before
+accepted results; the v3 score preserves the same scope.
+
 ## EN546 shared-session P21 allocation (2026-11-28)
 
 Full and half candidate allocations now flow through one confirmed FIFO
