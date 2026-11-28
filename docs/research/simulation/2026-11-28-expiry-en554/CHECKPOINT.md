@@ -73,7 +73,30 @@ manifest.json}. Hashes are in foundation-freeze.json settings.
 - [x] Family money freezes (family-freeze-*.json): REF + 23 new policies,
       288 planned records (limits 24 new / 300). EN557-C and EN563 have no
       money freeze.
+- [x] Shared reference commit dd43eaf2 (REF-Q.json; 144 audited orders).
 - [ ] Scores and verification per family (one results commit each).
+
+## Verifier correction (after scoring started)
+
+money554.verify (inside the family freezes) looked up every cue's original
+limit in a table holding only episodes that returned. EN555-C fires on six
+episodes without a return, so verification raised KeyError after EN555-Q.json
+was written and before any audit receipt. Scorer and outputs are unaffected.
+Frozen files were not edited. verify554.py (version 2) takes original limits
+from the independent break detection; otherwise it runs the same checks. It
+verifies EN555 onward. REF-audit.json was produced by the frozen verifier.
+
+## Money results (rupees, one exposed expiry; base / pure+5 / adaptive+5 in the Q files)
+
+Plain retest reference (base): one lot 1,961.45 / 1,968.08 (0.25s / 3s);
+full 11,023.39 / 9,607.01. First break (archived): one 499.19 / -289.97;
+full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
+-996.48; full -7,796.73 / -5,977.62.
+
+| Arm | one 0.25s / 3s | full 0.25s / 3s | pure+5 and adaptive+5 | notes |
+| --- | --- | --- | --- | --- |
+| EN555-B reclaim | -16.17 / 517.72 | -2,203.62 / 2,123.04 | one -76.17 / 487.72 both; full pure -149.68 / 2,093.04 (1 intent refused at higher reserve), adaptive -2,126.51 / 2,093.04 | below reference in every base book; on common one-lot episodes dearer on 7/7 at 0.25s; direction positive at C0 exit on only 2/7 at 0.25s |
+| EN555-C band touch | 1,625.95 / 1,564.62 | 12,117.14 / 14,749.69 | one 1,565.95 / 1,504.62 pure, 1,611.36 / 1,504.62 adaptive; full 12,057.14 / 14,689.69 both | below reference at one lot, above at full size (size/path effect, not price); common one-lot episodes mostly dearer and lower net than A |
 - [ ] Attribution, delivery manifest, validator.
 
 ## Pre-freeze fixture corrections (no scored output existed)

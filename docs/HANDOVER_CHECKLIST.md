@@ -1,3 +1,16 @@
+<!-- EN555_RESULT50 -->
+## EN555 result: reclaim and band-touch entries (one exposed expiry)
+
+Reclaim above K (EN555-B) was below plain retest in every base book: one lot
+-16.17 / 517.72 rupees at 0.25s / 3s against 1,961.45 / 1,968.08, and it paid
+more on all seven common one-lot episodes at 0.25s. Band touch (EN555-C) was
+below at one lot (1,625.95 / 1,564.62) and above at full size (12,117.14 /
+14,749.69); on identical episodes it was usually dearer. No arm is a
+successor or a reversal of EN30's fresh null. Audit: 386 order rows on two
+paths, 152 exit decisions and 144 cue rules rebuilt (EN555-Q.json).
+The frozen verifier had a lookup defect for band cues without a return;
+verify554.py (v2) corrects only that check. Scores unchanged.
+
 <!-- EN554_REFERENCE50 -->
 ## EN554-EN563 shared plain-retest reference records
 
