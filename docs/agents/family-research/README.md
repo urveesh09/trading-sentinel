@@ -66,3 +66,6 @@ definitions being rolled back. Keep unrelated personal agents and files.
 The roles have no private credentials or magical market access. They inherit
 the launching session's tools and permissions. Neither paper profits, a review
 verdict nor static configuration checks establish a profitable successor.
+
+**EN slot history:** [EN_LESSONS.md](EN_LESSONS.md) (hand-written good/bad and do-not-repeat list) and
+[EN_REGISTRY.md](EN_REGISTRY.md) (one generated line per EN slot; regenerate with `build_en_registry.py`).
