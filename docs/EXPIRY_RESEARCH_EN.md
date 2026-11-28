@@ -1,3 +1,10 @@
+<!-- EN542_RESULT49 -->
+## EN542 received-depth follow-up result
+
+Whole and sliced exits aliased on 42 matched purchases. Restart and unresolved inventory exercised in fixtures.
+See docs/research/simulation/2026-11-28-expiry-en553/EN542.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN541_RESULT49 -->
 ## EN541 received-depth follow-up result
 
