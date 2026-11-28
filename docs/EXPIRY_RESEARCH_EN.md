@@ -1,3 +1,10 @@
+<!-- EN538_RESULT49 -->
+## EN538 received-depth follow-up result
+
+The friction and prior-noise allowances were order aliases and worsened the activated full-size matches.
+See docs/research/simulation/2026-11-28-expiry-en553/EN538.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN536_RESULT49 -->
 ## EN536 received-depth follow-up result
 
