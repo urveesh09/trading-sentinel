@@ -1,3 +1,14 @@
+<!-- EN559_RESULT50 -->
+## EN559 result: looser adverse boundary still hurts plain retest
+
+EN559-C (edge minus K, never tighter than the return) cost less than the
+archived return-price exit B on identical buys but remained below C0: one lot
+-1,067.19 / -1,125.58 rupees paired (B -1,693.24 / -1,514.83); full
+-2,877.21 / -2,569.05 (B -6,717.82 / -4,774.80). Whole books also trail C0.
+It saved two losses and cut two recoveries per book. No missing-quote holds.
+Post-hoc single-date diagnostic; it licenses no transfer to P21 or EN524.
+EN559-Q.json: 336 audited order rows, 96 paired books.
+
 <!-- EN558_RESULT50 -->
 ## EN558 result: contract routes are expression, not edge (one exposed expiry)
 

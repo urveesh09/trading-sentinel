@@ -104,6 +104,16 @@ full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
 | EN558-ATM | 2,296.20 / 2,800.28 | 7,136.43 / 6,682.77 (max 4 lots) | one pure 2,236.20 / 2,740.28; adaptive 2,236.20 / 3,743.72 | one lot above reference but about 2.3x the premium risk per lot (peak 3,680-4,090 vs 2,245-2,252); full size under equal room below reference by 3,886.96 / 2,924.24 |
 | EN558-ITM1 | 1,842.06 / 1,777.17 | 2,913.98 / 3,173.66 (max 2 lots) | one pure 1,782.06 / 1,717.17; adaptive 1,782.06 / 1,717.17 | below reference at one lot and full |
 
+| EN559-C adverse boundary | 872.60 / 866.24 | 7,535.48 / 6,689.94 | one 812.60 / 806.24 both; full 7,475.48 / 6,629.94 both | whole books below C0 reference by 1,088.85 / 1,101.84 (one) and 3,487.91 / 2,917.07 (full) |
+
+EN559 paired identical buys (base fee, delta against C0, 0.25s / 3s): C one
+lot -1,067.19 / -1,125.58, full -2,877.21 / -2,569.05 (2 losses saved, 2
+recoveries cut, 2 unchanged per book); reused EN541 B: one -1,693.24 /
+-1,514.83, full -6,717.82 / -4,774.80 (3 cut). C mainly spares the first
+campaign's winner that B cut; both cut the 48900 and 49380 recoveries. No
+missing-quote holds: all 16 non-exits of 48 frozen purchases never saw an
+index receipt beyond level C during the hold. Post-hoc, one-date.
+
 EN558 decomposition (EN558-decomposition.json, added after scoring,
 descriptive): net per 100 premium deployed, one-lot 0.25s whole book: OTM
 28.6, ATM 17.1, ITM1 7.2; full 0.25s: 26.5, 16.5, 7.8. One-lot reset cohort
