@@ -1,3 +1,6 @@
+<!-- EN569_RESULT -->
+The paired EN569 NIFTY failure-reversal arm beat original direction at both base arrivals. Three-tick slippage at .25s makes it negative. SENSEX paired evidence remains below the gate.
+
 <!-- EN568_RESULT -->
 EN568 trend-conditioned NIFTY retests earned modest positive base totals. Both become losses without their best two dates. The complementary stream lost in all six scenarios.
 
