@@ -9,7 +9,7 @@ from unittest.mock import patch
 from common46 import HERE, ROUND44, ROUND45, freeze, guard, read, write, sha
 import economics45 as E
 from contracts47 import session_allowance, intent_allowance
-from economics43 import timed_plans, old_risk
+from economics43 import bridge, oracle, timed_plans
 from intent44 import market_plans
 from signals22 import D
 
@@ -79,7 +79,7 @@ def simulate(t,sp,plans,arm,opening,limit,profile):
         return old_entry(tape,i,choice,context,entry,st=st)
     def cap(tape,i,st,raw,ignored):
         return room(st["bank"],fraction)
-    with (patch.object(engine.L4,"spec_of",lambda _:sp),E.P.scope(t,s,c),E.bridge(t,"FIFO_LOT",1),
+    with (patch.object(engine.L4,"spec_of",lambda _:sp),E.P.scope(t,s,c),bridge(t,"FIFO_LOT",1),
           patch.object(hook,"entry",bind),patch.object(hook,"plan_cap",cap),
           patch.object(hook,"sell_ready",lambda tape,i,state:engine.C24.open_minute(tape,i)<=914)):
         z=engine.run(t,s,E.P.F.signature(s),c.id,arm,opening/100,limit/100,planmap=timed_plans(plans))
@@ -90,7 +90,6 @@ def extract(t,sp,arm,opening,limit,profile,plans):
     bank=z["bank"]
     ledger=bank["ledger39"]
     journal=ledger.snapshot()
-    from economics43 import oracle
     assert oracle(journal["config"],journal["journal"])[0]==bank["cash"]
     slots={p["pid"]:p["j"] for g in z["groups"] for p in g["positions"]}
     orders=[]
@@ -179,11 +178,15 @@ def main(command,index=None):
             write(HERE/f"budget-counts-{idx}.json",report)
             print(idx,len(report),sum(z["thesis"] for z in report.values()),sum(z["legacy_map"] for z in report.values()),
                   sum(len(z["full_room"]) for z in report.values()),flush=True)
-        freeze("budget",[Path(__file__),HERE/"test_budget46.py",ROUND45/"economics45.py",ROUND44/"intent44.py",
+        tape,sp,_,_=next(panes("NIFTY"))
+        for profile in PROFILES:
+            z,bindings,skips=simulate(tape,sp,{},"ordinary",3_000_000,1_000_000,profile)
+            assert z["bank"]["cash"]==3_000_000 and not bindings and not skips
+        freeze("budget-v2",[Path(__file__),HERE/"test_budget46.py",ROUND45/"economics45.py",ROUND44/"intent44.py",
                Path(E.ENGINE.H29.__file__),Path(D.__file__),Path(D.A.P.__file__),
                HERE/"budget-counts-NIFTY.json",HERE/"budget-counts-SENSEX.json"],SETUP|dict(inputs=bound))
     else:
-        assert guard("budget")==SETUP|dict(inputs=read(ROUND45/"economics-v2-freeze.json")["settings"])
+        assert guard("budget-v2")==SETUP|dict(inputs=read(ROUND45/"economics-v2-freeze.json")["settings"])
         table=list(panes(index))
         report={}
         control=read(ROUND44/"_local"/f"economic-orders-{index}-P21.json")["lanes"]["RAW_UNITS|BASE"]
