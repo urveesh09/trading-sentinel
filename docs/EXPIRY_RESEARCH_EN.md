@@ -1,3 +1,10 @@
+<!-- EN541_RESULT49 -->
+## EN541 received-depth follow-up result
+
+Confirmed structural invalidation helped EN524 re-entry. Applying the same mechanism to EN527 reduced its gains.
+See docs/research/simulation/2026-11-28-expiry-en553/EN541.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN538_RESULT49 -->
 ## EN538 received-depth follow-up result
 
