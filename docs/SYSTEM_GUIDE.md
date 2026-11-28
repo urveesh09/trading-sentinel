@@ -1,3 +1,14 @@
+<!-- SHARED_EXPIRY_REPLAY -->
+## Shared offline expiry replay
+
+Family studies can reuse the engine in docs/research/simulation/expiry_replay.
+It reads sealed Sentinel depth or sealed Breeze trade bars, supports event and
+1/10/60-second decisions, and shares a separately audited cash and risk ledger.
+Keep quote and bar-proxy results separate. Start with the package README and
+CHECKPOINT. Verified 27 mechanics tests, 24 archived parity books and raw
+recorder parity. Dev research only. No runtime, configuration, migration,
+Production change, push or deployment.
+
 <!-- EN554_CONTROLLER50 -->
 ## EN554-EN563 controller checks; validation still pending (2026-11-28)
 No family has a family-validator verdict: batch A's relay ended without one and

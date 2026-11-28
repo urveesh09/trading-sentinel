@@ -18,11 +18,12 @@ date, and wrote about 5,000 new lines of per-round scripts. Work this way instea
    do not build a money harness. Run the count-only gate, record
    UNDERPOWERED/DATA_BLOCKED with the counts, and move on. Single-date money
    results are diagnostics, never family verdicts.
-2. **Reuse, don't re-read.** Import the predecessor round's adapter, book, money,
-   audit and delivery modules by path and extend them with small new modules.
-   Copy a file only to change frozen behavior, and record that in the freeze.
-   Read a predecessor file only for the function you need (grep, then
-   offset/limit). Never read whole ledgers, archives or prior reports.
+2. **Reuse the shared engine.** Start with the [offline expiry replay engine](../../research/simulation/expiry_replay/README.md)
+   for compatible one-campaign studies. Supply dated evidence, clock settings and
+   a small policy module. Use actual Sentinel received depth for quote execution
+   or a separately labeled Breeze trade-bar proxy for 1s, 10s or minute testing.
+   Use pinned predecessor code for exact archival controls and unsupported
+   contracts. Read only the relevant functions and retain existing freezes.
 3. **Read narrowly at start.** Read the governing proposal, its resolution,
    the predecessor CHECKPOINT's resume section and this playbook. Read
    CURRENT_STATE, INHERITANCE and the root guides by grep for the
