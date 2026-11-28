@@ -1,3 +1,14 @@
+## EN537 Loss-check cadence on a matched purchase (2026-11-28)
+
+For the same P21 contract and buy fills under the C0 pilot, minute-first
+executable mark, fresh bid and two-observation stop checking have identical
+orders within each arrival scenario. Every sale is the elapsed hold exit.
+The net returns are ₹313.51 ordinary and ₹326.44 adverse. The one reached
+position in each lane did not activate a loss exit under any policy.
+This answers the C0 activation question. The exact native P21 loss-only
+overlay with additions is not measured. There is no evidence of loss saved
+or recovery cut from this cash result.
+
 ## EN523 No-pullback continuation (2026-11-28)
 
 From 12-minute received-sample histories, raw E03.2 supplies one C0 cue
