@@ -1,0 +1,301 @@
+{
+  "deployed": false,
+  "families": {
+    "EN516": {
+      "reason": "Raw E03.2 predicates and P21 waterfall on retained minute replay.",
+      "result_commit": "5f33545c9ab6164954749f88b28e2c879bcf37ef",
+      "status": "DIAGNOSTIC"
+    },
+    "EN517": {
+      "reason": "One fixed P21 cue, assumed schedules and C0. No broker stamps or live collector replay.",
+      "result_commit": "f7d26336d1cb5883e02f06ea68fe66476cd470d2",
+      "status": "SCOPED_PILOT"
+    },
+    "EN518": {
+      "reason": "Literal, spread and friction bid rules on one exposed received expiry.",
+      "result_commit": "97114c20a28291979dd265cf763c67836f6866a8",
+      "status": "SCOPED_PILOT"
+    },
+    "EN519": {
+      "reason": "Fixed-size and fee-efficient controls on the literal source.",
+      "result_commit": "f813f9f1d27f28e9d5496df0ed8bd39ee6b165ef",
+      "status": "SCOPED_PILOT"
+    },
+    "EN520": {
+      "reason": "Fixed-cue later bids and independent packet/cash witness; hindsight bound.",
+      "result_commit": "23998f895cf51a793b8ce393f3e3ba5618833df9",
+      "status": "DIAGNOSTIC"
+    },
+    "EN521": {
+      "reason": "Executable bid displacement/persistence/agreement and price controls. Repeated-book confirmation corrected and original preserved. One expiry.",
+      "result_commit": "672e1b9e56ca15180b6f95610440ee1ea33587c6",
+      "status": "SCOPED_PILOT"
+    },
+    "EN522": {
+      "reason": "The registered first pass spent its three distinct new-entry slots on EN518/521/523. Morning chooser and exit scope still need a dedicated freeze.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN523": {
+      "reason": "No-pullback and option confirmation under received C0; both lost here.",
+      "result_commit": "7d18986e913f5b251a02a6a86811404c8d1facb3",
+      "status": "SCOPED_PILOT"
+    },
+    "EN524": {
+      "reason": "No reversal score. First-pass new-entry scope filled.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN525": {
+      "reason": "No rejection book score. First-pass new-entry scope filled.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN526": {
+      "reason": "No new expansion vs premium study. First-pass new-entry scope filled.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN527": {
+      "reason": "No new retest study. First-pass new-entry scope filled.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN528": {
+      "reason": "One joined received Q expiry; no independent replenishment/payoff repeatability evidence.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN529": {
+      "reason": "Ask and LTP cue controls run with EN521. Comparative exit prices and microprice remain unopened.",
+      "result_commit": null,
+      "status": "PARTIAL_CONTROL_ONLY"
+    },
+    "EN530": {
+      "reason": "One same-expiry receipt day, no verified matched next-expiry residue panel.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN531": {
+      "reason": "No synchronized dated weighted constituent/sector receipt panel.",
+      "result_commit": null,
+      "status": "DATA_BLOCKED"
+    },
+    "EN532": {
+      "reason": "One matched received expiry; no separate multi-date repricing and arrival panel.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN533": {
+      "reason": "No official release receipt and earlier expected-value panel.",
+      "result_commit": null,
+      "status": "DATA_BLOCKED"
+    },
+    "EN534": {
+      "reason": "No independently trained and economically assessed native-source observations.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN535": {
+      "reason": "Continuation and rejection do not both have supported held-out labels.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN536": {
+      "reason": "EN518 same-cue C0 shows exit interaction. A broader management-crossed native library remains unopened.",
+      "result_commit": null,
+      "status": "PARTIAL_CONTROL_ONLY"
+    },
+    "EN537": {
+      "reason": "Matched P21 buy under C0. Exact P21 loss overlay with additions remains unopened.",
+      "result_commit": "e3f0b56171dc4e2ac4482f3ed9c49e8fd9a16cfb",
+      "status": "SCOPED_PILOT"
+    },
+    "EN538": {
+      "reason": "EN550 checks one fixed trail at each cadence; comparative noise-sized trail study remains unrun.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN539": {
+      "reason": "Multi-lot economics now exist, but no confirmed-cash recovery comparison with an eligible candidate was run.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN540": {
+      "reason": "No independent stressed stall/continuation payoff support.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN541": {
+      "reason": "Separate source-thesis invalidation comparison not run in first-pass loss-cadence work.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN542": {
+      "reason": "The Q dispatcher exercised a bounded walk and unresolved fixtures; no new retry/sweep/reprice arm scored.",
+      "result_commit": null,
+      "status": "UNOPENED_PRIORITY"
+    },
+    "EN543": {
+      "reason": "No independently calibrated candidate size support.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN544": {
+      "reason": "Native paid adds verified; marginal add with independent payoff support remains unopened.",
+      "result_commit": null,
+      "status": "SUPPORT_BLOCKED"
+    },
+    "EN545": {
+      "reason": "No supported active policy or shared incremental candidate beyond one-date leads.",
+      "result_commit": null,
+      "status": "PARENT_BLOCKED"
+    },
+    "EN546": {
+      "reason": "Two fixed profiles and one-lot control with actual shared-budget P21 M. Calibrated allocation unopened.",
+      "result_commit": "0526ecd40c38a5c10ac42e5c7d1c3b859f4ae02d",
+      "status": "SCOPED_REPLAY"
+    },
+    "EN547": {
+      "reason": "Native initial/add/late consumers reached on M. Portfolio, label and stress-specific consumers remain unopened.",
+      "result_commit": "c844cc4f56685aa5d4f4e27d5beadb04a85942e6",
+      "status": "DIAGNOSTIC"
+    },
+    "EN548": {
+      "reason": "Original, ATM and ITM expressions on one received P21 cue. Alternative routes do not fill.",
+      "result_commit": "c165966d6ae906515cf175cdf0ccbf4f42021060",
+      "status": "SCOPED_PILOT"
+    },
+    "EN549": {
+      "reason": "Same-feature dispatch and finer-crossing counts on native S.",
+      "result_commit": "73dc81a6b9c36a818405a1bc55d6ee272b9dcb72",
+      "status": "DIAGNOSTIC"
+    },
+    "EN550": {
+      "reason": "Identical initial P21 buys, S stop/trail test with adds off; no activation.",
+      "result_commit": "468b16e9e2118b57a64fafe9a5917e358a2286ce",
+      "status": "SCOPED_PILOT"
+    },
+    "EN551": {
+      "reason": "Same-input S resolution coverage. No cash in this lane.",
+      "result_commit": "bcd0d87be5179c05174d721da054feac000f3da9",
+      "status": "DIAGNOSTIC"
+    },
+    "EN552": {
+      "reason": "Budget-only is measured on M. A supported complete same-portfolio faster P21 path remains unproven.",
+      "result_commit": null,
+      "status": "PARENT_BLOCKED"
+    }
+  },
+  "files": {
+    ".gitattributes": "fcadb2cf97913f58a2523f535336e725c6b59d1f",
+    "ANATOMY_FREEZE.md": "953a13a8a4ae45190922bfda4b603f9be7c9a8f3",
+    "BUDGET_ATTRIBUTION.md": "e053e967657c5a0bb2b63fe4d5529dc19d110544",
+    "BUDGET_SECONDS_FREEZE.md": "f2f6d174a6c4097763ed51998d6e9af380fb6029",
+    "BUDGET_V2_FREEZE.md": "0c8fc70f662ff18418b1250e1ebf5a2cddcbc878",
+    "BUDGET_V3_FREEZE.md": "5c6af1605ef45c5b75eff33b0d5af8da3330385c",
+    "CHECKPOINT.md": "245239b9677052620b2b8d591cca1198de55b48d",
+    "CONTROL_FREEZE.md": "020b8e514d5fabe4c16e879fdd38d1b2c65db91b",
+    "DELIVERY_BANNER.md": "d7bccb7a5ef01e14fed90536aaa4f0b9dc62f1df",
+    "DISTINCT_FREEZE.md": "78fa0220e5c7577ae18638f7b896626c20399d1b",
+    "EN516.md": "9296be0e3121a11f221ef602f45b57a5a915e395",
+    "EN517-Q.json": "f8c9caf24aa045f603c32e0eda96444e336f6cbe",
+    "EN517.md": "95c9d4212a3b48d45466f30840445b18ee50869a",
+    "EN518-Q.json": "16eadae2a24f2cc3bd7943755a60406345ab3a7c",
+    "EN518.md": "1e8a3eb04a12182f9eda1ade059278168d7fe576",
+    "EN519-Q.json": "b6e9437929fed87a8262e2e3e570af5f72f71cd2",
+    "EN519.md": "473b9a27826e916fab69d093324115838061a13f",
+    "EN520-Q.json": "42398e1b9510b870561e34fae8b6089b66b9758f",
+    "EN520.md": "a410f2403c86db7a6e8166fa743dc692a845cf4f",
+    "EN521-Q.json": "0d43476224dae3bcfe292523f294e6d807f95a38",
+    "EN521-distinct-Q.json": "280b8a9f7d452f41b7c813f57f4b2dfbfcaa63ec",
+    "EN521.md": "2f1763014d3f282db1bf449f2e4fac7287692ba9",
+    "EN521_CORRECTION.md": "e8f76eefd2183c20d3125f38a777e4ac5fe7f294",
+    "EN523-Q.json": "1b514f44829b1f08efdb7e33c13fb93ab3556b58",
+    "EN523.md": "d7efd24a090c85b347b7d11522453cd71416c85f",
+    "EN537-Q.json": "966e4b02c6d6c7f407ad039485f7dc9423fddabe",
+    "EN537.md": "498ccf1cc1405311f48e65c9a21db23e0a29954e",
+    "EN546.md": "61abea2d5ce705aea201c22d434fe3580ffd4de5",
+    "EN547.md": "87b79a7d3c15a9132261b3a33133a86ca4ec70d1",
+    "EN548-Q.json": "c29f029e55c73806284ca5864e27a4535a0651ed",
+    "EN548.md": "53e84635b68f7ec8193210a72295fc1c0bf342b5",
+    "EN549.md": "3df1c2009ad47b977784c63ea58c0d4a5d718e50",
+    "EN550-S.json": "599aebb8fe7f82972c1becf4324af2986e9230d2",
+    "EN550.md": "2ef0c4541d84bc95e1448461c4561817d88cd497",
+    "EN551.md": "f66d1c2934763f74891ff66b6d1ecb0c71807168",
+    "EXPRESSION_FREEZE.md": "d67deba51669157bb256ca673ad0a797869d66ff",
+    "PLAN.md": "8463bfcc51a74d1ed6ed9ac6041462562cc08ffd",
+    "Q_FREEZE.md": "e84501e5b15629e2bfa432aecb5ef2d8387e26c6",
+    "REPORT.md": "e3c56985d8d99ed300ce7cfece91a750050d2625",
+    "SECOND_EXIT_FREEZE.md": "5d57619b1aceeb3b5b22e6270bf5d6240c2c8e1f",
+    "TESTING.md": "f04a01b8197ccdf4d8fb90322815fa6eb254e44b",
+    "anatomy-freeze.json": "e568ec18f8c7d99eefeea08364ac966d7eafc0d7",
+    "anatomy46.json": "1957516f63dd88824ac2a74fe7992b7f8fae70f5",
+    "anatomy46.py": "c49d202858ee5d6061a47cea2774c2aee87313df",
+    "budget-NIFTY-summary.json": "18334f24ad77abb2756052e0658fe2e3cf74f809",
+    "budget-SENSEX-summary.json": "a47f668f186a71fd7caf603b546945ea4a457168",
+    "budget-counts-NIFTY.json": "4aea19e3dfed9c8532ed6d1832a43f7e354488be",
+    "budget-counts-SENSEX.json": "b9be8a8dbb39720badc3784c807a474bd098aba4",
+    "budget-freeze.json": "fb7e2dde3a735e8895391b7b5fe355cf0af2fc6c",
+    "budget-v2-freeze.json": "65f0f19ecb6d6e3f6bd847778f75edcd36ee3691",
+    "budget-v3-freeze.json": "6ada6b11f6c3920c30f64686fa89f2a880d5dae7",
+    "budget46.py": "7155b710d3439b0c0b020bbc80f4654f9e6238c9",
+    "common46.py": "4faefae2a56d48ab9e149415b8b75909aa10a84d",
+    "controls-freeze.json": "08fdd94ea06c672b1bad960e7aa84ecf592b652c",
+    "controls46.json": "cb555c04473e4c1494eb3db75a9c6b5b6b15d798",
+    "controls46.py": "b16ae09e0da9368de746b7e5e1117bec17d06102",
+    "dispatch46.py": "fef0abab11814e8291bda248e0858017b4d28437",
+    "dispositions46.json": "46136f4881afef46a58569343fb404a42c934521",
+    "distinct-freeze.json": "de2b3bd302eaee9537a867f053bf706c43d10bb1",
+    "distinct46.py": "a7230f67e22c1808f6ccdb796807f899293df729",
+    "expression-freeze.json": "006bac5bcedd046cc7af69b88c5fe053c1f02eec",
+    "expression46.py": "4b5171e1b630997d812593d7c9cd957c3b31741c",
+    "manifest46.py": "28881964f530806b5df4274d11f809d88d2f4789",
+    "quotes46.py": "d9716b52de0b3c8d2c3c0249bd8d27a3701f82da",
+    "reactive-counts.json": "18a0c8d8ad74f0de24f7498793533202b09e767a",
+    "reactive-freeze.json": "d84504b1c977081c26d1a4051b9c0fadd3801674",
+    "reactive46.py": "2500727c2f0f3e74dd2ac74e8eccf95694dc6f04",
+    "second-exit-freeze.json": "3c203b28e34f524cfe0774b0128d18d9ce597456",
+    "second_exit46.py": "815c0cc9820694901c73cb895fb0a97f99b010a5",
+    "seconds-freeze.json": "81ee3f9228a446495e0ad23d3bf803bba0ddf2bb",
+    "seconds46.json": "fc4c310c9f03e033e95aec996ff266e2841bad94",
+    "seconds46.py": "365a733af9bb1337dfd72938cf10a90ecf63056a",
+    "test_budget46.py": "f69e807606da97c361fbd5e06525b8ef7280ea20",
+    "test_distinct46.py": "c90dc93c604eff5a36b62e60a14582c77d210893",
+    "test_reactive46.py": "e21261da206072b7fe1e41aa5195b8988a51dbe6",
+    "test_second_exit46.py": "57709a44440c15f0d35e08c59c55eb989df20bff",
+    "test_seconds46.py": "d411ff1aef5e76519a743bd8d648cfef6d6ae01f",
+    "tests46.py": "fe101835964d2cd9f9995aadc2e31ccc46188aec",
+    "verification46.json": "090f2b43a72465a9c6282fe6c369e265bc828e3b",
+    "verify46.py": "bfdcc36986f1f3cc7cab385acc08072f29752303"
+  },
+  "installed_agent_sha256": "68a138a689e17411f4c48ddf739772bc564ff8ce64aad7e2cb1d8b584797ff2e",
+  "prior_delivery_file_sha256": "b798d9bdc1c30e4b3beb8f5aac128f7879d11ca6aa1457741bbad9119b9d13a5",
+  "production_edit": false,
+  "proposal_contrast_max": 111,
+  "prospective_nominees": [],
+  "pushed": false,
+  "raw_budget_sha256": {
+    "NIFTY": "a5d9d012e91870079cfcab4535ad85c98c7cf2a56f4b3812faffd52e056a972c",
+    "SENSEX": "51d869d5eb9a3401c85bd58d914b66ba319759dc7a7afd07021215bbc58b7ff8"
+  },
+  "reserved_not_scored": [
+    "NIFTY|2026-11-23",
+    "SENSEX|2026-11-19"
+  ],
+  "runtime_edit": false,
+  "stage_commits": {
+    "anatomy": "c58282dc1b22afaf1ff538ec7ed588d85c53c478",
+    "budget": "6b4aeebc2ba5b50d2320819332b2c409d2266160",
+    "budget-v2": "79dcae7a5423f7e2299a38329f4eb4cadfec5d28",
+    "budget-v3": "02aa7cfee079010a42ab74c70aff8b233fbe1b7c",
+    "controls": "3206760d630d3c553afc029803b58135ad0a1785",
+    "distinct": "0fab31357d5fad5374ea4662a6d8bd6694f47b4d",
+    "expression": "be2a6f994f9e553e62d52e43c70c0a75079fddce",
+    "reactive": "435665102048fd707d6fec7c804106ea4dc5b3ea",
+    "second-exit": "81e51d22315786d0a927feffa7c6ec2e9d6fe98b",
+    "seconds": "6b4aeebc2ba5b50d2320819332b2c409d2266160"
+  },
+  "study": "EN516-552",
+  "test_commit_count": 14
+}

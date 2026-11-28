@@ -1,0 +1,150 @@
+{
+  "EN516": {
+    "status": "DIAGNOSTIC",
+    "reason": "Raw E03.2 predicates and P21 waterfall on retained minute replay."
+  },
+  "EN517": {
+    "status": "SCOPED_PILOT",
+    "reason": "One fixed P21 cue, assumed schedules and C0. No broker stamps or live collector replay."
+  },
+  "EN518": {
+    "status": "SCOPED_PILOT",
+    "reason": "Literal, spread and friction bid rules on one exposed received expiry."
+  },
+  "EN519": {
+    "status": "SCOPED_PILOT",
+    "reason": "Fixed-size and fee-efficient controls on the literal source."
+  },
+  "EN520": {
+    "status": "DIAGNOSTIC",
+    "reason": "Fixed-cue later bids and independent packet/cash witness; hindsight bound."
+  },
+  "EN521": {
+    "status": "SCOPED_PILOT",
+    "reason": "Executable bid displacement/persistence/agreement and price controls. Repeated-book confirmation corrected and original preserved. One expiry."
+  },
+  "EN522": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "The registered first pass spent its three distinct new-entry slots on EN518/521/523. Morning chooser and exit scope still need a dedicated freeze."
+  },
+  "EN523": {
+    "status": "SCOPED_PILOT",
+    "reason": "No-pullback and option confirmation under received C0; both lost here."
+  },
+  "EN524": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "No reversal score. First-pass new-entry scope filled."
+  },
+  "EN525": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "No rejection book score. First-pass new-entry scope filled."
+  },
+  "EN526": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "No new expansion vs premium study. First-pass new-entry scope filled."
+  },
+  "EN527": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "No new retest study. First-pass new-entry scope filled."
+  },
+  "EN528": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "One joined received Q expiry; no independent replenishment/payoff repeatability evidence."
+  },
+  "EN529": {
+    "status": "PARTIAL_CONTROL_ONLY",
+    "reason": "Ask and LTP cue controls run with EN521. Comparative exit prices and microprice remain unopened."
+  },
+  "EN530": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "One same-expiry receipt day, no verified matched next-expiry residue panel."
+  },
+  "EN531": {
+    "status": "DATA_BLOCKED",
+    "reason": "No synchronized dated weighted constituent/sector receipt panel."
+  },
+  "EN532": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "One matched received expiry; no separate multi-date repricing and arrival panel."
+  },
+  "EN533": {
+    "status": "DATA_BLOCKED",
+    "reason": "No official release receipt and earlier expected-value panel."
+  },
+  "EN534": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "No independently trained and economically assessed native-source observations."
+  },
+  "EN535": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "Continuation and rejection do not both have supported held-out labels."
+  },
+  "EN536": {
+    "status": "PARTIAL_CONTROL_ONLY",
+    "reason": "EN518 same-cue C0 shows exit interaction. A broader management-crossed native library remains unopened."
+  },
+  "EN537": {
+    "status": "SCOPED_PILOT",
+    "reason": "Matched P21 buy under C0. Exact P21 loss overlay with additions remains unopened."
+  },
+  "EN538": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "EN550 checks one fixed trail at each cadence; comparative noise-sized trail study remains unrun."
+  },
+  "EN539": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "Multi-lot economics now exist, but no confirmed-cash recovery comparison with an eligible candidate was run."
+  },
+  "EN540": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "No independent stressed stall/continuation payoff support."
+  },
+  "EN541": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "Separate source-thesis invalidation comparison not run in first-pass loss-cadence work."
+  },
+  "EN542": {
+    "status": "UNOPENED_PRIORITY",
+    "reason": "The Q dispatcher exercised a bounded walk and unresolved fixtures; no new retry/sweep/reprice arm scored."
+  },
+  "EN543": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "No independently calibrated candidate size support."
+  },
+  "EN544": {
+    "status": "SUPPORT_BLOCKED",
+    "reason": "Native paid adds verified; marginal add with independent payoff support remains unopened."
+  },
+  "EN545": {
+    "status": "PARENT_BLOCKED",
+    "reason": "No supported active policy or shared incremental candidate beyond one-date leads."
+  },
+  "EN546": {
+    "status": "SCOPED_REPLAY",
+    "reason": "Two fixed profiles and one-lot control with actual shared-budget P21 M. Calibrated allocation unopened."
+  },
+  "EN547": {
+    "status": "DIAGNOSTIC",
+    "reason": "Native initial/add/late consumers reached on M. Portfolio, label and stress-specific consumers remain unopened."
+  },
+  "EN548": {
+    "status": "SCOPED_PILOT",
+    "reason": "Original, ATM and ITM expressions on one received P21 cue. Alternative routes do not fill."
+  },
+  "EN549": {
+    "status": "DIAGNOSTIC",
+    "reason": "Same-feature dispatch and finer-crossing counts on native S."
+  },
+  "EN550": {
+    "status": "SCOPED_PILOT",
+    "reason": "Identical initial P21 buys, S stop/trail test with adds off; no activation."
+  },
+  "EN551": {
+    "status": "DIAGNOSTIC",
+    "reason": "Same-input S resolution coverage. No cash in this lane."
+  },
+  "EN552": {
+    "status": "PARENT_BLOCKED",
+    "reason": "Budget-only is measured on M. A supported complete same-portfolio faster P21 path remains unproven."
+  }
+}

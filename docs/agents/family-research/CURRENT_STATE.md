@@ -4,7 +4,26 @@ Read current AGENTS.md and the four root guides before trusting this snapshot.
 Changes go to `C:/Users/Urveesh/Desktop/trading-sentinel`; Production at
 `C:/Users/Urveesh/Desktop/Production_Trading-sentinel` is not an experiment folder.
 
-## Current accepted and proposed work
+## Accepted EN516–552 execution
+
+The current [delivery](../../research/simulation/2026-11-28-expiry-en516/REPORT.md)
+and [checkpoint](../../research/simulation/2026-11-28-expiry-en516/CHECKPOINT.md)
+contain fourteen actual tested-family commits and the bound disposition of
+every proposal slot. The persistent [family tester playbook](TESTING_PLAYBOOK.md)
+is installed for GPT-6.2 Sol high. Configuration and mechanics are verified.
+
+Timestamp-only sustained bids appeared profitable on the single exposed Q
+expiry. Requiring a changed book reversed that result in both scenarios.
+Literal first-dip and no-pullback challengers also lost.
+No matched stop pilot activated. Shared-session budget now reaches actual
+P21 initial, late and add consumers on the 109/63 minute-date panels. Full
+NIFTY has no extra ordinary funded dates and materially higher 2026 losses.
+Larger SENSEX results still come from six funded dates. Native P21,
+qualified successor, reserved cohorts and Production status retain their
+explicit boundaries. The proposed round below is background as of its
+pre-execution freeze.
+
+## Pre-execution research snapshot
 
 Latest accepted scored research is [EN501–515](../../research/simulation/2026-11-27-expiry-en501/REPORT.md),
 delivery `e43e83d9`. Only EN501, EN502, EN503 and EN505 reached supported testing;
