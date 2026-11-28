@@ -10,7 +10,49 @@ or reserved-outcome read. One exposed received-depth expiry (NIFTY
 
 - [x] Foundation, parity, count-only, receipts, money freezes, results.
 - [x] Attribution, delivery manifest, determinism replay.
-- [ ] family-validator verdicts (section "Validator" below).
+- [ ] family-validator verdicts, in batches A-D (next section). No family is
+  validated yet.
+
+## Batches and validation status
+
+Rule change (commits 25d8f608 and 18f005fb, 2026-11-28 14:52): family-tester
+works in batches of at most three families per run, runs the validator once
+per batch (at most two passes), records the batch here and stops; the
+controlling session starts a fresh tester for the next batch. The tester role
+stays at effort xhigh. Reason: the single-session run that produced
+1a3d0c76..58d17c72 averaged about 400k tokens of context per call (peak about
+660k) and used up the owner's 5-hour limit. That run was stopped. All ten
+families were already implemented, scored and committed by it; the batches
+below only validate them. Nothing is re-implemented or re-scored.
+
+Earlier validator attempts, as reported by the controlling session: one ended
+at the 5-hour limit and its resumed run was stopped. Neither returned a
+verdict. They are not resumed and do not count toward a batch's two passes.
+
+| Batch | Scope | Commits |
+| --- | --- | --- |
+| A | shared foundation, parity, counts, freezes, reference, EN555, EN556, EN557 | 1a3d0c76, 58eec6a2, 156a87af, 7ea67061, dd43eaf2, 8b9e6ef4, 0314128b, bd57d251 |
+| B | EN558, EN559, EN560 | 3f2143f9, 4e5ab71d, ac183ab4 (their counts and freezes sit in 156a87af and 7ea67061) |
+| C | EN561, EN562, EN563 | b0c651b8, 6037ca85, 81302e38 (EN561-EN562 counts and freezes sit in 156a87af and 7ea67061) |
+| D (last) | EN554 registration, attribution, delivery manifest | 5943927a, 58d17c72 |
+
+D goes last because EN554's secondary roster depends on the A-C dispositions.
+
+| Item | Validation status |
+| --- | --- |
+| Shared foundation, parity, reference (batch A) | validation pending (batch A in progress) |
+| EN554 | validation pending (batch D) |
+| EN555 | validation pending (batch A in progress) |
+| EN556 | validation pending (batch A in progress) |
+| EN557 | validation pending (batch A in progress) |
+| EN558 | validation pending (batch B) |
+| EN559 | validation pending (batch B) |
+| EN560 | validation pending (batch B) |
+| EN561 | validation pending (batch C) |
+| EN562 | validation pending (batch C) |
+| EN563 | validation pending (batch C) |
+
+Only a PASS or FIXED verdict changes a row.
 
 ## Commits (in order)
 

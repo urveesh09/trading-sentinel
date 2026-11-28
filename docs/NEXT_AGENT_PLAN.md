@@ -1,3 +1,17 @@
+<!-- EN554_BATCHPLAN50 -->
+## EN554-EN563 validation batches A-D (all families still validation pending)
+
+Family testing now runs in batches of at most three families with one
+validator per batch (25d8f608, 18f005fb). The earlier single-session run that
+committed EN554-EN563 (1a3d0c76..58d17c72) was stopped and left no validator
+verdict for any family. Batches: A shared foundation, parity, counts, freezes,
+reference and EN555-EN557; B EN558-EN560; C EN561-EN563; D (last) EN554
+registration, attribution and delivery manifest. A family stays validation
+pending until its batch returns PASS or FIXED. Per-family status is in
+docs/research/simulation/2026-11-28-expiry-en554/CHECKPOINT.md. This entry is
+documentation only: no score, runtime, setting, migration, Production change,
+push or deploy.
+
 <!-- EN554_DELIVERY50 -->
 ## EN554-EN563 delivery: exposed-date diagnostics, validation pending
 
