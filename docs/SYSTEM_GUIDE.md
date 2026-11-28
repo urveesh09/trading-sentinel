@@ -1,3 +1,10 @@
+<!-- EN553_RESULT49 -->
+## EN553 received-depth follow-up result
+
+Rolling watch coverage increased, but funded campaign counts did not. Both rolling books lost at the slower arrival.
+See docs/research/simulation/2026-11-28-expiry-en553/EN553.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN553_EXIT_FREEZE49 -->
 ## Fixed-purchase exit and liquidation freeze
 
