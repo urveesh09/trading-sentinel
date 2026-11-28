@@ -1,0 +1,1096 @@
+{
+  "2024-10-03": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-10-10": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-10-17": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-10-24": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-10-31": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-11-07": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-11-14": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-11-21": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-11-28": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-12-05": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-12-12": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-12-19": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2024-12-26": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-01-02": {
+    "cap_diagnostic_original_2500": {
+      "339": [
+        "NIFTY-2025-01-02-24250-CE",
+        6.25,
+        1,
+        75,
+        24087,
+        51616
+      ]
+    },
+    "full_room": {
+      "339": [
+        "NIFTY-2025-01-02-24250-CE",
+        6.5,
+        1,
+        75,
+        24087,
+        53492
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-01-09": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-01-16": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-01-23": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-01-30": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-02-06": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 1
+  },
+  "2025-02-13": {
+    "cap_diagnostic_original_2500": {
+      "263": [
+        "NIFTY-2025-02-13-23000-PE",
+        19.05,
+        -1,
+        75,
+        12005,
+        147659
+      ]
+    },
+    "full_room": {
+      "263": [
+        "NIFTY-2025-02-13-23000-PE",
+        18.65,
+        -1,
+        75,
+        12005,
+        144658
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-02-20": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-02-27": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-03-06": {
+    "cap_diagnostic_original_2500": {
+      "326": [
+        "NIFTY-2025-03-06-22550-CE",
+        9.15,
+        1,
+        75,
+        78204,
+        73376
+      ]
+    },
+    "full_room": {
+      "326": [
+        "NIFTY-2025-03-06-22550-CE",
+        9.15,
+        1,
+        75,
+        78204,
+        73376
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-03-13": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 1
+  },
+  "2025-03-20": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-03-27": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 1
+  },
+  "2025-04-03": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-04-09": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-04-17": {
+    "cap_diagnostic_original_2500": {
+      "277": [
+        "NIFTY-2025-04-17-23850-CE",
+        16.15,
+        1,
+        75,
+        23117,
+        125900
+      ]
+    },
+    "full_room": {
+      "277": [
+        "NIFTY-2025-04-17-23850-CE",
+        16.3,
+        1,
+        75,
+        23117,
+        127025
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 2
+  },
+  "2025-04-24": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-04-30": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-05-08": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-05-15": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-05-22": {
+    "cap_diagnostic_original_2500": {
+      "309": [
+        "NIFTY-2025-05-22-24450-PE",
+        15.7,
+        -1,
+        75,
+        38598,
+        122523
+      ]
+    },
+    "full_room": {
+      "309": [
+        "NIFTY-2025-05-22-24450-PE",
+        15.7,
+        -1,
+        75,
+        38598,
+        122523
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-05-29": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-06-05": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-06-12": {
+    "cap_diagnostic_original_2500": {
+      "262": [
+        "NIFTY-2025-06-12-24850-PE",
+        18.7,
+        -1,
+        75,
+        19098,
+        145033
+      ]
+    },
+    "full_room": {
+      "262": [
+        "NIFTY-2025-06-12-24850-PE",
+        18.65,
+        -1,
+        75,
+        19098,
+        144658
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-06-19": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-06-26": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-07-03": {
+    "cap_diagnostic_original_2500": {
+      "281": [
+        "NIFTY-2025-07-03-25450-PE",
+        17.85,
+        -1,
+        75,
+        9556,
+        138655
+      ]
+    },
+    "full_room": {
+      "281": [
+        "NIFTY-2025-07-03-25450-PE",
+        17.85,
+        -1,
+        75,
+        9556,
+        138655
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-07-10": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-07-17": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-07-24": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-07-31": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-08-07": {
+    "cap_diagnostic_original_2500": {
+      "293": [
+        "NIFTY-2025-08-07-24450-CE",
+        14.05,
+        1,
+        75,
+        30083,
+        110142
+      ]
+    },
+    "full_room": {
+      "293": [
+        "NIFTY-2025-08-07-24450-CE",
+        14.05,
+        1,
+        75,
+        30083,
+        110142
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-08-14": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-08-21": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-08-28": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-09-02": {
+    "cap_diagnostic_original_2500": {
+      "284": [
+        "NIFTY-2025-09-02-24550-PE",
+        16.15,
+        -1,
+        75,
+        60009,
+        125900
+      ],
+      "287": [
+        "NIFTY-2025-09-02-24500-PE",
+        9.55,
+        -1,
+        75,
+        28592,
+        76377
+      ]
+    },
+    "full_room": {
+      "284": [
+        "NIFTY-2025-09-02-24550-PE",
+        16.3,
+        -1,
+        75,
+        60009,
+        127025
+      ],
+      "287": [
+        "NIFTY-2025-09-02-24500-PE",
+        9.55,
+        -1,
+        75,
+        28592,
+        76377
+      ]
+    },
+    "legacy_map": 2,
+    "thesis": 2
+  },
+  "2025-09-09": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-09-16": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-09-23": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-09-30": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-10-07": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-10-14": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-10-20": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-10-28": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-11-04": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 1
+  },
+  "2025-11-11": {
+    "cap_diagnostic_original_2500": {
+      "248": [
+        "NIFTY-2025-11-11-25650-CE",
+        16.15,
+        1,
+        75,
+        16065,
+        125900
+      ],
+      "249": [
+        "NIFTY-2025-11-11-25650-CE",
+        18.1,
+        1,
+        75,
+        19241,
+        140531
+      ],
+      "278": [
+        "NIFTY-2025-11-11-25700-CE",
+        19.0,
+        1,
+        75,
+        40313,
+        147284
+      ]
+    },
+    "full_room": {
+      "248": [
+        "NIFTY-2025-11-11-25650-CE",
+        16.3,
+        1,
+        75,
+        16065,
+        127025
+      ],
+      "249": [
+        "NIFTY-2025-11-11-25650-CE",
+        18.1,
+        1,
+        75,
+        19241,
+        140531
+      ],
+      "278": [
+        "NIFTY-2025-11-11-25700-CE",
+        18.65,
+        1,
+        75,
+        40313,
+        144658
+      ]
+    },
+    "legacy_map": 3,
+    "thesis": 3
+  },
+  "2025-11-18": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 1
+  },
+  "2025-11-25": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-12-02": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-12-09": {
+    "cap_diagnostic_original_2500": {
+      "314": [
+        "NIFTY-2025-12-09-25800-PE",
+        16.15,
+        -1,
+        75,
+        36815,
+        125900
+      ]
+    },
+    "full_room": {
+      "314": [
+        "NIFTY-2025-12-09-25800-PE",
+        16.3,
+        -1,
+        75,
+        36815,
+        127025
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2025-12-16": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-12-23": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2025-12-30": {
+    "cap_diagnostic_original_2500": {
+      "264": [
+        "NIFTY-2025-12-30-25950-CE",
+        12.15,
+        1,
+        75,
+        13622,
+        95886
+      ]
+    },
+    "full_room": {
+      "264": [
+        "NIFTY-2025-12-30-25950-CE",
+        12.15,
+        1,
+        75,
+        13622,
+        95886
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2026-01-06": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-01-13": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-01-20": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-01-27": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-02-03": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-02-10": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-02-17": {
+    "cap_diagnostic_original_2500": {
+      "316": [
+        "NIFTY-2026-02-17-25650-PE",
+        13.7,
+        -1,
+        65,
+        54794,
+        93810
+      ]
+    },
+    "full_room": {
+      "316": [
+        "NIFTY-2026-02-17-25650-PE",
+        13.7,
+        -1,
+        65,
+        54794,
+        93810
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 2
+  },
+  "2026-02-24": {
+    "cap_diagnostic_original_2500": {
+      "303": [
+        "NIFTY-2026-02-24-25500-CE",
+        12.3,
+        1,
+        65,
+        25957,
+        84706
+      ]
+    },
+    "full_room": {
+      "303": [
+        "NIFTY-2026-02-24-25500-CE",
+        12.6,
+        1,
+        65,
+        25957,
+        86657
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2026-03-02": {
+    "cap_diagnostic_original_2500": {
+      "294": [
+        "NIFTY-2026-03-02-24850-CE",
+        15.7,
+        1,
+        65,
+        17396,
+        106816
+      ],
+      "295": [
+        "NIFTY-2026-03-02-24850-CE",
+        18.0,
+        1,
+        65,
+        19042,
+        121773
+      ]
+    },
+    "full_room": {
+      "294": [
+        "NIFTY-2026-03-02-24850-CE",
+        14.95,
+        1,
+        65,
+        17396,
+        101939
+      ],
+      "295": [
+        "NIFTY-2026-03-02-24850-CE",
+        18.0,
+        1,
+        65,
+        19042,
+        121773
+      ]
+    },
+    "legacy_map": 2,
+    "thesis": 3
+  },
+  "2026-03-10": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-03-17": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-03-24": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-03-30": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-04-07": {
+    "cap_diagnostic_original_2500": {
+      "261": [
+        "NIFTY-2026-04-07-23200-CE",
+        12.3,
+        1,
+        65,
+        25369,
+        84706
+      ]
+    },
+    "full_room": {
+      "261": [
+        "NIFTY-2026-04-07-23200-CE",
+        12.75,
+        1,
+        65,
+        25369,
+        87632
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2026-04-13": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-04-21": {
+    "cap_diagnostic_original_2500": {
+      "327": [
+        "NIFTY-2026-04-21-24500-PE",
+        5.95,
+        -1,
+        65,
+        59600,
+        43412
+      ]
+    },
+    "full_room": {
+      "327": [
+        "NIFTY-2026-04-21-24500-PE",
+        5.95,
+        -1,
+        65,
+        59600,
+        43412
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2026-04-28": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-05-05": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-05-12": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-05-19": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-05-26": {
+    "cap_diagnostic_original_2500": {
+      "325": [
+        "NIFTY-2026-05-26-23850-PE",
+        5.8,
+        -1,
+        65,
+        41901,
+        42437
+      ]
+    },
+    "full_room": {
+      "325": [
+        "NIFTY-2026-05-26-23850-PE",
+        5.8,
+        -1,
+        65,
+        41901,
+        42437
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 2
+  },
+  "2026-06-02": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-06-09": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-06-16": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-06-23": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-06-30": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-07-07": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-07-14": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-07-21": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-07-28": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-08-04": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-08-11": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-08-18": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-08-25": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-09-01": {
+    "cap_diagnostic_original_2500": {
+      "280": [
+        "NIFTY-2026-09-01-23950-PE",
+        18.65,
+        -1,
+        65,
+        28545,
+        126000
+      ]
+    },
+    "full_room": {
+      "280": [
+        "NIFTY-2026-09-01-23950-PE",
+        18.8,
+        -1,
+        65,
+        28545,
+        126975
+      ]
+    },
+    "legacy_map": 1,
+    "thesis": 1
+  },
+  "2026-09-08": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-09-15": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-09-22": {
+    "cap_diagnostic_original_2500": {
+      "302": [
+        "NIFTY-2026-09-22-23500-CE",
+        10.4,
+        1,
+        65,
+        33968,
+        72350
+      ],
+      "305": [
+        "NIFTY-2026-09-22-23500-CE",
+        11.55,
+        1,
+        65,
+        34395,
+        79829
+      ]
+    },
+    "full_room": {
+      "302": [
+        "NIFTY-2026-09-22-23500-CE",
+        10.4,
+        1,
+        65,
+        33968,
+        72350
+      ],
+      "305": [
+        "NIFTY-2026-09-22-23500-CE",
+        11.55,
+        1,
+        65,
+        34395,
+        79829
+      ]
+    },
+    "legacy_map": 2,
+    "thesis": 2
+  },
+  "2026-09-29": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-10-06": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-10-13": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-10-19": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  },
+  "2026-10-27": {
+    "cap_diagnostic_original_2500": {},
+    "full_room": {},
+    "legacy_map": 0,
+    "thesis": 0
+  }
+}
