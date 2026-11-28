@@ -1,0 +1,29 @@
+{
+  "cue_counts": {
+    "aligned": 236,
+    "bid_event": 242,
+    "cross": 8,
+    "cross_confirm": 7,
+    "e032": 1,
+    "friction": 202,
+    "p21": 1,
+    "sustained": 204,
+    "tick": 3893,
+    "two_spreads": 2826
+  },
+  "receipt_contract_count": 82,
+  "source_clock_count": 1,
+  "trend": {
+    "CONFIRMED": 7,
+    "CROSS": 8
+  },
+  "watch": {
+    "-1": "NIFTY26N1725400PE",
+    "1": "NIFTY26N1725500CE"
+  },
+  "watch_known": 46800.097687915,
+  "watch_tokens": {
+    "-1": 11624194,
+    "1": 11624962
+  }
+}
