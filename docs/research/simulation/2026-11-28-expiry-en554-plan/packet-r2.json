@@ -1,0 +1,264 @@
+{
+  "document": "PROPOSAL-R2.md",
+  "document_sha256": "5db3913ce4a5a2fb1ad4f5d426288ce3f3eb4e4d0d3290f7c2cb4f13b8621b0a",
+  "base_head": "9a5ecacd9b54bc9046cd25f474a29fad9fe4291d",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "families": [
+    {
+      "id": "EN554",
+      "question": "Unchanged retest replication, with an execution bridge",
+      "mechanism": "**Question:** does the six-campaign lead survive different expiry paths under\nthe same action contract? **Nearest prior:** EN527/EN549/EN70; EN527.md,\ndelivery49.json, witness49.py, and the old S/Q disagreement records.\n**New premise:** independent dates, not another parameter.",
+      "nearest_prior": [
+        "EN527",
+        "EN549",
+        "EN70"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN554",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Contrasts: (A) exact plain EN527 with C0; (B) exact first-break source on those\nsame supported NIFTY dates, via the parity-proved dated adapter above. Primary\nestimand is the per-date paired net difference A−B at one lot, separately for\neach arrival. Covered no-cue/no-fill dates contribute zero according to actual\npolicy fills, not invented trades. 'No improvement' means nonpositive mean\npaired net in either arrival over the fixed batch. Missing/unresolved days\nare separately reported, never zeroed into that mean. Any unresolved arm\ninvalidates a complete-batch improvement claim; give risk-bounded outcomes and\ndo not infer improvement from the resolved-only subset. This is descriptive\nreplication, not a significance or qualification rule. Full size and plus5/order\nare secondaries. Register EN561's two paired exit alternatives in advance,\nregardless of their Nov17 results; they cannot alter primary entries or C0. Both run one lot and supported full size under the shared\ncontract. No bid-confirmation arm and no setting chosen from Nov17. For already\nexposed S dates, an optional bridge reports cues and causal state equivalence;\nany S P&L would require a separate explicit trade-price freeze and is not this\nreplication's paid evidence.",
+        "Before outcomes, inventory eligible receipts, acquisition/usage authorization,\nregistration, range/ATR coverage, original option chooser, arrival/tail and\ncatalogue. Do not replace a missing Q day with S or omit an eligible no-cue day.\nCurrent supported action: register exact policy and required inputs. Monetary\nreplication is DATA_BLOCKED until genuinely new eligible Q is available within\nauthorization. No new source/download/export is included in this request."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN555",
+      "question": "Return-inside versus actual reclaim",
+      "mechanism": "**Question:** is the gain cheap buying into a pullback, or evidence of resumed\ncontinuation? **Nearest prior:** EN527 plain/holding-bid; EN14,EN30 second push\nand prior confirmation failures. Same old range/ATR/contract/120s episode;\nthe changed premise is a Q underlying-state transition, not more bid filters.",
+      "nearest_prior": [
+        "EN527",
+        "EN14",
+        "EN30"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN555",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Three rules: (A) archived first signed distance<=0 return-inside; (B) after that\nreturn, first later distinct received index state with signed distance>K;\n(C) boundary-touch band: first signed distance in[0,K] after\nthe break, requiring an earlier strictly post-break received index state with\ndistance>K. Thus the break itself cannot be that extra above-band witness.\nThe band top is the frozen threshold K, not realized break displacement.\nBoth B and C must occur before original break+120s. B requires a return A first;\nrecord A-to-B lags against both arrival assumptions; no positive-profit gate. C does not require an\ninside return. Report C-before-A and C-only cases explicitly. All preserve the breakout contract and original price ceiling;\nthe original C0 exit, fees, size and after-arrival TTL stay fixed. Need new\nexchange state and changed price for B; no duration or option-bid grid.",
+        "Count returns, shallow touches, reclaims, lost windows and actual arrival-price\nsupport before money. Export the first qualifying timestamp per episode and\nreconstruct from the raw prefix. Compare same episodes and equal units plus\nwhole-book changes; opposite side remains an existing diagnostic, not another\nfamily. Stop duplicate arms before scoring. If B misses runaways or C is merely\nan immediate-break alias, record that. A loss teaches that extra continuation\nconfirmation is not paid; a win remains one exposed-date mechanism, not proof."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN556",
+      "question": "One economic excursion versus rolling-minute episodes",
+      "mechanism": "**Question:** are six funded retests distinct opportunities or repeated buys\naround one long excursion whose range changes each minute? **Nearest prior:**\nEN527 refractory/episode logic, EN300 retained signals, EN542 persistent-state\nchecks. Unlike old memory/retry tests, this changes the source's level identity.",
+      "nearest_prior": [
+        "EN527",
+        "EN300",
+        "EN542"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN556",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Replace the original weak three-arm design (preserved in PROPOSAL.md) with\none deterministic canonical-excursion diagnostic and one possible dedup arm.\nThe archive already has changing rolling extremes; repeated identical level\nIDs were not the defect. This is a dependence question, not an assertion that\nall six campaigns came from one move.",
+        "Maintain a per-side anchor initialized at the earliest received outward break,\nwith that break's fixed five-minute high/low and midpoint. Same-side later\nbreaks belong to the same canonical excursion until an intervening valid\nreceived index state has side*(price−anchor_midpoint)<=0. Then close the\nanchor and allow the next break to start a new one. Run state on all break\ncues, not only funded winners. Opposite-side state is tracked separately;\nnever reset one side merely because another source creates a cue. Reset at\nsession end; no data after a break can relabel an earlier decision."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN557",
+      "question": "Retest signal versus the original price ceiling",
+      "mechanism": "**Question:** how much of EN527's observed price protection and admission\ncomes from the frozen breakout ceiling and retry window? These limit contrasts\ncannot establish whether the retest signal predicts future payoff. **Nearest prior:** EN25/28/57\nadverse selection, EN275 no-chase, EN527 same-episode cheaper-price witness.\nNew comparison fixes EN527 clocks and original token; no resting bid model.",
+      "nearest_prior": [
+        "EN25",
+        "EN28",
+        "EN57",
+        "EN275",
+        "EN527"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN557",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Three entry limits: (A) archived original-break ceiling; (B) min(original ceiling,\nthen-known retest1% ceiling); (C) original-break ceiling with immediate crossing\nonly on the first supported post-arrival quote, no2s retry. C means marketable\nprice-protected execution, not a guaranteed market fill. Decision times remain\nidentical across A/B/C. No catch-up above ceiling or minute retry.",
+        "One physical lot is the primary price/selection comparison. B may change\nfull-size lots through depth-at-limit sizing; report that size effect separately.\nFor C first compute whether the first post-arrival packet itself has sufficient\ndepth, versus the archived first eligible packet. If identical in both arrivals,\nALIAS_REUSE for C without money. For each supported fill report break ceiling\nminus decision ask and decision ask minus actual VWAP."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN558",
+      "question": "Physical contract expression at identical retest clocks",
+      "mechanism": "**Question:** is retest profit cheap-OTM convexity or a direction move that a\nmore liquid route can express more reliably? **Nearest prior:** EN18/34/53,\nEN422/476/502 and EN548. Past ATM failures are not erased; this is a new\nsource×contract contrast under actual Q menu and current shared allowance.",
+      "nearest_prior": [
+        "EN18",
+        "EN34",
+        "EN53",
+        "EN422",
+        "EN476",
+        "EN502",
+        "EN548"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN558",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Fixed routes: archived original nearest OTM; nearest ATM; nearest one-step ITM\non the same side. Define ATM as offset0 from the then-known rounded NIFTY ATM and one-step ITM\nas offset−one dated strike increment. Select all three from registered fresh\nbooks at the exact original source selection_clock (the completed minute\nthat seeded the setup), strictly before the original break. Use strict=True\neven if a generic chooser normally reads non-strict; keep the original OTM\nselection identical rather than selecting a new pair at break time, freeze each route and its own break1% ceiling; never choose\nthe contract after seeing a favorable retest. Distinct route availability is\nnot assumed. Dated lot/tick, both-sided depth and full premium+fees must fit.",
+        "First score same episode/clock at one physical lot (report differing premium\nrisk); then supported full size under equal10k shared room, no hidden2.5k cap.\nDo not call equal lots equal risk. Decompose net index-related move, paid spread,\nfees, no-fills and funded coverage without an unidentifiable Greek forecast.\nReport each route's breakout-ceiling headroom at retest and any one-lot/full\nalias; higher delta can have a larger effective ceiling cushion. No volume-based unlimited size; actual usable level capacity is the proxy.\nStop a route if no affordable supported lot before any monetary result. A\nfull-size gain without equal-unit improvement is exposure/expression, not alpha."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN559",
+      "question": "The right invalidation boundary for the right source",
+      "mechanism": "**Question:** did EN541 hurt retests because its boundary is the first return\nprice, not because all thesis exits are harmful? **Nearest prior:** EN541,\nEN26/446 comparator repairs and source-specific exit transfers. Reuse exact\narchived EN524 re-entry/C0/confirmed-boundary comparisons; do not price them\nagain under a new ID.",
+      "nearest_prior": [
+        "EN541",
+        "EN26",
+        "EN446"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN559",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "On EN527's exact frozen buys, compare (A) C0; (B) archived confirmed failure of\nthe return price, reused; (C) confirmed failure of a fixed adverse boundary using K, not realized\ndisplacement: for calls min(range_edge−K,return_price), for puts\nmax(range_edge+K,return_price). This is no tighter than the archived return\nboundary and is not already breached at the entry observation. Two distinct adverse underlying states>=1s apart plus worsened\nfull-position sellable value versus entry are mandatory as in EN541. No trailing\nof the boundary, no future pullback extreme and no fitted confidence score.\nEmergency stop, target and hard deadlines remain. This is a post-hoc,\none-exposed-date diagnostic; no causal claim that the old boundary alone\nexplains the loss. Before money count the old confirmed-boundary exits lying\nbetween return_price and the new level, using the serialized prefix witness.",
+        "First show when C differs from B before money, then paired identical purchases\nand whole-book replay separately. List profitable recoveries cut as well as\nloss saved, and distinguish no-quote from no-thesis-failure. If C never acts or\naliases B reuse rather than invent a larger buffer. A positive result is scoped\nto the source/boundary; it cannot license transplanting it into P21 or EN524."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN560",
+      "question": "A time limit for an unproven continuation thesis",
+      "mechanism": "**Question:** can a retest that never re-establishes the frozen outward threshold be closed before buying\neight minutes of decay? **Nearest prior:** EN05,EN50,EN304/305 stalls and EN541.\nThis is not a generic premium-stall grid: the deadline belongs to the original\nbreak episode, known before entry.",
+      "nearest_prior": [
+        "EN05",
+        "EN50",
+        "EN304",
+        "EN305",
+        "EN541"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN560",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Contrasts on identical plain-retest buys: (A) C0; (B) at original break+120s,\nrequest exit if no later distinct index observation after the accepted return and through\nthat check reclaimed signed distance>K, exactly the EN555-B definition; (C) same test, but exit only if then-current supported full-position\nsale value is below manage.initial_value at the actual fill. Missing fresh index or\nliquidation marks gives UNKNOWN_NO_DECISION, retaining existing emergency/time\nrules rather than assuming failure. Both preserve−35/+50 and480s; the new\ndeadline cannot precede fill or use a quote from before the check. If the checkpoint is at or before the actual fill due to arrival/TTL, record\nDEADLINE_NOT_APPLICABLE and retain C0 for that campaign; never alter the\npurchases in this exit contrast. EN555-B and this family test the same reclaim\npremise through entry versus exit, not two independent confirmations.",
+        "Reset buys for attribution, then whole account for earlier freed cash/cooldown.\nShow loss avoided and later profitable recoveries sacrificed. If every funded\ntrade reclaimed or had exited by120s, classify inactive without financial run.\nNo 30/60/90s search. A successful loss cut would justify new-date observation,\nnot the assertion that all slow trades should be sold."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN561",
+      "question": "A continuation target tied to the pre-entry range",
+      "mechanism": "**Question:** does C0's option+50% target truncate a range-break continuation,\nor is that paid target doing essential work? **Nearest prior:** EN10/12/29,\nEN111–125, EN224, EN536 midpoint loss and EN538 trail aliases. Prior midpoint\nwas a different, losing mean-reversion setup; retest continuation is distinct.",
+      "nearest_prior": [
+        "EN10",
+        "EN12",
+        "EN29",
+        "EN111",
+        "EN125",
+        "EN224",
+        "EN536",
+        "EN538"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN561",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Three exit rules on the same plain-retest buys: (A) C0; (B) replace only+50%\nwith a fixed underlying projection range_edge+side×(range_high−range_low); (C) no\nprofit target, same−35% emergency/480s/time/flat. B's level is fixed at break;\nno hindsight peak or new runner. If that target already traded before entry,\nkeep its fixed level and require a new post-fill crossing; never book past gain.",
+        "Count target attainability and whether a target decision can differ from C0\nbefore pricing. Paired exact-buys first, whole wallet second. Report costs paid\nby losing trades that finance any larger winner. Do not transplant P21 runner\nrules or fit target distance from six campaigns. If B/C merely hold longer and\nearn on one campaign, record duration/concentration, not a new predictive edge.\nStop at these three policies even if an intermediate target looks attractive.\nThis is lowest priority. B/C may only lead to their pre-registered secondary\npaired-exit observations in EN554 regardless of the Nov17 sign, not selection\nof the better exposed exit."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN562",
+      "question": "Retained causal state across one- and ten-second decisions",
+      "mechanism": "**Question:** can the retest be observed accurately and traded without\npretending every native received event was an order opportunity? **Nearest\nprior:** EN547–551 P21 clock checks and EN70 recorder disagreement. New source\nhas brief break→return states; an endpoint-only poll can miss the entire setup.",
+      "nearest_prior": [
+        "EN547",
+        "EN548",
+        "EN549",
+        "EN550",
+        "EN551",
+        "EN70"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN562",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Three implementations: (A) event-driven received EN527 reference; (B) a1s\ndecision schedule that ingests all arrived packets and retains ordered source\nstate, submitting only at the next scheduled check; (C) identical retained\nstate at10s. Use all ten integer second phases for C as sensitivity panels,\nnot independently selectable candidate versions. B tests phases0 and0.5s.\nLatch the earliest otherwise-admissible cue that arrived while the account\nwas flat, outside cooldown and under its attempt limit; do not queue cues from\nwhile occupied. Process received events in original order between checks.\nAt the next check it fires even if the index has since moved back outside:\nplain EN527's cue is historical return, not a requirement to remain inside.\nIt still needs a then-fresh option quote, actual cash/room and the original\nceiling. Drop stale/no-quote cues as STALE_AT_CHECK; do not wait and cherry-pick\nanother cue from that expired check. If check>=original break+120s, record\nEXPIRED_AT_CHECK and cancel. No new index confirmation is added. Earliest\ncue wins; retained state must never revise the original anchor.\nNever backdate a decision to the detected return; freeze original ceiling,\nepisode expiry and then-fresh quotes, cancel expired pending cues. No poll after\n15:00 opens a new entry. Same six attempts, cash, fills and terminal times.",
+        "First compare synthetic known break/return paths, stale gaps, coalescing,\nrestart and phase-shifted clocks. Count misses due to monitoring versus arrival\nand no-fill; then supported exposed Q may be replayed without choosing a best\nphase. Report median/worst across all phases, not best. Do not call0.25s or3s\nmeasured live speed. If every10s panel still acts too late, do not compensate\nby raising price limits. This family informs implementation feasibility, not\nstrategy prediction or a request to change live cadence."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    },
+    {
+      "id": "EN563",
+      "question": "Retest plus P21 without fictional free slots",
+      "mechanism": "**Question:** does the lead add independently reachable opportunities or merely\ntake P21's capital/slots? **Nearest prior:** EN243/274/299/410/445/460 and\nEN545/552 conditional integration. No multiplication of independent book P&L.",
+      "nearest_prior": [
+        "EN243",
+        "EN274",
+        "EN299",
+        "EN410",
+        "EN445",
+        "EN460",
+        "EN545",
+        "EN552"
+      ],
+      "difference": "Revised exact causal rules, supported stages and stop clauses in PROPOSAL-R2.md EN563",
+      "data_support": "One exposed Nov17 NIFTY Q tape; independent Q replication blocked; reserved dates remain closed. See shared stage contract and this family.",
+      "contrasts": [
+        "Initial supported stage is a **count-only collision ledger**, using exact P21\nand plain EN527 cues, source tags, decision/expiry and potential simultaneous\nbudget claims. Do not open monetary integration just because Nov17 is positive.\nPrerequisite: EN554 has at least two independently eligible new Q dates with\nfunded retests (not necessarily profitable) and a fixed, frozen P21 adapter\non the same lane. No threshold chosen from winners. If absent, record blocked.",
+        "Then register a separate integration freeze for (A) P21 alone; (B) retest alone;\n(C) first-causal-cue shared account. Tie goes to P21; one position, same session\ncash and a shared six-admitted-intent limit across both sources, original source-specific exits and no adds; keep P21 native\nas a separate named reference because removing adds changes its identity.\nOn the exposed Nov17 archive, retest's six attempts occur before P21's\n14:00:01 cue: shared-cap displacement must be recorded, not treated as a missing\nP21 thesis or a free slot. Do not switch to per-source caps to rescue that\nresult. A different quota would be a separate research question, not this plan.\nReport opportunity displacement, reserved/pending cash and which source would\nhave consumed a future slot. No priority optimizer, extra-wallet summing,\nsame-session profit financing or learned risk-confidence sizing. If an adapter\ncannot preserve required P21 inputs, stay DATA_BLOCKED rather than replacing\nits thesis with a price-only cousin. This family settles portfolio usefulness,\nnot whether either standalone entry is profitable."
+      ],
+      "falsification": "Use family-specific stop/reuse and falsification clauses; no after-result threshold rescue or successor claim.",
+      "evidence": [
+        "../2026-11-28-expiry-en553/REPORT.md",
+        "../2026-11-28-expiry-en553/sources49.py",
+        "../2026-11-28-expiry-en553/book49.py",
+        "EVIDENCE.md"
+      ]
+    }
+  ],
+  "qualified_profit": false,
+  "revision": 2
+}

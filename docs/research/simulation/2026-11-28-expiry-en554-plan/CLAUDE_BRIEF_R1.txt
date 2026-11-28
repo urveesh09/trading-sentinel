@@ -1,0 +1,17 @@
+You are family-verifier for Trading Sentinel. Read .claude/agents/family-verifier.md as your role, including docs it requires. You run read-only: no edits, shell, skill or subagent calls. Final text is your deliverable. Owner explicitly requested Claude review of the next ten families. Do not implement, acquire data, access reserved outcomes, touch Production, commit or deploy. Dev is C:/Users/Urveesh/Desktop/trading-sentinel; Production separate/read-only. Existing dirty edits are unrelated; do not mistake them for your work.
+
+Review PROPOSAL.md and packet.json at absolute folder:
+C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-28-expiry-en554-plan
+Document SHA256: a661f057f73eb027bab1a605ecad6d47d49c8f94799377301ced917a579a3dfe
+Base HEAD: 9a5ecacd9b54bc9046cd25f474a29fad9fe4291d
+Families EN554 through EN563 exactly. Read EVIDENCE.md for actual checks versus unchecked evidence. Independent reviewer: do not approve on planner's confidence. Research economics differ from profitable qualification. No change to research budget: wallet30000/all-in shared session cap10000, no arbitrary2500 ticket or 3lot clamp.
+
+Nearest accepted study: docs/research/simulation/2026-11-28-expiry-en553/{REPORT.md,RULES.md,EN527.md,EN541.md,sources49.py,book49.py,witness49.py,delivery49.json}. We re-ran deliver49.py verify (5664 orders) and six new tests, not the95 old tests. Need actual code novelty/support assessment. Examine semantic point: plain retest buys first return INSIDE old range, not a reclaim. Check source×exit transfer, canonical excursion definitions, price/fill selection, size/routes, causal times and decisions, and whether proposals are worth bounded one-day diagnosis rather than just quota filler. Old lineage map in docs/research/simulation/2026-11-27-expiry-en476-plan/LINEAGE43.md; shared docs/agents/family-research/INHERITANCE.md. Search relevant nearest older attempts as needed, avoid giant ledgers. No need read all500 families or raw tapes. Mark unchecked evidence honestly. Request exact repairs if ambiguities; assess registration-only/conditional stages honestly rather than calling them monetary tests. New Q unavailable, reserved Nov19/Nov23 stay closed. EN554 may correctly be DATA_BLOCKED for money while registration proceeds. EN563 collision-only until prerequisite.
+
+End final message with exactly these two blocks, and nothing after them:
+<<<REVIEW_MD
+Full review following docs/agents/family-research/REVIEW_TEMPLATE.md: identity model/session, proposal hash, scope checked/unchecked, per-family findings/verdicts, issue table, proceed scope and limits.
+REVIEW_MD>>>
+<<<REVIEW_JSON
+JSON per docs/agents/family-research/PACKETS.md with proposal_document_sha256 exactly as above, qualified_profit false, families array exactly EN554..EN563, each with id, verdict from PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE, reason, checked_evidence nonempty string array, unchecked nonempty string array, next_action. Do not add fences inside the block.
+REVIEW_JSON>>>

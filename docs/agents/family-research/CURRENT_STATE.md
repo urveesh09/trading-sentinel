@@ -4,6 +4,20 @@ Read current AGENTS.md and the four root guides before trusting this snapshot.
 Changes go to `C:/Users/Urveesh/Desktop/trading-sentinel`; Production at
 `C:/Users/Urveesh/Desktop/Production_Trading-sentinel` is not an experiment folder.
 
+## Claude-reviewed proposal EN554–EN563
+
+[Current plan and final review](../../research/simulation/2026-11-28-expiry-en554-plan/README.md)
+follow delivery4653b3e3. Read PROPOSAL-R2.md plus REVIEW_RESOLUTION.md; both
+original Claude reviews remain preserved. Claude Opus5.5 high, read-only on
+claude2 in one persistent session, resolved the hard R1 design issues.
+EN555–EN562 may proceed as bounded pilots with count-only gates. EN554's
+new-Q monetary replication is DATA_BLOCKED and EN563 integration SUPPORT_BLOCKED;
+their registration/collision diagnostics are the supported stages. No new
+strategy has been implemented or scored.101 ancestor tests,5,664 modeled
+orders and144 retest witness checks passed again. No outcome access, source
+acquisition, push, deployment or Production change. Do not allocate EN564+
+without first checking intervening work and the current proposal identities.
+
 ## Latest ten-family received-depth delivery
 
 The [results](../../research/simulation/2026-11-28-expiry-en553/REPORT.md)

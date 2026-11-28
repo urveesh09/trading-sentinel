@@ -1,0 +1,160 @@
+{
+  "proposal_document_sha256": "a661f057f73eb027bab1a605ecad6d47d49c8f94799377301ced917a579a3dfe",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN554",
+      "verdict": "DATA_BLOCKED",
+      "reason": "Highest-value branch: new-date replication of exact plain EN527. No new eligible Q date is available or authorized and the reserved dates stay closed. The tape/universe is hard-coded to the Nov 17 NIFTY date, 65-unit lot, 5-paise tick and 50-point strikes, so even the registration needs a dated adapter proven identical on Nov 17.",
+      "checked_evidence": [
+        "sources49.py structural EN527 path lines 119-237",
+        "quotes46.py constants DATE/LOT/TICK/ROOT_META and choose/menu strike step",
+        "EN527-Q.json retest|full|adverse|base trace lines 23112-23300",
+        "EN527.md and REPORT.md headline figures"
+      ],
+      "unchecked": [
+        "Q availability of any new date",
+        "whether reserved Nov23 NIFTY has Q",
+        "S inventory for the bridge",
+        "deliver49 and test reruns not repeated by reviewer"
+      ],
+      "next_action": "Registration only: parameterized dated NIFTY adapter with byte-identical Nov 17 reproduction, pre-declared paired per-date estimand, owner-gated reserved-date rule. Money stays blocked."
+    },
+    {
+      "id": "EN555",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Directly tests the confirmed semantic gap: code buys the first at-or-inside state with no reclaim. This is a different trigger from the option-bid confirmation arm. Bounded one-day diagnosis is worthwhile once definitions are fixed.",
+      "checked_evidence": [
+        "sources49.py lines 190-212 return-inside condition and break ceiling",
+        "witness49.py retest reconstruction lines 52-60",
+        "EN527.md holding-bid result"
+      ],
+      "unchecked": [
+        "A to B lag distribution",
+        "band activation counts",
+        "option depth at reclaim times"
+      ],
+      "next_action": "Freeze reclaim threshold (recommend frozen break threshold), band top and strict from-above definition; count-only stage, then paired one-lot plus whole-book on Nov 17."
+    },
+    {
+      "id": "EN556",
+      "verdict": "REVISE",
+      "reason": "Archived ledger shows six campaigns alternating sides with only two adjacent same-side pairs at new extremes. Rolling windows make levels unique, so B and C are near-aliases of A by construction.",
+      "checked_evidence": [
+        "sources49.py episode skip and rolling warmup window lines 135-166",
+        "EN527-Q.json six funded retest sides, return prices and times",
+        "book49.replay six-attempt and cooldown logic"
+      ],
+      "unchecked": [
+        "ordinary-arrival and one-lot trace clustering",
+        "index path between campaigns"
+      ],
+      "next_action": "Define one canonical excursion rule (e.g. no return to the prior frozen midpoint between breaks); count-only on archived campaigns via witness49 reconstruction; one dedup replay only if a funded campaign merges in both scenarios."
+    },
+    {
+      "id": "EN557",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A cheap count-only ceiling/retry witness is decisive. The question as worded is mismatched: these contrasts test price protection, not signal prediction. At full size, B also changes lots through size().",
+      "checked_evidence": [
+        "book49.size depth-at-limit sizing",
+        "dispatch46.first_fill TTL loop",
+        "witness49 first eligible book assertion",
+        "quotes46.ceiling"
+      ],
+      "unchecked": [
+        "fill price versus decision ask headroom",
+        "first-quote depth sufficiency"
+      ],
+      "next_action": "Restate the question; one-lot paired primary; compute C alias status from archived first-eligible packets; ALIAS_REUSE if no difference."
+    },
+    {
+      "id": "EN558",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Legitimate source by contract contrast. At a retest, higher-delta routes gain break-ceiling headroom, so EN548's nonfills do not transfer directly.",
+      "checked_evidence": [
+        "EN548.md ATM/ITM nonfills under ceilings",
+        "quotes46.choose route definitions",
+        "sources49.menu strict selection and ROOM affordability"
+      ],
+      "unchecked": [
+        "Q menu coverage and depth for ATM/ITM at the six break times",
+        "ITM affordability per break"
+      ],
+      "next_action": "Strict pre-break selection for all routes; report per-route headroom; route availability and fill witness before money; stop routes with no affordable supported lot."
+    },
+    {
+      "id": "EN559",
+      "verdict": "PROCEED_PILOT",
+      "reason": "EN541's invalidation sits at the return price, which is essentially at the edge, explaining harm to EN527. One looser level is a bounded post-hoc diagnostic, but the original edge and displacement are not serialized.",
+      "checked_evidence": [
+        "book49.manage confirmed-boundary logic lines 130-152",
+        "sources49.py invalidation=accepted.trade",
+        "witness49 asserts boundary equals retest.trade",
+        "EN541.md figures"
+      ],
+      "unchecked": [
+        "EN541-on-EN527 exit index levels",
+        "activation count of C versus B"
+      ],
+      "next_action": "Serialize edge/threshold/displacement asserted against witness49.prefix; fix D; level = more adverse of edge minus side*D and return price; label post-hoc; no further levels."
+    },
+    {
+      "id": "EN560",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Activation is plausible: 5 of 6 archived campaigns were open at break+120s. But the clause cancelling late-filled entries breaks the identical-purchase attribution.",
+      "checked_evidence": [
+        "EN527-Q.json break, decision and exit clocks for six campaigns",
+        "book49.manage initial_value definition"
+      ],
+      "unchecked": [
+        "reclaim status of each campaign",
+        "liquidation marks at the deadline"
+      ],
+      "next_action": "Replace the cancel clause with DEADLINE_NOT_APPLICABLE keeping C0; reclaim defined after the accepted return through break+120s, shared with EN555-B; report jointly with EN555-B."
+    },
+    {
+      "id": "EN561",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Cheap paired exit diagnostic with certain activation on three target exits. It has low inferential value on one date and should be lowest priority.",
+      "checked_evidence": [
+        "EN527-Q.json exit reasons TARGET x3, H480 x2, STOP x1",
+        "book49.manage target and horizon logic"
+      ],
+      "unchecked": [
+        "index projection attainability",
+        "path after the target exits"
+      ],
+      "next_action": "Use serialized range edge for B; paired identical buys first; carry B/C forward as pre-registered secondary paired arms on EN554 regardless of Nov 17 sign."
+    },
+    {
+      "id": "EN562",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Useful implementation-feasibility test of decision latency with retained state. Semantics of latched cues are undefined, and the phase panels consume the variant cap.",
+      "checked_evidence": [
+        "sources49 event-driven cue clocks",
+        "EN527-Q.json break-to-retest lags 5-69s",
+        "INHERITANCE note of 10s Production tick"
+      ],
+      "unchecked": [
+        "synthetic harness",
+        "Production cadence today"
+      ],
+      "next_action": "Define latched versus still-valid firing, fresh quote under the original ceiling, expiry cancellation counts; account 12 panels in the cap; synthetic first; report median and worst phase."
+    },
+    {
+      "id": "EN563",
+      "verdict": "SUPPORT_BLOCKED",
+      "reason": "Integration needs at least two new funded EN554 dates and a frozen P21 Q adapter, both absent. On Nov 17 the retest exhausts six attempts by 13:43:38, before P21's 14:00:01 cue.",
+      "checked_evidence": [
+        "EN527-Q.json sixth admission time",
+        "EN548.md P21 cue time",
+        "book49.replay count==6 cap"
+      ],
+      "unchecked": [
+        "P21 Q adapter input preservation",
+        "shared-cap semantics across sources"
+      ],
+      "next_action": "Count-only Nov 17 collision ledger only, defining shared versus per-source attempt cap and FIFO room; integration stays blocked until the prerequisite is met."
+    }
+  ]
+}

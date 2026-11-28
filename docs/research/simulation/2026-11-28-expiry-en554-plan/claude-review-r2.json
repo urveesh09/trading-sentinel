@@ -1,0 +1,157 @@
+{
+  "proposal_document_sha256": "5db3913ce4a5a2fb1ad4f5d426288ce3f3eb4e4d0d3290f7c2cb4f13b8621b0a",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN554",
+      "verdict": "DATA_BLOCKED",
+      "reason": "Monetary replication needs authorized new eligible NIFTY Q dates, which are absent. R2 fixes the hard defects: parity-proved dated adapter, NIFTY-only, RESERVED_AWAIT_OWNER suspension and a pre-declared paired one-lot estimand per arrival. This label is not a trading failure.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN554 and dated-portability sections (reviewer read)",
+        "ISSUES_R2.md items 1-3",
+        "ANATOMY4.md EN30: held retrace beat breakout in development but matched its random-side null on fresh data",
+        "R1 reads of quotes46 constants and sources49 opposite-side control"
+      ],
+      "unchecked": [
+        "Q availability of any new date",
+        "adapter parity not yet implemented",
+        "planner-run tests not repeated by reviewer",
+        "SHA not recomputed by reviewer"
+      ],
+      "next_action": "Registration only: enumerate the exact secondary set fixed by Nov17 activation counts, never by sign; add the existing retest_opposite control as a declared secondary per the EN30 lesson; money waits for authorized new Q."
+    },
+    {
+      "id": "EN555",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Reclaim > K, the band [0,K] with a strictly post-break above-K witness, and the 120s window are now exact. B is the received-depth analogue of EN30's held-base second wave, which failed on fresh data, so a Nov17 result is only a one-date mechanism.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN555 rules",
+        "ISSUES_R2.md item 5",
+        "ANATOMY3.md EN14 and ANATOMY4.md EN30 sections",
+        "R1 read of sources49 return-inside condition"
+      ],
+      "unchecked": [
+        "band and reclaim counts",
+        "A-to-B lag distribution",
+        "option depth at reclaim"
+      ],
+      "next_action": "After the serialization/parity stage, run the count-only witness, then a paired one-lot plus whole-book run on Nov17; stop alias arms before money."
+    },
+    {
+      "id": "EN556",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The weak B/C rules are replaced by one causal midpoint-reset excursion ID (sign verified) and a single conditional dedup contrast. This can resolve whether the funded campaigns are independent.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN556",
+        "ISSUES_R2.md item 6",
+        "R1 extraction of six funded campaign sides and clocks from EN527-Q.json"
+      ],
+      "unchecked": [
+        "actual midpoint crossings between campaigns",
+        "whether the merge condition occurs in both arrivals"
+      ],
+      "next_action": "Count-only mapping of IDs on generator break cues; dedup replay only if funded campaigns merge in both arrivals, else ALIAS_REUSE with no score; state that crossings suppressed by the generator are unobserved."
+    },
+    {
+      "id": "EN557",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Restated as a price-protection and retry-selection question with a one-lot primary, a separate size effect and a first-packet alias check for C.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN557",
+        "ISSUES_R2.md item 7",
+        "R1 reads of book49.size and dispatch46.first_fill"
+      ],
+      "unchecked": [
+        "ceiling headroom and VWAP values",
+        "first-packet depth sufficiency"
+      ],
+      "next_action": "Count-only limit/packet witness first; ALIAS_REUSE for C if identical in both arrivals; then one-lot paired money."
+    },
+    {
+      "id": "EN558",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Routes are selected at the exact original selection clock with strict reads and a dated one-step ITM, with headroom reported. Per EN32 and EN548, any result is expression or risk evidence, not edge.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN558",
+        "ISSUES_R2.md item 8",
+        "ANATOMY4.md EN32 ATM/ITM loss reduction without profit",
+        "EN548.md ATM/ITM nonfills"
+      ],
+      "unchecked": [
+        "Q ATM/ITM coverage and affordability at the break clocks"
+      ],
+      "next_action": "Route availability and affordability witness first, using the dated strike increment for ATM rounding; stop unsupported routes before money."
+    },
+    {
+      "id": "EN559",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The level is the adverse-of rule using K, so it is never tighter than the return price, and the family is labeled a post-hoc single-level diagnostic.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN559",
+        "ISSUES_R2.md item 9",
+        "R1 read of book49.manage confirmed-boundary logic"
+      ],
+      "unchecked": [
+        "count of EN541-on-EN527 exits between the return price and the new level"
+      ],
+      "next_action": "Pre-money count of the old confirmed exits lying between the two levels; paired then whole-book only if C differs from B."
+    },
+    {
+      "id": "EN560",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Purchases are preserved through DEADLINE_NOT_APPLICABLE, the reclaim definition is shared exactly with EN555-B, and activation is plausible.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN560",
+        "ISSUES_R2.md item 10",
+        "R1 campaign clocks: 5 of 6 open at break+120s"
+      ],
+      "unchecked": [
+        "reclaim status per campaign",
+        "marks at the deadline"
+      ],
+      "next_action": "Deadline activation witness first; inactive means no score; report jointly with EN555-B as one premise."
+    },
+    {
+      "id": "EN561",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The projection now uses the serialized original range edge, and the B/C exits carry forward only as pre-registered secondaries. Lowest priority and one-date anecdotal.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN561",
+        "ISSUES_R2.md item 13",
+        "R1 exit-reason extraction from the EN527-Q.json trace"
+      ],
+      "unchecked": [
+        "projection attainability after the fill"
+      ],
+      "next_action": "Target-attainability witness, then paired exact buys; no selection of the better exposed exit."
+    },
+    {
+      "id": "EN562",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Latch, stale and expiry semantics are now explicit, and the 12 phase panels are counted inside the 24/300 budget. This is an implementation-feasibility study only.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN562 and budget table",
+        "ISSUES_R2.md items 11-12"
+      ],
+      "unchecked": [
+        "synthetic harness behavior",
+        "current Production cadence"
+      ],
+      "next_action": "Synthetic harness first, then Nov17 replay of all phases reporting median and worst; clarify that later distinct cues may latch after STALE_AT_CHECK and that the inherited anchor-before-last-sale refusal applies."
+    },
+    {
+      "id": "EN563",
+      "verdict": "SUPPORT_BLOCKED",
+      "reason": "Integration needs at least two funded new EN554 dates and a frozen P21 adapter, both absent. The shared six-intent cap and the Nov17 displacement of P21 are now explicit; the label is not a trading failure.",
+      "checked_evidence": [
+        "PROPOSAL-R2.md EN563",
+        "ISSUES_R2.md item 14",
+        "R1 read of book49.replay attempt counting"
+      ],
+      "unchecked": [
+        "P21 Q adapter input preservation"
+      ],
+      "next_action": "Count-only Nov17 collision ledger under the shared cap only; integration freeze waits for the prerequisite."
+    }
+  ]
+}

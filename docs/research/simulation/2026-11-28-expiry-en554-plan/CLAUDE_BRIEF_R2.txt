@@ -1,0 +1,17 @@
+Continue as family-verifier, same read-only session and Claude2 account. This is the focused second/final exchange. Original review and proposal are saved verbatim and unchanged. Review revised PROPOSAL-R2.md and packet-r2.json in C:/Users/Urveesh/Desktop/trading-sentinel/docs/research/simulation/2026-11-28-expiry-en554-plan.
+Actual SHA256 of PROPOSAL-R2.md: 5db3913ce4a5a2fb1ad4f5d426288ce3f3eb4e4d0d3290f7c2cb4f13b8621b0a
+Base HEAD unchanged9a5ecacd. ISSUES_R2.md records disposition of all15 issues and the later extra verification (all101 tests,5664 order rows,144 witnesschecks). Please read the delta table then re-read revised full proposal to bind this new hash. Distinguish your own read-only inspection from the planner's code execution.
+
+Accepted all hard repairs: dated adapter parity/NIFTY-only; reserved-next-date suspend; explicit paired estimand; serialize edge/high/low/ATR/K/real displacement; EN555 reclaim>K and exact band witness; EN556 replace weak rules with ONE midpoint-reset excursion ID + conditional dedup; EN557 restate economics/one-lot primary; EN558 exact source selection_clock strict reads, not reselection atbreak; EN559 adverse-of boundary usingK; EN560 preserve buys with DEADLINE_NOT_APPLICABLE; EN562 exact latched semantics; explicit24 new+1reference policy budget=300 whole-book records with12 phase panels included; six attempts shared across sources, displacement explicit; no selection by Nov17 profits. EN561 projected target explicitly uses original range_edge, not old trace boundary.
+
+EN554 remains money DATA_BLOCKED and EN563 integration SUPPORT_BLOCKED until inputs; do not mistake those labels for a trade failure. Their current registration/count-only actions may be worthwhile. All authorizations unchanged, no reserved outcomes, market scores, exports, edits, commits, deployment. No new rules should be needed if material defects are repaired; exact effective defaults still to be tested/frozen by implementer. Flag genuinely unresolved hard defects, do not grant automatic approval. Final status should indicate which exact next stage can proceed.
+
+Your R1 scope honestly omitted root guides and some closest old reports. Please now read bounded current root guide prefixes (SYSTEM_GUIDE,NEXT_AGENT_PLAN,HANDOVER_CHECKLIST, SYSTEM_CODE_ATLAS) and WORKFLOW.md, plus old ANATOMY3.md EN14 section aroundline126 and ANATOMY4.md EN30 section aroundline136 in docs/research/simulation/2026-11-17-expiry-en. Avoid rereading giant raw ledgers; no need all500families. If still unchecked, say so. Please focus on verifying R1 repairs, not expanding to new families.
+
+End final message with exactly these two blocks, nothing after:
+<<<REVIEW_MD
+Full focused reconsideration following REVIEW_TEMPLATE, newhash/model/session, issue table resolved/unresolved, one verdict per family, checked/unchecked and research-only scope.
+REVIEW_MD>>>
+<<<REVIEW_JSON
+Packet per PACKETS.md: proposal_document_sha256 5db3913ce4a5a2fb1ad4f5d426288ce3f3eb4e4d0d3290f7c2cb4f13b8621b0a, qualified_profit false, families EN554..EN563 each id/verdict/reason/checked_evidence nonempty array/unchecked nonemptyarray/next_action. Verdicts PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE. No fences.
+REVIEW_JSON>>>
