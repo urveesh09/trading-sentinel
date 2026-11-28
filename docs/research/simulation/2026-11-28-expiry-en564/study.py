@@ -83,6 +83,10 @@ def prospective_count(tape, cue, delay):
             and any(bar.start > t for _, bar in tape.openings(intent.token, arrival, end)))
 
 
+def common_arrival(tape,a,b):
+    return any(prospective_count(tape,a,d) and prospective_count(tape,b,d) for d in (.25,3.))
+
+
 def action_id(cue):
     i = cue["intent"]
     return cue["clock"], i.token, i.limit, i.entry_deadline
@@ -98,6 +102,8 @@ def count(batch):
     cov = read(HERE/"coverage.json")
     requested = tuple(a for variants in STUDIES[batch].values() for a in variants)
     counted, aliases = {}, {}
+    direction_pair = {"G": ("failure_same", "failure_opposite"),
+                      "H": ("change", "change_opposite")}.get(batch)
     for key, row, spec in eligible():
         saved = cov["sessions"][key]
         mode = cov["selected_mode"][row["index"]]
@@ -118,10 +124,10 @@ def count(batch):
             items = cues.get(arm, ())
             viable = [c for c in items if any(prospective_count(tape, c, d) for d in (.25, 3.))]
             if arm in ("out", "in"):
-                by_episode = {c["intent"].anchor:c for c in cues["return"]
-                              if any(prospective_count(tape,c,d) for d in (.25,3.))}
+                by_episode = {c["intent"].anchor:c for c in cues["return"]}
                 viable = [c for c in viable if c["intent"].anchor in by_episode
-                          and c["intent"].token != by_episode[c["intent"].anchor]["intent"].token]
+                          and c["intent"].token != by_episode[c["intent"].anchor]["intent"].token
+                          and common_arrival(tape,c,by_episode[c["intent"].anchor])]
             available = {action_id(c) for c in items}
             daily[arm] = dict(raw=len(items), fresh=sum(c["execution_fresh"] for c in items),
                 possible=len(viable), ordinary=sum(prospective_count(tape, c, .25) for c in items),
@@ -131,6 +137,13 @@ def count(batch):
                 near=sum(c["cohort"]["near"] for c in viable),
                 same_strike=sum(c["cohort"]["same_strike"] for c in viable),
                 missing_open_evidence=len(items)-len(viable))
+        if direction_pair is not None and all(arm in daily for arm in direction_pair):
+            left, right = direction_pair
+            reference = {(x["clock"],x["intent"].anchor):x for x in cues[left]}
+            paired = sum((c["clock"],c["intent"].anchor) in reference and
+                         common_arrival(tape,c,reference[c["clock"],c["intent"].anchor]) for c in cues[right])
+            for arm in direction_pair:
+                daily[arm]["paired_possible"] = paired
         base_episodes = episodes["afternoon"]
         if batch == "F":
             for arm in ("ACCEPTED", "NOT_ACCEPTED_COMPLETE", "return", "opposite", "first"):
@@ -168,6 +181,11 @@ def count(batch):
                 phase = "DATA_BLOCKED"
             if len(dates) >= 3 and entries >= 10 and (changed or arm == "return"):
                 phase = "READY"
+            if direction_pair is not None and arm in direction_pair:
+                paired_dates = sum(x.get("paired_possible",0) > 0 for x in relevant.values())
+                paired_count = sum(x.get("paired_possible",0) for x in relevant.values())
+                if phase == "READY" and (paired_dates<3 or paired_count<10):
+                    phase = "CONTROL_UNDERPOWERED"
             if arm == "rolling":
                 distinct = [r for r in relevant.values() if r["changed_actionable"]]
                 enough_changes = len(distinct)>=3 and sum(r["changed_actionable"] for r in distinct)>=10
@@ -179,6 +197,8 @@ def count(batch):
                                       episodes=entries, covered_dates=len(relevant), changed=changed,
                                       changed_actionable=sum(r["changed_actionable"] for r in relevant.values()),
                                       new_excursions=sum(x.get("new_excursions",0) for x in relevant.values()))
+            if direction_pair is not None and arm in direction_pair:
+                summary[index][arm].update(paired_dates=paired_dates, paired_episodes=paired_count)
             if phase == "READY":
                 for key in pool:
                     cases.setdefault(key, []).append(arm)

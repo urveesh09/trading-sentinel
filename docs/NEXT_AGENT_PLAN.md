@@ -1,3 +1,6 @@
+<!-- EN568_G_FREEZE -->
+Batch G froze the 42 NIFTY context and failed-break cases. A same-clock gate found 302 paired NIFTY actions over 31 dates and five SENSEX actions over two dates. Each of the two EN570 route contrasts qualified on three NIFTY calendar dates before any route was priced.
+
 <!-- EN554_CARRY_VALIDATION -->
 Independent validation of the carried archives is recorded in CARRY_VALIDATION.md. The EN555-C result applies to the frozen first witness-eligible interpretation. The alternate ten-cue reading remains unpriced, EN554 remains reserved at its next date, and EN563 has no integration score.
 
