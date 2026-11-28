@@ -1,0 +1,153 @@
+{
+  "proposal_document_sha256": "dc49caa4695d4409bdbac82a5efd6af23e07bc8d9158712c1ba57fc2f15a5fd9",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN574",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Causal strike rule verified (21/21 eligible by 09:15:59, K unchanged). The NIFTY index minute-stamp test matches 15,720 of 15,720 minutes. The T1 option-bar gate (at least 60% and at least 3x, per year) is discriminating against the D0 calibration of 77.1% vs 12.0%, and EVIDENCE.md reports option minute bars on all 104 T1/C1 dates, so it is attainable. Per-token width, NBLP and the seal register are specified.",
+      "checked_evidence": [
+        "derivation_diagnostics.py minute_convention and option_stamp_calibration code",
+        "derivation-results.json E_minute_stamp_convention and E_option_stamp_calibration",
+        "derivation-results.json multi_strike_choice",
+        "PROPOSAL-R2 EN574 tests and sealing section",
+        "EVIDENCE.md After review R1"
+      ],
+      "unchecked": [
+        "cohorts.py R2 change and register field not read",
+        "engine extension not built",
+        "SHA256 not recomputed",
+        "30 shared tests not run by reviewer"
+      ],
+      "next_action": "Run batch I with all blocking tests. Add a D0 second-of-minute histogram of parity cues, plus T, excess and entry gap excluding cues at seconds 0-5 (R2-M1)."
+    },
+    {
+      "id": "EN575",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Direction-only transfer on T1 with T, placebo and T_pb, now with decile secondaries, cited pullback priors and stated SIGN_ONLY reach. The outcome clock is verified for NIFTY D0 index bars; T1 rests on the option-bar gate.",
+      "checked_evidence": [
+        "derivation-results.json decile T_pb 0.353 and cue percentile p10-p90 0.071-0.406",
+        "PROPOSAL-R2 EN575 decision rules and section 4.5"
+      ],
+      "unchecked": [
+        "T1 index minute convention is inferred from option bars",
+        "EN89/EN249/EN283 sources not opened by reviewer"
+      ],
+      "next_action": "Run after EN574 passes. Recommended: after the freeze, make a U versus index-minute lag test (U changes over (s-1, s+59] vs (s-61, s-1]) blocking before scoring (R2-M2)."
+    },
+    {
+      "id": "EN576",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The T1 paid 2x2 is falsified at .25s under base or NBLP, and S1 must beat C-with. The R1 bounce concern is resolved: measured S1-vs-C-with fill bias is small (about 0.06-0.23 rupees per unit), and NBLP applies symmetrically.",
+      "checked_evidence": [
+        "F_entry_price_gaps S1 -0.126/-0.247 and C-with -0.066/-0.020",
+        "entry_gaps code",
+        "PROPOSAL-R2 EN576 falsification and section 4.4 NBLP"
+      ],
+      "unchecked": [
+        "real bid-ask spreads unknown",
+        "25-unit lot economics not simulated"
+      ],
+      "next_action": "Open on EN575 T > 0; report every arm's entry gap and the NBLP books."
+    },
+    {
+      "id": "EN577",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The necessity null now samples every eligible second, removing the :01 overpayment (+0.170/+0.189 vs +0.003 at :06-:59) that would have inflated S1's percentile; I wrongly called this immaterial in R1. Null (A) gates under base and NBLP; (B) labels; carry moves to :06 with a 15:00 clock exit.",
+      "checked_evidence": [
+        "F_entry_price_gaps every_minute, clock_second_06_to_59 and every_second cells",
+        "PROPOSAL-R2 EN577 (A)-(C) and falsification",
+        "packet-r2 EN577 contrasts and falsification"
+      ],
+      "unchecked": [
+        "null power not estimated",
+        "S1 cue second-of-minute distribution"
+      ],
+      "next_action": "Run in batch J. Report S1's share of boundary-second cues; fix the packet data_support wording, since (B) is priced at .25s only (R2-P2)."
+    },
+    {
+      "id": "EN578",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The breach-fade refinement opens on the S1 gross gate. Section 6 and trigger (ii) mean it can refine only a passing S1, never rescue a failed one.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN578, section 6 and EN583 trigger (ii)"
+      ],
+      "unchecked": [
+        "breach-fade emission counts on T1"
+      ],
+      "next_action": "Run in batch K under the gross gate; adoption only per section 6."
+    },
+    {
+      "id": "EN579",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Latency decay including 10s, with only the ceiling adoptable. No rescue path remains.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN579 and section 6",
+        "R1 engine delay and headroom checks"
+      ],
+      "unchecked": [
+        "real receipt latency not measured"
+      ],
+      "next_action": "Run in batch K; report fills, refusals and the decay curve."
+    },
+    {
+      "id": "EN580",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A causal probe-resumption thesis exit and a 900s falsifier, matched purchases first via the existing filled callback.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN580",
+        "R1 bar_replay filled_exit_policy and matched_bar_purchase"
+      ],
+      "unchecked": [
+        "U token exposure in views not yet built"
+      ],
+      "next_action": "Run in batch K after EN574 exposes U."
+    },
+    {
+      "id": "EN581",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The aligned-entry contract is causal: t_a is the first multiple of 60 at or after the return, entry at t_a+6 with the bar ending at t_a+5 matching engine freshness, D frozen at the return, deadline min(t_a+126, 15:00), collisions counted. It decisively tests whether money depends on the cue's own prints, is never adoptable and only labels. It is a new hypothesis.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN581",
+        "EN583 labels section",
+        "F_entry_price_gaps boundary effect motivating the +6s offset"
+      ],
+      "unchecked": [
+        "aligned entry fill coverage on T1"
+      ],
+      "next_action": "Run in batch J with all scenarios including NBLP; report delay distribution and common-probe joins."
+    },
+    {
+      "id": "EN582",
+      "verdict": "PROCEED_PILOT",
+      "reason": "SENSEX replication of the frozen S1 with an every-second null and NBLP. Hard condition: SX has no minute option bars and the index stamp test is NIFTY-only, so the SENSEX outcome-clock convention is unverified (H6).",
+      "checked_evidence": [
+        "EVIDENCE.md: one-minute option bars on no SX date",
+        "cohort-register SX summary: 8 dates with native index seconds (from R1)",
+        "PROPOSAL-R2 EN582 and EN574 stamp tests"
+      ],
+      "unchecked": [
+        "SENSEX parity fidelity",
+        "SENSEX fee proxy",
+        "SX minute-stamp convention"
+      ],
+      "next_action": "Block EN582 scoring until a SENSEX stamp test passes: aggregate the 1s index over [s, s+60) on the 8 SX dates with native seconds and match stored minute bars at 99.9% or more; otherwise use the post-freeze U-versus-index-minute lag test. Then run direction, then money."
+    },
+    {
+      "id": "EN583",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The S1-first trigger closes the R1 rescue path: S1 itself must pass support, net, C-with and the (A) percentile under base and NBLP before any S-final adoption matters. Null (A) is named for (iii) and (d). Pass criteria (b) and (d) include NBLP. The bar is attainable and consistent.",
+      "checked_evidence": [
+        "PROPOSAL-R2 EN583 triggers and pass criteria, section 6 and EN577 falsification",
+        "packet-r2 EN583 falsification and contrasts",
+        "derivation-results.json NBLP-penalty money bootstrap inputs (34.95 / 45.96 rupees per campaign)"
+      ],
+      "unchecked": [
+        "joint pass probability not yet computable",
+        "replay ceiling arithmetic",
+        "C1 contents (sealed, correctly unread)"
+      ],
+      "next_action": "Keep C1 sealed until triggers (i)-(iii) hold on T1, then score once. State that C1 may be opened at most once in total, including any PULLBACK_ONLY registration (R2-P1); correct the packet evidence reference to PROPOSAL-R2.md."
+    }
+  ]
+}

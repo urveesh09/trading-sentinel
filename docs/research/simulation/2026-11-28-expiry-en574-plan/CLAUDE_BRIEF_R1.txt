@@ -1,0 +1,33 @@
+You are family-verifier for Trading Sentinel. Read and follow .claude/agents/family-verifier.md as your complete role, including the documents it says to read (docs/agents/family-research/CURRENT_STATE.md, INHERITANCE.md, WORKFLOW.md, REVIEW_RUBRIC.md, REVIEW_TEMPLATE.md, PACKETS.md, EN_LESSONS.md and grep of EN_REGISTRY.md). You are the same persistent session that reviewed EN554-EN573; continuity is a convenience, not evidence. You run read-only with Read/Glob/Grep: you cannot run code or write files, so your final message is your deliverable. The planner will not write to the repository while you run.
+
+This round's planner is the Claude family-planner; the owner explicitly asked for this Claude verifier session.
+
+Review: C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-28-expiry-en574-plan\PROPOSAL.md
+Document SHA256: 3d012d8baa51b5b2e7992f8791674ee4a3eb8fbda9a301dba7a03804cb448bfa
+Packet: C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-28-expiry-en574-plan\packet.json
+Base HEAD: f956ea8a6061da4ba66ab16da40bb2afce982c76 (branch codex/production-correction-hedge-p0)
+
+Supporting paths in the same folder: EVIDENCE.md, derivation_diagnostics.py (the code behind every derivation number), derivation-results.json, derivation-episodes.json (D0 witness), cohorts.py, cohort-register.json, make_packet.py, PLAN.md.
+Prior work to check against: ..\2026-11-28-expiry-en564\ (REPORT.md, CHECKPOINT.md, family notes, retest.py, study.py, census.py, roster.py, *-results.json), ..\2026-11-28-expiry-en564-plan\ (PROPOSAL-R2.md, REVIEW_RESOLUTION.md), ..\expiry_replay\ (README.md, bars.py, bar_replay.py, engine.py, bar_snapshot.py, workflow.py, evidence.py), python-engine\expiry_e02.py, docs\EXPIRY_RESEARCH_E032_PUTS.md, ..\2026-11-03-expiry-round8\ (PLAN.md, README.md, r8_lab.py), ..\2026-11-17-expiry-en\ANATOMY3.md and ANATOMY4.md, ..\2026-11-27-expiry-en476\EN480.md and native43.py, docs\research\fno\2026-11-17-sn426\sn427b.py, C:\Users\Urveesh\.codex\skills\expiry-download\scripts\paired_seconds.py (strike rule; never read breeze.env or any credential file).
+
+Owner request this proposal answers: "based on the learnings of this, make the next 10 family slots, learn from the good, the bad and all, and try to make a successor that helps us beat expiry", then have it validated by this session.
+
+Do not approve because you were asked to. Independently check novelty against the nearest prior work, feasibility, economics and detectability. In particular try to break:
+1. The derivation: multiplicity of the day-direction split, whether the quoted numbers match derivation-results.json and the code that produced them, and whether any claim in section 1 or 3 overstates it.
+2. Lookahead or hindsight: strike choice (check the downloader rule and what the cohort register verifies), the 09:15 open, parity U construction and availability, the probe clocks in derivation_diagnostics.probes versus the section 4.3 text, day direction, the one-minute outcome reference, the same-date null, the trailing-move control, date selection and the interleaved T1/C1 split.
+3. Alias or retired-branch reopening: EN565 opposite, EN569, EN13/32/45/244/385 range fades, EN30, EN23, round-8 ALIGN_DAY, E03.2, EN568.
+4. Whether C-with, the bucket null, the pullback null and T_pb actually isolate the probe from time of day, leg type, day drift and an ordinary pullback; whether option-print bounce in U could manufacture the direction or money result.
+5. Sealing and the "rule-unseen, calendar-exposed, backward-in-time" claim.
+6. Every gate and the EN583 bar: attainable, internally consistent, able to detect a plausible effect, no rescue path, no impossible support floor. Check the stop rules and the section 6 selection rules for contradictions.
+7. Engine-extension scope against the actual shared engine code (parity spot stream, mixed 1s/1m snapshot, filled exit callback, settings such as hold and targets).
+8. Whether any of the ten slots should be merged, replaced or retired, and whether a better successor test exists with the data actually on disk. Label any new idea as a new hypothesis.
+
+Give exactly one verdict per family EN574-EN583. State clearly which defects are hard (lookahead, causality, cash, sealing, false claims) versus preference, with an exact repair for each, and what you did not check.
+
+End your final message with exactly these two blocks and nothing after them:
+<<<REVIEW_MD
+(full review following docs/agents/family-research/REVIEW_TEMPLATE.md; reviewer identity: Claude Code family-verifier, model + session)
+REVIEW_MD>>>
+<<<REVIEW_JSON
+(review packet per docs/agents/family-research/PACKETS.md: proposal_document_sha256, qualified_profit false, one entry per family with id, verdict from PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE, reason, checked_evidence as a non-empty list, unchecked as a non-empty list, next_action)
+REVIEW_JSON>>>

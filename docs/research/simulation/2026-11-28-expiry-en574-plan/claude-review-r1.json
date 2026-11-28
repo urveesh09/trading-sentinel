@@ -1,0 +1,155 @@
+{
+  "proposal_document_sha256": "3d012d8baa51b5b2e7992f8791674ee4a3eb8fbda9a301dba7a03804cb448bfa",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN574",
+      "verdict": "PROCEED_PILOT",
+      "reason": "An infrastructure bridge that makes 104 NIFTY and 63 SENSEX opening-ATM dates readable, with no market claim. U construction is causal (leg age e or e-1, available at e+1), and the single-strike dates use the downloader's 09:15-open rule. Two causal repairs are needed: the multi-strike strike choice and a decisive minute-timestamp test.",
+      "checked_evidence": [
+        "derivation_diagnostics.py section_d U build, latest_within, probes and strike choice",
+        "paired_seconds.py lines 88 and 125 strike = round(09:15 minute open / step)",
+        "cohort-register.json summary: T1, C1 and SX single strike and causal opening ATM 52/52/63",
+        "bars.py read_rows single interval and Bar end = start + native_seconds",
+        "bar_replay.py filled_exit_policy, entry_deadline and matched_bar_purchase"
+      ],
+      "unchecked": [
+        "bar_snapshot.py and evidence.py not read",
+        "30 shared tests not run by reviewer",
+        "derivation-episodes.json contents not read",
+        "SHA256 not recomputed"
+      ],
+      "next_action": "Freeze with: (H1) K only among pairs whose two legs have a positive-volume bar available by 09:16:00, regenerating the witness if K changes; (H2) a blocking D0 test that 1s index bins [s, s+60) equal the stored minute bars stamped s; (H5) per-token bar width so no minute close is visible early; (M5) U-to-index-minute offset and D agreement on T1/SX only; (M6) C1 hash and access audit. Optionally absorb EN581."
+    },
+    {
+      "id": "EN575",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Direction-only transfer on T1 is the decisive cheap test. The estimand and placebo code match section 4.5, and the outcome is cash-index minute bars after the cue, so option-print noise can only attenuate it. D0 evidence is selected and multiplicity-inflated; the parity result reuses the same dates and outcomes, with about 55% shared events.",
+      "checked_evidence": [
+        "derivation-results.json primary_estimand_atr T 0.453, t 3.2, placebo p 0.0068",
+        "parity counter_day 480s +4.964, t 3.75; with_day -0.337",
+        "trailing_move_matched lag 120s +4.051 points, ATR +0.364; lag 300s +3.508",
+        "bootstrap power 97/53/30/5 at n=48",
+        "derivation_diagnostics.py minute_forward, value, placebo shift and trailing_matched"
+      ],
+      "unchecked": [
+        "7th-41st percentile claim is not in the script output",
+        "scratch looks listed in EVIDENCE.md not reproduced",
+        "Breeze minute timestamp convention not yet tested",
+        "no T1 data read"
+      ],
+      "next_action": "Run after EN574 passes H2. Add a decile or nearest-r T_pb secondary (M3), cite EN89/EN249/EN283 (M4), state that SIGN_ONLY can open later stages (P1), and fix or remove the unreproduced percentile claim (H4)."
+    },
+    {
+      "id": "EN576",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The T1 paid 2x2 with C-with isolates the event from leg type, and its support floor is attainable (D0 bound 124 campaigns on 32 dates). Trade-print bounce likely flatters S1 fills relative to C-with, because S1 buys right after a day-leg uptick.",
+      "checked_evidence": [
+        "derivation-results.json C split: opposite against-day +17,601 on 46 campaigns, with-day -3,634 on 83, return with-day -9,375 on 94",
+        "fundability: 173 affordable cues, 32 dates, 89% in the money",
+        "bar_replay.simulate next-open fill, freshness and ceiling logic"
+      ],
+      "unchecked": [
+        "actual bid-ask spreads unknown in S data",
+        "fee proxy not historical broker cost",
+        "25-unit-lot economics not simulated"
+      ],
+      "next_action": "Open only if EN575 gives T > 0. Report fill minus decision close per arm and add a no-better-than-last-print stress (M1); S1 > C-with must also hold under it; report each dated-lot cohort."
+    },
+    {
+      "id": "EN577",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The necessity core: a same-date, same-leg time-bucket null, a pullback money null and a two-clock carry. It needs a named null for the EN583 trigger, finer pullback matching as a secondary, and a clock-defined carry exit.",
+      "checked_evidence": [
+        "proposal EN577 (A)-(C) text",
+        "derivation trailing_matched quintile bisect_right pool",
+        "engine Settings hold and target behaviour via bar_replay._exit"
+      ],
+      "unchecked": [
+        "null power not estimated",
+        "EN23 and E032 controls not re-read this round"
+      ],
+      "next_action": "Name null (A) for the EN583 trigger and gate (M2); add a decile or nearest-r pullback sensitivity (M3); express the carry as a clock exit at 15:00:00 with no target (M7); apply the M1 stress to S1 and all nulls."
+    },
+    {
+      "id": "EN578",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The breach-fade versus return contrast prices runaway probes and both D populations. It is a legitimate refinement, but must not become a rescue route to C1.",
+      "checked_evidence": [
+        "proposal EN578 and section 6 adoption rules",
+        "probes break and lock logic in derivation_diagnostics.py"
+      ],
+      "unchecked": [
+        "breach-fade emission counts on T1"
+      ],
+      "next_action": "Run in batch J under its gross gate. Adoption may refine S-final only if S1 itself passed EN576 and EN577(A) (H3)."
+    },
+    {
+      "id": "EN579",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The latency decay including 10s is relevant to deployment and is engine-supported (10s delay plus 1s within the 60s liquidation headroom). Only the ceiling is adoptable.",
+      "checked_evidence": [
+        "bar_replay.simulate delay, ttl and entry_deadline handling",
+        "headroom check: delay plus native seconds at most last_sale minus flat"
+      ],
+      "unchecked": [
+        "real receipt latency not measured"
+      ],
+      "next_action": "Run under the gross gate; report decay, fills and refusals; ceiling adoption only under section 6 and the H3 repair."
+    },
+    {
+      "id": "EN580",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The probe-resumption thesis stop is causal and expressible through the existing filled callback once the U token is exposed. The 900s arm is a falsifier, and matched purchases come first.",
+      "checked_evidence": [
+        "bar_replay FilledBarPosition and _exit filled_exit_policy",
+        "matched_bar_purchase identity check"
+      ],
+      "unchecked": [
+        "U token exposure in views not yet built"
+      ],
+      "next_action": "After EN574 exposes U, run matched purchases then whole books; include equality-with-M, gap and prefix tests."
+    },
+    {
+      "id": "EN581",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A no-order, in-sample D0 diagnostic of parity versus native probe origin. It cannot affect T1 or C1, and its only decision (which live series to use) can wait for forward data, so its decision value is low.",
+      "checked_evidence": [
+        "fidelity block: 927 native and 692 parity breaks, 378 matched",
+        "lead-lag correlations by lag"
+      ],
+      "unchecked": [
+        "per-class counts for the three-way split not computed"
+      ],
+      "next_action": "Preferably merge into the EN574 diagnostics and free the slot; otherwise run as a no-order diagnostic with the 3-date/10-cue floor."
+    },
+    {
+      "id": "EN582",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Replication of the frozen S1 on 63 exposed SENSEX dates, all single-strike with the causal opening ATM. Direction comes first, reported separately and never pooled.",
+      "checked_evidence": [
+        "cohort-register SX summary: 63 dates, 63 single strike, 63 causal ATM, 61 with the weaker leg at 80% or more"
+      ],
+      "unchecked": [
+        "SENSEX parity fidelity unknown (8 dates with native seconds)",
+        "SENSEX fee proxy"
+      ],
+      "next_action": "Open after EN575 gives T > 0; run direction (T, placebo) first, then money with C-with and the null, including the M1 stress."
+    },
+    {
+      "id": "EN583",
+      "verdict": "REVISE",
+      "reason": "The trigger lets a T1-selected S-final rescue an S1 that failed EN576 or EN577(A); EN577's text explicitly allows this. The matched null in (iii) and (d) is ambiguous. The money criteria ignore fill bounce. The pass bar itself is attainable and consistent.",
+      "checked_evidence": [
+        "proposal EN577 falsification text and EN583 trigger and pass criteria",
+        "section 6 selection rules",
+        "money bootstrap 81/51/14 proxy"
+      ],
+      "unchecked": [
+        "joint pass probability not yet computable",
+        "C1 contents (sealed, correctly unread)"
+      ],
+      "next_action": "Revise before the trigger freeze: require S1 on T1 to have .25s net > 0, beat C-with and reach at least the 80th percentile of null (A), in addition to the S-final conditions (H3); name null (A) (M2); require (b) to hold under the M1 stress; report C-with on C1. No C1 access until revised."
+    }
+  ]
+}

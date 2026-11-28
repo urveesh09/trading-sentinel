@@ -1,3 +1,19 @@
+<!-- EN574_PLANNER -->
+## Claude-reviewed next-ten expiry plan: EN574–EN583
+
+Current plan: docs/research/simulation/2026-11-28-expiry-en574-plan/. Read
+REVIEW_RESOLUTION.md (binding conditions C1–C5), then PROPOSAL-R2.md. All ten
+families are PROCEED_PILOT after two read-only rounds by the persistent claude2
+family-verifier; R1 had left EN583 REVISE. On EN564–573's 42 exposed NIFTY
+expiries the retest direction more often reverted, mostly after failed
+counter-day probes. Candidate S1 (buy the day-direction leg at that return, on a
+put–call-parity underlying) is mined from those 2026 dates. 104 NIFTY 2024–25
+expiries that earlier sources could not read split into 52 rule-unseen test dates
+and 52 sealed confirmation dates. No new policy was priced; no successor,
+runtime, setting, migration, acquisition, Production, push or deployment. Dev
+only. Reproduction, boundary and handoff checks pass with fixed hashes; the 30
+shared-engine tests passed. Remaining: family-tester batches I–M, I first.
+
 <!-- EN564_FINAL_DELIVERY -->
 EN564-573 delivery completed in Dev. REPORT.md and CHECKPOINT.md bind the exposed results, carried validator receipts and final verification. The scoped Terra check reconciled the eligible studies; 6,614 research books and 36,777 orders were rechecked, with no successor qualified.
 

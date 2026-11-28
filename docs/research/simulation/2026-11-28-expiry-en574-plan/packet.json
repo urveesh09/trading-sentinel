@@ -1,0 +1,283 @@
+{
+  "document": "PROPOSAL.md",
+  "document_sha256": "3d012d8baa51b5b2e7992f8791674ee4a3eb8fbda9a301dba7a03804cb448bfa",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN574",
+      "question": "Can the shared engine read opening-ATM-only expiries causally and reproduce the S1 probe source exactly?",
+      "mechanism": "Put-call parity U=K+CE-PE replaces the missing one-second index so about 170 exposed expiries become usable.",
+      "nearest_prior": [
+        "EN564",
+        "EN70",
+        "EN75",
+        "EN107"
+      ],
+      "difference": "Parity replaces a missing clock series; it is not a predictive synthetic-forward feature.",
+      "data_support": "Archive 1s expiry options plus 1-minute index; D0 parity witness; availability-only census; C1 sealed.",
+      "contrasts": [
+        "opt-in parity engine mode and mixed snapshot",
+        "CPF module with exact D0 witness",
+        "availability census and sealed register"
+      ],
+      "falsification": "Any witness mismatch, suffix dependence or legacy parity change blocks all later families.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../expiry_replay/README.md",
+        "../expiry_replay/bars.py",
+        "../expiry_replay/bar_replay.py",
+        "derivation-episodes.json",
+        "derivation_diagnostics.py",
+        "cohorts.py"
+      ]
+    },
+    {
+      "id": "EN575",
+      "question": "On rule-unseen NIFTY expiries, do counter-day probe returns still precede day-direction movement beyond same-date drift?",
+      "mechanism": "A failed move against the established day direction is followed by resumption of the day direction.",
+      "nearest_prior": [
+        "EN565",
+        "EN30",
+        "EN15",
+        "EN244",
+        "EN13",
+        "EN32",
+        "EN45",
+        "EN385",
+        "round-8 ALIGN_DAY"
+      ],
+      "difference": "A 1s parity probe-and-return conditioned on day side, against a same-date null, on dates where it was never computed.",
+      "data_support": "T1: 52 NIFTY 2024-2025 dates; one-minute native outcome strictly after the cue; at least 30 cue dates.",
+      "contrasts": [
+        "counter-day T with circular-shift placebo",
+        "unconditional continuation share",
+        "with-day excess",
+        "trailing-move matched excess T_pb"
+      ],
+      "falsification": "T<=0 retires the premise; T_pb<=0 forbids a probe claim and keeps C1 sealed.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "derivation_diagnostics.py",
+        "../2026-11-28-expiry-en564/retest.py",
+        "../2026-11-28-expiry-en564/REPORT.md"
+      ]
+    },
+    {
+      "id": "EN576",
+      "question": "Does buying the day-direction leg after a failed counter-day probe pay after one-lot costs, and is it specific to that event?",
+      "mechanism": "The day leg is usually in the money; the failed counter probe times it.",
+      "nearest_prior": [
+        "EN565",
+        "EN569",
+        "EN541",
+        "EN244",
+        "EN32"
+      ],
+      "difference": "Conditional relative of EN565 opposite on a new underlying and new dates; the 2x2 isolates event from leg type.",
+      "data_support": "T1 parity sessions with dated 25/50/75 lots; at least 10 funded dates and 30 campaigns.",
+      "contrasts": [
+        "S1 counter-day fade",
+        "with-day fade",
+        "counter-day follow",
+        "with-day follow (same leg as S1)"
+      ],
+      "falsification": "S1 net<=0 at .25s or at most the same-leg with-day follow arm.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../expiry_replay/README.md",
+        "../expiry_replay/bars.py",
+        "../expiry_replay/bar_replay.py",
+        "../2026-11-28-expiry-en564/retest.py",
+        "../2026-11-28-expiry-en564/REPORT.md"
+      ]
+    },
+    {
+      "id": "EN577",
+      "question": "Is S1 just owning the day-direction leg in the afternoon?",
+      "mechanism": "Same-leg bucket-matched and trailing-move-matched money nulls plus a two-clock carry separate probe value from day momentum and an ordinary pullback.",
+      "nearest_prior": [
+        "EN23",
+        "round-8 ALIGN_DAY",
+        "EN576"
+      ],
+      "difference": "Explicit necessity control on the same leg, wallet and exits; carry cannot enter the confirmation.",
+      "data_support": "T1; two sets of 100 seeded nulls priced at both delays.",
+      "contrasts": [
+        "100-draw time-bucket null",
+        "100-draw trailing-move pullback null",
+        "13:30 day-leg carry",
+        "14:00 day-leg carry"
+      ],
+      "falsification": "Below the 80th bucket-null percentile S1 has no usable timing; below the 80th pullback-null percentile no probe money claim.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../expiry_replay/README.md",
+        "../expiry_replay/bars.py",
+        "../expiry_replay/bar_replay.py"
+      ]
+    },
+    {
+      "id": "EN578",
+      "question": "Does waiting for the return confirmation pay compared with fading the counter-day probe at the breach?",
+      "mechanism": "Earlier entry is cheaper but includes probes that never return.",
+      "nearest_prior": [
+        "EN565",
+        "EN555",
+        "EN536",
+        "EN541"
+      ],
+      "difference": "Same probe detector and day condition, new fade side; EN565 compared the continuation side.",
+      "data_support": "T1; opens only if S1 .25s gross is positive.",
+      "contrasts": [
+        "return fade (S1 reused)",
+        "breach fade"
+      ],
+      "falsification": "Breach fade not better at both delays keeps the return confirmation.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../2026-11-28-expiry-en564/retest.py",
+        "../2026-11-28-expiry-en564/REPORT.md"
+      ]
+    },
+    {
+      "id": "EN579",
+      "question": "Does S1 survive a ten-second cadence, and does the one-percent ceiling select bad fills?",
+      "mechanism": "Latency decay and ceiling-driven adverse selection decide deployability.",
+      "nearest_prior": [
+        "EN562",
+        "EN557",
+        "EN275",
+        "EN503"
+      ],
+      "difference": "Arrival and ceiling decomposition on a new source's identical probes.",
+      "data_support": "T1; opens with EN578's gate.",
+      "contrasts": [
+        "arrival .25/1/3/10 s",
+        "ceiling 1% and 3%"
+      ],
+      "falsification": "S1 net<=0 at 10s records the speed required; only a ceiling may be adopted.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../expiry_replay/README.md",
+        "../expiry_replay/bars.py",
+        "../expiry_replay/bar_replay.py"
+      ]
+    },
+    {
+      "id": "EN580",
+      "question": "After a failed counter-day probe, should the position exit if the probe resumes, or be held longer?",
+      "mechanism": "A thesis stop at a new probe extreme limits a wrong thesis; 900s mainly falsifies letting it run.",
+      "nearest_prior": [
+        "EN571",
+        "EN561",
+        "EN541",
+        "EN560",
+        "EN22",
+        "EN11"
+      ],
+      "difference": "Probe-extreme invalidation tied to this source, tested on identical purchases first.",
+      "data_support": "T1 funded S1 purchases; opens with EN578's gate.",
+      "contrasts": [
+        "C-S 480s reused",
+        "probe-resumption invalidation",
+        "900s maximum hold"
+      ],
+      "falsification": "No adoption unless matched and whole-book rules in section 6 pass.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../expiry_replay/README.md",
+        "../expiry_replay/bars.py",
+        "../expiry_replay/bar_replay.py"
+      ]
+    },
+    {
+      "id": "EN581",
+      "question": "Which underlying defines a real failed probe on dates that have both series?",
+      "mechanism": "Cash-only or parity-only probes could be microstructure noise rather than a tradeable failure.",
+      "nearest_prior": [
+        "EN75",
+        "EN107",
+        "EN15"
+      ],
+      "difference": "Event-origin classification of probes, not a predictive feature; exploratory and in-sample.",
+      "data_support": "D0 42 dates only; no orders; at least 3 dates and 10 cues per class.",
+      "contrasts": [
+        "parity probes confirmed by native",
+        "parity-only",
+        "native-only"
+      ],
+      "falsification": "Cannot filter S1 or rescue a failed transfer; underpowered classes are reported as such.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "derivation_diagnostics.py"
+      ]
+    },
+    {
+      "id": "EN582",
+      "question": "Does frozen S1 behave the same way on SENSEX?",
+      "mechanism": "Replication on a different index, exchange and expiry weekday with the identical rule.",
+      "nearest_prior": [
+        "EN446",
+        "EN460",
+        "EN565"
+      ],
+      "difference": "Parity makes up to 63 exposed SENSEX expiries readable; the rule is frozen from NIFTY.",
+      "data_support": "SX 63 exposed dates; opens if EN575 T>0; money needs the support gate.",
+      "contrasts": [
+        "direction T and placebo",
+        "S1 money with with-day follow and matched null"
+      ],
+      "falsification": "SENSEX T<=0 forbids SENSEX use; never pooled and never replaces EN583.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "../expiry_replay/README.md",
+        "../expiry_replay/bars.py",
+        "../expiry_replay/bar_replay.py"
+      ]
+    },
+    {
+      "id": "EN583",
+      "question": "Does one frozen successor pass direction, cost, concentration, necessity and support on sealed NIFTY expiries?",
+      "mechanism": "A single untouched confirmation after predeclared T1 selection.",
+      "nearest_prior": [
+        "EN501",
+        "EN516",
+        "EN476"
+      ],
+      "difference": "The only confirmatory test; one score, no variants.",
+      "data_support": "C1 52 sealed NIFTY 2024-2025 dates; opens only on the three T1 triggers.",
+      "contrasts": [
+        "S-final versus its own 100-draw matched null"
+      ],
+      "falsification": "Failing any of five criteria means not qualified; direction failure retires the premise.",
+      "evidence": [
+        "EVIDENCE.md",
+        "derivation-results.json",
+        "cohort-register.json",
+        "PROPOSAL.md"
+      ]
+    }
+  ]
+}

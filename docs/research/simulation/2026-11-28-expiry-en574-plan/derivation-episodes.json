@@ -1,0 +1,4696 @@
+{
+ "dates": {
+  "2026-01-20": {
+   "day_open": 25580.05,
+   "episodes": [
+    {
+     "break": 47209,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47250,
+     "side": -1
+    },
+    {
+     "break": 47459,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47463,
+     "side": 1
+    },
+    {
+     "break": 47693,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48056,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48794,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48963,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50596,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50688,
+     "side": -1
+    },
+    {
+     "break": 51040,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51045,
+     "side": -1
+    },
+    {
+     "break": 51423,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51425,
+     "side": 1
+    },
+    {
+     "break": 52533,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52841,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53068,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53073,
+     "side": -1
+    },
+    {
+     "break": 53269,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53292,
+     "side": 1
+    },
+    {
+     "break": 53494,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53911,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53918,
+     "side": -1
+    }
+   ],
+   "strike": 25600.0
+  },
+  "2026-01-27": {
+   "day_open": 25079.0,
+   "episodes": [
+    {
+     "break": 47300,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47410,
+     "side": 1
+    },
+    {
+     "break": 47495,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47523,
+     "side": -1
+    },
+    {
+     "break": 47801,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47831,
+     "side": 1
+    },
+    {
+     "break": 48163,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48234,
+     "side": 1
+    },
+    {
+     "break": 48910,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49106,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49765,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49864,
+     "side": 1
+    },
+    {
+     "break": 50324,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50334,
+     "side": 1
+    },
+    {
+     "break": 50534,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50536,
+     "side": -1
+    },
+    {
+     "break": 50723,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50824,
+     "side": -1
+    },
+    {
+     "break": 51029,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51368,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51819,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51863,
+     "side": -1
+    },
+    {
+     "break": 52145,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52190,
+     "side": 1
+    },
+    {
+     "break": 52417,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52430,
+     "side": -1
+    },
+    {
+     "break": 53405,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53408,
+     "side": 1
+    },
+    {
+     "break": 53703,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53745,
+     "side": 1
+    }
+   ],
+   "strike": 25100.0
+  },
+  "2026-02-03": {
+   "day_open": 26264.9,
+   "episodes": [],
+   "strike": 26250.0
+  },
+  "2026-02-10": {
+   "day_open": 25912.85,
+   "episodes": [
+    {
+     "break": 46824,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47827,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48055,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48058,
+     "side": -1
+    },
+    {
+     "break": 48208,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48248,
+     "side": -1
+    },
+    {
+     "break": 48619,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49229,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49338,
+     "side": 1
+    },
+    {
+     "break": 49660,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49665,
+     "side": -1
+    },
+    {
+     "break": 50215,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50228,
+     "side": -1
+    },
+    {
+     "break": 50349,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50544,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50571,
+     "side": -1
+    },
+    {
+     "break": 50767,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50789,
+     "side": 1
+    },
+    {
+     "break": 51070,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51143,
+     "side": -1
+    },
+    {
+     "break": 51359,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51796,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51849,
+     "side": -1
+    },
+    {
+     "break": 52080,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52128,
+     "side": -1
+    },
+    {
+     "break": 53117,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53476,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53480,
+     "side": -1
+    },
+    {
+     "break": 53859,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53878,
+     "side": 1
+    }
+   ],
+   "strike": 25900.0
+  },
+  "2026-02-17": {
+   "day_open": 25644.5,
+   "episodes": [
+    {
+     "break": 47072,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47266,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47279,
+     "side": 1
+    },
+    {
+     "break": 48254,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48258,
+     "side": -1
+    },
+    {
+     "break": 48616,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48624,
+     "side": 1
+    },
+    {
+     "break": 48786,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48797,
+     "side": 1
+    },
+    {
+     "break": 49123,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49167,
+     "side": -1
+    },
+    {
+     "break": 50100,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50240,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50484,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50555,
+     "side": 1
+    },
+    {
+     "break": 50991,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51689,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51695,
+     "side": 1
+    },
+    {
+     "break": 52128,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52150,
+     "side": -1
+    },
+    {
+     "break": 52320,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52330,
+     "side": -1
+    },
+    {
+     "break": 52454,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52461,
+     "side": 1
+    },
+    {
+     "break": 52633,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53295,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53330,
+     "side": -1
+    },
+    {
+     "break": 53543,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53558,
+     "side": 1
+    },
+    {
+     "break": 53774,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 25650.0
+  },
+  "2026-02-24": {
+   "day_open": 25641.8,
+   "episodes": [
+    {
+     "break": 46967,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48564,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48752,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48845,
+     "side": -1
+    },
+    {
+     "break": 49094,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49103,
+     "side": 1
+    },
+    {
+     "break": 49867,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49870,
+     "side": -1
+    },
+    {
+     "break": 50962,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51012,
+     "side": 1
+    },
+    {
+     "break": 51157,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51172,
+     "side": 1
+    },
+    {
+     "break": 51437,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51459,
+     "side": -1
+    },
+    {
+     "break": 51809,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52216,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52264,
+     "side": -1
+    },
+    {
+     "break": 52428,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52481,
+     "side": -1
+    },
+    {
+     "break": 52703,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52790,
+     "side": 1
+    },
+    {
+     "break": 53025,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53418,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53938,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 25650.0
+  },
+  "2026-03-02": {
+   "day_open": 24723.4,
+   "episodes": [
+    {
+     "break": 46913,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 46925,
+     "side": 1
+    },
+    {
+     "break": 47398,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47403,
+     "side": -1
+    },
+    {
+     "break": 47727,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48138,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48147,
+     "side": 1
+    },
+    {
+     "break": 48362,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48367,
+     "side": -1
+    },
+    {
+     "break": 48827,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48854,
+     "side": 1
+    },
+    {
+     "break": 49161,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49186,
+     "side": -1
+    },
+    {
+     "break": 49768,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49777,
+     "side": -1
+    },
+    {
+     "break": 49922,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49940,
+     "side": -1
+    },
+    {
+     "break": 50105,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50598,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50830,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50835,
+     "side": 1
+    },
+    {
+     "break": 51191,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51209,
+     "side": 1
+    },
+    {
+     "break": 51725,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51796,
+     "side": -1
+    },
+    {
+     "break": 52080,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52387,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52859,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52958,
+     "side": 1
+    },
+    {
+     "break": 53162,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53179,
+     "side": -1
+    }
+   ],
+   "strike": 24700.0
+  },
+  "2026-03-10": {
+   "day_open": 24287.1,
+   "episodes": [
+    {
+     "break": 48607,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48649,
+     "side": 1
+    },
+    {
+     "break": 49022,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49077,
+     "side": -1
+    },
+    {
+     "break": 49733,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49744,
+     "side": -1
+    },
+    {
+     "break": 50399,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50404,
+     "side": -1
+    },
+    {
+     "break": 51561,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51725,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51728,
+     "side": -1
+    },
+    {
+     "break": 52278,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52285,
+     "side": 1
+    },
+    {
+     "break": 52447,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52460,
+     "side": -1
+    },
+    {
+     "break": 52740,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52773,
+     "side": 1
+    },
+    {
+     "break": 52898,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52989,
+     "side": -1
+    },
+    {
+     "break": 53308,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53578,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53588,
+     "side": 1
+    }
+   ],
+   "strike": 24300.0
+  },
+  "2026-03-17": {
+   "day_open": 23465.25,
+   "episodes": [
+    {
+     "break": 46838,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 46998,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47003,
+     "side": 1
+    },
+    {
+     "break": 47194,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47199,
+     "side": -1
+    },
+    {
+     "break": 47409,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47419,
+     "side": 1
+    },
+    {
+     "break": 47689,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47694,
+     "side": 1
+    },
+    {
+     "break": 48189,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48243,
+     "side": -1
+    },
+    {
+     "break": 48441,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48454,
+     "side": -1
+    },
+    {
+     "break": 48616,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49051,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49063,
+     "side": -1
+    },
+    {
+     "break": 49613,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49701,
+     "side": 1
+    },
+    {
+     "break": 49803,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49853,
+     "side": 1
+    },
+    {
+     "break": 50128,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50130,
+     "side": -1
+    },
+    {
+     "break": 50318,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50374,
+     "side": -1
+    },
+    {
+     "break": 50477,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50479,
+     "side": 1
+    },
+    {
+     "break": 51004,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51226,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51231,
+     "side": 1
+    },
+    {
+     "break": 51367,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51678,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51688,
+     "side": -1
+    },
+    {
+     "break": 52003,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52025,
+     "side": -1
+    },
+    {
+     "break": 52165,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52173,
+     "side": 1
+    },
+    {
+     "break": 52363,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52384,
+     "side": 1
+    },
+    {
+     "break": 52574,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52619,
+     "side": 1
+    },
+    {
+     "break": 52897,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52899,
+     "side": 1
+    },
+    {
+     "break": 53141,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53148,
+     "side": -1
+    },
+    {
+     "break": 53306,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53314,
+     "side": -1
+    },
+    {
+     "break": 53700,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53940,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53965,
+     "side": 1
+    }
+   ],
+   "strike": 23450.0
+  },
+  "2026-03-24": {
+   "day_open": 22854.05,
+   "episodes": [
+    {
+     "break": 47130,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47140,
+     "side": -1
+    },
+    {
+     "break": 47506,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47697,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47705,
+     "side": 1
+    },
+    {
+     "break": 48085,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48568,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48577,
+     "side": 1
+    },
+    {
+     "break": 48931,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49898,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49923,
+     "side": -1
+    },
+    {
+     "break": 52587,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52614,
+     "side": -1
+    },
+    {
+     "break": 52824,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52857,
+     "side": -1
+    },
+    {
+     "break": 53004,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53044,
+     "side": 1
+    },
+    {
+     "break": 53402,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53404,
+     "side": 1
+    },
+    {
+     "break": 53870,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53884,
+     "side": 1
+    }
+   ],
+   "strike": 22850.0
+  },
+  "2026-03-30": {
+   "day_open": 22574.7,
+   "episodes": [
+    {
+     "break": 46973,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 46976,
+     "side": -1
+    },
+    {
+     "break": 47476,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47484,
+     "side": -1
+    },
+    {
+     "break": 47815,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47846,
+     "side": 1
+    },
+    {
+     "break": 49329,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49334,
+     "side": -1
+    },
+    {
+     "break": 49800,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49811,
+     "side": -1
+    },
+    {
+     "break": 50015,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50031,
+     "side": -1
+    },
+    {
+     "break": 50510,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51030,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51216,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51520,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51540,
+     "side": -1
+    },
+    {
+     "break": 51718,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51731,
+     "side": -1
+    },
+    {
+     "break": 52288,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52321,
+     "side": 1
+    },
+    {
+     "break": 52460,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53687,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53694,
+     "side": -1
+    },
+    {
+     "break": 53856,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53873,
+     "side": -1
+    }
+   ],
+   "strike": 22550.0
+  },
+  "2026-04-07": {
+   "day_open": 22834.8,
+   "episodes": [
+    {
+     "break": 46924,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 46939,
+     "side": -1
+    },
+    {
+     "break": 47305,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47322,
+     "side": -1
+    },
+    {
+     "break": 47595,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47824,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47827,
+     "side": 1
+    },
+    {
+     "break": 48208,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48243,
+     "side": -1
+    },
+    {
+     "break": 48368,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48435,
+     "side": -1
+    },
+    {
+     "break": 48549,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48738,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49810,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49888,
+     "side": -1
+    },
+    {
+     "break": 50233,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50570,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50578,
+     "side": 1
+    },
+    {
+     "break": 51192,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51216,
+     "side": -1
+    },
+    {
+     "break": 51642,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51663,
+     "side": -1
+    },
+    {
+     "break": 51836,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51843,
+     "side": -1
+    },
+    {
+     "break": 52046,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52295,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52574,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52599,
+     "side": -1
+    },
+    {
+     "break": 53063,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53114,
+     "side": 1
+    },
+    {
+     "break": 53279,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53463,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53476,
+     "side": 1
+    },
+    {
+     "break": 53706,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 22850.0
+  },
+  "2026-04-13": {
+   "day_open": 23619.05,
+   "episodes": [
+    {
+     "break": 46991,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47054,
+     "side": -1
+    },
+    {
+     "break": 47314,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47402,
+     "side": 1
+    },
+    {
+     "break": 47526,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47606,
+     "side": 1
+    },
+    {
+     "break": 47721,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47744,
+     "side": 1
+    },
+    {
+     "break": 47999,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48017,
+     "side": 1
+    },
+    {
+     "break": 48720,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48728,
+     "side": 1
+    },
+    {
+     "break": 50803,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50866,
+     "side": -1
+    },
+    {
+     "break": 50980,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50996,
+     "side": -1
+    },
+    {
+     "break": 51911,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51920,
+     "side": 1
+    },
+    {
+     "break": 52222,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52277,
+     "side": 1
+    },
+    {
+     "break": 52419,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52427,
+     "side": 1
+    },
+    {
+     "break": 52794,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52996,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53082,
+     "side": -1
+    },
+    {
+     "break": 53321,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53563,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53569,
+     "side": 1
+    },
+    {
+     "break": 53715,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53728,
+     "side": 1
+    }
+   ],
+   "strike": 23600.0
+  },
+  "2026-04-21": {
+   "day_open": 24374.55,
+   "episodes": [
+    {
+     "break": 46876,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47098,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47115,
+     "side": -1
+    },
+    {
+     "break": 48430,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48443,
+     "side": 1
+    },
+    {
+     "break": 48664,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48671,
+     "side": 1
+    },
+    {
+     "break": 49017,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49377,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50172,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50248,
+     "side": 1
+    },
+    {
+     "break": 50469,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50481,
+     "side": -1
+    },
+    {
+     "break": 50681,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50970,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50976,
+     "side": -1
+    },
+    {
+     "break": 51226,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51241,
+     "side": 1
+    },
+    {
+     "break": 51366,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51379,
+     "side": 1
+    },
+    {
+     "break": 51648,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51652,
+     "side": 1
+    },
+    {
+     "break": 52305,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52327,
+     "side": -1
+    },
+    {
+     "break": 52493,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52585,
+     "side": -1
+    },
+    {
+     "break": 52973,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53277,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53295,
+     "side": 1
+    },
+    {
+     "break": 53433,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53734,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 24350.0
+  },
+  "2026-04-28": {
+   "day_open": 24044.9,
+   "episodes": [
+    {
+     "break": 47646,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47656,
+     "side": -1
+    },
+    {
+     "break": 47882,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47937,
+     "side": 1
+    },
+    {
+     "break": 48272,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48363,
+     "side": 1
+    },
+    {
+     "break": 48450,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48485,
+     "side": 1
+    },
+    {
+     "break": 48626,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48822,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48864,
+     "side": -1
+    },
+    {
+     "break": 48969,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48978,
+     "side": -1
+    },
+    {
+     "break": 49257,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50001,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50184,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50204,
+     "side": 1
+    },
+    {
+     "break": 51331,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51451,
+     "side": -1
+    },
+    {
+     "break": 51757,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52050,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52093,
+     "side": -1
+    },
+    {
+     "break": 52248,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52992,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53002,
+     "side": -1
+    },
+    {
+     "break": 53332,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53345,
+     "side": 1
+    }
+   ],
+   "strike": 24050.0
+  },
+  "2026-05-05": {
+   "day_open": 24049.55,
+   "episodes": [
+    {
+     "break": 46810,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 46916,
+     "side": 1
+    },
+    {
+     "break": 47206,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47434,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47441,
+     "side": 1
+    },
+    {
+     "break": 47591,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47621,
+     "side": -1
+    },
+    {
+     "break": 47797,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47834,
+     "side": -1
+    },
+    {
+     "break": 47973,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47993,
+     "side": -1
+    },
+    {
+     "break": 48321,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48356,
+     "side": -1
+    },
+    {
+     "break": 49022,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49046,
+     "side": 1
+    },
+    {
+     "break": 49279,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49282,
+     "side": 1
+    },
+    {
+     "break": 52139,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52231,
+     "side": 1
+    },
+    {
+     "break": 52464,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52507,
+     "side": -1
+    },
+    {
+     "break": 52876,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52894,
+     "side": 1
+    },
+    {
+     "break": 53207,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53258,
+     "side": -1
+    },
+    {
+     "break": 53565,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 24050.0
+  },
+  "2026-05-12": {
+   "day_open": 23722.6,
+   "episodes": [
+    {
+     "break": 47017,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47030,
+     "side": 1
+    },
+    {
+     "break": 47315,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47403,
+     "side": -1
+    },
+    {
+     "break": 47518,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47523,
+     "side": -1
+    },
+    {
+     "break": 47645,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47648,
+     "side": 1
+    },
+    {
+     "break": 47907,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47943,
+     "side": 1
+    },
+    {
+     "break": 48159,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48775,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48892,
+     "side": 1
+    },
+    {
+     "break": 48908,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48927,
+     "side": -1
+    },
+    {
+     "break": 49222,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49240,
+     "side": -1
+    },
+    {
+     "break": 50518,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50523,
+     "side": -1
+    },
+    {
+     "break": 50829,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51020,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51072,
+     "side": -1
+    },
+    {
+     "break": 51852,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51959,
+     "side": 1
+    },
+    {
+     "break": 52296,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52331,
+     "side": -1
+    },
+    {
+     "break": 52454,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52540,
+     "side": -1
+    },
+    {
+     "break": 52712,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53415,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53476,
+     "side": -1
+    },
+    {
+     "break": 53626,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53871,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53908,
+     "side": -1
+    }
+   ],
+   "strike": 23700.0
+  },
+  "2026-05-19": {
+   "day_open": 23675.3,
+   "episodes": [
+    {
+     "break": 47830,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47858,
+     "side": 1
+    },
+    {
+     "break": 48639,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48687,
+     "side": 1
+    },
+    {
+     "break": 48923,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50089,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50278,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50282,
+     "side": -1
+    },
+    {
+     "break": 50478,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50660,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51015,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51030,
+     "side": -1
+    },
+    {
+     "break": 51366,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 51384,
+     "side": 1
+    },
+    {
+     "break": 51727,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52183,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52196,
+     "side": -1
+    },
+    {
+     "break": 52329,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52338,
+     "side": -1
+    },
+    {
+     "break": 52519,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52951,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53125,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53412,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53425,
+     "side": 1
+    }
+   ],
+   "strike": 23700.0
+  },
+  "2026-05-26": {
+   "day_open": 23999.45,
+   "episodes": [
+    {
+     "break": 47247,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47257,
+     "side": -1
+    },
+    {
+     "break": 47477,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47538,
+     "side": 1
+    },
+    {
+     "break": 47698,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47816,
+     "side": -1
+    },
+    {
+     "break": 48424,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48447,
+     "side": 1
+    },
+    {
+     "break": 49083,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49467,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49544,
+     "side": -1
+    },
+    {
+     "break": 49812,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51672,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51699,
+     "side": 1
+    },
+    {
+     "break": 52040,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53238,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53243,
+     "side": 1
+    },
+    {
+     "break": 53415,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53598,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53623,
+     "side": -1
+    },
+    {
+     "break": 53813,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 24000.0
+  },
+  "2026-06-02": {
+   "day_open": 23229.15,
+   "episodes": [
+    {
+     "break": 47223,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47228,
+     "side": 1
+    },
+    {
+     "break": 47559,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47679,
+     "side": 1
+    },
+    {
+     "break": 48029,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48044,
+     "side": -1
+    },
+    {
+     "break": 48561,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48840,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48844,
+     "side": 1
+    },
+    {
+     "break": 49153,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49611,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51729,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52170,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52185,
+     "side": -1
+    },
+    {
+     "break": 53404,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53467,
+     "side": 1
+    }
+   ],
+   "strike": 23250.0
+  },
+  "2026-06-09": {
+   "day_open": 23241.5,
+   "episodes": [
+    {
+     "break": 46934,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 46937,
+     "side": 1
+    },
+    {
+     "break": 47217,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47272,
+     "side": 1
+    },
+    {
+     "break": 47590,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48063,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48064,
+     "side": -1
+    },
+    {
+     "break": 48682,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48727,
+     "side": -1
+    },
+    {
+     "break": 48972,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49395,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49739,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49749,
+     "side": -1
+    },
+    {
+     "break": 49924,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50166,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50736,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50789,
+     "side": 1
+    },
+    {
+     "break": 50931,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51141,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51209,
+     "side": 1
+    },
+    {
+     "break": 51705,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51842,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51845,
+     "side": -1
+    },
+    {
+     "break": 52118,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52123,
+     "side": 1
+    },
+    {
+     "break": 52314,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52321,
+     "side": 1
+    },
+    {
+     "break": 52629,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52634,
+     "side": -1
+    },
+    {
+     "break": 52811,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 23250.0
+  },
+  "2026-06-16": {
+   "day_open": 23923.9,
+   "episodes": [
+    {
+     "break": 46813,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 46818,
+     "side": 1
+    },
+    {
+     "break": 46989,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47004,
+     "side": -1
+    },
+    {
+     "break": 47185,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47191,
+     "side": 1
+    },
+    {
+     "break": 47384,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47571,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47579,
+     "side": 1
+    },
+    {
+     "break": 47799,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47801,
+     "side": 1
+    },
+    {
+     "break": 48124,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48391,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48415,
+     "side": 1
+    },
+    {
+     "break": 48599,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48609,
+     "side": 1
+    },
+    {
+     "break": 49010,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49483,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49499,
+     "side": -1
+    },
+    {
+     "break": 49881,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49941,
+     "side": -1
+    },
+    {
+     "break": 50175,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50576,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50588,
+     "side": -1
+    },
+    {
+     "break": 50996,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51622,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51992,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52042,
+     "side": 1
+    },
+    {
+     "break": 52454,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52495,
+     "side": 1
+    },
+    {
+     "break": 53010,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 23900.0
+  },
+  "2026-06-23": {
+   "day_open": 24073.3,
+   "episodes": [
+    {
+     "break": 46864,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47181,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47199,
+     "side": 1
+    },
+    {
+     "break": 48032,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48035,
+     "side": 1
+    },
+    {
+     "break": 48244,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48271,
+     "side": -1
+    },
+    {
+     "break": 48642,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48895,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48908,
+     "side": -1
+    },
+    {
+     "break": 49259,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49348,
+     "side": 1
+    },
+    {
+     "break": 49750,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49789,
+     "side": 1
+    },
+    {
+     "break": 49940,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49989,
+     "side": -1
+    },
+    {
+     "break": 50491,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50496,
+     "side": -1
+    },
+    {
+     "break": 50643,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51106,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51593,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51669,
+     "side": -1
+    },
+    {
+     "break": 52529,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52570,
+     "side": -1
+    },
+    {
+     "break": 52818,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52825,
+     "side": -1
+    },
+    {
+     "break": 52992,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53044,
+     "side": 1
+    },
+    {
+     "break": 53255,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53262,
+     "side": -1
+    },
+    {
+     "break": 53464,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53529,
+     "side": -1
+    },
+    {
+     "break": 53744,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53753,
+     "side": 1
+    },
+    {
+     "break": 53987,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53994,
+     "side": -1
+    }
+   ],
+   "strike": 24050.0
+  },
+  "2026-06-30": {
+   "day_open": 24031.6,
+   "episodes": [
+    {
+     "break": 46902,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 46961,
+     "side": -1
+    },
+    {
+     "break": 47278,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47284,
+     "side": -1
+    },
+    {
+     "break": 47589,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47595,
+     "side": 1
+    },
+    {
+     "break": 47862,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47869,
+     "side": 1
+    },
+    {
+     "break": 48047,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48406,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48925,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48938,
+     "side": -1
+    },
+    {
+     "break": 49282,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49288,
+     "side": 1
+    },
+    {
+     "break": 49937,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49989,
+     "side": 1
+    },
+    {
+     "break": 50112,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50145,
+     "side": -1
+    },
+    {
+     "break": 50585,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51245,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51247,
+     "side": -1
+    },
+    {
+     "break": 51499,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51785,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51808,
+     "side": 1
+    },
+    {
+     "break": 52222,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52238,
+     "side": -1
+    },
+    {
+     "break": 52387,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52396,
+     "side": -1
+    },
+    {
+     "break": 52879,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52885,
+     "side": 1
+    },
+    {
+     "break": 53334,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53344,
+     "side": -1
+    },
+    {
+     "break": 53665,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53667,
+     "side": 1
+    },
+    {
+     "break": 53836,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 24050.0
+  },
+  "2026-07-07": {
+   "day_open": 24464.45,
+   "episodes": [
+    {
+     "break": 47328,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47475,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47953,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47964,
+     "side": -1
+    },
+    {
+     "break": 48324,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48715,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48740,
+     "side": -1
+    },
+    {
+     "break": 48988,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49023,
+     "side": -1
+    },
+    {
+     "break": 49325,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49574,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50516,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50558,
+     "side": 1
+    },
+    {
+     "break": 50989,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51063,
+     "side": 1
+    },
+    {
+     "break": 51375,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51695,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51755,
+     "side": -1
+    },
+    {
+     "break": 51909,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51916,
+     "side": -1
+    },
+    {
+     "break": 52094,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52159,
+     "side": 1
+    },
+    {
+     "break": 52327,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52347,
+     "side": 1
+    },
+    {
+     "break": 52580,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52826,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52939,
+     "side": -1
+    },
+    {
+     "break": 53315,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53362,
+     "side": -1
+    },
+    {
+     "break": 53743,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53771,
+     "side": 1
+    },
+    {
+     "break": 53927,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 24450.0
+  },
+  "2026-07-14": {
+   "day_open": 24092.75,
+   "episodes": [
+    {
+     "break": 46805,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47093,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47100,
+     "side": 1
+    },
+    {
+     "break": 47888,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48932,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48948,
+     "side": -1
+    },
+    {
+     "break": 49100,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49507,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50118,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50161,
+     "side": 1
+    },
+    {
+     "break": 51783,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51799,
+     "side": -1
+    },
+    {
+     "break": 52080,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52106,
+     "side": -1
+    },
+    {
+     "break": 52489,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52931,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52952,
+     "side": 1
+    },
+    {
+     "break": 53157,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53171,
+     "side": -1
+    },
+    {
+     "break": 53303,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53306,
+     "side": -1
+    },
+    {
+     "break": 53758,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 24100.0
+  },
+  "2026-07-21": {
+   "day_open": 24215.95,
+   "episodes": [
+    {
+     "break": 46847,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 46932,
+     "side": -1
+    },
+    {
+     "break": 47195,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48166,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48330,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48338,
+     "side": 1
+    },
+    {
+     "break": 48797,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48814,
+     "side": 1
+    },
+    {
+     "break": 48987,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48990,
+     "side": 1
+    },
+    {
+     "break": 49205,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49289,
+     "side": 1
+    },
+    {
+     "break": 49388,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49396,
+     "side": -1
+    },
+    {
+     "break": 51443,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51481,
+     "side": -1
+    },
+    {
+     "break": 51637,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51704,
+     "side": 1
+    },
+    {
+     "break": 52204,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52269,
+     "side": -1
+    },
+    {
+     "break": 52461,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52502,
+     "side": -1
+    },
+    {
+     "break": 52934,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52951,
+     "side": 1
+    },
+    {
+     "break": 53123,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53153,
+     "side": 1
+    },
+    {
+     "break": 53322,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53324,
+     "side": 1
+    },
+    {
+     "break": 53795,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 24200.0
+  },
+  "2026-07-28": {
+   "day_open": 23973.0,
+   "episodes": [
+    {
+     "break": 47077,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47083,
+     "side": -1
+    },
+    {
+     "break": 47431,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47617,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47630,
+     "side": -1
+    },
+    {
+     "break": 48623,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48653,
+     "side": -1
+    },
+    {
+     "break": 48831,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48834,
+     "side": 1
+    },
+    {
+     "break": 49134,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49137,
+     "side": -1
+    },
+    {
+     "break": 49708,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49729,
+     "side": -1
+    },
+    {
+     "break": 49867,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50124,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50144,
+     "side": 1
+    },
+    {
+     "break": 50512,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50549,
+     "side": 1
+    },
+    {
+     "break": 50739,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50741,
+     "side": 1
+    },
+    {
+     "break": 51025,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51055,
+     "side": -1
+    },
+    {
+     "break": 51233,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51251,
+     "side": -1
+    },
+    {
+     "break": 51785,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51829,
+     "side": -1
+    },
+    {
+     "break": 52000,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52001,
+     "side": 1
+    },
+    {
+     "break": 52206,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 52244,
+     "side": -1
+    },
+    {
+     "break": 52604,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52820,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53167,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53526,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53548,
+     "side": 1
+    },
+    {
+     "break": 53827,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 23950.0
+  },
+  "2026-08-04": {
+   "day_open": 24666.65,
+   "episodes": [
+    {
+     "break": 46806,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 46808,
+     "side": -1
+    },
+    {
+     "break": 47181,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47186,
+     "side": -1
+    },
+    {
+     "break": 47383,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47419,
+     "side": -1
+    },
+    {
+     "break": 47578,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47582,
+     "side": -1
+    },
+    {
+     "break": 48209,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48485,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48502,
+     "side": -1
+    },
+    {
+     "break": 48772,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48799,
+     "side": -1
+    },
+    {
+     "break": 49418,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49731,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49737,
+     "side": 1
+    },
+    {
+     "break": 49999,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50271,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50305,
+     "side": -1
+    },
+    {
+     "break": 50800,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51117,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51122,
+     "side": 1
+    },
+    {
+     "break": 51297,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51302,
+     "side": 1
+    },
+    {
+     "break": 51579,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52397,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52427,
+     "side": -1
+    },
+    {
+     "break": 52577,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52591,
+     "side": -1
+    }
+   ],
+   "strike": 24650.0
+  },
+  "2026-08-11": {
+   "day_open": 24575.5,
+   "episodes": [
+    {
+     "break": 46935,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47135,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47138,
+     "side": 1
+    },
+    {
+     "break": 47492,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47767,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47817,
+     "side": -1
+    },
+    {
+     "break": 48283,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 48473,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48494,
+     "side": 1
+    },
+    {
+     "break": 49096,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49779,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49801,
+     "side": -1
+    },
+    {
+     "break": 49999,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50025,
+     "side": -1
+    },
+    {
+     "break": 50243,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50245,
+     "side": -1
+    },
+    {
+     "break": 50528,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50532,
+     "side": -1
+    },
+    {
+     "break": 50742,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50862,
+     "side": -1
+    },
+    {
+     "break": 50917,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50934,
+     "side": 1
+    },
+    {
+     "break": 51412,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51439,
+     "side": 1
+    },
+    {
+     "break": 51591,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51602,
+     "side": -1
+    },
+    {
+     "break": 51765,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51808,
+     "side": -1
+    },
+    {
+     "break": 52023,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52030,
+     "side": 1
+    },
+    {
+     "break": 52276,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52335,
+     "side": -1
+    },
+    {
+     "break": 52572,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52578,
+     "side": -1
+    },
+    {
+     "break": 53012,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 24600.0
+  },
+  "2026-08-18": {
+   "day_open": 24223.05,
+   "episodes": [
+    {
+     "break": 46807,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47123,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47201,
+     "side": -1
+    },
+    {
+     "break": 47347,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47357,
+     "side": 1
+    },
+    {
+     "break": 47610,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47625,
+     "side": 1
+    },
+    {
+     "break": 48069,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48078,
+     "side": -1
+    },
+    {
+     "break": 48343,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48419,
+     "side": -1
+    },
+    {
+     "break": 48706,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48731,
+     "side": 1
+    },
+    {
+     "break": 48907,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48919,
+     "side": -1
+    },
+    {
+     "break": 49456,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49500,
+     "side": 1
+    },
+    {
+     "break": 49909,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50237,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50276,
+     "side": -1
+    },
+    {
+     "break": 50622,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50943,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51337,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51341,
+     "side": 1
+    },
+    {
+     "break": 51597,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51604,
+     "side": -1
+    },
+    {
+     "break": 52030,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52053,
+     "side": -1
+    },
+    {
+     "break": 52215,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52250,
+     "side": 1
+    },
+    {
+     "break": 52869,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52872,
+     "side": 1
+    },
+    {
+     "break": 53090,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53097,
+     "side": 1
+    },
+    {
+     "break": 53471,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53509,
+     "side": 1
+    },
+    {
+     "break": 53691,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53704,
+     "side": -1
+    },
+    {
+     "break": 53847,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53885,
+     "side": 1
+    }
+   ],
+   "strike": 24200.0
+  },
+  "2026-08-25": {
+   "day_open": 24184.45,
+   "episodes": [
+    {
+     "break": 46876,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47505,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47518,
+     "side": 1
+    },
+    {
+     "break": 47682,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47759,
+     "side": -1
+    },
+    {
+     "break": 48165,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48333,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48346,
+     "side": -1
+    },
+    {
+     "break": 48689,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48694,
+     "side": 1
+    },
+    {
+     "break": 49023,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49028,
+     "side": 1
+    },
+    {
+     "break": 49324,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49332,
+     "side": 1
+    },
+    {
+     "break": 49697,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49723,
+     "side": -1
+    },
+    {
+     "break": 49913,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50082,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50179,
+     "side": 1
+    },
+    {
+     "break": 50452,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50530,
+     "side": -1
+    },
+    {
+     "break": 51095,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51138,
+     "side": 1
+    },
+    {
+     "break": 51622,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51695,
+     "side": 1
+    },
+    {
+     "break": 51803,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51812,
+     "side": 1
+    },
+    {
+     "break": 52104,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52214,
+     "side": 1
+    },
+    {
+     "break": 53303,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53324,
+     "side": 1
+    },
+    {
+     "break": 53510,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 24200.0
+  },
+  "2026-09-01": {
+   "day_open": 24077.05,
+   "episodes": [
+    {
+     "break": 46823,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 46836,
+     "side": -1
+    },
+    {
+     "break": 47122,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47160,
+     "side": -1
+    },
+    {
+     "break": 48450,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48666,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48671,
+     "side": 1
+    },
+    {
+     "break": 48937,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48948,
+     "side": 1
+    },
+    {
+     "break": 49186,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49816,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50226,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50539,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50714,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50721,
+     "side": -1
+    },
+    {
+     "break": 50902,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50905,
+     "side": -1
+    },
+    {
+     "break": 51772,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51787,
+     "side": -1
+    },
+    {
+     "break": 51933,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51941,
+     "side": 1
+    },
+    {
+     "break": 52154,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52264,
+     "side": 1
+    },
+    {
+     "break": 52324,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52339,
+     "side": 1
+    },
+    {
+     "break": 52635,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52821,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52868,
+     "side": -1
+    },
+    {
+     "break": 53132,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53145,
+     "side": 1
+    },
+    {
+     "break": 53411,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53418,
+     "side": 1
+    },
+    {
+     "break": 53709,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53818,
+     "side": 1
+    }
+   ],
+   "strike": 24100.0
+  },
+  "2026-09-08": {
+   "day_open": 23746.75,
+   "episodes": [
+    {
+     "break": 46872,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 46882,
+     "side": -1
+    },
+    {
+     "break": 47066,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47084,
+     "side": -1
+    },
+    {
+     "break": 47534,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47555,
+     "side": -1
+    },
+    {
+     "break": 48089,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48099,
+     "side": -1
+    },
+    {
+     "break": 48327,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48729,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49530,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49553,
+     "side": -1
+    },
+    {
+     "break": 49874,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50437,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50451,
+     "side": 1
+    },
+    {
+     "break": 50610,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50663,
+     "side": 1
+    },
+    {
+     "break": 50985,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50999,
+     "side": 1
+    },
+    {
+     "break": 51132,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51152,
+     "side": 1
+    },
+    {
+     "break": 51938,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51998,
+     "side": -1
+    },
+    {
+     "break": 52123,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52183,
+     "side": 1
+    },
+    {
+     "break": 52390,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52414,
+     "side": 1
+    },
+    {
+     "break": 52669,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52679,
+     "side": -1
+    },
+    {
+     "break": 52840,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 52844,
+     "side": -1
+    },
+    {
+     "break": 53530,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 23750.0
+  },
+  "2026-09-15": {
+   "day_open": 23576.15,
+   "episodes": [
+    {
+     "break": 46988,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47011,
+     "side": -1
+    },
+    {
+     "break": 48985,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49018,
+     "side": 1
+    },
+    {
+     "break": 49232,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49557,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49567,
+     "side": 1
+    }
+   ],
+   "strike": 23600.0
+  },
+  "2026-09-22": {
+   "day_open": 23454.1,
+   "episodes": [
+    {
+     "break": 47734,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 47751,
+     "side": 1
+    },
+    {
+     "break": 47895,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47900,
+     "side": -1
+    },
+    {
+     "break": 48487,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48514,
+     "side": 1
+    },
+    {
+     "break": 48671,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48694,
+     "side": 1
+    },
+    {
+     "break": 49337,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49409,
+     "side": 1
+    },
+    {
+     "break": 49505,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49703,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49903,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49906,
+     "side": -1
+    },
+    {
+     "break": 50053,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50075,
+     "side": -1
+    },
+    {
+     "break": 50989,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51175,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51303,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51348,
+     "side": 1
+    },
+    {
+     "break": 51681,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51694,
+     "side": 1
+    },
+    {
+     "break": 51892,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51922,
+     "side": -1
+    },
+    {
+     "break": 52357,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52361,
+     "side": 1
+    },
+    {
+     "break": 53887,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 23450.0
+  },
+  "2026-09-29": {
+   "day_open": 22732.45,
+   "episodes": [
+    {
+     "break": 47145,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47152,
+     "side": -1
+    },
+    {
+     "break": 47352,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47655,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47694,
+     "side": -1
+    },
+    {
+     "break": 48016,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48091,
+     "side": -1
+    },
+    {
+     "break": 48483,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48503,
+     "side": -1
+    },
+    {
+     "break": 48750,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 48766,
+     "side": 1
+    },
+    {
+     "break": 48913,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48928,
+     "side": -1
+    },
+    {
+     "break": 49089,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 49518,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49850,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50444,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50495,
+     "side": -1
+    },
+    {
+     "break": 50620,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50636,
+     "side": -1
+    },
+    {
+     "break": 50957,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 51508,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51539,
+     "side": 1
+    },
+    {
+     "break": 51751,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52254,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52887,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 52924,
+     "side": 1
+    },
+    {
+     "break": 53102,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 53105,
+     "side": -1
+    },
+    {
+     "break": 53567,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 53641,
+     "side": 1
+    }
+   ],
+   "strike": 22750.0
+  },
+  "2026-10-06": {
+   "day_open": 22607.85,
+   "episodes": [
+    {
+     "break": 46899,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 46987,
+     "side": -1
+    },
+    {
+     "break": 47696,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47701,
+     "side": 1
+    },
+    {
+     "break": 48276,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48298,
+     "side": -1
+    },
+    {
+     "break": 48472,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48482,
+     "side": -1
+    },
+    {
+     "break": 48993,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49013,
+     "side": 1
+    },
+    {
+     "break": 49217,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49315,
+     "side": 1
+    },
+    {
+     "break": 49394,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 49399,
+     "side": -1
+    },
+    {
+     "break": 49692,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49696,
+     "side": 1
+    },
+    {
+     "break": 50141,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50161,
+     "side": 1
+    },
+    {
+     "break": 50481,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50834,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50864,
+     "side": 1
+    },
+    {
+     "break": 51314,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51322,
+     "side": -1
+    },
+    {
+     "break": 51486,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51509,
+     "side": -1
+    },
+    {
+     "break": 52760,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52819,
+     "side": 1
+    },
+    {
+     "break": 53288,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53320,
+     "side": 1
+    },
+    {
+     "break": 53609,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53619,
+     "side": -1
+    }
+   ],
+   "strike": 22600.0
+  },
+  "2026-10-13": {
+   "day_open": 22367.25,
+   "episodes": [
+    {
+     "break": 46837,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 46856,
+     "side": -1
+    },
+    {
+     "break": 49452,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49909,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 49981,
+     "side": 1
+    },
+    {
+     "break": 50251,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 50253,
+     "side": -1
+    },
+    {
+     "break": 50573,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50807,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50820,
+     "side": 1
+    },
+    {
+     "break": 52976,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52979,
+     "side": 1
+    },
+    {
+     "break": 53198,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53215,
+     "side": 1
+    },
+    {
+     "break": 53342,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 53801,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 53836,
+     "side": 1
+    }
+   ],
+   "strike": 22350.0
+  },
+  "2026-10-19": {
+   "day_open": 23141.5,
+   "episodes": [
+    {
+     "break": 46814,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 46834,
+     "side": 1
+    },
+    {
+     "break": 46987,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 47420,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47477,
+     "side": -1
+    },
+    {
+     "break": 47875,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 48006,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48008,
+     "side": -1
+    },
+    {
+     "break": 48188,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48258,
+     "side": -1
+    },
+    {
+     "break": 48599,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48609,
+     "side": -1
+    },
+    {
+     "break": 49467,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 50450,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50471,
+     "side": -1
+    },
+    {
+     "break": 50594,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 50601,
+     "side": 1
+    },
+    {
+     "break": 50988,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51024,
+     "side": -1
+    },
+    {
+     "break": 51296,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51372,
+     "side": -1
+    },
+    {
+     "break": 51685,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51692,
+     "side": -1
+    },
+    {
+     "break": 51845,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 51847,
+     "side": -1
+    },
+    {
+     "break": 52279,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 23150.0
+  },
+  "2026-10-27": {
+   "day_open": 22707.55,
+   "episodes": [
+    {
+     "break": 46866,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47306,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47311,
+     "side": 1
+    },
+    {
+     "break": 47616,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 47631,
+     "side": -1
+    },
+    {
+     "break": 48148,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48154,
+     "side": -1
+    },
+    {
+     "break": 48567,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 48579,
+     "side": -1
+    },
+    {
+     "break": 48856,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 49069,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49074,
+     "side": -1
+    },
+    {
+     "break": 49346,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49376,
+     "side": 1
+    },
+    {
+     "break": 49594,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 49668,
+     "side": -1
+    },
+    {
+     "break": 49856,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 49866,
+     "side": 1
+    },
+    {
+     "break": 50066,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50129,
+     "side": 1
+    },
+    {
+     "break": 50226,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50339,
+     "side": -1
+    },
+    {
+     "break": 50467,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50487,
+     "side": -1
+    },
+    {
+     "break": 50691,
+     "counter_day": false,
+     "day_direction": -1,
+     "return": 50733,
+     "side": -1
+    },
+    {
+     "break": 51149,
+     "counter_day": true,
+     "day_direction": -1,
+     "return": 51231,
+     "side": 1
+    },
+    {
+     "break": 51302,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 52792,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52855,
+     "side": 1
+    },
+    {
+     "break": 53624,
+     "return": null,
+     "side": 1
+    }
+   ],
+   "strike": 22700.0
+  },
+  "2026-11-17": {
+   "day_open": 25282.05,
+   "episodes": [
+    {
+     "break": 46840,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47013,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47240,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 47296,
+     "side": -1
+    },
+    {
+     "break": 47403,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 47708,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 47813,
+     "side": 1
+    },
+    {
+     "break": 48410,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 48469,
+     "side": -1
+    },
+    {
+     "break": 48574,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 48676,
+     "side": 1
+    },
+    {
+     "break": 49866,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50088,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 50748,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50754,
+     "side": 1
+    },
+    {
+     "break": 50892,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 50906,
+     "side": 1
+    },
+    {
+     "break": 51184,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 51428,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 51439,
+     "side": -1
+    },
+    {
+     "break": 51744,
+     "return": null,
+     "side": 1
+    },
+    {
+     "break": 52158,
+     "counter_day": false,
+     "day_direction": 1,
+     "return": 52175,
+     "side": 1
+    },
+    {
+     "break": 52978,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53008,
+     "side": -1
+    },
+    {
+     "break": 53106,
+     "return": null,
+     "side": -1
+    },
+    {
+     "break": 53415,
+     "counter_day": true,
+     "day_direction": 1,
+     "return": 53418,
+     "side": -1
+    },
+    {
+     "break": 53913,
+     "return": null,
+     "side": -1
+    }
+   ],
+   "strike": 25300.0
+  }
+ },
+ "rule": "parity probes; need=48 observations per 60 s segment; clocks are seconds after midnight IST"
+}

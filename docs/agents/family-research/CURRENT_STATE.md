@@ -1,6 +1,23 @@
 # Verified navigation checkpoint — 2026-11-28
 
-## Latest planner handoff: five carries + EN564–EN573
+## Latest planner handoff: EN574–EN583 (supersedes the EN564 planning snapshot below)
+
+EN564–573 were implemented and delivered after the snapshot below was written
+([report](../../research/simulation/2026-11-28-expiry-en564/REPORT.md),
+dae7684b). Every broad-date continuation arm lost, and no successor qualified.
+The [EN574–583 plan](../../research/simulation/2026-11-28-expiry-en574-plan/README.md)
+(base f956ea8a) is governed by REVIEW_RESOLUTION.md, including binding conditions
+C1–C5, and PROPOSAL-R2.md. All ten families are PROCEED_PILOT after two
+read-only rounds by the claude2 family-verifier. R1 had left EN583 REVISE.
+On the 42 scored 2026 expiries the retest direction more often reverted (43.7%
+continuation at 480s), mainly after failed counter-day probes. Candidate S1,
+the day-direction leg at that return on a put–call-parity underlying, is mined
+from those dates and is not a result. It can be tested on 52 rule-unseen
+2024–25 NIFTY expiries (T1). 52 more (C1) stay sealed: open them only through
+EN583's triggers, and at most once. Batch I (EN574, then EN575) is next. No new
+policy was priced, and there is no successor, push or deployment.
+
+## Previous planner handoff: five carries + EN564–EN573
 
 [Reviewed fifteen-slot plan](../../research/simulation/2026-11-28-expiry-en564-plan/README.md)
 supersedes the old planning-only snapshot below. Base b8b523ad. EN554–EN563 was

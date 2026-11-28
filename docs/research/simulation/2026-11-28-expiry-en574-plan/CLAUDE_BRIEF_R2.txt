@@ -1,0 +1,23 @@
+Family-verifier round 2 (the final focused exchange) for EN574-EN583, same persistent session. You are still read-only; your final message is your deliverable. The planner will not write to the repository while you run.
+
+Revised proposal: C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-28-expiry-en574-plan\PROPOSAL-R2.md
+Document SHA256: dc49caa4695d4409bdbac82a5efd6af23e07bc8d9158712c1ba57fc2f15a5fd9
+Packet: packet-r2.json (same folder). Your R1 review stays as saved; PROPOSAL.md is unchanged.
+Issue table with every R1 finding, the response, evidence and resolution: ISSUES_R2.md. Also read EVIDENCE.md ("After review R1"), the extended derivation_diagnostics.py and derivation-results.json (SHA256 a806dbd34e4dd5f93b14781f212a6b6f3436731c2866f28cc44ba4c542ff3ce3), and cohorts.py / cohort-register.json.
+
+Please reconsider each R1 item and correct your own errors as well as the planner's. In particular:
+1. H2: the minute-stamp tests (index 15,720/15,720 on D0) and the new T1 option-bar gate, calibrated on D0 at 77.1% vs 12.0% because exact option equality is not attainable. Is the gate sound and attainable?
+2. H3: the S1-first EN583 trigger. Is any rescue path left?
+3. M1, where the planner found something neither of us had in R1: the :01 minute grid that R1's necessity null sampled is itself special (next-print gap +0.170 at :01 vs +0.003 at :06-:59, +0.009 over every second). R2 now samples the necessity null from every eligible second, keeps NBLP in the gates on arms and nulls, demotes the gap-neutral adjustment to a reported label because a gap measured from the decision print can over-correct, moves carry to :06 and EN581 to t_a+6. Judge whether this is sound, too weak or over-engineered, and check your own M1 reasoning against these numbers (derivation-results.json F_entry_price_gaps).
+4. The replacement EN581 (aligned entry) and the merge of probe origin into EN574 (D).
+5. The new batch table, the FALSIFIED family list, the replay ceiling, and any contradiction R2 introduced between sections 4, 5, 6, 7 and 8 or packet-r2.json.
+
+Give exactly one final verdict per family EN574-EN583 for this R2 hash. Separate remaining hard defects from preferences, give exact repairs, and say what you did not check. Do not approve because you were asked.
+
+End your final message with exactly these two blocks and nothing after them:
+<<<REVIEW_MD
+(round-2 review following docs/agents/family-research/REVIEW_TEMPLATE.md; reviewer identity: Claude Code family-verifier, model + session)
+REVIEW_MD>>>
+<<<REVIEW_JSON
+(review packet per docs/agents/family-research/PACKETS.md: proposal_document_sha256 of PROPOSAL-R2.md, qualified_profit false, one entry per family with id, verdict from PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE, reason, non-empty checked_evidence, non-empty unchecked, next_action)
+REVIEW_JSON>>>
