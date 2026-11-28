@@ -101,6 +101,17 @@ full 6,445.76 / -1,989.39. retest_opposite (archived): one -1,933.76 /
 | EN557-B tight limit | 1,961.45 / 1,968.08 | 11,333.61 / 8,054.98 | one pure 1,901.45 / 1,908.08; adaptive 1,560.85 / 1,908.08; full pure 11,273.61 / 8,004.98 | never cheaper at one lot: all six admitted buys identical; reset cohort pays the same price on all 17 / 16 common fills and misses one losing 3s fill (-174.81). Full-size differences are sizing (+310.22 at 0.25s) and one added 3s non-fill that removes +1,920.72 (net -1,552.03) |
 | EN557-C | no money | | | ALIAS_REUSE of A: first post-arrival packet equals the 2s TTL result |
 
+| EN558-ATM | 2,296.20 / 2,800.28 | 7,136.43 / 6,682.77 (max 4 lots) | one pure 2,236.20 / 2,740.28; adaptive 2,236.20 / 3,743.72 | one lot above reference but about 2.3x the premium risk per lot (peak 3,680-4,090 vs 2,245-2,252); full size under equal room below reference by 3,886.96 / 2,924.24 |
+| EN558-ITM1 | 1,842.06 / 1,777.17 | 2,913.98 / 3,173.66 (max 2 lots) | one pure 1,782.06 / 1,717.17; adaptive 1,782.06 / 1,717.17 | below reference at one lot and full |
+
+EN558 decomposition (EN558-decomposition.json, added after scoring,
+descriptive): net per 100 premium deployed, one-lot 0.25s whole book: OTM
+28.6, ATM 17.1, ITM1 7.2; full 0.25s: 26.5, 16.5, 7.8. One-lot reset cohort
+over all cues (0.25s / 3s): OTM 8.8 / 5.0, ATM 8.6 / 8.6, ITM1 6.5 / 6.7.
+Entry plus exit crossing costs are small next to the option mid change. Route
+gains are expression and premium, not demonstrated edge. Headroom at retest
+is wider on ATM and ITM1; 4 ITM1 episodes have one-lot/full aliases.
+
 EN557 price report (plain retest cohort, one lot, 17 fills): break ceiling
 minus decision ask 0.00-3.15, median 0.70; decision ask minus VWAP median
 0.00 at 0.25s (never paid above the decision ask) and +0.10 at 3s (7 of 17

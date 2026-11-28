@@ -1,3 +1,15 @@
+<!-- EN558_RESULT50 -->
+## EN558 result: contract routes are expression, not edge (one exposed expiry)
+
+At one lot the dated ATM route netted 2,296.20 / 2,800.28 rupees (0.25s / 3s)
+against the OTM reference 1,961.45 / 1,968.08, with about 2.3 times the
+premium at risk; ITM1 netted 1,842.06 / 1,777.17. Under the same shared
+10,000 room at full size both routes were below the OTM reference
+(ATM 7,136.43 / 6,682.77; ITM1 2,913.98 / 3,173.66; reference 11,023.39 /
+9,607.01). Per 100 rupees of premium the OTM route earned most in whole books.
+Spread crossing was minor. EN558-Q.json, decomposition and audit (484 order
+rows on two paths, 144 route cues rebuilt).
+
 <!-- EN557_RESULT50 -->
 ## EN557 result: tighter retest limit; first-packet alias (one exposed expiry)
 
