@@ -69,3 +69,28 @@ one-lot bar and received-depth proxy models are retained. Paid additions,
 concurrent campaigns and carried cash across dates remain outside the
 supported engine scope. Existing archival commands continue to reproduce
 their source-specific contracts.
+
+## Independent validation (2026-11-28, Claude Opus 5.5, controlling session)
+
+Verdict: **PASS** for engine commit ecf9a087 within its stated scope.
+
+- Re-ran the gates: 27 unit tests OK; parity 24 books / 256 orders match;
+  raw_parity 401 chunks / 158,831 packets match.
+- Independent recompute (not using audit.py) over the 24 parity books: every
+  fill received after its decision and at or after decision + delay; every
+  filled level within the displayed depth of that packet; whole lots only;
+  premium, fees, ending cash, total fees and realized net reproduce exactly;
+  risk peak within the 10,000 allowance on a 30,000 opening. 0 defects.
+- Code review of engine.py, capital.py, bar_replay.py, the tape lookups and
+  BarView: decisions see only packets received before the decision clock
+  (strict ties by default) and bars completed by `clock - availability_lag`;
+  bar fills use a later bar's open with outward tick rounding plus slippage and
+  only bars with traded volume; the ledger asserts its cash and risk invariants
+  on every event.
+- Not a defect, owner note: entry and exit fills do not require the filling
+  packet's exchange timestamp to be fresh (decision quotes do, at 2 seconds).
+  This matches the archived convention that parity reproduces. A family that
+  depends on fast markets should declare whether it wants a fill-freshness rule.
+- Parity shows equivalence with the earlier accepted engine lineage, not a
+  second independent model of the market; the TRADE_BAR_PROXY lane has no
+  depth and supports one-lot timing claims only.

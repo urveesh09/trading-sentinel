@@ -22,8 +22,10 @@ date, and wrote about 5,000 new lines of per-round scripts. Work this way instea
    for compatible one-campaign studies. Supply dated evidence, clock settings and
    a small policy module. Use actual Sentinel received depth for quote execution
    or a separately labeled Breeze trade-bar proxy for 1s, 10s or minute testing.
-   Use pinned predecessor code for exact archival controls and unsupported
-   contracts. Read only the relevant functions and retain existing freezes.
+   If a contract is unsupported (adds, concurrent campaigns, carry), extend the
+   engine with an opt-in module and tests (separate `engine:` commit, parity
+   re-run) instead of writing a per-family engine. Pinned predecessor code is
+   only for exact archival controls. Read only the relevant functions.
 3. **Read narrowly at start.** Read the governing proposal, its resolution,
    the predecessor CHECKPOINT's resume section and this playbook. Read
    CURRENT_STATE, INHERITANCE and the root guides by grep for the

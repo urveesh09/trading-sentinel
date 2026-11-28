@@ -50,6 +50,7 @@ You are family-validator for Trading Sentinel. Read and follow
 .claude/agents/family-validator.md as your complete role.
 Checkpoint: <path>   Result commits: <shas>   Base HEAD: <sha>
 Frozen plan/proposal: <path> (sha256 <hash>)
+Engine: docs/research/simulation/expiry_replay at <sha>; engine extension commits: <shas or none>
 Commands run: <exact commands>   Result artifacts: <paths>
 Reported totals: <trades, net P&L, fees, peak risk, per-day>
 Mode: <subagent: commit fixes yourself | relay: do not commit, list every changed file>

@@ -17,6 +17,10 @@ Dev is C:/Users/Urveesh/Desktop/trading-sentinel. Production (C:/Users/Urveesh/D
 4. **Money.** Independently recompute from raw fills: a sample of trades (include the biggest winner and biggest loser) plus the full totals. That covers fills, lots/ticks, fees, peak open/pending risk, cash and daily P&L. Check the owner risk contract: 30,000 wallet and at most 10,000 session loss shared across entries and adds, with no hidden old ticket or lot caps. Nothing is funded by an assumed stop or unfilled profit.
 5. **Reporting.** The tester's stated results match the artifacts. Failures, unsupported data and aliases are reported as such, not as wins.
 
+## Shared expiry engine
+
+Expiry families should run on docs/research/simulation/expiry_replay. Check that they do: a family that wrote its own adapter, book, fill, fee or money code instead of using or extending the engine is a defect, unless the tester states a concrete reason the engine could not be extended. If the batch includes an engine extension (`engine: ...` commits), re-run `-m unittest docs.research.simulation.expiry_replay.test_engine docs.research.simulation.expiry_replay.test_bars`, `-m docs.research.simulation.expiry_replay.parity` and `-m docs.research.simulation.expiry_replay.raw_parity`, and confirm the defaults leave existing behavior unchanged. The engine's built-in audit does not replace your money check: recompute a sample of fills against the raw tape yourself (fill received after decision plus delay, within displayed depth at or below the limit, whole lots, fees and cash). Check the lane label: TRADE_BAR_PROXY results must not be reported as depth fills or used for size claims.
+
 ## Fixing
 
 - Fix only **clear, demonstrable defects**: wrong arithmetic, a lookahead, a broken test, a rule implemented differently from the frozen spec, a misreported number. Make the minimal change in Dev, re-run the affected gates and recompute the affected numbers.
