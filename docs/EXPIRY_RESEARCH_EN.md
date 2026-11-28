@@ -1,3 +1,14 @@
+<!-- EN553_ENTRY_FREEZE49 -->
+## Received-depth follow-up freeze for EN553 and nine resumed questions
+
+Dev research only in docs/research/simulation/2026-11-28-expiry-en553. Prior records and reserved dates are preserved.
+The November 17 opening range passes the stated coverage rule. One morning
+cross activates; neither confirmation does. The fixed, rolling pair and
+rotating menu yield 186, 182 and 254 count-only cues. See the plan, rules,
+preflight and committed entry freeze. No strategy results, runtime setting,
+migration or deployment in this freeze. Six new score-path mechanics tests
+passed. The regenerated atlas still indexes 315 runtime Python modules.
+
 <!-- EXPIRY_NEXT_TEN48_PORTABLE_IDENTITY -->
 ## Next-ten proposal portable identity correction
 
