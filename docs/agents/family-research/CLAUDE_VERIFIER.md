@@ -35,12 +35,19 @@ Its id is stored locally (untracked, machine-specific) in
 Write the brief below to a file, then run (Git Bash syntax; it needs network,
 so run it outside or above the Codex sandbox if Claude cannot authenticate):
 
+Always use the owner's `claude2` account (`~/.claude-acct2`), never the
+default `claude` login. `claude2` is a PowerShell function the relay cannot
+call, so set the same variable it sets. The stored session id only resumes
+under this account.
+
 ```bash
-node .agents/skills/claude-delegate/scripts/relay.mjs --brief <brief.txt> \
+CLAUDE_CONFIG_DIR="$HOME/.claude-acct2" node .agents/skills/claude-delegate/scripts/relay.mjs --brief <brief.txt> \
   --cd C:/Users/Urveesh/Desktop/trading-sentinel --read-only \
   --model claude-opus-5-5 --effort high --autocompact 400k \
   --max-turns 120 --timeout 1h30m [--session <sessionId>]
 ```
+
+PowerShell equivalent: `$env:CLAUDE_CONFIG_DIR = "$HOME\.claude-acct2"; node .agents/skills/claude-delegate/scripts/relay.mjs ...`
 
 `--read-only` = Claude plan mode with Read/Glob/Grep only. It cannot edit,
 write or run shell commands, and it does not load skills. That is why it
