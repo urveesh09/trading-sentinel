@@ -95,7 +95,7 @@ class PacketTests(unittest.TestCase):
         cache = self.root / "models.json"
         cache.write_text(json.dumps({"models": [
             {"slug": model, "supported_reasoning_levels": [{"effort": "high"}]}
-            for model in ("gpt-6.1-sol", "gpt-6.2-astra")]}), encoding="utf-8")
+            for model in ("gpt-6.1-sol", "gpt-6.2-astra", "gpt-6.2-sol")]}), encoding="utf-8")
         personal = self.root / "agents"
         personal.mkdir()
         (personal / "family-verifier.toml").write_text("existing unrelated content")
@@ -109,7 +109,7 @@ class PacketTests(unittest.TestCase):
         cache = self.root / "models.json"
         cache.write_text(json.dumps({"models": [
             {"slug": model, "supported_reasoning_levels": [{"effort": "high"}]}
-            for model in ("gpt-6.1-sol", "gpt-6.2-astra")]}), encoding="utf-8")
+            for model in ("gpt-6.1-sol", "gpt-6.2-astra", "gpt-6.2-sol")]}), encoding="utf-8")
         personal = self.root / "agents"
         personal.mkdir()
         other = personal / "another-role.toml"
@@ -124,7 +124,7 @@ class PacketTests(unittest.TestCase):
         cache = self.root / "models.json"
         cache.write_text(json.dumps({"models": [
             {"slug": model, "supported_reasoning_levels": [{"effort": "low"}]}
-            for model in ("gpt-6.1-sol", "gpt-6.2-astra")]}), encoding="utf-8")
+            for model in ("gpt-6.1-sol", "gpt-6.2-astra", "gpt-6.2-sol")]}), encoding="utf-8")
         personal = self.root / "agents"
         with self.assertRaisesRegex(ValueError, "High effort unsupported"):
             check_configuration(personal, cache, True)

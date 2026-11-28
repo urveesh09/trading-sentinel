@@ -1,14 +1,15 @@
 # Persistent family research agents
 
-Two Codex custom agents, not live trading services:
+Three Codex custom agents for research:
 
 | Role | Model / effort | Responsibility |
 |---|---|---|
 | `family-planner` | `gpt-6.1-sol` / high | Investigate, design meaningful families, explain their incremental value |
 | `family-verifier` | `gpt-6.2-astra` / high | Independently challenge novelty, feasibility, economics and evidence |
+| `family-tester` | `gpt-6.2-sol` / high | Implement, replay, reconcile and commit authorized family tests |
 
 Versioned definitions: [planner](../../../.codex/agents/family-planner.toml),
-[verifier](../../../.codex/agents/family-verifier.toml). Exact personal copies
+[verifier](../../../.codex/agents/family-verifier.toml), [tester](../../../.codex/agents/family-tester.toml). Exact personal copies
 are installed in `C:/Users/Urveesh/.codex/agents/`, so invocation from the
 Production project can still direct research to Dev. They read these shared
 documents by absolute Dev location. They do not inherit this entire chat
@@ -21,7 +22,9 @@ Start a new Codex chat and ask:
 > review the saved proposal, including prior duplicates and attainable support.
 > Let the planner respond to objections before returning the final disposition.
 
-To implement, explicitly add that implementation/scoring is wanted. Merely
+To implement, ask: “Use family-tester to implement and test the supported
+stages of the saved family plan, with one results commit per tested family.”
+The tester follows the [execution playbook](TESTING_PLAYBOOK.md). Merely
 planning or approving research does not deploy or alter a live strategy. A
 parent agent must use its available orchestration; these files do not create
 an automatic pipeline, a schedule, or a new chat. A client may need a new chat
