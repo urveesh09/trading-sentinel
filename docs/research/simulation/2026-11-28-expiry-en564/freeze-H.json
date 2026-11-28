@@ -1,0 +1,69 @@
+{
+  "batch": "H",
+  "commitment": "No parameters or exclusions selected from profits",
+  "files": {
+    "2026-11-28-expiry-en564-plan/PROPOSAL-R2.md": "2ac0f9f5493690f9a396eea6ffef6365a4c74ddba7f854caa05f5decbd83c7e8",
+    "2026-11-28-expiry-en564-plan/REVIEW_RESOLUTION.md": "19d16058c1b429b7d84b240df30ee581aaf79b93e678517193ac424692ec8df2",
+    "2026-11-28-expiry-en564-plan/claude-review-r2.json": "830b09a03e6d1e9ae5837528d3fe3d84e96dfa7ac9a07e04ba41c8c8ff4171a6",
+    "2026-11-28-expiry-en564/CLOCK_MATCH.md": "db26116770079ee74aa2bb4e616068bbb718cacecd13848ee2ddf23c06ad30d3",
+    "2026-11-28-expiry-en564/PLAN.md": "9fde94bc73ef8f3d6ffdb70754e2eac6f7a3cd3d482ca30dff6a366ae63065b7",
+    "2026-11-28-expiry-en564/census.py": "a3a9a85e6c6005f0dfeaeff581f5d34b9c091f71e6b3a161b3f020a9c5dea693",
+    "2026-11-28-expiry-en564/counts-F.json": "5c217877ee3e5f0e2748c00dbb3e56279a621db03345229d326779bcf7ad453e",
+    "2026-11-28-expiry-en564/counts-H.json": "2c9b2aa99b5e986b0e48545d3b4682b48a648f6aac25757adf4e228e273a264d",
+    "2026-11-28-expiry-en564/coverage.json": "ead0d5306250f3d795e03c5744f86471d4b4c358a1fddadc92f52c70028fabb5",
+    "2026-11-28-expiry-en564/freeze-F.json": "eb9e3dad89a0f8e5cfe39f956ae01f65d2a8174466294e6ff96b81f20cfc6458",
+    "2026-11-28-expiry-en564/price_events.py": "eb87a9b233339e35341b65b9ddda9fb4565bf71f3296ebe76279aa8469c92366",
+    "2026-11-28-expiry-en564/retest.py": "d88a4c1b2fd7b79fe81475f808521c5107b674c4fd45ded114972e6cb47a49ff",
+    "2026-11-28-expiry-en564/roster.json": "af8fe4c81fc2371236ff4d6e1a3e50af6ee3cd7b525d7594bb89f6cfbe8fb87f",
+    "2026-11-28-expiry-en564/roster.py": "3a7ce3b577b8eea2c08ffd1734fb12232305f5034ccedd8157bae0d21d7e6930",
+    "2026-11-28-expiry-en564/session-index.json": "8ffd8f7dcabd2b83db704c8057a529cdff45793d6922a836bd81708d3cdc9d0e",
+    "2026-11-28-expiry-en564/study.py": "cfd58e6c35323f01651999c113955fa727fe47cb6f670f331660481d410df580",
+    "expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "expiry_replay/audit.py": "3effd682f1814ccde5e1edfe09c8666b7826b56d4f6f41d1b20cbcf1f4012baf",
+    "expiry_replay/bar_replay.py": "62a717e4993e2464255dedd68029b89e9066403dd3d7720d36e7c095e3bb91d0",
+    "expiry_replay/bar_snapshot.py": "29e4ad8dca9b99d2f972653abc028953720d82f362e90e7103e0e05b919588b7",
+    "expiry_replay/bars.py": "5131d08e8379661a4ac7c59f5a0750ce66ec6ccb2bbb789b911e6fd27fa7bc9b",
+    "expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "expiry_replay/evidence.py": "2e41f3667fd0eb6dd9a36bbf7128e53f9718a57e8bb5bbcd5899e5492e49cbd5",
+    "expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "expiry_replay/workflow.py": "0eca2e3f492367274f114b1b368f2a268b54e42a4b6ed9053ce139dfd83fa910"
+  },
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "scenarios": {
+    "0.25s/1tick/0paise": [
+      0.25,
+      1,
+      0
+    ],
+    "0.25s/1tick/500paise": [
+      0.25,
+      1,
+      500
+    ],
+    "0.25s/3tick/0paise": [
+      0.25,
+      3,
+      0
+    ],
+    "3s/1tick/0paise": [
+      3.0,
+      1,
+      0
+    ],
+    "3s/1tick/500paise": [
+      3.0,
+      1,
+      500
+    ],
+    "3s/3tick/0paise": [
+      3.0,
+      3,
+      0
+    ]
+  }
+}

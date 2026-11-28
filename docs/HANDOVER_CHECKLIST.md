@@ -1,3 +1,6 @@
+<!-- EN572_H_FREEZE -->
+The native-minute clock census and matched-direction gate admitted NIFTY EN572. All three additional NIFTY session-window arms passed. SENSEX common-direction support spans two dates and its afternoon reference has only nine viable actions, so the affected H comparisons remain unpriced.
+
 <!-- EN571_MATCH_FREEZE -->
 EN571 bound the prior identical buys and the shared filled-position callback. Ordinary/adverse reference purchases gave 173 stall and 102 fee-positive stall witnesses across 36 and 32 exposed NIFTY dates respectively before counterfactual exits were priced.
 
