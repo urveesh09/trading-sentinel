@@ -1,3 +1,14 @@
+<!-- EN557_RESULT50 -->
+## EN557 result: tighter retest limit; first-packet alias (one exposed expiry)
+
+EN557-B (min of break and return ceilings) never bought one lot cheaper: all
+six admitted one-lot buys are identical to plain retest (1,961.45 /
+1,968.08). In the one-lot cohort it paid the same price on every common fill
+and missed one losing 3s fill. Full size 11,333.61 / 8,054.98 against
+11,023.39 / 9,607.01 is a sizing and one-miss effect, not better prices.
+EN557-C (first post-arrival packet only) is ALIAS_REUSE and was not scored.
+EN557-Q.json: 272 audited order rows, 72 limits rebuilt on a second path.
+
 <!-- EN556_RESULT50 -->
 ## EN556 result: one buy per canonical excursion (one exposed expiry)
 
