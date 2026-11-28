@@ -1,3 +1,6 @@
+<!-- EN571_MATCH_FREEZE -->
+EN571 bound the prior identical buys and the shared filled-position callback. Ordinary/adverse reference purchases gave 173 stall and 102 fee-positive stall witnesses across 36 and 32 exposed NIFTY dates respectively before counterfactual exits were priced.
+
 <!-- EN570_RESULT -->
 EN570 actual menus reopened a three-date NIFTY route pilot. Both alternative routes earned less than nearest observed on the same dates. No SENSEX route price study.
 

@@ -102,6 +102,7 @@ def count(batch):
     cov = read(HERE/"coverage.json")
     requested = tuple(a for variants in STUDIES[batch].values() for a in variants)
     counted, aliases = {}, {}
+    common_ref = read(HERE/"counts-F.json")["support"] if batch == "H" else None
     direction_pair = {"G": ("failure_same", "failure_opposite"),
                       "H": ("change", "change_opposite")}.get(batch)
     for key, row, spec in eligible():
@@ -191,6 +192,9 @@ def count(batch):
                 enough_changes = len(distinct)>=3 and sum(r["changed_actionable"] for r in distinct)>=10
                 if not enough_changes or not any(r.get("new_excursions", 0) for r in relevant.values()):
                     phase = "UNDERPOWERED" if relevant else "DATA_BLOCKED"
+            if batch == "H" and arm in ARM_WINDOW and phase == "READY":
+                if common_ref[index]["return"]["stage"] != "READY":
+                    phase = "CONTROL_UNDERPOWERED"
             if arm.startswith("change") and is_alias:
                 phase = "ALIAS"
             summary[index][arm] = dict(stage=phase, actionable_dates=len(dates),
@@ -216,6 +220,8 @@ def seal(batch):
     names = ["session-index.json", "roster.json", "coverage.json", f"counts-{batch}.json",
              "retest.py", "price_events.py", "study.py", "roster.py", "census.py", "PLAN.md",
              "CLOCK_MATCH.md"]
+    if batch == "H":
+        names.extend(("counts-F.json", "freeze-F.json"))
     files = [HERE/f for f in names]
     files.extend(R2/f for f in ("PROPOSAL-R2.md", "REVIEW_RESOLUTION.md", "claude-review-r2.json"))
     files.extend(p for p in ENGINE.glob("*.py") if not p.name.startswith("test_"))
