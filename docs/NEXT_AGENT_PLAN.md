@@ -1,3 +1,15 @@
+## EN521 Executable bid momentum (2026-11-28)
+
+The one-date C0 net was +₹666.04 / +₹997.61 for bid displacement,
++₹1,188.32 / +₹1,814.35 for persistence, and +₹335.66 / +₹997.61 for
+underlying agreement. The adverse displacement and agreement fill
+orders alias. Sustained displacement closed five trades in both arms,
+with gross +₹1,446.25 / +₹2,073.50 and fees ₹257.93 / ₹259.15. Its
+additional 1-second later/exchange-new observation can improve or harm
+entry price. Different campaigns contribute to each result. Neither five
+campaigns nor several variants on this exposed expiry measure repeatability.
+No model, shared composition or prospective nomination opens from this alone.
+
 ## EN520 Fixed-cue opportunity lifetime (2026-11-28)
 
 Thirty nonoverlapping same-contract cue episodes at the immediate clock
