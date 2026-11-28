@@ -1,3 +1,10 @@
+<!-- EN527_RESULT49 -->
+## EN527 received-depth follow-up result
+
+Plain retest was positive at one lot and full supported size in both arrival scenarios. This is a one-date replication hypothesis.
+See docs/research/simulation/2026-11-28-expiry-en553/EN527.md and its audited quote ledger. Exposed November 17
+NIFTY research in Dev. No runtime, configuration, migration or deployment.
+
 <!-- EN525_RESULT49 -->
 ## EN525 received-depth follow-up result
 
