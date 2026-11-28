@@ -1,3 +1,13 @@
+## EN550 fixed-purchase trade-second stop and trail (2026-11-28)
+
+On November 17 the archived paid 130-unit P21 buy was reused per fill arm,
+with no adds in any scenario. The 8 minute and 288 second marks did not
+trigger the common loss/trail overlay before its held-time exit. Minute,
+one-second and confirmed-second checks produce the same sale per scenario.
+Treating volume as units or lots gives the same modeled sale here. Modeled
+overlay net is ₹1,206.18 ordinary / ₹1,128.26 adverse. The result is a
+fixed-entry S proxy, with no broker depth or claim of native P21 exit parity.
+
 ## EN548 newly affordable received contracts (2026-11-28)
 
 The identical 14:00:01 P21 cue could reserve ₹1,181.96 for one original
