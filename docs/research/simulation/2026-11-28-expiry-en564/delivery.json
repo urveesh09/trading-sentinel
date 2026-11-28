@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "571": {
+      "books": 2798,
+      "closed": 4559,
+      "dates": 42,
+      "orders": 9118
+    },
+    "F": {
+      "books": 1512,
+      "closed": 5316,
+      "dates": 42,
+      "orders": 10632
+    },
+    "G": {
+      "books": 1044,
+      "closed": 2961,
+      "dates": 42,
+      "orders": 5925
+    },
+    "H": {
+      "books": 1260,
+      "closed": 5551,
+      "dates": 42,
+      "orders": 11102
+    }
+  },
+  "files": {
+    "EN565-results.json": "66e47b213c1b4c83916f337e548d898daea731219bed49f51c473776b42e9869",
+    "EN566-results.json": "c91a823777029e7e24c66a8fda3a429ef5e494c9ea03ec86c48bfa3ca7b27a5f",
+    "EN567-results.json": "8e51cca32e7f9bff23c4aa2fd4873a4c44bd5a0170f19f21d30e25184e853685",
+    "EN568-results.json": "664c20c79d69855013641895b415e6e03be494c171b09bd2e5a0fdc81083d738",
+    "EN569-results.json": "874f7df1523eb09b5fca5b016c1dd9b76850494c99dbd856fe86531601ceb518",
+    "EN570-results.json": "32071ecbdc808b6a9b57bf7274e4bd3138b36b468cd3e2f64414b31349e1e6d1",
+    "EN571-results.json": "ccec79cb4d41b62004677dd7edc1b00009e0cc4afe15a3c2010ea7deba72d263",
+    "EN572-results.json": "fa7cd1bf2fae1ec822b5e6ca123c6ce470d4ffeafca819861ce61e19ee6288f6",
+    "EN573-results.json": "f06d7184a744243dcecb31687316e7f982bca840d7fe725b6b0141f8d3842291",
+    "ledgers-F.json": "1af11aa34851cdc8a69daac6e2aafea4d0d1b33169aa232e006d15918024e8ad",
+    "ledgers-G.json": "91057a1fcfad2acad0b5ebbec1a268e1e0528228b554b8ae8c4a9343d317da32",
+    "ledgers-H.json": "09f48f4f49973f556e5fdd000fe491fcebe181d7f3c633d08ad70766a34531e3"
+  },
+  "freezes": {
+    "571": "27c50b1d824decc22e46a51c1b4c770ffc8caa23",
+    "F": "8ae54369a1eea01845c28d8966966f21c7826454",
+    "G": "03f0d7134600bdea622a38cd59ca6e16d70e7335",
+    "H": "53ee67705af5f7c42d1849244dc88d083f1ef486"
+  },
+  "verification": "Result and input contents, revision binding and actual-order cash reconciliation"
+}

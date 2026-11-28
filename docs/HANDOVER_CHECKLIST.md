@@ -1,3 +1,6 @@
+<!-- EN564_FINAL_DELIVERY -->
+EN564-573 delivery completed in Dev. REPORT.md and CHECKPOINT.md bind the exposed results, carried validator receipts and final verification. The scoped Terra check reconciled the eligible studies; 6,614 research books and 36,777 orders were rechecked, with no successor qualified.
+
 <!-- EN573_RESULT -->
 Morning, midday and all-day NIFTY process added trading and produced negative base net. The common six-intent cap displaced 196 matched afternoon reference buys per primary arrival.
 

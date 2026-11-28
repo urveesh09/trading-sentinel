@@ -7,11 +7,17 @@ arrival. SENSEX stayed data-blocked for distinct-route comparisons.
 
 | NIFTY route | .25s net | 3s net | Campaigns |
 |---|---:|---:|---:|
-| Nearest observed on the same three dates | ₹7,760.50 | ₹6,451.28 | see matched reference |
-| Strict OTM within four steps | ₹4,221.72 | ₹2,133.14 | 17 / 15 |
-| ATM-or-ITM | ₹6,408.86 | ₹4,821.67 | 17 / 18 |
+| Nearest observed on the same three dates | â‚¹7,760.50 | â‚¹6,451.28 | see matched reference |
+| Strict OTM within four steps | â‚¹4,221.72 | â‚¹2,133.14 | 17 / 15 |
+| ATM-or-ITM | â‚¹6,408.86 | â‚¹4,821.67 | 17 / 18 |
 
-The positive route totals did not beat nearest observed on the same dates.
+ATM-or-ITM earned less than nearest observed at both delays. OTM also
+trailed at .25s. Its 3s value is realized cash P&L with one unresolved lot
+on October 27 and ₹2,433.49 of final used risk in the primary lane. The
+two additional 3s stresses leave the same date unresolved. Across the
+two fully closed 3s paired dates, the OTM arm trailed by ₹2,797.97.
+A complete three-date OTM comparison at 3s is unavailable.
+
 One lot represents different premium exposure across contracts. The
 replay separates common and exclusive fills. These three dense dates
-cannot establish performance on the largely sparse observation menu.
+do not establish performance on the largely sparse observation menu.

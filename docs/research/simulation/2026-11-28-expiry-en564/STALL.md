@@ -8,12 +8,12 @@ purchases, including unaffected ones.
 
 | Exit overlay | .25s matched delta | 3s matched delta | .25s whole-book delta | 3s whole-book delta |
 |---|---:|---:|---:|---:|
-| Unconditional stall | −₹3,957.40 | −₹9,050.14 | −₹5,736.46 | −₹9,556.54 |
-| Stall with positive fee-net sale mark | −₹6,234.46 | −₹9,552.86 | −₹7,894.27 | −₹16,480.49 |
+| Unconditional stall | âˆ’â‚¹3,957.40 | âˆ’â‚¹9,050.14 | âˆ’â‚¹5,736.46 | âˆ’â‚¹9,556.54 |
+| Stall with positive fee-net sale mark | âˆ’â‚¹6,234.46 | âˆ’â‚¹9,552.86 | âˆ’â‚¹7,894.27 | âˆ’â‚¹16,480.49 |
 
 The fee-positive decision only runs with a fresh observed sale mark
 above the actual paid cost and a 60-second stall after a retreat of at
-least K. Identical buys retain the exact paid quantities, receipts,
+least K. Identical buys retain the exact paid quantities, modeled fill clocks,
 prices and fee context. The whole-book result also admits or displaces
 later entries through the shared wallet. The added exit worsened the
 registered baseline in both comparisons. SENSEX has no eligible funded
