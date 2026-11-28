@@ -68,10 +68,13 @@ manifest.json}. Hashes are in foundation-freeze.json settings.
 | EN563 | see EN563-ledger.json (separate receipt commit) | integration SUPPORT_BLOCKED |
 | EN554 | see EN554-registration.json (separate receipt commit) | money DATA_BLOCKED |
 
-- [ ] EN563 and EN554 receipt commits.
-- [ ] Family freezes, scores, verification.
-- [ ] EN554 registration and EN563 receipt commits.
-- [ ] Delivery manifest, report, validator.
+- [x] EN563 receipt commit 81302e38; EN554 registration commit 5943927a.
+      Count-only commit 156a87af.
+- [x] Family money freezes (family-freeze-*.json): REF + 23 new policies,
+      288 planned records (limits 24 new / 300). EN557-C and EN563 have no
+      money freeze.
+- [ ] Scores and verification per family (one results commit each).
+- [ ] Attribution, delivery manifest, validator.
 
 ## Pre-freeze fixture corrections (no scored output existed)
 

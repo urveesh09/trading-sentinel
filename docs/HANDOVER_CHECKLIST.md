@@ -1,3 +1,13 @@
+<!-- EN554_FREEZES50 -->
+## EN555-EN562 money freezes opened after count-only gates
+
+family-freeze-*.json (study 2026-11-28-expiry-en554) bind the foundation,
+parity, each committed count receipt and scoring code. Opened: reference plus
+23 new policies (EN555-B/C, EN556 dedup, EN557-B, EN558 ATM/ITM1, EN559-C,
+EN560-B/C, EN561-B/C, twelve EN562 phases): 288 planned whole-book records,
+limits 24 and 300. Not opened: EN557-C (alias), EN554 (data blocked), EN563
+(support blocked). Scores follow on the exposed November 17 tape only.
+
 <!-- EN554_REGISTRATION50 -->
 ## EN554 registration only (money DATA_BLOCKED)
 
