@@ -45,7 +45,30 @@ manifest.json}. Hashes are in foundation-freeze.json settings.
       both audits, independent source reconstruction (26 breaks, 20
       returns) and 48+48 archived cue/buy parity; test49 6, tests46 95,
       deliver49 verify 5,664 rows, witness49 144 witnesses.
-- [ ] Count-only receipts, witnesses, harness, ledger.
+- [x] Parity commit 58eec6a2.
+- [x] Count-only receipts, witnesses and harness (shared count-only commit).
+      countcheck554.py rebuilt them through the second path: 13/24 EN555
+      cue clocks, 26 EN556 labels, 20 EN557 limits, 20+20 EN558 route cues,
+      240 EN559-561 decisions (no sale priced), 240 EN562 phase rows.
+
+## Count-only dispositions (November 17, base fee unless stated)
+
+| Arm | Counts | Disposition |
+| --- | --- | --- |
+| EN555-B reclaim | 26 breaks, 20 returns, 13 reclaim cues; 7 returns never reclaimed, 6 runaways never returned; A-to-B lag 1.0-32.0s (13/13 after A's 0.25s arrival, 11/13 after 3s); one-lot support 7 / 3 | ACTIVE |
+| EN555-C band touch | 24 cues, 16 before the return, 6 on episodes with no return; lag from break 0.5-77.2s; support 12 / 12; in 16 episodes the first in-band receipt lacked the witness (the stricter first-in-band-only reading would give 10 cues) | ACTIVE |
+| EN556 dedup | 26 emitted breaks form 5 excursions; 6 funded retests cover 3; dedup removes 3 funded buys in every base book; restart identical at 5 splits | ACTIVE |
+| EN557-B tight limit | 14 of 20 limits tighten; one 3s one-lot support lost | ACTIVE |
+| EN557-C first packet | 48/48 admitted intents (8 books) and 40/40 one-lot cue-delay pairs identical to the 2s TTL result | ALIAS_REUSE:A, no money |
+| EN558-ATM / ITM1 | selectable on 20/20 retest episodes; support 16/15 and 17/16; ITM1 has 4 episodes where full size equals one lot | ACTIVE |
+| EN559-C | level looser than return price on 48/48 purchases; 25 of 40 old confirmed triggers lie between return price and level; differs from B on 33 and from C0 on 32 | ACTIVE |
+| EN560-B / C | 48 purchases: B 23 requests (17 reclaimed, 8 exited first); C 8 requests (15 value not damaged) | ACTIVE |
+| EN561-B / C | level never reached before a fill; 23/48 post-fill crossings; B and C each differ from C0 on 23 | ACTIVE |
+| EN562 12 phases | harness 17/17; account-independent: 1s phases 3 above ceiling of 20, 10s phases 2-6 above ceiling, none expired or stale | ACTIVE |
+| EN563 | see EN563-ledger.json (separate receipt commit) | integration SUPPORT_BLOCKED |
+| EN554 | see EN554-registration.json (separate receipt commit) | money DATA_BLOCKED |
+
+- [ ] EN563 and EN554 receipt commits.
 - [ ] Family freezes, scores, verification.
 - [ ] EN554 registration and EN563 receipt commits.
 - [ ] Delivery manifest, report, validator.

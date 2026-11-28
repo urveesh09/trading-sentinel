@@ -1,0 +1,1477 @@
+{
+  "attainability": [
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:1:48600:64374:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25410.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 22.549999999999272
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "index_beyond_at_fill": false,
+      "level": 25434.199999999997,
+      "post_fill_crossing_within_hold": 47044.344168206,
+      "reached_before_fill": false,
+      "width": 14.850000000002183
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:-1:47220:58900:11623682",
+      "index_beyond_at_fill": false,
+      "level": 25369.8,
+      "post_fill_crossing_within_hold": 47403.093878213,
+      "reached_before_fill": false,
+      "width": 40.5
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25432.85,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 42.849999999998545
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "index_beyond_at_fill": false,
+      "level": 25357.399999999998,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 13.950000000000728
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:1:48900:65704:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25417.350000000002,
+      "post_fill_crossing_within_hold": 49152.341418028,
+      "reached_before_fill": false,
+      "width": 21.650000000001455
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "index_beyond_at_fill": false,
+      "level": 25442.199999999997,
+      "post_fill_crossing_within_hold": null,
+      "reached_before_fill": false,
+      "width": 20.849999999998545
+    }
+  ],
+  "c0": {
+    "full|adverse|base": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      [
+        48294.095623277,
+        "H480"
+      ],
+      [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      [
+        49137.845151428,
+        "NET_TARGET"
+      ],
+      [
+        49901.84879382,
+        "H480"
+      ]
+    ],
+    "full|adverse|extra_fee": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      [
+        48294.095623277,
+        "H480"
+      ],
+      [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      [
+        49137.845151428,
+        "NET_TARGET"
+      ],
+      [
+        49901.84879382,
+        "H480"
+      ]
+    ],
+    "full|ordinary|base": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      [
+        48291.089752017,
+        "H480"
+      ],
+      [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      [
+        49898.845437695,
+        "H480"
+      ]
+    ],
+    "full|ordinary|extra_fee": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      [
+        48291.089752017,
+        "H480"
+      ],
+      [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      [
+        49898.845437695,
+        "H480"
+      ]
+    ],
+    "one|adverse|base": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      [
+        48294.095623277,
+        "H480"
+      ],
+      [
+        48609.346272129,
+        "NET_STOP"
+      ],
+      [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      [
+        49901.84879382,
+        "H480"
+      ]
+    ],
+    "one|adverse|extra_fee": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      [
+        48294.095623277,
+        "H480"
+      ],
+      [
+        48609.346272129,
+        "NET_STOP"
+      ],
+      [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      [
+        49901.84879382,
+        "H480"
+      ]
+    ],
+    "one|ordinary|base": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      [
+        48291.089752017,
+        "H480"
+      ],
+      [
+        48609.346272129,
+        "NET_STOP"
+      ],
+      [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      [
+        49898.845437695,
+        "H480"
+      ]
+    ],
+    "one|ordinary|extra_fee": [
+      [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      [
+        48291.089752017,
+        "H480"
+      ],
+      [
+        48577.594541652,
+        "NET_STOP"
+      ],
+      [
+        49123.343476261,
+        "H480"
+      ],
+      [
+        49898.845437695,
+        "H480"
+      ]
+    ]
+  },
+  "decisions": {
+    "EN561-B": {
+      "full|adverse|base": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.0,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25407.9,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48294.095623277,
+          "H480",
+          {
+            "index_at_fill": 25388.65,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          {
+            "index_at_fill": 25372.9,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49901.84879382,
+          "H480",
+          {
+            "index_at_fill": 25421.45,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "full|adverse|extra_fee": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.0,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25407.9,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48294.095623277,
+          "H480",
+          {
+            "index_at_fill": 25388.65,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          {
+            "index_at_fill": 25372.9,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49901.84879382,
+          "H480",
+          {
+            "index_at_fill": 25421.45,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "full|ordinary|base": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.7,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25409.8,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48291.089752017,
+          "H480",
+          {
+            "index_at_fill": 25389.2,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          {
+            "index_at_fill": 25371.1,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49898.845437695,
+          "H480",
+          {
+            "index_at_fill": 25421.4,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "full|ordinary|extra_fee": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.7,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25409.8,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48291.089752017,
+          "H480",
+          {
+            "index_at_fill": 25389.2,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          {
+            "index_at_fill": 25371.1,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49898.845437695,
+          "H480",
+          {
+            "index_at_fill": 25421.4,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "one|adverse|base": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.0,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25407.9,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48294.095623277,
+          "H480",
+          {
+            "index_at_fill": 25388.65,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48609.346272129,
+          "NET_STOP",
+          {
+            "index_at_fill": 25372.9,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49901.84879382,
+          "H480",
+          {
+            "index_at_fill": 25421.45,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "one|adverse|extra_fee": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.0,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25407.9,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48294.095623277,
+          "H480",
+          {
+            "index_at_fill": 25388.65,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48609.346272129,
+          "NET_STOP",
+          {
+            "index_at_fill": 25372.9,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49901.84879382,
+          "H480",
+          {
+            "index_at_fill": 25421.45,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "one|ordinary|base": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.7,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25409.8,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48291.089752017,
+          "H480",
+          {
+            "index_at_fill": 25389.2,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48609.346272129,
+          "NET_STOP",
+          {
+            "index_at_fill": 25371.1,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49152.341418028,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 49152.341418028,
+            "index_at_fill": 25393.9,
+            "level": 25417.350000000002,
+            "price": 25417.4,
+            "side": 1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          49898.845437695,
+          "H480",
+          {
+            "index_at_fill": 25421.4,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ],
+      "one|ordinary|extra_fee": [
+        [
+          47044.344168206,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47044.344168206,
+            "index_at_fill": 25449.7,
+            "level": 25434.199999999997,
+            "price": 25433.5,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          47403.093878213,
+          "RANGE_TARGET",
+          {
+            "cross_clock": 47403.093878213,
+            "index_at_fill": 25409.8,
+            "level": 25369.8,
+            "price": 25369.45,
+            "side": -1,
+            "state": "CROSSED"
+          }
+        ],
+        [
+          48291.089752017,
+          "H480",
+          {
+            "index_at_fill": 25389.2,
+            "level": 25432.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          48577.594541652,
+          "NET_STOP",
+          {
+            "index_at_fill": 25371.1,
+            "level": 25357.399999999998,
+            "side": -1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49123.343476261,
+          "H480",
+          {
+            "index_at_fill": 25387.95,
+            "level": 25410.85,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ],
+        [
+          49898.845437695,
+          "H480",
+          {
+            "index_at_fill": 25421.4,
+            "level": 25442.199999999997,
+            "side": 1,
+            "state": "NO_POST_FILL_CROSS"
+          }
+        ]
+      ]
+    },
+    "EN561-C": {
+      "full|adverse|base": [
+        [
+          47396.843477877,
+          "H480",
+          null
+        ],
+        [
+          47778.093124149,
+          "H480",
+          null
+        ],
+        [
+          48294.095623277,
+          "H480",
+          null
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          null
+        ],
+        [
+          49433.602513247,
+          "H480",
+          null
+        ],
+        [
+          49901.84879382,
+          "H480",
+          null
+        ]
+      ],
+      "full|adverse|extra_fee": [
+        [
+          47396.843477877,
+          "H480",
+          null
+        ],
+        [
+          47778.093124149,
+          "H480",
+          null
+        ],
+        [
+          48294.095623277,
+          "H480",
+          null
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          null
+        ],
+        [
+          49433.602513247,
+          "H480",
+          null
+        ],
+        [
+          49901.84879382,
+          "H480",
+          null
+        ]
+      ],
+      "full|ordinary|base": [
+        [
+          47393.863763383,
+          "H480",
+          null
+        ],
+        [
+          47775.343088605,
+          "H480",
+          null
+        ],
+        [
+          48291.089752017,
+          "H480",
+          null
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          null
+        ],
+        [
+          49431.647500725,
+          "H480",
+          null
+        ],
+        [
+          49898.845437695,
+          "H480",
+          null
+        ]
+      ],
+      "full|ordinary|extra_fee": [
+        [
+          47393.863763383,
+          "H480",
+          null
+        ],
+        [
+          47775.343088605,
+          "H480",
+          null
+        ],
+        [
+          48291.089752017,
+          "H480",
+          null
+        ],
+        [
+          48616.097480879,
+          "NET_STOP",
+          null
+        ],
+        [
+          49431.647500725,
+          "H480",
+          null
+        ],
+        [
+          49898.845437695,
+          "H480",
+          null
+        ]
+      ],
+      "one|adverse|base": [
+        [
+          47396.843477877,
+          "H480",
+          null
+        ],
+        [
+          47778.093124149,
+          "H480",
+          null
+        ],
+        [
+          48294.095623277,
+          "H480",
+          null
+        ],
+        [
+          48609.346272129,
+          "NET_STOP",
+          null
+        ],
+        [
+          49433.602513247,
+          "H480",
+          null
+        ],
+        [
+          49901.84879382,
+          "H480",
+          null
+        ]
+      ],
+      "one|adverse|extra_fee": [
+        [
+          47396.843477877,
+          "H480",
+          null
+        ],
+        [
+          47778.093124149,
+          "H480",
+          null
+        ],
+        [
+          48294.095623277,
+          "H480",
+          null
+        ],
+        [
+          48609.346272129,
+          "NET_STOP",
+          null
+        ],
+        [
+          49433.602513247,
+          "H480",
+          null
+        ],
+        [
+          49901.84879382,
+          "H480",
+          null
+        ]
+      ],
+      "one|ordinary|base": [
+        [
+          47393.863763383,
+          "H480",
+          null
+        ],
+        [
+          47775.343088605,
+          "H480",
+          null
+        ],
+        [
+          48291.089752017,
+          "H480",
+          null
+        ],
+        [
+          48609.346272129,
+          "NET_STOP",
+          null
+        ],
+        [
+          49431.647500725,
+          "H480",
+          null
+        ],
+        [
+          49898.845437695,
+          "H480",
+          null
+        ]
+      ],
+      "one|ordinary|extra_fee": [
+        [
+          47393.863763383,
+          "H480",
+          null
+        ],
+        [
+          47775.343088605,
+          "H480",
+          null
+        ],
+        [
+          48291.089752017,
+          "H480",
+          null
+        ],
+        [
+          48577.594541652,
+          "NET_STOP",
+          null
+        ],
+        [
+          49123.343476261,
+          "H480",
+          null
+        ],
+        [
+          49898.845437695,
+          "H480",
+          null
+        ]
+      ]
+    }
+  },
+  "dispositions": {
+    "EN561-B": "ACTIVE",
+    "EN561-C": "ACTIVE"
+  },
+  "summary": {
+    "beyond_level_at_fill": 0,
+    "decisions": {
+      "EN561-B": {
+        "differs_from_c0": 23,
+        "reasons": {
+          "H480": 17,
+          "NET_STOP": 8,
+          "RANGE_TARGET": 23
+        }
+      },
+      "EN561-C": {
+        "differs_from_c0": 23,
+        "reasons": {
+          "H480": 40,
+          "NET_STOP": 8
+        }
+      }
+    },
+    "post_fill_crossing_within_hold": 23,
+    "purchases": 48,
+    "reached_before_fill": 0
+  }
+}

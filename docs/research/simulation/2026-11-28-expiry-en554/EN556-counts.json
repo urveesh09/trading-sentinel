@@ -1,0 +1,833 @@
+{
+  "anchors": {
+    "X+1:60958": {
+      "break_clock": 47754.341635271,
+      "closed_clock": null,
+      "closed_price": null,
+      "high": 25390.0,
+      "id": "X+1:60958",
+      "low": 25347.15,
+      "midpoint": 25368.575
+    },
+    "X+1:64374": {
+      "break_clock": 48611.346808655,
+      "closed_clock": null,
+      "closed_price": null,
+      "high": 25388.3,
+      "id": "X+1:64374",
+      "low": 25365.75,
+      "midpoint": 25377.025
+    },
+    "X+1:65704": {
+      "break_clock": 48945.343659487,
+      "closed_clock": null,
+      "closed_price": null,
+      "high": 25395.7,
+      "id": "X+1:65704",
+      "low": 25374.05,
+      "midpoint": 25384.875
+    },
+    "X-1:57330": {
+      "break_clock": 46844.086791311,
+      "closed_clock": null,
+      "closed_price": null,
+      "high": 25463.9,
+      "id": "X-1:57330",
+      "low": 25449.05,
+      "midpoint": 25456.475
+    },
+    "X-1:74619": {
+      "break_clock": 51185.346307979,
+      "closed_clock": null,
+      "closed_price": null,
+      "high": 25476.6,
+      "id": "X-1:74619",
+      "low": 25466.55,
+      "midpoint": 25471.574999999997
+    }
+  },
+  "books": {
+    "full|adverse|base": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "full|adverse|extra_fee": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "full|ordinary|base": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "full|ordinary|extra_fee": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "one|adverse|base": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "one|adverse|extra_fee": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "one|ordinary|base": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48950.345247954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:35:50.345"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": "5",
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 3,
+      "funded": 6,
+      "funded_distinct_excursions": 3,
+      "funded_merges_dedup_would_remove": 3,
+      "looser_funded_sharing_any_intent": 5
+    },
+    "one|ordinary|extra_fee": {
+      "admitted": 6,
+      "campaigns": [
+        {
+          "decision": 46913.337425165,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "1",
+          "merges_into_earlier_intent": null,
+          "time": "13:01:53.337"
+        },
+        {
+          "decision": 47294.843072887,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "2",
+          "merges_into_earlier_intent": "1",
+          "time": "13:08:14.843"
+        },
+        {
+          "decision": 47810.589592388,
+          "episode": "EN527:1:47700:60958:11624450",
+          "excursion": "X+1:60958",
+          "funded": true,
+          "key": "3",
+          "merges_into_earlier_intent": null,
+          "time": "13:16:50.590"
+        },
+        {
+          "decision": 48469.347824512,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "excursion": "X-1:57330",
+          "funded": true,
+          "key": "4",
+          "merges_into_earlier_intent": "1",
+          "time": "13:27:49.348"
+        },
+        {
+          "decision": 48643.091847331,
+          "episode": "EN527:1:48600:64374:11624450",
+          "excursion": "X+1:64374",
+          "funded": true,
+          "key": "5",
+          "merges_into_earlier_intent": null,
+          "time": "13:30:43.092"
+        },
+        {
+          "decision": 49418.350949543,
+          "episode": "EN527:1:49380:67491:11624450",
+          "excursion": "X+1:65704",
+          "funded": true,
+          "key": "6",
+          "merges_into_earlier_intent": null,
+          "time": "13:43:38.351"
+        }
+      ],
+      "distinct_excursions": 4,
+      "funded": 6,
+      "funded_distinct_excursions": 4,
+      "funded_merges_dedup_would_remove": 2,
+      "looser_funded_sharing_any_intent": 3
+    }
+  },
+  "breaks_without_quote": 0,
+  "crosses": [
+    {
+      "clock": 46844.086791311,
+      "excursion": "X-1:57330",
+      "high": 25463.9,
+      "low": 25449.05,
+      "price": 25446.35,
+      "side": -1,
+      "time": "13:00:44.087"
+    },
+    {
+      "clock": 47025.83632394,
+      "excursion": "X-1:57330",
+      "high": 25461.95,
+      "low": 25442.15,
+      "price": 25439.9,
+      "side": -1,
+      "time": "13:03:45.836"
+    },
+    {
+      "clock": 47238.588476189,
+      "excursion": "X-1:57330",
+      "high": 25450.8,
+      "low": 25410.3,
+      "price": 25407.7,
+      "side": -1,
+      "time": "13:07:18.588"
+    },
+    {
+      "clock": 47402.840563878,
+      "excursion": "X-1:57330",
+      "high": 25430.4,
+      "low": 25375.0,
+      "price": 25371.65,
+      "side": -1,
+      "time": "13:10:02.841"
+    },
+    {
+      "clock": 47754.341635271,
+      "excursion": "X+1:60958",
+      "high": 25390.0,
+      "low": 25347.15,
+      "price": 25394.3,
+      "side": 1,
+      "time": "13:15:54.342"
+    },
+    {
+      "clock": 47974.097965838,
+      "excursion": "X-1:57330",
+      "high": 25402.3,
+      "low": 25375.05,
+      "price": 25371.3,
+      "side": -1,
+      "time": "13:19:34.098"
+    },
+    {
+      "clock": 48425.09404078,
+      "excursion": "X-1:57330",
+      "high": 25385.3,
+      "low": 25371.35,
+      "price": 25368.7,
+      "side": -1,
+      "time": "13:27:05.094"
+    },
+    {
+      "clock": 48611.346808655,
+      "excursion": "X+1:64374",
+      "high": 25388.3,
+      "low": 25365.75,
+      "price": 25390.55,
+      "side": 1,
+      "time": "13:30:11.347"
+    },
+    {
+      "clock": 48945.343659487,
+      "excursion": "X+1:65704",
+      "high": 25395.7,
+      "low": 25374.05,
+      "price": 25398.5,
+      "side": 1,
+      "time": "13:35:45.344"
+    },
+    {
+      "clock": 49100.094990817,
+      "excursion": "X+1:65704",
+      "high": 25402.8,
+      "low": 25374.05,
+      "price": 25405.3,
+      "side": 1,
+      "time": "13:38:20.095"
+    },
+    {
+      "clock": 49394.092931964,
+      "excursion": "X+1:65704",
+      "high": 25421.35,
+      "low": 25400.5,
+      "price": 25424.15,
+      "side": 1,
+      "time": "13:43:14.093"
+    },
+    {
+      "clock": 49810.594334993,
+      "excursion": "X+1:65704",
+      "high": 25428.15,
+      "low": 25412.5,
+      "price": 25430.25,
+      "side": 1,
+      "time": "13:50:10.594"
+    },
+    {
+      "clock": 50087.094491903,
+      "excursion": "X+1:65704",
+      "high": 25448.3,
+      "low": 25420.5,
+      "price": 25452.2,
+      "side": 1,
+      "time": "13:54:47.094"
+    },
+    {
+      "clock": 50747.591294477,
+      "excursion": "X+1:65704",
+      "high": 25459.45,
+      "low": 25450.9,
+      "price": 25461.4,
+      "side": 1,
+      "time": "14:05:47.591"
+    },
+    {
+      "clock": 50890.845369305,
+      "excursion": "X+1:65704",
+      "high": 25469.25,
+      "low": 25449.4,
+      "price": 25471.3,
+      "side": 1,
+      "time": "14:08:10.845"
+    },
+    {
+      "clock": 51185.346307979,
+      "excursion": "X-1:74619",
+      "high": 25476.6,
+      "low": 25466.55,
+      "price": 25464.8,
+      "side": -1,
+      "time": "14:13:05.346"
+    },
+    {
+      "clock": 51447.35015881,
+      "excursion": "X-1:74619",
+      "high": 25475.5,
+      "low": 25449.8,
+      "price": 25447.55,
+      "side": -1,
+      "time": "14:17:27.350"
+    },
+    {
+      "clock": 51765.345506301,
+      "excursion": "X+1:65704",
+      "high": 25454.45,
+      "low": 25436.8,
+      "price": 25456.85,
+      "side": 1,
+      "time": "14:22:45.346"
+    },
+    {
+      "clock": 51965.849688755,
+      "excursion": "X+1:65704",
+      "high": 25461.2,
+      "low": 25442.9,
+      "price": 25463.5,
+      "side": 1,
+      "time": "14:26:05.850"
+    },
+    {
+      "clock": 52155.345440548,
+      "excursion": "X+1:65704",
+      "high": 25464.25,
+      "low": 25454.1,
+      "price": 25466.85,
+      "side": 1,
+      "time": "14:29:15.345"
+    },
+    {
+      "clock": 52557.845987133,
+      "excursion": "X-1:74619",
+      "high": 25466.45,
+      "low": 25446.3,
+      "price": 25443.55,
+      "side": -1,
+      "time": "14:35:57.846"
+    },
+    {
+      "clock": 52970.596381601,
+      "excursion": "X-1:74619",
+      "high": 25455.0,
+      "low": 25443.4,
+      "price": 25441.45,
+      "side": -1,
+      "time": "14:42:50.596"
+    },
+    {
+      "clock": 53107.101385595,
+      "excursion": "X-1:74619",
+      "high": 25452.65,
+      "low": 25437.6,
+      "price": 25435.9,
+      "side": -1,
+      "time": "14:45:07.101"
+    },
+    {
+      "clock": 53467.35187486,
+      "excursion": "X-1:74619",
+      "high": 25441.5,
+      "low": 25423.0,
+      "price": 25420.6,
+      "side": -1,
+      "time": "14:51:07.352"
+    },
+    {
+      "clock": 53662.350981173,
+      "excursion": "X+1:65704",
+      "high": 25435.25,
+      "low": 25417.75,
+      "price": 25437.65,
+      "side": 1,
+      "time": "14:54:22.351"
+    },
+    {
+      "clock": 53957.352972793,
+      "excursion": "X-1:74619",
+      "high": 25441.55,
+      "low": 25415.6,
+      "price": 25413.2,
+      "side": -1,
+      "time": "14:59:17.353"
+    }
+  ],
+  "dispositions": {
+    "EN556-DEDUP": "ACTIVE"
+  },
+  "distinct_excursions": 5,
+  "emitted_breaks": 26,
+  "gate_by_arrival": {
+    "adverse": true,
+    "ordinary": true
+  },
+  "restart": [
+    {
+      "identical": true,
+      "split_receipt": 1
+    },
+    {
+      "identical": true,
+      "split_receipt": 7167
+    },
+    {
+      "identical": true,
+      "split_receipt": 14335
+    },
+    {
+      "identical": true,
+      "split_receipt": 21502
+    },
+    {
+      "identical": true,
+      "split_receipt": 28669
+    }
+  ],
+  "same_labels_under_adaptive_fee": true,
+  "scope": "Labels only breaks emitted by the registered generator (one per minute, 120s refractory). Market crossings it suppresses are not enumerated."
+}

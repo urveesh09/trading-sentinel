@@ -1,0 +1,26 @@
+{
+  "PASS": true,
+  "checked": {
+    "EN555-B_cue_clocks": 13,
+    "EN555-C_cue_clocks": 24,
+    "EN556_labels": 26,
+    "EN557_limits": 20,
+    "EN558_ATM_cues": 20,
+    "EN558_ITM1_cues": 20,
+    "EN562_phase_rows": 240,
+    "EN563_books": 4,
+    "exit_decisions_rebuilt": 240
+  },
+  "receipts": {
+    "docs/research/simulation/2026-11-28-expiry-en554/EN555-counts.json": "128f9be729adcfce40c837ce046777698cd77354",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN556-counts.json": "d38bf41d34e993d88c19ab1d40adaffb73f6a476",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN557-counts.json": "ad77a91cb8a3618841dc56517598b89302a0bdb6",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN558-witness.json": "1cf30ec309701750b6fa73eb5be9d6b5755dfaa0",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN559-witness.json": "d5392fde2b99b7e59295d90fc9c344feb48dc2bd",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN560-witness.json": "a430207a9ff3d75ca29bdf4bbc2ef83f130d6bf3",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN561-witness.json": "cadc0b942c5353e559e91f0d3a0d8848e5185f56",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN562-harness.json": "da8567b247d40c97a85dcb99edc278481f0a09b5",
+    "docs/research/simulation/2026-11-28-expiry-en554/EN563-ledger.json": "b3676cb85ec365a1a963fd74375350a4aecb1ddb"
+  },
+  "scope": "Second path by the same agent; decision-only, no sale pricing."
+}

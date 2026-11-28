@@ -1,0 +1,1441 @@
+{
+  "archived_confirmed": [
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46922.338119151,
+      "trigger_price": 25450.55
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47812.588934723,
+      "trigger_price": 25388.4
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48473.353115052,
+      "trigger_price": 25373.75
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48958.594867788,
+      "trigger_price": 25392.5
+    },
+    {
+      "book": "one|ordinary|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46930.836016701,
+      "trigger_price": 25450.2
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47815.8734095,
+      "trigger_price": 25388.95
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48474.098145377,
+      "trigger_price": 25373.95
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48968.844730211,
+      "trigger_price": 25392.8
+    },
+    {
+      "book": "one|adverse|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46922.338119151,
+      "trigger_price": 25450.55
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47812.588934723,
+      "trigger_price": 25388.4
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48473.353115052,
+      "trigger_price": 25373.75
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48958.594867788,
+      "trigger_price": 25392.5
+    },
+    {
+      "book": "full|ordinary|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46930.836016701,
+      "trigger_price": 25450.2
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47815.8734095,
+      "trigger_price": 25388.95
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48474.098145377,
+      "trigger_price": 25373.95
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48968.844730211,
+      "trigger_price": 25392.8
+    },
+    {
+      "book": "full|adverse|base",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46922.338119151,
+      "trigger_price": 25450.55
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47812.588934723,
+      "trigger_price": 25388.4
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48473.353115052,
+      "trigger_price": 25373.75
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:1:48600:64374:11624450",
+      "level": 25386.271249999998,
+      "return_price": 25387.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 48659.592570476,
+      "trigger_price": 25386.3
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46930.836016701,
+      "trigger_price": 25450.2
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47815.8734095,
+      "trigger_price": 25388.95
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48474.098145377,
+      "trigger_price": 25373.95
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48968.844730211,
+      "trigger_price": 25392.8
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46922.338119151,
+      "trigger_price": 25450.55
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47812.588934723,
+      "trigger_price": 25388.4
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48473.353115052,
+      "trigger_price": 25373.75
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48958.594867788,
+      "trigger_price": 25392.5
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "return_price": 25449.35,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 46930.836016701,
+      "trigger_price": 25450.2
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "return_price": 25389.7,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 47815.8734095,
+      "trigger_price": 25388.95
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "return_price": 25371.55,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48474.098145377,
+      "trigger_price": 25373.95
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "return_price": 25394.35,
+      "trigger_between_return_and_level": false,
+      "trigger_clock": 48968.844730211,
+      "trigger_price": 25392.8
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "return_price": 25420.75,
+      "trigger_between_return_and_level": true,
+      "trigger_clock": 49490.349045684,
+      "trigger_price": 25419.7
+    }
+  ],
+  "dispositions": {
+    "EN559-C": "ACTIVE"
+  },
+  "rows": [
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46922.338119151,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|base",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "book": "one|ordinary|base",
+      "c": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47812.588934723,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|base",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48291.089752017,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48473.353115052,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|base",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48609.346272129,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48958.594867788,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|base",
+      "c": [
+        48958.594867788,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|base",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49898.845437695,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46930.836016701,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|base",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "book": "one|adverse|base",
+      "c": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47815.8734095,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|base",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48294.095623277,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|base",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48609.346272129,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48968.844730211,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|base",
+      "c": [
+        48969.599914787,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|base",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49901.84879382,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46922.338119151,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|base",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "book": "full|ordinary|base",
+      "c": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47812.588934723,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|base",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48291.089752017,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48473.353115052,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|base",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48958.594867788,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|base",
+      "c": [
+        48958.594867788,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|base",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49898.845437695,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46930.836016701,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|base",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      "book": "full|adverse|base",
+      "c": [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47815.8734095,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|base",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48294.095623277,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|base",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48968.844730211,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|base",
+      "c": [
+        48969.599914787,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49137.845151428,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|base",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49901.84879382,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46922.338119151,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|extra_fee",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "book": "one|ordinary|extra_fee",
+      "c": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47812.588934723,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|extra_fee",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48291.089752017,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48473.353115052,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|extra_fee",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48577.594541652,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.0287499999998544,
+      "b": [
+        48659.592570476,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|extra_fee",
+      "c": [
+        48664.844401818,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49123.343476261,
+        "H480"
+      ],
+      "edge": 25388.3,
+      "episode": "EN527:1:48600:64374:11624450",
+      "level": 25386.271249999998,
+      "looser_than_return": true,
+      "return_price": 25387.7,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|ordinary|extra_fee",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49898.845437695,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46930.836016701,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|extra_fee",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "book": "one|adverse|extra_fee",
+      "c": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47815.8734095,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|extra_fee",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48294.095623277,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|extra_fee",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48609.346272129,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48968.844730211,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|extra_fee",
+      "c": [
+        48969.599914787,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "one|adverse|extra_fee",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49901.84879382,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46922.338119151,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|extra_fee",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "book": "full|ordinary|extra_fee",
+      "c": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47335.83765316,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47812.588934723,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|extra_fee",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48291.089752017,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48473.353115052,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|extra_fee",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48958.594867788,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|extra_fee",
+      "c": [
+        48958.594867788,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49151.346292891,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|ordinary|extra_fee",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49898.845437695,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    },
+    {
+      "K": 2.0112500000001092,
+      "b": [
+        46930.836016701,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|extra_fee",
+      "c": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47124.343106489,
+        "NET_TARGET"
+      ],
+      "edge": 25449.05,
+      "episode": "EN527:-1:46800:57330:11624194",
+      "level": 25451.06125,
+      "looser_than_return": true,
+      "return_price": 25449.35,
+      "side": -1
+    },
+    {
+      "K": 2.43125,
+      "b": [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      "book": "full|adverse|extra_fee",
+      "c": [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      "c0": [
+        47319.343956861,
+        "NET_TARGET"
+      ],
+      "edge": 25410.3,
+      "episode": "EN527:-1:47220:58900:11623682",
+      "level": 25412.73125,
+      "looser_than_return": true,
+      "return_price": 25410.65,
+      "side": -1
+    },
+    {
+      "K": 4.2324999999998,
+      "b": [
+        47815.8734095,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|extra_fee",
+      "c": [
+        47895.603770762,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48294.095623277,
+        "H480"
+      ],
+      "edge": 25390.0,
+      "episode": "EN527:1:47700:60958:11624450",
+      "level": 25385.7675,
+      "looser_than_return": true,
+      "return_price": 25389.7,
+      "side": 1
+    },
+    {
+      "K": 2.325,
+      "b": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|extra_fee",
+      "c": [
+        48474.098145377,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        48616.097480879,
+        "NET_STOP"
+      ],
+      "edge": 25371.35,
+      "episode": "EN527:-1:48420:63630:11623170",
+      "level": 25373.675,
+      "looser_than_return": true,
+      "return_price": 25371.55,
+      "side": -1
+    },
+    {
+      "K": 2.251249999999891,
+      "b": [
+        48968.844730211,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|extra_fee",
+      "c": [
+        48969.599914787,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49137.845151428,
+        "NET_TARGET"
+      ],
+      "edge": 25395.7,
+      "episode": "EN527:1:48900:65704:11624450",
+      "level": 25393.44875,
+      "looser_than_return": true,
+      "return_price": 25394.35,
+      "side": 1
+    },
+    {
+      "K": 2.4762499999999816,
+      "b": [
+        49490.349045684,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "book": "full|adverse|extra_fee",
+      "c": [
+        49521.346964712,
+        "CONFIRMED_BOUNDARY"
+      ],
+      "c0": [
+        49901.84879382,
+        "H480"
+      ],
+      "edge": 25421.35,
+      "episode": "EN527:1:49380:67491:11624450",
+      "level": 25418.87375,
+      "looser_than_return": true,
+      "return_price": 25420.75,
+      "side": 1
+    }
+  ],
+  "summary": {
+    "archived_confirmed_exits": 40,
+    "archived_confirmed_triggers_between_return_and_level": 25,
+    "b_reasons": {
+      "CONFIRMED_BOUNDARY": 40,
+      "NET_TARGET": 8
+    },
+    "c_differs_from_b": 33,
+    "c_differs_from_c0": 32,
+    "c_reasons": {
+      "CONFIRMED_BOUNDARY": 32,
+      "NET_TARGET": 16
+    },
+    "level_looser_than_return": 48,
+    "purchases": 48
+  }
+}

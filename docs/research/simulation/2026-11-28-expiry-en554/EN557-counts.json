@@ -1,0 +1,2064 @@
+{
+  "all_cue_one_lot": [
+    {
+      "episode": "EN527:-1:46800:57330:11624194",
+      "first": 19367,
+      "scenario": "ordinary",
+      "ttl": 19367
+    },
+    {
+      "episode": "EN527:-1:47220:58900:11623682",
+      "first": 19906,
+      "scenario": "ordinary",
+      "ttl": 19906
+    },
+    {
+      "episode": "EN527:1:47700:60958:11624450",
+      "first": 20612,
+      "scenario": "ordinary",
+      "ttl": 20612
+    },
+    {
+      "episode": "EN527:-1:47940:61836:11623682",
+      "first": null,
+      "scenario": "ordinary",
+      "ttl": null
+    },
+    {
+      "episode": "EN527:-1:48420:63630:11623170",
+      "first": 21477,
+      "scenario": "ordinary",
+      "ttl": 21477
+    },
+    {
+      "episode": "EN527:1:48600:64374:11624450",
+      "first": 21767,
+      "scenario": "ordinary",
+      "ttl": 21767
+    },
+    {
+      "episode": "EN527:1:48900:65704:11624450",
+      "first": 22190,
+      "scenario": "ordinary",
+      "ttl": 22190
+    },
+    {
+      "episode": "EN527:1:49380:67491:11624450",
+      "first": 22883,
+      "scenario": "ordinary",
+      "ttl": 22883
+    },
+    {
+      "episode": "EN527:1:50700:72882:11624962",
+      "first": 24723,
+      "scenario": "ordinary",
+      "ttl": 24723
+    },
+    {
+      "episode": "EN527:1:50880:73449:11624962",
+      "first": 24926,
+      "scenario": "ordinary",
+      "ttl": 24926
+    },
+    {
+      "episode": "EN527:-1:51420:75663:11624194",
+      "first": 25879,
+      "scenario": "ordinary",
+      "ttl": 25879
+    },
+    {
+      "episode": "EN527:1:51720:76930:11624962",
+      "first": 26291,
+      "scenario": "ordinary",
+      "ttl": 26291
+    },
+    {
+      "episode": "EN527:1:51960:77730:11624962",
+      "first": 26421,
+      "scenario": "ordinary",
+      "ttl": 26421
+    },
+    {
+      "episode": "EN527:1:52140:78483:11624962",
+      "first": null,
+      "scenario": "ordinary",
+      "ttl": null
+    },
+    {
+      "episode": "EN527:-1:52500:80082:11624194",
+      "first": 27407,
+      "scenario": "ordinary",
+      "ttl": 27407
+    },
+    {
+      "episode": "EN527:-1:52920:81729:11624194",
+      "first": 27965,
+      "scenario": "ordinary",
+      "ttl": 27965
+    },
+    {
+      "episode": "EN527:-1:53100:82274:11624194",
+      "first": null,
+      "scenario": "ordinary",
+      "ttl": null
+    },
+    {
+      "episode": "EN527:-1:53460:83710:11623682",
+      "first": 28737,
+      "scenario": "ordinary",
+      "ttl": 28737
+    },
+    {
+      "episode": "EN527:1:53640:84487:11624962",
+      "first": 28828,
+      "scenario": "ordinary",
+      "ttl": 28828
+    },
+    {
+      "episode": "EN527:-1:53940:85658:11623682",
+      "first": 29401,
+      "scenario": "ordinary",
+      "ttl": 29401
+    },
+    {
+      "episode": "EN527:-1:46800:57330:11624194",
+      "first": 19372,
+      "scenario": "adverse",
+      "ttl": 19372
+    },
+    {
+      "episode": "EN527:-1:47220:58900:11623682",
+      "first": 19911,
+      "scenario": "adverse",
+      "ttl": 19911
+    },
+    {
+      "episode": "EN527:1:47700:60958:11624450",
+      "first": 20616,
+      "scenario": "adverse",
+      "ttl": 20616
+    },
+    {
+      "episode": "EN527:-1:47940:61836:11623682",
+      "first": null,
+      "scenario": "adverse",
+      "ttl": null
+    },
+    {
+      "episode": "EN527:-1:48420:63630:11623170",
+      "first": 21480,
+      "scenario": "adverse",
+      "ttl": 21480
+    },
+    {
+      "episode": "EN527:1:48600:64374:11624450",
+      "first": 21771,
+      "scenario": "adverse",
+      "ttl": 21771
+    },
+    {
+      "episode": "EN527:1:48900:65704:11624450",
+      "first": 22193,
+      "scenario": "adverse",
+      "ttl": 22193
+    },
+    {
+      "episode": "EN527:1:49380:67491:11624450",
+      "first": 22887,
+      "scenario": "adverse",
+      "ttl": 22887
+    },
+    {
+      "episode": "EN527:1:50700:72882:11624962",
+      "first": 24727,
+      "scenario": "adverse",
+      "ttl": 24727
+    },
+    {
+      "episode": "EN527:1:50880:73449:11624962",
+      "first": 24930,
+      "scenario": "adverse",
+      "ttl": 24930
+    },
+    {
+      "episode": "EN527:-1:51420:75663:11624194",
+      "first": 25883,
+      "scenario": "adverse",
+      "ttl": 25883
+    },
+    {
+      "episode": "EN527:1:51720:76930:11624962",
+      "first": 26295,
+      "scenario": "adverse",
+      "ttl": 26295
+    },
+    {
+      "episode": "EN527:1:51960:77730:11624962",
+      "first": 26425,
+      "scenario": "adverse",
+      "ttl": 26425
+    },
+    {
+      "episode": "EN527:1:52140:78483:11624962",
+      "first": null,
+      "scenario": "adverse",
+      "ttl": null
+    },
+    {
+      "episode": "EN527:-1:52500:80082:11624194",
+      "first": 27411,
+      "scenario": "adverse",
+      "ttl": 27411
+    },
+    {
+      "episode": "EN527:-1:52920:81729:11624194",
+      "first": 27969,
+      "scenario": "adverse",
+      "ttl": 27969
+    },
+    {
+      "episode": "EN527:-1:53100:82274:11624194",
+      "first": null,
+      "scenario": "adverse",
+      "ttl": null
+    },
+    {
+      "episode": "EN527:-1:53460:83710:11623682",
+      "first": 28742,
+      "scenario": "adverse",
+      "ttl": 28742
+    },
+    {
+      "episode": "EN527:1:53640:84487:11624962",
+      "first": 28831,
+      "scenario": "adverse",
+      "ttl": 28831
+    },
+    {
+      "episode": "EN527:-1:53940:85658:11623682",
+      "first": 29406,
+      "scenario": "adverse",
+      "ttl": 29406
+    }
+  ],
+  "dispositions": {
+    "EN557-B": "ACTIVE",
+    "EN557-C": "ALIAS_REUSE:A first packet equals the 2s TTL result"
+  },
+  "first_packet_witness": [
+    {
+      "book": "one|ordinary|base",
+      "first_packet": 19367,
+      "first_packet_fill": 19367,
+      "identical": true,
+      "key": "1",
+      "lots": 1,
+      "ttl_fill_packet": 19367
+    },
+    {
+      "book": "one|ordinary|base",
+      "first_packet": 19906,
+      "first_packet_fill": 19906,
+      "identical": true,
+      "key": "2",
+      "lots": 1,
+      "ttl_fill_packet": 19906
+    },
+    {
+      "book": "one|ordinary|base",
+      "first_packet": 20612,
+      "first_packet_fill": 20612,
+      "identical": true,
+      "key": "3",
+      "lots": 1,
+      "ttl_fill_packet": 20612
+    },
+    {
+      "book": "one|ordinary|base",
+      "first_packet": 21477,
+      "first_packet_fill": 21477,
+      "identical": true,
+      "key": "4",
+      "lots": 1,
+      "ttl_fill_packet": 21477
+    },
+    {
+      "book": "one|ordinary|base",
+      "first_packet": 22190,
+      "first_packet_fill": 22190,
+      "identical": true,
+      "key": "5",
+      "lots": 1,
+      "ttl_fill_packet": 22190
+    },
+    {
+      "book": "one|ordinary|base",
+      "first_packet": 22883,
+      "first_packet_fill": 22883,
+      "identical": true,
+      "key": "6",
+      "lots": 1,
+      "ttl_fill_packet": 22883
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "first_packet": 19367,
+      "first_packet_fill": 19367,
+      "identical": true,
+      "key": "1",
+      "lots": 1,
+      "ttl_fill_packet": 19367
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "first_packet": 19906,
+      "first_packet_fill": 19906,
+      "identical": true,
+      "key": "2",
+      "lots": 1,
+      "ttl_fill_packet": 19906
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "first_packet": 20612,
+      "first_packet_fill": 20612,
+      "identical": true,
+      "key": "3",
+      "lots": 1,
+      "ttl_fill_packet": 20612
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "first_packet": 21477,
+      "first_packet_fill": 21477,
+      "identical": true,
+      "key": "4",
+      "lots": 1,
+      "ttl_fill_packet": 21477
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "first_packet": 21767,
+      "first_packet_fill": 21767,
+      "identical": true,
+      "key": "5",
+      "lots": 1,
+      "ttl_fill_packet": 21767
+    },
+    {
+      "book": "one|ordinary|extra_fee",
+      "first_packet": 22883,
+      "first_packet_fill": 22883,
+      "identical": true,
+      "key": "6",
+      "lots": 1,
+      "ttl_fill_packet": 22883
+    },
+    {
+      "book": "one|adverse|base",
+      "first_packet": 19372,
+      "first_packet_fill": 19372,
+      "identical": true,
+      "key": "1",
+      "lots": 1,
+      "ttl_fill_packet": 19372
+    },
+    {
+      "book": "one|adverse|base",
+      "first_packet": 19911,
+      "first_packet_fill": 19911,
+      "identical": true,
+      "key": "2",
+      "lots": 1,
+      "ttl_fill_packet": 19911
+    },
+    {
+      "book": "one|adverse|base",
+      "first_packet": 20616,
+      "first_packet_fill": 20616,
+      "identical": true,
+      "key": "3",
+      "lots": 1,
+      "ttl_fill_packet": 20616
+    },
+    {
+      "book": "one|adverse|base",
+      "first_packet": 21480,
+      "first_packet_fill": 21480,
+      "identical": true,
+      "key": "4",
+      "lots": 1,
+      "ttl_fill_packet": 21480
+    },
+    {
+      "book": "one|adverse|base",
+      "first_packet": 22193,
+      "first_packet_fill": 22193,
+      "identical": true,
+      "key": "5",
+      "lots": 1,
+      "ttl_fill_packet": 22193
+    },
+    {
+      "book": "one|adverse|base",
+      "first_packet": 22887,
+      "first_packet_fill": 22887,
+      "identical": true,
+      "key": "6",
+      "lots": 1,
+      "ttl_fill_packet": 22887
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "first_packet": 19372,
+      "first_packet_fill": 19372,
+      "identical": true,
+      "key": "1",
+      "lots": 1,
+      "ttl_fill_packet": 19372
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "first_packet": 19911,
+      "first_packet_fill": 19911,
+      "identical": true,
+      "key": "2",
+      "lots": 1,
+      "ttl_fill_packet": 19911
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "first_packet": 20616,
+      "first_packet_fill": 20616,
+      "identical": true,
+      "key": "3",
+      "lots": 1,
+      "ttl_fill_packet": 20616
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "first_packet": 21480,
+      "first_packet_fill": 21480,
+      "identical": true,
+      "key": "4",
+      "lots": 1,
+      "ttl_fill_packet": 21480
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "first_packet": 22193,
+      "first_packet_fill": 22193,
+      "identical": true,
+      "key": "5",
+      "lots": 1,
+      "ttl_fill_packet": 22193
+    },
+    {
+      "book": "one|adverse|extra_fee",
+      "first_packet": 22887,
+      "first_packet_fill": 22887,
+      "identical": true,
+      "key": "6",
+      "lots": 1,
+      "ttl_fill_packet": 22887
+    },
+    {
+      "book": "full|ordinary|base",
+      "first_packet": 19367,
+      "first_packet_fill": 19367,
+      "identical": true,
+      "key": "1",
+      "lots": 6,
+      "ttl_fill_packet": 19367
+    },
+    {
+      "book": "full|ordinary|base",
+      "first_packet": 19906,
+      "first_packet_fill": 19906,
+      "identical": true,
+      "key": "2",
+      "lots": 8,
+      "ttl_fill_packet": 19906
+    },
+    {
+      "book": "full|ordinary|base",
+      "first_packet": 20612,
+      "first_packet_fill": 20612,
+      "identical": true,
+      "key": "3",
+      "lots": 8,
+      "ttl_fill_packet": 20612
+    },
+    {
+      "book": "full|ordinary|base",
+      "first_packet": 21477,
+      "first_packet_fill": 21477,
+      "identical": true,
+      "key": "4",
+      "lots": 8,
+      "ttl_fill_packet": 21477
+    },
+    {
+      "book": "full|ordinary|base",
+      "first_packet": 22190,
+      "first_packet_fill": 22190,
+      "identical": true,
+      "key": "5",
+      "lots": 5,
+      "ttl_fill_packet": 22190
+    },
+    {
+      "book": "full|ordinary|base",
+      "first_packet": 22883,
+      "first_packet_fill": 22883,
+      "identical": true,
+      "key": "6",
+      "lots": 3,
+      "ttl_fill_packet": 22883
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "first_packet": 19367,
+      "first_packet_fill": 19367,
+      "identical": true,
+      "key": "1",
+      "lots": 6,
+      "ttl_fill_packet": 19367
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "first_packet": 19906,
+      "first_packet_fill": 19906,
+      "identical": true,
+      "key": "2",
+      "lots": 8,
+      "ttl_fill_packet": 19906
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "first_packet": 20612,
+      "first_packet_fill": 20612,
+      "identical": true,
+      "key": "3",
+      "lots": 8,
+      "ttl_fill_packet": 20612
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "first_packet": 21477,
+      "first_packet_fill": 21477,
+      "identical": true,
+      "key": "4",
+      "lots": 8,
+      "ttl_fill_packet": 21477
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "first_packet": 22190,
+      "first_packet_fill": 22190,
+      "identical": true,
+      "key": "5",
+      "lots": 5,
+      "ttl_fill_packet": 22190
+    },
+    {
+      "book": "full|ordinary|extra_fee",
+      "first_packet": 22883,
+      "first_packet_fill": 22883,
+      "identical": true,
+      "key": "6",
+      "lots": 3,
+      "ttl_fill_packet": 22883
+    },
+    {
+      "book": "full|adverse|base",
+      "first_packet": 19372,
+      "first_packet_fill": 19372,
+      "identical": true,
+      "key": "1",
+      "lots": 6,
+      "ttl_fill_packet": 19372
+    },
+    {
+      "book": "full|adverse|base",
+      "first_packet": 19911,
+      "first_packet_fill": 19911,
+      "identical": true,
+      "key": "2",
+      "lots": 8,
+      "ttl_fill_packet": 19911
+    },
+    {
+      "book": "full|adverse|base",
+      "first_packet": 20616,
+      "first_packet_fill": 20616,
+      "identical": true,
+      "key": "3",
+      "lots": 8,
+      "ttl_fill_packet": 20616
+    },
+    {
+      "book": "full|adverse|base",
+      "first_packet": 21480,
+      "first_packet_fill": 21480,
+      "identical": true,
+      "key": "4",
+      "lots": 8,
+      "ttl_fill_packet": 21480
+    },
+    {
+      "book": "full|adverse|base",
+      "first_packet": 22193,
+      "first_packet_fill": 22193,
+      "identical": true,
+      "key": "5",
+      "lots": 5,
+      "ttl_fill_packet": 22193
+    },
+    {
+      "book": "full|adverse|base",
+      "first_packet": 22887,
+      "first_packet_fill": 22887,
+      "identical": true,
+      "key": "6",
+      "lots": 3,
+      "ttl_fill_packet": 22887
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "first_packet": 19372,
+      "first_packet_fill": 19372,
+      "identical": true,
+      "key": "1",
+      "lots": 6,
+      "ttl_fill_packet": 19372
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "first_packet": 19911,
+      "first_packet_fill": 19911,
+      "identical": true,
+      "key": "2",
+      "lots": 8,
+      "ttl_fill_packet": 19911
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "first_packet": 20616,
+      "first_packet_fill": 20616,
+      "identical": true,
+      "key": "3",
+      "lots": 8,
+      "ttl_fill_packet": 20616
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "first_packet": 21480,
+      "first_packet_fill": 21480,
+      "identical": true,
+      "key": "4",
+      "lots": 8,
+      "ttl_fill_packet": 21480
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "first_packet": 22193,
+      "first_packet_fill": 22193,
+      "identical": true,
+      "key": "5",
+      "lots": 5,
+      "ttl_fill_packet": 22193
+    },
+    {
+      "book": "full|adverse|extra_fee",
+      "first_packet": 22887,
+      "first_packet_fill": 22887,
+      "identical": true,
+      "key": "6",
+      "lots": 3,
+      "ttl_fill_packet": 22887
+    }
+  ],
+  "limits": {
+    "base": [
+      {
+        "break_limit": 2180,
+        "changed": true,
+        "episode": "EN527:-1:46800:57330:11624194",
+        "return_ask": 2045,
+        "tight_limit": 2065
+      },
+      {
+        "break_limit": 1770,
+        "changed": true,
+        "episode": "EN527:-1:47220:58900:11623682",
+        "return_ask": 1665,
+        "tight_limit": 1680
+      },
+      {
+        "break_limit": 1855,
+        "changed": true,
+        "episode": "EN527:1:47700:60958:11624450",
+        "return_ask": 1605,
+        "tight_limit": 1620
+      },
+      {
+        "break_limit": 2935,
+        "changed": false,
+        "episode": "EN527:-1:47940:61836:11623682",
+        "return_ask": 3020,
+        "tight_limit": 2935
+      },
+      {
+        "break_limit": 1495,
+        "changed": true,
+        "episode": "EN527:-1:48420:63630:11623170",
+        "return_ask": 1315,
+        "tight_limit": 1325
+      },
+      {
+        "break_limit": 1715,
+        "changed": true,
+        "episode": "EN527:1:48600:64374:11624450",
+        "return_ask": 1645,
+        "tight_limit": 1660
+      },
+      {
+        "break_limit": 1685,
+        "changed": true,
+        "episode": "EN527:1:48900:65704:11624450",
+        "return_ask": 1610,
+        "tight_limit": 1625
+      },
+      {
+        "break_limit": 2620,
+        "changed": true,
+        "episode": "EN527:1:49380:67491:11624450",
+        "return_ask": 2305,
+        "tight_limit": 2325
+      },
+      {
+        "break_limit": 1805,
+        "changed": true,
+        "episode": "EN527:1:50700:72882:11624962",
+        "return_ask": 1720,
+        "tight_limit": 1735
+      },
+      {
+        "break_limit": 2340,
+        "changed": false,
+        "episode": "EN527:1:50880:73449:11624962",
+        "return_ask": 2325,
+        "tight_limit": 2340
+      },
+      {
+        "break_limit": 1140,
+        "changed": true,
+        "episode": "EN527:-1:51420:75663:11624194",
+        "return_ask": 1115,
+        "tight_limit": 1125
+      },
+      {
+        "break_limit": 1690,
+        "changed": true,
+        "episode": "EN527:1:51720:76930:11624962",
+        "return_ask": 1630,
+        "tight_limit": 1645
+      },
+      {
+        "break_limit": 1805,
+        "changed": false,
+        "episode": "EN527:1:51960:77730:11624962",
+        "return_ask": 1790,
+        "tight_limit": 1805
+      },
+      {
+        "break_limit": 1795,
+        "changed": false,
+        "episode": "EN527:1:52140:78483:11624962",
+        "return_ask": 1820,
+        "tight_limit": 1795
+      },
+      {
+        "break_limit": 1195,
+        "changed": false,
+        "episode": "EN527:-1:52500:80082:11624194",
+        "return_ask": 1195,
+        "tight_limit": 1195
+      },
+      {
+        "break_limit": 1255,
+        "changed": true,
+        "episode": "EN527:-1:52920:81729:11624194",
+        "return_ask": 1235,
+        "tight_limit": 1245
+      },
+      {
+        "break_limit": 1535,
+        "changed": false,
+        "episode": "EN527:-1:53100:82274:11624194",
+        "return_ask": 1560,
+        "tight_limit": 1535
+      },
+      {
+        "break_limit": 780,
+        "changed": true,
+        "episode": "EN527:-1:53460:83710:11623682",
+        "return_ask": 650,
+        "tight_limit": 655
+      },
+      {
+        "break_limit": 745,
+        "changed": true,
+        "episode": "EN527:1:53640:84487:11624962",
+        "return_ask": 690,
+        "tight_limit": 695
+      },
+      {
+        "break_limit": 570,
+        "changed": true,
+        "episode": "EN527:-1:53940:85658:11623682",
+        "return_ask": 530,
+        "tight_limit": 535
+      }
+    ],
+    "extra_fee": [
+      {
+        "break_limit": 2180,
+        "changed": true,
+        "episode": "EN527:-1:46800:57330:11624194",
+        "return_ask": 2045,
+        "tight_limit": 2065
+      },
+      {
+        "break_limit": 1770,
+        "changed": true,
+        "episode": "EN527:-1:47220:58900:11623682",
+        "return_ask": 1665,
+        "tight_limit": 1680
+      },
+      {
+        "break_limit": 1855,
+        "changed": true,
+        "episode": "EN527:1:47700:60958:11624450",
+        "return_ask": 1605,
+        "tight_limit": 1620
+      },
+      {
+        "break_limit": 2935,
+        "changed": false,
+        "episode": "EN527:-1:47940:61836:11623682",
+        "return_ask": 3020,
+        "tight_limit": 2935
+      },
+      {
+        "break_limit": 1495,
+        "changed": true,
+        "episode": "EN527:-1:48420:63630:11623170",
+        "return_ask": 1315,
+        "tight_limit": 1325
+      },
+      {
+        "break_limit": 1715,
+        "changed": true,
+        "episode": "EN527:1:48600:64374:11624450",
+        "return_ask": 1645,
+        "tight_limit": 1660
+      },
+      {
+        "break_limit": 1685,
+        "changed": true,
+        "episode": "EN527:1:48900:65704:11624450",
+        "return_ask": 1610,
+        "tight_limit": 1625
+      },
+      {
+        "break_limit": 2620,
+        "changed": true,
+        "episode": "EN527:1:49380:67491:11624450",
+        "return_ask": 2305,
+        "tight_limit": 2325
+      },
+      {
+        "break_limit": 1805,
+        "changed": true,
+        "episode": "EN527:1:50700:72882:11624962",
+        "return_ask": 1720,
+        "tight_limit": 1735
+      },
+      {
+        "break_limit": 2340,
+        "changed": false,
+        "episode": "EN527:1:50880:73449:11624962",
+        "return_ask": 2325,
+        "tight_limit": 2340
+      },
+      {
+        "break_limit": 1140,
+        "changed": true,
+        "episode": "EN527:-1:51420:75663:11624194",
+        "return_ask": 1115,
+        "tight_limit": 1125
+      },
+      {
+        "break_limit": 1690,
+        "changed": true,
+        "episode": "EN527:1:51720:76930:11624962",
+        "return_ask": 1630,
+        "tight_limit": 1645
+      },
+      {
+        "break_limit": 1805,
+        "changed": false,
+        "episode": "EN527:1:51960:77730:11624962",
+        "return_ask": 1790,
+        "tight_limit": 1805
+      },
+      {
+        "break_limit": 1795,
+        "changed": false,
+        "episode": "EN527:1:52140:78483:11624962",
+        "return_ask": 1820,
+        "tight_limit": 1795
+      },
+      {
+        "break_limit": 1195,
+        "changed": false,
+        "episode": "EN527:-1:52500:80082:11624194",
+        "return_ask": 1195,
+        "tight_limit": 1195
+      },
+      {
+        "break_limit": 1255,
+        "changed": true,
+        "episode": "EN527:-1:52920:81729:11624194",
+        "return_ask": 1235,
+        "tight_limit": 1245
+      },
+      {
+        "break_limit": 1535,
+        "changed": false,
+        "episode": "EN527:-1:53100:82274:11624194",
+        "return_ask": 1560,
+        "tight_limit": 1535
+      },
+      {
+        "break_limit": 780,
+        "changed": true,
+        "episode": "EN527:-1:53460:83710:11623682",
+        "return_ask": 650,
+        "tight_limit": 655
+      },
+      {
+        "break_limit": 745,
+        "changed": true,
+        "episode": "EN527:1:53640:84487:11624962",
+        "return_ask": 690,
+        "tight_limit": 695
+      },
+      {
+        "break_limit": 570,
+        "changed": true,
+        "episode": "EN527:-1:53940:85658:11623682",
+        "return_ask": 530,
+        "tight_limit": 535
+      }
+    ]
+  },
+  "summary": {
+    "admitted_intents_checked_for_first_packet": 48,
+    "admitted_intents_where_first_packet_differs": 0,
+    "all_cue_one_lot_first_packet_differs": 0,
+    "cues_with_changed_limit": {
+      "base": 14,
+      "extra_fee": 14
+    },
+    "one_lot_support_changes": {
+      "base": 1,
+      "extra_fee": 1
+    },
+    "retest_cues": 20,
+    "supported_arrivals": {
+      "A": {
+        "adverse": 17,
+        "ordinary": 17
+      },
+      "EN557-B": {
+        "adverse": 16,
+        "ordinary": 17
+      }
+    }
+  },
+  "support_changes": {
+    "base": [
+      {
+        "a": true,
+        "b": false,
+        "episode": "EN527:1:53640:84487:11624962",
+        "scenario": "adverse"
+      }
+    ],
+    "extra_fee": [
+      {
+        "a": true,
+        "b": false,
+        "episode": "EN527:1:53640:84487:11624962",
+        "scenario": "adverse"
+      }
+    ]
+  },
+  "supports": {
+    "A": {
+      "base": [
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 46913.337425165,
+          "decision_ask": 2045,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "full_lots_at_empty_book": 6,
+          "limit": 2180,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19366,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47294.843072887,
+          "decision_ask": 1665,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "full_lots_at_empty_book": 8,
+          "limit": 1770,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19905,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47810.589592388,
+          "decision_ask": 1605,
+          "episode": "EN527:1:47700:60958:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1855,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 20611,
+          "token": 11624450
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 47996.104966616,
+          "decision_ask": 3020,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "full_lots_at_empty_book": 0,
+          "limit": 2935,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 20889,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48469.347824512,
+          "decision_ask": 1315,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "full_lots_at_empty_book": 10,
+          "limit": 1495,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21475,
+          "token": 11623170
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48643.091847331,
+          "decision_ask": 1645,
+          "episode": "EN527:1:48600:64374:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1715,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21766,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48950.345247954,
+          "decision_ask": 1610,
+          "episode": "EN527:1:48900:65704:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1685,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22188,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 49418.350949543,
+          "decision_ask": 2305,
+          "episode": "EN527:1:49380:67491:11624450",
+          "full_lots_at_empty_book": 5,
+          "limit": 2620,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22882,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50754.348928108,
+          "decision_ask": 1720,
+          "episode": "EN527:1:50700:72882:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1805,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24722,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50904.844226281,
+          "decision_ask": 2325,
+          "episode": "EN527:1:50880:73449:11624962",
+          "full_lots_at_empty_book": 6,
+          "limit": 2340,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24925,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51525.345865791,
+          "decision_ask": 1115,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "full_lots_at_empty_book": 13,
+          "limit": 1140,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 25878,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51873.846538443,
+          "decision_ask": 1630,
+          "episode": "EN527:1:51720:76930:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1690,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26290,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51966.351883124,
+          "decision_ask": 1790,
+          "episode": "EN527:1:51960:77730:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1805,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26420,
+          "token": 11624962
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 52156.352497694,
+          "decision_ask": 1820,
+          "episode": "EN527:1:52140:78483:11624962",
+          "full_lots_at_empty_book": 0,
+          "limit": 1795,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 26700,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52576.590306471,
+          "decision_ask": 1195,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "full_lots_at_empty_book": 12,
+          "limit": 1195,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27406,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52972.386933026,
+          "decision_ask": 1235,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "full_lots_at_empty_book": 11,
+          "limit": 1255,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27964,
+          "token": 11624194
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 53108.847406644,
+          "decision_ask": 1560,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "full_lots_at_empty_book": 0,
+          "limit": 1535,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 28148,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53514.352001385,
+          "decision_ask": 650,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "full_lots_at_empty_book": 18,
+          "limit": 780,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28736,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53678.600048469,
+          "decision_ask": 690,
+          "episode": "EN527:1:53640:84487:11624962",
+          "full_lots_at_empty_book": 19,
+          "limit": 745,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28827,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53970.599675537,
+          "decision_ask": 530,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "full_lots_at_empty_book": 25,
+          "limit": 570,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 29400,
+          "token": 11623682
+        }
+      ],
+      "extra_fee": [
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 46913.337425165,
+          "decision_ask": 2045,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "full_lots_at_empty_book": 6,
+          "limit": 2180,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19366,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47294.843072887,
+          "decision_ask": 1665,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "full_lots_at_empty_book": 8,
+          "limit": 1770,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19905,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47810.589592388,
+          "decision_ask": 1605,
+          "episode": "EN527:1:47700:60958:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1855,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 20611,
+          "token": 11624450
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 47996.104966616,
+          "decision_ask": 3020,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "full_lots_at_empty_book": 0,
+          "limit": 2935,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 20889,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48469.347824512,
+          "decision_ask": 1315,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "full_lots_at_empty_book": 9,
+          "limit": 1495,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21475,
+          "token": 11623170
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48643.091847331,
+          "decision_ask": 1645,
+          "episode": "EN527:1:48600:64374:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1715,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21766,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48950.345247954,
+          "decision_ask": 1610,
+          "episode": "EN527:1:48900:65704:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1685,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22188,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 49418.350949543,
+          "decision_ask": 2305,
+          "episode": "EN527:1:49380:67491:11624450",
+          "full_lots_at_empty_book": 5,
+          "limit": 2620,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22882,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50754.348928108,
+          "decision_ask": 1720,
+          "episode": "EN527:1:50700:72882:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1805,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24722,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50904.844226281,
+          "decision_ask": 2325,
+          "episode": "EN527:1:50880:73449:11624962",
+          "full_lots_at_empty_book": 6,
+          "limit": 2340,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24925,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51525.345865791,
+          "decision_ask": 1115,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "full_lots_at_empty_book": 12,
+          "limit": 1140,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 25878,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51873.846538443,
+          "decision_ask": 1630,
+          "episode": "EN527:1:51720:76930:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1690,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26290,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51966.351883124,
+          "decision_ask": 1790,
+          "episode": "EN527:1:51960:77730:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1805,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26420,
+          "token": 11624962
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 52156.352497694,
+          "decision_ask": 1820,
+          "episode": "EN527:1:52140:78483:11624962",
+          "full_lots_at_empty_book": 0,
+          "limit": 1795,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 26700,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52576.590306471,
+          "decision_ask": 1195,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "full_lots_at_empty_book": 12,
+          "limit": 1195,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27406,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52972.386933026,
+          "decision_ask": 1235,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "full_lots_at_empty_book": 11,
+          "limit": 1255,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27964,
+          "token": 11624194
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 53108.847406644,
+          "decision_ask": 1560,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "full_lots_at_empty_book": 0,
+          "limit": 1535,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 28148,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53514.352001385,
+          "decision_ask": 650,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "full_lots_at_empty_book": 18,
+          "limit": 780,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28736,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53678.600048469,
+          "decision_ask": 690,
+          "episode": "EN527:1:53640:84487:11624962",
+          "full_lots_at_empty_book": 19,
+          "limit": 745,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28827,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53970.599675537,
+          "decision_ask": 530,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "full_lots_at_empty_book": 24,
+          "limit": 570,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 29400,
+          "token": 11623682
+        }
+      ]
+    },
+    "EN557-B": {
+      "base": [
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 46913.337425165,
+          "decision_ask": 2045,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "full_lots_at_empty_book": 7,
+          "limit": 2065,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19366,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47294.843072887,
+          "decision_ask": 1665,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "full_lots_at_empty_book": 8,
+          "limit": 1680,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19905,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47810.589592388,
+          "decision_ask": 1605,
+          "episode": "EN527:1:47700:60958:11624450",
+          "full_lots_at_empty_book": 9,
+          "limit": 1620,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 20611,
+          "token": 11624450
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 47996.104966616,
+          "decision_ask": 3020,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "full_lots_at_empty_book": 0,
+          "limit": 2935,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 20889,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48469.347824512,
+          "decision_ask": 1315,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "full_lots_at_empty_book": 11,
+          "limit": 1325,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21475,
+          "token": 11623170
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48643.091847331,
+          "decision_ask": 1645,
+          "episode": "EN527:1:48600:64374:11624450",
+          "full_lots_at_empty_book": 9,
+          "limit": 1660,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21766,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48950.345247954,
+          "decision_ask": 1610,
+          "episode": "EN527:1:48900:65704:11624450",
+          "full_lots_at_empty_book": 9,
+          "limit": 1625,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22188,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 49418.350949543,
+          "decision_ask": 2305,
+          "episode": "EN527:1:49380:67491:11624450",
+          "full_lots_at_empty_book": 6,
+          "limit": 2325,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22882,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50754.348928108,
+          "decision_ask": 1720,
+          "episode": "EN527:1:50700:72882:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1735,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24722,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50904.844226281,
+          "decision_ask": 2325,
+          "episode": "EN527:1:50880:73449:11624962",
+          "full_lots_at_empty_book": 6,
+          "limit": 2340,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24925,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51525.345865791,
+          "decision_ask": 1115,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "full_lots_at_empty_book": 13,
+          "limit": 1125,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 25878,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51873.846538443,
+          "decision_ask": 1630,
+          "episode": "EN527:1:51720:76930:11624962",
+          "full_lots_at_empty_book": 9,
+          "limit": 1645,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26290,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51966.351883124,
+          "decision_ask": 1790,
+          "episode": "EN527:1:51960:77730:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1805,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26420,
+          "token": 11624962
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 52156.352497694,
+          "decision_ask": 1820,
+          "episode": "EN527:1:52140:78483:11624962",
+          "full_lots_at_empty_book": 0,
+          "limit": 1795,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 26700,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52576.590306471,
+          "decision_ask": 1195,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "full_lots_at_empty_book": 12,
+          "limit": 1195,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27406,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52972.386933026,
+          "decision_ask": 1235,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "full_lots_at_empty_book": 11,
+          "limit": 1245,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27964,
+          "token": 11624194
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 53108.847406644,
+          "decision_ask": 1560,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "full_lots_at_empty_book": 0,
+          "limit": 1535,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 28148,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53514.352001385,
+          "decision_ask": 650,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "full_lots_at_empty_book": 22,
+          "limit": 655,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28736,
+          "token": 11623682
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": true,
+          "clock": 53678.600048469,
+          "decision_ask": 690,
+          "episode": "EN527:1:53640:84487:11624962",
+          "full_lots_at_empty_book": 20,
+          "limit": 695,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28827,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53970.599675537,
+          "decision_ask": 530,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "full_lots_at_empty_book": 26,
+          "limit": 535,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 29400,
+          "token": 11623682
+        }
+      ],
+      "extra_fee": [
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 46913.337425165,
+          "decision_ask": 2045,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "full_lots_at_empty_book": 7,
+          "limit": 2065,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19366,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47294.843072887,
+          "decision_ask": 1665,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "full_lots_at_empty_book": 8,
+          "limit": 1680,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 19905,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 47810.589592388,
+          "decision_ask": 1605,
+          "episode": "EN527:1:47700:60958:11624450",
+          "full_lots_at_empty_book": 9,
+          "limit": 1620,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 20611,
+          "token": 11624450
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 47996.104966616,
+          "decision_ask": 3020,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "full_lots_at_empty_book": 0,
+          "limit": 2935,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 20889,
+          "token": 11623682
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48469.347824512,
+          "decision_ask": 1315,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "full_lots_at_empty_book": 11,
+          "limit": 1325,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21475,
+          "token": 11623170
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48643.091847331,
+          "decision_ask": 1645,
+          "episode": "EN527:1:48600:64374:11624450",
+          "full_lots_at_empty_book": 8,
+          "limit": 1660,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 21766,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 48950.345247954,
+          "decision_ask": 1610,
+          "episode": "EN527:1:48900:65704:11624450",
+          "full_lots_at_empty_book": 9,
+          "limit": 1625,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22188,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 49418.350949543,
+          "decision_ask": 2305,
+          "episode": "EN527:1:49380:67491:11624450",
+          "full_lots_at_empty_book": 6,
+          "limit": 2325,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 22882,
+          "token": 11624450
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50754.348928108,
+          "decision_ask": 1720,
+          "episode": "EN527:1:50700:72882:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1735,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24722,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 50904.844226281,
+          "decision_ask": 2325,
+          "episode": "EN527:1:50880:73449:11624962",
+          "full_lots_at_empty_book": 6,
+          "limit": 2340,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 24925,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51525.345865791,
+          "decision_ask": 1115,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "full_lots_at_empty_book": 13,
+          "limit": 1125,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 25878,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51873.846538443,
+          "decision_ask": 1630,
+          "episode": "EN527:1:51720:76930:11624962",
+          "full_lots_at_empty_book": 9,
+          "limit": 1645,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26290,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 51966.351883124,
+          "decision_ask": 1790,
+          "episode": "EN527:1:51960:77730:11624962",
+          "full_lots_at_empty_book": 8,
+          "limit": 1805,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 26420,
+          "token": 11624962
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 52156.352497694,
+          "decision_ask": 1820,
+          "episode": "EN527:1:52140:78483:11624962",
+          "full_lots_at_empty_book": 0,
+          "limit": 1795,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 26700,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52576.590306471,
+          "decision_ask": 1195,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "full_lots_at_empty_book": 12,
+          "limit": 1195,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27406,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 52972.386933026,
+          "decision_ask": 1235,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "full_lots_at_empty_book": 11,
+          "limit": 1245,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 27964,
+          "token": 11624194
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": false,
+          "clock": 53108.847406644,
+          "decision_ask": 1560,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "full_lots_at_empty_book": 0,
+          "limit": 1535,
+          "one_lot_affordable": false,
+          "ordinary": false,
+          "packet": 28148,
+          "token": 11624194
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53514.352001385,
+          "decision_ask": 650,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "full_lots_at_empty_book": 21,
+          "limit": 655,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28736,
+          "token": 11623682
+        },
+        {
+          "adverse": false,
+          "ask_within_limit": true,
+          "clock": 53678.600048469,
+          "decision_ask": 690,
+          "episode": "EN527:1:53640:84487:11624962",
+          "full_lots_at_empty_book": 20,
+          "limit": 695,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 28827,
+          "token": 11624962
+        },
+        {
+          "adverse": true,
+          "ask_within_limit": true,
+          "clock": 53970.599675537,
+          "decision_ask": 530,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "full_lots_at_empty_book": 26,
+          "limit": 535,
+          "one_lot_affordable": true,
+          "ordinary": true,
+          "packet": 29400,
+          "token": 11623682
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1427 @@
+{
+  "dispositions": {
+    "EN560-B": "ACTIVE",
+    "EN560-C": "ACTIVE"
+  },
+  "rows": {
+    "EN560-B": {
+      "full|adverse|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47319.343956861,
+            "NET_TARGET"
+          ],
+          "decided": 47319.343956861,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49137.845151428,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "full|adverse|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47319.343956861,
+            "NET_TARGET"
+          ],
+          "decided": 47319.343956861,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49137.845151428,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "full|ordinary|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "full|ordinary|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|adverse|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48609.346272129,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|adverse|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48609.346272129,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|ordinary|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48609.346272129,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49065.343659487,
+          "detail": {
+            "check": 49065.343659487,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|ordinary|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 46964.086791311,
+          "detail": {
+            "check": 46964.086791311,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48577.594541652,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49123.343476261,
+            "H480"
+          ],
+          "decided": 49123.343476261,
+          "detail": {
+            "check": 48731.346808655,
+            "reclaim_clock": 48645.093359277,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:48600:64374:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ]
+    },
+    "EN560-C": {
+      "full|adverse|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 785873,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 827393
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47319.343956861,
+            "NET_TARGET"
+          ],
+          "decided": 47319.343956861,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49137.845151428,
+            "NET_TARGET"
+          ],
+          "decided": 49137.845151428,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 502044,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 550701
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "full|adverse|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 785373,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 826893
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47319.343956861,
+            "NET_TARGET"
+          ],
+          "decided": 47319.343956861,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49137.845151428,
+            "NET_TARGET"
+          ],
+          "decided": 49137.845151428,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 501544,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 550201
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "full|ordinary|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 791712,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 827393
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49151.346292891,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 518263,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 550701
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "full|ordinary|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 791212,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 826893
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48616.097480879,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49151.346292891,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 517763,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 550201
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|adverse|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 129012,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 136148
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48609.346272129,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49151.346292891,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 98521,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 108252
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|adverse|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 128512,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 135648
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48294.095623277,
+            "H480"
+          ],
+          "decided": 48294.095623277,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48609.346272129,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49151.346292891,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 98021,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 107752
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49901.84879382,
+            "H480"
+          ],
+          "decided": 49901.84879382,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|ordinary|base": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 129985,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 136148
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48609.346272129,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49151.346292891,
+            "NET_TARGET"
+          ],
+          "decided": 49151.346292891,
+          "detail": {
+            "check": 49065.343659487,
+            "entry_value": 101765,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 108252
+          },
+          "episode": "EN527:1:48900:65704:11624450",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ],
+      "one|ordinary|extra_fee": [
+        {
+          "c0": [
+            47124.343106489,
+            "NET_TARGET"
+          ],
+          "decided": 47124.343106489,
+          "detail": {
+            "check": 46964.086791311,
+            "entry_value": 129485,
+            "state": "VALUE_NOT_DAMAGED",
+            "value": 135648
+          },
+          "episode": "EN527:-1:46800:57330:11624194",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            47335.83765316,
+            "NET_TARGET"
+          ],
+          "decided": 47335.83765316,
+          "detail": {
+            "check": 47358.588476189,
+            "state": "EXITED_BEFORE_CHECK"
+          },
+          "episode": "EN527:-1:47220:58900:11623682",
+          "reason": "NET_TARGET"
+        },
+        {
+          "c0": [
+            48291.089752017,
+            "H480"
+          ],
+          "decided": 48291.089752017,
+          "detail": {
+            "check": 47874.341635271,
+            "reclaim_clock": 47818.341287565,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:47700:60958:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            48577.594541652,
+            "NET_STOP"
+          ],
+          "decided": 48545.09404078,
+          "detail": {
+            "check": 48545.09404078,
+            "state": "REQUEST"
+          },
+          "episode": "EN527:-1:48420:63630:11623170",
+          "reason": "DEADLINE_UNPROVEN"
+        },
+        {
+          "c0": [
+            49123.343476261,
+            "H480"
+          ],
+          "decided": 49123.343476261,
+          "detail": {
+            "check": 48731.346808655,
+            "reclaim_clock": 48645.093359277,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:48600:64374:11624450",
+          "reason": "H480"
+        },
+        {
+          "c0": [
+            49898.845437695,
+            "H480"
+          ],
+          "decided": 49898.845437695,
+          "detail": {
+            "check": 49514.092931964,
+            "reclaim_clock": 49432.173851783,
+            "state": "RECLAIMED"
+          },
+          "episode": "EN527:1:49380:67491:11624450",
+          "reason": "H480"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "EN560-B": {
+      "deadline_requests": 23,
+      "differs_from_c0": 23,
+      "purchases": 48,
+      "states": {
+        "EXITED_BEFORE_CHECK": 8,
+        "RECLAIMED": 17,
+        "REQUEST": 23
+      },
+      "states_base_by_book": {
+        "full|adverse|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 3
+        },
+        "full|ordinary|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 3
+        },
+        "one|adverse|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 3
+        },
+        "one|ordinary|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 3
+        }
+      }
+    },
+    "EN560-C": {
+      "deadline_requests": 8,
+      "differs_from_c0": 8,
+      "purchases": 48,
+      "states": {
+        "EXITED_BEFORE_CHECK": 8,
+        "RECLAIMED": 17,
+        "REQUEST": 8,
+        "VALUE_NOT_DAMAGED": 15
+      },
+      "states_base_by_book": {
+        "full|adverse|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 1,
+          "VALUE_NOT_DAMAGED": 2
+        },
+        "full|ordinary|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 1,
+          "VALUE_NOT_DAMAGED": 2
+        },
+        "one|adverse|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 1,
+          "VALUE_NOT_DAMAGED": 2
+        },
+        "one|ordinary|base": {
+          "EXITED_BEFORE_CHECK": 1,
+          "RECLAIMED": 2,
+          "REQUEST": 1,
+          "VALUE_NOT_DAMAGED": 2
+        }
+      }
+    }
+  }
+}

@@ -1,3 +1,17 @@
+<!-- EN554_COUNTS50 -->
+## EN555-EN562 count-only freeze inputs (no money)
+
+Committed count receipts in docs/research/simulation/2026-11-28-expiry-en554/.
+Active for money: EN555-B reclaim (13 cues) and EN555-C band touch (24);
+EN556 one-intent dedup (26 breaks form 5 excursions; six funded retests span
+3); EN557-B tighter limit (14 of 20 limits change); EN558 ATM and ITM1
+routes; EN559-C looser adverse boundary; EN560-B/C 120s deadline; EN561-B/C
+range target; EN562 twelve phases (synthetic harness 17/17). EN557-C
+first-packet is ALIAS_REUSE of plain retest on all 48 admitted intents and
+gets no score. A second-path check rebuilt cue clocks, limits, routes, 240
+exit decisions and 240 phase rows. Counts are not results; nothing is chosen
+by money sign. No runtime, Production, data, push or deploy change.
+
 <!-- EN554_PARITY50 -->
 ## EN554-EN563 execution: November 17 parity PASS
 

@@ -1,0 +1,2537 @@
+{
+  "dispositions": {
+    "EN562-schedules": "ACTIVE"
+  },
+  "nov17_account_independent": {
+    "10s:p0": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 4,
+        "SUBMITTABLE": 16
+      },
+      "index_outside_again": 10,
+      "median_wait": 5.15635041600035,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46920,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.66257483499794
+        },
+        {
+          "adverse": false,
+          "check": 47300,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.156927112999256
+        },
+        {
+          "adverse": true,
+          "check": 47820,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.41040761199838
+        },
+        {
+          "check": 48000,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 3.8950333839966333
+        },
+        {
+          "adverse": true,
+          "check": 48470,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6521754880013759
+        },
+        {
+          "adverse": true,
+          "check": 48650,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48960,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.654752046000795
+        },
+        {
+          "adverse": true,
+          "check": 49420,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.649050457002886
+        },
+        {
+          "adverse": true,
+          "check": 50760,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.651071892003529
+        },
+        {
+          "adverse": true,
+          "check": 50910,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51530,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.654134208998585
+        },
+        {
+          "adverse": false,
+          "check": 51880,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": false,
+          "status": "SUBMITTABLE",
+          "wait": 6.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51970,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.648116876000131
+        },
+        {
+          "check": 52160,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 3.6475023059974774
+        },
+        {
+          "adverse": true,
+          "check": 52580,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.4096935289999237
+        },
+        {
+          "check": 52980,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 7.613066974001413
+        },
+        {
+          "check": 53110,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 1.1525933559969417
+        },
+        {
+          "adverse": true,
+          "check": 53520,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53680,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53980,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.400324463000288
+        }
+      ],
+      "supported": {
+        "adverse": 14,
+        "ordinary": 15
+      }
+    },
+    "10s:p1": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 5,
+        "SUBMITTABLE": 15
+      },
+      "index_outside_again": 10,
+      "median_wait": 4.771575129998382,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46921,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.66257483499794
+        },
+        {
+          "adverse": false,
+          "check": 47301,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": false,
+          "status": "SUBMITTABLE",
+          "wait": 6.156927112999256
+        },
+        {
+          "adverse": true,
+          "check": 47811,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.41040761199838016
+        },
+        {
+          "check": 48001,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 4.895033383996633
+        },
+        {
+          "adverse": true,
+          "check": 48471,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48651,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48951,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49421,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.649050457002886
+        },
+        {
+          "adverse": false,
+          "check": 50761,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.651071892003529
+        },
+        {
+          "adverse": true,
+          "check": 50911,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51531,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.654134208998585
+        },
+        {
+          "check": 51881,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 7.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51971,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.648116876000131
+        },
+        {
+          "check": 52161,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 4.647502305997477
+        },
+        {
+          "adverse": true,
+          "check": 52581,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.409693528999924
+        },
+        {
+          "check": 52981,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 8.613066974001413
+        },
+        {
+          "check": 53111,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 2.1525933559969417
+        },
+        {
+          "adverse": true,
+          "check": 53521,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53681,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53971,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.40032446300028823
+        }
+      ],
+      "supported": {
+        "adverse": 13,
+        "ordinary": 14
+      }
+    },
+    "10s:p2": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 6,
+        "SUBMITTABLE": 14
+      },
+      "index_outside_again": 9,
+      "median_wait": 5.771575129998382,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46922,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.66257483499794
+        },
+        {
+          "check": 47302,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 7.156927112999256
+        },
+        {
+          "adverse": true,
+          "check": 47812,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.4104076119983802
+        },
+        {
+          "check": 48002,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 5.895033383996633
+        },
+        {
+          "adverse": true,
+          "check": 48472,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48652,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.90815266899881
+        },
+        {
+          "adverse": true,
+          "check": 48952,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49422,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.649050457002886
+        },
+        {
+          "adverse": false,
+          "check": 50762,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.651071892003529
+        },
+        {
+          "adverse": false,
+          "check": 50912,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51532,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.654134208998585
+        },
+        {
+          "check": 51882,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 8.153461556998082
+        },
+        {
+          "adverse": true,
+          "check": 51972,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.648116876000131
+        },
+        {
+          "check": 52162,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 5.647502305997477
+        },
+        {
+          "adverse": true,
+          "check": 52582,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.409693528999924
+        },
+        {
+          "check": 52982,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 9.613066974001413
+        },
+        {
+          "check": 53112,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 3.1525933559969417
+        },
+        {
+          "adverse": true,
+          "check": 53522,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53682,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53972,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.4003244630002882
+        }
+      ],
+      "supported": {
+        "adverse": 12,
+        "ordinary": 14
+      }
+    },
+    "10s:p3": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 4,
+        "SUBMITTABLE": 16
+      },
+      "index_outside_again": 9,
+      "median_wait": 6.647809590998804,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46923,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.66257483499794
+        },
+        {
+          "check": 47303,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 8.156927112999256
+        },
+        {
+          "adverse": true,
+          "check": 47813,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.41040761199838
+        },
+        {
+          "adverse": true,
+          "check": 48003,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.895033383996633
+        },
+        {
+          "adverse": true,
+          "check": 48473,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48653,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.90815266899881
+        },
+        {
+          "adverse": true,
+          "check": 48953,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49423,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.649050457002886
+        },
+        {
+          "adverse": false,
+          "check": 50763,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": false,
+          "status": "SUBMITTABLE",
+          "wait": 8.651071892003529
+        },
+        {
+          "adverse": false,
+          "check": 50913,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51533,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.654134208998585
+        },
+        {
+          "check": 51883,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 9.153461556998082
+        },
+        {
+          "adverse": true,
+          "check": 51973,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.648116876000131
+        },
+        {
+          "check": 52163,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 6.647502305997477
+        },
+        {
+          "adverse": true,
+          "check": 52583,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.409693528999924
+        },
+        {
+          "adverse": true,
+          "check": 52973,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6130669740014127
+        },
+        {
+          "check": 53113,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 4.152593355996942
+        },
+        {
+          "adverse": true,
+          "check": 53523,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53683,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53973,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.4003244630002882
+        }
+      ],
+      "supported": {
+        "adverse": 14,
+        "ordinary": 15
+      }
+    },
+    "10s:p4": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 4,
+        "SUBMITTABLE": 16
+      },
+      "index_outside_again": 8,
+      "median_wait": 5.524500994000846,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46914,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6625748349979403
+        },
+        {
+          "check": 47304,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 9.156927112999256
+        },
+        {
+          "adverse": true,
+          "check": 47814,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.41040761199838
+        },
+        {
+          "adverse": false,
+          "check": 48004,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.895033383996633
+        },
+        {
+          "adverse": true,
+          "check": 48474,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48644,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48954,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49424,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.649050457002886
+        },
+        {
+          "check": 50764,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 9.651071892003529
+        },
+        {
+          "adverse": false,
+          "check": 50914,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": false,
+          "status": "SUBMITTABLE",
+          "wait": 9.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51534,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.654134208998585
+        },
+        {
+          "adverse": true,
+          "check": 51874,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51974,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.648116876000131
+        },
+        {
+          "check": 52164,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 7.647502305997477
+        },
+        {
+          "adverse": true,
+          "check": 52584,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.409693528999924
+        },
+        {
+          "adverse": false,
+          "check": 52974,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.6130669740014127
+        },
+        {
+          "check": 53114,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 5.152593355996942
+        },
+        {
+          "adverse": true,
+          "check": 53524,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53684,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53974,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.4003244630002882
+        }
+      ],
+      "supported": {
+        "adverse": 13,
+        "ordinary": 15
+      }
+    },
+    "10s:p5": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 2,
+        "SUBMITTABLE": 18
+      },
+      "index_outside_again": 8,
+      "median_wait": 4.532579828999587,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46915,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.6625748349979403
+        },
+        {
+          "adverse": true,
+          "check": 47295,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.15692711299925577
+        },
+        {
+          "adverse": true,
+          "check": 47815,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.41040761199838
+        },
+        {
+          "adverse": false,
+          "check": 48005,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.895033383996633
+        },
+        {
+          "adverse": true,
+          "check": 48475,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48645,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48955,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49425,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.649050457002886
+        },
+        {
+          "adverse": true,
+          "check": 50755,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6510718920035288
+        },
+        {
+          "adverse": true,
+          "check": 50905,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51535,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.654134208998585
+        },
+        {
+          "adverse": true,
+          "check": 51875,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51975,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.648116876000131
+        },
+        {
+          "check": 52165,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 8.647502305997477
+        },
+        {
+          "adverse": true,
+          "check": 52585,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.409693528999924
+        },
+        {
+          "adverse": false,
+          "check": 52975,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.6130669740014127
+        },
+        {
+          "check": 53115,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 6.152593355996942
+        },
+        {
+          "adverse": true,
+          "check": 53515,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53685,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53975,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.400324463000288
+        }
+      ],
+      "supported": {
+        "adverse": 16,
+        "ordinary": 18
+      }
+    },
+    "10s:p6": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 2,
+        "SUBMITTABLE": 18
+      },
+      "index_outside_again": 9,
+      "median_wait": 5.405366037499334,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46916,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.6625748349979403
+        },
+        {
+          "adverse": true,
+          "check": 47296,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.1569271129992558
+        },
+        {
+          "adverse": true,
+          "check": 47816,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.41040761199838
+        },
+        {
+          "adverse": false,
+          "check": 48006,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.895033383996633
+        },
+        {
+          "adverse": true,
+          "check": 48476,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48646,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48956,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49426,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.649050457002886
+        },
+        {
+          "adverse": true,
+          "check": 50756,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.6510718920035288
+        },
+        {
+          "adverse": true,
+          "check": 50906,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51526,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6541342089985847
+        },
+        {
+          "adverse": true,
+          "check": 51876,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51976,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.648116876000131
+        },
+        {
+          "check": 52166,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 9.647502305997477
+        },
+        {
+          "adverse": true,
+          "check": 52586,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.409693528999924
+        },
+        {
+          "adverse": false,
+          "check": 52976,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.6130669740014127
+        },
+        {
+          "check": 53116,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 7.152593355996942
+        },
+        {
+          "adverse": true,
+          "check": 53516,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53686,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.3999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53976,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.400324463000288
+        }
+      ],
+      "supported": {
+        "adverse": 16,
+        "ordinary": 18
+      }
+    },
+    "10s:p7": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 4,
+        "SUBMITTABLE": 16
+      },
+      "index_outside_again": 12,
+      "median_wait": 3.408018195998011,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46917,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.6625748349979403
+        },
+        {
+          "adverse": true,
+          "check": 47297,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.1569271129992558
+        },
+        {
+          "adverse": true,
+          "check": 47817,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.41040761199838
+        },
+        {
+          "check": 47997,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.8950333839966333
+        },
+        {
+          "adverse": true,
+          "check": 48477,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48647,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48957,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49427,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.649050457002886
+        },
+        {
+          "adverse": true,
+          "check": 50757,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.6510718920035288
+        },
+        {
+          "adverse": true,
+          "check": 50907,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51527,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.6541342089985847
+        },
+        {
+          "adverse": false,
+          "check": 51877,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51967,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.648116876000131
+        },
+        {
+          "check": 52157,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.6475023059974774
+        },
+        {
+          "adverse": true,
+          "check": 52577,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.40969352899992373
+        },
+        {
+          "check": 52977,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 4.613066974001413
+        },
+        {
+          "check": 53117,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 8.152593355996942
+        },
+        {
+          "adverse": true,
+          "check": 53517,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53687,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.399951530998806
+        },
+        {
+          "adverse": true,
+          "check": 53977,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 6.400324463000288
+        }
+      ],
+      "supported": {
+        "adverse": 15,
+        "ordinary": 16
+      }
+    },
+    "10s:p8": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 4,
+        "SUBMITTABLE": 16
+      },
+      "index_outside_again": 11,
+      "median_wait": 4.408018195998011,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46918,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.66257483499794
+        },
+        {
+          "adverse": false,
+          "check": 47298,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.1569271129992558
+        },
+        {
+          "adverse": true,
+          "check": 47818,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.41040761199838
+        },
+        {
+          "check": 47998,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 1.8950333839966333
+        },
+        {
+          "adverse": true,
+          "check": 48478,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48648,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48958,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49428,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.649050457002886
+        },
+        {
+          "adverse": true,
+          "check": 50758,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.6510718920035288
+        },
+        {
+          "adverse": true,
+          "check": 50908,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51528,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.6541342089985847
+        },
+        {
+          "adverse": false,
+          "check": 51878,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51968,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.648116876000131
+        },
+        {
+          "check": 52158,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 1.6475023059974774
+        },
+        {
+          "adverse": true,
+          "check": 52578,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 1.4096935289999237
+        },
+        {
+          "check": 52978,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 5.613066974001413
+        },
+        {
+          "check": 53118,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 9.152593355996942
+        },
+        {
+          "adverse": true,
+          "check": 53518,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53688,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.399951530998806
+        },
+        {
+          "adverse": true,
+          "check": 53978,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 7.400324463000288
+        }
+      ],
+      "supported": {
+        "adverse": 14,
+        "ordinary": 16
+      }
+    },
+    "10s:p9": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 4,
+        "SUBMITTABLE": 16
+      },
+      "index_outside_again": 9,
+      "median_wait": 4.402462863999972,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46919,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.66257483499794
+        },
+        {
+          "adverse": false,
+          "check": 47299,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.156927112999256
+        },
+        {
+          "adverse": true,
+          "check": 47819,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.41040761199838
+        },
+        {
+          "check": 47999,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 2.8950333839966333
+        },
+        {
+          "adverse": true,
+          "check": 48479,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 9.652175488001376
+        },
+        {
+          "adverse": true,
+          "check": 48649,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48959,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.654752046000795
+        },
+        {
+          "adverse": true,
+          "check": 49419,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6490504570028861
+        },
+        {
+          "adverse": true,
+          "check": 50759,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.651071892003529
+        },
+        {
+          "adverse": true,
+          "check": 50909,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51529,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 3.6541342089985847
+        },
+        {
+          "adverse": false,
+          "check": 51879,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 5.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51969,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.648116876000131
+        },
+        {
+          "check": 52159,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 2.6475023059974774
+        },
+        {
+          "adverse": true,
+          "check": 52579,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 2.4096935289999237
+        },
+        {
+          "check": 52979,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 6.613066974001413
+        },
+        {
+          "check": 53109,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.15259335599694168
+        },
+        {
+          "adverse": true,
+          "check": 53519,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 4.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53679,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.39995153099880554
+        },
+        {
+          "adverse": true,
+          "check": 53979,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 8.400324463000288
+        }
+      ],
+      "supported": {
+        "adverse": 14,
+        "ordinary": 16
+      }
+    },
+    "1s:p0": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 3,
+        "SUBMITTABLE": 17
+      },
+      "index_outside_again": 6,
+      "median_wait": 0.6477504604990827,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46914.0,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6625748349979403
+        },
+        {
+          "adverse": true,
+          "check": 47295.0,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.15692711299925577
+        },
+        {
+          "adverse": true,
+          "check": 47811.0,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.41040761199838016
+        },
+        {
+          "check": 47997.0,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.8950333839966333
+        },
+        {
+          "adverse": true,
+          "check": 48470.0,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6521754880013759
+        },
+        {
+          "adverse": true,
+          "check": 48644.0,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.9081526689988095
+        },
+        {
+          "adverse": true,
+          "check": 48951.0,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49419.0,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6490504570028861
+        },
+        {
+          "adverse": true,
+          "check": 50755.0,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6510718920035288
+        },
+        {
+          "adverse": true,
+          "check": 50905.0,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.155773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51526.0,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6541342089985847
+        },
+        {
+          "adverse": true,
+          "check": 51874.0,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.1534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51967.0,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.648116876000131
+        },
+        {
+          "check": 52157.0,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.6475023059974774
+        },
+        {
+          "adverse": true,
+          "check": 52577.0,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.40969352899992373
+        },
+        {
+          "adverse": true,
+          "check": 52973.0,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6130669740014127
+        },
+        {
+          "check": 53109.0,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.15259335599694168
+        },
+        {
+          "adverse": true,
+          "check": 53515.0,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.647998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53679.0,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.39995153099880554
+        },
+        {
+          "adverse": true,
+          "check": 53971.0,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.40032446300028823
+        }
+      ],
+      "supported": {
+        "adverse": 17,
+        "ordinary": 17
+      }
+    },
+    "1s:p0.5": {
+      "counts": {
+        "ABOVE_CEILING_AT_CHECK": 3,
+        "SUBMITTABLE": 17
+      },
+      "index_outside_again": 5,
+      "median_wait": 0.27880410949728684,
+      "rows": [
+        {
+          "adverse": true,
+          "check": 46913.5,
+          "episode": "EN527:-1:46800:57330:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.16257483499794034
+        },
+        {
+          "adverse": true,
+          "check": 47295.5,
+          "episode": "EN527:-1:47220:58900:11623682",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6569271129992558
+        },
+        {
+          "adverse": true,
+          "check": 47811.5,
+          "episode": "EN527:1:47700:60958:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.9104076119983802
+        },
+        {
+          "check": 47996.5,
+          "episode": "EN527:-1:47940:61836:11623682",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.39503338399663335
+        },
+        {
+          "adverse": true,
+          "check": 48469.5,
+          "episode": "EN527:-1:48420:63630:11623170",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.15217548800137592
+        },
+        {
+          "adverse": true,
+          "check": 48643.5,
+          "episode": "EN527:1:48600:64374:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.40815266899880953
+        },
+        {
+          "adverse": true,
+          "check": 48950.5,
+          "episode": "EN527:1:48900:65704:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.1547520460007945
+        },
+        {
+          "adverse": true,
+          "check": 49418.5,
+          "episode": "EN527:1:49380:67491:11624450",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.1490504570028861
+        },
+        {
+          "adverse": true,
+          "check": 50754.5,
+          "episode": "EN527:1:50700:72882:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.15107189200352877
+        },
+        {
+          "adverse": true,
+          "check": 50905.5,
+          "episode": "EN527:1:50880:73449:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.655773719001445
+        },
+        {
+          "adverse": true,
+          "check": 51525.5,
+          "episode": "EN527:-1:51420:75663:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.15413420899858465
+        },
+        {
+          "adverse": true,
+          "check": 51874.5,
+          "episode": "EN527:1:51720:76930:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.6534615569980815
+        },
+        {
+          "adverse": true,
+          "check": 51966.5,
+          "episode": "EN527:1:51960:77730:11624962",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.14811687600013101
+        },
+        {
+          "check": 52156.5,
+          "episode": "EN527:1:52140:78483:11624962",
+          "index_outside_range_again_at_check": false,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.14750230599747738
+        },
+        {
+          "adverse": true,
+          "check": 52577.5,
+          "episode": "EN527:-1:52500:80082:11624194",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.9096935289999237
+        },
+        {
+          "adverse": true,
+          "check": 52972.5,
+          "episode": "EN527:-1:52920:81729:11624194",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.11306697400141275
+        },
+        {
+          "check": 53109.5,
+          "episode": "EN527:-1:53100:82274:11624194",
+          "index_outside_range_again_at_check": true,
+          "status": "ABOVE_CEILING_AT_CHECK",
+          "wait": 0.6525933559969417
+        },
+        {
+          "adverse": true,
+          "check": 53514.5,
+          "episode": "EN527:-1:53460:83710:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.147998615000688
+        },
+        {
+          "adverse": true,
+          "check": 53679.5,
+          "episode": "EN527:1:53640:84487:11624962",
+          "index_outside_range_again_at_check": true,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.8999515309988055
+        },
+        {
+          "adverse": true,
+          "check": 53971.5,
+          "episode": "EN527:-1:53940:85658:11623682",
+          "index_outside_range_again_at_check": false,
+          "ordinary": true,
+          "status": "SUBMITTABLE",
+          "wait": 0.9003244630002882
+        }
+      ],
+      "supported": {
+        "adverse": 17,
+        "ordinary": 17
+      }
+    }
+  },
+  "synthetic": {
+    "PASS": true,
+    "cases": {
+      "above_original_ceiling_at_check": {
+        "expected": [
+          "ABOVE_CEILING_AT_CHECK"
+        ],
+        "observed": [
+          "ABOVE_CEILING_AT_CHECK"
+        ],
+        "ok": true
+      },
+      "coalesced_cues_keep_earliest": {
+        "expected": [
+          [
+            "second",
+            "SHADOWED_BY_LATCH",
+            46850
+          ],
+          [
+            "earliest",
+            "FUNDED",
+            46850
+          ]
+        ],
+        "observed": [
+          [
+            "second",
+            "SHADOWED_BY_LATCH",
+            46850
+          ],
+          [
+            "earliest",
+            "FUNDED",
+            46850
+          ]
+        ],
+        "ok": true
+      },
+      "decision_never_backdated": {
+        "expected": [
+          46846,
+          46840.5
+        ],
+        "observed": [
+          46846,
+          46840.5
+        ],
+        "ok": true
+      },
+      "event_driven_funded": {
+        "expected": [
+          "FUNDED",
+          "NET_TARGET",
+          0
+        ],
+        "observed": [
+          "FUNDED",
+          "NET_TARGET",
+          0
+        ],
+        "ok": true
+      },
+      "expired_at_check": {
+        "expected": [
+          [
+            "late",
+            "EXPIRED_AT_CHECK",
+            46941
+          ]
+        ],
+        "observed": [
+          [
+            "late",
+            "EXPIRED_AT_CHECK",
+            46941
+          ]
+        ],
+        "ok": true
+      },
+      "generator_known_break_and_return": {
+        "expected": [
+          46820.5,
+          46840.5,
+          25005.0,
+          2220
+        ],
+        "observed": [
+          46820.5,
+          46840.5,
+          25005.0,
+          2220
+        ],
+        "ok": true
+      },
+      "index_gap_blocks_cross": {
+        "expected": 0,
+        "observed": 0,
+        "ok": true
+      },
+      "limit_nonfill_after_submission": {
+        "expected": [
+          "NONFILL"
+        ],
+        "observed": [
+          "NONFILL"
+        ],
+        "ok": true
+      },
+      "no_poll_after_1500": {
+        "expected": [
+          [
+            "closing",
+            "AFTER_ENTRY_WINDOW",
+            54000
+          ]
+        ],
+        "observed": [
+          [
+            "closing",
+            "AFTER_ENTRY_WINDOW",
+            54000
+          ]
+        ],
+        "ok": true
+      },
+      "occupied_and_prior_anchor_refused": {
+        "expected": [
+          "FUNDED",
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+          "FUNDED"
+        ],
+        "observed": [
+          "FUNDED",
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR",
+          "FUNDED"
+        ],
+        "ok": true
+      },
+      "one_second_still_in_time": {
+        "expected": [
+          "FUNDED"
+        ],
+        "observed": [
+          "FUNDED"
+        ],
+        "ok": true
+      },
+      "phase_shifted_checks": {
+        "expected": {
+          "10:0": 50,
+          "10:1": 41,
+          "10:2": 42,
+          "10:3": 43,
+          "10:4": 44,
+          "10:5": 45,
+          "10:6": 46,
+          "10:7": 47,
+          "10:8": 48,
+          "10:9": 49,
+          "1:0": 41.0,
+          "1:0.5": 40.5
+        },
+        "observed": {
+          "10:0": 50,
+          "10:1": 41,
+          "10:2": 42,
+          "10:3": 43,
+          "10:4": 44,
+          "10:5": 45,
+          "10:6": 46,
+          "10:7": 47,
+          "10:8": 48,
+          "10:9": 49,
+          "1:0": 41.0,
+          "1:0.5": 40.5
+        },
+        "ok": true
+      },
+      "restart_equals_uninterrupted": {
+        "expected": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "observed": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "ok": true
+      },
+      "retained_cue_fires_outside_range": {
+        "expected": [
+          [
+            46846,
+            "FUNDED"
+          ],
+          false
+        ],
+        "observed": [
+          [
+            46846,
+            "FUNDED"
+          ],
+          false
+        ],
+        "ok": true
+      },
+      "six_intent_cap_with_nonfills": {
+        "expected": [
+          6,
+          [
+            "SIX_INTENT_CAP",
+            "SIX_INTENT_CAP"
+          ]
+        ],
+        "observed": [
+          6,
+          [
+            "SIX_INTENT_CAP",
+            "SIX_INTENT_CAP"
+          ]
+        ],
+        "ok": true
+      },
+      "stale_then_later_distinct_cue_latches": {
+        "expected": [
+          [
+            "first",
+            "STALE_AT_CHECK",
+            46850
+          ],
+          [
+            "later",
+            "FUNDED",
+            46860
+          ]
+        ],
+        "observed": [
+          [
+            "first",
+            "STALE_AT_CHECK",
+            46850
+          ],
+          [
+            "later",
+            "FUNDED",
+            46860
+          ]
+        ],
+        "ok": true
+      },
+      "unresolved_without_bids": {
+        "expected": [
+          [
+            "UNRESOLVED"
+          ],
+          1
+        ],
+        "observed": [
+          [
+            "UNRESOLVED"
+          ],
+          1
+        ],
+        "ok": true
+      }
+    },
+    "passed": 17,
+    "total": 17
+  }
+}
