@@ -1,3 +1,20 @@
+## EN516 inactivity anatomy (2026-11-28)
+
+The unchanged E03.2 pure function agrees with the reconstructed first failure
+on all 31,200 raw entry-window checks. On NIFTY only 107 clocks pass. Removing
+efficiency alone would open 121 additional dates and removing pullback alone
+would open 102. These overlaps are separate count-only counterfactuals and have
+no modeled cash outcomes. The simultaneous-failure combinations, each date and
+the raw episodes are in anatomy46.json. E03.2 uses archived trade-minute inputs
+here, with no claim of live sampled-bar or execution parity.
+
+The prior exact common dated-cost P21 order outcomes reconcile separately.
+NIFTY ordinary has 84 no-thesis, five unexpressed-thesis, two nonfill and 18
+funded dates. Adverse has three nonfills and 17 funded. SENSEX has 57 no-thesis
+and six funded dates in each scenario. The receipt retains source, expression,
+late-route proof, refusal and trace fields so account or execution restrictions
+do not get counted as absent market signals. No candidate cash or source change.
+
 ## EN516 inactivity audit freeze (2026-11-28)
 
 The Dev replay starts with a commit-bound source diagnostic. Compare raw
