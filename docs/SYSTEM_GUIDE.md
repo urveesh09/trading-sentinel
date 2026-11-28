@@ -450,6 +450,19 @@ CLI prompt-input does not expose discovery. New chats may be needed to load
 roles. No global model/provider/permission/config change, push, deployment,
 runtime/migration, provider/export, Production or normal-F&O change.
 
+2026-11-28 owner change: the default reviewer is now a persistent Claude Code
+family-verifier session (claude-opus-5-5/high, read-only), not the Codex
+verifier. The Codex planner dispatches it with the claude-delegate skill relay,
+resumes the stored session id (.codex/claude-verifier-session.json, untracked),
+saves the review verbatim with docs/agents/family-research/save_claude_review.py
+and reports to the owner. The owner develops and tests. Contract:
+docs/agents/family-research/CLAUDE_VERIFIER.md. Claude Code role files:
+.claude/agents/family-{planner,verifier,tester}.md (Opus xhigh / Opus high /
+Sonnet xhigh). Skills codex-delegate and claude-delegate are installed in
+.agents/skills from amElnagdy/delegate-skills@48b53d33. Verified: agent config
+check, 13 packet tests and an offline dry run of the saver. No live Claude
+review has run yet. Only in Dev; not pushed or deployed.
+
 <!-- EXPIRY_AMENDMENT47_SESSION_RISK -->
 ## Owner amendment: session risk replaces fixed P21 ticket caps
 

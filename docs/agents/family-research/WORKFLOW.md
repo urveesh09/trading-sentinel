@@ -13,7 +13,9 @@
    controls and falsification/stopping. Define the cheapest decisive stage
    first. A family can contain multiple informative variations, not a mandated
    parameter grid. Three contrasts is a budget default; justify more or fewer.
-4. **Independent review.** Parent launches family-verifier with the exact
+4. **Independent review.** Default since 2026-11-28: the Codex planner
+   gets this from a persistent Claude Code family-verifier session via
+   [CLAUDE_VERIFIER.md](CLAUDE_VERIFIER.md). Otherwise the parent launches family-verifier with the exact
    saved proposal path and SHA256, plus supporting paths. Give it access to
    written rules, prior artifacts and source, not instructions to approve.
    Reviewer independently reads nearest failed attempts and checks actual
