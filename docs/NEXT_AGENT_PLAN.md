@@ -1,3 +1,8 @@
+<!-- EN584_ENGINE_SEAL -->
+## EN584 protected expiry evidence
+
+The shared offline engine enforces the C1/reserved seals in tape, snapshot and freeze routes. EN584–593 execution follows the [active plan](research/simulation/2026-11-29-expiry-en584/PLAN.md). Engine checks and prior Q parity passed in Dev.
+
 <!-- EN584_PLANNER_AFTER_S1 -->
 ## 2026-11-29 research plan: ten conditional slots after S1 closure
 

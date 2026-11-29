@@ -11,7 +11,8 @@ from types import MappingProxyType
 import json
 import sqlite3
 
-from .evidence import Calendar, File, RESERVED, Tariff
+from .evidence import Calendar, File, Tariff
+from .protection import allow_session
 
 INTERVAL = {1: "1second", 10: "10second", 60: "1minute"}
 
@@ -51,7 +52,8 @@ class BarSession:
                                  calendar=Calendar(**row["calendar"]),
                                  tariff=Tariff(**row["tariff"]))))
 
-    def verify_files(self):
+    def verify_files(self, *, allow_prospective=False):
+        allow_session(self, allow_prospective)
         for suffix in ("-wal", "-journal"):
             if Path(str(self.database.path) + suffix).exists():
                 raise ValueError("Use a sealed SQLite snapshot without an active journal")
@@ -76,15 +78,9 @@ class Bar:
         return self.end if self.last_source_end is None else self.last_source_end
 
 
-def allow_session(spec, allow_prospective):
-    if spec.underlying == "NIFTY" and spec.date < "2024-01-01":
-        raise PermissionError("Sealed NIFTY data is outside the family engine")
-    if not allow_prospective and (spec.exposure != "EXPOSED" or (spec.underlying, spec.date) in RESERVED):
-        raise PermissionError("Prospective replay requires an explicitly authorized run")
-
-
 def read_rows(conn, spec, *, spot_and_options=False):
     """Read one requested date and declared native interval from a sealed snapshot."""
+    allow_session(spec, allow_prospective=True)
     fields = "kind, expiry, strike, opt, datetime, open, high, low, close, volume"
     order = " ORDER BY kind, expiry, strike, opt, datetime"
     limits = spec.underlying, spec.date, spec.date + " 23:59:59"
@@ -116,8 +112,7 @@ class BarTape:
     fidelity = "TRADE_BAR_PROXY"
 
     def __init__(self, spec, *, allow_prospective=False):
-        allow_session(spec, allow_prospective)
-        spec.verify_files()
+        spec.verify_files(allow_prospective=allow_prospective)
         self.spec = spec
         streams = defaultdict(list)
         with closing(sqlite3.connect(spec.database.path.resolve().as_uri() + "?mode=ro&immutable=1", uri=True)) as conn:

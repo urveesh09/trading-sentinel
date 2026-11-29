@@ -30,7 +30,7 @@ from types import MappingProxyType
 import json
 import sqlite3
 
-from .bars import Bar, BarSession, BarTape, allow_session
+from .bars import Bar, BarSession, BarTape
 from .evidence import Calendar, File, Tariff
 
 FORMAT = "breeze-parity-u-v1"
@@ -143,8 +143,7 @@ class ParityBarTape(BarTape):
     def __init__(self, spec, *, allow_prospective=False):
         if not isinstance(spec, ParitySession):
             raise TypeError("The parity tape needs a parity session")
-        allow_session(spec, allow_prospective)
-        spec.verify_files()
+        spec.verify_files(allow_prospective=allow_prospective)
         self.spec = spec
         streams = _load(spec)
         minutes = tuple(streams.pop(("index", 0, ""), ()))

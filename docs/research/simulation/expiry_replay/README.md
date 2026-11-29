@@ -22,6 +22,13 @@ between dates, exchange queue priority and live broker execution need separate
 contracts. The account engine does not decide whether a family has enough
 independent evidence. Keep that decision in the proposal and count gate.
 
+The shared tape, snapshot and freeze paths reject C1 dates, reserved sessions
+and known C1 cache digests before decoding market data. An exposure label or
+prospective flag cannot override those seals. The registry covers the parity
+and native SQLite snapshots. Each development study still needs an affirmative
+exposed-date roster. Raw SQL or old batch loaders outside this package require
+their own equivalent boundary.
+
 ## Using a study
 
 From the Dev root with Python 3.11 and NumPy, set

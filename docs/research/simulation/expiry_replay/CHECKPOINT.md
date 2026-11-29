@@ -1,5 +1,19 @@
 # Shared expiry replay handover
 
+## EN584 protected inputs
+
+`protection.py` and `protected-sessions.json` lock the 52 C1 dates and the two
+reserved date/index pairs. The registry binds both C1 snapshot formats and
+their 52 retained native counterparts using only existing manifest metadata.
+Freeze, Q/S/Parity tape and SQL snapshot entrypoints guard before decoding.
+Prior executable freezes still bind their original package. A separate
+authorization and executable change are required to open an existing seal.
+
+Self-verification in Dev with Python 3.11.9 and NumPy 1.26.4: 47 engine tests
+including five protection cases, 24 prior Q books and 256 orders matched, and
+401 raw chunks / 158,831 packets matched. No market outcomes from sealed inputs
+were read. No settings, migration, push or deployment.
+
 ## Extension 2026-11-28: parity underlying and last-print buy stress (EN574)
 
 Opt-in additions for [EN574](../2026-11-28-expiry-en574/PLAN.md):

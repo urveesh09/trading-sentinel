@@ -8,12 +8,12 @@ from pathlib import Path
 import json
 
 from . import recorder
+from .protection import RESERVED, allow_digest, allow_session
 
 import numpy as np
 
 IST = 19_800
 DAY = 86_400
-RESERVED = {("NIFTY", "2026-11-23"), ("SENSEX", "2026-11-19")}
 
 
 @dataclass(frozen=True)
@@ -62,8 +62,10 @@ class File:
     sha256: str
 
     def verify(self):
+        allow_digest(self.sha256)
         with self.path.open("rb") as handle:
             actual = file_digest(handle, "sha256").hexdigest()
+        allow_digest(actual)
         if actual != self.sha256:
             raise ValueError(f"Evidence hash mismatch: {self.path.name}")
 
@@ -100,7 +102,8 @@ class Session:
         if self.exposure not in ("EXPOSED", "PROSPECTIVE"):
             raise ValueError("Declare outcome exposure")
 
-    def verify_files(self):
+    def verify_files(self, *, allow_prospective=False):
+        allow_session(self, allow_prospective)
         self.instruments.verify()
         self.export_manifest.verify()
         if self.packet is not None:
@@ -151,9 +154,7 @@ class Tape:
     fidelity = "RECEIVED_DEPTH_PROXY"
 
     def __init__(self, spec, *, allow_prospective=False):
-        if not allow_prospective and (spec.exposure != "EXPOSED" or (spec.underlying, spec.date) in RESERVED):
-            raise PermissionError("Prospective replay requires an explicitly authorized run")
-        spec.verify_files()
+        spec.verify_files(allow_prospective=allow_prospective)
         self.spec = spec
         self.raw = {}
         all_rows = [json.loads(line) for line in spec.instruments.path.read_text(encoding="utf-8").splitlines()

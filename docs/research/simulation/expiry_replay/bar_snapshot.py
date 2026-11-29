@@ -31,7 +31,7 @@ def snapshot(source, target, sessions, native, *, allow_prospective=False, spot_
                 datetime TEXT, open REAL, high REAL, low REAL, close REAL, volume REAL,
                 PRIMARY KEY(kind, underlying, expiry, strike, opt, interval, datetime))""")
             for underlying, day in sessions:
-                spec = SimpleNamespace(underlying=underlying, date=day, native_seconds=native)
+                spec = SimpleNamespace(underlying=underlying, date=day, native_seconds=native, exposure="EXPOSED")
                 # Short read transactions per explicitly requested day. Never write the source.
                 with closing(sqlite3.connect(Path(source).resolve().as_uri() + "?mode=ro", uri=True,
                                              timeout=2)) as raw:

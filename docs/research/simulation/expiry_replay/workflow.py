@@ -99,10 +99,13 @@ def plan_at(path):
     return path, row, sessions
 
 
-def binding(plan):
+def binding(plan, *, allow_prospective=False):
+    from .protection import allow_session
+
     path, row, sessions = plan
     files = {path, *(p for p, _ in sessions)}
     files.update(p for p in HERE.glob("*.py") if not p.name.startswith(("test_", "parity")))
+    files.add(HERE / "protected-sessions.json")
     files.update(permitted(path.parent / name) for name in row.get("dependencies", []))
     for arm in row["arms"].values():
         if set(arm) - {"policy", "settings", "schedule", "fee_add", "parameters", "exit_events", "bar_rules"}:
@@ -110,7 +113,9 @@ def binding(plan):
         Settings(**arm["settings"])
         files.add(permitted(path.parent / arm["policy"]))
     for _, session in sessions:
-        session.verify_files()
+        allow_session(session, allow_prospective)
+    for _, session in sessions:
+        session.verify_files(allow_prospective=allow_prospective)
     return dict(version=VERSION, experiment=path.relative_to(ROOT).as_posix(),
                 runtime=dict(python=platform.python_version(), numpy=np.__version__),
                 files={p.relative_to(ROOT).as_posix(): digest(p) for p in sorted(files)})
@@ -167,7 +172,7 @@ def check_imports(binding, before):
 
 def execute(plan, *, count=False, allow_prospective=False):
     path, row, sessions = plan
-    bound = binding(plan)
+    bound = binding(plan, allow_prospective=allow_prospective)
     loaded = set(sys.modules)
     results = {}
     for _, session in sessions:
@@ -215,13 +220,13 @@ def main():
     parser.add_argument("action", choices=("count", "freeze", "run"))
     parser.add_argument("input", type=Path, help="Study manifest for count/freeze, committed freeze for run")
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--allow-prospective", action="store_true", help="Run an explicitly authorized reserved cohort")
+    parser.add_argument("--allow-prospective", action="store_true", help="Use an authorized future cohort outside the seals")
     args = parser.parse_args()
     source, out = permitted(args.input), permitted(args.out)
     if out.exists():
         raise FileExistsError(f"Refusing to overwrite {out.name}")
     if args.action == "freeze":
-        data = binding(plan_at(source))
+        data = binding(plan_at(source), allow_prospective=args.allow_prospective)
     elif args.action == "count":
         if args.allow_prospective:
             raise ValueError("Count checks cannot open reserved or prospective outcomes")
@@ -230,7 +235,7 @@ def main():
         committed(source)
         sealed = read(source)
         plan = plan_at(ROOT / sealed["experiment"])
-        if sealed != binding(plan):
+        if sealed != binding(plan, allow_prospective=args.allow_prospective):
             raise ValueError("Study inputs, code or runtime differ from the committed freeze")
         data = dict(freeze=source.relative_to(ROOT).as_posix(), freeze_sha256=digest(source),
                     family=plan[1]["family"], books=execute(plan, allow_prospective=args.allow_prospective))
