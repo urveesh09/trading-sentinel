@@ -1,0 +1,167 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+  "base_dev_sha": "3455c99431eeb340556da37a8827b6f5fce81747",
+  "external_review": "NOT_INVOKED_CONTINUING_OWNER_WAIVER",
+  "capital": {
+    "opening_wallet_rupees": 30000,
+    "session_all_in_ceiling_rupees": 10000,
+    "new_ticket_cap": null
+  },
+  "read_market_tapes_this_turn": false,
+  "protected_outcomes_opened": false,
+  "families": [
+    {
+      "id": "EN594",
+      "title": "Full-session inactivity map, not another afternoon total",
+      "question": "Where do market, policy, data and executable windows diverge across a full expiry?",
+      "nearest_prior": [
+        "EN503",
+        "EN516",
+        "EN585",
+        "EN589"
+      ],
+      "next_stage": "NONMONETARY_FULL_SESSION_AUDIT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en594"
+    },
+    {
+      "id": "EN595",
+      "title": "Every source predicate, including simultaneous failures",
+      "question": "Which simultaneous source predicates actually exclude setups?",
+      "nearest_prior": [
+        "EN516",
+        "EN585"
+      ],
+      "next_stage": "NONMONETARY_SIMULTANEOUS_PREDICATES",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en595"
+    },
+    {
+      "id": "EN596",
+      "title": "Hidden gates, archived zeros and adapter fidelity",
+      "question": "Which zeros are reconstructed decisions versus archived outputs or unknown state?",
+      "nearest_prior": [
+        "EN421",
+        "EN476",
+        "EN584",
+        "EN589"
+      ],
+      "next_stage": "NONMONETARY_FIDELITY_AUDIT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en596"
+    },
+    {
+      "id": "EN597",
+      "title": "Is inactivity a feature-clock problem or a polling problem?",
+      "question": "Does polling miss fixed features, or does feature endpoint quantization change setups?",
+      "nearest_prior": [
+        "EN517",
+        "EN520",
+        "EN549",
+        "EN562"
+      ],
+      "next_stage": "NONMONETARY_CAUSAL_CLOCK_COUNTS",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en597"
+    },
+    {
+      "id": "EN598",
+      "title": "Explicitly retime the source, not just its outer dispatcher",
+      "question": "Does explicitly moving every time gate reveal paid instances of the same base pattern?",
+      "nearest_prior": [
+        "EN256",
+        "EN337",
+        "EN400",
+        "EN425",
+        "EN589"
+      ],
+      "next_stage": "COUNT_ALIAS_THEN_CONDITIONAL_ENTRY_PILOT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en598"
+    },
+    {
+      "id": "EN599",
+      "title": "Let a certified trend form a pullback; do not remember a weak signal",
+      "question": "Can a certified trend arm survive a controlled pullback without retaining an uncertain signal?",
+      "nearest_prior": [
+        "EN14",
+        "EN89",
+        "EN249",
+        "EN283",
+        "EN306",
+        "EN523"
+      ],
+      "next_stage": "COUNT_ALIAS_THEN_CONDITIONAL_STAGED_ENTRY_PILOT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en599"
+    },
+    {
+      "id": "EN600",
+      "title": "Does a real thesis fail to become an affordable executable option?",
+      "question": "Does a real causal thesis fail only because of expression or execution constraints?",
+      "nearest_prior": [
+        "EN421",
+        "EN422",
+        "EN476",
+        "EN502",
+        "EN547",
+        "EN548",
+        "EN585"
+      ],
+      "next_stage": "REUSE_COUNT_THEN_CONDITIONAL_EXPRESSION_PILOT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en600"
+    },
+    {
+      "id": "EN601",
+      "title": "Paid coverage and false-positive ledger for the extra entries",
+      "question": "Do incremental entries cover their false positives and costs?",
+      "nearest_prior": [
+        "EN71",
+        "EN503",
+        "EN585",
+        "EN366"
+      ],
+      "next_stage": "AGGREGATE_SUPPORTED_FROZEN_ENTRY_LEDGERS",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en601"
+    },
+    {
+      "id": "EN602",
+      "title": "A narrow fallback after parents can no longer open a new trade",
+      "question": "Can a fallback enter after parent admissions finish without stealing a later parent entry?",
+      "nearest_prior": [
+        "EN238",
+        "EN563",
+        "EN573",
+        "EN593"
+      ],
+      "next_stage": "PRECURSOR_GATED_POST_PARENT_FALLBACK",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en602"
+    },
+    {
+      "id": "EN603",
+      "title": "Honest full-session coexistence and preservation boundary",
+      "question": "What activity survives actual shared funding and the literal preservation requirement?",
+      "nearest_prior": [
+        "EN238",
+        "EN573",
+        "EN593"
+      ],
+      "next_stage": "PRECURSOR_GATED_COLLISION_AND_PRESERVATION_TEST",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules": "PROPOSAL.md#en603"
+    }
+  ]
+}

@@ -1,3 +1,16 @@
+## Latest planner handoff: EN594–EN603 investigate inactivity before more entries
+
+[Proposal](../../research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md)
+and [checkpoint](../../research/simulation/2026-11-29-expiry-en594-plan/CHECKPOINT.md).
+Ten proposed, unimplemented/unscored families after delivery3455c994. The
+13:00–15:00 EN585 funnel is not a full-day diagnostic. First map the full
+session, simultaneous source predicates, archived-output reconstruction and
+feature clocks. Then conditionally test explicitly retimed E03 and certified
+trend/pullback states, real expression, paid coverage and parent preservation.
+Keep source families, Q/S/M, budget and seal boundaries distinct. Prior
+owner plan-review waiver retained; no external review claimed. No market
+score, acquisition, push, deployment or Production change.
+
 # Verified navigation checkpoint — 2026-11-29
 
 ## Latest tester handoff: EN584–EN593 executed where supported

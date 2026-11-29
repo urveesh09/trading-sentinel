@@ -1,0 +1,67 @@
+{
+  "scope": "PLAN_METADATA_AND_SAVED_RECEIPTS_ONLY_NOT_MARKET_OR_STRATEGY_VALIDATION",
+  "families": [
+    "EN594",
+    "EN595",
+    "EN596",
+    "EN597",
+    "EN598",
+    "EN599",
+    "EN600",
+    "EN601",
+    "EN602",
+    "EN603"
+  ],
+  "local_links": 13,
+  "prior_receipt_hashes": {
+    "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md": "0c62b3a601b1e65f870e99436b6cb905d7f1d42d23d4df0e2083998d6adc7cc3",
+    "docs/research/simulation/2026-11-29-expiry-en584/EN584-results.json": "bea64265e5174953ef13520789db884d808e1b76ad4e0479ca32025a1c605c1c",
+    "docs/research/simulation/2026-11-29-expiry-en584/EN585-results.json": "c7672a16346f1ac73d588b555038a729b451208971eb370c12508180416e8889",
+    "docs/research/simulation/2026-11-29-expiry-en584/EN586-results.json": "3119f4c196d7fd99e9098f203157cbe47090f1a3fea326edd398297396575256",
+    "docs/research/simulation/2026-11-29-expiry-en584/source-counts.json": "72073344eb8173b09434d0776f9b4a17d0f75e4e8599ceb2baedb81bdd44adae",
+    "docs/research/simulation/2026-11-29-expiry-en584/verification.json": "924103793fdebf2a66dabd96416decfc44450d7498f6ba0f158740356c8a8b99",
+    "docs/research/simulation/2026-11-29-expiry-en584/DISPOSITIONS.md": "44597bc60b883e250131722eb461280e77338028a35b62dfbf7206406c965bc7",
+    "docs/research/simulation/2026-11-29-expiry-en584/forward-freeze.json": "f2d35e430088db70af12fc29978cb7f239b2aad4685745c85d9c63a9a94c1437"
+  },
+  "facts": {
+    "e03_net_paise": 375005,
+    "p21_net_paise": 220357,
+    "extra_e03_net_paise": 154648,
+    "matched": {
+      "e032_only_buys": 7,
+      "e032_only_funded_dates": 4,
+      "matched_closed_buys": 18,
+      "matched_delta_paise": 0,
+      "p21_only_buys": 0,
+      "p21_only_funded_dates": 0
+    },
+    "funnel": {
+      "NIFTY": {
+        "dates": 76,
+        "clock_rows": 9120,
+        "ordinary_stages": {
+          "FUNDED": 14,
+          "LIMIT_OR_CAPACITY_NONFILL": 1,
+          "NO_OBSERVED_THESIS": 60,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 1
+        },
+        "no_thesis_fraction": 0.7894736842105263
+      },
+      "SENSEX": {
+        "dates": 63,
+        "clock_rows": 7560,
+        "ordinary_stages": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        },
+        "no_thesis_fraction": 0.9047619047619048
+      }
+    },
+    "exact_p21_rebuilt": 23,
+    "archived_early_only": 53,
+    "prior_books": 4256,
+    "prior_orders": 1896
+  },
+  "proposal_sha256": "bcabd5bc051994bd1acb6b05f1d91001993aecd5e0331eb8bd676ee65f65eb06",
+  "packet_sha256": "befc10d2ddd0c64863f1ed832cac9ed693fd05bb6ed3a6c67a56aac33a3d4a95"
+}

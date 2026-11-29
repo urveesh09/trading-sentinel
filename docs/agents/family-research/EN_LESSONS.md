@@ -1,3 +1,17 @@
+## Next proposal: EN594–EN603, not new results
+
+[Inactivity-first plan](../../research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md)
+follows delivery3455c994. EN585's 60/76 and 57/63 no-thesis counts cover only
+13:00–15:00. They do not explain every full-session opportunity, and the
+base-signal-absent flag hides several simultaneous E03 predicates. EN589 was
+a true inner-window restriction, not a losing correctly retimed strategy.
+The next ten slots first diagnose these boundaries. Explicit time clones
+and a certified-efficiency/pullback state machine are conditional hypotheses;
+old no-pullback, uncertain memory and broad retests remain adverse evidence.
+Preserve original source rules, and separately audit actual order/risk
+interference. More activity with negative incremental paid expectancy fails
+the objective. No new slot was implemented or scored by this proposal.
+
 # EN slot lessons: what was good, what was bad, what not to repeat
 
 Hand-written judgment for the expiry research slots EN01–EN593, as of

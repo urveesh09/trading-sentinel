@@ -1,3 +1,13 @@
+## Inactivity-first continuation: EN594–EN603 (planning only)
+
+Read the [proposal](../../research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md)
+and [source/receipt review](../../research/simulation/2026-11-29-expiry-en594-plan/EVIDENCE.md)
+after the EN584–593 tester handoff. No new result exists. Do not confuse an
+archived zero with a reconstructed rejection reason, or an afternoon source
+window with a whole expiry. Else-if auxiliary trades can consume the risk
+and slots of later parent trades. Existing parents and forward freeze stay
+unchanged; the proposed controller studies must measure this explicitly.
+
 # Family research inheritance
 
 Latest [EN584–EN593 tester report](../../research/simulation/2026-11-29-expiry-en584/REPORT.md)
