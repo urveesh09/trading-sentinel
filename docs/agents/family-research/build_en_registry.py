@@ -30,7 +30,7 @@ LEAD = re.compile(r"^\s*(?:[|#*>\-+]|\d+\.)*\s*(?:\*\*|`|\[)?\s*EN[-_ ]?0*(\d{1,
 VARIANT = re.compile(r"^EN\d+\s*[:.,/]\s*\d{1,}|^EN\d+-[A-Z0-9]+\b")
 TITLE = re.compile(r"^EN\d+\s*(?:[—–:·-]+|\s)\s*[A-Za-z]")
 LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
-DEF_FILES = re.compile(r"PLAN|PROPOSAL|REGISTRATION|RULES|BRIEF|FAMILIES|EXPIRY_RESEARCH|README", re.I)
+DEF_FILES = re.compile(r"PLAN|PROPOSAL|AMENDMENT-|ISSUES_|REGISTRATION|RULES|BRIEF|FAMILIES|EXPIRY_RESEARCH|README", re.I)
 RES_FILES = re.compile(r"REPORT|STATUS|DISPOSITION|LESSON|ANATOMY|COMPONENT|CHECKPOINT|RESULT|YEAR|AUDIT|DELIVERY", re.I)
 OUTCOME = re.compile(r"₹|\bnet\b|loss|\blost\b|loses|gain|profit|DATA_|BLOCKED|ALIAS|RETIRE|PROCEED|REVISE|"
                      r"unavailable|negative|positive|helped|hurt|lagged|trail|beat|reduc|improv|failed|"

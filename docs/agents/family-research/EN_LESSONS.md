@@ -1,7 +1,7 @@
 # EN slot lessons: what was good, what was bad, what not to repeat
 
 Hand-written judgment for the expiry research slots EN01–EN583, as of
-2026-11-28 (EN574–EN583 are planned and unscored). The per-slot index is [EN_REGISTRY.md](EN_REGISTRY.md), generated
+2026-11-29 (EN574 and EN575 are tested; EN576–EN583 are unrun and gated). The per-slot index is [EN_REGISTRY.md](EN_REGISTRY.md), generated
 by `build_en_registry.py`. Planners and verifiers should read this page first,
 then grep the registry for the nearest prior slots before proposing a family.
 Every line here is exposed-history evidence from the cited round, not a
@@ -16,8 +16,10 @@ the best date), **B** (archived trend reference, positive in its own model but
 very sensitive to dated lot sizes) and **L / EN275 no-chase** (helps the trend
 stream, hurts P21). **EN527's plain retest** gained on the only received-depth
 expiry, then lost across 42 exposed NIFTY expiries on one-second trade bars
-(EN565). On those dates the retest direction more often reverted, which is the
-basis of the unscored EN576 counter-day probe fade. Most later rounds were
+(EN565). On those dates the retest direction more often reverted, which gave the
+counter-day probe fade S1. Its direction sign was weak on 52 NIFTY 2024–25
+expiries where it had never been computed (EN575, SIGN_ONLY), and no S1 order
+has been priced. Most later rounds were
 blocked or diluted by the same three problems: too few independent dates, data
 that does not exist for the claim (received depth, constituents, dated units),
 and new variants of an old decision presented as new strategies. EN574–583
@@ -49,7 +51,8 @@ found that many "missing" dates existed and the source could not read them.
 | EN522–541 rerun | **EN527 plain retest** gained at both delays, both sizes and fee stresses; EN541 confirmed boundary exit helped EN524 re-entry | Single expiry only; reversal, touch and rejection lost; confirmation arm weaker | EN527 and EN541 are the two live mechanism leads |
 | EN554–563 | Shared-reference retest controls; ten-second polling lowered retest median/tail (EN562) | Reclaim lagged plain retest (EN555/556/560); tighter limit bought nothing (EN557); ATM/ITM added premium not return (EN558); looser boundary still trails C0 (EN559); EN561 rests on single campaigns; EN554 money DATA_BLOCKED; EN563 SUPPORT_BLOCKED; validator verdicts pending | Plain retest remains the reference; its variants did not improve it |
 | EN564–573 | Shared engine across 42 NIFTY dates; per-intent deadline; independent checks caught a sale-fee reserve and two support-gate errors; the registered 480s index move at every cue was the most useful output | Every broad-date continuation lost (retest −₹16,675 / −₹13,491, first break, rolling, directional change, morning, midday, all-day); stall exits hurt identical buys; the opposite arm's gain was concentrated; EN570 only three dates; SENSEX unsupported | Report registered diagnostics, not only money. A required 1s index silently dropped 104 NIFTY 2024–25 expiries |
-| EN574–583 | **Planned, unscored** (two Claude review rounds, all pilots). Parity underlying U=K+CE−PE unlocks the 2024–25 expiries; counter-day failed-probe fade S1; T1 / sealed C1 halves; necessity nulls | S1 is mined from the 42 2026 dates; on them it also beat a same-size-pullback control and was not a boundary-second artifact | Direction before money; one sealed confirmation; never open C1 except through EN583, at most once |
+| EN574–575 | **Tested, validator PASS.** Parity underlying U=K+CE−PE reads the 2024–25 expiries and reproduces the S1 witness exactly (692 breaks, 490 returns, 213 counter-day) | S1 mined from 42 2026 dates (T +0.453) shrank to +0.205 on 41 unseen dates: p .177, −0.004 without the two largest, near zero from 2024-11-20. SIGN_ONLY. A planner float-tie defect and one sealed date copied under the wrong label were found | Direction before money paid off: no pricing was spent on a weak read |
+| EN576–583 | **Unrun, gated** by [amendment A1](../../research/simulation/2026-11-29-expiry-en582-gate/README.md): EN582's SENSEX direction stage runs first; pricing needs its four-part pass | SENSEX is 41 of 63 dates from 2026, so a pass can be a 2026-only effect | Never price S1 without SENSEX_PASS; never open C1 except through EN583 with owner approval, at most once |
 
 ## Do not repeat without new evidence
 
@@ -73,6 +76,18 @@ action contract, and the proposal must name the nearest prior slot.
 
 ## Method pitfalls found by EN574–EN583 planning
 
+- Compare prices at an exact edge in integer paise. A float U = K + CE − PE
+  missed ties and moved 7 first returns on Day 0 (EN574).
+- Before writing a gap-sensitive data test, count coverage. A 99.9% minute-OHLC
+  test was planned for SENSEX where only 510 of 1,440 one-second-index minutes
+  are complete (A1 review).
+- Planning odds must use the registered test's own null spread. A t cutoff put
+  the SENSEX pass odds at 25–52% where the placebo-scaled figure is 31–37%.
+- Every trigger that can spend a one-shot sealed set needs a concentration
+  condition, not only the final pass rule. A seal guard must not trust the
+  caller's exposure label.
+- Do not turn a post-scoring cut into a rule: EN575's down-probe row (+0.856)
+  did not split that way on Day 0.
 - A money null sampled on the :01 minute grid overpays at entry (next print
   +0.170 ₹/unit at :01 against +0.009 over every second on 2026 NIFTY). Sample
   random-entry nulls from every second, and enter clock-based arms past :06.
@@ -92,9 +107,9 @@ action contract, and the proposal must name the nearest prior slot.
 
 ## Live leads and what would actually move them
 
-1. **EN576 counter-day probe fade (unscored):** EN575 must first transfer the
-   direction sign on the 52 rule-unseen 2024–25 NIFTY dates. Only then price
-   it, and only EN583 may open the sealed 52, once.
+1. **S1 counter-day probe fade (weak, unpriced):** EN582's SENSEX direction
+   stage is next. Only its four-part pass allows pricing (EN576 onward), and
+   only EN583 may open the sealed 52, once, with owner approval.
 2. **EN527 plain retest and EN541 confirmed-boundary exit:** the broad-date 1s
    retest lost (EN565). The received-depth claim still rests on one expiry and
    needs more recorded depth expiries (RECEIVED_DEPTH_PROXY).

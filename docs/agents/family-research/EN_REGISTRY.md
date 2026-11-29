@@ -7,7 +7,7 @@ open the source before citing a line. The tag is read from the result line only;
 that line has no outcome words, not that the slot was untested. Money signs inside tables are
 not parsed: a scored row with negative totals can still be tagged by its words.
 
-Tags: UNCLEAR 307, POSITIVE_LEAD 89, NEGATIVE 69, NO_RESULT_LINE 67, MIXED 29, DATA_BLOCKED 9, ALIAS 8, NOT_TESTED 4, SUPPORT_BLOCKED 1.
+Tags: UNCLEAR 309, POSITIVE_LEAD 89, NEGATIVE 69, NO_RESULT_LINE 65, MIXED 29, DATA_BLOCKED 9, ALIAS 8, NOT_TESTED 4, SUPPORT_BLOCKED 1.
 Search: `grep -i "retest\|stall" docs/agents/family-research/EN_REGISTRY.md`.
 
 | EN | Tag | What it was | Result / disposition | Result source |
@@ -585,8 +585,8 @@ Search: `grep -i "retest\|stall" docs/agents/family-research/EN_REGISTRY.md`.
 | EN571 | NEGATIVE | EN571 — Profitable continuation stall, with the loss-cut control | EN571 paid stall, matched delta / âˆ’6,234.46 / âˆ’9,552.86 / Whole-book effect is worse | 2026-11-28-expiry-en564/REPORT.md |
 | EN572 | NEGATIVE | EN572 — Price-event source independent of range crossings | EN572 confirmed directional change / âˆ’10,988.52 / âˆ’10,924.06 / Both choices lost | 2026-11-28-expiry-en564/REPORT.md |
 | EN573 | UNCLEAR | EN554 carry-forward and EN564–EN573 planning slice | EN573's single all-day wallet had already consumed six intents at 196 | 2026-11-28-expiry-en564/REPORT.md |
-| EN574 | NO_RESULT_LINE | EN574–EN583: stop buying the breakout and test the failed counter-day probe | — | 2026-11-28-expiry-en574-plan/PROPOSAL-R2.md |
-| EN575 | NO_RESULT_LINE | EN575 — Does the afternoon probe-failure sign transfer? | — | 2026-11-28-expiry-en574-plan/PROPOSAL-R2.md |
+| EN574 | UNCLEAR | EN574–EN583: stop buying the breakout and test the failed counter-day probe | EN574 parity bridge passes its blocking checks | commit 4a73a4e2 (2026-11-29) |
+| EN575 | UNCLEAR | EN575 — Does the afternoon probe-failure sign transfer? | EN575 T1 direction test is SIGN_ONLY | commit 3e57c6c3 (2026-11-29) |
 | EN576 | NO_RESULT_LINE | EN576 — Counter-day probe fade: paid transfer (S1) | — | 2026-11-28-expiry-en574-plan/PROPOSAL-R2.md |
 | EN577 | NO_RESULT_LINE | EN577 — Is the probe necessary? Random-clock and pullback nulls, and a carry | — | 2026-11-28-expiry-en574-plan/PROPOSAL-R2.md |
 | EN578 | NO_RESULT_LINE | EN578 — Fade at the breach or after the return? | — | 2026-11-28-expiry-en574-plan/PROPOSAL-R2.md |

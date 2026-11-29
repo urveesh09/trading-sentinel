@@ -602,7 +602,7 @@
   "result": "EN55 C: tickets 3, underlying -1,246, time -186, vol -141, model_err -0, execution -10, fees -145, net -1,728",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en56/ANATOMY6-tables.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 111
+  "mention_files": 113
  },
  {
   "id": "EN56",
@@ -1383,7 +1383,7 @@
   "result": "EN126 banking transfers. The best B2 banker has49 adverse parents and",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en126/LESSONS11.md",
   "first_folder": "2026-11-18-expiry-en126",
-  "mention_files": 21
+  "mention_files": 23
  },
  {
   "id": "EN127",
@@ -5134,7 +5134,7 @@
   "result": "EN467 shock | NIFTY 4σ continuation and reversal both lost in both gate-off fill arms. SENSEX 4σ gate-off continuation +₹6,660.70 / +₹5,310.07. | All SENSEX gates lack independent earlier support. Treat that positive case as…",
   "result_source": "docs/research/simulation/2026-11-27-expiry-en461/REPORT.md",
   "first_folder": "2026-11-27-expiry-en461",
-  "mention_files": 12
+  "mention_files": 17
  },
  {
   "id": "EN468",
@@ -6091,7 +6091,7 @@
   "result": "EN554 registration only, money DATA_BLOCKED at reserved November 23",
   "result_source": "commit 5943927a (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 39
+  "mention_files": 40
  },
  {
   "id": "EN555",
@@ -6190,7 +6190,7 @@
   "result": "EN563 count-only collision receipt, integration SUPPORT_BLOCKED",
   "result_source": "commit 81302e38 (2026-11-28)",
   "first_folder": "2026-11-28-expiry-en554",
-  "mention_files": 28
+  "mention_files": 29
  },
  {
   "id": "EN564",
@@ -6201,7 +6201,7 @@
   "result": "EN564 prices no strategy. It delivered the as-of source, deadline support,",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 24
+  "mention_files": 36
  },
  {
   "id": "EN565",
@@ -6305,24 +6305,24 @@
  {
   "id": "EN574",
   "number": 574,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN574–EN583: stop buying the breakout and test the failed counter-day probe",
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 12
+  "result": "EN574 parity bridge passes its blocking checks",
+  "result_source": "commit 4a73a4e2 (2026-11-29)",
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 25
  },
  {
   "id": "EN575",
   "number": 575,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN575 — Does the afternoon probe-failure sign transfer?",
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 7
+  "result": "EN575 T1 direction test is SIGN_ONLY",
+  "result_source": "commit 3e57c6c3 (2026-11-29)",
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 23
  },
  {
   "id": "EN576",
@@ -6332,8 +6332,8 @@
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
   "result": "",
   "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 7
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 19
  },
  {
   "id": "EN577",
@@ -6343,8 +6343,8 @@
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
   "result": "",
   "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 6
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 15
  },
  {
   "id": "EN578",
@@ -6354,8 +6354,8 @@
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
   "result": "",
   "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 5
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 9
  },
  {
   "id": "EN579",
@@ -6366,7 +6366,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 5
+  "mention_files": 8
  },
  {
   "id": "EN580",
@@ -6377,7 +6377,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 5
+  "mention_files": 8
  },
  {
   "id": "EN581",
@@ -6387,8 +6387,8 @@
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
   "result": "",
   "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 6
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 14
  },
  {
   "id": "EN582",
@@ -6398,8 +6398,8 @@
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
   "result": "",
   "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 6
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 15
  },
  {
   "id": "EN583",
@@ -6409,7 +6409,7 @@
   "what_source": "docs/research/simulation/2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
   "result": "",
   "result_source": "",
-  "first_folder": "2026-11-28-expiry-en574-plan",
-  "mention_files": 11
+  "first_folder": "2026-11-28-expiry-en574",
+  "mention_files": 22
  }
 ]
