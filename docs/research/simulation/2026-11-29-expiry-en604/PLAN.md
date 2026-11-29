@@ -42,3 +42,9 @@ EN607 outcome: Phase consensus and fixed delay attribution completed; no entry i
 EN608 outcome: Expanded SENSEX CROSS active on50 dates, positive ordinary but negative strict; unqualified. See EN608.md and its immutable receipt.
 
 EN609 outcome: Paired direction control shows useful conditional side relation; full-book economics remain fragile. See EN609.md and its immutable receipt.
+
+One owner-authorized learning slot EN614 is preregistered after EN608/609:
+opposite-premium response on the same SENSEX source. Before any new money,
+NET is activation-limited(1 changed cue/date); EACH changes7 cues/dates and
+is a bounded sensitivity pilot. Reuse56 unchanged controls; replay7 dates.
+EN614-freeze.json is written before scoring. No other new family is opened.

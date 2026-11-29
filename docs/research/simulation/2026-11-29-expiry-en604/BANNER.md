@@ -1,6 +1,7 @@
-## EN609 outcome recorded in Dev
+## EN614 learning contrast frozen before money
 
-[EN609](research/simulation/2026-11-29-expiry-en604/EN609.md): Paired direction control shows useful conditional side relation; full-book economics remain fragile.
-3,824 modeled books/7,264 orders reconciled; verifier schema repair preserved
-separately, no score changed. Same-author checks; no external validator claim.
-Afternoon-only, no Production/runtime change, push or deployment.
+[Plan](research/simulation/2026-11-29-expiry-en604/EN614-plan.md): a fixed
+opposite-premium veto on expanded SENSEX CROSS. Primary NET is almost an
+alias(1 changed cue/date), so no money; EACH has7 changed cues/dates.
+Rules/data/counts frozen;56 unchanged date controls reused.5 tests pass.
+No new614 profit, live or Production change. Afternoon-only scope preserved.
