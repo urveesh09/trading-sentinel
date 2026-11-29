@@ -1,6 +1,17 @@
 # Verified navigation checkpoint — 2026-11-29
 
-## Latest planner handoff: Amendment A1, SENSEX direction before any S1 pricing
+## Latest tester handoff: EN582 SENSEX direction is SIGN_ONLY; the S1 line is closed for this round
+
+This supersedes the "next run" in the planner handoff below. Read the
+[checkpoint](../../research/simulation/2026-11-29-expiry-en582/CHECKPOINT.md),
+then [SENSEX.md](../../research/simulation/2026-11-29-expiry-en582/SENSEX.md).
+All three data gates passed. On 57 SENSEX cue dates T was +0.047, p .361, -0.003
+without the two largest dates and T_pb +0.058; exact paise reads the same. This
+is not SENSEX_PASS, so under A1 EN576-EN581, the EN582 money stage and EN583 are
+NOT_OPENED, no S1 order is priced and C1 stays sealed. It is not a falsification
+or a money result. family-validator: pending.
+
+## Planner handoff: Amendment A1, SENSEX direction before any S1 pricing
 
 This governs order and gates for EN576–EN583. Read
 [amendment A1](../../research/simulation/2026-11-29-expiry-en582-gate/README.md):

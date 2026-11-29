@@ -1,5 +1,10 @@
 # EN582 SENSEX direction stage: implementation plan slice
 
+**Status: steps 1-6 are done and step 7 awaits the validator.** All three gates
+passed. The one score is SIGN_ONLY under both readings, not SENSEX_PASS
+([SENSEX.md](SENSEX.md)). Nothing further is open in the S1 line for this round
+([CHECKPOINT.md](CHECKPOINT.md)).
+
 Tester: the controlling Claude session (claude-sonnet-5-5), acting as developer
 and tester at the owner's request. Started 2026-11-29 from Dev HEAD d07fdb42,
 branch codex/production-correction-hedge-p0.

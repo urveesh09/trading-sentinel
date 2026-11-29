@@ -1,3 +1,16 @@
+<!-- EN582_RESULT -->
+## 2026-11-29 research: EN582 SENSEX direction is SIGN_ONLY; the S1 line closes for this round
+
+On 57 SENSEX cue dates T was +0.047 (t 0.45), placebo p .361, -0.003 without the
+two largest dates and T_pb +0.058; exact paise reads the same. This is not
+SENSEX_PASS, so under amendment A1 EN576-EN583 are not opened, no S1 order is
+priced and the sealed cohort stays sealed. It is a direction result, not a
+falsification or a money result. A second calculation has no mismatch; 42
+engine, 31 earlier study and 8 new tests pass. Validation pending. No engine,
+runtime, setting or atlas change. Not pushed or deployed.
+[Report](research/simulation/2026-11-29-expiry-en582/SENSEX.md) and
+[checkpoint](research/simulation/2026-11-29-expiry-en582/CHECKPOINT.md).
+
 <!-- EN582_GATES -->
 ## 2026-11-29 research: EN582 count gate and stamp test (b) pass
 
