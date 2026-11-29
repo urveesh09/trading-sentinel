@@ -1,3 +1,8 @@
+<!-- EN611_ALIAS -->
+## EN611 recorded as an alias of normalized E03
+
+All 25 archived P21 cues sit inside E03's 37 at the same minute and side on all 76 NIFTY dates, so "P21 else E03" is the already scored normalized E03 book. Its extra entries are tail-dependent. Native paid-add integration was not built or scored.
+
 <!-- EN610_ACCEPT -->
 ## EN610 accepted as a registration with zero observations
 

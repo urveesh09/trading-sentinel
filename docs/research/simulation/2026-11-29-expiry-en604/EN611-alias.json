@@ -1,0 +1,25 @@
+{
+  "cue_totals": {
+    "dates": 76,
+    "e03_cues": 37,
+    "e03_only_cues": 12,
+    "p21_cues": 25,
+    "union_equals_e03_dates": 76
+  },
+  "disposition": "ALIAS_OF_NORMALIZED_E03",
+  "extra_net_paise": {
+    "0.25|1|0|0": 154648,
+    "0.25|1|0|1": 88060,
+    "0.25|1|500|1": 77440,
+    "3|3|500|1": 68144
+  },
+  "family": "EN611",
+  "limit": "Normalized one-lot archive identity; says nothing about native P21 paid adds",
+  "p21_cues_outside_e03": [],
+  "primary_a_buys": {
+    "e03": 25,
+    "p21": 18,
+    "p21_inside_e03": 18
+  },
+  "source_counts_sha256": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55"
+}
