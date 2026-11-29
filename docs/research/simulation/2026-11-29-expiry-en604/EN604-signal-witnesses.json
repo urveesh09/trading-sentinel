@@ -1,0 +1,53 @@
+{
+  "comparisons": 30,
+  "comparisons_with_a_signal": 28,
+  "family": "EN604",
+  "money_scored": false,
+  "original_receipt_all_witnesses_silent": true,
+  "planted_real_signal": [
+    {
+      "donor": "NIFTY-2024-10-31",
+      "guarded_returned_own": true,
+      "rule": "E032",
+      "unguarded_returned_donor_signal": true,
+      "victim": "NIFTY-2025-02-06"
+    },
+    {
+      "donor": "NIFTY-2024-10-31",
+      "guarded_returned_own": true,
+      "rule": "E03_ENV",
+      "unguarded_returned_donor_signal": true,
+      "victim": "NIFTY-2025-02-06"
+    }
+  ],
+  "scanned_dates": 23,
+  "scope": "Non-vacuous replacement for the witness-date comparison; bounded witnesses only",
+  "silent_dates_among_scanned": 17,
+  "still_unaudited": "Older date-by-date studies and the native P21 archive",
+  "witnesses": {
+    "NIFTY-2024-10-31": {
+      "E032": "70f1c6bdad2754d1af09999ef38e9d0be95153017b650889f7b3f936ecb9c33a",
+      "E03_ENV": "70f1c6bdad2754d1af09999ef38e9d0be95153017b650889f7b3f936ecb9c33a"
+    },
+    "NIFTY-2025-02-06": {
+      "E032": "21449ba1e52097a8ec0d10ee66d4fe01ed509befbed8b366dcc0ba72acfde705",
+      "E03_ENV": "f3ab9d4a4cb6fa6989de42fafe0a79d4e09bef7a700f30d67655603e7811aeb0"
+    },
+    "NIFTY-2026-02-17": {
+      "E032": "8b061e01c6dd87931e567696ae7b2cc88d6f35bd8cbc4678200200e176916182",
+      "E03_ENV": "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d"
+    },
+    "NIFTY-2026-02-24": {
+      "E032": "6e51f35c93848794a463c9b8c04422b165cedc32798ad72220175342b07646cb",
+      "E03_ENV": "6e51f35c93848794a463c9b8c04422b165cedc32798ad72220175342b07646cb"
+    },
+    "SENSEX-2025-08-26": {
+      "E032": "00bf2bce5331788c27f3fa5c283532e332a5f063f3490a60d2e40d6a05ebb08d",
+      "E03_ENV": "00bf2bce5331788c27f3fa5c283532e332a5f063f3490a60d2e40d6a05ebb08d"
+    },
+    "SENSEX-2026-01-22": {
+      "E032": "b82ecc3f80207cf0dface686645b6cfb3074262a093505fe2eb4cf63fb93e17d",
+      "E03_ENV": "65b0a3017e3ba543e30f97c8645faa4650718e3ee94cb3bc857d1d824e22a983"
+    }
+  }
+}

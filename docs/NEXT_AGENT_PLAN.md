@@ -1,3 +1,8 @@
+<!-- EN604_605_CHECK_REPAIR -->
+## EN604 isolation check repaired; EN605 checked cue by cue
+
+Correction: EN604's ten date-order comparisons used five silent dates (all arrays zero), so they could not detect leakage. The replacement uses six signalling witnesses (30 comparisons, 28 non-zero) and plants a real signal under another date's key: the unguarded call serves it, the guarded call does not. EN605: 39/39 cues rebuild from raw-row prefixes and vanish without their newest bar. No money, runtime or setting change.
+
 <!-- EN604_614_CHECKS -->
 ## EN604–614 resumed: causality, second reconstruction and open-analysis rules
 

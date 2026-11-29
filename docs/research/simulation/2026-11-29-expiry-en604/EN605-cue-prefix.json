@@ -1,0 +1,9 @@
+{
+  "confirmed_from_own_prefix": 39,
+  "cues": 39,
+  "family": "EN605",
+  "hidden_newest_bar_controls": 39,
+  "money_scored": false,
+  "scope": "Per-cue raw-row prefix and hidden-bar control",
+  "source_counts_sha256": "2aeb99b60d2fcd59ebf7e7bf8870d151ae716a3d5d9d5308a1453582f9dac872"
+}

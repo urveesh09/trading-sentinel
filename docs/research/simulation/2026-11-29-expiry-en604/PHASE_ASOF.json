@@ -1,0 +1,696 @@
+{
+  "availability_lag_seconds": 1,
+  "coverage_rule": "EN597: a bin needs the declared observed seconds",
+  "cues_matched": 39,
+  "dates": 13,
+  "episode_fates": {
+    "PHASE1": {
+      "EMITTED": 26
+    },
+    "PHASE2": {
+      "EMITTED": 10,
+      "EXPIRED_WITHOUT_INTENT": 16
+    },
+    "PHASE3": {
+      "EMITTED": 3,
+      "EXPIRED_WITHOUT_INTENT": 23
+    }
+  },
+  "family": "EN605",
+  "limit": "Observed one-second trade bins; not quote freshness or receipt times",
+  "scope": "Vote availability and second episode machine; no money",
+  "sessions": {
+    "NIFTY-2026-08-25": {
+      "PHASE1": [
+        {
+          "clock": 47391,
+          "episode_start": 47391,
+          "side": -1,
+          "spot": 24138.75,
+          "voters": [
+            {
+              "available": 47391,
+              "feature_end": 47390,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 52331,
+          "episode_start": 52331,
+          "side": 1,
+          "spot": 24200.8,
+          "voters": [
+            {
+              "available": 52331,
+              "feature_end": 52330,
+              "phase": 10
+            }
+          ]
+        },
+        {
+          "clock": 53301,
+          "episode_start": 53301,
+          "side": 1,
+          "spot": 24214.55,
+          "voters": [
+            {
+              "available": 53301,
+              "feature_end": 53300,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 53781,
+          "episode_start": 53781,
+          "side": 1,
+          "spot": 24240.5,
+          "voters": [
+            {
+              "available": 53781,
+              "feature_end": 53780,
+              "phase": 20
+            }
+          ]
+        }
+      ],
+      "PHASE2": [
+        {
+          "clock": 52341,
+          "episode_start": 52331,
+          "side": 1,
+          "spot": 24199.25,
+          "voters": [
+            {
+              "available": 52331,
+              "feature_end": 52330,
+              "phase": 10
+            },
+            {
+              "available": 52341,
+              "feature_end": 52340,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 53351,
+          "episode_start": 53301,
+          "side": 1,
+          "spot": 24218.35,
+          "voters": [
+            {
+              "available": 53351,
+              "feature_end": 53350,
+              "phase": 10
+            },
+            {
+              "available": 53301,
+              "feature_end": 53300,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 53791,
+          "episode_start": 53781,
+          "side": 1,
+          "spot": 24243.55,
+          "voters": [
+            {
+              "available": 53781,
+              "feature_end": 53780,
+              "phase": 20
+            },
+            {
+              "available": 53791,
+              "feature_end": 53790,
+              "phase": 30
+            }
+          ]
+        }
+      ],
+      "PHASE3": []
+    },
+    "NIFTY-2026-09-01": {
+      "PHASE1": [
+        {
+          "clock": 48051,
+          "episode_start": 48051,
+          "side": -1,
+          "spot": 24048.85,
+          "voters": [
+            {
+              "available": 48051,
+              "feature_end": 48050,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 49521,
+          "episode_start": 49521,
+          "side": -1,
+          "spot": 24028.1,
+          "voters": [
+            {
+              "available": 49521,
+              "feature_end": 49520,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 50161,
+          "episode_start": 50161,
+          "side": -1,
+          "spot": 23989.95,
+          "voters": [
+            {
+              "available": 50161,
+              "feature_end": 50160,
+              "phase": 0
+            }
+          ]
+        },
+        {
+          "clock": 50901,
+          "episode_start": 50901,
+          "side": -1,
+          "spot": 23967.9,
+          "voters": [
+            {
+              "available": 50901,
+              "feature_end": 50900,
+              "phase": 20
+            }
+          ]
+        }
+      ],
+      "PHASE2": [
+        {
+          "clock": 50181,
+          "episode_start": 50161,
+          "side": -1,
+          "spot": 23989.45,
+          "voters": [
+            {
+              "available": 50161,
+              "feature_end": 50160,
+              "phase": 0
+            },
+            {
+              "available": 50181,
+              "feature_end": 50180,
+              "phase": 20
+            }
+          ]
+        }
+      ],
+      "PHASE3": []
+    },
+    "NIFTY-2026-09-08": {
+      "PHASE1": [
+        {
+          "clock": 48591,
+          "episode_start": 48591,
+          "side": -1,
+          "spot": 23647.6,
+          "voters": [
+            {
+              "available": 48591,
+              "feature_end": 48590,
+              "phase": 50
+            }
+          ]
+        }
+      ],
+      "PHASE2": [],
+      "PHASE3": []
+    },
+    "NIFTY-2026-09-15": {
+      "PHASE1": [
+        {
+          "clock": 51321,
+          "episode_start": 51321,
+          "side": -1,
+          "spot": 23219.65,
+          "voters": [
+            {
+              "available": 51321,
+              "feature_end": 51320,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 51531,
+          "episode_start": 51531,
+          "side": -1,
+          "spot": 23205.9,
+          "voters": [
+            {
+              "available": 51531,
+              "feature_end": 51530,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 52751,
+          "episode_start": 52751,
+          "side": 1,
+          "spot": 23221.1,
+          "voters": [
+            {
+              "available": 52751,
+              "feature_end": 52750,
+              "phase": 10
+            }
+          ]
+        }
+      ],
+      "PHASE2": [
+        {
+          "clock": 51541,
+          "episode_start": 51531,
+          "side": -1,
+          "spot": 23206.35,
+          "voters": [
+            {
+              "available": 51541,
+              "feature_end": 51540,
+              "phase": 0
+            },
+            {
+              "available": 51531,
+              "feature_end": 51530,
+              "phase": 50
+            }
+          ]
+        }
+      ],
+      "PHASE3": [
+        {
+          "clock": 51571,
+          "episode_start": 51531,
+          "side": -1,
+          "spot": 23200.35,
+          "voters": [
+            {
+              "available": 51541,
+              "feature_end": 51540,
+              "phase": 0
+            },
+            {
+              "available": 51571,
+              "feature_end": 51570,
+              "phase": 30
+            },
+            {
+              "available": 51531,
+              "feature_end": 51530,
+              "phase": 50
+            }
+          ]
+        }
+      ]
+    },
+    "NIFTY-2026-09-22": {
+      "PHASE1": [
+        {
+          "clock": 48891,
+          "episode_start": 48891,
+          "side": 1,
+          "spot": 23344.95,
+          "voters": [
+            {
+              "available": 48891,
+              "feature_end": 48890,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 51481,
+          "episode_start": 51481,
+          "side": 1,
+          "spot": 23385.45,
+          "voters": [
+            {
+              "available": 51481,
+              "feature_end": 51480,
+              "phase": 0
+            }
+          ]
+        },
+        {
+          "clock": 51661,
+          "episode_start": 51661,
+          "side": 1,
+          "spot": 23393.95,
+          "voters": [
+            {
+              "available": 51661,
+              "feature_end": 51660,
+              "phase": 0
+            }
+          ]
+        }
+      ],
+      "PHASE2": [],
+      "PHASE3": []
+    },
+    "NIFTY-2026-09-29": {
+      "PHASE1": [
+        {
+          "clock": 49851,
+          "episode_start": 49851,
+          "side": 1,
+          "spot": 22661.1,
+          "voters": [
+            {
+              "available": 49851,
+              "feature_end": 49850,
+              "phase": 50
+            }
+          ]
+        }
+      ],
+      "PHASE2": [
+        {
+          "clock": 49861,
+          "episode_start": 49851,
+          "side": 1,
+          "spot": 22662.25,
+          "voters": [
+            {
+              "available": 49861,
+              "feature_end": 49860,
+              "phase": 0
+            },
+            {
+              "available": 49851,
+              "feature_end": 49850,
+              "phase": 50
+            }
+          ]
+        }
+      ],
+      "PHASE3": []
+    },
+    "NIFTY-2026-10-06": {
+      "PHASE1": [],
+      "PHASE2": [],
+      "PHASE3": []
+    },
+    "NIFTY-2026-10-13": {
+      "PHASE1": [
+        {
+          "clock": 47651,
+          "episode_start": 47651,
+          "side": 1,
+          "spot": 22555.9,
+          "voters": [
+            {
+              "available": 47651,
+              "feature_end": 47650,
+              "phase": 10
+            }
+          ]
+        },
+        {
+          "clock": 52641,
+          "episode_start": 52641,
+          "side": 1,
+          "spot": 22638.3,
+          "voters": [
+            {
+              "available": 52641,
+              "feature_end": 52640,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 53591,
+          "episode_start": 53591,
+          "side": 1,
+          "spot": 22694.05,
+          "voters": [
+            {
+              "available": 53591,
+              "feature_end": 53590,
+              "phase": 10
+            }
+          ]
+        }
+      ],
+      "PHASE2": [
+        {
+          "clock": 52671,
+          "episode_start": 52641,
+          "side": 1,
+          "spot": 22642.45,
+          "voters": [
+            {
+              "available": 52641,
+              "feature_end": 52640,
+              "phase": 20
+            },
+            {
+              "available": 52671,
+              "feature_end": 52670,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 53601,
+          "episode_start": 53591,
+          "side": 1,
+          "spot": 22696.65,
+          "voters": [
+            {
+              "available": 53591,
+              "feature_end": 53590,
+              "phase": 10
+            },
+            {
+              "available": 53601,
+              "feature_end": 53600,
+              "phase": 20
+            }
+          ]
+        }
+      ],
+      "PHASE3": [
+        {
+          "clock": 53611,
+          "episode_start": 53591,
+          "side": 1,
+          "spot": 22698.4,
+          "voters": [
+            {
+              "available": 53591,
+              "feature_end": 53590,
+              "phase": 10
+            },
+            {
+              "available": 53601,
+              "feature_end": 53600,
+              "phase": 20
+            },
+            {
+              "available": 53611,
+              "feature_end": 53610,
+              "phase": 30
+            }
+          ]
+        }
+      ]
+    },
+    "NIFTY-2026-10-19": {
+      "PHASE1": [],
+      "PHASE2": [],
+      "PHASE3": []
+    },
+    "NIFTY-2026-10-27": {
+      "PHASE1": [
+        {
+          "clock": 46821,
+          "episode_start": 46821,
+          "side": -1,
+          "spot": 22778.15,
+          "voters": [
+            {
+              "available": 46821,
+              "feature_end": 46820,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 47871,
+          "episode_start": 47871,
+          "side": -1,
+          "spot": 22713.45,
+          "voters": [
+            {
+              "available": 47871,
+              "feature_end": 47870,
+              "phase": 50
+            }
+          ]
+        }
+      ],
+      "PHASE2": [],
+      "PHASE3": []
+    },
+    "SENSEX-2026-09-24": {
+      "PHASE1": [],
+      "PHASE2": [],
+      "PHASE3": []
+    },
+    "SENSEX-2026-10-01": {
+      "PHASE1": [
+        {
+          "clock": 47331,
+          "episode_start": 47331,
+          "side": 1,
+          "spot": 71801.45,
+          "voters": [
+            {
+              "available": 47331,
+              "feature_end": 47330,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 51221,
+          "episode_start": 51221,
+          "side": 1,
+          "spot": 71504.09,
+          "voters": [
+            {
+              "available": 51221,
+              "feature_end": 51220,
+              "phase": 40
+            }
+          ]
+        }
+      ],
+      "PHASE2": [
+        {
+          "clock": 47341,
+          "episode_start": 47331,
+          "side": 1,
+          "spot": 71795.39,
+          "voters": [
+            {
+              "available": 47341,
+              "feature_end": 47340,
+              "phase": 0
+            },
+            {
+              "available": 47331,
+              "feature_end": 47330,
+              "phase": 50
+            }
+          ]
+        },
+        {
+          "clock": 51231,
+          "episode_start": 51221,
+          "side": 1,
+          "spot": 71491.15,
+          "voters": [
+            {
+              "available": 51221,
+              "feature_end": 51220,
+              "phase": 40
+            },
+            {
+              "available": 51231,
+              "feature_end": 51230,
+              "phase": 50
+            }
+          ]
+        }
+      ],
+      "PHASE3": [
+        {
+          "clock": 51241,
+          "episode_start": 51221,
+          "side": 1,
+          "spot": 71488.47,
+          "voters": [
+            {
+              "available": 51241,
+              "feature_end": 51240,
+              "phase": 0
+            },
+            {
+              "available": 51221,
+              "feature_end": 51220,
+              "phase": 40
+            },
+            {
+              "available": 51231,
+              "feature_end": 51230,
+              "phase": 50
+            }
+          ]
+        }
+      ]
+    },
+    "SENSEX-2026-10-08": {
+      "PHASE1": [
+        {
+          "clock": 49821,
+          "episode_start": 49821,
+          "side": -1,
+          "spot": 71576.85,
+          "voters": [
+            {
+              "available": 49821,
+              "feature_end": 49820,
+              "phase": 20
+            }
+          ]
+        },
+        {
+          "clock": 52751,
+          "episode_start": 52751,
+          "side": 1,
+          "spot": 71594.04,
+          "voters": [
+            {
+              "available": 52751,
+              "feature_end": 52750,
+              "phase": 10
+            }
+          ]
+        },
+        {
+          "clock": 53361,
+          "episode_start": 53361,
+          "side": -1,
+          "spot": 71501.11,
+          "voters": [
+            {
+              "available": 53361,
+              "feature_end": 53360,
+              "phase": 20
+            }
+          ]
+        }
+      ],
+      "PHASE2": [],
+      "PHASE3": []
+    }
+  },
+  "source_counts_sha256": "2aeb99b60d2fcd59ebf7e7bf8870d151ae716a3d5d9d5308a1453582f9dac872"
+}
