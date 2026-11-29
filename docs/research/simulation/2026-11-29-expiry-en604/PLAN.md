@@ -26,4 +26,7 @@ Report limits of one-lot trade-bar proxies and same-author checks separately.
 
 Rollout: none; no settings/migration, push or deployment. Rollback research
 commits only. Do not alter old freezes to pass new checks. Current status:
-amendment/implementation plan prepared, no new source count or money scored.
+EN604 bounded audit completed; phase source counts computed and awaiting
+their family acceptance note. No monetary score. Shared-engine opt-in
+entry/management-clock extension passed52 tests and both archive/raw default
+parities, and will be committed separately before money uses it.

@@ -1,0 +1,40 @@
+{
+  "blocked_before_data": [
+    "NIFTY-2026-11-23",
+    "SENSEX-2026-11-19"
+  ],
+  "comparisons": 10,
+  "deterministic_collision_exposed": true,
+  "exception_cleanup": true,
+  "family": "EN604",
+  "money_scored": false,
+  "old_studies_not_globally_certified": true,
+  "prior_receipts": {
+    "EN596-cache.json": "86efce6a44d55032e3bee9592cc61c281a836bc7909e95c400f7df2c3017e9fe",
+    "table-parity.json": "ed31b4fef33712d113b59b2a7d657e68a6b1fed3133b7527ab8cf9e257e8e340"
+  },
+  "scope": "Bounded direction/cache mechanics, not all historical results",
+  "scope_restored_correct_array": true,
+  "witness_dates": {
+    "NIFTY-2024-10-03": [
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d",
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d"
+    ],
+    "NIFTY-2025-01-09": [
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d",
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d"
+    ],
+    "NIFTY-2026-01-06": [
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d",
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d"
+    ],
+    "SENSEX-2025-07-29": [
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d",
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d"
+    ],
+    "SENSEX-2026-01-01": [
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d",
+      "1d3cbfc1cf0724d7faa5c9cd5dbfbe9d2388f140bfd5b3ed7a3a973983026d9d"
+    ]
+  }
+}
