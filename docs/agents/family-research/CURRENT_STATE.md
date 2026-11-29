@@ -1,3 +1,15 @@
+## Latest tester handoff: EN594–EN603 delivered (no validator, owner waived)
+
+[Report](../../research/simulation/2026-11-29-expiry-en594/REPORT.md) and [checkpoint](../../research/simulation/2026-11-29-expiry-en594/CHECKPOINT.md). NIFTY E03.2
+silence starts in the signal rule, not in contract choice or money. Setups
+depend heavily on minute boundaries (EN597). The morning clone (EN598) is a
+fragile lead carried by 12 trades in 2026 12:00–13:00; 2024–25 lost. Staged
+trend memory (EN599) rejected. SENSEX CROSS holds a Rs 1,250 limit inside the
+signal; EN166 history argues against removing it on counts. EN600 and EN602
+not opened; EN603 synthetic: parent-first does not preserve parent purchases.
+An id-keyed research cache can pass signals between dates. Dev only; nothing
+pushed or deployed. The next step is the owner's.
+
 ## Latest planner handoff: EN594–EN603 investigate inactivity before more entries
 
 [Proposal](../../research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md)

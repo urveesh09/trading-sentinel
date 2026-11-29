@@ -1,3 +1,8 @@
+<!-- EN594_603_DELIVERY -->
+## EN594-603 delivered (Dev research; no validator, owner waived)
+
+[Report](research/simulation/2026-11-29-expiry-en594/REPORT.md) and [checkpoint](research/simulation/2026-11-29-expiry-en594/CHECKPOINT.md). Silence starts in the signal rule; setups depend on minute boundaries; the morning clone is a fragile lead; staged trend memory loses; SENSEX CROSS holds a cost limit inside the signal; a fallback can displace parent buys. 14/47/8 tests pass; money rebuilt a second way with 0 mismatches. No runtime, engine or Production change; not pushed.
+
 <!-- EN598_COVERAGE_BLOCKED -->
 ## EN598 2026-morning completion blocked at parity (no price)
 

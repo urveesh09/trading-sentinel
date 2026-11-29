@@ -1,3 +1,9 @@
+## EN594–EN603 results (2026-11-29)
+
+[Report](../../research/simulation/2026-11-29-expiry-en594/REPORT.md). Do not relax efficiency, add minute offsets or remove
+the SENSEX CROSS limit on the strength of counts. 12:00–13:00 is only a
+hypothesis for fresh dates. The proposal section below is superseded.
+
 ## Next proposal: EN594–EN603, not new results
 
 [Inactivity-first plan](../../research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md)
@@ -85,6 +91,7 @@ found that many "missing" dates existed and the source could not read them.
 | EN564–573 | Shared engine across 42 NIFTY dates; per-intent deadline; independent checks caught a sale-fee reserve and two support-gate errors; the registered 480s index move at every cue was the most useful output | Every broad-date continuation lost (retest −₹16,675 / −₹13,491, first break, rolling, directional change, morning, midday, all-day); stall exits hurt identical buys; the opposite arm's gain was concentrated; EN570 only three dates; SENSEX unsupported | Report registered diagnostics, not only money. A required 1s index silently dropped 104 NIFTY 2024–25 expiries |
 | EN574–575 | **Tested, validator PASS.** Parity underlying U=K+CE−PE reads the 2024–25 expiries and reproduces the S1 witness exactly (692 breaks, 490 returns, 213 counter-day) | S1 mined from 42 2026 dates (T +0.453) shrank to +0.205 on 41 unseen dates: p .177, −0.004 without the two largest, near zero from 2024-11-20. SIGN_ONLY. A planner float-tie defect and one sealed date copied under the wrong label were found | Direction before money paid off: no pricing was spent on a weak read |
 | EN576–583 | **EN582 direction tested, validator PASS; SIGN_ONLY.** [Result](../../research/simulation/2026-11-29-expiry-en582/SENSEX.md): T+.047, p.361, −.003 without two dates | No SENSEX_PASS; NIFTY down-probe subgroup reverses on SENSEX. EN576–581, EN582 money and EN583 are closed/unrun, not losing money results | Accept S1 closure for this round; C1 stays sealed. No horizon/side rescue |
+| EN594–603 | **Tested by the controlling session; no validator.** Counts on the whole day, every predicate judged separately, boundary-offset sampling, frozen morning and staged-entry money with a second reconstruction | Silence is the signal rule (53/76 NIFTY), not expression. Morning clone: +₹8,274 / +₹1,995 but −₹4,836 without two best dates under stress; profit is 12 trades 2026 12:00–13:00, 2024–25 lost. Staged trend memory loses (1-minute inert). Moving minute boundaries: 27 setups against 7, 16 seen at one offset only. SENSEX CROSS ₹1,250 in-signal limit explains 51 of 57 silent dates but belongs to an EN166 variant that failed NIFTY | Check whether a setup survives boundary offsets before trusting it. Parent-first priority does not preserve parent purchases. Wrap research-signal calls in a cache scope. Check that an archive holds the option chain, not just rows |
 
 ## Do not repeat without new evidence
 

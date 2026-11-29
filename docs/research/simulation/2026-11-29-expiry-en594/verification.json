@@ -1,0 +1,88 @@
+{
+  "committed_outputs": {
+    "EN594-results.json": "2444cf66b2be3ce11b7c01f757faafc573235b05db67ba1a1724cf25a8dc40ea",
+    "EN595-results.json": "0f0d72be352a2949b16a17dd3c5e677ed8396032d6f2c371876b3848470d7b93",
+    "EN596-cache.json": "86efce6a44d55032e3bee9592cc61c281a836bc7909e95c400f7df2c3017e9fe",
+    "EN596-cross.json": "c87055b79af717aa2343250c2dde143e13665d4ee114153088e72941c0a19faf",
+    "EN596-table-results.json": "3a9ab527e2e7bd913678adcba34f8035e873b376a978cf90c12067df3c983ec3",
+    "EN597-parity.json": "92113468ffcb81392a87d4e628586edfcd2dcee428b641aeec84c65fe71f13f8",
+    "EN597-results.json": "358c0327507771ec2bc1e65114a7c2ad2e9bd45da329cbd92c3ef382044ff560",
+    "EN598-599-counts.json": "c088afc7639860a9833bfbff5802d8c2023c527086c91897d669e69d80c1956f",
+    "EN598-599-results.json": "f7f8afa8d4d52bf764d55e7b3593d28b12bfac34ccb197de78d0c07039e57634",
+    "EN599-overlap306.json": "5a769c02b32e0258fcb07a07e1367f452969325cbbf8bfa871357cd9c046df4b",
+    "EN600-results.json": "7d5777c228ffdffaa727be7cc62bcf018794fff5d4f2189183cc0f94197261bd",
+    "EN601-results.json": "ee5a20adfa8bc515b37f47efac26668a0e05f3ed2ba92330ac24d9c30d1d4501",
+    "EN602-results.json": "3cdf02568f9340c861b1323f2c3d238d863da298a3c2919c0ec8446030928afe",
+    "EN603-results.json": "b6ec43056af6abad72023e2ddeb27c4eda48c02f5669492f6082eece783393b0",
+    "entries-freeze.json": "ca8dda2a008eb3b2715c6d058b00912db74529f767b557da89bb984db7855269",
+    "entries-parity.json": "c42267149eecee3dd008d677d2a6e8d1bcbbb30c7100d35b67e29876bdf7276f",
+    "morning-coverage-parity.json": "f8d48957fc4444a6002044a167b2c3785831f2fea0d319d84e82148e38955543",
+    "recompute-entries.json": "baaafeaeecc825a63738909b30ef091feda3b90cfbe4e5ad83224f0f33b46dd8",
+    "table-parity.json": "ed31b4fef33712d113b59b2a7d657e68a6b1fed3133b7527ab8cf9e257e8e340"
+  },
+  "en584_changes_since_3455c994": "none",
+  "engine_changes_since_596a96e3": "none",
+  "entry_freeze": {
+    "commit": "0d1713d9",
+    "sha256": "ca8dda2a008eb3b2715c6d058b00912db74529f767b557da89bb984db7855269",
+    "still_binds_at_delivery": true
+  },
+  "harness_parity": {
+    "books": 1216,
+    "dates": 76,
+    "orders": 800
+  },
+  "local_archive": {
+    "entry_books": {
+      "files": 152,
+      "sha256_over_sorted_name_and_hash": "d3234895f9e28e61de532fc431b8ef4c94732718f0a197ed0f866e49aa4ac1f3"
+    },
+    "note": "git-ignored; rebuild with the commands in CHECKPOINT.md",
+    "rejected_table_stale_cache": "e9badca107c44c9543b5532d060f72df4a9ae62fcbf9cda8022f06479d6e5610",
+    "table594_json": "96755f266eaedb126bc9341e2ddc8c85fc03d61240eff98678f9c8af4aed1061"
+  },
+  "not_rerun": {
+    "EN596-cache.json": "collision count depends on memory layout",
+    "morning-coverage-parity.json": "added after the rerun pass"
+  },
+  "predicate_parity": {
+    "all_pass_or_direction_mismatch": 0,
+    "clocks": 52125,
+    "e032_removed_by_option_coverage_mask": 2,
+    "e03_removed_by_option_coverage_mask": 2,
+    "er_or_atr_mismatch_on_passes": 0,
+    "first_refusal_mismatch": 0,
+    "original_window_mismatch": 0,
+    "vec_e032_unmasked_vs_pure_mismatch": 0,
+    "vec_env_unmasked_vs_pure_mismatch": 0
+  },
+  "rerun_byte_identical": [
+    "table-parity.json",
+    "EN594-results.json",
+    "EN595-results.json",
+    "EN596-table-results.json",
+    "EN596-cross.json",
+    "EN597-parity.json",
+    "EN597-results.json",
+    "EN598-599-counts.json",
+    "EN600-results.json",
+    "EN601-results.json",
+    "EN602-results.json",
+    "EN603-results.json",
+    "recompute-entries.json",
+    "_local/table594.json"
+  ],
+  "scope": "EN594-EN603 Dev research; developed and checked by the same session; no validator (owner waived)",
+  "second_reconstruction": {
+    "books": 3648,
+    "mismatching_books": 0,
+    "orders": 2848,
+    "planted_one_paisa_change_detected": true
+  },
+  "tests": {
+    "en584": 8,
+    "result": "all passed",
+    "shared_engine": 47,
+    "study_test_594": 14
+  }
+}

@@ -1,3 +1,9 @@
+## EN594–EN603 delivered (2026-11-29)
+
+[Report](../../research/simulation/2026-11-29-expiry-en594/REPORT.md). EN598 morning is a fragile lead; EN599 rejected;
+EN600 and EN602 not opened; EN603 synthetic only. Read the cache rule in the
+[checkpoint](../../research/simulation/2026-11-29-expiry-en594/CHECKPOINT.md) before reusing research signal code.
+
 ## Inactivity-first continuation: EN594–EN603 (planning only)
 
 Read the [proposal](../../research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md)
