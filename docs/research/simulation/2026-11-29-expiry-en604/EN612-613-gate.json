@@ -1,0 +1,81 @@
+{
+  "EN612": "NOT_OPENED_NO_ELIGIBLE_AUXILIARY",
+  "EN613": "NOT_OPENED_DEPENDENCY",
+  "candidates": {
+    "EN606": {
+      "checks": {
+        "at_least_three_funded_dates": true,
+        "no_unresolved_lots": true,
+        "positive_in_both_fills_and_plus5": false,
+        "positive_without_two_best_dates": false
+      },
+      "funded_dates": 3,
+      "index": "NIFTY",
+      "nets": {
+        "0.25|1|0|0": -274311,
+        "0.25|1|0|1": -334696,
+        "0.25|1|500|1": -338696
+      },
+      "passes": false,
+      "source": "PHASE2",
+      "unresolved": 0,
+      "without_best_two": {
+        "0.25|1|0|0": -160151,
+        "0.25|1|0|1": -160151,
+        "0.25|1|500|1": -161151
+      }
+    },
+    "EN608": {
+      "checks": {
+        "at_least_three_funded_dates": true,
+        "no_unresolved_lots": true,
+        "positive_in_both_fills_and_plus5": false,
+        "positive_without_two_best_dates": false
+      },
+      "funded_dates": 50,
+      "index": "SENSEX",
+      "nets": {
+        "0.25|1|0|0": 953792,
+        "0.25|1|0|1": -494122,
+        "0.25|1|500|1": -592809
+      },
+      "passes": false,
+      "source": "CROSS_OPEN",
+      "unresolved": 0,
+      "without_best_two": {
+        "0.25|1|0|0": 252237,
+        "0.25|1|0|1": -1050371,
+        "0.25|1|500|1": -1144058
+      }
+    },
+    "EN611": {
+      "checks": {
+        "at_least_three_funded_dates": true,
+        "no_unresolved_lots": true,
+        "positive_in_both_fills_and_plus5": true,
+        "positive_without_two_best_dates": false
+      },
+      "funded_dates": 7,
+      "index": "NIFTY",
+      "nets": {
+        "0.25|1|0|0": 154648,
+        "0.25|1|0|1": 88060,
+        "0.25|1|500|1": 77440
+      },
+      "passes": false,
+      "source": "E03_ONLY_NORMALIZED_COMPLEMENT",
+      "unresolved": 0,
+      "without_best_two": {
+        "0.25|1|0|0": -1104,
+        "0.25|1|0|1": -63882,
+        "0.25|1|500|1": -72502
+      }
+    }
+  },
+  "en611_sha256": "d69ad90f397fa40af3c86c96dd9bb25e730e3e51be9cb24dc0f4a4449f974715",
+  "family": "EN612/EN613",
+  "money_sha256": "8403100acab986e1c9ce604b40e817000fedcb26a08a0a5c3f608bb615688ab5",
+  "new_money_scored": false,
+  "opened_by": [],
+  "rule": "Proposal opening gate applied to saved receipts; no combined book was run"
+}

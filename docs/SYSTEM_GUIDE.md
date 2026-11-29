@@ -1,3 +1,8 @@
+<!-- EN612_613_NOT_OPENED -->
+## EN612 and EN613 recorded as not opened
+
+No extra source passed the registered gate (EN606 fails both fills; SENSEX CROSS fails strict fills; the E03 extras fail without their two best dates), so no combined wallet (EN612) and no carried-cash path (EN613) was run. All reported totals remain separate one-day books. No collision frequency or compounding claim exists.
+
 <!-- EN611_ALIAS -->
 ## EN611 recorded as an alias of normalized E03
 
