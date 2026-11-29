@@ -1,3 +1,8 @@
+<!-- EN603_SYNTHETIC -->
+## EN603 synthetic preservation boundary
+
+[EN603](research/simulation/2026-11-29-expiry-en594/EN603.md) (synthetic only): parent-first on ties does not preserve parent purchases; a fallback can displace them through loss allowance, the single slot, a pending or unsellable position or the six-order limit. A full parent reservation leaves a fallback nothing before the parent cutoff.
+
 <!-- EN600_EN602 -->
 ## EN600-EN602 expression, paid ledger and fallback gate
 

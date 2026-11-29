@@ -1,0 +1,350 @@
+{
+  "cases": [
+    {
+      "auxiliary_realized_a_loss": true,
+      "case": "early_auxiliary_loss_then_full_size_parent",
+      "parent_alone": {
+        "net": -7190,
+        "parent_orders": [
+          [
+            830,
+            "BUY",
+            910325
+          ],
+          [
+            839,
+            "SELL",
+            909675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": false,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 2,
+        "net": -37951,
+        "open_lots": 0,
+        "parent_orders": [],
+        "refusals": {
+          "SIZE_CASH_OR_LIMIT": 1
+        }
+      },
+      "what_it_shows": "A small auxiliary loss leaves too little allowance for a parent needing nearly all of it"
+    },
+    {
+      "auxiliary_realized_a_loss": true,
+      "case": "early_auxiliary_loss_then_small_parent",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            830,
+            "BUY",
+            130325
+          ],
+          [
+            839,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": true,
+      "shared": {
+        "attempts": 2,
+        "auxiliary_orders": 2,
+        "net": -43581,
+        "open_lots": 0,
+        "parent_orders": [
+          [
+            830,
+            "BUY",
+            130325
+          ],
+          [
+            839,
+            "SELL",
+            129675
+          ]
+        ],
+        "refusals": {}
+      },
+      "what_it_shows": "The same loss displaces nothing when the parent is small"
+    },
+    {
+      "auxiliary_realized_a_loss": true,
+      "case": "late_parent_after_auxiliary_loss",
+      "parent_alone": {
+        "net": -7190,
+        "parent_orders": [
+          [
+            899,
+            "BUY",
+            910325
+          ],
+          [
+            908,
+            "SELL",
+            909675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": false,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 2,
+        "net": -37951,
+        "open_lots": 0,
+        "parent_orders": [],
+        "refusals": {
+          "SIZE_CASH_OR_LIMIT": 1
+        }
+      },
+      "what_it_shows": "The parent's last possible minute is affected the same way"
+    },
+    {
+      "auxiliary_realized_a_loss": true,
+      "case": "parent_while_auxiliary_open",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            803,
+            "BUY",
+            130325
+          ],
+          [
+            812,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": false,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 2,
+        "net": -5500,
+        "open_lots": 0,
+        "parent_orders": [],
+        "refusals": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1
+        }
+      },
+      "what_it_shows": "One campaign slot: the parent cue is lost while the auxiliary is held"
+    },
+    {
+      "auxiliary_realized_a_loss": true,
+      "case": "auxiliary_sale_pending",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            830,
+            "BUY",
+            130325
+          ],
+          [
+            839,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": false,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 2,
+        "net": -5500,
+        "open_lots": 0,
+        "parent_orders": [],
+        "refusals": {
+          "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 1
+        }
+      },
+      "what_it_shows": "An unfilled sale keeps the slot until a later trade exists"
+    },
+    {
+      "auxiliary_realized_a_loss": false,
+      "case": "auxiliary_market_unavailable",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            830,
+            "BUY",
+            130325
+          ],
+          [
+            839,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": false,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 1,
+        "net": 0,
+        "open_lots": 1,
+        "parent_orders": [],
+        "refusals": {
+          "UNRESOLVED_EXIT": 1
+        }
+      },
+      "what_it_shows": "A position that can never be sold blocks every later parent order"
+    },
+    {
+      "auxiliary_realized_a_loss": false,
+      "case": "six_auxiliary_nonfills",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            830,
+            "BUY",
+            130325
+          ],
+          [
+            839,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": false,
+      "shared": {
+        "attempts": 6,
+        "auxiliary_orders": 0,
+        "net": 0,
+        "open_lots": 0,
+        "parent_orders": [],
+        "refusals": {
+          "ENTRY_NONFILL": 6
+        }
+      },
+      "what_it_shows": "Unfilled auxiliary orders spend the six shared buy intents"
+    },
+    {
+      "auxiliary_realized_a_loss": false,
+      "case": "same_minute_tie",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            800,
+            "BUY",
+            130325
+          ],
+          [
+            809,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": true,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 0,
+        "net": -5630,
+        "open_lots": 0,
+        "parent_orders": [
+          [
+            800,
+            "BUY",
+            130325
+          ],
+          [
+            809,
+            "SELL",
+            129675
+          ]
+        ],
+        "refusals": {}
+      },
+      "what_it_shows": "At one decision minute the parent's cue is taken"
+    },
+    {
+      "auxiliary_realized_a_loss": false,
+      "case": "no_auxiliary_cue",
+      "parent_alone": {
+        "net": -5630,
+        "parent_orders": [
+          [
+            800,
+            "BUY",
+            130325
+          ],
+          [
+            809,
+            "SELL",
+            129675
+          ]
+        ]
+      },
+      "parent_orders_unchanged": true,
+      "shared": {
+        "attempts": 1,
+        "auxiliary_orders": 0,
+        "net": -5630,
+        "open_lots": 0,
+        "parent_orders": [
+          [
+            800,
+            "BUY",
+            130325
+          ],
+          [
+            809,
+            "SELL",
+            129675
+          ]
+        ],
+        "refusals": {}
+      },
+      "what_it_shows": "Control: without auxiliary cues the shared book is the parent book"
+    }
+  ],
+  "changed_parent_orders": [
+    "early_auxiliary_loss_then_full_size_parent",
+    "late_parent_after_auxiliary_loss",
+    "parent_while_auxiliary_open",
+    "auxiliary_sale_pending",
+    "auxiliary_market_unavailable",
+    "six_auxiliary_nonfills"
+  ],
+  "family": "EN603",
+  "ledger": {
+    "partial_auxiliary_sale": {
+      "amounts": {
+        "exit_reserve": 2360,
+        "free": 2895306,
+        "gross_lot_loss": 36122,
+        "loss": 36122,
+        "open_cost": 66212,
+        "pending": 0,
+        "pending_exit": 0,
+        "used": 104694
+      },
+      "parent_can_open_second_campaign": false
+    },
+    "strict_reservation": {
+      "amounts": {
+        "exit_reserve": 0,
+        "free": 2000000,
+        "gross_lot_loss": 0,
+        "loss": 0,
+        "open_cost": 0,
+        "pending": 997640,
+        "pending_exit": 2360,
+        "used": 1000000
+      },
+      "auxiliary_can_buy_cheapest_lot": false,
+      "meaning": "Reserving the parent's full allowance leaves the auxiliary nothing"
+    }
+  },
+  "stage": "SYNTHETIC ONLY: no auxiliary qualified, so no real combined book",
+  "wallet": "Rs 30,000 own cash; Rs 10,000 shared session allowance; one open campaign; six buy intents"
+}
