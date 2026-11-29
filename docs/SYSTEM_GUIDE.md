@@ -1,3 +1,8 @@
+<!-- EN616_RESULTS -->
+## EN616 spread measurement: results (2026-11-29, Dev only)
+
+[Report](research/simulation/2026-11-29-expiry-en615/EN616.md): displayed half-spread H75 is 1.0 tick NIFTY and 3.5 ticks SENSEX, so the marks stay at the floors (**NIFTY 6, SENSEX 20**). It measures displayed quotes once a minute, not the price move before an order arrives. Second implementation: 0 mismatches. Not validated; nothing live, pushed or deployed.
+
 <!-- EN616_FREEZE -->
 ## EN616 spread measurement: frozen (2026-11-29, Dev only)
 

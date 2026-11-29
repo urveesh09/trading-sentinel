@@ -1,0 +1,550 @@
+{
+  "family": "EN616",
+  "freeze_sha256": "703924713b839a973a1160288dea1038d3fad13b2e93ca1c570386aa6802d261",
+  "indices": {
+    "NIFTY": {
+      "by_date": {
+        "2026-09-15": {
+          "counted": 635,
+          "lot": 65,
+          "minute_without_future_price": 14,
+          "minutes_used": 106,
+          "missing": 1,
+          "selected": 636
+        },
+        "2026-09-22": {
+          "counted": 624,
+          "lot": 65,
+          "minute_without_future_price": 14,
+          "minute_without_synthetic_forward": 1,
+          "minutes_used": 105,
+          "missing": 6,
+          "selected": 630
+        },
+        "2026-09-29": {
+          "counted": 636,
+          "lot": 65,
+          "minute_without_future_price": 14,
+          "minutes_used": 106,
+          "selected": 636
+        },
+        "2026-10-06": {
+          "counted": 702,
+          "lot": 65,
+          "minute_without_future_price": 3,
+          "minutes_used": 117,
+          "selected": 702
+        },
+        "2026-10-13": {
+          "counted": 720,
+          "lot": 65,
+          "minutes_used": 120,
+          "selected": 720
+        },
+        "2026-10-19": {
+          "counted": 702,
+          "lot": 65,
+          "minute_without_future_price": 1,
+          "minute_without_synthetic_forward": 2,
+          "minutes_used": 117,
+          "selected": 702
+        },
+        "2026-10-27": {
+          "counted": 720,
+          "lot": 65,
+          "minutes_used": 120,
+          "selected": 720
+        },
+        "2026-11-03": {
+          "counted": 720,
+          "lot": 65,
+          "minutes_used": 120,
+          "selected": 720
+        },
+        "2026-11-09": {
+          "counted": 720,
+          "lot": 65,
+          "minutes_used": 120,
+          "selected": 720
+        }
+      },
+      "by_premium_band": {
+        "0-20": {
+          "half": {
+            "H50": 0.025000000000000355,
+            "H75": 0.04999999999999982,
+            "H90": 0.05000000000000071
+          },
+          "median_half_over_mid": 0.0024096385542169015,
+          "snapshots": 951
+        },
+        "100-200": {
+          "half": {
+            "H50": 0.14999999999999858,
+            "H75": 0.15000000000000568,
+            "H90": 0.16500000000000484
+          },
+          "median_half_over_mid": 0.0014354066985646477,
+          "snapshots": 5
+        },
+        "20-50": {
+          "half": {
+            "H50": 0.05000000000000071,
+            "H75": 0.05000000000000071,
+            "H90": 0.07499999999999929
+          },
+          "median_half_over_mid": 0.0015479876160990934,
+          "snapshots": 2821
+        },
+        "200+": {
+          "half": null,
+          "median_half_over_mid": null,
+          "snapshots": 0
+        },
+        "50-100": {
+          "half": {
+            "H50": 0.07500000000000284,
+            "H75": 0.10000000000000142,
+            "H90": 0.125
+          },
+          "median_half_over_mid": 0.0012953367875647855,
+          "snapshots": 2402
+        }
+      },
+      "counts": {
+        "counted": 6179,
+        "minute_without_future_price": 46,
+        "minute_without_synthetic_forward": 3,
+        "minutes_used": 1031,
+        "missing": 7,
+        "selected": 6186
+      },
+      "date_median_half": {
+        "2026-09-15": 0.05000000000000071,
+        "2026-09-22": 0.05000000000000071,
+        "2026-09-29": 0.05000000000000071,
+        "2026-10-06": 0.05000000000000071,
+        "2026-10-13": 0.05000000000000071,
+        "2026-10-19": 0.05000000000000071,
+        "2026-10-27": 0.05000000000000071,
+        "2026-11-03": 0.05000000000000071,
+        "2026-11-09": 0.07499999999999929
+      },
+      "depth_lots": {
+        "median_ask": 27.0,
+        "median_bid": 28.0,
+        "share_with_one_lot_both_sides": 1.0,
+        "snapshots": 6179
+      },
+      "excluded_share_of_selected": 0.001131587455544758,
+      "gate": {
+        "counted_snapshots": 6179,
+        "dates": 9,
+        "need": {
+          "dates": 5,
+          "snapshots": 200
+        },
+        "passed": true,
+        "structure_problems": {}
+      },
+      "half_rupees_over_date_medians": {
+        "H50": 0.05000000000000071,
+        "H75": 0.05000000000000071,
+        "H90": 0.05500000000000043
+      },
+      "half_rupees_pooled": {
+        "H50": 0.05000000000000071,
+        "H75": 0.07500000000000284,
+        "H90": 0.10000000000000142
+      },
+      "half_ticks_over_date_medians": {
+        "H50": 1.0000000000000142,
+        "H75": 1.0000000000000142,
+        "H90": 1.1000000000000085
+      },
+      "mark": {
+        "basis": "FLOOR",
+        "floor": 6,
+        "from_measurement": 2,
+        "mark": 6
+      },
+      "median_half_over_mid": 0.0014492753623187582,
+      "median_mid": 40.55,
+      "near_cue": {
+        "counted": 9,
+        "cues_on_quote_dates": 10,
+        "half": {
+          "H50": 0.05000000000000071,
+          "H75": 0.07499999999999929,
+          "H90": 0.07999999999999902
+        },
+        "median_mid": 47.575,
+        "states": {
+          "counted": 9,
+          "missing": 1
+        }
+      }
+    },
+    "SENSEX": {
+      "by_date": {
+        "2026-09-10": {
+          "counted": 618,
+          "lot": 20,
+          "minute_without_future_price": 15,
+          "minutes_used": 105,
+          "missing": 12,
+          "selected": 630
+        },
+        "2026-09-17": {
+          "counted": 630,
+          "lot": 20,
+          "minute_without_future_price": 15,
+          "minutes_used": 105,
+          "selected": 630
+        },
+        "2026-09-24": {
+          "counted": 618,
+          "lot": 20,
+          "minute_without_future_price": 17,
+          "minutes_used": 103,
+          "selected": 618
+        },
+        "2026-10-01": {
+          "counted": 345,
+          "lot": 20,
+          "minute_without_future_price": 16,
+          "minutes_used": 104,
+          "missing": 279,
+          "selected": 624
+        },
+        "2026-10-08": {
+          "counted": 716,
+          "lot": 20,
+          "minutes_used": 120,
+          "missing": 4,
+          "selected": 720
+        },
+        "2026-10-15": {
+          "counted": 714,
+          "lot": 20,
+          "minute_without_future_price": 1,
+          "minutes_used": 119,
+          "selected": 714
+        },
+        "2026-10-22": {
+          "counted": 720,
+          "lot": 20,
+          "minutes_used": 120,
+          "selected": 720
+        },
+        "2026-10-29": {
+          "counted": 672,
+          "lot": 20,
+          "minute_without_future_price": 8,
+          "minutes_used": 112,
+          "selected": 672
+        },
+        "2026-11-05": {
+          "counted": 714,
+          "lot": 20,
+          "minute_without_synthetic_forward": 1,
+          "minutes_used": 119,
+          "selected": 714
+        },
+        "2026-11-12": {
+          "counted": 720,
+          "lot": 20,
+          "minutes_used": 120,
+          "selected": 720
+        }
+      },
+      "by_premium_band": {
+        "0-20": {
+          "half": null,
+          "median_half_over_mid": null,
+          "snapshots": 0
+        },
+        "100-200": {
+          "half": {
+            "H50": 0.17499999999999716,
+            "H75": 0.22499999999999432,
+            "H90": 0.25
+          },
+          "median_half_over_mid": 0.0012391573729864016,
+          "snapshots": 4126
+        },
+        "20-50": {
+          "half": {
+            "H50": 0.07499999999999929,
+            "H75": 0.07500000000000018,
+            "H90": 0.09999999999999787
+          },
+          "median_half_over_mid": 0.001544819247397813,
+          "snapshots": 52
+        },
+        "200+": {
+          "half": {
+            "H50": 0.2750000000000057,
+            "H75": 0.30000000000001137,
+            "H90": 0.32500000000000284
+          },
+          "median_half_over_mid": 0.0012362214016877074,
+          "snapshots": 922
+        },
+        "50-100": {
+          "half": {
+            "H50": 0.10000000000000142,
+            "H75": 0.125,
+            "H90": 0.14999999999999858
+          },
+          "median_half_over_mid": 0.0013224014810896587,
+          "snapshots": 1367
+        }
+      },
+      "counts": {
+        "counted": 6467,
+        "minute_without_future_price": 72,
+        "minute_without_synthetic_forward": 1,
+        "minutes_used": 1127,
+        "missing": 295,
+        "selected": 6762
+      },
+      "date_median_half": {
+        "2026-09-10": 0.15000000000000568,
+        "2026-09-17": 0.17500000000001137,
+        "2026-09-24": 0.19999999999998863,
+        "2026-10-01": 0.20000000000000284,
+        "2026-10-08": 0.14999999999999858,
+        "2026-10-15": 0.15000000000000568,
+        "2026-10-22": 0.17499999999999716,
+        "2026-10-29": 0.14999999999999858,
+        "2026-11-05": 0.17499999999999716,
+        "2026-11-12": 0.17499999999999716
+      },
+      "depth_lots": {
+        "median_ask": 6.0,
+        "median_bid": 6.0,
+        "share_with_one_lot_both_sides": 1.0,
+        "snapshots": 6467
+      },
+      "excluded_share_of_selected": 0.043626146110618214,
+      "gate": {
+        "counted_snapshots": 6467,
+        "dates": 10,
+        "need": {
+          "dates": 5,
+          "snapshots": 200
+        },
+        "passed": true,
+        "structure_problems": {}
+      },
+      "half_rupees_over_date_medians": {
+        "H50": 0.17499999999999716,
+        "H75": 0.17500000000000782,
+        "H90": 0.19999999999999005
+      },
+      "half_rupees_pooled": {
+        "H50": 0.17499999999999716,
+        "H75": 0.22499999999999432,
+        "H90": 0.2750000000000057
+      },
+      "half_ticks_over_date_medians": {
+        "H50": 3.499999999999943,
+        "H75": 3.5000000000001563,
+        "H90": 3.9999999999998006
+      },
+      "mark": {
+        "basis": "FLOOR",
+        "floor": 20,
+        "from_measurement": 5,
+        "mark": 20
+      },
+      "median_half_over_mid": 0.0012578616352201257,
+      "median_mid": 138.175,
+      "near_cue": {
+        "counted": 5,
+        "cues_on_quote_dates": 8,
+        "half": {
+          "H50": 0.17499999999999716,
+          "H75": 0.17499999999999716,
+          "H90": 0.17499999999999716
+        },
+        "median_mid": 152.325,
+        "states": {
+          "counted": 5,
+          "missing": 3
+        }
+      }
+    }
+  },
+  "label": "RETAINED_DERIVED_QUOTES",
+  "marks": {
+    "NIFTY": 6,
+    "SENSEX": 20
+  },
+  "near_cue_rows": [
+    {
+      "clock": 52620,
+      "contract": "74700-PE",
+      "day": "2026-09-10",
+      "half": 0.17499999999999716,
+      "index": "SENSEX",
+      "mid": 139.425,
+      "state": "counted"
+    },
+    {
+      "clock": 51420,
+      "contract": "74400-PE",
+      "day": "2026-09-17",
+      "half": null,
+      "index": "SENSEX",
+      "mid": null,
+      "state": "missing"
+    },
+    {
+      "clock": 47100,
+      "contract": "74000-CE",
+      "day": "2026-09-24",
+      "half": 0.17499999999999716,
+      "index": "SENSEX",
+      "mid": 198.72500000000002,
+      "state": "counted"
+    },
+    {
+      "clock": 47460,
+      "contract": "74000-PE",
+      "day": "2026-09-24",
+      "half": 0.17499999999999716,
+      "index": "SENSEX",
+      "mid": 152.325,
+      "state": "counted"
+    },
+    {
+      "clock": 49500,
+      "contract": "73800-PE",
+      "day": "2026-09-24",
+      "half": null,
+      "index": "SENSEX",
+      "mid": null,
+      "state": "missing"
+    },
+    {
+      "clock": 46860,
+      "contract": "71600-CE",
+      "day": "2026-10-01",
+      "half": null,
+      "index": "SENSEX",
+      "mid": null,
+      "state": "missing"
+    },
+    {
+      "clock": 49320,
+      "contract": "71600-PE",
+      "day": "2026-10-01",
+      "half": 0.14999999999999147,
+      "index": "SENSEX",
+      "mid": 175.7,
+      "state": "counted"
+    },
+    {
+      "clock": 47700,
+      "contract": "71700-CE",
+      "day": "2026-10-08",
+      "half": 0.17499999999999716,
+      "index": "SENSEX",
+      "mid": 123.375,
+      "state": "counted"
+    },
+    {
+      "clock": 47520,
+      "contract": "23300-PE",
+      "day": "2026-09-15",
+      "half": 0.07499999999999929,
+      "index": "NIFTY",
+      "mid": 47.575,
+      "state": "counted"
+    },
+    {
+      "clock": 50460,
+      "contract": "23300-PE",
+      "day": "2026-09-22",
+      "half": null,
+      "index": "NIFTY",
+      "mid": null,
+      "state": "missing"
+    },
+    {
+      "clock": 51300,
+      "contract": "23350-CE",
+      "day": "2026-09-22",
+      "half": 0.05000000000000071,
+      "index": "NIFTY",
+      "mid": 52.400000000000006,
+      "state": "counted"
+    },
+    {
+      "clock": 49020,
+      "contract": "22650-PE",
+      "day": "2026-09-29",
+      "half": 0.07499999999999929,
+      "index": "NIFTY",
+      "mid": 52.175,
+      "state": "counted"
+    },
+    {
+      "clock": 48420,
+      "contract": "22700-PE",
+      "day": "2026-10-06",
+      "half": 0.05000000000000071,
+      "index": "NIFTY",
+      "mid": 41.900000000000006,
+      "state": "counted"
+    },
+    {
+      "clock": 49500,
+      "contract": "22550-CE",
+      "day": "2026-10-13",
+      "half": 0.02500000000000213,
+      "index": "NIFTY",
+      "mid": 39.425,
+      "state": "counted"
+    },
+    {
+      "clock": 53040,
+      "contract": "22650-CE",
+      "day": "2026-10-13",
+      "half": 0.07499999999999929,
+      "index": "NIFTY",
+      "mid": 39.724999999999994,
+      "state": "counted"
+    },
+    {
+      "clock": 47940,
+      "contract": "22900-PE",
+      "day": "2026-10-19",
+      "half": 0.09999999999999787,
+      "index": "NIFTY",
+      "mid": 58.55,
+      "state": "counted"
+    },
+    {
+      "clock": 51960,
+      "contract": "22850-PE",
+      "day": "2026-10-19",
+      "half": 0.05000000000000071,
+      "index": "NIFTY",
+      "mid": 36.900000000000006,
+      "state": "counted"
+    },
+    {
+      "clock": 48180,
+      "contract": "22700-PE",
+      "day": "2026-10-27",
+      "half": 0.04999999999999716,
+      "index": "NIFTY",
+      "mid": 51.75,
+      "state": "counted"
+    }
+  ],
+  "note": "Displayed spread at one stored snapshot a minute. Not a fill at the cue second."
+}
