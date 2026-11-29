@@ -40,3 +40,5 @@ EN606 outcome: NIFTY phase pilot negative under both entry-price models; not qua
 EN607 outcome: Phase consensus and fixed delay attribution completed; no entry improvement. See EN607.md and its immutable receipt.
 
 EN608 outcome: Expanded SENSEX CROSS active on50 dates, positive ordinary but negative strict; unqualified. See EN608.md and its immutable receipt.
+
+EN609 outcome: Paired direction control shows useful conditional side relation; full-book economics remain fragile. See EN609.md and its immutable receipt.
