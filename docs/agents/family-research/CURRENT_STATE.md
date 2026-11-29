@@ -1,5 +1,19 @@
 # Verified navigation checkpoint — 2026-11-29
 
+## Owner-requested next plan: EN584–EN593, not implemented or scored
+
+Read [the conditional ten-slot plan](../../research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md)
+and [checkpoint](../../research/simulation/2026-11-29-expiry-en584-plan/CHECKPOINT.md).
+External proposal review was waived by the owner for this turn; none is claimed.
+The earlier EN582 validator PASS remains scoped to direction. Accept the S1
+closure and preserve C1/reserved dates. First establish matched source/cost/
+quantity controls and an effective protected loader, then P21 loss/coverage and
+branch attribution. Conditional management/time/expiry-route work and received
+information sources have explicit alias/support/data gates; no forced ten-job
+run. No new market score, acquisition/export, runtime change, push or deployment.
+EN_LESSONS now records the completed EN582 result instead of saying it is next.
+
+
 ## Latest tester handoff: EN582 SENSEX direction is SIGN_ONLY; the S1 line is closed for this round
 
 This supersedes the "next run" in the planner handoff below. Read the

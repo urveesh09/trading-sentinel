@@ -1,0 +1,79 @@
+{
+  "scope": "PLAN_METADATA_AND_SAVED_RECEIPT_CHECK_ONLY_NOT_RAW_MARKET_VALIDATION",
+  "families": [
+    "EN584",
+    "EN585",
+    "EN586",
+    "EN587",
+    "EN588",
+    "EN589",
+    "EN590",
+    "EN591",
+    "EN592",
+    "EN593"
+  ],
+  "local_links": 6,
+  "receipt_hashes": {
+    "docs\\research\\simulation\\2026-11-27-expiry-en501\\economics-NIFTY.json": "ce3f35ecd8a54980f20138af6904f38a2da30f987699bc51ae63ec52266d6a8b",
+    "docs\\research\\simulation\\2026-11-28-expiry-en516\\budget-NIFTY-summary.json": "09779efad6ee7af256ca1d947c5c8995c73a6c13549a795dc7fa4e43c129313d",
+    "docs\\research\\simulation\\2026-11-27-expiry-en501\\economics-SENSEX.json": "c440b493c362ac7e9b5407a5d44c300610314d5f3a73f18ec346e58a95e1851d",
+    "docs\\research\\simulation\\2026-11-28-expiry-en516\\budget-SENSEX-summary.json": "39d8c4dc0514449544a0865ea9a96c72ad3182964a6e8ea43dd4e9d66ffd1e92",
+    "docs\\research\\simulation\\2026-11-29-expiry-en582\\EN582-results.json": "a3d7a4e6d540a9060e7480f631d02ebb8815f9ec2130f9e984f9e14f1b9d1431"
+  },
+  "saved_proxy_facts": {
+    "NIFTY": {
+      "ordinary": {
+        "legacy_net_paise": 485848,
+        "legacy_without_best_paise": -76124,
+        "legacy_without_best_two_paise": -364815,
+        "legacy_funded_dates": 18,
+        "dates": 109,
+        "full_net_paise": 1430865,
+        "full_2026_net_paise": -2235921,
+        "full_without_best_two_paise": -1016378,
+        "max_reserved_paise": 999307
+      },
+      "adverse": {
+        "legacy_net_paise": 468689,
+        "legacy_without_best_paise": -72673,
+        "legacy_without_best_two_paise": -306992,
+        "legacy_funded_dates": 17,
+        "dates": 109,
+        "full_net_paise": 1404714,
+        "full_2026_net_paise": -2328250,
+        "full_without_best_two_paise": -1087739,
+        "max_reserved_paise": 999682
+      }
+    },
+    "SENSEX": {
+      "ordinary": {
+        "legacy_net_paise": 1158633,
+        "legacy_without_best_paise": 695115,
+        "legacy_without_best_two_paise": 296554,
+        "legacy_funded_dates": 6,
+        "dates": 63,
+        "full_net_paise": 4323578,
+        "full_2026_net_paise": 959729,
+        "full_without_best_two_paise": 1242857,
+        "max_reserved_paise": 997368
+      },
+      "adverse": {
+        "legacy_net_paise": 1685982,
+        "legacy_without_best_paise": 909064,
+        "legacy_without_best_two_paise": 456135,
+        "legacy_funded_dates": 6,
+        "dates": 63,
+        "full_net_paise": 5323097,
+        "full_2026_net_paise": 904584,
+        "full_without_best_two_paise": 1326530,
+        "max_reserved_paise": 997368
+      }
+    }
+  },
+  "years_at_52_expiries_per_index": {
+    "pooled": 1.4771553949406298,
+    "nifty": 2.3290598290598292,
+    "sensex": 4.038461538461538
+  },
+  "proposal_sha256": "954ce5870bea9ab805fbe9a807e3fd3743b197be5b472c78ad4be2d402306bec"
+}

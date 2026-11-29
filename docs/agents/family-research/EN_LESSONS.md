@@ -1,7 +1,10 @@
 # EN slot lessons: what was good, what was bad, what not to repeat
 
 Hand-written judgment for the expiry research slots EN01–EN583, as of
-2026-11-29 (EN574 and EN575 are tested; EN576–EN583 are unrun and gated). The per-slot index is [EN_REGISTRY.md](EN_REGISTRY.md), generated
+2026-11-29 (EN574/575 and EN582 direction are tested; EN576–581,
+EN582 money and EN583 are closed and unrun). EN584–EN593 are a
+[conditional planning queue](../../research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md),
+not ten more tested strategies. The per-slot index is [EN_REGISTRY.md](EN_REGISTRY.md), generated
 by `build_en_registry.py`. Planners and verifiers should read this page first,
 then grep the registry for the nearest prior slots before proposing a family.
 Every line here is exposed-history evidence from the cited round, not a
@@ -18,8 +21,10 @@ stream, hurts P21). **EN527's plain retest** gained on the only received-depth
 expiry, then lost across 42 exposed NIFTY expiries on one-second trade bars
 (EN565). On those dates the retest direction more often reverted, which gave the
 counter-day probe fade S1. Its direction sign was weak on 52 NIFTY 2024–25
-expiries where it had never been computed (EN575, SIGN_ONLY), and no S1 order
-has been priced. Most later rounds were
+expiries where it had never been computed (EN575, SIGN_ONLY). EN582 also returned
+SIGN_ONLY on SENSEX (57 cue dates, T+.047, p.361, negative without its top two).
+Its independent validator passed the direction work, not profitability. The S1
+line is closed for this round and no S1 order has been priced. Most later rounds were
 blocked or diluted by the same three problems: too few independent dates, data
 that does not exist for the claim (received depth, constituents, dated units),
 and new variants of an old decision presented as new strategies. EN574–583
@@ -52,7 +57,7 @@ found that many "missing" dates existed and the source could not read them.
 | EN554–563 | Shared-reference retest controls; ten-second polling lowered retest median/tail (EN562) | Reclaim lagged plain retest (EN555/556/560); tighter limit bought nothing (EN557); ATM/ITM added premium not return (EN558); looser boundary still trails C0 (EN559); EN561 rests on single campaigns; EN554 money DATA_BLOCKED; EN563 SUPPORT_BLOCKED; validator verdicts pending | Plain retest remains the reference; its variants did not improve it |
 | EN564–573 | Shared engine across 42 NIFTY dates; per-intent deadline; independent checks caught a sale-fee reserve and two support-gate errors; the registered 480s index move at every cue was the most useful output | Every broad-date continuation lost (retest −₹16,675 / −₹13,491, first break, rolling, directional change, morning, midday, all-day); stall exits hurt identical buys; the opposite arm's gain was concentrated; EN570 only three dates; SENSEX unsupported | Report registered diagnostics, not only money. A required 1s index silently dropped 104 NIFTY 2024–25 expiries |
 | EN574–575 | **Tested, validator PASS.** Parity underlying U=K+CE−PE reads the 2024–25 expiries and reproduces the S1 witness exactly (692 breaks, 490 returns, 213 counter-day) | S1 mined from 42 2026 dates (T +0.453) shrank to +0.205 on 41 unseen dates: p .177, −0.004 without the two largest, near zero from 2024-11-20. SIGN_ONLY. A planner float-tie defect and one sealed date copied under the wrong label were found | Direction before money paid off: no pricing was spent on a weak read |
-| EN576–583 | **Unrun, gated** by [amendment A1](../../research/simulation/2026-11-29-expiry-en582-gate/README.md): EN582's SENSEX direction stage runs first; pricing needs its four-part pass | SENSEX is 41 of 63 dates from 2026, so a pass can be a 2026-only effect | Never price S1 without SENSEX_PASS; never open C1 except through EN583 with owner approval, at most once |
+| EN576–583 | **EN582 direction tested, validator PASS; SIGN_ONLY.** [Result](../../research/simulation/2026-11-29-expiry-en582/SENSEX.md): T+.047, p.361, −.003 without two dates | No SENSEX_PASS; NIFTY down-probe subgroup reverses on SENSEX. EN576–581, EN582 money and EN583 are closed/unrun, not losing money results | Accept S1 closure for this round; C1 stays sealed. No horizon/side rescue |
 
 ## Do not repeat without new evidence
 
@@ -107,14 +112,21 @@ action contract, and the proposal must name the nearest prior slot.
 
 ## Live leads and what would actually move them
 
-1. **S1 counter-day probe fade (weak, unpriced):** EN582's SENSEX direction
-   stage is next. Only its four-part pass allows pricing (EN576 onward), and
-   only EN583 may open the sealed 52, once, with owner approval.
+1. **S1 counter-day probe fade (closed, unpriced):** EN582's SENSEX direction
+   stage is complete and did not pass the four-part rule. No EN576 onward
+   pricing opens, and the sealed 52 stay sealed. Its weak sign is not a new
+   profitable strategy and its post-score side split is not a rescue rule.
 2. **EN527 plain retest and EN541 confirmed-boundary exit:** the broad-date 1s
    retest lost (EN565). The received-depth claim still rests on one expiry and
    needs more recorded depth expiries (RECEIVED_DEPTH_PROXY).
 3. **P21:** the strongest dated-cost lead, but fragile in NIFTY 2026 and
-   without its best date. It needs prospective dates, not more variants.
+   without its best NIFTY date. Amended full allocation worsened NIFTY2026
+   to −₹22,359 ordinary; it did not cure inactivity. SENSEX's amended full
+   result stayed positive without its best two (₹12,429/₹13,265 on the
+   remaining four dates), still proxy evidence with very sparse support.
+   The old ₹525 E03.2/₹58,691 P21 comparison mixes different size/management;
+   the 109-date dated-cost row also uses a different calendar. Use matched
+   controls and prospective observations, not a headline subtraction.
 4. **Data:** each new recorded expiry adds more evidence than another variant
    on November 17. Check whether a source can read a date before calling that
    date missing.

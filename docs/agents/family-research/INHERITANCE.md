@@ -1,5 +1,12 @@
 # Family research inheritance
 
+Latest owner-requested [EN584–EN593 planning queue](../../research/simulation/2026-11-29-expiry-en584-plan/README.md)
+follows EN582's validated SIGN_ONLY closure. These are proposed work packages,
+not new tested strategies; external plan review was waived this turn. Read
+CURRENT_STATE and EN_LESSONS for the actual latest result before older handoffs.
+The queue preserves all sealed/reserved dates and starts with matched P21/E03
+identity and source-specific attribution, not another S1 rescue sweep.
+
 Latest [five-carry/ten-new handoff](../../research/simulation/2026-11-28-expiry-en564-plan/README.md)
 uses the shared expiry_replay engine and actual Claude planning review, with
 separate S timing/direction and Q execution claims. Read its EVIDENCE and

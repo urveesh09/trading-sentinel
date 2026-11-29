@@ -1,0 +1,22 @@
+{
+  "schema": "sentinel-expiry-planning-queue-v1",
+  "as_of": "2026-11-29",
+  "dev_base": "c491ed90",
+  "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+  "proposal": "PROPOSAL.md",
+  "external_review": "WAIVED_BY_OWNER_THIS_TURN",
+  "capital": {"cash_rupees": 30000, "session_all_in_loss_ceiling_rupees": 10000, "new_ticket_clamp": null},
+  "closed_line": ["EN576", "EN577", "EN578", "EN579", "EN580", "EN581", "EN582-money", "EN583"],
+  "families": [
+    {"id":"EN584","title":"Matched benchmark, protected dates and forward scoreboard","first_stage":"IDENTITY_AND_GUARD","nearest_prior":[476,502,546,547,554,574,582],"kind":"INFRASTRUCTURE","money_now":false},
+    {"id":"EN585","title":"P21 paid coverage and causal loss attribution","first_stage":"REUSE_AND_DIAGNOSTIC","nearest_prior":[503,516],"kind":"DIAGNOSTIC_EXTENSION","money_now":false},
+    {"id":"EN586","title":"P21 branch specialists under dated matched economics","first_stage":"COUNT_AND_ALIAS","nearest_prior":[57,87,106,201,217,489,502],"kind":"CONTROLLED_REOPENING","money_now":false},
+    {"id":"EN587","title":"P21 intrinsic progress with economic time-value damage","first_stage":"MATCHED_PURCHASE_WITNESSES","nearest_prior":[11,22,214,221,304,305,450,512,540,571],"kind":"CONDITIONAL_EXIT_HYPOTHESIS","money_now":false},
+    {"id":"EN588","title":"Next-expiry expression under the actual 10k allowance","first_stage":"EXISTING_MENU_CENSUS","nearest_prior":[16,34,429],"kind":"BUDGET_AND_DATA_CONDITIONAL_REOPENING","money_now":false},
+    {"id":"EN589","title":"Earlier-hours P21 without weakening its source","first_stage":"SOURCE_SEMANTICS_AND_COVERAGE","nearest_prior":[44,516,522,573],"kind":"TIME_DOMAIN_TRANSFER","money_now":false},
+    {"id":"EN590","title":"Dynamic futures order-flow events","first_stage":"EXISTING_Q_INVENTORY","nearest_prior":[41,42,64,483,506],"kind":"RECEIVED_INFORMATION_REOPENING","money_now":false,"money_disposition":"DATA_BLOCKED_UNTIL_JOINT_SUPPORT"},
+    {"id":"EN591","title":"Received constituent innovation not yet incorporated","first_stage":"JOINT_RECEIPT_AND_DATED_WEIGHT_INVENTORY","nearest_prior":[15,74,392,468,497,508,531],"kind":"UNRESOLVED_INFORMATION_RESUMPTION","money_now":false,"money_disposition":"DATA_BLOCKED_UNTIL_JOINT_SUPPORT"},
+    {"id":"EN592","title":"Authentic official catalyst reaction","first_stage":"EXISTING_RELEASE_RECEIPT_INVENTORY","nearest_prior":[48,77,434,533],"kind":"UNRESOLVED_INFORMATION_RESUMPTION","money_now":false,"money_disposition":"DATA_BLOCKED_UNTIL_JOINT_SUPPORT"},
+    {"id":"EN593","title":"Evidence-conditioned shared wallet and prospective comparison","first_stage":"CLOSED_UNTIL_COMPONENT_SCREEN","nearest_prior":[238,299,409,410,460,475,493,514,563],"kind":"CONDITIONAL_INTEGRATION","money_now":false}
+  ]
+}
