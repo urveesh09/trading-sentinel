@@ -1,0 +1,37 @@
+{
+  "cohort": "SX",
+  "freeze_sha256": "3edadfd9a1095f35f2358e7376a4c5301778d2aba362bbd40c867086081b8bb6",
+  "minute_starts": [
+    46800,
+    54420
+  ],
+  "passed": true,
+  "scope": "Contemporaneous minute changes only; no forward move",
+  "test": "EN582 stamp test (b)",
+  "years": {
+    "2025": {
+      "dates_with_minutes": 21,
+      "passed": true,
+      "stamp_is_end": {
+        "correlation": 0.1670720808521252,
+        "minutes": 2468
+      },
+      "stamp_is_start": {
+        "correlation": 0.6321570330559221,
+        "minutes": 2468
+      }
+    },
+    "2026": {
+      "dates_with_minutes": 41,
+      "passed": true,
+      "stamp_is_end": {
+        "correlation": 0.07435985778365573,
+        "minutes": 4954
+      },
+      "stamp_is_start": {
+        "correlation": 0.7568224996819108,
+        "minutes": 4956
+      }
+    }
+  }
+}

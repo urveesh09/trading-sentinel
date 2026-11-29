@@ -1,3 +1,11 @@
+<!-- EN582_GATES -->
+## 2026-11-29 research: EN582 count gate and stamp test (b) pass
+
+Under the committed freeze: 57 of 63 SENSEX dates have a counter-day cue (19 in
+2025, 38 in 2026; at least 30 required). Stamp test (b) favours start stamps in
+both years (2025: .632 against .167; 2026: .757 against .074). No forward move
+was computed. No runtime or atlas change. Not pushed or deployed.
+
 <!-- EN582_FREEZE -->
 ## 2026-11-29 research: EN582 SENSEX direction test frozen
 
