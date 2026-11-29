@@ -1,0 +1,63 @@
+{
+  "a_rules": [
+    "L1",
+    "L2",
+    "L3a",
+    "L3b",
+    "L4",
+    "L5"
+  ],
+  "alpha": 0.016666666666666666,
+  "candidates": [
+    "L2",
+    "L4",
+    "L5"
+  ],
+  "choose_at_most": 2,
+  "choose_min_dates": 40,
+  "draws": 10000,
+  "family": "EN617 direction lab (L1-L5), consumed by EN619-EN621",
+  "files": {
+    "2026-11-17-expiry-en/census.json": "444078d584ce961ff60c3cc6804fd4246dbf715fb25985fd82e080b0fc28b65a",
+    "2026-11-20-expiry-en146/data13.py": "1f32236f3a5c40536a6f175b85ed720fdfb1d07c126d536e65ee3e985aa35f3c",
+    "2026-11-29-expiry-en584/minute_inputs.py": "0a5a975c7197b23399cec067c0d67211420937bb0ceddbc94b59dbb8c217e80f",
+    "2026-11-29-expiry-en604/cross608.py": "b94a6c70eefef8b705ab1a77dbb826b83c3f7d99bcacbe6fae3b0da044c44a8f",
+    "2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md": "ac4ebc922e697899b46e4d52b37a5a474e288536b789446cacabc7fa9b8bb6a8",
+    "2026-11-29-expiry-en615-plan/PROPOSAL.md": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+    "2026-11-29-expiry-en615-plan/REVIEW_RESOLUTION.md": "c89099c3b96ea74cf409c6bfbaf135c8cfcfe562775c680f7f29be08dfb5159b",
+    "2026-11-29-expiry-en615-plan/evidence/lattice_count.py": "1eefbfc804abf154b379ded8356f992c8343ad70d8d680a79c0b2c20bef88812",
+    "2026-11-29-expiry-en615/METHOD617.md": "a884fe6ca732547ad45bd633326415f7e21ea4cef2c90b94afc7877e0701e68d",
+    "2026-11-29-expiry-en615/PLAN.md": "3a6e26922b5c62496ffa748dc7953fc6aab50053066943642ce46dbe815da649",
+    "2026-11-29-expiry-en615/check617.py": "d0dbd7b2fb502dce0642a72e68bb794bb0f449f75762cc0e4fffc13054031c5e",
+    "2026-11-29-expiry-en615/common615.py": "30f50ca5fdd10b0dce7692ce89e0dbb869b19f4d02890099a8ef1f11e91d2083",
+    "2026-11-29-expiry-en615/lab-roster.json": "e2620ac6ae3b6abaf28c84984cc1e34f536ded3ada418c64a7e7ffd00de91ffc",
+    "2026-11-29-expiry-en615/lab_load.py": "7e4c989f134c115f584bfde972bd134bef709875507ed2108c8fde5fe46fb7d6",
+    "2026-11-29-expiry-en615/lab_roster.py": "2d2c769b6f366b0d4affc9eed318456c5f06821458ede05ac50297a47be8e43e",
+    "2026-11-29-expiry-en615/lab_rules.py": "4fe3f979bb47d14a8dac4c4e89eaf85c548af896e5f0e5ffd7e296c751eb4180",
+    "2026-11-29-expiry-en615/lab_run.py": "d8c28c765ffc0e039d2c27e54eaa605310ce997d66a68b3a60e505ced9f28b14",
+    "2026-11-29-expiry-en615/parity617.json": "9bad79550c2bb786f4b9666f918535d05b82cf010676eee4e7a0dc8de4a27d82",
+    "2026-11-29-expiry-en615/parity617.py": "2dcfa3db28690ffc9ab0e314f33d2dc76e022cae238d1d9b895dc1c52d6734c4",
+    "2026-11-29-expiry-en615/stamp-decision.json": "6af2c523386278951feea7fcc8028369b911b7ec79688c0721f7742d326853c8",
+    "2026-11-29-expiry-en615/test_lab.py": "edc395756dedef8e8ec98afee548b278eef139f86faa2ae5acabde9b7ef989a3",
+    "expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+    "expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b"
+  },
+  "guard": "date in the frozen roster and <= 2022-12-31, kind in ('index','future'), no option row, and no 2023 row, read for any reason",
+  "holds": {
+    "L1": 8,
+    "L2": 8,
+    "L3a": 8,
+    "L3b": 8,
+    "L4": 8,
+    "L5": 42
+  },
+  "minimum_dates": {
+    "A": 70,
+    "B": 85
+  },
+  "numpy": "1.26.4",
+  "owner_authorisation": "Owner message to the tester, 2026-11-29, in a block headed 'Send this to the tester' followed by 'Go and do it': 'I authorise opening NIFTY 2019\u20132022 expiry-day index and futures minutes for this direction test only: no option rows, no 2023, no C1 or reserved dates.'",
+  "python": "3.11.9",
+  "seed": 617,
+  "stamp_reading": "continuous_session"
+}

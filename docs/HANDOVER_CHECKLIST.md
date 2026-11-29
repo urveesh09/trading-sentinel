@@ -1,3 +1,8 @@
+<!-- EN617_FREEZE -->
+## EN617 direction lab: frozen (2026-11-29, Dev only)
+
+Owner chose the **market-hours reading** of the C3 stamp test (stamps 09:15-15:29), asked before any 2019-22 price and after the all-rows reading failed every year ([decision](research/simulation/2026-11-29-expiry-en615/stamp-decision.json), verbatim, with the C4 authorisation). [Freeze](research/simulation/2026-11-29-expiry-en615/freeze617.json) binds method, code, roster, parity and rebuild. Next: A (2019-20) scored and its choice committed, then B (2021-22) opened once. Nothing live.
+
 <!-- EN617_CODE -->
 ## EN617 direction lab: code and exposed parity, not yet frozen (2026-11-29, Dev only)
 

@@ -1,0 +1,10 @@
+{
+  "asked": "2026-11-29",
+  "context": "Asked before any 2019-22 price was read, after the count-only roster (commit f56a66af) showed the C3 first/last-stamp test fails every year over all stored rows (pre-open and post-close stamps) and passes every year over 09:15-15:29.",
+  "question": "Before the 2019–22 direction test (EN617, EN620, EN621), the plan requires 95%+ of days each year to start with a 09:15 bar and end with a 15:29 bar. The saved data also has bars outside market hours: index at 09:07–09:08 and up to 15:33, and futures often one at 15:30. Read literally, every year fails. Counting only market hours, every year passes. Which reading should I use?",
+  "answer": "Market hours (Recommended)",
+  "answer_option_text": "Check 09:15–15:29 only, as earlier minute studies did. All years pass: 81 dates choose rules, 99 confirm them once. The raw data for correctly timed 2024 days has extra bars too. A separate index-vs-futures timing test must still pass. I'd be choosing this reading after seeing the literal one fail.",
+  "other_option": "All bars, literally: every year fails, so no 2019-22 price is read.",
+  "stamp_reading": "continuous_session",
+  "owner_authorisation": "Owner message to the tester, 2026-11-29, in a block headed 'Send this to the tester' followed by 'Go and do it': 'I authorise opening NIFTY 2019–2022 expiry-day index and futures minutes for this direction test only: no option rows, no 2023, no C1 or reserved dates.'"
+}
