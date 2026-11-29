@@ -1,3 +1,8 @@
+<!-- EN604_614_MANIFEST -->
+## EN604–614 delivery manifest hashes committed bytes
+
+The manifest now hashes committed LF bytes so it verifies on any checkout (three older files have CRLF working copies; content is identical). No result, code or verdict changed.
+
 <!-- EN604_614_DELIVERY -->
 ## EN604–614 delivered: no successor qualifies; validation pending
 
