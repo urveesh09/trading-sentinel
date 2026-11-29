@@ -1,0 +1,24 @@
+{
+  "en584_reference": {
+    "books": 1216,
+    "mismatching_books": [],
+    "net_paise_primary_a": 375005,
+    "orders": 800
+  },
+  "planted_one_paisa_change_detected": true,
+  "profiles": {
+    "EN598_MORNING": {
+      "books": 1216,
+      "mismatching_books": [],
+      "orders": 1504,
+      "scenario_totals_equal_report": true
+    },
+    "EN599_GRACE3": {
+      "books": 1216,
+      "mismatching_books": [],
+      "orders": 544,
+      "scenario_totals_equal_report": true
+    }
+  },
+  "scope": "Standard-library reconstruction from raw rows; same author as the replay"
+}

@@ -1,0 +1,2341 @@
+{
+  "freeze_sha256": "ca8dda2a008eb3b2715c6d058b00912db74529f767b557da89bb984db7855269",
+  "not_priced": {
+    "EN598_LATE": "support floor not met",
+    "EN599_GRACE1": "support floor not met"
+  },
+  "profiles": {
+    "EN598_MORNING": {
+      "by_parent_activity": {
+        "A": {
+          "dates_with_an_original_cue": 682972,
+          "dates_without_one": 144420
+        },
+        "B": {
+          "dates_with_an_original_cue": 397734,
+          "dates_without_one": -198258
+        }
+      },
+      "campaigns": {
+        "A": {
+          "2024-10-17": [
+            {
+              "contract": "NIFTY-2024-10-17-24800-PE",
+              "decision_minute": 661,
+              "exit_reason": "H480",
+              "fees": 4849,
+              "gross": 20750,
+              "net": 15901,
+              "premium": 53000
+            }
+          ],
+          "2024-11-28": [
+            {
+              "contract": "NIFTY-2024-11-28-24000-PE",
+              "decision_minute": 722,
+              "exit_reason": "H480",
+              "fees": 4971,
+              "gross": -19500,
+              "net": -24471,
+              "premium": 148875
+            }
+          ],
+          "2024-12-12": [
+            {
+              "contract": "NIFTY-2024-12-12-24600-PE",
+              "decision_minute": 630,
+              "exit_reason": "H480",
+              "fees": 4890,
+              "gross": -2250,
+              "net": -7140,
+              "premium": 92375
+            }
+          ],
+          "2025-01-09": [
+            {
+              "contract": "NIFTY-2025-01-09-23700-CE",
+              "decision_minute": 617,
+              "exit_reason": "H480",
+              "fees": 4990,
+              "gross": 12375,
+              "net": 7385,
+              "premium": 135000
+            },
+            {
+              "contract": "NIFTY-2025-01-09-23500-PE",
+              "decision_minute": 653,
+              "exit_reason": "H480",
+              "fees": 5155,
+              "gross": -27000,
+              "net": -32155,
+              "premium": 253125
+            }
+          ],
+          "2025-01-23": [
+            {
+              "contract": "NIFTY-2025-01-23-23200-CE",
+              "decision_minute": 584,
+              "exit_reason": "H480",
+              "fees": 5501,
+              "gross": -14250,
+              "net": -19751,
+              "premium": 428250
+            },
+            {
+              "contract": "NIFTY-2025-01-23-23200-PE",
+              "decision_minute": 657,
+              "exit_reason": "H480",
+              "fees": 4957,
+              "gross": -5625,
+              "net": -10582,
+              "premium": 130875
+            }
+          ],
+          "2025-02-20": [
+            {
+              "contract": "NIFTY-2025-02-20-22850-PE",
+              "decision_minute": 737,
+              "exit_reason": "H480",
+              "fees": 4897,
+              "gross": -10125,
+              "net": -15022,
+              "premium": 102375
+            }
+          ],
+          "2025-03-06": [
+            {
+              "contract": "NIFTY-2025-03-06-22300-PE",
+              "decision_minute": 691,
+              "exit_reason": "NET_STOP",
+              "fees": 5159,
+              "gross": -88125,
+              "net": -93284,
+              "premium": 301500
+            }
+          ],
+          "2025-03-20": [
+            {
+              "contract": "NIFTY-2025-03-20-23050-CE",
+              "decision_minute": 622,
+              "exit_reason": "H480",
+              "fees": 5343,
+              "gross": 14250,
+              "net": 8907,
+              "premium": 322500
+            }
+          ],
+          "2025-04-03": [
+            {
+              "contract": "NIFTY-2025-04-03-23350-CE",
+              "decision_minute": 628,
+              "exit_reason": "H480",
+              "fees": 4887,
+              "gross": -33750,
+              "net": -38637,
+              "premium": 114375
+            },
+            {
+              "contract": "NIFTY-2025-04-03-23250-PE",
+              "decision_minute": 769,
+              "exit_reason": "NET_STOP",
+              "fees": 4841,
+              "gross": -17250,
+              "net": -22091,
+              "premium": 77625
+            }
+          ],
+          "2025-04-17": [
+            {
+              "contract": "NIFTY-2025-04-17-23450-CE",
+              "decision_minute": 591,
+              "exit_reason": "NET_STOP",
+              "fees": 5075,
+              "gross": -109125,
+              "net": -114200,
+              "premium": 272625
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23300-PE",
+              "decision_minute": 616,
+              "exit_reason": "H480",
+              "fees": 5111,
+              "gross": -28125,
+              "net": -33236,
+              "premium": 230250
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23450-CE",
+              "decision_minute": 632,
+              "exit_reason": "H480",
+              "fees": 5400,
+              "gross": 72375,
+              "net": 66975,
+              "premium": 308250
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23600-CE",
+              "decision_minute": 697,
+              "exit_reason": "NET_TARGET",
+              "fees": 5968,
+              "gross": 179625,
+              "net": 173657,
+              "premium": 530625
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23750-CE",
+              "decision_minute": 773,
+              "exit_reason": "H480",
+              "fees": 5114,
+              "gross": -31875,
+              "net": -36989,
+              "premium": 234375
+            }
+          ],
+          "2025-04-30": [
+            {
+              "contract": "NIFTY-2025-04-30-24300-PE",
+              "decision_minute": 635,
+              "exit_reason": "H480",
+              "fees": 4982,
+              "gross": -43500,
+              "net": -48482,
+              "premium": 172875
+            },
+            {
+              "contract": "NIFTY-2025-04-30-24350-CE",
+              "decision_minute": 647,
+              "exit_reason": "H480",
+              "fees": 4972,
+              "gross": 52500,
+              "net": 47528,
+              "premium": 94500
+            }
+          ],
+          "2025-05-15": [
+            {
+              "contract": "NIFTY-2025-05-15-24600-PE",
+              "decision_minute": 768,
+              "exit_reason": "H480",
+              "fees": 5401,
+              "gross": -82125,
+              "net": -87526,
+              "premium": 426375
+            }
+          ],
+          "2025-05-29": [
+            {
+              "contract": "NIFTY-2025-05-29-24850-CE",
+              "decision_minute": 603,
+              "exit_reason": "H480",
+              "fees": 5306,
+              "gross": -72000,
+              "net": -77306,
+              "premium": 367875
+            },
+            {
+              "contract": "NIFTY-2025-05-29-24700-PE",
+              "decision_minute": 680,
+              "exit_reason": "H480",
+              "fees": 5160,
+              "gross": -47250,
+              "net": -52410,
+              "premium": 271125
+            }
+          ],
+          "2025-06-12": [
+            {
+              "contract": "NIFTY-2025-06-12-25150-CE",
+              "decision_minute": 614,
+              "exit_reason": "H480",
+              "fees": 5043,
+              "gross": -39000,
+              "net": -44043,
+              "premium": 202125
+            }
+          ],
+          "2025-06-26": [
+            {
+              "contract": "NIFTY-2025-06-26-25350-CE",
+              "decision_minute": 714,
+              "exit_reason": "H480",
+              "fees": 5865,
+              "gross": 186000,
+              "net": 180135,
+              "premium": 471000
+            },
+            {
+              "contract": "NIFTY-2025-06-26-25350-PE",
+              "decision_minute": 773,
+              "exit_reason": "H480",
+              "fees": 5459,
+              "gross": -76500,
+              "net": -81959,
+              "premium": 453000
+            }
+          ],
+          "2025-07-10": [
+            {
+              "contract": "NIFTY-2025-07-10-25350-PE",
+              "decision_minute": 657,
+              "exit_reason": "H480",
+              "fees": 5117,
+              "gross": 10875,
+              "net": 5758,
+              "premium": 203625
+            }
+          ],
+          "2025-08-07": [
+            {
+              "contract": "NIFTY-2025-08-07-24400-PE",
+              "decision_minute": 636,
+              "exit_reason": "H480",
+              "fees": 5144,
+              "gross": 62625,
+              "net": 57481,
+              "premium": 178875
+            }
+          ],
+          "2025-08-21": [
+            {
+              "contract": "NIFTY-2025-08-21-25100-CE",
+              "decision_minute": 593,
+              "exit_reason": "H480",
+              "fees": 5264,
+              "gross": 63375,
+              "net": 58111,
+              "premium": 242625
+            }
+          ],
+          "2025-09-30": [
+            {
+              "contract": "NIFTY-2025-09-30-24600-PE",
+              "decision_minute": 721,
+              "exit_reason": "NET_STOP",
+              "fees": 4985,
+              "gross": -40500,
+              "net": -45485,
+              "premium": 172125
+            },
+            {
+              "contract": "NIFTY-2025-09-30-24700-CE",
+              "decision_minute": 747,
+              "exit_reason": "H480",
+              "fees": 5166,
+              "gross": 375,
+              "net": -4791,
+              "premium": 238125
+            }
+          ],
+          "2025-10-28": [
+            {
+              "contract": "NIFTY-2025-10-28-25900-CE",
+              "decision_minute": 686,
+              "exit_reason": "H480",
+              "fees": 5344,
+              "gross": -84750,
+              "net": -90094,
+              "premium": 397875
+            }
+          ],
+          "2025-11-25": [
+            {
+              "contract": "NIFTY-2025-11-25-25950-PE",
+              "decision_minute": 649,
+              "exit_reason": "H480",
+              "fees": 5375,
+              "gross": 160125,
+              "net": 154750,
+              "premium": 228375
+            },
+            {
+              "contract": "NIFTY-2025-11-25-26000-CE",
+              "decision_minute": 761,
+              "exit_reason": "H480",
+              "fees": 5061,
+              "gross": 37875,
+              "net": 32814,
+              "premium": 153750
+            }
+          ],
+          "2025-12-23": [
+            {
+              "contract": "NIFTY-2025-12-23-26200-CE",
+              "decision_minute": 602,
+              "exit_reason": "H480",
+              "fees": 5181,
+              "gross": 16500,
+              "net": 11319,
+              "premium": 234000
+            },
+            {
+              "contract": "NIFTY-2025-12-23-26150-PE",
+              "decision_minute": 624,
+              "exit_reason": "H480",
+              "fees": 5069,
+              "gross": -6750,
+              "net": -11819,
+              "premium": 192000
+            }
+          ],
+          "2026-02-10": [
+            {
+              "contract": "NIFTY-2026-02-10-26000-CE",
+              "decision_minute": 772,
+              "exit_reason": "H480",
+              "fees": 4901,
+              "gross": -57850,
+              "net": -62751,
+              "premium": 140725
+            }
+          ],
+          "2026-03-02": [
+            {
+              "contract": "NIFTY-2026-03-02-24750-PE",
+              "decision_minute": 726,
+              "exit_reason": "H480",
+              "fees": 5589,
+              "gross": 182975,
+              "net": 177386,
+              "premium": 325650
+            }
+          ],
+          "2026-03-24": [
+            {
+              "contract": "NIFTY-2026-03-24-23000-CE",
+              "decision_minute": 763,
+              "exit_reason": "H480",
+              "fees": 5917,
+              "gross": 281125,
+              "net": 275208,
+              "premium": 426400
+            }
+          ],
+          "2026-05-05": [
+            {
+              "contract": "NIFTY-2026-05-05-23950-CE",
+              "decision_minute": 730,
+              "exit_reason": "H480",
+              "fees": 5383,
+              "gross": 78650,
+              "net": 73267,
+              "premium": 216125
+            }
+          ],
+          "2026-05-12": [
+            {
+              "contract": "NIFTY-2026-05-12-23500-PE",
+              "decision_minute": 754,
+              "exit_reason": "H480",
+              "fees": 5194,
+              "gross": -26650,
+              "net": -31844,
+              "premium": 221650
+            }
+          ],
+          "2026-06-02": [
+            {
+              "contract": "NIFTY-2026-06-02-23350-CE",
+              "decision_minute": 760,
+              "exit_reason": "NET_TARGET",
+              "fees": 6069,
+              "gross": 405600,
+              "net": 399531,
+              "premium": 240500
+            }
+          ],
+          "2026-06-09": [
+            {
+              "contract": "NIFTY-2026-06-09-23250-CE",
+              "decision_minute": 743,
+              "exit_reason": "H480",
+              "fees": 5091,
+              "gross": 20475,
+              "net": 15384,
+              "premium": 140075
+            }
+          ],
+          "2026-06-23": [
+            {
+              "contract": "NIFTY-2026-06-23-23900-PE",
+              "decision_minute": 776,
+              "exit_reason": "H480",
+              "fees": 5066,
+              "gross": -27950,
+              "net": -33016,
+              "premium": 168675
+            }
+          ],
+          "2026-07-07": [
+            {
+              "contract": "NIFTY-2026-07-07-24450-PE",
+              "decision_minute": 737,
+              "exit_reason": "H480",
+              "fees": 4962,
+              "gross": -24700,
+              "net": -29662,
+              "premium": 122200
+            }
+          ],
+          "2026-07-28": [
+            {
+              "contract": "NIFTY-2026-07-28-24050-CE",
+              "decision_minute": 733,
+              "exit_reason": "H480",
+              "fees": 4953,
+              "gross": -21125,
+              "net": -26078,
+              "premium": 115375
+            }
+          ],
+          "2026-09-29": [
+            {
+              "contract": "NIFTY-2026-09-29-22700-PE",
+              "decision_minute": 745,
+              "exit_reason": "NET_TARGET",
+              "fees": 6025,
+              "gross": 289575,
+              "net": 283550,
+              "premium": 316225
+            }
+          ],
+          "2026-10-06": [
+            {
+              "contract": "NIFTY-2026-10-06-22750-CE",
+              "decision_minute": 767,
+              "exit_reason": "H480",
+              "fees": 5131,
+              "gross": -37700,
+              "net": -42831,
+              "premium": 203775
+            }
+          ]
+        },
+        "B": {
+          "2024-10-17": [
+            {
+              "contract": "NIFTY-2024-10-17-24800-PE",
+              "decision_minute": 661,
+              "exit_reason": "H480",
+              "fees": 4851,
+              "gross": 16250,
+              "net": 11399,
+              "premium": 57500
+            }
+          ],
+          "2024-11-28": [
+            {
+              "contract": "NIFTY-2024-11-28-24000-PE",
+              "decision_minute": 722,
+              "exit_reason": "H480",
+              "fees": 4980,
+              "gross": -39250,
+              "net": -44230,
+              "premium": 168625
+            }
+          ],
+          "2024-12-12": [
+            {
+              "contract": "NIFTY-2024-12-12-24600-PE",
+              "decision_minute": 630,
+              "exit_reason": "H480",
+              "fees": 4895,
+              "gross": -14250,
+              "net": -19145,
+              "premium": 104375
+            }
+          ],
+          "2025-01-09": [
+            {
+              "contract": "NIFTY-2025-01-09-23700-CE",
+              "decision_minute": 617,
+              "exit_reason": "H480",
+              "fees": 5007,
+              "gross": -25125,
+              "net": -30132,
+              "premium": 172500
+            },
+            {
+              "contract": "NIFTY-2025-01-09-23500-PE",
+              "decision_minute": 653,
+              "exit_reason": "H480",
+              "fees": 5167,
+              "gross": -53625,
+              "net": -58792,
+              "premium": 279750
+            }
+          ],
+          "2025-01-23": [
+            {
+              "contract": "NIFTY-2025-01-23-23200-CE",
+              "decision_minute": 584,
+              "exit_reason": "H480",
+              "fees": 5501,
+              "gross": -14250,
+              "net": -19751,
+              "premium": 428250
+            },
+            {
+              "contract": "NIFTY-2025-01-23-23200-PE",
+              "decision_minute": 657,
+              "exit_reason": "H480",
+              "fees": 4960,
+              "gross": -12000,
+              "net": -16960,
+              "premium": 137250
+            }
+          ],
+          "2025-02-20": [
+            {
+              "contract": "NIFTY-2025-02-20-22850-PE",
+              "decision_minute": 737,
+              "exit_reason": "H480",
+              "fees": 4905,
+              "gross": -27750,
+              "net": -32655,
+              "premium": 120000
+            }
+          ],
+          "2025-03-06": [
+            {
+              "contract": "NIFTY-2025-03-06-22300-PE",
+              "decision_minute": 691,
+              "exit_reason": "NET_STOP",
+              "fees": 5160,
+              "gross": -187875,
+              "net": -193035,
+              "premium": 377625
+            }
+          ],
+          "2025-03-20": [
+            {
+              "contract": "NIFTY-2025-03-20-23050-CE",
+              "decision_minute": 622,
+              "exit_reason": "H480",
+              "fees": 5343,
+              "gross": 14250,
+              "net": 8907,
+              "premium": 322500
+            }
+          ],
+          "2025-04-03": [
+            {
+              "contract": "NIFTY-2025-04-03-23350-CE",
+              "decision_minute": 628,
+              "exit_reason": "H480",
+              "fees": 4887,
+              "gross": -33750,
+              "net": -38637,
+              "premium": 114375
+            },
+            {
+              "contract": "NIFTY-2025-04-03-23250-PE",
+              "decision_minute": 769,
+              "exit_reason": "NET_STOP",
+              "fees": 4841,
+              "gross": -17250,
+              "net": -22091,
+              "premium": 77625
+            }
+          ],
+          "2025-04-17": [
+            {
+              "contract": "NIFTY-2025-04-17-23450-CE",
+              "decision_minute": 591,
+              "exit_reason": "NET_STOP",
+              "fees": 5202,
+              "gross": -128625,
+              "net": -133827,
+              "premium": 355500
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23300-PE",
+              "decision_minute": 616,
+              "exit_reason": "H480",
+              "fees": 5116,
+              "gross": -40500,
+              "net": -45616,
+              "premium": 242625
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23450-CE",
+              "decision_minute": 632,
+              "exit_reason": "H480",
+              "fees": 5400,
+              "gross": 72375,
+              "net": 66975,
+              "premium": 308250
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23600-CE",
+              "decision_minute": 697,
+              "exit_reason": "H480",
+              "fees": 5983,
+              "gross": 58875,
+              "net": 52892,
+              "premium": 630000
+            },
+            {
+              "contract": "NIFTY-2025-04-17-23750-CE",
+              "decision_minute": 773,
+              "exit_reason": "H480",
+              "fees": 5114,
+              "gross": -31875,
+              "net": -36989,
+              "premium": 234375
+            }
+          ],
+          "2025-04-30": [
+            {
+              "contract": "NIFTY-2025-04-30-24300-PE",
+              "decision_minute": 635,
+              "exit_reason": "H480",
+              "fees": 4982,
+              "gross": -43500,
+              "net": -48482,
+              "premium": 172875
+            },
+            {
+              "contract": "NIFTY-2025-04-30-24350-CE",
+              "decision_minute": 647,
+              "exit_reason": "H480",
+              "fees": 4973,
+              "gross": 50250,
+              "net": 45277,
+              "premium": 96750
+            }
+          ],
+          "2025-05-15": [
+            {
+              "contract": "NIFTY-2025-05-15-24600-PE",
+              "decision_minute": 768,
+              "exit_reason": "H480",
+              "fees": 5401,
+              "gross": -82125,
+              "net": -87526,
+              "premium": 426375
+            }
+          ],
+          "2025-05-29": [
+            {
+              "contract": "NIFTY-2025-05-29-24850-CE",
+              "decision_minute": 603,
+              "exit_reason": "H480",
+              "fees": 5309,
+              "gross": -80250,
+              "net": -85559,
+              "premium": 376125
+            },
+            {
+              "contract": "NIFTY-2025-05-29-24700-PE",
+              "decision_minute": 680,
+              "exit_reason": "H480",
+              "fees": 5177,
+              "gross": -85125,
+              "net": -90302,
+              "premium": 309000
+            }
+          ],
+          "2025-06-12": [
+            {
+              "contract": "NIFTY-2025-06-12-25150-CE",
+              "decision_minute": 614,
+              "exit_reason": "H480",
+              "fees": 5052,
+              "gross": -58500,
+              "net": -63552,
+              "premium": 221625
+            }
+          ],
+          "2025-06-26": [
+            {
+              "contract": "NIFTY-2025-06-26-25350-CE",
+              "decision_minute": 714,
+              "exit_reason": "H480",
+              "fees": 5866,
+              "gross": 184125,
+              "net": 178259,
+              "premium": 472875
+            },
+            {
+              "contract": "NIFTY-2025-06-26-25350-PE",
+              "decision_minute": 773,
+              "exit_reason": "H480",
+              "fees": 5459,
+              "gross": -76500,
+              "net": -81959,
+              "premium": 453000
+            }
+          ],
+          "2025-07-10": [
+            {
+              "contract": "NIFTY-2025-07-10-25350-PE",
+              "decision_minute": 657,
+              "exit_reason": "H480",
+              "fees": 5125,
+              "gross": -7500,
+              "net": -12625,
+              "premium": 222000
+            }
+          ],
+          "2025-08-07": [
+            {
+              "contract": "NIFTY-2025-08-07-24400-PE",
+              "decision_minute": 636,
+              "exit_reason": "H480",
+              "fees": 5148,
+              "gross": 53250,
+              "net": 48102,
+              "premium": 188250
+            }
+          ],
+          "2025-08-21": [
+            {
+              "contract": "NIFTY-2025-08-21-25100-CE",
+              "decision_minute": 593,
+              "exit_reason": "H480",
+              "fees": 5264,
+              "gross": 63375,
+              "net": 58111,
+              "premium": 242625
+            }
+          ],
+          "2025-09-30": [
+            {
+              "contract": "NIFTY-2025-09-30-24600-PE",
+              "decision_minute": 721,
+              "exit_reason": "NET_STOP",
+              "fees": 4997,
+              "gross": -68625,
+              "net": -73622,
+              "premium": 200250
+            },
+            {
+              "contract": "NIFTY-2025-09-30-24700-CE",
+              "decision_minute": 747,
+              "exit_reason": "H480",
+              "fees": 5170,
+              "gross": -9000,
+              "net": -14170,
+              "premium": 247500
+            }
+          ],
+          "2025-10-28": [
+            {
+              "contract": "NIFTY-2025-10-28-25900-CE",
+              "decision_minute": 686,
+              "exit_reason": "H480",
+              "fees": 5344,
+              "gross": -84750,
+              "net": -90094,
+              "premium": 397875
+            }
+          ],
+          "2025-11-25": [
+            {
+              "contract": "NIFTY-2025-11-25-25950-PE",
+              "decision_minute": 649,
+              "exit_reason": "H480",
+              "fees": 5375,
+              "gross": 159000,
+              "net": 153625,
+              "premium": 229500
+            },
+            {
+              "contract": "NIFTY-2025-11-25-26000-CE",
+              "decision_minute": 761,
+              "exit_reason": "H480",
+              "fees": 5062,
+              "gross": 37125,
+              "net": 32063,
+              "premium": 154500
+            }
+          ],
+          "2025-12-23": [
+            {
+              "contract": "NIFTY-2025-12-23-26200-CE",
+              "decision_minute": 602,
+              "exit_reason": "H480",
+              "fees": 5181,
+              "gross": 16500,
+              "net": 11319,
+              "premium": 234000
+            },
+            {
+              "contract": "NIFTY-2025-12-23-26150-PE",
+              "decision_minute": 624,
+              "exit_reason": "H480",
+              "fees": 5074,
+              "gross": -15750,
+              "net": -20824,
+              "premium": 201000
+            }
+          ],
+          "2026-02-10": [
+            {
+              "contract": "NIFTY-2026-02-10-26000-CE",
+              "decision_minute": 772,
+              "exit_reason": "H480",
+              "fees": 4910,
+              "gross": -77350,
+              "net": -82260,
+              "premium": 160225
+            }
+          ],
+          "2026-03-02": [
+            {
+              "contract": "NIFTY-2026-03-02-24750-PE",
+              "decision_minute": 726,
+              "exit_reason": "H480",
+              "fees": 5590,
+              "gross": 181025,
+              "net": 175435,
+              "premium": 327600
+            }
+          ],
+          "2026-03-24": [
+            {
+              "contract": "NIFTY-2026-03-24-23000-CE",
+              "decision_minute": 763,
+              "exit_reason": "H480",
+              "fees": 5932,
+              "gross": 247650,
+              "net": 241718,
+              "premium": 459875
+            }
+          ],
+          "2026-05-05": [
+            {
+              "contract": "NIFTY-2026-05-05-23950-CE",
+              "decision_minute": 730,
+              "exit_reason": "H480",
+              "fees": 5383,
+              "gross": 78650,
+              "net": 73267,
+              "premium": 216125
+            }
+          ],
+          "2026-05-12": [
+            {
+              "contract": "NIFTY-2026-05-12-23500-PE",
+              "decision_minute": 754,
+              "exit_reason": "H480",
+              "fees": 5194,
+              "gross": -26650,
+              "net": -31844,
+              "premium": 221650
+            }
+          ],
+          "2026-06-02": [
+            {
+              "contract": "NIFTY-2026-06-02-23350-CE",
+              "decision_minute": 760,
+              "exit_reason": "NET_TARGET",
+              "fees": 6069,
+              "gross": 405600,
+              "net": 399531,
+              "premium": 240500
+            }
+          ],
+          "2026-06-09": [
+            {
+              "contract": "NIFTY-2026-06-09-23250-CE",
+              "decision_minute": 743,
+              "exit_reason": "H480",
+              "fees": 5100,
+              "gross": 975,
+              "net": -4125,
+              "premium": 159575
+            }
+          ],
+          "2026-06-23": [
+            {
+              "contract": "NIFTY-2026-06-23-23900-PE",
+              "decision_minute": 776,
+              "exit_reason": "H480",
+              "fees": 5074,
+              "gross": -46475,
+              "net": -51549,
+              "premium": 187200
+            }
+          ],
+          "2026-07-07": [
+            {
+              "contract": "NIFTY-2026-07-07-24450-PE",
+              "decision_minute": 737,
+              "exit_reason": "H480",
+              "fees": 4963,
+              "gross": -26000,
+              "net": -30963,
+              "premium": 123500
+            }
+          ],
+          "2026-07-28": [
+            {
+              "contract": "NIFTY-2026-07-28-24050-CE",
+              "decision_minute": 733,
+              "exit_reason": "H480",
+              "fees": 4954,
+              "gross": -24050,
+              "net": -29004,
+              "premium": 118300
+            }
+          ],
+          "2026-09-29": [
+            {
+              "contract": "NIFTY-2026-09-29-22700-PE",
+              "decision_minute": 745,
+              "exit_reason": "NET_TARGET",
+              "fees": 6025,
+              "gross": 289575,
+              "net": 283550,
+              "premium": 316225
+            }
+          ],
+          "2026-10-06": [
+            {
+              "contract": "NIFTY-2026-10-06-22750-CE",
+              "decision_minute": 767,
+              "exit_reason": "H480",
+              "fees": 5134,
+              "gross": -45500,
+              "net": -50634,
+              "premium": 211575
+            }
+          ]
+        }
+      },
+      "development_lead": true,
+      "morning_splits": {
+        "A": {
+          "all_day_option_dates": {
+            "net": -170752,
+            "trades": 35,
+            "wins": 13
+          },
+          "decided_before_1200": {
+            "net": 114768,
+            "trades": 26,
+            "wins": 12
+          },
+          "decided_from_1200": {
+            "net": 712624,
+            "trades": 21,
+            "wins": 7
+          },
+          "from_1200_dates": {
+            "net": 998144,
+            "trades": 12,
+            "wins": 6
+          }
+        },
+        "B": {
+          "all_day_option_dates": {
+            "net": -693646,
+            "trades": 35,
+            "wins": 11
+          },
+          "decided_before_1200": {
+            "net": -332467,
+            "trades": 26,
+            "wins": 10
+          },
+          "decided_from_1200": {
+            "net": 531943,
+            "trades": 21,
+            "wins": 6
+          },
+          "from_1200_dates": {
+            "net": 893122,
+            "trades": 12,
+            "wins": 5
+          }
+        }
+      },
+      "passes_en602_gate": false,
+      "scenarios": {
+        "0.25|1|0|0": {
+          "best_date": 399531,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 4,
+            "NET_TARGET": 3
+          },
+          "fees": 245283,
+          "gross_before_fees": 1072675,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 827392,
+          "net_by_year": {
+            "2024": -15710,
+            "2025": -155042,
+            "2026": 998144
+          },
+          "net_without_best_date": 427861,
+          "net_without_two_best_dates": 144311,
+          "positive_dates": 14,
+          "risk_peak": 832337,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -129716
+        },
+        "0.25|1|0|1": {
+          "best_date": 399531,
+          "exits": {
+            "H480": 41,
+            "NET_STOP": 4,
+            "NET_TARGET": 2
+          },
+          "fees": 245599,
+          "gross_before_fees": 445075,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 199476,
+          "net_by_year": {
+            "2024": -51976,
+            "2025": -641670,
+            "2026": 893122
+          },
+          "net_without_best_date": -200055,
+          "net_without_two_best_dates": -483605,
+          "positive_dates": 11,
+          "risk_peak": 864344,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -193035
+        },
+        "0.25|1|500|0": {
+          "best_date": 398531,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 4,
+            "NET_TARGET": 3
+          },
+          "fees": 292283,
+          "gross_before_fees": 1072675,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 780392,
+          "net_by_year": {
+            "2024": -18710,
+            "2025": -187042,
+            "2026": 986144
+          },
+          "net_without_best_date": 381861,
+          "net_without_two_best_dates": 99311,
+          "positive_dates": 14,
+          "risk_peak": 835337,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -131716
+        },
+        "0.25|1|500|1": {
+          "best_date": 398531,
+          "exits": {
+            "H480": 41,
+            "NET_STOP": 4,
+            "NET_TARGET": 2
+          },
+          "fees": 292599,
+          "gross_before_fees": 445075,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 152476,
+          "net_by_year": {
+            "2024": -54976,
+            "2025": -673670,
+            "2026": 881122
+          },
+          "net_without_best_date": -246055,
+          "net_without_two_best_dates": -528605,
+          "positive_dates": 11,
+          "risk_peak": 867344,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -194035
+        },
+        "0.25|3|0|0": {
+          "best_date": 398231,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 4,
+            "NET_TARGET": 3
+          },
+          "fees": 245248,
+          "gross_before_fees": 1007575,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 762327,
+          "net_by_year": {
+            "2024": -17208,
+            "2025": -203016,
+            "2026": 982551
+          },
+          "net_without_best_date": 364096,
+          "net_without_two_best_dates": 81846,
+          "positive_dates": 14,
+          "risk_peak": 835335,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -132714
+        },
+        "0.25|3|0|1": {
+          "best_date": 398231,
+          "exits": {
+            "H480": 41,
+            "NET_STOP": 4,
+            "NET_TARGET": 2
+          },
+          "fees": 245567,
+          "gross_before_fees": 379975,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 134408,
+          "net_by_year": {
+            "2024": -53474,
+            "2025": -689645,
+            "2026": 877527
+          },
+          "net_without_best_date": -263823,
+          "net_without_two_best_dates": -546073,
+          "positive_dates": 11,
+          "risk_peak": 867343,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -194533
+        },
+        "0.25|3|500|0": {
+          "best_date": 397231,
+          "exits": {
+            "H480": 39,
+            "NET_STOP": 5,
+            "NET_TARGET": 3
+          },
+          "fees": 292262,
+          "gross_before_fees": 1016950,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 724688,
+          "net_by_year": {
+            "2024": -20208,
+            "2025": -225655,
+            "2026": 970551
+          },
+          "net_without_best_date": 327457,
+          "net_without_two_best_dates": 46207,
+          "positive_dates": 14,
+          "risk_peak": 838335,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -134714
+        },
+        "0.25|3|500|1": {
+          "best_date": 397231,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 5,
+            "NET_TARGET": 2
+          },
+          "fees": 292560,
+          "gross_before_fees": 374350,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 81790,
+          "net_by_year": {
+            "2024": -56474,
+            "2025": -727263,
+            "2026": 865527
+          },
+          "net_without_best_date": -315441,
+          "net_without_two_best_dates": -596691,
+          "positive_dates": 11,
+          "risk_peak": 870343,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -195533
+        },
+        "3|1|0|0": {
+          "best_date": 399531,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 4,
+            "NET_TARGET": 3
+          },
+          "fees": 245283,
+          "gross_before_fees": 1072675,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 827392,
+          "net_by_year": {
+            "2024": -15710,
+            "2025": -155042,
+            "2026": 998144
+          },
+          "net_without_best_date": 427861,
+          "net_without_two_best_dates": 144311,
+          "positive_dates": 14,
+          "risk_peak": 832337,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -129716
+        },
+        "3|1|0|1": {
+          "best_date": 399531,
+          "exits": {
+            "H480": 41,
+            "NET_STOP": 4,
+            "NET_TARGET": 2
+          },
+          "fees": 245599,
+          "gross_before_fees": 445075,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 199476,
+          "net_by_year": {
+            "2024": -51976,
+            "2025": -641670,
+            "2026": 893122
+          },
+          "net_without_best_date": -200055,
+          "net_without_two_best_dates": -483605,
+          "positive_dates": 11,
+          "risk_peak": 864344,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -193035
+        },
+        "3|1|500|0": {
+          "best_date": 398531,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 4,
+            "NET_TARGET": 3
+          },
+          "fees": 292283,
+          "gross_before_fees": 1072675,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 780392,
+          "net_by_year": {
+            "2024": -18710,
+            "2025": -187042,
+            "2026": 986144
+          },
+          "net_without_best_date": 381861,
+          "net_without_two_best_dates": 99311,
+          "positive_dates": 14,
+          "risk_peak": 835337,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -131716
+        },
+        "3|1|500|1": {
+          "best_date": 398531,
+          "exits": {
+            "H480": 41,
+            "NET_STOP": 4,
+            "NET_TARGET": 2
+          },
+          "fees": 292599,
+          "gross_before_fees": 445075,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 152476,
+          "net_by_year": {
+            "2024": -54976,
+            "2025": -673670,
+            "2026": 881122
+          },
+          "net_without_best_date": -246055,
+          "net_without_two_best_dates": -528605,
+          "positive_dates": 11,
+          "risk_peak": 867344,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -194035
+        },
+        "3|3|0|0": {
+          "best_date": 398231,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 4,
+            "NET_TARGET": 3
+          },
+          "fees": 245248,
+          "gross_before_fees": 1007575,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 762327,
+          "net_by_year": {
+            "2024": -17208,
+            "2025": -203016,
+            "2026": 982551
+          },
+          "net_without_best_date": 364096,
+          "net_without_two_best_dates": 81846,
+          "positive_dates": 14,
+          "risk_peak": 835335,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -132714
+        },
+        "3|3|0|1": {
+          "best_date": 398231,
+          "exits": {
+            "H480": 41,
+            "NET_STOP": 4,
+            "NET_TARGET": 2
+          },
+          "fees": 245567,
+          "gross_before_fees": 379975,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 134408,
+          "net_by_year": {
+            "2024": -53474,
+            "2025": -689645,
+            "2026": 877527
+          },
+          "net_without_best_date": -263823,
+          "net_without_two_best_dates": -546073,
+          "positive_dates": 11,
+          "risk_peak": 867343,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -194533
+        },
+        "3|3|500|0": {
+          "best_date": 397231,
+          "exits": {
+            "H480": 39,
+            "NET_STOP": 5,
+            "NET_TARGET": 3
+          },
+          "fees": 292262,
+          "gross_before_fees": 1016950,
+          "losses": 28,
+          "negative_dates": 20,
+          "net": 724688,
+          "net_by_year": {
+            "2024": -20208,
+            "2025": -225655,
+            "2026": 970551
+          },
+          "net_without_best_date": 327457,
+          "net_without_two_best_dates": 46207,
+          "positive_dates": 14,
+          "risk_peak": 838335,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 19,
+          "worst_date": -134714
+        },
+        "3|3|500|1": {
+          "best_date": 397231,
+          "exits": {
+            "H480": 40,
+            "NET_STOP": 5,
+            "NET_TARGET": 2
+          },
+          "fees": 292560,
+          "gross_before_fees": 374350,
+          "losses": 31,
+          "negative_dates": 23,
+          "net": 81790,
+          "net_by_year": {
+            "2024": -56474,
+            "2025": -727263,
+            "2026": 865527
+          },
+          "net_without_best_date": -315441,
+          "net_without_two_best_dates": -596691,
+          "positive_dates": 11,
+          "risk_peak": 870343,
+          "traded_dates": 34,
+          "trades": 47,
+          "unfilled_orders": 12,
+          "unresolved": 0,
+          "wins": 16,
+          "worst_date": -195533
+        }
+      }
+    },
+    "EN599_GRACE3": {
+      "by_parent_activity": {
+        "A": {
+          "dates_with_an_original_cue": 79290,
+          "dates_without_one": -102794
+        },
+        "B": {
+          "dates_with_an_original_cue": -79154,
+          "dates_without_one": -230459
+        }
+      },
+      "campaigns": {
+        "A": {
+          "2024-10-03": [
+            {
+              "contract": "NIFTY-2024-10-03-25300-PE",
+              "decision_minute": 811,
+              "exit_reason": "H480",
+              "fees": 4868,
+              "gross": 26000,
+              "net": 21132,
+              "premium": 58875
+            }
+          ],
+          "2024-12-12": [
+            {
+              "contract": "NIFTY-2024-12-12-24600-CE",
+              "decision_minute": 826,
+              "exit_reason": "NET_STOP",
+              "fees": 4752,
+              "gross": -3875,
+              "net": -8627,
+              "premium": 20000
+            }
+          ],
+          "2025-06-12": [
+            {
+              "contract": "NIFTY-2025-06-12-24850-PE",
+              "decision_minute": 833,
+              "exit_reason": "H480",
+              "fees": 5206,
+              "gross": 79125,
+              "net": 73919,
+              "premium": 199500
+            }
+          ],
+          "2025-06-26": [
+            {
+              "contract": "NIFTY-2025-06-26-25400-CE",
+              "decision_minute": 788,
+              "exit_reason": "H480",
+              "fees": 5808,
+              "gross": 96375,
+              "net": 90567,
+              "premium": 508125
+            }
+          ],
+          "2025-09-02": [
+            {
+              "contract": "NIFTY-2025-09-02-24650-PE",
+              "decision_minute": 807,
+              "exit_reason": "NET_STOP",
+              "fees": 4812,
+              "gross": -37125,
+              "net": -41937,
+              "premium": 77250
+            }
+          ],
+          "2026-01-06": [
+            {
+              "contract": "NIFTY-2026-01-06-26150-PE",
+              "decision_minute": 802,
+              "exit_reason": "H480",
+              "fees": 4907,
+              "gross": 26975,
+              "net": 22068,
+              "premium": 79625
+            }
+          ],
+          "2026-01-20": [
+            {
+              "contract": "NIFTY-2026-01-20-25400-CE",
+              "decision_minute": 873,
+              "exit_reason": "NET_STOP",
+              "fees": 4938,
+              "gross": -47775,
+              "net": -52713,
+              "premium": 152425
+            }
+          ],
+          "2026-02-03": [
+            {
+              "contract": "NIFTY-2026-02-03-25850-CE",
+              "decision_minute": 829,
+              "exit_reason": "H480",
+              "fees": 4943,
+              "gross": -68900,
+              "net": -73843,
+              "premium": 171925
+            }
+          ],
+          "2026-02-10": [
+            {
+              "contract": "NIFTY-2026-02-10-25950-CE",
+              "decision_minute": 897,
+              "exit_reason": "NET_STOP",
+              "fees": 4862,
+              "gross": 47775,
+              "net": 42913,
+              "premium": 39650
+            }
+          ],
+          "2026-03-02": [
+            {
+              "contract": "NIFTY-2026-03-02-24900-CE",
+              "decision_minute": 885,
+              "exit_reason": "NET_TARGET",
+              "fees": 5010,
+              "gross": 78975,
+              "net": 73965,
+              "premium": 95225
+            }
+          ],
+          "2026-04-13": [
+            {
+              "contract": "NIFTY-2026-04-13-23800-PE",
+              "decision_minute": 854,
+              "exit_reason": "H480",
+              "fees": 4902,
+              "gross": -29250,
+              "net": -34152,
+              "premium": 100425
+            }
+          ],
+          "2026-05-12": [
+            {
+              "contract": "NIFTY-2026-05-12-23450-PE",
+              "decision_minute": 826,
+              "exit_reason": "NET_STOP",
+              "fees": 4865,
+              "gross": -27950,
+              "net": -32815,
+              "premium": 83850
+            },
+            {
+              "contract": "NIFTY-2026-05-12-23450-PE",
+              "decision_minute": 855,
+              "exit_reason": "H480",
+              "fees": 4890,
+              "gross": -27300,
+              "net": -32190,
+              "premium": 93925
+            }
+          ],
+          "2026-06-02": [
+            {
+              "contract": "NIFTY-2026-06-02-23550-CE",
+              "decision_minute": 853,
+              "exit_reason": "NET_STOP",
+              "fees": 4971,
+              "gross": -44200,
+              "net": -49171,
+              "premium": 141700
+            }
+          ],
+          "2026-08-18": [
+            {
+              "contract": "NIFTY-2026-08-18-24150-PE",
+              "decision_minute": 784,
+              "exit_reason": "H480",
+              "fees": 4842,
+              "gross": -19825,
+              "net": -24667,
+              "premium": 67600
+            }
+          ],
+          "2026-09-08": [
+            {
+              "contract": "NIFTY-2026-09-08-23650-CE",
+              "decision_minute": 844,
+              "exit_reason": "H480",
+              "fees": 5421,
+              "gross": 34125,
+              "net": 28704,
+              "premium": 267800
+            }
+          ],
+          "2026-09-22": [
+            {
+              "contract": "NIFTY-2026-09-22-23350-CE",
+              "decision_minute": 815,
+              "exit_reason": "H480",
+              "fees": 5207,
+              "gross": -21450,
+              "net": -26657,
+              "premium": 222950
+            }
+          ]
+        },
+        "B": {
+          "2024-10-03": [
+            {
+              "contract": "NIFTY-2024-10-03-25300-PE",
+              "decision_minute": 811,
+              "exit_reason": "H480",
+              "fees": 4868,
+              "gross": 26000,
+              "net": 21132,
+              "premium": 58875
+            }
+          ],
+          "2024-12-12": [
+            {
+              "contract": "NIFTY-2024-12-12-24600-CE",
+              "decision_minute": 826,
+              "exit_reason": "NET_STOP",
+              "fees": 4755,
+              "gross": -4375,
+              "net": -9130,
+              "premium": 22125
+            }
+          ],
+          "2025-06-12": [
+            {
+              "contract": "NIFTY-2025-06-12-24850-PE",
+              "decision_minute": 833,
+              "exit_reason": "NET_STOP",
+              "fees": 5058,
+              "gross": -75000,
+              "net": -80058,
+              "premium": 237750
+            }
+          ],
+          "2025-06-26": [
+            {
+              "contract": "NIFTY-2025-06-26-25400-CE",
+              "decision_minute": 788,
+              "exit_reason": "H480",
+              "fees": 5816,
+              "gross": 79125,
+              "net": 73309,
+              "premium": 525375
+            }
+          ],
+          "2025-09-02": [
+            {
+              "contract": "NIFTY-2025-09-02-24650-PE",
+              "decision_minute": 807,
+              "exit_reason": "NET_STOP",
+              "fees": 4813,
+              "gross": -40125,
+              "net": -44938,
+              "premium": 80250
+            }
+          ],
+          "2026-01-06": [
+            {
+              "contract": "NIFTY-2026-01-06-26150-PE",
+              "decision_minute": 802,
+              "exit_reason": "H480",
+              "fees": 4913,
+              "gross": 13975,
+              "net": 9062,
+              "premium": 92625
+            }
+          ],
+          "2026-01-20": [
+            {
+              "contract": "NIFTY-2026-01-20-25400-CE",
+              "decision_minute": 873,
+              "exit_reason": "NET_STOP",
+              "fees": 4938,
+              "gross": -47775,
+              "net": -52713,
+              "premium": 152425
+            }
+          ],
+          "2026-02-03": [
+            {
+              "contract": "NIFTY-2026-02-03-25850-CE",
+              "decision_minute": 829,
+              "exit_reason": "H480",
+              "fees": 4955,
+              "gross": -95225,
+              "net": -100180,
+              "premium": 198250
+            }
+          ],
+          "2026-02-10": [
+            {
+              "contract": "NIFTY-2026-02-10-25950-CE",
+              "decision_minute": 897,
+              "exit_reason": "NET_STOP",
+              "fees": 4863,
+              "gross": 45175,
+              "net": 40312,
+              "premium": 42250
+            }
+          ],
+          "2026-03-02": [
+            {
+              "contract": "NIFTY-2026-03-02-24900-CE",
+              "decision_minute": 885,
+              "exit_reason": "NET_STOP",
+              "fees": 5176,
+              "gross": 77675,
+              "net": 72499,
+              "premium": 184600
+            }
+          ],
+          "2026-04-13": [
+            {
+              "contract": "NIFTY-2026-04-13-23800-PE",
+              "decision_minute": 854,
+              "exit_reason": "H480",
+              "fees": 4910,
+              "gross": -45500,
+              "net": -50410,
+              "premium": 116675
+            }
+          ],
+          "2026-05-12": [
+            {
+              "contract": "NIFTY-2026-05-12-23450-PE",
+              "decision_minute": 826,
+              "exit_reason": "NET_STOP",
+              "fees": 4865,
+              "gross": -28275,
+              "net": -33140,
+              "premium": 84175
+            },
+            {
+              "contract": "NIFTY-2026-05-12-23450-PE",
+              "decision_minute": 855,
+              "exit_reason": "H480",
+              "fees": 4904,
+              "gross": -56875,
+              "net": -61779,
+              "premium": 123500
+            }
+          ],
+          "2026-06-02": [
+            {
+              "contract": "NIFTY-2026-06-02-23550-CE",
+              "decision_minute": 853,
+              "exit_reason": "NET_STOP",
+              "fees": 4984,
+              "gross": -65975,
+              "net": -70959,
+              "premium": 164775
+            }
+          ],
+          "2026-08-18": [
+            {
+              "contract": "NIFTY-2026-08-18-24150-PE",
+              "decision_minute": 784,
+              "exit_reason": "H480",
+              "fees": 4842,
+              "gross": -19825,
+              "net": -24667,
+              "premium": 67600
+            }
+          ],
+          "2026-09-08": [
+            {
+              "contract": "NIFTY-2026-09-08-23650-CE",
+              "decision_minute": 844,
+              "exit_reason": "H480",
+              "fees": 5421,
+              "gross": 34125,
+              "net": 28704,
+              "premium": 267800
+            }
+          ],
+          "2026-09-22": [
+            {
+              "contract": "NIFTY-2026-09-22-23350-CE",
+              "decision_minute": 815,
+              "exit_reason": "H480",
+              "fees": 5207,
+              "gross": -21450,
+              "net": -26657,
+              "premium": 222950
+            }
+          ]
+        }
+      },
+      "development_lead": false,
+      "passes_en602_gate": false,
+      "scenarios": {
+        "0.25|1|0|0": {
+          "best_date": 90567,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 85204,
+          "gross_before_fees": 61700,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -23504,
+          "net_by_year": {
+            "2024": 12505,
+            "2025": 122549,
+            "2026": -158558
+          },
+          "net_without_best_date": -114071,
+          "net_without_two_best_dates": -188036,
+          "positive_dates": 7,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -73843
+        },
+        "0.25|1|0|1": {
+          "best_date": 73309,
+          "exits": {
+            "H480": 9,
+            "NET_STOP": 8
+          },
+          "fees": 85288,
+          "gross_before_fees": -224325,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -309613,
+          "net_by_year": {
+            "2024": 12002,
+            "2025": -51687,
+            "2026": -269928
+          },
+          "net_without_best_date": -382922,
+          "net_without_two_best_dates": -455421,
+          "positive_dates": 6,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -100180
+        },
+        "0.25|1|500|0": {
+          "best_date": 89567,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 102206,
+          "gross_before_fees": 63325,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -38881,
+          "net_by_year": {
+            "2024": 12128,
+            "2025": 119549,
+            "2026": -170558
+          },
+          "net_without_best_date": -128448,
+          "net_without_two_best_dates": -201413,
+          "positive_dates": 7,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -74843
+        },
+        "0.25|1|500|1": {
+          "best_date": 72309,
+          "exits": {
+            "H480": 9,
+            "NET_STOP": 8
+          },
+          "fees": 102288,
+          "gross_before_fees": -224325,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -326613,
+          "net_by_year": {
+            "2024": 10002,
+            "2025": -54687,
+            "2026": -281928
+          },
+          "net_without_best_date": -398922,
+          "net_without_two_best_dates": -470421,
+          "positive_dates": 6,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -101180
+        },
+        "0.25|3|0|0": {
+          "best_date": 89068,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 85195,
+          "gross_before_fees": 42225,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -42970,
+          "net_by_year": {
+            "2024": 13129,
+            "2025": 118052,
+            "2026": -174151
+          },
+          "net_without_best_date": -132038,
+          "net_without_two_best_dates": -204703,
+          "positive_dates": 7,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -75143
+        },
+        "0.25|3|0|1": {
+          "best_date": 71810,
+          "exits": {
+            "H480": 9,
+            "NET_STOP": 8
+          },
+          "fees": 85285,
+          "gross_before_fees": -237550,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -322835,
+          "net_by_year": {
+            "2024": 11003,
+            "2025": -48320,
+            "2026": -285518
+          },
+          "net_without_best_date": -394645,
+          "net_without_two_best_dates": -465845,
+          "positive_dates": 6,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -101480
+        },
+        "0.25|3|500|0": {
+          "best_date": 88068,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 102208,
+          "gross_before_fees": 49050,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -53158,
+          "net_by_year": {
+            "2024": 11129,
+            "2025": 115052,
+            "2026": -179339
+          },
+          "net_without_best_date": -141226,
+          "net_without_two_best_dates": -212891,
+          "positive_dates": 7,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -76143
+        },
+        "0.25|3|500|1": {
+          "best_date": 70810,
+          "exits": {
+            "H480": 8,
+            "NET_STOP": 9
+          },
+          "fees": 102318,
+          "gross_before_fees": -220650,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -322968,
+          "net_by_year": {
+            "2024": 9003,
+            "2025": -51320,
+            "2026": -280651
+          },
+          "net_without_best_date": -393778,
+          "net_without_two_best_dates": -463978,
+          "positive_dates": 6,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -102480
+        },
+        "3|1|0|0": {
+          "best_date": 90567,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 85204,
+          "gross_before_fees": 61700,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -23504,
+          "net_by_year": {
+            "2024": 12505,
+            "2025": 122549,
+            "2026": -158558
+          },
+          "net_without_best_date": -114071,
+          "net_without_two_best_dates": -188036,
+          "positive_dates": 7,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -73843
+        },
+        "3|1|0|1": {
+          "best_date": 73309,
+          "exits": {
+            "H480": 9,
+            "NET_STOP": 8
+          },
+          "fees": 85288,
+          "gross_before_fees": -224325,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -309613,
+          "net_by_year": {
+            "2024": 12002,
+            "2025": -51687,
+            "2026": -269928
+          },
+          "net_without_best_date": -382922,
+          "net_without_two_best_dates": -455421,
+          "positive_dates": 6,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -100180
+        },
+        "3|1|500|0": {
+          "best_date": 89567,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 102206,
+          "gross_before_fees": 63325,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -38881,
+          "net_by_year": {
+            "2024": 12128,
+            "2025": 119549,
+            "2026": -170558
+          },
+          "net_without_best_date": -128448,
+          "net_without_two_best_dates": -201413,
+          "positive_dates": 7,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -74843
+        },
+        "3|1|500|1": {
+          "best_date": 72309,
+          "exits": {
+            "H480": 9,
+            "NET_STOP": 8
+          },
+          "fees": 102288,
+          "gross_before_fees": -224325,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -326613,
+          "net_by_year": {
+            "2024": 10002,
+            "2025": -54687,
+            "2026": -281928
+          },
+          "net_without_best_date": -398922,
+          "net_without_two_best_dates": -470421,
+          "positive_dates": 6,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -101180
+        },
+        "3|3|0|0": {
+          "best_date": 89068,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 85195,
+          "gross_before_fees": 42225,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -42970,
+          "net_by_year": {
+            "2024": 13129,
+            "2025": 118052,
+            "2026": -174151
+          },
+          "net_without_best_date": -132038,
+          "net_without_two_best_dates": -204703,
+          "positive_dates": 7,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -75143
+        },
+        "3|3|0|1": {
+          "best_date": 71810,
+          "exits": {
+            "H480": 9,
+            "NET_STOP": 8
+          },
+          "fees": 85285,
+          "gross_before_fees": -237550,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -322835,
+          "net_by_year": {
+            "2024": 11003,
+            "2025": -48320,
+            "2026": -285518
+          },
+          "net_without_best_date": -394645,
+          "net_without_two_best_dates": -465845,
+          "positive_dates": 6,
+          "risk_peak": 571975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -101480
+        },
+        "3|3|500|0": {
+          "best_date": 88068,
+          "exits": {
+            "H480": 10,
+            "NET_STOP": 6,
+            "NET_TARGET": 1
+          },
+          "fees": 102208,
+          "gross_before_fees": 49050,
+          "losses": 10,
+          "negative_dates": 9,
+          "net": -53158,
+          "net_by_year": {
+            "2024": 11129,
+            "2025": 115052,
+            "2026": -179339
+          },
+          "net_without_best_date": -141226,
+          "net_without_two_best_dates": -212891,
+          "positive_dates": 7,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 7,
+          "worst_date": -76143
+        },
+        "3|3|500|1": {
+          "best_date": 70810,
+          "exits": {
+            "H480": 8,
+            "NET_STOP": 9
+          },
+          "fees": 102318,
+          "gross_before_fees": -220650,
+          "losses": 11,
+          "negative_dates": 10,
+          "net": -322968,
+          "net_by_year": {
+            "2024": 9003,
+            "2025": -51320,
+            "2026": -280651
+          },
+          "net_without_best_date": -393778,
+          "net_without_two_best_dates": -463978,
+          "positive_dates": 6,
+          "risk_peak": 572975,
+          "traded_dates": 16,
+          "trades": 17,
+          "unfilled_orders": 5,
+          "unresolved": 0,
+          "wins": 6,
+          "worst_date": -102480
+        }
+      }
+    }
+  },
+  "stage": "frozen entry money",
+  "unit": "paise"
+}

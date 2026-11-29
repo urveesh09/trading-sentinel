@@ -1,3 +1,8 @@
+<!-- EN598_RESULT -->
+## EN598 morning clone priced (research only)
+
+[EN598](research/simulation/2026-11-29-expiry-en594/EN598.md): +Rs 8,273.92 (A) and +Rs 1,994.76 (B) over 47 one-lot trades, positive in 16/16 settings, but -Rs 4,836.05 under B without its two best dates; profit is 12 trades in 2026 12:00-13:00, while 2024-25 lost. A development lead by the frozen rule, not a usable one. Second reconstruction: 0 mismatches. No runtime change.
+
 <!-- EN598_FREEZE -->
 ## EN598/EN599 entry money frozen
 
