@@ -1,14 +1,17 @@
 # Verified navigation checkpoint — 2026-11-28
 
-## Latest tester handoff: EN574 in progress, EN575 not started
+## Latest tester handoff: EN574 and EN575 tested, validation pending
 
-Batch I stopped at the owner's request. Read the
+Batch I is complete (2026-11-29). Read the
 [checkpoint](../../research/simulation/2026-11-28-expiry-en574/CHECKPOINT.md)
-and [inheritance note](../../research/simulation/2026-11-28-expiry-en574/INHERITANCE.md)
-before continuing. Done: opt-in engine extension (2d8af1ca, 01e89bb9) and the
-exact Day-0 probe witness. No family is complete, no T1 outcome was read, and no
-validator ran. C1 stays sealed; one disclosed copy-only slip is in the
-checkpoint.
+first. [EN574](../../research/simulation/2026-11-28-expiry-en574/BRIDGE.md)
+passes every blocking check. It is infrastructure: an opt-in parity underlying
+in the shared engine. [EN575](../../research/simulation/2026-11-28-expiry-en574/TRANSFER.md)
+is **SIGN_ONLY and the transfer is not established**: on T1, T +0.205 against
+Day 0's +0.453, placebo p .177, -0.004 without the two largest dates, T_pb
++0.151. No order was priced and there is no successor. T1 outcomes are now
+exposed for this direction question. C1 stays sealed; one disclosed copy-only
+slip is in the checkpoint. EN576-EN583 are not started.
 
 ## Latest planner handoff: EN574–EN583 (supersedes the EN564 planning snapshot below)
 

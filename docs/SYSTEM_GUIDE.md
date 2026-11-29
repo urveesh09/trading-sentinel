@@ -1,3 +1,13 @@
+<!-- EN575_RESULT -->
+## 2026-11-29 research: EN575 SIGN_ONLY, transfer not established
+
+[EN575](research/simulation/2026-11-28-expiry-en574/TRANSFER.md): on 41 T1 dates
+T is +0.205 (Day 0 +0.453), placebo p .177, -0.004 without the two largest dates,
+T_pb +0.151. One single-cue date carries most of it. A second calculation matches
+with no mismatch. Direction only: no order, money, successor, runtime or atlas
+change; not pushed or deployed. EN574 and EN575 await one validator pass.
+EN576-EN583 not started; C1 sealed.
+
 <!-- EN575_GATES -->
 ## 2026-11-29 research: EN575 gates pass under freeze f98dbb9b
 

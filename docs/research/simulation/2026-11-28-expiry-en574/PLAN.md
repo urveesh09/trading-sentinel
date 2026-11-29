@@ -1,11 +1,11 @@
 # Batch I implementation plan slice: EN574, then EN575
 
-**Status 2026-11-29: acceptance checks 1-6 pass (EN574).** EN575 (check 7):
-`score575.py` reproduces 291 planner numbers on D0 and `recompute575.py` matches
-them with no mismatch; `freeze575.json` binds rules, files and runtime. Next, in
-order: commit the freeze, count gate, condition C2, one score, recomputation,
-TRANSFER.md and results commit. Before the freeze, both calculations were made
-to accept a date with no afternoon U (T1 2024-07-11); D0 output is unchanged.
+**Status 2026-11-29: all seven acceptance checks are done.** EN575's frozen
+label is SIGN_ONLY: T +0.205, p .177, without the two largest dates -0.004,
+T_pb +0.151; the transfer is not established ([TRANSFER.md](TRANSFER.md)). Before
+the freeze, both calculations were made to accept a date with no afternoon U (T1
+2024-07-11); D0 output is unchanged. Remaining: one validator pass. The next
+batch is not started.
 On 2026-11-29 the owner also allowed validation: one family-validator pass
 (claude-opus-5-5, medium, separate claude2 relay session) over the batch after
 both families are committed. See [CHECKPOINT.md](CHECKPOINT.md) and

@@ -17,7 +17,9 @@ the proposal disagree, the proposal and its resolution win.
   blockers. The owner is sensitive to usage: no repeated runs, short output,
   show real results.
 * On 2026-11-29 the owner asked to continue and get it done.
-* The steps in section 6A below are done; see CHECKPOINT.md.
+* **Sections 6A and 6B below are done** (kept as the record of what was planned).
+  EN575 is SIGN_ONLY. What remains is the validator pass; see CHECKPOINT.md,
+  which is the current state. Do not re-run the T1 score.
 
 ## 2. Governing documents and identities
 

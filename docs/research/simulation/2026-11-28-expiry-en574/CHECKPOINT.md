@@ -1,116 +1,136 @@
 # EN574-EN583 Batch I checkpoint (state of record)
 
-Resumed 2026-11-29. Resume notes: [INHERITANCE.md](INHERITANCE.md). Plan slice:
+Batch I is complete as of 2026-11-29: EN574 and EN575 are tested. **Validation
+is pending.** Resume notes: [INHERITANCE.md](INHERITANCE.md). Plan slice:
 [PLAN.md](PLAN.md).
 
 ## Status by family
 
 | Family | State |
 |---|---|
-| EN574 | **TESTED, validation pending.** Every blocking check passes: [BRIDGE.md](BRIDGE.md), [PROBE_ORIGIN.md](PROBE_ORIGIN.md). Infrastructure only. |
-| EN575 | **NEXT.** No scorer, freeze, count or T1 result exists. |
-| EN576-EN583 | Not part of this run. Later batches, each with its own gate. |
+| EN574 | **Tested, every blocking check passes.** [BRIDGE.md](BRIDGE.md), [PROBE_ORIGIN.md](PROBE_ORIGIN.md). Infrastructure only. |
+| EN575 | **Tested: SIGN_ONLY, transfer not established.** [TRANSFER.md](TRANSFER.md). T +0.205 (Day 0 +0.453), p .177, without the two largest dates -0.004, T_pb +0.151. Direction only. |
+| EN576-EN583 | Not run. |
 
-No order was priced, no money result exists and no family-validator has run yet.
-On 2026-11-29 the owner allowed one validator pass (claude-opus-5-5, medium,
-separate claude2 relay session) after both families are committed. No successor.
+No order was priced and no money result exists. No successor.
 
-Checks added on 2026-11-29: `test_cpf.py` 22 OK; stamp gates pass; census matches
-the register on 157 dates with no mismatch; C3 60 of 60 numbers; probe-origin
-references 17 of 17; engine tests 42 OK and both parity gates re-run with no
-engine file changed since 01e89bb9; 209 snapshot hashes verify. Data touched:
-T1 and SX parity tapes were loaded for availability and stamp checks (U built,
-no probe, direction or move); the archive was queried read-only for D0 and T1
-one-minute option bars. First drafts of receipts are kept in `_local/`; each
-differs from the accepted one only by added breakdown fields or comparisons
-(gates, census, origin) or the stamp minute window (boundary).
-
-## Commits (local only; not pushed or deployed)
+## Commits (local only; not pushed or deployed). Base HEAD 0f00576a
 
 | Commit | Content |
 |---|---|
 | 2d8af1ca | `engine:` parity underlying, copy-only mixed snapshot, no-better-than-last-print rule, recorded decision close, tests |
 | 01e89bb9 | `engine:` U emitted as the double (K + CE) - PE |
-| next after 01e89bb9 | this checkpoint: CPF source, S1 policy, session register, D0 witness (see `git log -- .`) |
+| 63b2c83d | interim checkpoint: CPF source, S1 policy, session register, Day-0 witness |
+| 4a73a4e2 | EN574 results |
+| f98dbb9b | EN575 freeze (scorer, second calculation, Day-0 reproduction) |
+| 475a817c | EN575 count gate and condition C2 |
+| next after 475a817c | EN575 results (see `git log -- .`) |
 
-Base HEAD was 0f00576a.
-
-## Verified by the tester (no validator verdict)
+## Verified by the tester
 
 | Check | Result |
 |---|---|
-| Engine tests before any change | 30 OK |
-| Engine tests at 01e89bb9 | 42 OK (30 old, 12 new) |
-| Quote parity and raw parity, before and after both engine commits | 24 books / 256 orders match; 401 chunks / 158,831 packets match |
-| Retained EN564 F/G/H trade-bar books, before and after both commits (`barlane_identity574.py`) | 3,816 books, 27,659 orders identical to saved JSON; same digest `0560cd26eb7cc6b8...` |
-| Mixed snapshots (`sessions574.py build`, then `verify`) | 209 built (D0 42, T1 52, C1 52, SX 63); hashes verify |
-| Copied option rows against EN564 sealed rows | D0, T1, SX identical in content; C1 row counts equal (contents not compared) |
-| D0 witness through the engine clock loop (`witness574.py`) | 42/42 dates exact: 692 breaks, 490 returns, 213 counter-day; strike, open, side, clocks and D identical |
-| Same source driven from the U map | Same probes as the engine path |
-| Later-bar independence on real D0 data | 252 checks (42 dates x 3 cuts x removed or replaced future) unchanged |
-| S1 emissions on D0 (no orders) | 212 intents, 1 NO_FRESH_LEG |
-| D0 U coverage 13:00-15:00 | median 96.7%, minimum 9.4%, 41 of 42 dates at least 80% (planning reported 96.8% and 9.1%; definitions not reconciled) |
+| Engine tests | 30 OK before the extension; 42 OK at 01e89bb9 and again on 2026-11-29 |
+| Quote and raw parity, both engine commits and 2026-11-29 | 24 books / 256 orders; 401 chunks / 158,831 packets match |
+| Retained EN564 F/G/H trade-bar books, before and after both engine commits | 3,816 books, 27,659 orders identical; digest `0560cd26eb7cc6b8...` |
+| Study tests | `test_cpf.py` 22 OK; `test_estimand575.py` 9 OK |
+| Snapshots | 209 hashes verify; D0, T1, SX option rows identical to EN564 sealed rows; C1 row counts only |
+| Day-0 witness | 42/42 dates: 692 breaks, 490 returns, 213 counter-day; 252 later-bar checks |
+| EN574 stamp gates, census, C3, probe origin | pass; 0 register mismatches on 157 dates; 60/60; 17/17 |
+| EN575 Day-0 reproduction | 291 planner numbers, 0 mismatches |
+| EN575 second calculation | Day 0 and T1: 0 mismatches |
+| EN575 gates | 41 of 52 dates with a cue; C2 passes 2024 and 2025 |
+
+The study checks and the second calculation were written by the same session as
+the code they check.
+
+## Matched by identifying an unstated detail
+
+These were found by matching planner counts, not read from the text. Each was
+fixed before the T1 score.
+
+* Witness: IEEE double ties (below).
+* C3 entry gap: the engine's 2 s fill window. Stamp correlation: minute starts
+  13:00-15:07; C2 uses the same window.
+* Planner's "native_close" excess: native cues against the parity date's null.
+  Against the native null it is +3.04 points, not +3.50.
+* Planner's medians on even date counts are the upper middle value; its
+  pullback-gap percentiles take sorted[floor(q*(n-1))].
+* Gate 1 minute count differs (15,769 here, 15,720 in planning; all 15,731
+  in-session minutes are equal).
 
 ## Finding: the frozen witness depends on float rounding at exact ties
 
-The first witness run (`witness574-rejected-exact-paise.json`, kept) matched
-all breaks but 7 first returns came earlier. Each is an exact tie: U equals the
-probe edge in paise, and section 4.3 says `s*(U - edge) <= 0` returns. The
-witness matches all 42 dates only with U = (K + C) - P in doubles. Before the
-engine fix, K + (C - P), paise / 100 and exact paise each missed the same 7
-dates (scratch comparison; the retained receipt proves the exact-paise case).
-
-**Choice made, before any T1 read:** the primary rule is that IEEE double form,
-because the proposal makes exact witness reproduction a blocking gate.
-Exact-paise arithmetic is to be reported in EN575 as a labelled sensitivity
-that can never replace T. On D0 the two differ on 7 return clocks (2 to 52 s;
-3 of them counter-day). Direction and counter-day class are the same on all 7.
-**Open for the owner or validator:** whether later batches should keep the
-rounding-dependent tie reading.
+All 42 dates match only with U = (K + C) - P in doubles. In exact paise 7 first
+returns come 2-52 s earlier (3 counter-day); direction and counter-day class are
+unchanged. The first run is kept as `witness574-rejected-exact-paise.json`. On
+T1, exact paise gives the same totals and T (+0.205, p .176), so EN575's result
+does not depend on it. **Open for the owner or validator:** whether later
+batches keep the rounding-dependent tie reading.
 
 ## Defect to disclose: one C1 date copied without the prospective flag
 
-`sessions574.py` repeats the copy for two dates to show it is repeatable. One of
-them, **NIFTY-2024-01-11, is a C1 sealed date**. That repeat copy used the
-default EXPOSED label instead of the prospective flag, was hashed, compared with
-the sealed copy and deleted. No price passed through Python, and no U, probe,
-forward move or outcome was built for it or any C1 date. Earlier the same
-session I also queried row counts and first/last clocks for that date and read
-its EN564 manifest (identity, lot and tariff fields). The script still names
-the date, so a validator's C1 grep will find it. It is left as run so the
-register receipt matches its code. Before any rebuild, change that key to a T1
-date. The snapshot guard trusts the caller's exposure argument; it does not
-know the C1 roster.
+`sessions574.py` repeats a copy for two dates. One, **NIFTY-2024-01-11, is a C1
+sealed date**. That repeat used the default EXPOSED label, was hashed, compared
+with the sealed copy and deleted. No price passed through Python, and no U,
+probe, move or outcome was built for any C1 date. The same earlier session had
+also read that date's row counts, first and last clocks and EN564 manifest. The
+script still names the date. It is left as run so the register receipt matches
+its code; change the key to a T1 date before any rebuild. The snapshot guard
+trusts the caller's exposure argument.
+
+## Other changes after a first run
+
+* One new test had a wrong expected value (a probe with no later price expires;
+  it is not a gap drop). The code was right.
+* Before the EN575 freeze, both calculations were made to accept a date with no
+  U after 13:00 (T1 2024-07-11), which would have crashed the score. Day-0
+  output is identical before and after.
+* First drafts of the gates, census, origin and Day-0 receipts are in `_local/`.
+  They differ from the accepted files by added fields or comparisons. The first
+  boundary draft used the narrower stamp window.
 
 ## Data touched
 
-* D0: read in full (U, probes, intents). No money.
-* T1 and SX: option and minute rows copied inside SQLite and compared with the
-  EN564 sealed option rows inside SQLite; aggregate availability recorded. No
-  ParityBarTape was loaded, and no U, probe or outcome was built.
-* C1: copy-only snapshots, counts and positive-volume flags (see defect above).
+* D0: read in full. No money.
+* T1: census and stamp gate (U built); counts and condition C2 under the
+  committed freeze; forward moves read by one score and its second calculation.
+  T1 is now exposed for this direction question.
+* SX: copy, availability census only; no probe or move.
+* C1: copy-only snapshots and counts (see the defect above). Never opened by a
+  tape.
 * Not opened: reserved NIFTY 2026-11-23 and SENSEX 2026-11-19, unknown-exposure
-  dates. No download, broker call, setting change, push, deployment or
-  Production access.
-* `cpf.py` was written from the proposal text. `derivation_diagnostics.py` was
-  never opened. A pattern search printed five lines of `boundary_check.py`
-  (a docstring line about the stamp correlation, two function names and two
-  lines that record it). No subagent or relay was launched.
+  dates. Archive queried read-only. No download, broker call, setting change,
+  push, deployment or Production access.
+* `derivation_diagnostics.py` and `boundary_check.py` were not opened; an
+  earlier pattern search printed five lines of the second. No subagent was
+  launched for development.
 
 ## Receipts
 
 | File | SHA256 |
 |---|---|
-| witness574.json (accepted) | 5ccde57760ea95fcd81b3da92a99e2cdd52886d1c0d586c71a599ad1b21a2cad |
-| witness574-rejected-exact-paise.json | 2b9bf21163af800e325e9c53a68f2518817dbcd4863bf4dd83f4de5494055e70 |
+| EN575-results.json | 0d3241f63a359840056ae4d19c0a4fcde61c4df80d7355b6cc0b2512550ad1cb |
+| recompute575-t1.json | a5e26bae3f5bf500d975818c8a763043e00dd15c78511985dc0e1730fc8b7b7d |
+| freeze575.json | f3f6c9d43aa53f6915b37ee9290caacc574de10dc1a777605c8f1aa8cd68574c |
+| gates574.json | b099af63630c540be4d7109632dfa60fb026d59462a2f56535397e331a502719 |
+| census574.json | e8650fe95343c523880cc24d24396a6a13900acbc712881800605c9710302799 |
+| boundary574.json | f549dbf5130e4cd935211798898cb8468405a542e2f6b148e53f464c1f08df5d |
+| origin574.json | 4b4c62aa4f905940e552183e0df8ede4c493e3d38b4a1e852a9a2e9206316ea0 |
+| witness574.json | 5ccde57760ea95fcd81b3da92a99e2cdd52886d1c0d586c71a599ad1b21a2cad |
 | session-register.json (C1 seal register) | 80641febf1e646e77ec8f55ff4ab172e26626a8903b4206566fe12c970c7013e |
 
-The mixed snapshots and manifests are in the ignored `_local/mixed/`. The
-register holds their hashes.
+## Next
+
+1. One family-validator pass over this batch: claude-opus-5-5, medium, separate
+   claude2 relay session (VALIDATOR.md). Record its verdict here.
+2. The next batch is **not** started. The frozen rules leave J (EN576, EN577,
+   EN581) open because T > 0, with the weak support stated in TRANSFER.md. It is
+   the owner's choice and needs a fresh tester.
 
 ## Blockers
 
-None. Every EN574 blocking test passes, so EN575 may be frozen.
+None.
 
 ## Earlier round, unchanged
 
