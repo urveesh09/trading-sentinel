@@ -1,0 +1,282 @@
+{
+  "dates": {
+    "NIFTY-2026-08-25": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-08-25",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-09-01": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-29",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-09-08": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-29",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-09-15": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-29",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-09-22": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-29",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-09-29": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-29",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-10-06": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-10-27",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-10-13": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-10-27",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-10-19": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-10-27",
+      "index_complete_ohlc_share": 1.0
+    },
+    "NIFTY-2026-10-27": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 121,
+        "index_complete_ohlc_equal": 121,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-10-27",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-08-20": {
+      "admitted": false,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 1,
+        "index_complete_ohlc_equal": 1,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-08-27",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-08-27": {
+      "admitted": false,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 1,
+        "index_complete_ohlc_equal": 1,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-08-27",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-09-03": {
+      "admitted": false,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 1,
+        "index_complete_ohlc_equal": 1,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-24",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-09-10": {
+      "admitted": false,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 1,
+        "index_complete_ohlc_equal": 1,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-24",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-09-17": {
+      "admitted": false,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 1,
+        "index_complete_ohlc_equal": 1,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-24",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-09-24": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 111,
+        "index_complete_ohlc_equal": 111,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-09-24",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-10-01": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 113,
+        "index_complete_ohlc_equal": 113,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-10-29",
+      "index_complete_ohlc_share": 1.0
+    },
+    "SENSEX-2026-10-08": {
+      "admitted": true,
+      "counts": {
+        "future_close_equal": 121,
+        "future_observed": 121,
+        "future_ohlc_equal": 121,
+        "index_complete": 113,
+        "index_complete_ohlc_equal": 113,
+        "index_observed": 121,
+        "index_observed_close_equal": 121
+      },
+      "future_close_share": 1.0,
+      "future_contract": "2026-10-29",
+      "index_complete_ohlc_share": 1.0
+    }
+  },
+  "family": "EN597",
+  "limits": {
+    "complete_minutes": 60,
+    "future_close": 0.99,
+    "index_complete_ohlc": 0.99,
+    "window": "bars ending 13:00-15:00"
+  },
+  "stage": "phase-0 parity against the minute tape"
+}

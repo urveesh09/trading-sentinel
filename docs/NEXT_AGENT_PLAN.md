@@ -1,3 +1,8 @@
+<!-- EN597_RESULT -->
+## EN597 polling and feature clock (counts only)
+
+[EN597](research/simulation/2026-11-29-expiry-en594/EN597.md): on 13 parity-checked dates, 1 s, 10 s and 60 s polls find identical signals. Moving the minute boundaries gives 27 episodes, 7 on the normal grid; 16 appear at only one of six offsets. No offset is selected and nothing is priced.
+
 <!-- EN597_METHOD -->
 ## EN597 clock method fixed before comparison (counts only)
 

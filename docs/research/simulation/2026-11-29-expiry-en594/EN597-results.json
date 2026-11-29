@@ -1,0 +1,728 @@
+{
+  "admitted_dates": 13,
+  "episodes": [
+    {
+      "date": "NIFTY-2026-08-25",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 52330,
+      "phases": [
+        10,
+        20
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-08-25",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 53300,
+      "phases": [
+        10,
+        20
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-08-25",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 53780,
+      "phases": [
+        20,
+        30
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-08-25",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 47390,
+      "phases": [
+        50
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-01",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 48050,
+      "phases": [
+        50
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-01",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 49520,
+      "phases": [
+        20
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-01",
+      "earlier_than_phase0_seconds": 0,
+      "first_end": 50160,
+      "phases": [
+        0,
+        20
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-01",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 50900,
+      "phases": [
+        20
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-08",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 48590,
+      "phases": [
+        50
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-15",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 52750,
+      "phases": [
+        10
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-09-15",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 51320,
+      "phases": [
+        20
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-15",
+      "earlier_than_phase0_seconds": 10,
+      "first_end": 51530,
+      "phases": [
+        0,
+        30,
+        50
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-09-22",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 48890,
+      "phases": [
+        50
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-09-22",
+      "earlier_than_phase0_seconds": 0,
+      "first_end": 51480,
+      "phases": [
+        0
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-09-22",
+      "earlier_than_phase0_seconds": 0,
+      "first_end": 51660,
+      "phases": [
+        0
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-09-29",
+      "earlier_than_phase0_seconds": 10,
+      "first_end": 49850,
+      "phases": [
+        0,
+        50
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-10-13",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 47650,
+      "phases": [
+        10
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-10-13",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 52640,
+      "phases": [
+        20,
+        50
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-10-13",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 53590,
+      "phases": [
+        10,
+        20,
+        30
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-10-13",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 53730,
+      "phases": [
+        30,
+        40,
+        50
+      ],
+      "side": 1
+    },
+    {
+      "date": "NIFTY-2026-10-27",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 46820,
+      "phases": [
+        20
+      ],
+      "side": -1
+    },
+    {
+      "date": "NIFTY-2026-10-27",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 47870,
+      "phases": [
+        50
+      ],
+      "side": -1
+    },
+    {
+      "date": "SENSEX-2026-10-01",
+      "earlier_than_phase0_seconds": 10,
+      "first_end": 47330,
+      "phases": [
+        0,
+        50
+      ],
+      "side": 1
+    },
+    {
+      "date": "SENSEX-2026-10-01",
+      "earlier_than_phase0_seconds": 20,
+      "first_end": 51220,
+      "phases": [
+        0,
+        20,
+        40,
+        50
+      ],
+      "side": 1
+    },
+    {
+      "date": "SENSEX-2026-10-08",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 52750,
+      "phases": [
+        10
+      ],
+      "side": 1
+    },
+    {
+      "date": "SENSEX-2026-10-08",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 49820,
+      "phases": [
+        20
+      ],
+      "side": -1
+    },
+    {
+      "date": "SENSEX-2026-10-08",
+      "earlier_than_phase0_seconds": null,
+      "first_end": 53360,
+      "phases": [
+        20
+      ],
+      "side": -1
+    }
+  ],
+  "family": "EN597",
+  "per_date": {
+    "NIFTY-2026-08-25": {
+      "cues": {
+        "0": [],
+        "10": [
+          [
+            52330,
+            1
+          ],
+          [
+            53350,
+            1
+          ]
+        ],
+        "20": [
+          [
+            52340,
+            1
+          ],
+          [
+            53300,
+            1
+          ],
+          [
+            53780,
+            1
+          ]
+        ],
+        "30": [
+          [
+            53790,
+            1
+          ]
+        ],
+        "40": [],
+        "50": [
+          [
+            47390,
+            -1
+          ]
+        ]
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-09-01": {
+      "cues": {
+        "0": [
+          [
+            50160,
+            -1
+          ]
+        ],
+        "10": [],
+        "20": [
+          [
+            49520,
+            -1
+          ],
+          [
+            50180,
+            -1
+          ],
+          [
+            50900,
+            -1
+          ]
+        ],
+        "30": [],
+        "40": [],
+        "50": [
+          [
+            48050,
+            -1
+          ]
+        ]
+      },
+      "minute_tape_cues": [
+        [
+          50160,
+          -1
+        ]
+      ],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-09-08": {
+      "cues": {
+        "0": [],
+        "10": [],
+        "20": [],
+        "30": [],
+        "40": [],
+        "50": [
+          [
+            48590,
+            -1
+          ]
+        ]
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-09-15": {
+      "cues": {
+        "0": [
+          [
+            51540,
+            -1
+          ]
+        ],
+        "10": [
+          [
+            52750,
+            1
+          ]
+        ],
+        "20": [
+          [
+            51320,
+            -1
+          ]
+        ],
+        "30": [
+          [
+            51570,
+            -1
+          ]
+        ],
+        "40": [],
+        "50": [
+          [
+            51530,
+            -1
+          ]
+        ]
+      },
+      "minute_tape_cues": [
+        [
+          51540,
+          -1
+        ]
+      ],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-09-22": {
+      "cues": {
+        "0": [
+          [
+            51480,
+            1
+          ],
+          [
+            51660,
+            1
+          ]
+        ],
+        "10": [],
+        "20": [],
+        "30": [],
+        "40": [],
+        "50": [
+          [
+            48890,
+            1
+          ]
+        ]
+      },
+      "minute_tape_cues": [
+        [
+          51480,
+          1
+        ],
+        [
+          51660,
+          1
+        ]
+      ],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-09-29": {
+      "cues": {
+        "0": [
+          [
+            49860,
+            1
+          ]
+        ],
+        "10": [],
+        "20": [],
+        "30": [],
+        "40": [],
+        "50": [
+          [
+            49850,
+            1
+          ]
+        ]
+      },
+      "minute_tape_cues": [
+        [
+          49860,
+          1
+        ]
+      ],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-10-06": {
+      "cues": {
+        "0": [],
+        "10": [],
+        "20": [],
+        "30": [],
+        "40": [],
+        "50": []
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-10-13": {
+      "cues": {
+        "0": [],
+        "10": [
+          [
+            47650,
+            1
+          ],
+          [
+            53590,
+            1
+          ],
+          [
+            53650,
+            1
+          ]
+        ],
+        "20": [
+          [
+            52640,
+            1
+          ],
+          [
+            53600,
+            1
+          ]
+        ],
+        "30": [
+          [
+            53610,
+            1
+          ],
+          [
+            53730,
+            1
+          ]
+        ],
+        "40": [
+          [
+            53740,
+            1
+          ]
+        ],
+        "50": [
+          [
+            52670,
+            1
+          ],
+          [
+            53750,
+            1
+          ],
+          [
+            53810,
+            1
+          ]
+        ]
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-10-19": {
+      "cues": {
+        "0": [],
+        "10": [],
+        "20": [],
+        "30": [],
+        "40": [],
+        "50": []
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "NIFTY-2026-10-27": {
+      "cues": {
+        "0": [],
+        "10": [],
+        "20": [
+          [
+            46820,
+            -1
+          ]
+        ],
+        "30": [],
+        "40": [],
+        "50": [
+          [
+            47870,
+            -1
+          ]
+        ]
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "SENSEX-2026-09-24": {
+      "cues": {
+        "0": [],
+        "10": [],
+        "20": [],
+        "30": [],
+        "40": [],
+        "50": []
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    },
+    "SENSEX-2026-10-01": {
+      "cues": {
+        "0": [
+          [
+            47340,
+            1
+          ],
+          [
+            51240,
+            1
+          ]
+        ],
+        "10": [],
+        "20": [
+          [
+            51260,
+            1
+          ]
+        ],
+        "30": [],
+        "40": [
+          [
+            51220,
+            1
+          ]
+        ],
+        "50": [
+          [
+            47330,
+            1
+          ],
+          [
+            51230,
+            1
+          ]
+        ]
+      },
+      "minute_tape_cues": [
+        [
+          47340,
+          1
+        ],
+        [
+          51240,
+          1
+        ]
+      ],
+      "phase0_equals_minute_tape": true
+    },
+    "SENSEX-2026-10-08": {
+      "cues": {
+        "0": [],
+        "10": [
+          [
+            52750,
+            1
+          ]
+        ],
+        "20": [
+          [
+            49820,
+            -1
+          ],
+          [
+            49880,
+            -1
+          ],
+          [
+            53360,
+            -1
+          ]
+        ],
+        "30": [],
+        "40": [],
+        "50": []
+      },
+      "minute_tape_cues": [],
+      "phase0_equals_minute_tape": true
+    }
+  },
+  "per_phase": {
+    "0": {
+      "cues": 7,
+      "dates": 5
+    },
+    "10": {
+      "cues": 7,
+      "dates": 4
+    },
+    "20": {
+      "cues": 14,
+      "dates": 7
+    },
+    "30": {
+      "cues": 4,
+      "dates": 3
+    },
+    "40": {
+      "cues": 2,
+      "dates": 2
+    },
+    "50": {
+      "cues": 12,
+      "dates": 9
+    }
+  },
+  "phase0_equals_minute_tape_dates": 13,
+  "polling": {
+    "first_seen_delay_seconds": {
+      "1": {
+        "1": 7
+      },
+      "10": {
+        "10": 7
+      },
+      "60": {
+        "60": 7
+      }
+    },
+    "same_cue_sets": {
+      "1s_equals_10s": 13,
+      "1s_equals_60s": 13,
+      "dates": 13
+    }
+  },
+  "union": {
+    "dates": 10,
+    "dates_silent_at_phase0_but_not_elsewhere": 5,
+    "episodes": 27,
+    "missed_by_phase0": 20,
+    "number_of_phases_seeing_an_episode": {
+      "1": 16,
+      "2": 7,
+      "3": 3,
+      "4": 1
+    },
+    "seen_by_phase0": 7
+  }
+}
