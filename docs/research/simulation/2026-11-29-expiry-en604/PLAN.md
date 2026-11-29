@@ -1,0 +1,29 @@
+# EN604–613 execution plan
+
+Base6cb6d977. Governing proposal: sibling `2026-11-29-expiry-en604-plan/PROPOSAL.md`,
+amended by AMENDMENT_A1.md. Dev only; unrelated dirty files preserved.
+
+1. EN604: bounded cache/reference audit and protected-input checks.
+2. EN605: causal phase episodes, prefix and aggregation parity; count support.
+3. EN606/607: supported afternoon phase pilot and controls. Extend shared
+   engine opt-in if independent entry/management clocks need it; preserve
+   old defaults, mechanics and raw parity. Freeze before new money.
+4. EN608/609: SENSEX CROSS source ceiling contrast with forced contracts,
+   dated costs, actual shared allowance and paired controls; count/freeze/run.
+5. EN610: offline afternoon forward registration only, no observations yet.
+6. EN611: reuse exact normalized reference; native extension only if its
+   support/economic gate opens. EN612/613 require a real surviving auxiliary.
+
+Owned: this study folder and any necessary opt-in research shared-engine
+extension/test/docs, plus explicit navigation/root-guide prefixes. Runtime
+python-engine/agent/Gold/F&O and Production are outside mutation scope.
+
+Acceptance: seal guards before raw access, causal source/contract clocks,
+whole dated lots, fees and FIFO risk reconciliation, prefix/rerun tests,
+raw/default control parity, honest blocked versus negative verdicts. One
+local result commit per completed family; update guides/plan each commit.
+Report limits of one-lot trade-bar proxies and same-author checks separately.
+
+Rollout: none; no settings/migration, push or deployment. Rollback research
+commits only. Do not alter old freezes to pass new checks. Current status:
+amendment/implementation plan prepared, no new source count or money scored.
