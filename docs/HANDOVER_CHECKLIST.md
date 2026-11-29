@@ -1,3 +1,10 @@
+<!-- EN575_GATES -->
+## 2026-11-29 research: EN575 gates pass under freeze f98dbb9b
+
+41 of 52 T1 dates have a counter-day cue (minimum 30). Condition C2 passes in
+both years: start-stamp correlation 0.923 (2024) and 0.896 (2025) against -0.003
+and 0.040 for end stamps. No forward move read yet. Next: the one score.
+
 <!-- EN575_FREEZE -->
 ## 2026-11-29 research: EN575 direction test frozen before T1 signals
 

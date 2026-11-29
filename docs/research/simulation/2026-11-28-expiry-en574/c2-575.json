@@ -1,0 +1,34 @@
+{
+  "cohort": "T1",
+  "freeze_sha256": "f3f6c9d43aa53f6915b37ee9290caacc574de10dc1a777605c8f1aa8cd68574c",
+  "minute_starts": [
+    46800,
+    54420
+  ],
+  "passed": true,
+  "scope": "Contemporaneous minute changes only; no forward move",
+  "years": {
+    "2024": {
+      "passed": true,
+      "stamp_is_end": {
+        "correlation": -0.0030349853974048382,
+        "minutes": 2291
+      },
+      "stamp_is_start": {
+        "correlation": 0.9230027045104381,
+        "minutes": 2288
+      }
+    },
+    "2025": {
+      "passed": true,
+      "stamp_is_end": {
+        "correlation": 0.040081655912627905,
+        "minutes": 2830
+      },
+      "stamp_is_start": {
+        "correlation": 0.8964144323443153,
+        "minutes": 2834
+      }
+    }
+  }
+}

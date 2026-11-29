@@ -1,0 +1,380 @@
+{
+  "cohort": "T1",
+  "dates": 52,
+  "dates_with_counter_day_cue": 41,
+  "freeze_sha256": "f3f6c9d43aa53f6915b37ee9290caacc574de10dc1a777605c8f1aa8cd68574c",
+  "minimum": 30,
+  "passed": true,
+  "per_date": {
+    "2024-01-04": {
+      "counter_day": 5,
+      "probes": 6,
+      "returns": 5,
+      "strike": 21600.0,
+      "u_share": 0.8648611111111111
+    },
+    "2024-01-18": {
+      "counter_day": 2,
+      "probes": 4,
+      "returns": 3,
+      "strike": 21400.0,
+      "u_share": 0.81625
+    },
+    "2024-02-01": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 21800.0,
+      "u_share": 0.7576388888888889
+    },
+    "2024-02-15": {
+      "counter_day": 2,
+      "probes": 6,
+      "returns": 4,
+      "strike": 21900.0,
+      "u_share": 0.8331944444444445
+    },
+    "2024-02-29": {
+      "counter_day": 1,
+      "probes": 2,
+      "returns": 2,
+      "strike": 21950.0,
+      "u_share": 0.8745833333333334
+    },
+    "2024-03-14": {
+      "counter_day": 0,
+      "probes": 1,
+      "returns": 0,
+      "strike": 22000.0,
+      "u_share": 0.7948611111111111
+    },
+    "2024-03-28": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 22150.0,
+      "u_share": 0.6306944444444444
+    },
+    "2024-04-10": {
+      "counter_day": 1,
+      "probes": 5,
+      "returns": 2,
+      "strike": 22700.0,
+      "u_share": 0.8270833333333333
+    },
+    "2024-05-02": {
+      "counter_day": 4,
+      "probes": 9,
+      "returns": 5,
+      "strike": 22600.0,
+      "u_share": 0.8875
+    },
+    "2024-05-16": {
+      "counter_day": 0,
+      "probes": 4,
+      "returns": 2,
+      "strike": 22300.0,
+      "u_share": 0.8355555555555556
+    },
+    "2024-05-30": {
+      "counter_day": 6,
+      "probes": 26,
+      "returns": 16,
+      "strike": 22650.0,
+      "u_share": 1.0
+    },
+    "2024-06-13": {
+      "counter_day": 10,
+      "probes": 19,
+      "returns": 17,
+      "strike": 23450.0,
+      "u_share": 0.9515277777777778
+    },
+    "2024-06-27": {
+      "counter_day": 2,
+      "probes": 15,
+      "returns": 10,
+      "strike": 23850.0,
+      "u_share": 0.8931944444444444
+    },
+    "2024-07-11": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 24400.0,
+      "u_share": 0.0
+    },
+    "2024-07-25": {
+      "counter_day": 12,
+      "probes": 23,
+      "returns": 21,
+      "strike": 24250.0,
+      "u_share": 0.9861111111111112
+    },
+    "2024-08-08": {
+      "counter_day": 9,
+      "probes": 20,
+      "returns": 12,
+      "strike": 24250.0,
+      "u_share": 0.9873611111111111
+    },
+    "2024-08-22": {
+      "counter_day": 7,
+      "probes": 19,
+      "returns": 16,
+      "strike": 24850.0,
+      "u_share": 0.9894444444444445
+    },
+    "2024-09-05": {
+      "counter_day": 7,
+      "probes": 22,
+      "returns": 17,
+      "strike": 25250.0,
+      "u_share": 0.9940277777777777
+    },
+    "2024-09-19": {
+      "counter_day": 8,
+      "probes": 21,
+      "returns": 19,
+      "strike": 25500.0,
+      "u_share": 0.9240277777777778
+    },
+    "2024-10-03": {
+      "counter_day": 3,
+      "probes": 16,
+      "returns": 10,
+      "strike": 25500.0,
+      "u_share": 0.9075
+    },
+    "2024-10-17": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 25000.0,
+      "u_share": 0.48777777777777775
+    },
+    "2024-10-31": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 24350.0,
+      "u_share": 0.6618055555555555
+    },
+    "2024-11-14": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 23600.0,
+      "u_share": 0.5241666666666667
+    },
+    "2024-11-28": {
+      "counter_day": 2,
+      "probes": 2,
+      "returns": 2,
+      "strike": 24300.0,
+      "u_share": 0.575
+    },
+    "2024-12-12": {
+      "counter_day": 3,
+      "probes": 6,
+      "returns": 4,
+      "strike": 24600.0,
+      "u_share": 0.8211111111111111
+    },
+    "2024-12-26": {
+      "counter_day": 0,
+      "probes": 1,
+      "returns": 1,
+      "strike": 23800.0,
+      "u_share": 0.68625
+    },
+    "2025-01-09": {
+      "counter_day": 2,
+      "probes": 6,
+      "returns": 4,
+      "strike": 23700.0,
+      "u_share": 0.7234722222222222
+    },
+    "2025-01-23": {
+      "counter_day": 1,
+      "probes": 10,
+      "returns": 2,
+      "strike": 23150.0,
+      "u_share": 0.8761111111111111
+    },
+    "2025-02-06": {
+      "counter_day": 2,
+      "probes": 4,
+      "returns": 4,
+      "strike": 23750.0,
+      "u_share": 0.7177777777777777
+    },
+    "2025-02-20": {
+      "counter_day": 1,
+      "probes": 3,
+      "returns": 1,
+      "strike": 22850.0,
+      "u_share": 0.7277777777777777
+    },
+    "2025-03-06": {
+      "counter_day": 1,
+      "probes": 2,
+      "returns": 2,
+      "strike": 22500.0,
+      "u_share": 0.7529166666666667
+    },
+    "2025-03-20": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 23050.0,
+      "u_share": 0.695
+    },
+    "2025-04-03": {
+      "counter_day": 3,
+      "probes": 6,
+      "returns": 5,
+      "strike": 23150.0,
+      "u_share": 0.7208333333333333
+    },
+    "2025-04-17": {
+      "counter_day": 0,
+      "probes": 0,
+      "returns": 0,
+      "strike": 23400.0,
+      "u_share": 0.595
+    },
+    "2025-04-30": {
+      "counter_day": 5,
+      "probes": 22,
+      "returns": 16,
+      "strike": 24350.0,
+      "u_share": 0.9990277777777777
+    },
+    "2025-05-15": {
+      "counter_day": 3,
+      "probes": 18,
+      "returns": 11,
+      "strike": 24700.0,
+      "u_share": 0.9873611111111111
+    },
+    "2025-05-29": {
+      "counter_day": 7,
+      "probes": 19,
+      "returns": 14,
+      "strike": 24850.0,
+      "u_share": 0.9969444444444444
+    },
+    "2025-06-12": {
+      "counter_day": 5,
+      "probes": 23,
+      "returns": 15,
+      "strike": 25150.0,
+      "u_share": 0.97625
+    },
+    "2025-06-26": {
+      "counter_day": 8,
+      "probes": 22,
+      "returns": 15,
+      "strike": 25250.0,
+      "u_share": 0.98
+    },
+    "2025-07-10": {
+      "counter_day": 5,
+      "probes": 20,
+      "returns": 17,
+      "strike": 25500.0,
+      "u_share": 0.9991666666666666
+    },
+    "2025-07-24": {
+      "counter_day": 6,
+      "probes": 21,
+      "returns": 15,
+      "strike": 25250.0,
+      "u_share": 0.98625
+    },
+    "2025-08-07": {
+      "counter_day": 7,
+      "probes": 21,
+      "returns": 14,
+      "strike": 24450.0,
+      "u_share": 0.9970833333333333
+    },
+    "2025-08-21": {
+      "counter_day": 5,
+      "probes": 20,
+      "returns": 16,
+      "strike": 25150.0,
+      "u_share": 0.99875
+    },
+    "2025-09-02": {
+      "counter_day": 6,
+      "probes": 22,
+      "returns": 11,
+      "strike": 24700.0,
+      "u_share": 0.9965277777777778
+    },
+    "2025-09-16": {
+      "counter_day": 4,
+      "probes": 14,
+      "returns": 6,
+      "strike": 25100.0,
+      "u_share": 0.9808333333333333
+    },
+    "2025-09-30": {
+      "counter_day": 8,
+      "probes": 20,
+      "returns": 16,
+      "strike": 24700.0,
+      "u_share": 0.9808333333333333
+    },
+    "2025-10-14": {
+      "counter_day": 9,
+      "probes": 18,
+      "returns": 13,
+      "strike": 25300.0,
+      "u_share": 0.9743055555555555
+    },
+    "2025-10-28": {
+      "counter_day": 7,
+      "probes": 17,
+      "returns": 12,
+      "strike": 25950.0,
+      "u_share": 0.9705555555555555
+    },
+    "2025-11-11": {
+      "counter_day": 6,
+      "probes": 26,
+      "returns": 16,
+      "strike": 25600.0,
+      "u_share": 0.9930555555555556
+    },
+    "2025-11-25": {
+      "counter_day": 5,
+      "probes": 18,
+      "returns": 13,
+      "strike": 26000.0,
+      "u_share": 0.9797222222222223
+    },
+    "2025-12-09": {
+      "counter_day": 4,
+      "probes": 18,
+      "returns": 12,
+      "strike": 25900.0,
+      "u_share": 0.9720833333333333
+    },
+    "2025-12-23": {
+      "counter_day": 8,
+      "probes": 16,
+      "returns": 14,
+      "strike": 26200.0,
+      "u_share": 0.9748611111111111
+    }
+  },
+  "scope": "Counts only; no move computed",
+  "totals": {
+    "counter_day": 202,
+    "probes": 613,
+    "returns": 432
+  }
+}
