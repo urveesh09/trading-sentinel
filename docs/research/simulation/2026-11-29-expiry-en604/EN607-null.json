@@ -1,0 +1,383 @@
+{
+  "family": "EN607",
+  "first_intent_parity_checks": 16,
+  "label": "Union episode later reached two phase votes (hindsight label, diagnostic only)",
+  "limit": "Isolated fresh accounts cannot be added into a wallet; no p-value is promoted",
+  "method": "Exact enumeration of every within-date relabelling; replaces the proposed seeded sample",
+  "nominee": null,
+  "scenarios": {
+    "0.25|1|0|0": {
+      "episodes": [
+        {
+          "clock": 47391,
+          "consensus": false,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": 2275,
+          "side": -1
+        },
+        {
+          "clock": 52331,
+          "consensus": true,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": -62419,
+          "side": 1
+        },
+        {
+          "clock": 53301,
+          "consensus": true,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": 108562,
+          "side": 1
+        },
+        {
+          "clock": 53781,
+          "consensus": true,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": -39263,
+          "side": 1
+        },
+        {
+          "clock": 48051,
+          "consensus": false,
+          "day": "2026-09-01",
+          "funded": true,
+          "net": -34,
+          "side": -1
+        },
+        {
+          "clock": 49521,
+          "consensus": false,
+          "day": "2026-09-01",
+          "funded": true,
+          "net": 152689,
+          "side": -1
+        },
+        {
+          "clock": 50161,
+          "consensus": true,
+          "day": "2026-09-01",
+          "funded": true,
+          "net": 19712,
+          "side": -1
+        },
+        {
+          "clock": 50901,
+          "consensus": false,
+          "day": "2026-09-01",
+          "funded": false,
+          "net": 0,
+          "side": -1
+        },
+        {
+          "clock": 48591,
+          "consensus": false,
+          "day": "2026-09-08",
+          "funded": true,
+          "net": -5266,
+          "side": -1
+        },
+        {
+          "clock": 51321,
+          "consensus": false,
+          "day": "2026-09-15",
+          "funded": false,
+          "net": 0,
+          "side": -1
+        },
+        {
+          "clock": 51531,
+          "consensus": true,
+          "day": "2026-09-15",
+          "funded": true,
+          "net": -5064,
+          "side": -1
+        },
+        {
+          "clock": 52751,
+          "consensus": false,
+          "day": "2026-09-15",
+          "funded": true,
+          "net": -124299,
+          "side": 1
+        },
+        {
+          "clock": 48891,
+          "consensus": false,
+          "day": "2026-09-22",
+          "funded": true,
+          "net": 1576,
+          "side": 1
+        },
+        {
+          "clock": 51481,
+          "consensus": false,
+          "day": "2026-09-22",
+          "funded": true,
+          "net": 5078,
+          "side": 1
+        },
+        {
+          "clock": 51661,
+          "consensus": false,
+          "day": "2026-09-22",
+          "funded": true,
+          "net": -32928,
+          "side": 1
+        },
+        {
+          "clock": 49851,
+          "consensus": true,
+          "day": "2026-09-29",
+          "funded": false,
+          "net": 0,
+          "side": 1
+        },
+        {
+          "clock": 47651,
+          "consensus": false,
+          "day": "2026-10-13",
+          "funded": true,
+          "net": -56308,
+          "side": 1
+        },
+        {
+          "clock": 52641,
+          "consensus": true,
+          "day": "2026-10-13",
+          "funded": false,
+          "net": 0,
+          "side": 1
+        },
+        {
+          "clock": 53591,
+          "consensus": true,
+          "day": "2026-10-13",
+          "funded": true,
+          "net": -160151,
+          "side": 1
+        },
+        {
+          "clock": 46821,
+          "consensus": false,
+          "day": "2026-10-27",
+          "funded": false,
+          "net": 0,
+          "side": -1
+        },
+        {
+          "clock": 47871,
+          "consensus": false,
+          "day": "2026-10-27",
+          "funded": true,
+          "net": 36476,
+          "side": -1
+        }
+      ],
+      "funded_labelled": 6,
+      "funded_other": 10,
+      "result": {
+        "assignments": 144,
+        "dates": 8,
+        "dates_with_both_labels": 4,
+        "episodes": 21,
+        "labelled": 8,
+        "labelled_mean": -17327.875,
+        "observed_labelled_sum": -138623,
+        "other_mean": -1595.4615384615386,
+        "share_at_least_observed": 0.4930555555555556,
+        "share_at_most_observed": 0.5138888888888888
+      }
+    },
+    "0.25|1|0|1": {
+      "episodes": [
+        {
+          "clock": 47391,
+          "consensus": false,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": 2275,
+          "side": -1
+        },
+        {
+          "clock": 52331,
+          "consensus": true,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": -62419,
+          "side": 1
+        },
+        {
+          "clock": 53301,
+          "consensus": true,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": 108562,
+          "side": 1
+        },
+        {
+          "clock": 53781,
+          "consensus": true,
+          "day": "2026-08-25",
+          "funded": true,
+          "net": -39263,
+          "side": 1
+        },
+        {
+          "clock": 48051,
+          "consensus": false,
+          "day": "2026-09-01",
+          "funded": true,
+          "net": -1010,
+          "side": -1
+        },
+        {
+          "clock": 49521,
+          "consensus": false,
+          "day": "2026-09-01",
+          "funded": true,
+          "net": 152689,
+          "side": -1
+        },
+        {
+          "clock": 50161,
+          "consensus": true,
+          "day": "2026-09-01",
+          "funded": true,
+          "net": -40673,
+          "side": -1
+        },
+        {
+          "clock": 50901,
+          "consensus": false,
+          "day": "2026-09-01",
+          "funded": false,
+          "net": 0,
+          "side": -1
+        },
+        {
+          "clock": 48591,
+          "consensus": false,
+          "day": "2026-09-08",
+          "funded": true,
+          "net": -5266,
+          "side": -1
+        },
+        {
+          "clock": 51321,
+          "consensus": false,
+          "day": "2026-09-15",
+          "funded": false,
+          "net": 0,
+          "side": -1
+        },
+        {
+          "clock": 51531,
+          "consensus": true,
+          "day": "2026-09-15",
+          "funded": true,
+          "net": -5064,
+          "side": -1
+        },
+        {
+          "clock": 52751,
+          "consensus": false,
+          "day": "2026-09-15",
+          "funded": true,
+          "net": -133403,
+          "side": 1
+        },
+        {
+          "clock": 48891,
+          "consensus": false,
+          "day": "2026-09-22",
+          "funded": true,
+          "net": 1576,
+          "side": 1
+        },
+        {
+          "clock": 51481,
+          "consensus": false,
+          "day": "2026-09-22",
+          "funded": true,
+          "net": -124,
+          "side": 1
+        },
+        {
+          "clock": 51661,
+          "consensus": false,
+          "day": "2026-09-22",
+          "funded": true,
+          "net": -33578,
+          "side": 1
+        },
+        {
+          "clock": 49851,
+          "consensus": true,
+          "day": "2026-09-29",
+          "funded": false,
+          "net": 0,
+          "side": 1
+        },
+        {
+          "clock": 47651,
+          "consensus": false,
+          "day": "2026-10-13",
+          "funded": true,
+          "net": -56308,
+          "side": 1
+        },
+        {
+          "clock": 52641,
+          "consensus": true,
+          "day": "2026-10-13",
+          "funded": false,
+          "net": 0,
+          "side": 1
+        },
+        {
+          "clock": 53591,
+          "consensus": true,
+          "day": "2026-10-13",
+          "funded": true,
+          "net": -160151,
+          "side": 1
+        },
+        {
+          "clock": 46821,
+          "consensus": false,
+          "day": "2026-10-27",
+          "funded": false,
+          "net": 0,
+          "side": -1
+        },
+        {
+          "clock": 47871,
+          "consensus": false,
+          "day": "2026-10-27",
+          "funded": true,
+          "net": 15666,
+          "side": -1
+        }
+      ],
+      "funded_labelled": 6,
+      "funded_other": 10,
+      "result": {
+        "assignments": 144,
+        "dates": 8,
+        "dates_with_both_labels": 4,
+        "episodes": 21,
+        "labelled": 8,
+        "labelled_mean": -24876.0,
+        "observed_labelled_sum": -199008,
+        "other_mean": -4421.7692307692305,
+        "share_at_least_observed": 0.6458333333333334,
+        "share_at_most_observed": 0.3611111111111111
+      }
+    }
+  },
+  "scope": "Selection diagnosis on isolated union episodes at their union cue clock"
+}

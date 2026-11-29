@@ -1,3 +1,8 @@
+<!-- EN607_609_ATTRIBUTION -->
+## EN607–609 registered analyses completed (frozen ledgers)
+
+SENSEX CROSS: removing the ₹1,250 source limit only adds cues (old 7 cues and 5 trades unchanged). The 84 added trades net +₹7,428.38 with normal fills and −₹6,567.19 when never buying below the signal price (negative before fees). NIFTY phases: ₹1,356.88 of the ₹1,478.75 consensus shortfall comes from waiting; the within-date label shuffle shows nothing unusual. No new policy, ceiling or nominee; verdicts unchanged; exposed dates only.
+
 <!-- EN604_605_CHECK_REPAIR -->
 ## EN604 isolation check repaired; EN605 checked cue by cue
 

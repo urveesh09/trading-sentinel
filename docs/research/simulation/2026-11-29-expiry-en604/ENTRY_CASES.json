@@ -1,0 +1,5074 @@
+{
+ "money_sha256": "8403100acab986e1c9ce604b40e817000fedcb26a08a0a5c3f608bb615688ab5",
+ "nifty_consensus_shapes": {
+  "normal": {
+   "both_funded_changed": 1,
+   "both_funded_same_contract_and_fill": 3,
+   "episode_removed_by_consensus:FUNDED": 9,
+   "episode_removed_by_consensus:NONFILL": 3,
+   "episode_removed_by_consensus:NOT_SENT": 1,
+   "kept_episode_waited_10s": 5,
+   "kept_episode_waited_20s": 1,
+   "kept_episode_waited_30s": 1,
+   "kept_episode_waited_50s": 1,
+   "union_FUNDED_consensus_NONFILL": 2,
+   "union_NONFILL_consensus_NONFILL": 2
+  },
+  "strict": {
+   "both_funded_changed": 1,
+   "both_funded_same_contract_and_fill": 3,
+   "episode_removed_by_consensus:FUNDED": 9,
+   "episode_removed_by_consensus:NONFILL": 3,
+   "episode_removed_by_consensus:NOT_SENT": 1,
+   "kept_episode_waited_10s": 5,
+   "kept_episode_waited_20s": 1,
+   "kept_episode_waited_30s": 1,
+   "kept_episode_waited_50s": 1,
+   "union_FUNDED_consensus_NONFILL": 2,
+   "union_NONFILL_consensus_NONFILL": 2
+  }
+ },
+ "nifty_phase_episodes": [
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-08-25",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-08-25-24100-PE",
+     "exit": "H480",
+     "fill": "13:10:00",
+     "net": 2275,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-08-25-24100-PE",
+     "exit": "H480",
+     "fill": "13:10:00",
+     "net": 2275,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:09:51",
+   "union_votes": [
+    50
+   ]
+  },
+  {
+   "consensus_clock": "14:32:21",
+   "consensus_wait_seconds": 10,
+   "day": "2026-08-25",
+   "normal": {
+    "consensus": {
+     "contract": "NIFTY-2026-08-25-24200-CE",
+     "exit": "NET_STOP",
+     "fill": "14:33:00",
+     "net": -94609,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "NET_STOP",
+     "fill": "14:33:00",
+     "net": -62419,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "consensus": {
+     "contract": "NIFTY-2026-08-25-24200-CE",
+     "exit": "NET_STOP",
+     "fill": "14:33:00",
+     "net": -94609,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "NET_STOP",
+     "fill": "14:33:00",
+     "net": -62419,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:32:11",
+   "union_votes": [
+    10
+   ]
+  },
+  {
+   "consensus_clock": "14:49:11",
+   "consensus_wait_seconds": 50,
+   "day": "2026-08-25",
+   "normal": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:49:00",
+     "net": 108562,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:49:00",
+     "net": 108562,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:48:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": "14:56:31",
+   "consensus_wait_seconds": 10,
+   "day": "2026-08-25",
+   "normal": {
+    "consensus": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "H480",
+     "fill": "14:57:00",
+     "net": -39263,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "H480",
+     "fill": "14:57:00",
+     "net": -39263,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "consensus": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "H480",
+     "fill": "14:57:00",
+     "net": -39263,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-08-25-24250-CE",
+     "exit": "H480",
+     "fill": "14:57:00",
+     "net": -39263,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:56:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-01",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-09-01-24000-PE",
+     "exit": "H480",
+     "fill": "13:21:00",
+     "net": -34,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-09-01-24000-PE",
+     "exit": "H480",
+     "fill": "13:21:00",
+     "net": -1010,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:20:51",
+   "union_votes": [
+    50
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-01",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-09-01-24000-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:46:00",
+     "net": 152689,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-09-01-24000-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:46:00",
+     "net": 152689,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:45:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": "13:56:21",
+   "consensus_wait_seconds": 20,
+   "day": "2026-09-01",
+   "normal": {
+    "consensus": {
+     "contract": "NIFTY-2026-09-01-23950-PE",
+     "exit": "H480",
+     "fill": "13:57:00",
+     "net": 19712,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-09-01-23950-PE",
+     "exit": "H480",
+     "fill": "13:57:00",
+     "net": 19712,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "consensus": {
+     "contract": "NIFTY-2026-09-01-23950-PE",
+     "exit": "NET_STOP",
+     "fill": "13:57:00",
+     "net": -40673,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-09-01-23950-PE",
+     "exit": "NET_STOP",
+     "fill": "13:57:00",
+     "net": -40673,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:56:01",
+   "union_votes": [
+    0
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-01",
+   "normal": {
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "union_clock": "14:08:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-08",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-09-08-23600-PE",
+     "exit": "H480",
+     "fill": "13:30:00",
+     "net": -5266,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-09-08-23600-PE",
+     "exit": "H480",
+     "fill": "13:30:00",
+     "net": -5266,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:29:51",
+   "union_votes": [
+    50
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-15",
+   "normal": {
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "union_clock": "14:15:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": "14:19:01",
+   "consensus_wait_seconds": 10,
+   "day": "2026-09-15",
+   "normal": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "contract": "NIFTY-2026-09-15-23200-PE",
+     "exit": "H480",
+     "fill": "14:19:00",
+     "net": -5064,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "contract": "NIFTY-2026-09-15-23200-PE",
+     "exit": "H480",
+     "fill": "14:19:00",
+     "net": -5064,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:18:51",
+   "union_votes": [
+    50
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-15",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-09-15-23250-CE",
+     "exit": "H480",
+     "fill": "14:40:00",
+     "net": -124299,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-09-15-23250-CE",
+     "exit": "H480",
+     "fill": "14:40:00",
+     "net": -133403,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:39:11",
+   "union_votes": [
+    10
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-22",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-09-22-23350-CE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": 1576,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-09-22-23350-CE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": 1576,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:34:51",
+   "union_votes": [
+    50
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-22",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-09-22-23400-CE",
+     "exit": "H480",
+     "fill": "14:19:00",
+     "net": 5078,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-09-22-23400-CE",
+     "exit": "H480",
+     "fill": "14:19:00",
+     "net": -124,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:18:01",
+   "union_votes": [
+    0
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-09-22",
+   "normal": {
+    "union": {
+     "result": "NOT_SENT"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "union": {
+     "result": "NOT_SENT"
+    }
+   },
+   "union_clock": "14:21:01",
+   "union_votes": [
+    0
+   ]
+  },
+  {
+   "consensus_clock": "13:51:01",
+   "consensus_wait_seconds": 10,
+   "day": "2026-09-29",
+   "normal": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "union_clock": "13:50:51",
+   "union_votes": [
+    50
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-10-13",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-10-13-22600-CE",
+     "exit": "NET_STOP",
+     "fill": "13:15:00",
+     "net": -56308,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-10-13-22600-CE",
+     "exit": "NET_STOP",
+     "fill": "13:15:00",
+     "net": -56308,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:14:11",
+   "union_votes": [
+    10
+   ]
+  },
+  {
+   "consensus_clock": "14:37:51",
+   "consensus_wait_seconds": 30,
+   "day": "2026-10-13",
+   "normal": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "consensus": {
+     "result": "NONFILL"
+    },
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "union_clock": "14:37:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": "14:53:21",
+   "consensus_wait_seconds": 10,
+   "day": "2026-10-13",
+   "normal": {
+    "consensus": {
+     "contract": "NIFTY-2026-10-13-22700-CE",
+     "exit": "NET_STOP",
+     "fill": "14:54:00",
+     "net": -160151,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-10-13-22700-CE",
+     "exit": "NET_STOP",
+     "fill": "14:54:00",
+     "net": -160151,
+     "result": "FUNDED"
+    }
+   },
+   "side": 1,
+   "strict": {
+    "consensus": {
+     "contract": "NIFTY-2026-10-13-22700-CE",
+     "exit": "NET_STOP",
+     "fill": "14:54:00",
+     "net": -160151,
+     "result": "FUNDED"
+    },
+    "union": {
+     "contract": "NIFTY-2026-10-13-22700-CE",
+     "exit": "NET_STOP",
+     "fill": "14:54:00",
+     "net": -160151,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "14:53:11",
+   "union_votes": [
+    10
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-10-27",
+   "normal": {
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "result": "NONFILL"
+    }
+   },
+   "union_clock": "13:00:21",
+   "union_votes": [
+    20
+   ]
+  },
+  {
+   "consensus_clock": null,
+   "consensus_wait_seconds": null,
+   "day": "2026-10-27",
+   "normal": {
+    "union": {
+     "contract": "NIFTY-2026-10-27-22700-PE",
+     "exit": "H480",
+     "fill": "13:18:00",
+     "net": 36476,
+     "result": "FUNDED"
+    }
+   },
+   "side": -1,
+   "strict": {
+    "union": {
+     "contract": "NIFTY-2026-10-27-22700-PE",
+     "exit": "H480",
+     "fill": "13:18:00",
+     "net": 15666,
+     "result": "FUNDED"
+    }
+   },
+   "union_clock": "13:17:51",
+   "union_votes": [
+    50
+   ]
+  }
+ ],
+ "reconciled_profile_totals": 8,
+ "scope": "Per-cue outcomes from frozen ledgers; amounts in paise after modeled fees",
+ "sensex_cross_cues": [
+  {
+   "day": "2025-07-29",
+   "decision": "13:34:00",
+   "kept_by_old_cap": false,
+   "mark": 78.15,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-07-29-81100-CE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": -28056,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-07-29-81100-PE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": -4512,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-07-29-81100-CE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": -35859,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-07-29-81100-PE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": -4512,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81100.0
+  },
+  {
+   "day": "2025-08-19",
+   "decision": "14:08:00",
+   "kept_by_old_cap": false,
+   "mark": 68.75,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-19-81500-PE",
+     "exit": "H480",
+     "fill": "14:09:00",
+     "net": -31918,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-08-19-81500-CE",
+     "exit": "H480",
+     "fill": "14:09:00",
+     "net": 17028,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-19-81500-PE",
+     "exit": "H480",
+     "fill": "14:09:00",
+     "net": -38821,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-08-19-81500-CE",
+     "exit": "H480",
+     "fill": "14:09:00",
+     "net": 17028,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81500.0
+  },
+  {
+   "day": "2025-08-19",
+   "decision": "14:46:00",
+   "kept_by_old_cap": true,
+   "mark": 53.85,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-19-81600-PE",
+     "exit": "H480",
+     "fill": "14:47:00",
+     "net": -1224,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-19-81600-PE",
+     "exit": "NET_STOP",
+     "fill": "14:47:00",
+     "net": -33275,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 81600.0
+  },
+  {
+   "day": "2025-08-26",
+   "decision": "13:14:00",
+   "kept_by_old_cap": false,
+   "mark": 94.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-26-81100-PE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": -12225,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-26-81100-PE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": -26030,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 81100.0
+  },
+  {
+   "day": "2025-08-26",
+   "decision": "13:27:00",
+   "kept_by_old_cap": false,
+   "mark": 82.2,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-26-81100-CE",
+     "exit": "H480",
+     "fill": "13:28:00",
+     "net": -5983,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-08-26-81100-PE",
+     "exit": "H480",
+     "fill": "13:28:00",
+     "net": -13371,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-08-26-81100-CE",
+     "exit": "H480",
+     "fill": "13:28:00",
+     "net": -23890,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-08-26-81100-PE",
+     "exit": "H480",
+     "fill": "13:28:00",
+     "net": -13371,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81100.0
+  },
+  {
+   "day": "2025-09-04",
+   "decision": "13:10:00",
+   "kept_by_old_cap": false,
+   "mark": 114.75,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-04-81000-PE",
+     "exit": "H480",
+     "fill": "13:11:00",
+     "net": 24514,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-04-81000-CE",
+     "exit": "H480",
+     "fill": "13:11:00",
+     "net": -61755,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-04-81000-PE",
+     "exit": "H480",
+     "fill": "13:11:00",
+     "net": 24514,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-04-81000-CE",
+     "exit": "H480",
+     "fill": "13:11:00",
+     "net": -61755,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81000.0
+  },
+  {
+   "day": "2025-09-04",
+   "decision": "13:16:00",
+   "kept_by_old_cap": false,
+   "mark": 124.45,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 81000.0
+  },
+  {
+   "day": "2025-09-04",
+   "decision": "13:44:00",
+   "kept_by_old_cap": false,
+   "mark": 108.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-04-80900-PE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -38867,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-04-80900-CE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -8464,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-04-80900-PE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -38867,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-04-80900-CE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -11766,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 80900.0
+  },
+  {
+   "day": "2025-09-04",
+   "decision": "14:17:00",
+   "kept_by_old_cap": false,
+   "mark": 115.5,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-04-80800-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:18:00",
+     "net": 127181,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-04-80800-PE",
+     "exit": "H480",
+     "fill": "14:18:00",
+     "net": 89633,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 80800.0
+  },
+  {
+   "day": "2025-09-11",
+   "decision": "14:39:00",
+   "kept_by_old_cap": false,
+   "mark": 74.1,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-11-81500-PE",
+     "exit": "H480",
+     "fill": "14:40:00",
+     "net": -26182,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-11-81500-PE",
+     "exit": "H480",
+     "fill": "14:40:00",
+     "net": -38287,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81500.0
+  },
+  {
+   "day": "2025-09-18",
+   "decision": "13:01:00",
+   "kept_by_old_cap": false,
+   "mark": 86.15,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-18-82900-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": -11033,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-18-82900-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": -40745,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82900.0
+  },
+  {
+   "day": "2025-09-18",
+   "decision": "13:16:00",
+   "kept_by_old_cap": false,
+   "mark": 64.6,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-18-82800-PE",
+     "exit": "H480",
+     "fill": "13:17:00",
+     "net": -53488,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-18-82800-CE",
+     "exit": "H480",
+     "fill": "13:17:00",
+     "net": 41322,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-18-82800-PE",
+     "exit": "H480",
+     "fill": "13:17:00",
+     "net": -53488,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-18-82800-CE",
+     "exit": "H480",
+     "fill": "13:17:00",
+     "net": 41322,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82800.0
+  },
+  {
+   "day": "2025-09-25",
+   "decision": "13:18:00",
+   "kept_by_old_cap": false,
+   "mark": 76.0,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-25-81500-PE",
+     "exit": "H480",
+     "fill": "13:19:00",
+     "net": -4578,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-25-81500-CE",
+     "exit": "H480",
+     "fill": "13:19:00",
+     "net": -15040,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-25-81500-PE",
+     "exit": "H480",
+     "fill": "13:19:00",
+     "net": -13282,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-25-81500-CE",
+     "exit": "H480",
+     "fill": "13:19:00",
+     "net": -15040,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81500.0
+  },
+  {
+   "day": "2025-09-25",
+   "decision": "13:20:00",
+   "kept_by_old_cap": false,
+   "mark": 105.5,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 81500.0
+  },
+  {
+   "day": "2025-09-25",
+   "decision": "14:41:00",
+   "kept_by_old_cap": true,
+   "mark": 58.75,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-25-81400-PE",
+     "exit": "H480",
+     "fill": "14:42:00",
+     "net": 28536,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-25-81400-PE",
+     "exit": "H480",
+     "fill": "14:42:00",
+     "net": 20733,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 81400.0
+  },
+  {
+   "day": "2025-09-25",
+   "decision": "14:52:00",
+   "kept_by_old_cap": true,
+   "mark": 43.35,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-25-81300-PE",
+     "exit": "H480",
+     "fill": "14:53:00",
+     "net": 124644,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-25-81300-CE",
+     "exit": "NET_STOP",
+     "fill": "14:53:00",
+     "net": -59269,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-09-25-81300-PE",
+     "exit": "H480",
+     "fill": "14:53:00",
+     "net": 124644,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-09-25-81300-CE",
+     "exit": "NET_STOP",
+     "fill": "14:53:00",
+     "net": -61270,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 81300.0
+  },
+  {
+   "day": "2025-10-09",
+   "decision": "14:37:00",
+   "kept_by_old_cap": true,
+   "mark": 54.85,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-09-82000-PE",
+     "exit": "NET_STOP",
+     "fill": "14:38:00",
+     "net": -46320,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-09-82000-PE",
+     "exit": "NET_STOP",
+     "fill": "14:38:00",
+     "net": -46320,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82000.0
+  },
+  {
+   "day": "2025-10-16",
+   "decision": "13:21:00",
+   "kept_by_old_cap": false,
+   "mark": 92.1,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-16-83200-CE",
+     "exit": "H480",
+     "fill": "13:22:00",
+     "net": 3035,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-16-83200-PE",
+     "exit": "H480",
+     "fill": "13:22:00",
+     "net": -32155,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-16-83200-CE",
+     "exit": "H480",
+     "fill": "13:22:00",
+     "net": 3035,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-16-83200-PE",
+     "exit": "H480",
+     "fill": "13:22:00",
+     "net": -35456,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83200.0
+  },
+  {
+   "day": "2025-10-16",
+   "decision": "14:09:00",
+   "kept_by_old_cap": false,
+   "mark": 97.65,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-16-83400-CE",
+     "exit": "H480",
+     "fill": "14:10:00",
+     "net": -66989,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-16-83400-PE",
+     "exit": "H480",
+     "fill": "14:10:00",
+     "net": 18249,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-16-83400-CE",
+     "exit": "H480",
+     "fill": "14:10:00",
+     "net": -66989,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-16-83400-PE",
+     "exit": "H480",
+     "fill": "14:10:00",
+     "net": 18249,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83400.0
+  },
+  {
+   "day": "2025-10-23",
+   "decision": "13:55:00",
+   "kept_by_old_cap": false,
+   "mark": 88.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-23-85000-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:56:00",
+     "net": 98399,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-23-85000-CE",
+     "exit": "NET_STOP",
+     "fill": "13:56:00",
+     "net": -51712,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-23-85000-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:56:00",
+     "net": 98399,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-23-85000-CE",
+     "exit": "NET_STOP",
+     "fill": "13:56:00",
+     "net": -60317,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85000.0
+  },
+  {
+   "day": "2025-10-30",
+   "decision": "13:19:00",
+   "kept_by_old_cap": false,
+   "mark": 119.75,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-30-84600-CE",
+     "exit": "NET_STOP",
+     "fill": "13:20:00",
+     "net": -95107,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-30-84600-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:20:00",
+     "net": 93832,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-30-84600-CE",
+     "exit": "NET_STOP",
+     "fill": "13:20:00",
+     "net": -105911,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-30-84600-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:20:00",
+     "net": 93832,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84600.0
+  },
+  {
+   "day": "2025-10-30",
+   "decision": "14:22:00",
+   "kept_by_old_cap": false,
+   "mark": 115.5,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-30-84500-CE",
+     "exit": "H480",
+     "fill": "14:23:00",
+     "net": -27762,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-30-84500-PE",
+     "exit": "H480",
+     "fill": "14:23:00",
+     "net": -7346,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-30-84500-CE",
+     "exit": "H480",
+     "fill": "14:23:00",
+     "net": -51472,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-30-84500-PE",
+     "exit": "H480",
+     "fill": "14:23:00",
+     "net": -10247,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84500.0
+  },
+  {
+   "day": "2025-10-30",
+   "decision": "14:27:00",
+   "kept_by_old_cap": false,
+   "mark": 71.1,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 84500.0
+  },
+  {
+   "day": "2025-10-30",
+   "decision": "14:52:00",
+   "kept_by_old_cap": false,
+   "mark": 75.9,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-30-84400-PE",
+     "exit": "H480",
+     "fill": "14:53:00",
+     "net": -141417,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-30-84400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:53:00",
+     "net": 47819,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-10-30-84400-PE",
+     "exit": "H480",
+     "fill": "14:53:00",
+     "net": -141417,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-10-30-84400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:53:00",
+     "net": -37977,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84400.0
+  },
+  {
+   "day": "2025-11-06",
+   "decision": "13:06:00",
+   "kept_by_old_cap": false,
+   "mark": 93.35,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-06-83600-CE",
+     "exit": "NET_STOP",
+     "fill": "13:07:00",
+     "net": -64544,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-06-83600-CE",
+     "exit": "NET_STOP",
+     "fill": "13:07:00",
+     "net": -81565,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83600.0
+  },
+  {
+   "day": "2025-11-06",
+   "decision": "13:49:00",
+   "kept_by_old_cap": false,
+   "mark": 110.9,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-06-83500-CE",
+     "exit": "NET_STOP",
+     "fill": "13:50:00",
+     "net": -41939,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-06-83500-CE",
+     "exit": "NET_STOP",
+     "fill": "13:50:00",
+     "net": -57246,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83500.0
+  },
+  {
+   "day": "2025-11-13",
+   "decision": "13:14:00",
+   "kept_by_old_cap": false,
+   "mark": 100.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-13-84800-CE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": 35054,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-13-84800-PE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": -57065,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-13-84800-CE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": 35054,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-13-84800-PE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": -65469,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84800.0
+  },
+  {
+   "day": "2025-11-13",
+   "decision": "14:00:00",
+   "kept_by_old_cap": false,
+   "mark": 127.05,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-13-84700-CE",
+     "exit": "NET_STOP",
+     "fill": "14:01:00",
+     "net": -2443,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-13-84700-CE",
+     "exit": "NET_STOP",
+     "fill": "14:01:00",
+     "net": -27953,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84700.0
+  },
+  {
+   "day": "2025-11-13",
+   "decision": "14:36:00",
+   "kept_by_old_cap": false,
+   "mark": 87.2,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-13-84600-PE",
+     "exit": "H480",
+     "fill": "14:37:00",
+     "net": -33041,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-13-84600-PE",
+     "exit": "NET_STOP",
+     "fill": "14:37:00",
+     "net": -64551,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 84600.0
+  },
+  {
+   "day": "2025-11-20",
+   "decision": "14:37:00",
+   "kept_by_old_cap": false,
+   "mark": 71.4,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-20-85700-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:38:00",
+     "net": 44565,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-20-85700-PE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": -21002,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85700.0
+  },
+  {
+   "day": "2025-11-27",
+   "decision": "13:02:00",
+   "kept_by_old_cap": false,
+   "mark": 105.9,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-27-85800-PE",
+     "exit": "H480",
+     "fill": "13:03:00",
+     "net": 204625,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-27-85800-CE",
+     "exit": "H480",
+     "fill": "13:03:00",
+     "net": -85139,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-27-85800-PE",
+     "exit": "H480",
+     "fill": "13:03:00",
+     "net": 195221,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-27-85800-CE",
+     "exit": "H480",
+     "fill": "13:03:00",
+     "net": -85139,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85800.0
+  },
+  {
+   "day": "2025-11-27",
+   "decision": "13:23:00",
+   "kept_by_old_cap": false,
+   "mark": 141.3,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-27-85600-PE",
+     "exit": "H480",
+     "fill": "13:24:00",
+     "net": -375,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-27-85600-CE",
+     "exit": "H480",
+     "fill": "13:24:00",
+     "net": -6067,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-27-85600-PE",
+     "exit": "H480",
+     "fill": "13:24:00",
+     "net": -375,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-11-27-85600-CE",
+     "exit": "H480",
+     "fill": "13:24:00",
+     "net": -26376,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85600.0
+  },
+  {
+   "day": "2025-11-27",
+   "decision": "14:43:00",
+   "kept_by_old_cap": false,
+   "mark": 81.0,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-27-85700-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:44:00",
+     "net": 137476,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-11-27-85700-PE",
+     "exit": "NET_STOP",
+     "fill": "14:44:00",
+     "net": -26182,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 85700.0
+  },
+  {
+   "day": "2025-12-04",
+   "decision": "14:53:00",
+   "kept_by_old_cap": true,
+   "mark": 55.45,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-04-85200-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:54:00",
+     "net": 63800,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-04-85200-PE",
+     "exit": "NET_STOP",
+     "fill": "14:54:00",
+     "net": -33383,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-04-85200-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:54:00",
+     "net": 55297,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-04-85200-PE",
+     "exit": "NET_STOP",
+     "fill": "14:54:00",
+     "net": -33783,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85200.0
+  },
+  {
+   "day": "2025-12-11",
+   "decision": "13:05:00",
+   "kept_by_old_cap": false,
+   "mark": 124.5,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-11-84700-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": 6041,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-11-84700-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -47074,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-11-84700-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -7664,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-11-84700-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -47074,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84700.0
+  },
+  {
+   "day": "2025-12-11",
+   "decision": "14:00:00",
+   "kept_by_old_cap": false,
+   "mark": 97.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-11-84800-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:01:00",
+     "net": 125858,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-11-84800-CE",
+     "exit": "NET_STOP",
+     "fill": "14:01:00",
+     "net": -74993,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-11-84800-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:01:00",
+     "net": 119555,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-11-84800-CE",
+     "exit": "NET_STOP",
+     "fill": "14:01:00",
+     "net": -74993,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84800.0
+  },
+  {
+   "day": "2025-12-11",
+   "decision": "14:22:00",
+   "kept_by_old_cap": false,
+   "mark": 88.65,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-11-84800-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:23:00",
+     "net": 53909,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-11-84800-CE",
+     "exit": "H480",
+     "fill": "14:23:00",
+     "net": 80342,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 84800.0
+  },
+  {
+   "day": "2025-12-18",
+   "decision": "13:06:00",
+   "kept_by_old_cap": false,
+   "mark": 90.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-18-84700-PE",
+     "exit": "H480",
+     "fill": "13:07:00",
+     "net": 442,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-18-84700-CE",
+     "exit": "H480",
+     "fill": "13:07:00",
+     "net": -26291,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-18-84700-PE",
+     "exit": "H480",
+     "fill": "13:07:00",
+     "net": 442,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-18-84700-CE",
+     "exit": "H480",
+     "fill": "13:07:00",
+     "net": -27692,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84700.0
+  },
+  {
+   "day": "2025-12-24",
+   "decision": "13:13:00",
+   "kept_by_old_cap": false,
+   "mark": 72.8,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-24-85500-PE",
+     "exit": "H480",
+     "fill": "13:14:00",
+     "net": -262,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-24-85500-CE",
+     "exit": "H480",
+     "fill": "13:14:00",
+     "net": -13359,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-24-85500-PE",
+     "exit": "H480",
+     "fill": "13:14:00",
+     "net": -14668,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-24-85500-CE",
+     "exit": "H480",
+     "fill": "13:14:00",
+     "net": -13359,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85500.0
+  },
+  {
+   "day": "2025-12-24",
+   "decision": "14:27:00",
+   "kept_by_old_cap": false,
+   "mark": 72.35,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-24-85400-PE",
+     "exit": "NET_STOP",
+     "fill": "14:28:00",
+     "net": -38309,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-24-85400-CE",
+     "exit": "H480",
+     "fill": "14:28:00",
+     "net": -17871,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2025-12-24-85400-PE",
+     "exit": "NET_STOP",
+     "fill": "14:28:00",
+     "net": -51915,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2025-12-24-85400-CE",
+     "exit": "H480",
+     "fill": "14:28:00",
+     "net": -17871,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85400.0
+  },
+  {
+   "day": "2026-01-01",
+   "decision": "14:37:00",
+   "kept_by_old_cap": true,
+   "mark": 50.05,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-01-85300-PE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": -4802,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-01-85300-CE",
+     "exit": "NET_STOP",
+     "fill": "14:38:00",
+     "net": -21797,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-01-85300-PE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": -4802,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-01-85300-CE",
+     "exit": "NET_STOP",
+     "fill": "14:38:00",
+     "net": -21797,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 85300.0
+  },
+  {
+   "day": "2026-01-08",
+   "decision": "13:01:00",
+   "kept_by_old_cap": false,
+   "mark": 110.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-08-84300-PE",
+     "exit": "NET_STOP",
+     "fill": "13:02:00",
+     "net": -70120,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-08-84300-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": 35667,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-08-84300-PE",
+     "exit": "NET_STOP",
+     "fill": "13:02:00",
+     "net": -74022,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-08-84300-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": 30765,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84300.0
+  },
+  {
+   "day": "2026-01-08",
+   "decision": "13:47:00",
+   "kept_by_old_cap": false,
+   "mark": 121.55,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-08-84300-CE",
+     "exit": "H480",
+     "fill": "13:48:00",
+     "net": 12213,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-08-84300-PE",
+     "exit": "H480",
+     "fill": "13:48:00",
+     "net": -26785,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-08-84300-CE",
+     "exit": "H480",
+     "fill": "13:48:00",
+     "net": 12213,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-08-84300-PE",
+     "exit": "H480",
+     "fill": "13:48:00",
+     "net": -36789,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84300.0
+  },
+  {
+   "day": "2026-01-08",
+   "decision": "14:22:00",
+   "kept_by_old_cap": false,
+   "mark": 76.1,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-08-84400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:23:00",
+     "net": -78607,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-08-84400-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:23:00",
+     "net": 54507,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-08-84400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:23:00",
+     "net": -78607,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-08-84400-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:23:00",
+     "net": 74463,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 84400.0
+  },
+  {
+   "day": "2026-01-14",
+   "decision": "13:22:00",
+   "kept_by_old_cap": false,
+   "mark": 105.6,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-14-83600-PE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": 35940,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-14-83600-CE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": -46224,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-14-83600-PE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": 35940,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-14-83600-CE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": -50926,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83600.0
+  },
+  {
+   "day": "2026-01-14",
+   "decision": "13:34:00",
+   "kept_by_old_cap": false,
+   "mark": 82.15,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-14-83500-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:35:00",
+     "net": 133079,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-14-83500-CE",
+     "exit": "NET_STOP",
+     "fill": "13:35:00",
+     "net": -73740,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-14-83500-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:35:00",
+     "net": 133079,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-14-83500-CE",
+     "exit": "NET_STOP",
+     "fill": "13:35:00",
+     "net": -82543,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83500.0
+  },
+  {
+   "day": "2026-01-22",
+   "decision": "13:31:00",
+   "kept_by_old_cap": false,
+   "mark": 153.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-22-81900-PE",
+     "exit": "NET_STOP",
+     "fill": "13:32:00",
+     "net": -105202,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-22-81900-PE",
+     "exit": "NET_STOP",
+     "fill": "13:32:00",
+     "net": -174639,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 81900.0
+  },
+  {
+   "day": "2026-01-22",
+   "decision": "13:35:00",
+   "kept_by_old_cap": false,
+   "mark": 197.4,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-22-82000-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:36:00",
+     "net": 70241,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-22-82000-PE",
+     "exit": "H480",
+     "fill": "13:36:00",
+     "net": 15283,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82000.0
+  },
+  {
+   "day": "2026-01-22",
+   "decision": "13:39:00",
+   "kept_by_old_cap": false,
+   "mark": 129.25,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 82000.0
+  },
+  {
+   "day": "2026-01-22",
+   "decision": "13:53:00",
+   "kept_by_old_cap": false,
+   "mark": 159.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-22-82100-CE",
+     "exit": "H480",
+     "fill": "13:54:00",
+     "net": -31479,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-22-82100-PE",
+     "exit": "H480",
+     "fill": "13:54:00",
+     "net": -22361,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-22-82100-CE",
+     "exit": "H480",
+     "fill": "13:54:00",
+     "net": -31479,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-22-82100-PE",
+     "exit": "H480",
+     "fill": "13:54:00",
+     "net": -32365,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82100.0
+  },
+  {
+   "day": "2026-01-22",
+   "decision": "14:32:00",
+   "kept_by_old_cap": false,
+   "mark": 140.7,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-22-82200-PE",
+     "exit": "NET_STOP",
+     "fill": "14:33:00",
+     "net": -69096,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-22-82200-PE",
+     "exit": "NET_STOP",
+     "fill": "14:33:00",
+     "net": -98308,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82200.0
+  },
+  {
+   "day": "2026-01-29",
+   "decision": "13:34:00",
+   "kept_by_old_cap": false,
+   "mark": 175.8,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-29-82400-CE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": 36502,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-29-82400-PE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": -38421,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-29-82400-CE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": 29399,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-29-82400-PE",
+     "exit": "H480",
+     "fill": "13:35:00",
+     "net": -42823,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82400.0
+  },
+  {
+   "day": "2026-01-29",
+   "decision": "13:45:00",
+   "kept_by_old_cap": false,
+   "mark": 164.5,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-29-82500-CE",
+     "exit": "H480",
+     "fill": "13:46:00",
+     "net": 19369,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-29-82500-PE",
+     "exit": "H480",
+     "fill": "13:46:00",
+     "net": -30127,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-01-29-82500-CE",
+     "exit": "H480",
+     "fill": "13:46:00",
+     "net": 10766,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-01-29-82500-PE",
+     "exit": "H480",
+     "fill": "13:46:00",
+     "net": -40931,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82500.0
+  },
+  {
+   "day": "2026-02-05",
+   "decision": "14:41:00",
+   "kept_by_old_cap": false,
+   "mark": 90.9,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-02-05-83300-PE",
+     "exit": "H480",
+     "fill": "14:42:00",
+     "net": -30993,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-02-05-83300-PE",
+     "exit": "H480",
+     "fill": "14:42:00",
+     "net": -41197,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 83300.0
+  },
+  {
+   "day": "2026-02-12",
+   "decision": "13:49:00",
+   "kept_by_old_cap": false,
+   "mark": 83.45,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-02-12-83800-CE",
+     "exit": "H480",
+     "fill": "13:50:00",
+     "net": -19719,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-02-12-83800-CE",
+     "exit": "H480",
+     "fill": "13:50:00",
+     "net": -26221,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83800.0
+  },
+  {
+   "day": "2026-02-19",
+   "decision": "13:22:00",
+   "kept_by_old_cap": false,
+   "mark": 162.6,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-02-19-83000-CE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": -135135,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-02-19-83000-PE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": 74353,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-02-19-83000-CE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": -135135,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-02-19-83000-PE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": 72552,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 83000.0
+  },
+  {
+   "day": "2026-02-26",
+   "decision": "13:05:00",
+   "kept_by_old_cap": false,
+   "mark": 125.15,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-02-26-82100-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -93954,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-02-26-82100-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": 67366,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-02-26-82100-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -93954,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-02-26-82100-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": 67366,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 82100.0
+  },
+  {
+   "day": "2026-03-05",
+   "decision": "13:05:00",
+   "kept_by_old_cap": false,
+   "mark": 180.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-05-79600-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -34516,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-05-79600-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -18158,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-05-79600-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -42519,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-05-79600-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -18158,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 79600.0
+  },
+  {
+   "day": "2026-03-05",
+   "decision": "13:54:00",
+   "kept_by_old_cap": false,
+   "mark": 134.6,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-05-79400-PE",
+     "exit": "H480",
+     "fill": "13:55:00",
+     "net": 8976,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-05-79400-CE",
+     "exit": "H480",
+     "fill": "13:55:00",
+     "net": -20959,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-05-79400-PE",
+     "exit": "H480",
+     "fill": "13:55:00",
+     "net": 8576,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-05-79400-CE",
+     "exit": "H480",
+     "fill": "13:55:00",
+     "net": -21660,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 79400.0
+  },
+  {
+   "day": "2026-03-05",
+   "decision": "14:40:00",
+   "kept_by_old_cap": false,
+   "mark": 122.95,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-05-79600-PE",
+     "exit": "NET_STOP",
+     "fill": "14:41:00",
+     "net": -29999,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-05-79600-PE",
+     "exit": "NET_STOP",
+     "fill": "14:41:00",
+     "net": -91887,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 79600.0
+  },
+  {
+   "day": "2026-03-05",
+   "decision": "14:41:00",
+   "kept_by_old_cap": false,
+   "mark": 179.9,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 79700.0
+  },
+  {
+   "day": "2026-03-05",
+   "decision": "14:42:00",
+   "kept_by_old_cap": false,
+   "mark": 188.3,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-05-79800-CE",
+     "exit": "H480",
+     "fill": "14:43:00",
+     "net": 239767,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-05-79800-CE",
+     "exit": "H480",
+     "fill": "14:43:00",
+     "net": 237366,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 79800.0
+  },
+  {
+   "day": "2026-03-12",
+   "decision": "13:26:00",
+   "kept_by_old_cap": false,
+   "mark": 200.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-12-76400-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:27:00",
+     "net": 232735,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-12-76400-PE",
+     "exit": "NET_STOP",
+     "fill": "13:27:00",
+     "net": -110248,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-12-76400-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:27:00",
+     "net": 228034,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-12-76400-PE",
+     "exit": "NET_STOP",
+     "fill": "13:27:00",
+     "net": -115651,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 76400.0
+  },
+  {
+   "day": "2026-03-12",
+   "decision": "13:31:00",
+   "kept_by_old_cap": false,
+   "mark": 191.05,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 76500.0
+  },
+  {
+   "day": "2026-03-12",
+   "decision": "14:00:00",
+   "kept_by_old_cap": false,
+   "mark": 138.15,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-12-76400-PE",
+     "exit": "H480",
+     "fill": "14:01:00",
+     "net": 106234,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-12-76400-PE",
+     "exit": "NET_STOP",
+     "fill": "14:01:00",
+     "net": -96990,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 76400.0
+  },
+  {
+   "day": "2026-03-12",
+   "decision": "14:12:00",
+   "kept_by_old_cap": false,
+   "mark": 129.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-12-76300-PE",
+     "exit": "NET_STOP",
+     "fill": "14:13:00",
+     "net": -134782,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-12-76300-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:13:00",
+     "net": 147244,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-12-76300-PE",
+     "exit": "NET_STOP",
+     "fill": "14:13:00",
+     "net": -148187,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-12-76300-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:13:00",
+     "net": 147244,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 76300.0
+  },
+  {
+   "day": "2026-03-19",
+   "decision": "13:14:00",
+   "kept_by_old_cap": false,
+   "mark": 156.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-19-74900-PE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": 14261,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-19-74900-CE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": -34105,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-03-19-74900-PE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": 14261,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-19-74900-CE",
+     "exit": "H480",
+     "fill": "13:15:00",
+     "net": -53313,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74900.0
+  },
+  {
+   "day": "2026-03-25",
+   "decision": "14:24:00",
+   "kept_by_old_cap": false,
+   "mark": 168.7,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-25-75400-CE",
+     "exit": "H480",
+     "fill": "14:25:00",
+     "net": 30053,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-03-25-75400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:25:00",
+     "net": -55576,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 75400.0
+  },
+  {
+   "day": "2026-04-02",
+   "decision": "13:02:00",
+   "kept_by_old_cap": false,
+   "mark": 192.65,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-02-72200-CE",
+     "exit": "NET_STOP",
+     "fill": "13:03:00",
+     "net": -166849,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-02-72200-PE",
+     "exit": "H480",
+     "fill": "13:03:00",
+     "net": 96484,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-02-72200-CE",
+     "exit": "NET_STOP",
+     "fill": "13:03:00",
+     "net": -189359,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-02-72200-PE",
+     "exit": "H480",
+     "fill": "13:03:00",
+     "net": 96484,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 72200.0
+  },
+  {
+   "day": "2026-04-02",
+   "decision": "13:07:00",
+   "kept_by_old_cap": false,
+   "mark": 239.55,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 72100.0
+  },
+  {
+   "day": "2026-04-02",
+   "decision": "13:25:00",
+   "kept_by_old_cap": false,
+   "mark": 213.85,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-02-72300-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:26:00",
+     "net": 212641,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-02-72300-PE",
+     "exit": "H480",
+     "fill": "13:26:00",
+     "net": -144190,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-02-72300-CE",
+     "exit": "H480",
+     "fill": "13:26:00",
+     "net": 173558,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-02-72300-PE",
+     "exit": "H480",
+     "fill": "13:26:00",
+     "net": -144190,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 72300.0
+  },
+  {
+   "day": "2026-04-09",
+   "decision": "13:22:00",
+   "kept_by_old_cap": false,
+   "mark": 181.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-09-76700-PE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": 93457,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-09-76700-PE",
+     "exit": "H480",
+     "fill": "13:23:00",
+     "net": 50540,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 76700.0
+  },
+  {
+   "day": "2026-04-16",
+   "decision": "13:44:00",
+   "kept_by_old_cap": false,
+   "mark": 132.25,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-16-77800-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:45:00",
+     "net": 146468,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-16-77800-PE",
+     "exit": "NET_STOP",
+     "fill": "13:45:00",
+     "net": -106601,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-16-77800-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:45:00",
+     "net": 146468,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-16-77800-PE",
+     "exit": "NET_STOP",
+     "fill": "13:45:00",
+     "net": -111403,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77800.0
+  },
+  {
+   "day": "2026-04-16",
+   "decision": "14:32:00",
+   "kept_by_old_cap": false,
+   "mark": 147.0,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-16-78000-CE",
+     "exit": "H480",
+     "fill": "14:33:00",
+     "net": 29204,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-16-78000-PE",
+     "exit": "H480",
+     "fill": "14:33:00",
+     "net": -50482,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-16-78000-CE",
+     "exit": "H480",
+     "fill": "14:33:00",
+     "net": 29204,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-16-78000-PE",
+     "exit": "H480",
+     "fill": "14:33:00",
+     "net": -64888,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 78000.0
+  },
+  {
+   "day": "2026-04-23",
+   "decision": "13:20:00",
+   "kept_by_old_cap": false,
+   "mark": 118.6,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-23-77900-PE",
+     "exit": "H480",
+     "fill": "13:21:00",
+     "net": -44033,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-23-77900-PE",
+     "exit": "NET_STOP",
+     "fill": "13:21:00",
+     "net": -66162,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77900.0
+  },
+  {
+   "day": "2026-04-23",
+   "decision": "13:47:00",
+   "kept_by_old_cap": false,
+   "mark": 92.25,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-23-77800-CE",
+     "exit": "H480",
+     "fill": "13:48:00",
+     "net": 109637,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-23-77800-PE",
+     "exit": "NET_STOP",
+     "fill": "13:48:00",
+     "net": -55512,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-23-77800-CE",
+     "exit": "H480",
+     "fill": "13:48:00",
+     "net": 109637,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-23-77800-PE",
+     "exit": "NET_STOP",
+     "fill": "13:48:00",
+     "net": -59513,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77800.0
+  },
+  {
+   "day": "2026-04-30",
+   "decision": "13:06:00",
+   "kept_by_old_cap": false,
+   "mark": 139.1,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-30-76700-PE",
+     "exit": "NET_STOP",
+     "fill": "13:07:00",
+     "net": -96220,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-30-76700-PE",
+     "exit": "NET_STOP",
+     "fill": "13:07:00",
+     "net": -132919,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 76700.0
+  },
+  {
+   "day": "2026-04-30",
+   "decision": "13:31:00",
+   "kept_by_old_cap": false,
+   "mark": 125.8,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-30-76900-CE",
+     "exit": "H480",
+     "fill": "13:32:00",
+     "net": 56836,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-30-76900-CE",
+     "exit": "H480",
+     "fill": "13:32:00",
+     "net": 34127,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 76900.0
+  },
+  {
+   "day": "2026-04-30",
+   "decision": "13:42:00",
+   "kept_by_old_cap": false,
+   "mark": 127.35,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-30-77000-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:43:00",
+     "net": 119325,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-30-77000-PE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": -9044,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-04-30-77000-CE",
+     "exit": "NET_TARGET",
+     "fill": "13:43:00",
+     "net": 119325,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-04-30-77000-PE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": -12845,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77000.0
+  },
+  {
+   "day": "2026-05-07",
+   "decision": "13:01:00",
+   "kept_by_old_cap": false,
+   "mark": 192.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-07-78100-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": -3084,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-07-78100-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": -57507,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 78100.0
+  },
+  {
+   "day": "2026-05-07",
+   "decision": "13:11:00",
+   "kept_by_old_cap": false,
+   "mark": 152.15,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-07-78100-CE",
+     "exit": "NET_STOP",
+     "fill": "13:12:00",
+     "net": -101830,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-07-78100-CE",
+     "exit": "NET_STOP",
+     "fill": "13:12:00",
+     "net": -130842,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 78100.0
+  },
+  {
+   "day": "2026-05-07",
+   "decision": "13:19:00",
+   "kept_by_old_cap": false,
+   "mark": 185.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-07-78000-PE",
+     "exit": "H480",
+     "fill": "13:20:00",
+     "net": -17398,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-07-78000-PE",
+     "exit": "H480",
+     "fill": "13:20:00",
+     "net": -41208,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 78000.0
+  },
+  {
+   "day": "2026-05-07",
+   "decision": "14:48:00",
+   "kept_by_old_cap": false,
+   "mark": 86.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-07-77900-PE",
+     "exit": "NET_STOP",
+     "fill": "14:49:00",
+     "net": -90074,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-07-77900-CE",
+     "exit": "NET_TARGET",
+     "fill": "14:49:00",
+     "net": 83617,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-07-77900-PE",
+     "exit": "NET_STOP",
+     "fill": "14:49:00",
+     "net": -90074,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-07-77900-CE",
+     "exit": "H480",
+     "fill": "14:49:00",
+     "net": 19397,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77900.0
+  },
+  {
+   "day": "2026-05-14",
+   "decision": "13:04:00",
+   "kept_by_old_cap": false,
+   "mark": 190.75,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-14-75500-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:05:00",
+     "net": 134979,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-14-75500-PE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": 47551,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 75500.0
+  },
+  {
+   "day": "2026-05-21",
+   "decision": "13:34:00",
+   "kept_by_old_cap": false,
+   "mark": 143.3,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-21-75100-PE",
+     "exit": "NET_STOP",
+     "fill": "13:35:00",
+     "net": -82818,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-21-75100-PE",
+     "exit": "NET_STOP",
+     "fill": "13:35:00",
+     "net": -74294,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 75100.0
+  },
+  {
+   "day": "2026-05-21",
+   "decision": "13:38:00",
+   "kept_by_old_cap": false,
+   "mark": 147.35,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-21-75200-CE",
+     "exit": "H480",
+     "fill": "13:39:00",
+     "net": 54185,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-21-75200-CE",
+     "exit": "H480",
+     "fill": "13:39:00",
+     "net": 12968,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 75200.0
+  },
+  {
+   "day": "2026-05-21",
+   "decision": "14:43:00",
+   "kept_by_old_cap": false,
+   "mark": 104.2,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-21-75300-CE",
+     "exit": "NET_STOP",
+     "fill": "14:44:00",
+     "net": -16114,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-21-75300-CE",
+     "exit": "NET_STOP",
+     "fill": "14:44:00",
+     "net": -100319,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 75300.0
+  },
+  {
+   "day": "2026-05-27",
+   "decision": "14:28:00",
+   "kept_by_old_cap": true,
+   "mark": 52.95,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-27-75900-CE",
+     "exit": "NET_STOP",
+     "fill": "14:29:00",
+     "net": -46158,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-05-27-75900-CE",
+     "exit": "NET_STOP",
+     "fill": "14:29:00",
+     "net": -61074,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 75900.0
+  },
+  {
+   "day": "2026-05-27",
+   "decision": "14:43:00",
+   "kept_by_old_cap": false,
+   "mark": 76.85,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-27-75800-PE",
+     "exit": "H480",
+     "fill": "14:44:00",
+     "net": -28776,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-05-27-75800-PE",
+     "exit": "NET_STOP",
+     "fill": "14:44:00",
+     "net": -56377,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 75800.0
+  },
+  {
+   "day": "2026-06-04",
+   "decision": "13:07:00",
+   "kept_by_old_cap": false,
+   "mark": 135.85,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-04-74300-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:08:00",
+     "net": 329619,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-04-74300-CE",
+     "exit": "NET_STOP",
+     "fill": "13:08:00",
+     "net": -167810,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-04-74300-PE",
+     "exit": "NET_TARGET",
+     "fill": "13:08:00",
+     "net": 329619,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-04-74300-CE",
+     "exit": "NET_STOP",
+     "fill": "13:08:00",
+     "net": -167810,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74300.0
+  },
+  {
+   "day": "2026-06-04",
+   "decision": "13:15:00",
+   "kept_by_old_cap": false,
+   "mark": 203.35,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 74200.0
+  },
+  {
+   "day": "2026-06-04",
+   "decision": "14:52:00",
+   "kept_by_old_cap": false,
+   "mark": 69.45,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-04-74400-PE",
+     "exit": "H480",
+     "fill": "14:53:00",
+     "net": 30210,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-04-74400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:53:00",
+     "net": -22592,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-04-74400-PE",
+     "exit": "H480",
+     "fill": "14:53:00",
+     "net": 23207,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-04-74400-CE",
+     "exit": "NET_STOP",
+     "fill": "14:53:00",
+     "net": -25993,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74400.0
+  },
+  {
+   "day": "2026-06-11",
+   "decision": "13:08:00",
+   "kept_by_old_cap": false,
+   "mark": 156.3,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-11-74300-PE",
+     "exit": "H480",
+     "fill": "13:09:00",
+     "net": 79774,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-11-74300-CE",
+     "exit": "NET_STOP",
+     "fill": "13:09:00",
+     "net": -91517,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-11-74300-PE",
+     "exit": "H480",
+     "fill": "13:09:00",
+     "net": 79774,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-11-74300-CE",
+     "exit": "NET_STOP",
+     "fill": "13:09:00",
+     "net": -113814,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74300.0
+  },
+  {
+   "day": "2026-06-11",
+   "decision": "13:14:00",
+   "kept_by_old_cap": false,
+   "mark": 161.05,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 74200.0
+  },
+  {
+   "day": "2026-06-11",
+   "decision": "13:23:00",
+   "kept_by_old_cap": false,
+   "mark": 148.8,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-11-74100-PE",
+     "exit": "H480",
+     "fill": "13:24:00",
+     "net": -81931,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-11-74100-PE",
+     "exit": "H480",
+     "fill": "13:24:00",
+     "net": -138054,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 74100.0
+  },
+  {
+   "day": "2026-06-18",
+   "decision": "13:12:00",
+   "kept_by_old_cap": false,
+   "mark": 101.55,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-18-77300-CE",
+     "exit": "H480",
+     "fill": "13:13:00",
+     "net": -43374,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-18-77300-PE",
+     "exit": "H480",
+     "fill": "13:13:00",
+     "net": 17516,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-18-77300-CE",
+     "exit": "H480",
+     "fill": "13:13:00",
+     "net": -61081,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-18-77300-PE",
+     "exit": "H480",
+     "fill": "13:13:00",
+     "net": 17516,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77300.0
+  },
+  {
+   "day": "2026-06-18",
+   "decision": "14:19:00",
+   "kept_by_old_cap": false,
+   "mark": 81.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-18-77200-PE",
+     "exit": "NET_STOP",
+     "fill": "14:20:00",
+     "net": -73530,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-18-77200-PE",
+     "exit": "NET_STOP",
+     "fill": "14:20:00",
+     "net": -98021,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 77200.0
+  },
+  {
+   "day": "2026-06-25",
+   "decision": "13:04:00",
+   "kept_by_old_cap": false,
+   "mark": 125.7,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-25-77600-CE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": -96787,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-25-77600-PE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": 93038,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-25-77600-CE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": -113394,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-25-77600-PE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": 93038,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77600.0
+  },
+  {
+   "day": "2026-06-25",
+   "decision": "13:08:00",
+   "kept_by_old_cap": false,
+   "mark": 121.15,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 77600.0
+  },
+  {
+   "day": "2026-06-25",
+   "decision": "14:11:00",
+   "kept_by_old_cap": false,
+   "mark": 128.35,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-25-77500-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:12:00",
+     "net": 139975,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-25-77500-CE",
+     "exit": "NET_STOP",
+     "fill": "14:12:00",
+     "net": -52173,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-06-25-77500-PE",
+     "exit": "NET_TARGET",
+     "fill": "14:12:00",
+     "net": 216471,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-06-25-77500-CE",
+     "exit": "NET_STOP",
+     "fill": "14:12:00",
+     "net": -54073,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77500.0
+  },
+  {
+   "day": "2026-06-25",
+   "decision": "14:14:00",
+   "kept_by_old_cap": false,
+   "mark": 116.95,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 77400.0
+  },
+  {
+   "day": "2026-07-09",
+   "decision": "13:04:00",
+   "kept_by_old_cap": false,
+   "mark": 125.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-09-77000-CE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": -15244,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-09-77000-PE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": -10871,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-09-77000-CE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": -31250,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-09-77000-PE",
+     "exit": "H480",
+     "fill": "13:05:00",
+     "net": -10871,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77000.0
+  },
+  {
+   "day": "2026-07-09",
+   "decision": "13:24:00",
+   "kept_by_old_cap": false,
+   "mark": 123.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-09-77000-PE",
+     "exit": "H480",
+     "fill": "13:25:00",
+     "net": -88670,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-09-77000-CE",
+     "exit": "H480",
+     "fill": "13:25:00",
+     "net": 56792,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-09-77000-PE",
+     "exit": "H480",
+     "fill": "13:25:00",
+     "net": -88670,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-09-77000-CE",
+     "exit": "H480",
+     "fill": "13:25:00",
+     "net": 55091,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77000.0
+  },
+  {
+   "day": "2026-07-09",
+   "decision": "13:39:00",
+   "kept_by_old_cap": false,
+   "mark": 114.95,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-09-77100-CE",
+     "exit": "H480",
+     "fill": "13:40:00",
+     "net": -50544,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-09-77100-PE",
+     "exit": "H480",
+     "fill": "13:40:00",
+     "net": 22537,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-09-77100-CE",
+     "exit": "H480",
+     "fill": "13:40:00",
+     "net": -58847,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-09-77100-PE",
+     "exit": "H480",
+     "fill": "13:40:00",
+     "net": 22537,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77100.0
+  },
+  {
+   "day": "2026-07-16",
+   "decision": "13:31:00",
+   "kept_by_old_cap": false,
+   "mark": 103.6,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-16-77300-CE",
+     "exit": "NET_STOP",
+     "fill": "13:32:00",
+     "net": -51942,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-16-77300-CE",
+     "exit": "NET_STOP",
+     "fill": "13:32:00",
+     "net": -79749,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77300.0
+  },
+  {
+   "day": "2026-07-16",
+   "decision": "13:42:00",
+   "kept_by_old_cap": false,
+   "mark": 111.8,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-16-77200-PE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": -72786,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-16-77200-CE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": 30243,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-16-77200-PE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": -81990,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-07-16-77200-CE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": 30243,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77200.0
+  },
+  {
+   "day": "2026-07-30",
+   "decision": "13:13:00",
+   "kept_by_old_cap": false,
+   "mark": 123.1,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-30-77700-PE",
+     "exit": "H480",
+     "fill": "13:14:00",
+     "net": -43389,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-07-30-77700-PE",
+     "exit": "H480",
+     "fill": "13:14:00",
+     "net": -97911,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 77700.0
+  },
+  {
+   "day": "2026-08-06",
+   "decision": "14:00:00",
+   "kept_by_old_cap": false,
+   "mark": 296.6,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-06-78800-CE",
+     "exit": "H480",
+     "fill": "14:01:00",
+     "net": 51670,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-06-78800-PE",
+     "exit": "H480",
+     "fill": "14:01:00",
+     "net": -40826,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-06-78800-CE",
+     "exit": "H480",
+     "fill": "14:01:00",
+     "net": 23859,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-06-78800-PE",
+     "exit": "H480",
+     "fill": "14:01:00",
+     "net": -40826,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 78800.0
+  },
+  {
+   "day": "2026-08-13",
+   "decision": "13:44:00",
+   "kept_by_old_cap": false,
+   "mark": 137.2,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-13-77900-CE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": 8473,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-13-77900-PE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -20864,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-13-77900-CE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -13536,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-13-77900-PE",
+     "exit": "H480",
+     "fill": "13:45:00",
+     "net": -20864,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77900.0
+  },
+  {
+   "day": "2026-08-13",
+   "decision": "14:07:00",
+   "kept_by_old_cap": false,
+   "mark": 75.9,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-13-77900-PE",
+     "exit": "H480",
+     "fill": "14:08:00",
+     "net": 20504,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-13-77900-CE",
+     "exit": "H480",
+     "fill": "14:08:00",
+     "net": -32087,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-13-77900-PE",
+     "exit": "H480",
+     "fill": "14:08:00",
+     "net": 11300,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-13-77900-CE",
+     "exit": "H480",
+     "fill": "14:08:00",
+     "net": -32087,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77900.0
+  },
+  {
+   "day": "2026-08-27",
+   "decision": "13:56:00",
+   "kept_by_old_cap": false,
+   "mark": 70.4,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-27-77200-PE",
+     "exit": "H480",
+     "fill": "13:57:00",
+     "net": -7841,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-27-77200-CE",
+     "exit": "H480",
+     "fill": "13:57:00",
+     "net": -26145,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-08-27-77200-PE",
+     "exit": "H480",
+     "fill": "13:57:00",
+     "net": -7841,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-08-27-77200-CE",
+     "exit": "H480",
+     "fill": "13:57:00",
+     "net": -26845,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 77200.0
+  },
+  {
+   "day": "2026-09-03",
+   "decision": "13:26:00",
+   "kept_by_old_cap": false,
+   "mark": 119.1,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-03-76600-PE",
+     "exit": "NET_STOP",
+     "fill": "13:27:00",
+     "net": -68491,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-03-76600-PE",
+     "exit": "NET_STOP",
+     "fill": "13:27:00",
+     "net": -93502,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 76600.0
+  },
+  {
+   "day": "2026-09-03",
+   "decision": "14:04:00",
+   "kept_by_old_cap": false,
+   "mark": 154.1,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-03-76600-CE",
+     "exit": "H480",
+     "fill": "14:05:00",
+     "net": -22662,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-03-76600-PE",
+     "exit": "H480",
+     "fill": "14:05:00",
+     "net": 10162,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-03-76600-CE",
+     "exit": "H480",
+     "fill": "14:05:00",
+     "net": -37968,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-03-76600-PE",
+     "exit": "H480",
+     "fill": "14:05:00",
+     "net": 10162,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 76600.0
+  },
+  {
+   "day": "2026-09-10",
+   "decision": "14:37:00",
+   "kept_by_old_cap": false,
+   "mark": 142.85,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-10-74700-PE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": -18772,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-10-74700-CE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": 31240,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-10-74700-PE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": -18772,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-10-74700-CE",
+     "exit": "H480",
+     "fill": "14:38:00",
+     "net": 25838,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74700.0
+  },
+  {
+   "day": "2026-09-17",
+   "decision": "14:17:00",
+   "kept_by_old_cap": false,
+   "mark": 176.35,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-17-74400-PE",
+     "exit": "H480",
+     "fill": "14:18:00",
+     "net": -24373,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-17-74400-CE",
+     "exit": "H480",
+     "fill": "14:18:00",
+     "net": 8391,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-17-74400-PE",
+     "exit": "H480",
+     "fill": "14:18:00",
+     "net": -34277,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-17-74400-CE",
+     "exit": "H480",
+     "fill": "14:18:00",
+     "net": 8391,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74400.0
+  },
+  {
+   "day": "2026-09-24",
+   "decision": "13:05:00",
+   "kept_by_old_cap": false,
+   "mark": 193.5,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-24-74000-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -20173,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-24-74000-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": 3306,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-09-24-74000-CE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": -24475,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-24-74000-PE",
+     "exit": "H480",
+     "fill": "13:06:00",
+     "net": 3306,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 74000.0
+  },
+  {
+   "day": "2026-09-24",
+   "decision": "13:11:00",
+   "kept_by_old_cap": false,
+   "mark": 153.65,
+   "normal": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NOT_SENT"
+    },
+    "opposite": {
+     "result": "NOT_SENT"
+    }
+   },
+   "strike": 74000.0
+  },
+  {
+   "day": "2026-09-24",
+   "decision": "13:45:00",
+   "kept_by_old_cap": false,
+   "mark": 185.2,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-24-73800-CE",
+     "exit": "H480",
+     "fill": "13:46:00",
+     "net": -58357,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-09-24-73800-CE",
+     "exit": "H480",
+     "fill": "13:46:00",
+     "net": -90270,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 73800.0
+  },
+  {
+   "day": "2026-10-01",
+   "decision": "13:01:00",
+   "kept_by_old_cap": false,
+   "mark": 237.6,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-10-01-71600-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": 54971,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-10-01-71600-PE",
+     "exit": "NET_STOP",
+     "fill": "13:02:00",
+     "net": -83222,
+     "result": "FUNDED"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-10-01-71600-CE",
+     "exit": "H480",
+     "fill": "13:02:00",
+     "net": 54971,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-10-01-71600-PE",
+     "exit": "NET_STOP",
+     "fill": "13:02:00",
+     "net": -115735,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 71600.0
+  },
+  {
+   "day": "2026-10-01",
+   "decision": "13:42:00",
+   "kept_by_old_cap": false,
+   "mark": 168.5,
+   "normal": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-10-01-71600-CE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": -32307,
+     "result": "FUNDED"
+    }
+   },
+   "right": "PE",
+   "side": -1,
+   "strict": {
+    "chosen": {
+     "result": "NONFILL"
+    },
+    "opposite": {
+     "contract": "SENSEX-2026-10-01-71600-CE",
+     "exit": "H480",
+     "fill": "13:43:00",
+     "net": -63220,
+     "result": "FUNDED"
+    }
+   },
+   "strike": 71600.0
+  },
+  {
+   "day": "2026-10-08",
+   "decision": "13:15:00",
+   "kept_by_old_cap": false,
+   "mark": 139.0,
+   "normal": {
+    "chosen": {
+     "contract": "SENSEX-2026-10-08-71700-CE",
+     "exit": "H480",
+     "fill": "13:16:00",
+     "net": -9474,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "right": "CE",
+   "side": 1,
+   "strict": {
+    "chosen": {
+     "contract": "SENSEX-2026-10-08-71700-CE",
+     "exit": "NET_STOP",
+     "fill": "13:16:00",
+     "net": -82114,
+     "result": "FUNDED"
+    },
+    "opposite": {
+     "result": "NONFILL"
+    }
+   },
+   "strike": 71700.0
+  }
+ ]
+}
