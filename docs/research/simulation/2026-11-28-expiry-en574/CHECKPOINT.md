@@ -1,18 +1,29 @@
 # EN574-EN583 Batch I checkpoint (state of record)
 
-Stopped 2026-11-28 at the owner's request, before session compaction. Resume
-from [INHERITANCE.md](INHERITANCE.md). Plan slice: [PLAN.md](PLAN.md).
+Resumed 2026-11-29. Resume notes: [INHERITANCE.md](INHERITANCE.md). Plan slice:
+[PLAN.md](PLAN.md).
 
 ## Status by family
 
 | Family | State |
 |---|---|
-| EN574 | **IN PROGRESS, not complete.** Engine extension and D0 witness pass. Stamp gates, census report, C3, probe origin, study tests, reports and results commit remain. |
-| EN575 | **NOT STARTED.** No scorer, freeze, count or T1 result exists. |
+| EN574 | **TESTED, validation pending.** Every blocking check passes: [BRIDGE.md](BRIDGE.md), [PROBE_ORIGIN.md](PROBE_ORIGIN.md). Infrastructure only. |
+| EN575 | **NEXT.** No scorer, freeze, count or T1 result exists. |
 | EN576-EN583 | Not part of this run. Later batches, each with its own gate. |
 
-**Completed families: 0 of 10.** No order was priced, no money result exists and
-no family-validator ran. The owner will run validation later. No successor.
+No order was priced, no money result exists and no family-validator has run yet.
+On 2026-11-29 the owner allowed one validator pass (claude-opus-5-5, medium,
+separate claude2 relay session) after both families are committed. No successor.
+
+Checks added on 2026-11-29: `test_cpf.py` 22 OK; stamp gates pass; census matches
+the register on 157 dates with no mismatch; C3 60 of 60 numbers; probe-origin
+references 17 of 17; engine tests 42 OK and both parity gates re-run with no
+engine file changed since 01e89bb9; 209 snapshot hashes verify. Data touched:
+T1 and SX parity tapes were loaded for availability and stamp checks (U built,
+no probe, direction or move); the archive was queried read-only for D0 and T1
+one-minute option bars. First drafts of receipts are kept in `_local/`; each
+differs from the accepted one only by added breakdown fields or comparisons
+(gates, census, origin) or the stamp minute window (boundary).
 
 ## Commits (local only; not pushed or deployed)
 
@@ -99,8 +110,7 @@ register holds their hashes.
 
 ## Blockers
 
-None technical. EN575 stays closed until every EN574 blocking test passes,
-including the two minute-stamp gates.
+None. Every EN574 blocking test passes, so EN575 may be frozen.
 
 ## Earlier round, unchanged
 

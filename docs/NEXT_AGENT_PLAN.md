@@ -1,3 +1,13 @@
+<!-- EN574_RESULT -->
+## 2026-11-29 research: EN574 parity-underlying bridge tested (validation pending)
+
+[EN574](research/simulation/2026-11-28-expiry-en574/BRIDGE.md): every blocking
+check passes (22 source/policy tests, 42/42 Day-0 witness dates, both
+minute-stamp gates, census on 157 dates, 60/60 boundary numbers). The witness
+needs the IEEE (K + CE) - PE double at exact ties; open for review. Research
+code and docs only: no engine, runtime, setting or atlas change, no order priced,
+no push or deployment. Next: EN575 freeze, then its one direction-only score.
+
 <!-- EN574_CHECKPOINT -->
 ## EN574 checkpoint: stopped in progress; EN575 not started (Dev only)
 

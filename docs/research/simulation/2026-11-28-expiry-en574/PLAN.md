@@ -1,9 +1,12 @@
 # Batch I implementation plan slice: EN574, then EN575
 
-**Status 2026-11-28, stopped by the owner:** acceptance checks 1-3 pass and the
-snapshot part of check 5 is done. Checks 4, 6 and 7 and the census report are
-not done. EN574 is incomplete and EN575 has not started. See
-[CHECKPOINT.md](CHECKPOINT.md) and [INHERITANCE.md](INHERITANCE.md).
+**Status 2026-11-29: acceptance checks 1-6 pass (EN574).** Remaining slice:
+EN575 (check 7) as scorer, separate recomputation, D0 reproduction, committed
+freeze, count gate, condition C2, one score, TRANSFER.md and results commit.
+On 2026-11-29 the owner also allowed validation: one family-validator pass
+(claude-opus-5-5, medium, separate claude2 relay session) over the batch after
+both families are committed. See [CHECKPOINT.md](CHECKPOINT.md) and
+[INHERITANCE.md](INHERITANCE.md).
 
 Tester: Claude family-tester role (embodied by the controlling session at the
 owner's request), 2026-11-28. Base Dev HEAD 0f00576a, branch

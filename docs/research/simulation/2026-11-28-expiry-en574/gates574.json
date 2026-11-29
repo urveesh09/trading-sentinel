@@ -1,0 +1,86 @@
+{
+  "gate1_d0_index": {
+    "passed": true,
+    "stamp_is_end": {
+      "minutes": 15739,
+      "share_all_ohlc_equal": 0.003558040536247538
+    },
+    "stamp_is_start": {
+      "minutes": 15769,
+      "share_all_ohlc_equal": 0.9999365844378211
+    },
+    "stamp_is_start_0915_to_1529": {
+      "equal": 15731,
+      "minutes": 15731
+    },
+    "unequal_start_stamp_minutes": [
+      {
+        "date": "2026-03-17",
+        "minute_start": 55800,
+        "seconds_present": 1
+      }
+    ]
+  },
+  "gate1_planner": {
+    "stamp_is_end": {
+      "minutes": 15682,
+      "share_all_ohlc_equal": 0.0031
+    },
+    "stamp_is_start": {
+      "minutes": 15720,
+      "share_all_ohlc_equal": 1.0
+    }
+  },
+  "gate2_d0_calibration": {
+    "stamp_is_end": {
+      "minutes": 10735,
+      "share_close_within_one_tick": 0.12035398230088495
+    },
+    "stamp_is_start": {
+      "minutes": 10742,
+      "share_close_within_one_tick": 0.7709923664122137
+    }
+  },
+  "gate2_dates_without_minute_option_bars": {
+    "D0": [],
+    "T1": [
+      "2024-07-11"
+    ]
+  },
+  "gate2_planner_calibration": {
+    "stamp_is_end": {
+      "minutes": 10735,
+      "share_close_within_one_tick": 0.1204
+    },
+    "stamp_is_start": {
+      "minutes": 10742,
+      "share_close_within_one_tick": 0.771
+    }
+  },
+  "gate2_t1_by_year": {
+    "2024": {
+      "passed": true,
+      "stamp_is_end": {
+        "minutes": 6400,
+        "share_close_within_one_tick": 0.1375
+      },
+      "stamp_is_start": {
+        "minutes": 6400,
+        "share_close_within_one_tick": 0.85703125
+      }
+    },
+    "2025": {
+      "passed": true,
+      "stamp_is_end": {
+        "minutes": 6656,
+        "share_close_within_one_tick": 0.14528245192307693
+      },
+      "stamp_is_start": {
+        "minutes": 6656,
+        "share_close_within_one_tick": 0.7904146634615384
+      }
+    }
+  },
+  "passed": true,
+  "scope": "Minute-stamp convention only; no returns. C1 dates were never queried."
+}

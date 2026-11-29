@@ -4,17 +4,20 @@ Read this, then [CHECKPOINT.md](CHECKPOINT.md). It is written so a compacted or
 fresh session can continue without rereading the whole proposal. Where it and
 the proposal disagree, the proposal and its resolution win.
 
-## 1. Owner instructions for this round (2026-11-28)
+## 1. Owner instructions for this round (2026-11-28, updated 2026-11-29)
 
 * Do the family-tester work **yourself** ("embody that agent"). Do not launch a
   tester subagent.
-* **Do not run family-validator.** "You only do dev and testing, I will see
-  later." Report everything as validation pending.
+* 2026-11-28 said not to run family-validator. **2026-11-29 allows it:** run it
+  in a separate claude2 session through the claude-delegate relay and tell the
+  owner its model (claude-opus-5-5, medium), so this session's context is not
+  spent on validation. Run it once, after both families are committed. This
+  session itself uses the claude2 account (Pro), so the usage limit is shared.
 * "Make it count, ensure correctness." Leave a checkpoint with results and
   blockers. The owner is sensitive to usage: no repeated runs, short output,
   show real results.
-* The latest instruction was to stop at this checkpoint. Wait for the owner to
-  ask before resuming.
+* On 2026-11-29 the owner asked to continue and get it done.
+* The steps in section 6A below are done; see CHECKPOINT.md.
 
 ## 2. Governing documents and identities
 
