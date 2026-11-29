@@ -1,0 +1,63 @@
+{
+  "all_pass_clocks": {
+    "NIFTY": {
+      "inside_1300_1500": 37,
+      "whole_day": 158
+    },
+    "SENSEX": {
+      "inside_1300_1500": 20,
+      "whole_day": 70
+    }
+  },
+  "counts": {
+    "all_pass_or_direction_mismatch": 0,
+    "clocks": 52125,
+    "e032_removed_by_option_coverage_mask": 2,
+    "e03_removed_by_option_coverage_mask": 2,
+    "er_or_atr_mismatch_on_passes": 0,
+    "first_refusal_mismatch": 0,
+    "original_window_mismatch": 0,
+    "vec_e032_unmasked_vs_pure_mismatch": 0,
+    "vec_env_unmasked_vs_pure_mismatch": 0
+  },
+  "coverage_mask_removals": [
+    [
+      "NIFTY-2026-09-15",
+      859,
+      -1,
+      "e032"
+    ],
+    [
+      "NIFTY-2026-09-15",
+      859,
+      -1,
+      "e03"
+    ],
+    [
+      "SENSEX-2026-02-19",
+      843,
+      -1,
+      "e032"
+    ],
+    [
+      "SENSEX-2026-02-19",
+      843,
+      -1,
+      "e03"
+    ]
+  ],
+  "dates": 139,
+  "en585_early_flags": {
+    "counts": {
+      "clean_signal_present": 27,
+      "early_clocks": 6840
+    },
+    "dates": 76,
+    "disagreements": [],
+    "ledger_sha256": "1112e30b9695ed21af4980853045906f696f4f0b0821e00339f7eda77969dc35"
+  },
+  "fullday_identity": "0c2841b4e4e23ba01a193a5d562146884edfcd6e7f2498eee973d548103d9136",
+  "production_sha256": "fcc24174ecf7746ea55aad6a2ef1e78bf24eed1089220a61d591a4052420ad47",
+  "pure_identity": "bb2fa09260593a3eb8479a0b2e8bc6761c5f59ba783814c6be969f51f90a7c65",
+  "table_sha256": "96755f266eaedb126bc9341e2ddc8c85fc03d61240eff98678f9c8af4aed1061"
+}

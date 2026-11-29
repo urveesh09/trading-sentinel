@@ -1,3 +1,8 @@
+<!-- EN594_FOUNDATION -->
+## 2026-11-29 EN594-603 foundation and checkpoint (no family result yet)
+
+[Checkpoint](research/simulation/2026-11-29-expiry-en594/CHECKPOINT.md): one per-clock table over the 76 NIFTY and 63 SENSEX exposed dates matches the isolated Production signal at all 52,125 clocks. A research cache keyed by object address contaminated the first builder (rejected, fixed); EN585 saved early-window flags agree with the clean rebuild. No count report, price, engine, runtime or Production change.
+
 <!-- EN594_RUN_PLAN -->
 ## 2026-11-29 EN594-603 implementation started (Dev research only)
 
