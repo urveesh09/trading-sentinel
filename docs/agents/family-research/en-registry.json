@@ -954,7 +954,7 @@
   "result": "EN87 and later contract/target/hold changes | Sparse favorable trades can amplify tails; local improvements can be the same few big days. | Separate convex-tail objectives from a more regular moderate-move engine. Never promote…",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-18-expiry-en111",
-  "mention_files": 56
+  "mention_files": 57
  },
  {
   "id": "EN88",
@@ -2219,7 +2219,7 @@
   "result": "EN202 add evidence | 14 / 13 / 11 at 0.25R; 10 / 10 / 9 at 0.5R; 1 at 1.0R | 0.25R and 0.5R (GAIN, PROGRESS) ACTIVE; 1.0R ACTIVATION_LIMITED | A 1R core gain almost always coincides with the parent's +100% target, which sells…",
   "result_source": "docs/research/simulation/2026-11-23-expiry-en201/PHASE0-20.md",
   "first_folder": "2026-11-23-expiry-en201",
-  "mention_files": 21
+  "mention_files": 22
  },
  {
   "id": "EN203",
@@ -2318,7 +2318,7 @@
   "result": "EN211 and EN219 are UNAVAILABLE.",
   "result_source": "docs/research/simulation/2026-11-24-expiry-en211/STATUS21.md",
   "first_folder": "2026-11-24-expiry-en201-review",
-  "mention_files": 18
+  "mention_files": 19
  },
  {
   "id": "EN212",
@@ -5673,7 +5673,7 @@
   "result": "EN516 tests46.py passed 95 tests and reconstructed 19,515 transitions",
   "result_source": "docs/research/simulation/expiry_replay/CHECKPOINT.md",
   "first_folder": "2026-11-27-expiry-en501-plan",
-  "mention_files": 35
+  "mention_files": 36
  },
  {
   "id": "EN517",
@@ -5794,7 +5794,7 @@
   "result": "EN527 | Plain retest gained ₹1,961.45 / ₹1,968.08 at one lot and ₹11,023.39 / ₹9,607.01 with full supported size. Both fee stresses stayed positive. The confirmation arm was weaker.",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en553/REPORT.md",
   "first_folder": "2026-11-27-expiry-en516-plan",
-  "mention_files": 30
+  "mention_files": 31
  },
  {
   "id": "EN528",
@@ -6003,7 +6003,7 @@
   "result": "EN546 registers three allocation profiles: full remaining allowance upfront; half remaining allowance initially with the rest available for supported adds; and a calibrated bounded fraction only if earlier independent evidence…",
   "result_source": "docs/research/simulation/2026-11-28-expiry-budget-amendment/AMENDMENT47.md",
   "first_folder": "2026-11-28-expiry-budget-amendment",
-  "mention_files": 10
+  "mention_files": 11
  },
  {
   "id": "EN547",
@@ -6399,7 +6399,7 @@
   "result": "EN582 SENSEX direction is SIGN_ONLY; the S1 line closes for this round",
   "result_source": "commit 7bb90b81 (2026-11-29)",
   "first_folder": "2026-11-28-expiry-en574",
-  "mention_files": 29
+  "mention_files": 31
  },
  {
   "id": "EN583",
@@ -6415,111 +6415,111 @@
  {
   "id": "EN584",
   "number": 584,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN584–EN593: planning slice",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PLAN.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 6
+  "result": "EN584 | Matched diagnostic. E03.2 ₹3,750.05, P21 ₹2,203.57 on the same one-lot book. All 18 P21 purchases match an E03.2 trade. Both books are negative in 2026 and negative excluding their two best dates. SENSEX normalized…",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 16
  },
  {
   "id": "EN585",
   "number": 585,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN585 — Explain the missed opportunities without selecting winners afterward",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 2
+  "result": "EN585 | Completed funnel. 60 of 76 NIFTY and 57 of 63 SENSEX dates had no observed thesis. Native loss attribution could split two of 11 ordinary NIFTY losing campaigns.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 6
  },
  {
   "id": "EN586",
   "number": 586,
-  "tag": "NO_RESULT_LINE",
+  "tag": "POSITIVE_LEAD",
   "what": "EN586 — Separate P21's specialists before trying to combine them",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 1
+  "result": "EN586 EARLY-only improves historical P21 but remains fragile",
+  "result_source": "commit 0fedd661 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 5
  },
  {
   "id": "EN587",
   "number": 587,
-  "tag": "NO_RESULT_LINE",
+  "tag": "SUPPORT_BLOCKED",
   "what": "EN587 — Cut an economically decaying P21 position, not every price dip",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 3
+  "result": "EN587 premium damage is support blocked",
+  "result_source": "commit 908c65ae (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 8
  },
  {
   "id": "EN588",
   "number": 588,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN588 — Test whether P21's idea belongs in the next expiry instead",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 2
+  "result": "EN588 to EN593 record unmet coverage and integration gates",
+  "result_source": "commit 7c9eba83 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 6
  },
  {
   "id": "EN589",
   "number": 589,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN589 — Give P21 more hours, without making its pattern looser",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 1
+  "result": "EN589 | SOURCE_SEMANTICS_BLOCKED. Moving the outer window leaves two independent 13:00 source gates intact.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 3
  },
  {
   "id": "EN590",
   "number": 590,
-  "tag": "NO_RESULT_LINE",
+  "tag": "DATA_BLOCKED",
   "what": "EN590 — Dynamic order-flow events, not a still picture of imbalance",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 3
+  "result": "EN590 | DATA_BLOCKED. At most one eligible received expiry of five required.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 6
  },
  {
   "id": "EN591",
   "number": 591,
-  "tag": "NO_RESULT_LINE",
+  "tag": "DATA_BLOCKED",
   "what": "EN591 — A constituent innovation that has not reached the index option",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 1
+  "result": "EN591 | DATA_BLOCKED. No admitted synchronized constituent/weight panel.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 3
  },
  {
   "id": "EN592",
   "number": 592,
-  "tag": "NO_RESULT_LINE",
+  "tag": "DATA_BLOCKED",
   "what": "EN592 — A received official catalyst, not news attached to a candle afterward",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 1
+  "result": "EN592 | DATA_BLOCKED. No immutable official release joined to actual first-received time and eligible execution evidence.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 3
  },
  {
   "id": "EN593",
   "number": 593,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN584–EN593: planning slice",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PLAN.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en584-plan",
-  "mention_files": 6
+  "result": "EN588 to EN593 record unmet coverage and integration gates",
+  "result_source": "commit 7c9eba83 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en584",
+  "mention_files": 12
  }
 ]

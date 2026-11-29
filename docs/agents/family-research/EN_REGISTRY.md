@@ -7,7 +7,7 @@ open the source before citing a line. The tag is read from the result line only;
 that line has no outcome words, not that the slot was untested. Money signs inside tables are
 not parsed: a scored row with negative totals can still be tagged by its words.
 
-Tags: UNCLEAR 311, POSITIVE_LEAD 89, NO_RESULT_LINE 73, NEGATIVE 69, MIXED 29, DATA_BLOCKED 9, ALIAS 8, NOT_TESTED 4, SUPPORT_BLOCKED 1.
+Tags: UNCLEAR 314, POSITIVE_LEAD 90, NEGATIVE 71, NO_RESULT_LINE 63, MIXED 29, DATA_BLOCKED 12, ALIAS 8, NOT_TESTED 4, SUPPORT_BLOCKED 2.
 Search: `grep -i "retest\|stall" docs/agents/family-research/EN_REGISTRY.md`.
 
 | EN | Tag | What it was | Result / disposition | Result source |
@@ -595,13 +595,13 @@ Search: `grep -i "retest\|stall" docs/agents/family-research/EN_REGISTRY.md`.
 | EN581 | NO_RESULT_LINE | EN581 — Aligned entry: does the money survive when the cue's own prints cannot set the price? | — | 2026-11-28-expiry-en574-plan/PROPOSAL-R2.md |
 | EN582 | UNCLEAR | EN582 — SENSEX replication of frozen S1 | EN582 SENSEX direction is SIGN_ONLY; the S1 line closes for this round | commit 7bb90b81 (2026-11-29) |
 | EN583 | UNCLEAR | EN574–EN583: stop buying the breakout and test the failed counter-day probe | EN583 / NOT_OPENED. C1 stays sealed | 2026-11-29-expiry-en582/CHECKPOINT.md |
-| EN584 | NO_RESULT_LINE | EN584–EN593: planning slice | — | 2026-11-29-expiry-en584-plan/PLAN.md |
-| EN585 | NO_RESULT_LINE | EN585 — Explain the missed opportunities without selecting winners afterward | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN586 | NO_RESULT_LINE | EN586 — Separate P21's specialists before trying to combine them | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN587 | NO_RESULT_LINE | EN587 — Cut an economically decaying P21 position, not every price dip | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN588 | NO_RESULT_LINE | EN588 — Test whether P21's idea belongs in the next expiry instead | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN589 | NO_RESULT_LINE | EN589 — Give P21 more hours, without making its pattern looser | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN590 | NO_RESULT_LINE | EN590 — Dynamic order-flow events, not a still picture of imbalance | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN591 | NO_RESULT_LINE | EN591 — A constituent innovation that has not reached the index option | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN592 | NO_RESULT_LINE | EN592 — A received official catalyst, not news attached to a candle afterward | — | 2026-11-29-expiry-en584-plan/PROPOSAL.md |
-| EN593 | NO_RESULT_LINE | EN584–EN593: planning slice | — | 2026-11-29-expiry-en584-plan/PLAN.md |
+| EN584 | NEGATIVE | EN584–EN593: planning slice | EN584 / Matched diagnostic. E03.2 ₹3,750.05, P21 ₹2,203.57 on the same one-lot book. All 18 P21 purchases match an E03.2 trade. Both books are negative in 2026 and negative excluding their two best dates. SENSEX normalized… | 2026-11-29-expiry-en584/REPORT.md |
+| EN585 | NEGATIVE | EN585 — Explain the missed opportunities without selecting winners afterward | EN585 / Completed funnel. 60 of 76 NIFTY and 57 of 63 SENSEX dates had no observed thesis. Native loss attribution could split two of 11 ordinary NIFTY losing campaigns. | 2026-11-29-expiry-en584/REPORT.md |
+| EN586 | POSITIVE_LEAD | EN586 — Separate P21's specialists before trying to combine them | EN586 EARLY-only improves historical P21 but remains fragile | commit 0fedd661 (2026-11-29) |
+| EN587 | SUPPORT_BLOCKED | EN587 — Cut an economically decaying P21 position, not every price dip | EN587 premium damage is support blocked | commit 908c65ae (2026-11-29) |
+| EN588 | UNCLEAR | EN588 — Test whether P21's idea belongs in the next expiry instead | EN588 to EN593 record unmet coverage and integration gates | commit 7c9eba83 (2026-11-29) |
+| EN589 | UNCLEAR | EN589 — Give P21 more hours, without making its pattern looser | EN589 / SOURCE_SEMANTICS_BLOCKED. Moving the outer window leaves two independent 13:00 source gates intact. | 2026-11-29-expiry-en584/REPORT.md |
+| EN590 | DATA_BLOCKED | EN590 — Dynamic order-flow events, not a still picture of imbalance | EN590 / DATA_BLOCKED. At most one eligible received expiry of five required. | 2026-11-29-expiry-en584/REPORT.md |
+| EN591 | DATA_BLOCKED | EN591 — A constituent innovation that has not reached the index option | EN591 / DATA_BLOCKED. No admitted synchronized constituent/weight panel. | 2026-11-29-expiry-en584/REPORT.md |
+| EN592 | DATA_BLOCKED | EN592 — A received official catalyst, not news attached to a candle afterward | EN592 / DATA_BLOCKED. No immutable official release joined to actual first-received time and eligible execution evidence. | 2026-11-29-expiry-en584/REPORT.md |
+| EN593 | UNCLEAR | EN584–EN593: planning slice | EN588 to EN593 record unmet coverage and integration gates | commit 7c9eba83 (2026-11-29) |

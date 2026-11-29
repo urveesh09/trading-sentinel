@@ -1,14 +1,27 @@
 # EN slot lessons: what was good, what was bad, what not to repeat
 
-Hand-written judgment for the expiry research slots EN01–EN583, as of
+Hand-written judgment for the expiry research slots EN01–EN593, as of
 2026-11-29 (EN574/575 and EN582 direction are tested; EN576–581,
-EN582 money and EN583 are closed and unrun). EN584–EN593 are a
-[conditional planning queue](../../research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md),
-not ten more tested strategies. The per-slot index is [EN_REGISTRY.md](EN_REGISTRY.md), generated
+EN582 money and EN583 are closed and unrun). EN584–EN593 have
+[results and support decisions](../../research/simulation/2026-11-29-expiry-en584/REPORT.md).
+Two reached money. The per-slot index is [EN_REGISTRY.md](EN_REGISTRY.md), generated
 by `build_en_registry.py`. Planners and verifiers should read this page first,
 then grep the registry for the nearest prior slots before proposing a family.
 Every line here is exposed-history evidence from the cited round, not a
 qualified profit claim.
+
+## Matched sources and protected evidence
+
+EN584 equalized selection, one-lot size and exits across 76 exposed NIFTY
+dates. All 18 P21 buys also appear in E03.2 and the seven E03.2-exclusive
+buys add ₹1,546.48 net. Both 2026 subtotals are negative. This supersedes
+using archive-level differences as evidence of superior source decisions.
+EN585 found no observed thesis on 60/76 NIFTY and 57/63 SENSEX dates.
+EN586 EARLY-only removes several losing LATE purchases in both the
+normalized and native minute books. EARLY remains negative in 2026 and
+weak under concentration controls. Preserve SENSEX's separate six-date
+archive lead. EN587–592 need genuinely different evidence or definitions,
+and EN593 had no eligible auxiliary. Do not reopen C1 to fill a support gap.
 
 ## The one-paragraph history
 

@@ -1,0 +1,49 @@
+{
+  "acquisition": false,
+  "archive_orders": 218,
+  "benchmark_books": 2432,
+  "benchmark_orders": 1376,
+  "deployed": false,
+  "external_result_validation": "WAIVED_BY_OWNER",
+  "forward_starts_strictly_after": "2026-11-29",
+  "minute_clock_rows": 16680,
+  "native_m": {
+    "counts": {
+      "m_day_books": 608,
+      "m_native_orders": 200
+    },
+    "pairs": {
+      "0": {
+        "adverse": {
+          "combined_only": 5,
+          "common_buys": 10,
+          "early_only": 0,
+          "same_purchase_delta_paise": 0
+        },
+        "ordinary": {
+          "combined_only": 5,
+          "common_buys": 10,
+          "early_only": 0,
+          "same_purchase_delta_paise": 0
+        }
+      },
+      "5": {
+        "adverse": {
+          "combined_only": 5,
+          "common_buys": 10,
+          "early_only": 0,
+          "same_purchase_delta_paise": 0
+        },
+        "ordinary": {
+          "combined_only": 5,
+          "common_buys": 10,
+          "early_only": 0,
+          "same_purchase_delta_paise": 0
+        }
+      }
+    }
+  },
+  "scope": "Self-verification of exposure guard, new simulated pricing and cash, and saved counts",
+  "sleeve_shared_books": 1216,
+  "sleeve_shared_orders": 320
+}

@@ -1,3 +1,8 @@
+<!-- EN584_593_DELIVERY -->
+## EN584–593 delivery verified in Dev
+
+The [report](research/simulation/2026-11-29-expiry-en584/REPORT.md) and [checkpoint](research/simulation/2026-11-29-expiry-en584/CHECKPOINT.md) record every family disposition, 55 tests, reconciled orders and the empty prospective scoreboard. No implementation changes reached Production.
+
 <!-- EN588_593_COVERAGE -->
 ## EN588–593 closed at their registered gates
 

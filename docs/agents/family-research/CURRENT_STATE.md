@@ -1,17 +1,18 @@
 # Verified navigation checkpoint — 2026-11-29
 
-## Owner-requested next plan: EN584–EN593, not implemented or scored
+## Latest tester handoff: EN584–EN593 executed where supported
 
-Read [the conditional ten-slot plan](../../research/simulation/2026-11-29-expiry-en584-plan/PROPOSAL.md)
-and [checkpoint](../../research/simulation/2026-11-29-expiry-en584-plan/CHECKPOINT.md).
-External proposal review was waived by the owner for this turn; none is claimed.
-The earlier EN582 validator PASS remains scoped to direction. Accept the S1
-closure and preserve C1/reserved dates. First establish matched source/cost/
-quantity controls and an effective protected loader, then P21 loss/coverage and
-branch attribution. Conditional management/time/expiry-route work and received
-information sources have explicit alias/support/data gates; no forced ten-job
-run. No new market score, acquisition/export, runtime change, push or deployment.
-EN_LESSONS now records the completed EN582 result instead of saying it is next.
+Read the [report](../../research/simulation/2026-11-29-expiry-en584/REPORT.md)
+and [reproduction checkpoint](../../research/simulation/2026-11-29-expiry-en584/CHECKPOINT.md).
+The shared engine protects the 52 C1 dates and reserved sessions. EN584
+compared E03.2 and P21 source outputs on 76 exposed NIFTY dates with equal
+expression and found an E03.2 lead that remains negative in 2026 and ex
+best two. EN585 traced 16,680 clocks and found mainly absent theses.
+EN586 EARLY-only improved combined P21, remained negative in 2026 and
+showed concentration. EN587–592 ended at their gates. EN593 did not open
+an integration book. The offline forward registration is committed and
+empty. The owner waived external result validation. No acquisition, live
+change, push, or deployment. The earlier EN582 direction closure still applies.
 
 
 ## Latest tester handoff: EN582 SENSEX direction is SIGN_ONLY; the S1 line is closed for this round
