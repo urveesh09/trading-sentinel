@@ -38,3 +38,5 @@ money freeze are written; no new profits have been computed. Run NIFTY
 EN606 outcome: NIFTY phase pilot negative under both entry-price models; not qualified. See EN606.md and its immutable receipt.
 
 EN607 outcome: Phase consensus and fixed delay attribution completed; no entry improvement. See EN607.md and its immutable receipt.
+
+EN608 outcome: Expanded SENSEX CROSS active on50 dates, positive ordinary but negative strict; unqualified. See EN608.md and its immutable receipt.

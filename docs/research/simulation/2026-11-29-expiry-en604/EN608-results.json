@@ -1,0 +1,228 @@
+{
+  "family": "EN608",
+  "status": "NO_QUALIFIED_CANDIDATE",
+  "money_freeze_sha256": "4412c25d21611880613a995de2d91f7822b5d5a32dc020074071064354346023",
+  "scope": "SENSEX CROSS without its legacy in-source ceiling",
+  "profiles": {
+    "CROSS1250": {
+      "0.25|1|0|0": {
+        "best_date": 153180,
+        "exits": {
+          "H480": 4,
+          "NET_TARGET": 1
+        },
+        "fees": 24746,
+        "gross_before_fees": 235700,
+        "losses": 2,
+        "negative_dates": 2,
+        "net": 210954,
+        "net_by_year": {
+          "2025": 215756,
+          "2026": -4802
+        },
+        "net_without_best_date": 57774,
+        "net_without_two_best_dates": -6026,
+        "positive_dates": 2,
+        "risk_peak": 131673,
+        "traded_dates": 4,
+        "trades": 5,
+        "unfilled_orders": 2,
+        "unresolved": 0,
+        "wins": 3,
+        "worst_date": -4802
+      },
+      "0.25|1|0|1": {
+        "best_date": 145377,
+        "exits": {
+          "H480": 3,
+          "NET_STOP": 1,
+          "NET_TARGET": 1
+        },
+        "fees": 24803,
+        "gross_before_fees": 187400,
+        "losses": 2,
+        "negative_dates": 2,
+        "net": 162597,
+        "net_by_year": {
+          "2025": 167399,
+          "2026": -4802
+        },
+        "net_without_best_date": 17220,
+        "net_without_two_best_dates": -38077,
+        "positive_dates": 2,
+        "risk_peak": 131673,
+        "traded_dates": 4,
+        "trades": 5,
+        "unfilled_orders": 2,
+        "unresolved": 0,
+        "wins": 3,
+        "worst_date": -33275
+      },
+      "0.25|1|500|1": {
+        "best_date": 143377,
+        "exits": {
+          "H480": 3,
+          "NET_STOP": 1,
+          "NET_TARGET": 1
+        },
+        "fees": 29803,
+        "gross_before_fees": 187400,
+        "losses": 2,
+        "negative_dates": 2,
+        "net": 157597,
+        "net_by_year": {
+          "2025": 163399,
+          "2026": -5802
+        },
+        "net_without_best_date": 14220,
+        "net_without_two_best_dates": -40077,
+        "positive_dates": 2,
+        "risk_peak": 132673,
+        "traded_dates": 4,
+        "trades": 5,
+        "unfilled_orders": 2,
+        "unresolved": 0,
+        "wins": 3,
+        "worst_date": -34275
+      },
+      "3|3|500|1": {
+        "best_date": 142577,
+        "exits": {
+          "H480": 3,
+          "NET_STOP": 1,
+          "NET_TARGET": 1
+        },
+        "fees": 29803,
+        "gross_before_fees": 185400,
+        "losses": 2,
+        "negative_dates": 2,
+        "net": 155597,
+        "net_by_year": {
+          "2025": 161799,
+          "2026": -6202
+        },
+        "net_without_best_date": 13020,
+        "net_without_two_best_dates": -40877,
+        "positive_dates": 2,
+        "risk_peak": 132673,
+        "traded_dates": 4,
+        "trades": 5,
+        "unfilled_orders": 2,
+        "unresolved": 0,
+        "wins": 3,
+        "worst_date": -34675
+      }
+    },
+    "CROSS_OPEN": {
+      "0.25|1|0|0": {
+        "best_date": 359829,
+        "exits": {
+          "H480": 64,
+          "NET_STOP": 12,
+          "NET_TARGET": 13
+        },
+        "fees": 464408,
+        "gross_before_fees": 1418200,
+        "losses": 49,
+        "negative_dates": 26,
+        "net": 953792,
+        "net_by_year": {
+          "2025": 453913,
+          "2026": 499879
+        },
+        "net_without_best_date": 593963,
+        "net_without_two_best_dates": 252237,
+        "positive_dates": 24,
+        "risk_peak": 645586,
+        "traded_dates": 50,
+        "trades": 89,
+        "unfilled_orders": 19,
+        "unresolved": 0,
+        "wins": 40,
+        "worst_date": -264286
+      },
+      "0.25|1|0|1": {
+        "best_date": 352826,
+        "exits": {
+          "H480": 62,
+          "NET_STOP": 18,
+          "NET_TARGET": 9
+        },
+        "fees": 464722,
+        "gross_before_fees": -29400,
+        "losses": 53,
+        "negative_dates": 31,
+        "net": -494122,
+        "net_by_year": {
+          "2025": 52213,
+          "2026": -546335
+        },
+        "net_without_best_date": -846948,
+        "net_without_two_best_dates": -1050371,
+        "positive_dates": 19,
+        "risk_peak": 656171,
+        "traded_dates": 50,
+        "trades": 89,
+        "unfilled_orders": 19,
+        "unresolved": 0,
+        "wins": 36,
+        "worst_date": -298800
+      },
+      "0.25|1|500|1": {
+        "best_date": 350826,
+        "exits": {
+          "H480": 62,
+          "NET_STOP": 18,
+          "NET_TARGET": 9
+        },
+        "fees": 553709,
+        "gross_before_fees": -39100,
+        "losses": 54,
+        "negative_dates": 32,
+        "net": -592809,
+        "net_by_year": {
+          "2025": 22213,
+          "2026": -615022
+        },
+        "net_without_best_date": -943635,
+        "net_without_two_best_dates": -1144058,
+        "positive_dates": 18,
+        "risk_peak": 658171,
+        "traded_dates": 50,
+        "trades": 89,
+        "unfilled_orders": 19,
+        "unresolved": 0,
+        "wins": 35,
+        "worst_date": -301800
+      },
+      "3|3|500|1": {
+        "best_date": 350025,
+        "exits": {
+          "H480": 62,
+          "NET_STOP": 18,
+          "NET_TARGET": 9
+        },
+        "fees": 553693,
+        "gross_before_fees": -74700,
+        "losses": 54,
+        "negative_dates": 32,
+        "net": -628393,
+        "net_by_year": {
+          "2025": 10218,
+          "2026": -638611
+        },
+        "net_without_best_date": -978418,
+        "net_without_two_best_dates": -1177641,
+        "positive_dates": 18,
+        "risk_peak": 658571,
+        "traded_dates": 50,
+        "trades": 89,
+        "unfilled_orders": 19,
+        "unresolved": 0,
+        "wins": 35,
+        "worst_date": -302999
+      }
+    }
+  },
+  "external_validator": false
+}
