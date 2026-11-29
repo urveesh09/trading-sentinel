@@ -1,3 +1,8 @@
+<!-- EN598_FREEZE -->
+## EN598/EN599 entry money frozen
+
+[Freeze](research/simulation/2026-11-29-expiry-en594/entries-freeze.json): only the morning clone and the three-minute staged additions on NIFTY, EN584 expression, exits, 16 scenarios and wallet; development-lead and fallback gates fixed. Nothing priced yet.
+
 <!-- EN598_COUNTS -->
 ## EN598/EN599 counts and harness parity (no new price)
 
