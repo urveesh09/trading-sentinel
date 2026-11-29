@@ -1,3 +1,8 @@
+<!-- EN594_RUN_PLAN -->
+## 2026-11-29 EN594-603 implementation started (Dev research only)
+
+[Plan slice](research/simulation/2026-11-29-expiry-en594/PLAN.md): the diagnostics EN594-597 run first; entry money for EN598-603 opens only under the rules fixed there. No runtime, engine or Production change.
+
 <!-- EN594_INACTIVITY_PLAN -->
 ## 2026-11-29 EN594–EN603: investigate expiry inactivity before new entries
 
