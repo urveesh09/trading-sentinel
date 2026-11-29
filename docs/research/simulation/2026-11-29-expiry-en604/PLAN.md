@@ -34,3 +34,5 @@ parities and is separate commit539c4d0c. The new harness reproduces1,216
 EN584 books/800 orders on76 dates. Actionable counts and the EN606–609
 money freeze are written; no new profits have been computed. Run NIFTY
 (EN606/607) and SENSEX(EN608/609) as separate fresh-process batches.
+
+EN606 outcome: NIFTY phase pilot negative under both entry-price models; not qualified. See EN606.md and its immutable receipt.

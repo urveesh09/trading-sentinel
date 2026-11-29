@@ -1,0 +1,18 @@
+{
+  "checked": {
+    "books": 3824,
+    "orders": 7264,
+    "source_attempts": 4688
+  },
+  "external_validator": false,
+  "freeze_sha256": "4412c25d21611880613a995de2d91f7822b5d5a32dc020074071064354346023",
+  "one_paisa_corruption_caught": true,
+  "schema_repair": {
+    "original_preserved": true,
+    "original_sha256": "e852251cf4e8945d65244ef9b6a5a421a6e03482a693f640bf4cb52905bbfe4b",
+    "repair": "two spec.lot lookups -> spec.tariff.lot",
+    "scoring_or_money_changed": false
+  },
+  "scope": "Shared independent raw-fill audit plus separately written same-author arithmetic/source binding",
+  "score_sha256": "8403100acab986e1c9ce604b40e817000fedcb26a08a0a5c3f608bb615688ab5"
+}
