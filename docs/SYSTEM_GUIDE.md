@@ -1,3 +1,8 @@
+<!-- EN610_ACCEPT -->
+## EN610 accepted as a registration with zero observations
+
+The offline 13:00–15:00 expiry-only registration matches the frozen study contract (tested). No collector, intake program, new-date replay or live book exists; a later executable freeze and separately authorized data are required before any observation counts.
+
 <!-- EN607_609_ATTRIBUTION -->
 ## EN607–609 registered analyses completed (frozen ledgers)
 
