@@ -1,0 +1,8 @@
+{
+  "check": "Separate standard-library rebuild",
+  "books": 5456,
+  "orders": 5702,
+  "summary_fields": 352,
+  "mismatches": 0,
+  "one_paisa_change_detected": true
+}

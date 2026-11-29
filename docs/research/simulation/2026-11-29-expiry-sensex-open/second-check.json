@@ -1,0 +1,171 @@
+{
+  "check": "One-second cross-check of the decision-minute open; cannot change a verdict",
+  "cues": 121,
+  "covered": 11,
+  "covered_dates": 11,
+  "first_trade_second": {
+    "n": 11,
+    "median": 0,
+    "maximum": 0,
+    "minimum": 0,
+    "above_1": 0,
+    "above_10": 0,
+    "above_20": 0
+  },
+  "after_1s_ticks": {
+    "n": 11,
+    "median": 1.0,
+    "maximum": 85.0,
+    "minimum": -32.0,
+    "above_1": 5,
+    "above_10": 5,
+    "above_20": 4
+  },
+  "worst_6s_ticks": {
+    "n": 11,
+    "median": 28.0,
+    "maximum": 325.0,
+    "minimum": 1.0,
+    "above_1": 10,
+    "above_10": 9,
+    "above_20": 8
+  },
+  "minute_open_equals_start_stamp": 11,
+  "minute_open_equals_end_stamp": 0,
+  "rows": [
+    {
+      "day": "2025-11-06",
+      "clock": 47160,
+      "strike": 83600.0,
+      "right": "PE",
+      "minute_open": 92.95,
+      "first_trade_second": 0,
+      "after_1s_ticks": 21.0,
+      "worst_6s_ticks": 22.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2025-11-27",
+      "clock": 46920,
+      "strike": 85800.0,
+      "right": "PE",
+      "minute_open": 103.55,
+      "first_trade_second": 0,
+      "after_1s_ticks": -13.0,
+      "worst_6s_ticks": 18.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2025-12-24",
+      "clock": 47580,
+      "strike": 85500.0,
+      "right": "PE",
+      "minute_open": 72.8,
+      "first_trade_second": 0,
+      "after_1s_ticks": 1.0,
+      "worst_6s_ticks": 1.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-01-01",
+      "clock": 52620,
+      "strike": 85300.0,
+      "right": "PE",
+      "minute_open": 49.2,
+      "first_trade_second": 0,
+      "after_1s_ticks": 16.0,
+      "worst_6s_ticks": 28.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-01-29",
+      "clock": 48840,
+      "strike": 82400.0,
+      "right": "CE",
+      "minute_open": 178.35,
+      "first_trade_second": 0,
+      "after_1s_ticks": -8.0,
+      "worst_6s_ticks": 8.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-03-12",
+      "clock": 51120,
+      "strike": 76300.0,
+      "right": "PE",
+      "minute_open": 127.65,
+      "first_trade_second": 0,
+      "after_1s_ticks": -25.0,
+      "worst_6s_ticks": 29.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-04-02",
+      "clock": 48300,
+      "strike": 72300.0,
+      "right": "CE",
+      "minute_open": 218.05,
+      "first_trade_second": 0,
+      "after_1s_ticks": -32.0,
+      "worst_6s_ticks": 23.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-04-23",
+      "clock": 48000,
+      "strike": 77900.0,
+      "right": "CE",
+      "minute_open": 118.3,
+      "first_trade_second": 0,
+      "after_1s_ticks": 85.0,
+      "worst_6s_ticks": 266.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-04-30",
+      "clock": 49320,
+      "strike": 77000.0,
+      "right": "CE",
+      "minute_open": 127.8,
+      "first_trade_second": 0,
+      "after_1s_ticks": 47.0,
+      "worst_6s_ticks": 99.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-06-25",
+      "clock": 51240,
+      "strike": 77400.0,
+      "right": "PE",
+      "minute_open": 116.05,
+      "first_trade_second": 0,
+      "after_1s_ticks": 65.0,
+      "worst_6s_ticks": 325.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    },
+    {
+      "day": "2026-08-06",
+      "clock": 50400,
+      "strike": 78800.0,
+      "right": "CE",
+      "minute_open": 294.3,
+      "first_trade_second": 0,
+      "after_1s_ticks": 0.0,
+      "worst_6s_ticks": 58.0,
+      "open_matches_start_stamp": true,
+      "open_matches_end_stamp": false
+    }
+  ],
+  "one_second_rows_sha256": "e209b04df0070bf3fc051b2bd8cecf07d22c9e163e2943d63c1b167aa032de59",
+  "limit": "Entry side only; trade prints, not quotes; no queue or order latency"
+}

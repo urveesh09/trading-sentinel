@@ -1,0 +1,1864 @@
+{
+  "book": "CROSS SENSEX chosen, PROMPT lane",
+  "groups": {
+    "LATE_HELD_IT_TOO": {
+      "median_next_minute_open_vs_open_pct": -3.8777908343125778,
+      "median_rise_to_minute_close_pct": -3.2520325203251987,
+      "net": {
+        "1": -468227,
+        "10": -628825,
+        "20": -802719,
+        "40": -1241997
+      },
+      "next_open_above_late_ceiling": 0,
+      "trades": 87
+    },
+    "LATE_NEVER_TRIED": {
+      "median_next_minute_open_vs_open_pct": 9.563411644859087,
+      "median_rise_to_minute_close_pct": 10.103459150718063,
+      "net": {
+        "1": 73919,
+        "10": 70321,
+        "20": 66324,
+        "40": 58329
+      },
+      "next_open_above_late_ceiling": 0,
+      "trades": 2
+    },
+    "LATE_TRIED_AND_COULD_NOT_FILL": {
+      "median_next_minute_open_vs_open_pct": 13.649487253210657,
+      "median_rise_to_minute_close_pct": 14.376568448456794,
+      "net": {
+        "1": 1197231,
+        "10": 1164848,
+        "20": 1172088,
+        "40": 1036119
+      },
+      "next_open_above_late_ceiling": 18,
+      "trades": 18
+    }
+  },
+  "label": "POST-HOC explanation; not part of the frozen verdict",
+  "trades": [
+    {
+      "contract": "32",
+      "day": "2025-07-29",
+      "decision": 48840,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 84.4,
+      "net": {
+        "1": -26669,
+        "10": -28469,
+        "20": -30467,
+        "40": -34466
+      },
+      "next_minute_open_vs_open_pct": -4.317010309278347,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.2242268041236959,
+      "rise_to_minute_high_pct": 20.618556701030922
+    },
+    {
+      "contract": "27",
+      "day": "2025-08-19",
+      "decision": 50880,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 74.25,
+      "net": {
+        "1": -10562,
+        "10": -12361,
+        "20": -14360,
+        "40": -18358
+      },
+      "next_minute_open_vs_open_pct": -5.772005772005773,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -6.060606060606066,
+      "rise_to_minute_high_pct": 3.1746031746031855
+    },
+    {
+      "contract": "29",
+      "day": "2025-08-19",
+      "decision": 53160,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 58.15,
+      "net": {
+        "1": -61942,
+        "10": -63742,
+        "20": -65740,
+        "40": -69738
+      },
+      "next_minute_open_vs_open_pct": -50.89445438282647,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -50.17889087656528,
+      "rise_to_minute_high_pct": 7.3345259391770945
+    },
+    {
+      "contract": "19",
+      "day": "2025-08-26",
+      "decision": 47640,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 101.95,
+      "net": {
+        "1": -13947,
+        "10": -15745,
+        "20": -17745,
+        "40": -21743
+      },
+      "next_minute_open_vs_open_pct": -7.063197026022305,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -7.80669144981414,
+      "rise_to_minute_high_pct": 1.0621348911311834
+    },
+    {
+      "contract": "18",
+      "day": "2025-08-26",
+      "decision": 48420,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 88.75,
+      "net": {
+        "1": -31981,
+        "10": -33780,
+        "20": -35780,
+        "40": -39777
+      },
+      "next_minute_open_vs_open_pct": -11.640530759951751,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -10.79613992762365,
+      "rise_to_minute_high_pct": 9.28829915560916
+    },
+    {
+      "contract": "15",
+      "day": "2025-09-04",
+      "decision": 47400,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 123.9,
+      "net": {
+        "1": 8744,
+        "10": 6945,
+        "20": 4946,
+        "40": 947
+      },
+      "next_minute_open_vs_open_pct": 1.9870410367170521,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 1.2526997840172749,
+      "rise_to_minute_high_pct": 1.2526997840172749
+    },
+    {
+      "contract": "13",
+      "day": "2025-09-04",
+      "decision": 49440,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 117.35,
+      "net": {
+        "1": -14499,
+        "10": -16299,
+        "20": -18297,
+        "40": -22295
+      },
+      "next_minute_open_vs_open_pct": 0.22946305644790943,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.6980266177145542,
+      "rise_to_minute_high_pct": 14.68563561266636
+    },
+    {
+      "contract": "11",
+      "day": "2025-09-04",
+      "decision": 51420,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 124.7,
+      "net": {
+        "1": 106115,
+        "10": 104316,
+        "20": 102317,
+        "40": 98319
+      },
+      "next_minute_open_vs_open_pct": -23.225241016652063,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -20.50832602979842,
+      "rise_to_minute_high_pct": 0.0
+    },
+    {
+      "contract": "26",
+      "day": "2025-09-11",
+      "decision": 52740,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 80.0,
+      "net": {
+        "1": 10493,
+        "10": 8693,
+        "20": 6694,
+        "40": 2696
+      },
+      "next_minute_open_vs_open_pct": 13.25219743069641,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 10.074374577417178,
+      "rise_to_minute_high_pct": 18.18796484110885
+    },
+    {
+      "contract": "19",
+      "day": "2025-09-18",
+      "decision": 46860,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 93.0,
+      "net": {
+        "1": 27028,
+        "10": 25230,
+        "20": 23231,
+        "40": 19233
+      },
+      "next_minute_open_vs_open_pct": 35.26995305164318,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 31.866197183098578,
+      "rise_to_minute_high_pct": 31.866197183098578
+    },
+    {
+      "contract": "17",
+      "day": "2025-09-18",
+      "decision": 47760,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 69.75,
+      "net": {
+        "1": -19435,
+        "10": -21233,
+        "20": -23233,
+        "40": -27231
+      },
+      "next_minute_open_vs_open_pct": 0.07668711656441118,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 1.2269938650306678,
+      "rise_to_minute_high_pct": 3.297546012269925
+    },
+    {
+      "contract": "21",
+      "day": "2025-09-25",
+      "decision": 47880,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 82.05,
+      "net": {
+        "1": -694,
+        "10": -2493,
+        "20": -4493,
+        "40": -8490
+      },
+      "next_minute_open_vs_open_pct": -3.7609133646742787,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.842847548690411,
+      "rise_to_minute_high_pct": 11.215580926796509
+    },
+    {
+      "contract": "19",
+      "day": "2025-09-25",
+      "decision": 52860,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 63.45,
+      "net": {
+        "1": 10347,
+        "10": 8548,
+        "20": 6548,
+        "40": 2551
+      },
+      "next_minute_open_vs_open_pct": -6.7969413763806275,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -6.966864910790149,
+      "rise_to_minute_high_pct": 0.679694137638065
+    },
+    {
+      "contract": "17",
+      "day": "2025-09-25",
+      "decision": 53520,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 46.8,
+      "net": {
+        "1": 2114,
+        "10": 315,
+        "20": -1684,
+        "40": -5682
+      },
+      "next_minute_open_vs_open_pct": 0.46136101499423265,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 1.2687427912341231,
+      "rise_to_minute_high_pct": 7.958477508650508
+    },
+    {
+      "contract": "24",
+      "day": "2025-10-09",
+      "decision": 52620,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 59.2,
+      "net": {
+        "1": 99446,
+        "10": 97647,
+        "20": 95649,
+        "40": 91650
+      },
+      "next_minute_open_vs_open_pct": 20.209723546234493,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 21.63965681601525,
+      "rise_to_minute_high_pct": 26.882745471877968
+    },
+    {
+      "contract": "28",
+      "day": "2025-10-16",
+      "decision": 48060,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 99.45,
+      "net": {
+        "1": -1757,
+        "10": -3556,
+        "20": -5555,
+        "40": -9553
+      },
+      "next_minute_open_vs_open_pct": 0.3791982665222182,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 0.2708559046587178,
+      "rise_to_minute_high_pct": 2.7085590465872222
+    },
+    {
+      "contract": "32",
+      "day": "2025-10-16",
+      "decision": 50940,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 105.45,
+      "net": {
+        "1": -52115,
+        "10": -53913,
+        "20": -55913,
+        "40": -59911
+      },
+      "next_minute_open_vs_open_pct": -1.2512512512512508,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.4014014014014031,
+      "rise_to_minute_high_pct": 3.4034034034033933
+    },
+    {
+      "contract": "21",
+      "day": "2025-10-23",
+      "decision": 50100,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 96.05,
+      "net": {
+        "1": 107508,
+        "10": 105709,
+        "20": 103709,
+        "40": 99712
+      },
+      "next_minute_open_vs_open_pct": 6.77676537585421,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 5.865603644646922,
+      "rise_to_minute_high_pct": 13.268792710706157
+    },
+    {
+      "contract": "18",
+      "day": "2025-10-30",
+      "decision": 47940,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 129.3,
+      "net": {
+        "1": -90036,
+        "10": -91834,
+        "20": -93834,
+        "40": -97831
+      },
+      "next_minute_open_vs_open_pct": -4.987531172069826,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -4.904405652535326,
+      "rise_to_minute_high_pct": 4.280964256026598
+    },
+    {
+      "contract": "16",
+      "day": "2025-10-30",
+      "decision": 51720,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 124.7,
+      "net": {
+        "1": -39176,
+        "10": -40975,
+        "20": -42974,
+        "40": -46973
+      },
+      "next_minute_open_vs_open_pct": -7.4553571428571335,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -7.58928571428571,
+      "rise_to_minute_high_pct": 15.84821428571428
+    },
+    {
+      "contract": "15",
+      "day": "2025-10-30",
+      "decision": 53520,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 81.95,
+      "net": {
+        "1": -28367,
+        "10": -30166,
+        "20": -32165,
+        "40": -36163
+      },
+      "next_minute_open_vs_open_pct": 2.3855577047066534,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 0.12894906511928816,
+      "rise_to_minute_high_pct": 11.347517730496449
+    },
+    {
+      "contract": "23",
+      "day": "2025-11-06",
+      "decision": 47160,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 100.8,
+      "net": {
+        "1": 75634,
+        "10": 73834,
+        "20": 71835,
+        "40": 67837
+      },
+      "next_minute_open_vs_open_pct": 11.888111888111874,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 15.0080688542227,
+      "rise_to_minute_high_pct": 19.634211941904244
+    },
+    {
+      "contract": "21",
+      "day": "2025-11-06",
+      "decision": 49740,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 119.75,
+      "net": {
+        "1": 126191,
+        "10": 124393,
+        "20": 122394,
+        "40": 118396
+      },
+      "next_minute_open_vs_open_pct": 13.785460992907804,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 13.829787234042556,
+      "rise_to_minute_high_pct": 17.90780141843973
+    },
+    {
+      "contract": "28",
+      "day": "2025-11-13",
+      "decision": 47640,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 109.0,
+      "net": {
+        "1": -5785,
+        "10": -7585,
+        "20": -9583,
+        "40": -13581
+      },
+      "next_minute_open_vs_open_pct": 1.179941002949847,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 2.7531956735496577,
+      "rise_to_minute_high_pct": 3.834808259587019
+    },
+    {
+      "contract": "27",
+      "day": "2025-11-13",
+      "decision": 50400,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 137.2,
+      "net": {
+        "1": 55240,
+        "10": 53440,
+        "20": 51441,
+        "40": 47443
+      },
+      "next_minute_open_vs_open_pct": 16.193853427895966,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 19.34594168636721,
+      "rise_to_minute_high_pct": 22.025216706067763
+    },
+    {
+      "contract": "25",
+      "day": "2025-11-13",
+      "decision": 52560,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 94.15,
+      "net": {
+        "1": -83225,
+        "10": -85025,
+        "20": -87023,
+        "40": -61263
+      },
+      "next_minute_open_vs_open_pct": -17.32644865174987,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -18.473895582329327,
+      "rise_to_minute_high_pct": 11.761331038439483
+    },
+    {
+      "contract": "28",
+      "day": "2025-11-20",
+      "decision": 52620,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 77.1,
+      "net": {
+        "1": -67801,
+        "10": -69600,
+        "20": -71598,
+        "40": -75596
+      },
+      "next_minute_open_vs_open_pct": 8.68102288021535,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 9.353970390309563,
+      "rise_to_minute_high_pct": 10.296096904441466
+    },
+    {
+      "contract": "23",
+      "day": "2025-11-27",
+      "decision": 46920,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 114.35,
+      "net": {
+        "1": 68106,
+        "10": 66307,
+        "20": 64307,
+        "40": 60309
+      },
+      "next_minute_open_vs_open_pct": -2.2694350555287235,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.93143408981169,
+      "rise_to_minute_high_pct": 9.850313858039605
+    },
+    {
+      "contract": "19",
+      "day": "2025-11-27",
+      "decision": 48180,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 152.6,
+      "net": {
+        "1": 37796,
+        "10": 35998,
+        "20": 33999,
+        "40": 30001
+      },
+      "next_minute_open_vs_open_pct": 4.812650395324858,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 4.675146098315586,
+      "rise_to_minute_high_pct": 6.4627019594362345
+    },
+    {
+      "contract": "21",
+      "day": "2025-11-27",
+      "decision": 52980,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 87.45,
+      "net": {
+        "1": -48260,
+        "10": -59047,
+        "20": -61046,
+        "40": -65044
+      },
+      "next_minute_open_vs_open_pct": -31.235011990407678,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -31.594724220623505,
+      "rise_to_minute_high_pct": 11.9304556354916
+    },
+    {
+      "contract": "26",
+      "day": "2025-12-04",
+      "decision": 53580,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 59.85,
+      "net": {
+        "1": 62691,
+        "10": 60893,
+        "20": 58893,
+        "40": 54895
+      },
+      "next_minute_open_vs_open_pct": -5.360443622920519,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -2.4953789279112737,
+      "rise_to_minute_high_pct": 7.578558225508325
+    },
+    {
+      "contract": "27",
+      "day": "2025-12-11",
+      "decision": 47100,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 134.45,
+      "net": {
+        "1": 54660,
+        "10": 52862,
+        "20": 50863,
+        "40": 46865
+      },
+      "next_minute_open_vs_open_pct": -2.9290429042904242,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.3630363036303645,
+      "rise_to_minute_high_pct": 3.3415841584158334
+    },
+    {
+      "contract": "29",
+      "day": "2025-12-11",
+      "decision": 50400,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 105.5,
+      "net": {
+        "1": 99089,
+        "10": 97291,
+        "20": 95292,
+        "40": 91294
+      },
+      "next_minute_open_vs_open_pct": -1.5616866215512726,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -0.5205622071837612,
+      "rise_to_minute_high_pct": 3.227485684539322
+    },
+    {
+      "contract": "28",
+      "day": "2025-12-11",
+      "decision": 51720,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 95.7,
+      "net": {
+        "1": 69667,
+        "10": 67868,
+        "20": 65869,
+        "40": -67051
+      },
+      "next_minute_open_vs_open_pct": -6.748109365910404,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -6.050029086678299,
+      "rise_to_minute_high_pct": 3.5485747527632228
+    },
+    {
+      "contract": "27",
+      "day": "2025-12-18",
+      "decision": 47160,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 98.2,
+      "net": {
+        "1": -18734,
+        "10": -20533,
+        "20": -22531,
+        "40": -26530
+      },
+      "next_minute_open_vs_open_pct": -0.5414185165132701,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.0286951813751943,
+      "rise_to_minute_high_pct": 0.7579859231185759
+    },
+    {
+      "contract": "23",
+      "day": "2025-12-24",
+      "decision": 47580,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 78.6,
+      "net": {
+        "1": -19661,
+        "10": -21461,
+        "20": -23460,
+        "40": -27458
+      },
+      "next_minute_open_vs_open_pct": -9.8901098901099,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -10.16483516483515,
+      "rise_to_minute_high_pct": 0.06868131868131844
+    },
+    {
+      "contract": "21",
+      "day": "2025-12-24",
+      "decision": 52020,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 78.1,
+      "net": {
+        "1": -58802,
+        "10": -60602,
+        "20": -62600,
+        "40": -54715
+      },
+      "next_minute_open_vs_open_pct": -8.12894183601962,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.536089698668523,
+      "rise_to_minute_high_pct": 7.8486334968465465
+    },
+    {
+      "contract": "23",
+      "day": "2026-01-01",
+      "decision": 52620,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 54.05,
+      "net": {
+        "1": 1893,
+        "10": 94,
+        "20": -1905,
+        "40": -5902
+      },
+      "next_minute_open_vs_open_pct": 2.4390243902439046,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 0.9146341463414531,
+      "rise_to_minute_high_pct": 2.8455284552845406
+    },
+    {
+      "contract": "13",
+      "day": "2026-01-08",
+      "decision": 46860,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 119.2,
+      "net": {
+        "1": -83108,
+        "10": -80014,
+        "20": -82013,
+        "40": -86011
+      },
+      "next_minute_open_vs_open_pct": -1.4986376021798309,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.4986376021798309,
+      "rise_to_minute_high_pct": 3.542234332425065
+    },
+    {
+      "contract": "12",
+      "day": "2026-01-08",
+      "decision": 49620,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 131.25,
+      "net": {
+        "1": -23523,
+        "10": -25322,
+        "20": -27322,
+        "40": -31319
+      },
+      "next_minute_open_vs_open_pct": 3.400503778337538,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 3.148614609571787,
+      "rise_to_minute_high_pct": 8.732157850545775
+    },
+    {
+      "contract": "14",
+      "day": "2026-01-08",
+      "decision": 51720,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 82.15,
+      "net": {
+        "1": -50833,
+        "10": -52632,
+        "20": -54630,
+        "40": -58629
+      },
+      "next_minute_open_vs_open_pct": 4.563233376792697,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 4.563233376792697,
+      "rise_to_minute_high_pct": 13.233376792698825
+    },
+    {
+      "contract": "27",
+      "day": "2026-01-14",
+      "decision": 48120,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 114.0,
+      "net": {
+        "1": 585,
+        "10": -1215,
+        "20": -3214,
+        "40": -7212
+      },
+      "next_minute_open_vs_open_pct": -0.974930362116988,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -3.1104921077065972,
+      "rise_to_minute_high_pct": 9.795728876508814
+    },
+    {
+      "contract": "25",
+      "day": "2026-01-14",
+      "decision": 48840,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 88.7,
+      "net": {
+        "1": 101035,
+        "10": 99236,
+        "20": 97236,
+        "40": 93239
+      },
+      "next_minute_open_vs_open_pct": 3.985507246376807,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 3.5024154589372136,
+      "rise_to_minute_high_pct": 5.555555555555558
+    },
+    {
+      "contract": "11",
+      "day": "2026-01-22",
+      "decision": 48660,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 165.95,
+      "net": {
+        "1": -117009,
+        "10": -118808,
+        "20": -120807,
+        "40": -124805
+      },
+      "next_minute_open_vs_open_pct": -22.707712677921222,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -23.733862959285013,
+      "rise_to_minute_high_pct": 0.2648129758358042
+    },
+    {
+      "contract": "12",
+      "day": "2026-01-22",
+      "decision": 48900,
+      "group": "LATE_NEVER_TRIED",
+      "late_ceiling": null,
+      "net": {
+        "1": -147944,
+        "10": -149744,
+        "20": -151742,
+        "40": -155740
+      },
+      "next_minute_open_vs_open_pct": 9.725685785536164,
+      "next_open_above_late_ceiling": null,
+      "rise_to_minute_close_pct": 12.244389027431435,
+      "rise_to_minute_high_pct": 15.386533665835401
+    },
+    {
+      "contract": "14",
+      "day": "2026-01-22",
+      "decision": 49980,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 172.15,
+      "net": {
+        "1": -47028,
+        "10": -48828,
+        "20": -50826,
+        "40": -54824
+      },
+      "next_minute_open_vs_open_pct": 5.085823267641443,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 4.736172917991088,
+      "rise_to_minute_high_pct": 14.303877940241572
+    },
+    {
+      "contract": "16",
+      "day": "2026-01-22",
+      "decision": 52320,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 151.95,
+      "net": {
+        "1": 148845,
+        "10": 147045,
+        "20": 145047,
+        "40": 77037
+      },
+      "next_minute_open_vs_open_pct": 16.74723756906078,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 14.779005524861866,
+      "rise_to_minute_high_pct": 14.779005524861866
+    },
+    {
+      "contract": "22",
+      "day": "2026-01-29",
+      "decision": 48840,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 189.85,
+      "net": {
+        "1": -14150,
+        "10": -15949,
+        "20": -17948,
+        "40": -21946
+      },
+      "next_minute_open_vs_open_pct": -3.4202410989627063,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -3.2520325203251987,
+      "rise_to_minute_high_pct": 2.158676759181377
+    },
+    {
+      "contract": "24",
+      "day": "2026-01-29",
+      "decision": 49500,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 177.65,
+      "net": {
+        "1": 20833,
+        "10": 19034,
+        "20": 17036,
+        "40": 13037
+      },
+      "next_minute_open_vs_open_pct": -5.514597463874971,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -2.71306399292246,
+      "rise_to_minute_high_pct": 2.8310232969625426
+    },
+    {
+      "contract": "15",
+      "day": "2026-02-05",
+      "decision": 52860,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 98.15,
+      "net": {
+        "1": -16334,
+        "10": -18133,
+        "20": -20133,
+        "40": -24131
+      },
+      "next_minute_open_vs_open_pct": -6.434023991275906,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -7.960741548527805,
+      "rise_to_minute_high_pct": 1.2540894220283372
+    },
+    {
+      "contract": "19",
+      "day": "2026-02-12",
+      "decision": 49740,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 90.1,
+      "net": {
+        "1": 10564,
+        "10": 8765,
+        "20": 6765,
+        "40": 2767
+      },
+      "next_minute_open_vs_open_pct": 12.461820403176539,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 14.844227244960306,
+      "rise_to_minute_high_pct": 17.959682345754423
+    },
+    {
+      "contract": "2",
+      "day": "2026-02-19",
+      "decision": 48120,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 175.6,
+      "net": {
+        "1": -37856,
+        "10": -39655,
+        "20": -41654,
+        "40": -45653
+      },
+      "next_minute_open_vs_open_pct": 2.3536698668318534,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 3.406627438835552,
+      "rise_to_minute_high_pct": 6.441622793434498
+    },
+    {
+      "contract": "14",
+      "day": "2026-02-26",
+      "decision": 47100,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 135.15,
+      "net": {
+        "1": -66690,
+        "10": -68489,
+        "20": -70488,
+        "40": -88566
+      },
+      "next_minute_open_vs_open_pct": 0.5144440047487153,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 0.03957261574991655,
+      "rise_to_minute_high_pct": 2.4535021764938714
+    },
+    {
+      "contract": "25",
+      "day": "2026-03-05",
+      "decision": 47100,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 195.15,
+      "net": {
+        "1": -65892,
+        "10": -67692,
+        "20": -69691,
+        "40": -73689
+      },
+      "next_minute_open_vs_open_pct": -3.1515483694162794,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -2.9871197588380305,
+      "rise_to_minute_high_pct": 0.3562619895861818
+    },
+    {
+      "contract": "21",
+      "day": "2026-03-05",
+      "decision": 50040,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 145.35,
+      "net": {
+        "1": 42917,
+        "10": 41117,
+        "20": 39119,
+        "40": 35120
+      },
+      "next_minute_open_vs_open_pct": -2.608695652173909,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -2.644927536231889,
+      "rise_to_minute_high_pct": 0.7608695652173925
+    },
+    {
+      "contract": "24",
+      "day": "2026-03-05",
+      "decision": 52800,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 132.75,
+      "net": {
+        "1": 311000,
+        "10": 309202,
+        "20": 307203,
+        "40": 303205
+      },
+      "next_minute_open_vs_open_pct": 129.35892200898328,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 105.71661902817478,
+      "rise_to_minute_high_pct": 113.88321763985299
+    },
+    {
+      "contract": "28",
+      "day": "2026-03-05",
+      "decision": 52920,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 203.35,
+      "net": {
+        "1": -153623,
+        "10": -155423,
+        "20": -157421,
+        "40": -161420
+      },
+      "next_minute_open_vs_open_pct": -5.001269357704996,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.10281797410509,
+      "rise_to_minute_high_pct": 3.5795887281035776
+    },
+    {
+      "contract": "24",
+      "day": "2026-03-12",
+      "decision": 48360,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 216.75,
+      "net": {
+        "1": 281154,
+        "10": 279355,
+        "20": 277356,
+        "40": 273357
+      },
+      "next_minute_open_vs_open_pct": -2.0009881422924924,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.556324110671936,
+      "rise_to_minute_high_pct": 5.0642292490118646
+    },
+    {
+      "contract": "25",
+      "day": "2026-03-12",
+      "decision": 50400,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 149.2,
+      "net": {
+        "1": -103981,
+        "10": -105780,
+        "20": -107778,
+        "40": -111777
+      },
+      "next_minute_open_vs_open_pct": -21.26582278481013,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -21.555153707052444,
+      "rise_to_minute_high_pct": 10.126582278481022
+    },
+    {
+      "contract": "23",
+      "day": "2026-03-12",
+      "decision": 51120,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 139.75,
+      "net": {
+        "1": -124714,
+        "10": -126513,
+        "20": -128512,
+        "40": -132511
+      },
+      "next_minute_open_vs_open_pct": -3.8777908343125778,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.209557383470431,
+      "rise_to_minute_high_pct": 5.483744614179398
+    },
+    {
+      "contract": "25",
+      "day": "2026-03-19",
+      "decision": 47640,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 169.2,
+      "net": {
+        "1": -6388,
+        "10": -8187,
+        "20": -10186,
+        "40": -14184
+      },
+      "next_minute_open_vs_open_pct": 3.9506953223767294,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 6.763590391908991,
+      "rise_to_minute_high_pct": 7.048040455120108
+    },
+    {
+      "contract": "39",
+      "day": "2026-03-25",
+      "decision": 51840,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 182.15,
+      "net": {
+        "1": -20997,
+        "10": -22797,
+        "20": -24796,
+        "40": -28794
+      },
+      "next_minute_open_vs_open_pct": 13.513513513513509,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 11.111111111111116,
+      "rise_to_minute_high_pct": 17.47747747747748
+    },
+    {
+      "contract": "20",
+      "day": "2026-04-02",
+      "decision": 46920,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 208.05,
+      "net": {
+        "1": -180671,
+        "10": -182469,
+        "20": -184468,
+        "40": -188465
+      },
+      "next_minute_open_vs_open_pct": -5.298877577655969,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -4.2808666144609875,
+      "rise_to_minute_high_pct": 3.8893239363090526
+    },
+    {
+      "contract": "22",
+      "day": "2026-04-02",
+      "decision": 48300,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 230.95,
+      "net": {
+        "1": 122335,
+        "10": 120537,
+        "20": 118538,
+        "40": 114540
+      },
+      "next_minute_open_vs_open_pct": -7.521210731483608,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -9.653749140105482,
+      "rise_to_minute_high_pct": 7.750515936711744
+    },
+    {
+      "contract": "11",
+      "day": "2026-04-09",
+      "decision": 48120,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 195.9,
+      "net": {
+        "1": 1020,
+        "10": -778,
+        "20": -2777,
+        "40": -6774
+      },
+      "next_minute_open_vs_open_pct": -13.165038002171558,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -12.567861020629733,
+      "rise_to_minute_high_pct": 8.984799131378951
+    },
+    {
+      "contract": "6",
+      "day": "2026-04-16",
+      "decision": 49440,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 142.8,
+      "net": {
+        "1": 193094,
+        "10": 191294,
+        "20": 189296,
+        "40": 185299
+      },
+      "next_minute_open_vs_open_pct": 2.217211574596001,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 3.3446072904922852,
+      "rise_to_minute_high_pct": 6.764374295377684
+    },
+    {
+      "contract": "10",
+      "day": "2026-04-16",
+      "decision": 52320,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 158.75,
+      "net": {
+        "1": 11889,
+        "10": 10090,
+        "20": 8091,
+        "40": 4095
+      },
+      "next_minute_open_vs_open_pct": 7.9636744673419635,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 1.0827803003842007,
+      "rise_to_minute_high_pct": 4.051694027244146
+    },
+    {
+      "contract": "22",
+      "day": "2026-04-23",
+      "decision": 48000,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 128.05,
+      "net": {
+        "1": 137267,
+        "10": 135467,
+        "20": 133469,
+        "40": 129472
+      },
+      "next_minute_open_vs_open_pct": 27.09213863060016,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 25.570583262890967,
+      "rise_to_minute_high_pct": 36.22147083685545
+    },
+    {
+      "contract": "20",
+      "day": "2026-04-23",
+      "decision": 49620,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 99.6,
+      "net": {
+        "1": 50155,
+        "10": 48357,
+        "20": 46357,
+        "40": 42361
+      },
+      "next_minute_open_vs_open_pct": 1.3676148796498921,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 1.3676148796498921,
+      "rise_to_minute_high_pct": 2.0240700218818297
+    },
+    {
+      "contract": "17",
+      "day": "2026-04-30",
+      "decision": 47160,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 150.2,
+      "net": {
+        "1": -110561,
+        "10": -112360,
+        "20": -114358,
+        "40": -118356
+      },
+      "next_minute_open_vs_open_pct": -10.707869205892928,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -12.863816025871365,
+      "rise_to_minute_high_pct": 2.7667984189723382
+    },
+    {
+      "contract": "20",
+      "day": "2026-04-30",
+      "decision": 48660,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 135.85,
+      "net": {
+        "1": 32233,
+        "10": 30434,
+        "20": 28435,
+        "40": 24438
+      },
+      "next_minute_open_vs_open_pct": -8.65921787709497,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -9.537110933758985,
+      "rise_to_minute_high_pct": 9.138068635275332
+    },
+    {
+      "contract": "22",
+      "day": "2026-04-30",
+      "decision": 49320,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 137.5,
+      "net": {
+        "1": 137223,
+        "10": 135425,
+        "20": 133426,
+        "40": 139310
+      },
+      "next_minute_open_vs_open_pct": 5.242566510172142,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 2.699530516431925,
+      "rise_to_minute_high_pct": 12.40219092331769
+    },
+    {
+      "contract": "20",
+      "day": "2026-05-07",
+      "decision": 46860,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 207.75,
+      "net": {
+        "1": -42743,
+        "10": -44543,
+        "20": -46541,
+        "40": -50538
+      },
+      "next_minute_open_vs_open_pct": -14.97683993823985,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -15.182707153885744,
+      "rise_to_minute_high_pct": 5.609881626350988
+    },
+    {
+      "contract": "21",
+      "day": "2026-05-07",
+      "decision": 47460,
+      "group": "LATE_NEVER_TRIED",
+      "late_ceiling": null,
+      "net": {
+        "1": 221863,
+        "10": 220065,
+        "20": 218066,
+        "40": 214069
+      },
+      "next_minute_open_vs_open_pct": 9.40113750418201,
+      "next_open_above_late_ceiling": null,
+      "rise_to_minute_close_pct": 7.962529274004693,
+      "rise_to_minute_high_pct": 7.962529274004693
+    },
+    {
+      "contract": "17",
+      "day": "2026-05-07",
+      "decision": 53280,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 93.3,
+      "net": {
+        "1": -76880,
+        "10": -78679,
+        "20": -80677,
+        "40": -84675
+      },
+      "next_minute_open_vs_open_pct": 4.706565950029051,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 5.8105752469494565,
+      "rise_to_minute_high_pct": 13.480534572922732
+    },
+    {
+      "contract": "34",
+      "day": "2026-05-14",
+      "decision": 47040,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 206.0,
+      "net": {
+        "1": -162830,
+        "10": -164629,
+        "20": -166627,
+        "40": -170624
+      },
+      "next_minute_open_vs_open_pct": 15.343646969312697,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 13.974131372051723,
+      "rise_to_minute_high_pct": 16.61171696677657
+    },
+    {
+      "contract": "10",
+      "day": "2026-05-21",
+      "decision": 48840,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 154.75,
+      "net": {
+        "1": 183558,
+        "10": 181759,
+        "20": 179760,
+        "40": 175763
+      },
+      "next_minute_open_vs_open_pct": 8.811333794056676,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 9.295093296475487,
+      "rise_to_minute_high_pct": 10.262612301313068
+    },
+    {
+      "contract": "14",
+      "day": "2026-05-21",
+      "decision": 52980,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 112.5,
+      "net": {
+        "1": -82366,
+        "10": -84165,
+        "20": -86163,
+        "40": -90160
+      },
+      "next_minute_open_vs_open_pct": -36.06173994387278,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -34.2376052385407,
+      "rise_to_minute_high_pct": 6.22076707202992
+    },
+    {
+      "contract": "21",
+      "day": "2026-05-27",
+      "decision": 52080,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 57.15,
+      "net": {
+        "1": 51529,
+        "10": 49731,
+        "20": 90950,
+        "40": 86953
+      },
+      "next_minute_open_vs_open_pct": 18.39622641509433,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 15.283018867924536,
+      "rise_to_minute_high_pct": 21.698113207547177
+    },
+    {
+      "contract": "19",
+      "day": "2026-05-27",
+      "decision": 52980,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 82.95,
+      "net": {
+        "1": -63071,
+        "10": -64869,
+        "20": -66868,
+        "40": -70865
+      },
+      "next_minute_open_vs_open_pct": -16.357827476038334,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -15.718849840255588,
+      "rise_to_minute_high_pct": 0.4472843450479269
+    },
+    {
+      "contract": "31",
+      "day": "2026-06-04",
+      "decision": 47220,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 146.7,
+      "net": {
+        "1": 284209,
+        "10": 282410,
+        "20": 280412,
+        "40": 276415
+      },
+      "next_minute_open_vs_open_pct": 0.7737656595431242,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 1.989683124539443,
+      "rise_to_minute_high_pct": 10.943257184966848
+    },
+    {
+      "contract": "33",
+      "day": "2026-06-04",
+      "decision": 53520,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 75.0,
+      "net": {
+        "1": 15420,
+        "10": 13622,
+        "20": 11623,
+        "40": 7626
+      },
+      "next_minute_open_vs_open_pct": -5.448028673835125,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -8.602150537634412,
+      "rise_to_minute_high_pct": 12.831541218637987
+    },
+    {
+      "contract": "37",
+      "day": "2026-06-11",
+      "decision": 47280,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 168.8,
+      "net": {
+        "1": 98956,
+        "10": 97156,
+        "20": 95158,
+        "40": 91161
+      },
+      "next_minute_open_vs_open_pct": 2.4343977236800374,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 3.351248814416685,
+      "rise_to_minute_high_pct": 8.03035093265887
+    },
+    {
+      "contract": "33",
+      "day": "2026-06-11",
+      "decision": 48180,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 160.7,
+      "net": {
+        "1": -102511,
+        "10": -104310,
+        "20": -106308,
+        "40": -110305
+      },
+      "next_minute_open_vs_open_pct": -17.633015006821285,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -16.780354706684854,
+      "rise_to_minute_high_pct": 1.330150068212843
+    },
+    {
+      "contract": "26",
+      "day": "2026-06-18",
+      "decision": 47520,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 109.65,
+      "net": {
+        "1": -64678,
+        "10": -66476,
+        "20": -68474,
+        "40": -72471
+      },
+      "next_minute_open_vs_open_pct": -9.162175404213613,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -8.72121509064183,
+      "rise_to_minute_high_pct": 0.8329250367467012
+    },
+    {
+      "contract": "25",
+      "day": "2026-06-18",
+      "decision": 51540,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 88.2,
+      "net": {
+        "1": -61201,
+        "10": -62999,
+        "20": -64997,
+        "40": -68994
+      },
+      "next_minute_open_vs_open_pct": -11.971411554496726,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -11.971411554496726,
+      "rise_to_minute_high_pct": 1.0720667063728317
+    },
+    {
+      "contract": "26",
+      "day": "2026-06-25",
+      "decision": 47040,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 135.75,
+      "net": {
+        "1": -68983,
+        "10": -70782,
+        "20": -72781,
+        "40": -76778
+      },
+      "next_minute_open_vs_open_pct": -7.44974379188017,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -4.651162790697672,
+      "rise_to_minute_high_pct": 7.765076862435949
+    },
+    {
+      "contract": "25",
+      "day": "2026-06-25",
+      "decision": 51060,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 138.6,
+      "net": {
+        "1": 230246,
+        "10": 228447,
+        "20": 226449,
+        "40": 222452
+      },
+      "next_minute_open_vs_open_pct": -9.918000780944958,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -10.308473252635697,
+      "rise_to_minute_high_pct": 4.724716907458015
+    },
+    {
+      "contract": "28",
+      "day": "2026-07-09",
+      "decision": 47040,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 136.0,
+      "net": {
+        "1": -9093,
+        "10": -10891,
+        "20": -12889,
+        "40": -16887
+      },
+      "next_minute_open_vs_open_pct": -6.388888888888888,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -6.190476190476191,
+      "rise_to_minute_high_pct": 2.182539682539675
+    },
+    {
+      "contract": "29",
+      "day": "2026-07-09",
+      "decision": 48240,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 133.85,
+      "net": {
+        "1": -30145,
+        "10": -31944,
+        "20": -33943,
+        "40": -37940
+      },
+      "next_minute_open_vs_open_pct": 6.109324758842449,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -0.3215434083601365,
+      "rise_to_minute_high_pct": 6.913183279742752
+    },
+    {
+      "contract": "30",
+      "day": "2026-07-09",
+      "decision": 49140,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 124.1,
+      "net": {
+        "1": -44883,
+        "10": -46681,
+        "20": -48680,
+        "40": -52678
+      },
+      "next_minute_open_vs_open_pct": -5.218135158254922,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -4.148845166809245,
+      "rise_to_minute_high_pct": 3.421727972626165
+    },
+    {
+      "contract": "21",
+      "day": "2026-07-16",
+      "decision": 48660,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 111.85,
+      "net": {
+        "1": 95601,
+        "10": 93801,
+        "20": 91803,
+        "40": 87806
+      },
+      "next_minute_open_vs_open_pct": 13.076199435559733,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 13.21730950141109,
+      "rise_to_minute_high_pct": 15.428033866415802
+    },
+    {
+      "contract": "19",
+      "day": "2026-07-16",
+      "decision": 49320,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 120.7,
+      "net": {
+        "1": -26490,
+        "10": -28288,
+        "20": -30287,
+        "40": -34284
+      },
+      "next_minute_open_vs_open_pct": -3.205417607223471,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.011286681715577,
+      "rise_to_minute_high_pct": 0.22573363431150906
+    },
+    {
+      "contract": "25",
+      "day": "2026-07-30",
+      "decision": 47580,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 132.9,
+      "net": {
+        "1": -62761,
+        "10": -64559,
+        "20": -66558,
+        "40": -70556
+      },
+      "next_minute_open_vs_open_pct": -19.75722059439097,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -19.54792800334869,
+      "rise_to_minute_high_pct": 4.520719966513176
+    },
+    {
+      "contract": "22",
+      "day": "2026-08-06",
+      "decision": 50400,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 320.3,
+      "net": {
+        "1": 43333,
+        "10": 41535,
+        "20": 39536,
+        "40": 35539
+      },
+      "next_minute_open_vs_open_pct": -3.941556235134225,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -2.905198776758411,
+      "rise_to_minute_high_pct": 1.9367991845055998
+    },
+    {
+      "contract": "24",
+      "day": "2026-08-13",
+      "decision": 49440,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 148.15,
+      "net": {
+        "1": -36600,
+        "10": -38399,
+        "20": -40397,
+        "40": -44394
+      },
+      "next_minute_open_vs_open_pct": -9.143268538516924,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -9.863210943124557,
+      "rise_to_minute_high_pct": 0.4319654427645814
+    },
+    {
+      "contract": "25",
+      "day": "2026-08-13",
+      "decision": 50820,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 81.95,
+      "net": {
+        "1": 27269,
+        "10": 25469,
+        "20": 23471,
+        "40": 19474
+      },
+      "next_minute_open_vs_open_pct": -6.430446194225725,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -6.627296587926502,
+      "rise_to_minute_high_pct": 0.9842519685039353
+    },
+    {
+      "contract": "15",
+      "day": "2026-08-27",
+      "decision": 50160,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 76.0,
+      "net": {
+        "1": 11429,
+        "10": 9631,
+        "20": 7633,
+        "40": 3636
+      },
+      "next_minute_open_vs_open_pct": 2.092352092352101,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 2.308802308802327,
+      "rise_to_minute_high_pct": 13.203463203463217
+    },
+    {
+      "contract": "17",
+      "day": "2026-09-03",
+      "decision": 48360,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 128.6,
+      "net": {
+        "1": -108866,
+        "10": -110664,
+        "20": -112662,
+        "40": -116660
+      },
+      "next_minute_open_vs_open_pct": -9.392265193370175,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.397365065873361,
+      "rise_to_minute_high_pct": 0.0
+    },
+    {
+      "contract": "16",
+      "day": "2026-09-03",
+      "decision": 50640,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 166.4,
+      "net": {
+        "1": -32380,
+        "10": -34180,
+        "20": -36178,
+        "40": -40175
+      },
+      "next_minute_open_vs_open_pct": -5.332902391725924,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -5.591467356173229,
+      "rise_to_minute_high_pct": 2.4886877828054432
+    },
+    {
+      "contract": "21",
+      "day": "2026-09-10",
+      "decision": 52620,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 154.25,
+      "net": {
+        "1": 1710,
+        "10": -89,
+        "20": -2087,
+        "40": -6084
+      },
+      "next_minute_open_vs_open_pct": 3.081232492997188,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": 3.0112044817927064,
+      "rise_to_minute_high_pct": 3.0112044817927064
+    },
+    {
+      "contract": "27",
+      "day": "2026-09-17",
+      "decision": 51420,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 190.45,
+      "net": {
+        "1": -60925,
+        "10": -62723,
+        "20": -64722,
+        "40": -68719
+      },
+      "next_minute_open_vs_open_pct": -2.558271745309837,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -2.6151222285389353,
+      "rise_to_minute_high_pct": 2.2455940875497404
+    },
+    {
+      "contract": "18",
+      "day": "2026-09-24",
+      "decision": 47100,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 208.95,
+      "net": {
+        "1": -35261,
+        "10": -37059,
+        "20": -39057,
+        "40": -43054
+      },
+      "next_minute_open_vs_open_pct": -1.7962535283551406,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.6422889402104124,
+      "rise_to_minute_high_pct": 2.514754939697217
+    },
+    {
+      "contract": "15",
+      "day": "2026-09-24",
+      "decision": 49500,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 200.0,
+      "net": {
+        "1": 80065,
+        "10": 78267,
+        "20": 76268,
+        "40": 72271
+      },
+      "next_minute_open_vs_open_pct": 12.941493664060388,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 11.782151523321671,
+      "rise_to_minute_high_pct": 14.559180372067937
+    },
+    {
+      "contract": "10",
+      "day": "2026-10-01",
+      "decision": 46860,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 256.6,
+      "net": {
+        "1": 145601,
+        "10": 143803,
+        "20": 141804,
+        "40": 137807
+      },
+      "next_minute_open_vs_open_pct": 0.16838560303094052,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -1.3470848242475353,
+      "rise_to_minute_high_pct": 0.8840244159124433
+    },
+    {
+      "contract": "11",
+      "day": "2026-10-01",
+      "decision": 49320,
+      "group": "LATE_TRIED_AND_COULD_NOT_FILL",
+      "late_ceiling": 181.95,
+      "net": {
+        "1": 36398,
+        "10": 34600,
+        "20": 32600,
+        "40": 28604
+      },
+      "next_minute_open_vs_open_pct": 6.991404011461322,
+      "next_open_above_late_ceiling": true,
+      "rise_to_minute_close_pct": 6.876790830945567,
+      "rise_to_minute_high_pct": 12.750716332378232
+    },
+    {
+      "contract": "2",
+      "day": "2026-10-08",
+      "decision": 47700,
+      "group": "LATE_HELD_IT_TOO",
+      "late_ceiling": 150.1,
+      "net": {
+        "1": -111758,
+        "10": -113557,
+        "20": -115555,
+        "40": -119552
+      },
+      "next_minute_open_vs_open_pct": -12.095032397408211,
+      "next_open_above_late_ceiling": false,
+      "rise_to_minute_close_pct": -12.05903527717782,
+      "rise_to_minute_high_pct": 0.2519798416126706
+    }
+  ],
+  "units": "paise"
+}

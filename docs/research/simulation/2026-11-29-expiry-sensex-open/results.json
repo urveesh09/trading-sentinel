@@ -1,0 +1,4409 @@
+{
+  "book_hashes": {
+    "NIFTY-2024-10-03.json": "1fb20336767b5f8ef5b55a2c5267b9960f0216b81230f3489390473f87e6e5cd",
+    "NIFTY-2024-10-17.json": "d9cd0186a2f4317dc94b8faa7d45ca71317c98e8d059680bfa64210b1dfbc63f",
+    "NIFTY-2024-10-31.json": "6c9494f380b3a2dbe13d4c9caf52c3e36acb51a0d991745f8a8583a7b53acd33",
+    "NIFTY-2024-11-14.json": "06e5376331977eaee5a17495d16d65953bae90a7521cf0be9b3531ea4f753ef7",
+    "NIFTY-2024-11-28.json": "c13ec4eec41658cebc4aec5121e4cfcdfda091940d54d2660e2b1ad5f424b124",
+    "NIFTY-2024-12-12.json": "dec0b520a43777ddecb7b452593c2613290c02188317f79aed2c87d783a281e1",
+    "NIFTY-2024-12-26.json": "563dd2b294c35aa03bf8929b0b126375ef4ab89435a806695082304f7c657c43",
+    "NIFTY-2025-01-09.json": "f8546269f6e65097a232493fe4fc6d8708dc49d7fd6dd5368a52076b1a860dbf",
+    "NIFTY-2025-01-23.json": "ebc9c422b041f8004ca8b005360e69b2d1f96c88292f8c8746ac47b0774aa983",
+    "NIFTY-2025-02-06.json": "867ecc62adface449786595b0a3df5c4562ce29160f51756df751770354744fc",
+    "NIFTY-2025-02-20.json": "5e762c50177dc3bd9dca7eecd403fd9698bf9ff631b6107a75b2d5ec663dff6d",
+    "NIFTY-2025-03-06.json": "8a38c40863976a435dc318520718c079e45408586b518983bf8b34acb3687952",
+    "NIFTY-2025-03-20.json": "608960d0fb36a2ad286623e4f73c7cfd4674847de21d11f23d2707f54828df28",
+    "NIFTY-2025-04-03.json": "abeddbc0e4f3d365c0827e6515b5a3f51e233ad9ce6eb61a12e8dc6cf16256ee",
+    "NIFTY-2025-04-17.json": "a2e771b356b8007793ac9b6e485819a6f6d56e08d997ddf39799bd1514e70ff0",
+    "NIFTY-2025-04-30.json": "66ac2a49fc5b5b0bfe2f9d30ff74480e030cf950be8a59d4b43f240ac65786ae",
+    "NIFTY-2025-05-15.json": "e1de2aadfe9368c0916cbe6394b45f7919d83da792a519cd7e851c5231a24977",
+    "NIFTY-2025-05-29.json": "4086a588b3246ee8718676db5be22bedd8d3d72ebabdc78ff53ede7a0d7a27a3",
+    "NIFTY-2025-06-12.json": "0bfa7451650213bc5f63b46e653f46656a5c8cd1cbfe35722dea4e2fcecaedf7",
+    "NIFTY-2025-06-26.json": "1431122f54d64ae237aa9ce66b9a9c0b7118f1371df51df52704df1aa10ff4fc",
+    "NIFTY-2025-07-10.json": "330ae15ecb1dd3a0148022a39bda2d16e0b9e9fdb6abe2147a6b0b143aed0035",
+    "NIFTY-2025-07-24.json": "2167eca90d80b75d372587a4e8de837987d46404935f0c0f89ee89f17241c29f",
+    "NIFTY-2025-08-07.json": "b253edaf15e1d9bfc7790bc93155d9f027e5d7b7aae223af028085207d283432",
+    "NIFTY-2025-08-21.json": "2a005efd583d23498224039608aedacf8f747ca28016c45a5c8e63a4cef2feaf",
+    "NIFTY-2025-09-02.json": "89b01724f7f589a1aba194f39a1208a98e7eb43119874e8a6f5165b963dedbfc",
+    "NIFTY-2025-09-16.json": "71a9d1445853492bd3873d004c6e9a31b9144423363359f4c506441d20b8192a",
+    "NIFTY-2025-09-30.json": "d79f4d409909dcc503a1780f3385db7ed99ec93dc4d295cb714001dce9ebc0f6",
+    "NIFTY-2025-10-14.json": "5c38713d8aa66344959aa7ae5a7e64478dc7e3ae127a645d5e2beba9604cd9ac",
+    "NIFTY-2025-10-28.json": "1f8de8a7fab4f334d9fc1dde27b58a16d40958434f072f8ad0ac684043431c27",
+    "NIFTY-2025-11-11.json": "872c048604974af4d1ddfad36ee6b275890f30e812b3b1cd69d067e0b5ffea1f",
+    "NIFTY-2025-11-25.json": "6aa371e148410bd74e08dbd812d531f940f90605a2249ed018d0f1f28d2b466b",
+    "NIFTY-2025-12-09.json": "93e6b06b92ffd41f48acb7510b6f1be614b51a24522b2cb39411fc0a3ae265f1",
+    "NIFTY-2025-12-23.json": "415d7fd93de7d14625bfdaac94ebdda496b18e286d1a2ca052980f2788903aab",
+    "NIFTY-2026-01-06.json": "31192ec1225cf4da8b4096f23a590200b7cff50e5ae5f12903d9586ec39b8861",
+    "NIFTY-2026-01-13.json": "e238a78f75303cca52ef397df0770d4c3cee338820d561fce92a76ecaf5594c4",
+    "NIFTY-2026-01-20.json": "0e856687ebf809f41a53dd8723791485d340c6b1b562bc21f57992eac5f5b355",
+    "NIFTY-2026-01-27.json": "4baac9a2378c752a541ff8eeb2ae776ba7b3786a88ad519d28c64224ef53ff62",
+    "NIFTY-2026-02-03.json": "abdec9ba2510d67a49280f7b1a9536479653f6d600b628cdd6361ae139fb2fd3",
+    "NIFTY-2026-02-10.json": "b5a04be6d59a5858481c197344773cc6f99b40af4bf89395cf490c0b83cd8bbe",
+    "NIFTY-2026-02-17.json": "621e544201fabaac1f2d36d071cc83c19bc220c133dfe4fa402e15a883be7918",
+    "NIFTY-2026-02-24.json": "e6fb58ba599b13db69dd4bb159c092d31a1221771068a7f2bd3d5d172fde0147",
+    "NIFTY-2026-03-02.json": "627ecbec03005cd499ab337084f1a8ab4d851bc5c60c1d629b7d385beec87ba7",
+    "NIFTY-2026-03-10.json": "4b18084eca224d1fb729ed63710899fbe9e7112a189123b5912ec021ae75ee40",
+    "NIFTY-2026-03-17.json": "3c08921f64b9a7a3c326b7eddc705d22c61c9e8e194611eca54ade7a6233a4c9",
+    "NIFTY-2026-03-24.json": "cd284ac7aacd5667edaed7cde54f95795dbd91e9cfff222a8856eccb8bb4caad",
+    "NIFTY-2026-03-30.json": "67afadd7d6676b0af2e5adc040844f095840bbd4e0bb3ae88bc25126889121bf",
+    "NIFTY-2026-04-07.json": "23ab3dffd725f21eff40737dc6fb1074969fbbd7a7566c612c046709d0477a05",
+    "NIFTY-2026-04-13.json": "92f7e6f6d99b67ec87e573331f2b6107a9e1d0d9fef44a33821801c92ef5b723",
+    "NIFTY-2026-04-21.json": "4e685b7dcf1502ec280e10ca6c90afe80b0c8d5e907a199f30751a587b7e7872",
+    "NIFTY-2026-04-28.json": "a42a97aa8365c109cfac258ac26079fac35904cecfa85bb9b336648df1e7fe0f",
+    "NIFTY-2026-05-05.json": "fac1776fe4557d712cc77edd76350d5c12be572b9ec3f1d5086691495aedc085",
+    "NIFTY-2026-05-12.json": "a6418dff171d42da91d886de3bbd2c5863e538011575225c42e8c16610b3beae",
+    "NIFTY-2026-05-19.json": "94dfc2310ce9a6545e2f6ed1948a61a53a61e923d87fb960dd3ac0d49af4c6ab",
+    "NIFTY-2026-05-26.json": "20d7309a88af0229880b571db74f871366cab706f177263d8bce64abb33e697e",
+    "NIFTY-2026-06-02.json": "761b3c0751926f47e5553cad8d46f91ec28081eb0f40ca4581c392c83f29d995",
+    "NIFTY-2026-06-09.json": "6c323b757d2deae0baf8a94d118483c76703fb3e46f9bad13bf50151a472f02b",
+    "NIFTY-2026-06-16.json": "9bfbb90623dd34ed0c99ea0cdaafbb2c043e7e024029c12e1425e12b7da644ed",
+    "NIFTY-2026-06-23.json": "3e6139b8ea882a3d19dc047b99e57d5e0b7c5a8d2dc64dc45d567d58ae0f0de4",
+    "NIFTY-2026-06-30.json": "ee83f53cba32270eac718c873d6f34bbd05e6f3e13897be94897a9abdb68884e",
+    "NIFTY-2026-07-07.json": "98ccf831e6e02499773ac3916a233a1ce54fa2e1bce1f344b54a8d952859dc9c",
+    "NIFTY-2026-07-14.json": "ec16555e4bc4a735d78ac5fa96ff5ace81ac388cefbaee4e82370223b0434722",
+    "NIFTY-2026-07-21.json": "e616f72ad3ab668b29c141e2f831ddcc72a68e5fe19702d0a4a8d8e536875acc",
+    "NIFTY-2026-07-28.json": "cccc7c63581376021084d3a4408e35555f29eb35beb4b08e6d5821c88c9d9e76",
+    "NIFTY-2026-08-04.json": "9748fece65a4068c3b4382273ac358b322994995f0b6c3546b00f6bae56fde4c",
+    "NIFTY-2026-08-11.json": "5cca3effdf7395ae9fc2f424a3d410bfa00e2682f713c3cfb123e8206658b31d",
+    "NIFTY-2026-08-18.json": "8c2459a6b66b6434251747e541d820d8f5e55d0d3cb29a7f6c35b1a70570a49a",
+    "NIFTY-2026-08-25.json": "1b3d7943bd6cf86eb0d7cee6837cf668f0157776e5ca05431650e9b75379a8b5",
+    "NIFTY-2026-09-01.json": "f3da08d5c80fc83707d7750026cb4a5992510510257171339a36e00c37a0d6a9",
+    "NIFTY-2026-09-08.json": "24b2ddaef9088d8ba029b69e0cc6f2fbaf4c4b0fb5342178e6298c98c49677c3",
+    "NIFTY-2026-09-15.json": "9270a646b93ddf4402b6ff62ae2ff1285057ac3edcf0f919a1e5321df9c45ed1",
+    "NIFTY-2026-09-22.json": "0fb01db4ba3696759a35512b12e11b747234826dc422f9ddd27cff707a24c36a",
+    "NIFTY-2026-09-29.json": "96dea872db488e4619768fe695d186f47d5ad1729c0a9c42a3782f9cd04abbf6",
+    "NIFTY-2026-10-06.json": "29379a6c9659094dda26eb8c2c508818aef2b5de534474a944b26d798a31f1d5",
+    "NIFTY-2026-10-13.json": "920b8988194dda902f01a64017d3e033d188aff3aad3a2f23239bf4b64b794dc",
+    "NIFTY-2026-10-19.json": "e87d7c3b992d08f526d262b00ac186fb8478b0d7942dc79daa96844287b93706",
+    "NIFTY-2026-10-27.json": "d48733e519450335339961c6864dc9a0346d3c51e5f943b5d99ac8715e57056c",
+    "SENSEX-2025-07-29.json": "a5da4d425ee400d861dbb8bba94c3b5bc92e67900c12f084930f10a020137d57",
+    "SENSEX-2025-08-05.json": "ad9a170cbb7c84af2f694a0763b1a312219b7887b1e504ee0afeeb3bd39e5060",
+    "SENSEX-2025-08-12.json": "ac3ffa4dd96733dd838d7483cc13652b8d52654cfec9b21493a72536c029a8f4",
+    "SENSEX-2025-08-19.json": "a781acb6cb5d320113ee8501104c50fa596c1d55101e4a1ee937f23ae214db37",
+    "SENSEX-2025-08-26.json": "9bef52709c23d0527bb596ed43ed505600897297fbdeeddd83e4302cd4fa727b",
+    "SENSEX-2025-09-04.json": "e5232af5b3bef512aa4a78eb89e5eaec994ece820462c14ccfeb9c136e4d2696",
+    "SENSEX-2025-09-11.json": "890408563e12169b468a55d1f9572975c669c67a6bbdd2528e9059e6039e5cfd",
+    "SENSEX-2025-09-18.json": "518997b57d295e13d3f45a805e5604de5bfbf72dcffa7b2748511af18fad51de",
+    "SENSEX-2025-09-25.json": "fa389ed0a87a42e627864bb5117a97e702cdf46f385e9fc8bf24a6eff7e9cfac",
+    "SENSEX-2025-10-01.json": "f8131b2500717adefdce63cf1dff3f1e061072dd44405cd18a27676e6c5ad42b",
+    "SENSEX-2025-10-09.json": "b2d5e1493ae7e500c0771ba1bbd170b8cddbe86e48448e5c743e055ab33f67b9",
+    "SENSEX-2025-10-16.json": "a3bdec7a00393f667e2cafc5f6c1229e27d01d8707bec949215b8ac94ec7f4b0",
+    "SENSEX-2025-10-23.json": "343c64c775c53935ba6eec3f18c73813ecc256decc2142ecf123070c633ad22c",
+    "SENSEX-2025-10-30.json": "76864da1b5a7fa42f95de55e0d7de5662f6c4569a6b6759b3a72a1bd6582ceb0",
+    "SENSEX-2025-11-06.json": "e5b5fba731c7b810a76e1d1553de2cba587e477dc2141ba36716bb80821930a5",
+    "SENSEX-2025-11-13.json": "d96bdefd03938cb61ad0c2b71fdcfbe5813588f3ab689cefaeb02d445ca9b729",
+    "SENSEX-2025-11-20.json": "1724ea448eae638b2f6bf0675e3679a35983aa5d86dc0aebabcb5bb735aec1b6",
+    "SENSEX-2025-11-27.json": "372c3f2c923c700199e6477ea01fad1c9f5163313bbae4a9dfae137dfba9aeb1",
+    "SENSEX-2025-12-04.json": "3f9526662793d371a6acb72d74862c58b75f379f5d19d1f80fca33656e05ce62",
+    "SENSEX-2025-12-11.json": "f5af9f6e9c7d30adfc83b116215a11119ca2f4966ec9a8c7845f156ac0c228f7",
+    "SENSEX-2025-12-18.json": "32da99b9d438cf83cf2f5c40819de6c181eed57fc819592fabc83e55ad942a05",
+    "SENSEX-2025-12-24.json": "c5798e54d9310444f92ac24dee2108320762ac9c173f6f787055244857f5eb93",
+    "SENSEX-2026-01-01.json": "15bd21b9035c29f69d52980558b330d1a3e5b74ce9199cd94bc4947b6a31ebe0",
+    "SENSEX-2026-01-08.json": "a7d6a287b7547a94c5fe38f1d8dfe242429e552eaa69384e8d83db2661f949a0",
+    "SENSEX-2026-01-14.json": "aa5f4ab6fb1b5225812a4c5c2d6f7d98b069bbf6c0dc8cc783f1e275cee20f56",
+    "SENSEX-2026-01-22.json": "33bf673ed3d2d1d9c8718c4389d8a875f22c2ff9d1561718c2dd59227447d29a",
+    "SENSEX-2026-01-29.json": "eae32f9521a04c1ef3c979261a271f02e7468aeb99565b2039db5060aaef15a8",
+    "SENSEX-2026-02-05.json": "7a18b87c33b68c45cd1ca7525726ce997f60158835fe4afee1d8834fa53ac05c",
+    "SENSEX-2026-02-12.json": "2c2e0a3e3d7cdcdb6ea65a51035916cc247720384c7eb45105d308f681ba6c31",
+    "SENSEX-2026-02-19.json": "67098d3819bc6330b08330f896c863b3fd2a67d9b08ab30ce3c4401f4600683a",
+    "SENSEX-2026-02-26.json": "70913dc5bec709dec54155a43c588373d0ed9c7bd175ef921c3dabf7c68e878a",
+    "SENSEX-2026-03-05.json": "2f3aabb8342f5807cda5a0aed2a2642a8e20c093ecf9b9e7c1b1c923ebfb7121",
+    "SENSEX-2026-03-12.json": "1171b3aa4b39666ea19d606a4ce6d6d8b1f5e43e09d46c6ef75c151bf01e8fb3",
+    "SENSEX-2026-03-19.json": "6fed05b860fa3361edd18bed2f9a49411bf2dc848efe76ae06750d82dfbb038f",
+    "SENSEX-2026-03-25.json": "5b86686f1d28eb5048d4675afb5f59ce978940f64a3920e5927884d84872411a",
+    "SENSEX-2026-04-02.json": "0b47a336ac66c13a2e33913bfd45ca52bc447eb8fc9434f243494c0516520093",
+    "SENSEX-2026-04-09.json": "5134fceb01d6f93cfe47f1dd1eee9159009cc0b65b72a56b866855ed3061e55d",
+    "SENSEX-2026-04-16.json": "63e38da299a6e37d755843e98564b8ca96f26526aa30a6ff8933d9ac61e30fbf",
+    "SENSEX-2026-04-23.json": "9cb9b52978bc873facae10316715cce57065ad89e4241cae9bda2d74d7552054",
+    "SENSEX-2026-04-30.json": "4d5551224245ce1673febcfe84608d6cb839a597c48127b41beccac892543219",
+    "SENSEX-2026-05-07.json": "c9c58a3ad180610499ec6ceb7f7dc01b172f4dbcfadb5adabbd162cdba3ecc5b",
+    "SENSEX-2026-05-14.json": "b65c091bca5a190d69d7bef9ad6948c88440f18543d2f96cf7bff55538f1e1d0",
+    "SENSEX-2026-05-21.json": "da01aaa87b1a90c1a6517f239a6ba2eebe5987c8259208b9681fba7451dfd31a",
+    "SENSEX-2026-05-27.json": "41833de4ea4df7e9102f43b65527773cf2423d9f923a509ec59c067c696228ab",
+    "SENSEX-2026-06-04.json": "25f83e01bcfae329fa672b1d1716d12b8b6a402dc8941d430d9621cfbb6d9066",
+    "SENSEX-2026-06-11.json": "bc695b4dba6269b6c429ef29b212af2a694810d64baf02660f441101e4b0ad1a",
+    "SENSEX-2026-06-18.json": "345bcd40582db5000da7b2da55ed73a816296b0fe254a956021fce796fcfdfc2",
+    "SENSEX-2026-06-25.json": "64ec98a17e98029599832fa82ae8c3de4bca59cb4973599b5dcdc24832e4639c",
+    "SENSEX-2026-07-02.json": "aecc1749ace0f6ccd3bfc418df529c301d60f4b184cd8e344882af594807a130",
+    "SENSEX-2026-07-09.json": "857b25ae5c94e51763361874189ffe44eb0a7145dbe6e8104c94190b4741a60f",
+    "SENSEX-2026-07-16.json": "d108462848ea926796d21a33637988074f5463865a454a55078f35162dbe805f",
+    "SENSEX-2026-07-23.json": "ff1be884b8f9367134f4b0fa665b568e1f2be30c5e42f481a24c5929169338ce",
+    "SENSEX-2026-07-30.json": "016d6207369d02a16ee706339555221f0fba1c797931da6cb7e87ddd05bf967e",
+    "SENSEX-2026-08-06.json": "dcefbd8db49b5b600911f3960d91ce61b7346f2c14a87cbe3b0b16a921f1c423",
+    "SENSEX-2026-08-13.json": "d98ffb950de75f19b6e28b8b4cec98d79cf767faf301c67e5e365da6f611cbc2",
+    "SENSEX-2026-08-20.json": "b59d6bb6e77068968256554f89a7a73ee16baaae232c271fc5b541142d8419df",
+    "SENSEX-2026-08-27.json": "0a86d9657973a704925d899e9a8ffd651ea06de415178dc8f2bf196a2459c306",
+    "SENSEX-2026-09-03.json": "b4df607ae7c030511ccb54c0d06ca5cc5bf211d521420269cbfcf77dafa8306a",
+    "SENSEX-2026-09-10.json": "1dd213e3f47410eb802b57f4ece4958a0ed29d720e9261ce5fb2ab3dd8979ff8",
+    "SENSEX-2026-09-17.json": "e1a0946fd94b07e184781311da99550ca502529e246a94a54a88e2bafb8f0c44",
+    "SENSEX-2026-09-24.json": "5da5c5bdc3093c9d38e23662cf676bbdc471996afe69e75b8b9a5de2435ccefb",
+    "SENSEX-2026-10-01.json": "40f276ff4babcd523398485eb0e0e628055fee128c1847e23fa62badea8be3b5",
+    "SENSEX-2026-10-08.json": "6e9e2b9d921d7d81ed0eb9a4761400729d1c1ffa93ff98d996523fb275555d33"
+  },
+  "fixed_path": {
+    "CROSS|SENSEX|CHOSEN": {
+      "1": {
+        "by_year": {
+          "2025": 327421,
+          "2026": 475502
+        },
+        "net": 802923,
+        "net_without_best_two": 279878
+      },
+      "10": {
+        "by_year": {
+          "2025": 260857,
+          "2026": 349580
+        },
+        "net": 610437,
+        "net_without_best_two": 96384
+      },
+      "20": {
+        "by_year": {
+          "2025": 186893,
+          "2026": 209676
+        },
+        "net": 396569,
+        "net_without_best_two": -107490
+      },
+      "40": {
+        "by_year": {
+          "2025": 38965,
+          "2026": -70149
+        },
+        "net": -31184,
+        "net_without_best_two": -515255
+      },
+      "largest_whole_ticks_with_positive_total": 38
+    },
+    "CROSS|SENSEX|OPPOSITE": {
+      "1": {
+        "by_year": {
+          "2025": -739626,
+          "2026": -960688
+        },
+        "net": -1700314,
+        "net_without_best_two": -1934970
+      },
+      "10": {
+        "by_year": {
+          "2025": -806193,
+          "2026": -1086607
+        },
+        "net": -1892800,
+        "net_without_best_two": -2120261
+      },
+      "20": {
+        "by_year": {
+          "2025": -880163,
+          "2026": -1226520
+        },
+        "net": -2106683,
+        "net_without_best_two": -2326151
+      },
+      "40": {
+        "by_year": {
+          "2025": -1028089,
+          "2026": -1506337
+        },
+        "net": -2534426,
+        "net_without_best_two": -2737905
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "E032|NIFTY|CHOSEN": {
+      "1": {
+        "by_year": {
+          "2024": 1330,
+          "2025": 185704,
+          "2026": -378087
+        },
+        "net": -191053,
+        "net_without_best_two": -371915
+      },
+      "10": {
+        "by_year": {
+          "2024": -3168,
+          "2025": 77758,
+          "2026": -465784
+        },
+        "net": -391194,
+        "net_without_best_two": -558564
+      },
+      "20": {
+        "by_year": {
+          "2024": -8165,
+          "2025": -42185,
+          "2026": -563216
+        },
+        "net": -613566,
+        "net_without_best_two": -765943
+      },
+      "40": {
+        "by_year": {
+          "2024": -18161,
+          "2025": -282066,
+          "2026": -758093
+        },
+        "net": -1058320,
+        "net_without_best_two": -1180712
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "E032|NIFTY|OPPOSITE": {
+      "1": {
+        "by_year": {
+          "2024": -4514,
+          "2025": -354130,
+          "2026": 130662
+        },
+        "net": -227982,
+        "net_without_best_two": -439201
+      },
+      "10": {
+        "by_year": {
+          "2024": -9012,
+          "2025": -462078,
+          "2026": 48816
+        },
+        "net": -422274,
+        "net_without_best_two": -610109
+      },
+      "20": {
+        "by_year": {
+          "2024": -14011,
+          "2025": -582022,
+          "2026": -42125
+        },
+        "net": -638158,
+        "net_without_best_two": -800008
+      },
+      "40": {
+        "by_year": {
+          "2024": -24005,
+          "2025": -821905,
+          "2026": -224009
+        },
+        "net": -1069919,
+        "net_without_best_two": -1179801
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "E032|SENSEX|CHOSEN": {
+      "1": {
+        "by_year": {
+          "2025": 41445,
+          "2026": -337139
+        },
+        "net": -295694,
+        "net_without_best_two": -561594
+      },
+      "10": {
+        "by_year": {
+          "2025": 34247,
+          "2026": -356928
+        },
+        "net": -322681,
+        "net_without_best_two": -583183
+      },
+      "20": {
+        "by_year": {
+          "2025": 26252,
+          "2026": -378914
+        },
+        "net": -352662,
+        "net_without_best_two": -607166
+      },
+      "40": {
+        "by_year": {
+          "2025": 10259,
+          "2026": -422883
+        },
+        "net": -412624,
+        "net_without_best_two": -655134
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "E032|SENSEX|OPPOSITE": {
+      "1": {
+        "by_year": {
+          "2025": -180219,
+          "2026": -11184
+        },
+        "net": -191403,
+        "net_without_best_two": -380260
+      },
+      "10": {
+        "by_year": {
+          "2025": -187416,
+          "2026": -34570
+        },
+        "net": -221986,
+        "net_without_best_two": -405448
+      },
+      "20": {
+        "by_year": {
+          "2025": -195412,
+          "2026": -60554
+        },
+        "net": -255966,
+        "net_without_best_two": -433431
+      },
+      "40": {
+        "by_year": {
+          "2025": -211405,
+          "2026": -112522
+        },
+        "net": -323927,
+        "net_without_best_two": -489400
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "P21|NIFTY|CHOSEN": {
+      "1": {
+        "by_year": {
+          "2024": 0,
+          "2025": 135767,
+          "2026": -329163
+        },
+        "net": -193396,
+        "net_without_best_two": -386594
+      },
+      "10": {
+        "by_year": {
+          "2024": 0,
+          "2025": 68300,
+          "2026": -393478
+        },
+        "net": -325178,
+        "net_without_best_two": -504883
+      },
+      "20": {
+        "by_year": {
+          "2024": 0,
+          "2025": -6664,
+          "2026": -464928
+        },
+        "net": -471592,
+        "net_without_best_two": -636304
+      },
+      "40": {
+        "by_year": {
+          "2024": 0,
+          "2025": -156590,
+          "2026": -607842
+        },
+        "net": -764432,
+        "net_without_best_two": -899159
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "P21|NIFTY|OPPOSITE": {
+      "1": {
+        "by_year": {
+          "2024": 0,
+          "2025": -132043,
+          "2026": 113358
+        },
+        "net": -18685,
+        "net_without_best_two": -223225
+      },
+      "10": {
+        "by_year": {
+          "2024": 0,
+          "2025": -199511,
+          "2026": 54895
+        },
+        "net": -144616,
+        "net_without_best_two": -323968
+      },
+      "20": {
+        "by_year": {
+          "2024": 0,
+          "2025": -274475,
+          "2026": -10066
+        },
+        "net": -284541,
+        "net_without_best_two": -435906
+      },
+      "40": {
+        "by_year": {
+          "2024": 0,
+          "2025": -424404,
+          "2026": -139987
+        },
+        "net": -564391,
+        "net_without_best_two": -676451
+      },
+      "largest_whole_ticks_with_positive_total": null
+    },
+    "P21|SENSEX|CHOSEN": {
+      "1": {
+        "by_year": {
+          "2025": 29481,
+          "2026": 13776
+        },
+        "net": 43257,
+        "net_without_best_two": -23720
+      },
+      "10": {
+        "by_year": {
+          "2025": 20484,
+          "2026": 10177
+        },
+        "net": 30661,
+        "net_without_best_two": -32718
+      },
+      "20": {
+        "by_year": {
+          "2025": 10490,
+          "2026": 6179
+        },
+        "net": 16669,
+        "net_without_best_two": -42712
+      },
+      "40": {
+        "by_year": {
+          "2025": -9501,
+          "2026": -1816
+        },
+        "net": -11317,
+        "net_without_best_two": -62704
+      },
+      "largest_whole_ticks_with_positive_total": 31
+    },
+    "P21|SENSEX|OPPOSITE": {
+      "1": {
+        "by_year": {
+          "2025": -125948,
+          "2026": -68491
+        },
+        "net": -194439,
+        "net_without_best_two": -231249
+      },
+      "10": {
+        "by_year": {
+          "2025": -134943,
+          "2026": -72089
+        },
+        "net": -207032,
+        "net_without_best_two": -242043
+      },
+      "20": {
+        "by_year": {
+          "2025": -144940,
+          "2026": -76088
+        },
+        "net": -221028,
+        "net_without_best_two": -254039
+      },
+      "40": {
+        "by_year": {
+          "2025": -164928,
+          "2026": -84082
+        },
+        "net": -249010,
+        "net_without_best_two": -278024
+      },
+      "largest_whole_ticks_with_positive_total": null
+    }
+  },
+  "freeze_sha256": "fce206ce072b1d75fc701340757cab08d784a8b585b1a0bc33458febac1ce15b",
+  "late_versus_prompt": {
+    "CROSS|SENSEX|CHOSEN": {
+      "late_buy_cheaper": 59,
+      "late_buy_dearer": 28,
+      "late_minus_prompt_buy_ticks": {
+        "mean": -123.10344827586206,
+        "median": -80.0
+      },
+      "matched": 87,
+      "matched_late_net": 917005,
+      "matched_prompt_net": -468227,
+      "saved_late_net": 953792,
+      "saved_late_trades": 89
+    },
+    "CROSS|SENSEX|OPPOSITE": {
+      "late_buy_cheaper": 51,
+      "late_buy_dearer": 33,
+      "late_minus_prompt_buy_ticks": {
+        "mean": -58.166666666666664,
+        "median": -28.5
+      },
+      "matched": 84,
+      "matched_late_net": -1440137,
+      "matched_prompt_net": -2115962,
+      "saved_late_net": -1369896,
+      "saved_late_trades": 85
+    },
+    "E032|NIFTY|CHOSEN": {
+      "late_buy_cheaper": 23,
+      "late_buy_dearer": 1,
+      "late_minus_prompt_buy_ticks": {
+        "mean": -29.48,
+        "median": -18.0
+      },
+      "matched": 25,
+      "matched_late_net": 375005,
+      "matched_prompt_net": -291230,
+      "saved_late_net": 375005,
+      "saved_late_trades": 25
+    },
+    "P21|NIFTY|CHOSEN": {
+      "late_buy_cheaper": 16,
+      "late_buy_dearer": 1,
+      "late_minus_prompt_buy_ticks": {
+        "mean": -30.666666666666668,
+        "median": -24.0
+      },
+      "matched": 18,
+      "matched_late_net": 220357,
+      "matched_prompt_net": -236358,
+      "saved_late_net": 220357,
+      "saved_late_trades": 18
+    }
+  },
+  "p21_by_cue_timing_check": {
+    "P21|NIFTY|1": {
+      "ARCHIVE_ONLY": {
+        "net": 47010,
+        "trades": 10
+      },
+      "PASS": {
+        "net": -240406,
+        "trades": 11
+      }
+    },
+    "P21|NIFTY|10": {
+      "ARCHIVE_ONLY": {
+        "net": -16860,
+        "trades": 10
+      },
+      "PASS": {
+        "net": -273732,
+        "trades": 11
+      }
+    },
+    "P21|NIFTY|20": {
+      "ARCHIVE_ONLY": {
+        "net": -160094,
+        "trades": 10
+      },
+      "PASS": {
+        "net": -317105,
+        "trades": 11
+      }
+    },
+    "P21|NIFTY|40": {
+      "ARCHIVE_ONLY": {
+        "net": -286144,
+        "trades": 10
+      },
+      "PASS": {
+        "net": -457191,
+        "trades": 11
+      }
+    },
+    "P21|SENSEX|1": {
+      "PASS": {
+        "net": 43257,
+        "trades": 7
+      }
+    },
+    "P21|SENSEX|10": {
+      "PASS": {
+        "net": 30661,
+        "trades": 7
+      }
+    },
+    "P21|SENSEX|20": {
+      "PASS": {
+        "net": 16057,
+        "trades": 7
+      }
+    },
+    "P21|SENSEX|40": {
+      "PASS": {
+        "net": -10829,
+        "trades": 7
+      }
+    }
+  },
+  "summaries": {
+    "CROSS|SENSEX|CHOSEN|HARD_CEILING|1": {
+      "best_two": {
+        "2025-12-11": 223416,
+        "2026-06-04": 299629
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": 327421,
+          "trades": 37
+        },
+        "2026": {
+          "net": 475502,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 77,
+        "NET_STOP": 17,
+        "NET_TARGET": 13
+      },
+      "fees": 560277,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 1363200,
+      "negative_dates": 27,
+      "net": 802923,
+      "net_without_best_two": 279878,
+      "peak_risk": 647483,
+      "positive_dates": 30,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 49,
+      "worst_day": -163136
+    },
+    "CROSS|SENSEX|CHOSEN|HARD_CEILING|10": {
+      "best_two": {
+        "2025-12-11": 218021,
+        "2026-06-04": 296032
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": 251870,
+          "trades": 37
+        },
+        "2026": {
+          "net": 354474,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 77,
+        "NET_STOP": 17,
+        "NET_TARGET": 13
+      },
+      "fees": 560156,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 1166500,
+      "negative_dates": 29,
+      "net": 606344,
+      "net_without_best_two": 92291,
+      "peak_risk": 649281,
+      "positive_dates": 28,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 46,
+      "worst_day": -170335
+    },
+    "CROSS|SENSEX|CHOSEN|HARD_CEILING|20": {
+      "best_two": {
+        "2025-12-11": 212024,
+        "2026-06-04": 292035
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": 177906,
+          "trades": 37
+        },
+        "2026": {
+          "net": 257787,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 77,
+        "NET_STOP": 17,
+        "NET_TARGET": 13
+      },
+      "fees": 560107,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 995800,
+      "negative_dates": 31,
+      "net": 435693,
+      "net_without_best_two": -68366,
+      "peak_risk": 651280,
+      "positive_dates": 26,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 44,
+      "worst_day": -178328
+    },
+    "CROSS|SENSEX|CHOSEN|HARD_CEILING|40": {
+      "best_two": {
+        "2026-04-16": 189394,
+        "2026-06-04": 284041
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": -57301,
+          "trades": 37
+        },
+        "2026": {
+          "net": -90248,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 75,
+        "NET_STOP": 20,
+        "NET_TARGET": 12
+      },
+      "fees": 559649,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 412100,
+      "negative_dates": 32,
+      "net": -147549,
+      "net_without_best_two": -620984,
+      "peak_risk": 655277,
+      "positive_dates": 25,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 43,
+      "worst_day": -258332
+    },
+    "CROSS|SENSEX|CHOSEN|PROMPT|1": {
+      "best_two": {
+        "2025-12-11": 223416,
+        "2026-06-04": 299629
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": 327421,
+          "trades": 37
+        },
+        "2026": {
+          "net": 475502,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 77,
+        "NET_STOP": 17,
+        "NET_TARGET": 13
+      },
+      "fees": 560277,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 1363200,
+      "negative_dates": 27,
+      "net": 802923,
+      "net_without_best_two": 279878,
+      "peak_risk": 647483,
+      "positive_dates": 30,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 49,
+      "worst_day": -163136
+    },
+    "CROSS|SENSEX|CHOSEN|PROMPT|10": {
+      "best_two": {
+        "2025-12-11": 218021,
+        "2026-06-04": 296032
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": 251870,
+          "trades": 37
+        },
+        "2026": {
+          "net": 354474,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 77,
+        "NET_STOP": 17,
+        "NET_TARGET": 13
+      },
+      "fees": 560156,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 1166500,
+      "negative_dates": 29,
+      "net": 606344,
+      "net_without_best_two": 92291,
+      "peak_risk": 650181,
+      "positive_dates": 28,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 46,
+      "worst_day": -170335
+    },
+    "CROSS|SENSEX|CHOSEN|PROMPT|20": {
+      "best_two": {
+        "2025-12-11": 212024,
+        "2026-06-04": 292035
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": 177906,
+          "trades": 37
+        },
+        "2026": {
+          "net": 257787,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 77,
+        "NET_STOP": 17,
+        "NET_TARGET": 13
+      },
+      "fees": 560107,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 995800,
+      "negative_dates": 31,
+      "net": 435693,
+      "net_without_best_two": -68366,
+      "peak_risk": 653180,
+      "positive_dates": 26,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 44,
+      "worst_day": -178328
+    },
+    "CROSS|SENSEX|CHOSEN|PROMPT|40": {
+      "best_two": {
+        "2026-04-16": 189394,
+        "2026-06-04": 284041
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": -57301,
+          "trades": 37
+        },
+        "2026": {
+          "net": -90248,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 75,
+        "NET_STOP": 20,
+        "NET_TARGET": 12
+      },
+      "fees": 559649,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": 412100,
+      "negative_dates": 32,
+      "net": -147549,
+      "net_without_best_two": -620984,
+      "peak_risk": 659178,
+      "positive_dates": 25,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 43,
+      "worst_day": -258332
+    },
+    "CROSS|SENSEX|OPPOSITE|HARD_CEILING|1": {
+      "best_two": {
+        "2026-06-18": 107840,
+        "2026-09-03": 126816
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": -739626,
+          "trades": 37
+        },
+        "2026": {
+          "net": -960688,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 73,
+        "NET_STOP": 26,
+        "NET_TARGET": 8
+      },
+      "fees": 544614,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": -1155700,
+      "negative_dates": 39,
+      "net": -1700314,
+      "net_without_best_two": -1934970,
+      "peak_risk": 520834,
+      "positive_dates": 18,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 35,
+      "worst_day": -199691
+    },
+    "CROSS|SENSEX|OPPOSITE|HARD_CEILING|10": {
+      "best_two": {
+        "2026-06-18": 104242,
+        "2026-09-03": 123219
+      },
+      "buy_intents": 108,
+      "by_year": {
+        "2025": {
+          "net": -805694,
+          "trades": 37
+        },
+        "2026": {
+          "net": -1217936,
+          "trades": 71
+        }
+      },
+      "exits": {
+        "H480": 75,
+        "NET_STOP": 26,
+        "NET_TARGET": 7
+      },
+      "fees": 549530,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 108
+        },
+        "SELL": {
+          "0": 108
+        }
+      },
+      "funded_dates": 57,
+      "gross": -1474100,
+      "negative_dates": 41,
+      "net": -2023630,
+      "net_without_best_two": -2251091,
+      "peak_risk": 520834,
+      "positive_dates": 16,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 13
+      },
+      "trades": 108,
+      "unsold": 0,
+      "winners": 33,
+      "worst_day": -203289
+    },
+    "CROSS|SENSEX|OPPOSITE|HARD_CEILING|20": {
+      "best_two": {
+        "2026-06-18": 100246,
+        "2026-09-03": 119222
+      },
+      "buy_intents": 109,
+      "by_year": {
+        "2025": {
+          "net": -868678,
+          "trades": 37
+        },
+        "2026": {
+          "net": -1392306,
+          "trades": 72
+        }
+      },
+      "exits": {
+        "H480": 74,
+        "NET_STOP": 28,
+        "NET_TARGET": 7
+      },
+      "fees": 554584,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 109
+        },
+        "SELL": {
+          "0": 109
+        }
+      },
+      "funded_dates": 57,
+      "gross": -1706400,
+      "negative_dates": 41,
+      "net": -2260984,
+      "net_without_best_two": -2480452,
+      "peak_risk": 520834,
+      "positive_dates": 16,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 12
+      },
+      "trades": 109,
+      "unsold": 0,
+      "winners": 32,
+      "worst_day": -207955
+    },
+    "CROSS|SENSEX|OPPOSITE|HARD_CEILING|40": {
+      "best_two": {
+        "2026-06-18": 92251,
+        "2026-09-03": 111228
+      },
+      "buy_intents": 109,
+      "by_year": {
+        "2025": {
+          "net": -994232,
+          "trades": 37
+        },
+        "2026": {
+          "net": -1659836,
+          "trades": 72
+        }
+      },
+      "exits": {
+        "H480": 71,
+        "NET_STOP": 31,
+        "NET_TARGET": 7
+      },
+      "fees": 554368,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 108,
+          "60": 1
+        },
+        "SELL": {
+          "0": 109
+        }
+      },
+      "funded_dates": 57,
+      "gross": -2099700,
+      "negative_dates": 43,
+      "net": -2654068,
+      "net_without_best_two": -2857547,
+      "peak_risk": 520834,
+      "positive_dates": 14,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 12
+      },
+      "trades": 109,
+      "unsold": 0,
+      "winners": 28,
+      "worst_day": -223950
+    },
+    "CROSS|SENSEX|OPPOSITE|PROMPT|1": {
+      "best_two": {
+        "2026-06-18": 107840,
+        "2026-09-03": 126816
+      },
+      "buy_intents": 107,
+      "by_year": {
+        "2025": {
+          "net": -739626,
+          "trades": 37
+        },
+        "2026": {
+          "net": -960688,
+          "trades": 70
+        }
+      },
+      "exits": {
+        "H480": 73,
+        "NET_STOP": 26,
+        "NET_TARGET": 8
+      },
+      "fees": 544614,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 107
+        },
+        "SELL": {
+          "0": 107
+        }
+      },
+      "funded_dates": 57,
+      "gross": -1155700,
+      "negative_dates": 39,
+      "net": -1700314,
+      "net_without_best_two": -1934970,
+      "peak_risk": 520834,
+      "positive_dates": 18,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 14
+      },
+      "trades": 107,
+      "unsold": 0,
+      "winners": 35,
+      "worst_day": -199691
+    },
+    "CROSS|SENSEX|OPPOSITE|PROMPT|10": {
+      "best_two": {
+        "2026-06-18": 104242,
+        "2026-09-03": 123219
+      },
+      "buy_intents": 108,
+      "by_year": {
+        "2025": {
+          "net": -805694,
+          "trades": 37
+        },
+        "2026": {
+          "net": -1217936,
+          "trades": 71
+        }
+      },
+      "exits": {
+        "H480": 75,
+        "NET_STOP": 26,
+        "NET_TARGET": 7
+      },
+      "fees": 549530,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 108
+        },
+        "SELL": {
+          "0": 108
+        }
+      },
+      "funded_dates": 57,
+      "gross": -1474100,
+      "negative_dates": 41,
+      "net": -2023630,
+      "net_without_best_two": -2251091,
+      "peak_risk": 521734,
+      "positive_dates": 16,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 13
+      },
+      "trades": 108,
+      "unsold": 0,
+      "winners": 33,
+      "worst_day": -203289
+    },
+    "CROSS|SENSEX|OPPOSITE|PROMPT|20": {
+      "best_two": {
+        "2026-06-18": 100246,
+        "2026-09-03": 119222
+      },
+      "buy_intents": 109,
+      "by_year": {
+        "2025": {
+          "net": -868678,
+          "trades": 37
+        },
+        "2026": {
+          "net": -1392306,
+          "trades": 72
+        }
+      },
+      "exits": {
+        "H480": 74,
+        "NET_STOP": 28,
+        "NET_TARGET": 7
+      },
+      "fees": 554584,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 109
+        },
+        "SELL": {
+          "0": 109
+        }
+      },
+      "funded_dates": 57,
+      "gross": -1706400,
+      "negative_dates": 41,
+      "net": -2260984,
+      "net_without_best_two": -2480452,
+      "peak_risk": 522735,
+      "positive_dates": 16,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 12
+      },
+      "trades": 109,
+      "unsold": 0,
+      "winners": 32,
+      "worst_day": -207955
+    },
+    "CROSS|SENSEX|OPPOSITE|PROMPT|40": {
+      "best_two": {
+        "2026-06-18": 92251,
+        "2026-09-03": 111228
+      },
+      "buy_intents": 109,
+      "by_year": {
+        "2025": {
+          "net": -995233,
+          "trades": 37
+        },
+        "2026": {
+          "net": -1659836,
+          "trades": 72
+        }
+      },
+      "exits": {
+        "H480": 71,
+        "NET_STOP": 31,
+        "NET_TARGET": 7
+      },
+      "fees": 554369,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 109
+        },
+        "SELL": {
+          "0": 109
+        }
+      },
+      "funded_dates": 57,
+      "gross": -2100700,
+      "negative_dates": 43,
+      "net": -2655069,
+      "net_without_best_two": -2858548,
+      "peak_risk": 524736,
+      "positive_dates": 14,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 12
+      },
+      "trades": 109,
+      "unsold": 0,
+      "winners": 28,
+      "worst_day": -223950
+    },
+    "E032|NIFTY|CHOSEN|HARD_CEILING|1": {
+      "best_two": {
+        "2025-09-02": 89809,
+        "2025-10-14": 91053
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": 1330,
+          "trades": 2
+        },
+        "2025": {
+          "net": 185704,
+          "trades": 16
+        },
+        "2026": {
+          "net": -378087,
+          "trades": 15
+        }
+      },
+      "exits": {
+        "H480": 15,
+        "NET_STOP": 16,
+        "NET_TARGET": 2
+      },
+      "fees": 164803,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 33
+        },
+        "SELL": {
+          "0": 33
+        }
+      },
+      "funded_dates": 23,
+      "gross": -26250,
+      "negative_dates": 16,
+      "net": -191053,
+      "net_without_best_two": -371915,
+      "peak_risk": 510415,
+      "positive_dates": 7,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 33,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -134560
+    },
+    "E032|NIFTY|CHOSEN|HARD_CEILING|10": {
+      "best_two": {
+        "2025-08-07": 106639,
+        "2025-10-14": 84307
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": -1046,
+          "trades": 2
+        },
+        "2025": {
+          "net": 116617,
+          "trades": 15
+        },
+        "2026": {
+          "net": -427465,
+          "trades": 15
+        }
+      },
+      "exits": {
+        "H480": 15,
+        "NET_STOP": 16,
+        "NET_TARGET": 1
+      },
+      "fees": 159994,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 27,
+          "60": 5
+        },
+        "SELL": {
+          "0": 32
+        }
+      },
+      "funded_dates": 23,
+      "gross": -151900,
+      "negative_dates": 17,
+      "net": -311894,
+      "net_without_best_two": -502840,
+      "peak_risk": 516262,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 32,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -146255
+    },
+    "E032|NIFTY|CHOSEN|HARD_CEILING|20": {
+      "best_two": {
+        "2025-04-17": 86055,
+        "2025-10-14": 76811
+      },
+      "buy_intents": 34,
+      "by_year": {
+        "2024": {
+          "net": -10628,
+          "trades": 1
+        },
+        "2025": {
+          "net": -4410,
+          "trades": 15
+        },
+        "2026": {
+          "net": -424822,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 11,
+        "NET_STOP": 14,
+        "NET_TARGET": 2
+      },
+      "fees": 135885,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20,
+          "60": 7
+        },
+        "SELL": {
+          "0": 27
+        }
+      },
+      "funded_dates": 21,
+      "gross": -303975,
+      "negative_dates": 15,
+      "net": -439860,
+      "net_without_best_two": -602726,
+      "peak_risk": 522759,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 7
+      },
+      "trades": 27,
+      "unsold": 0,
+      "winners": 7,
+      "worst_day": -159249
+    },
+    "E032|NIFTY|CHOSEN|HARD_CEILING|40": {
+      "best_two": {
+        "2025-04-17": 71061,
+        "2026-04-07": 34011
+      },
+      "buy_intents": 35,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -28328,
+          "trades": 7
+        },
+        "2026": {
+          "net": -485120,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 10,
+        "NET_STOP": 8
+      },
+      "fees": 91523,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 8,
+          "60": 10
+        },
+        "SELL": {
+          "0": 18
+        }
+      },
+      "funded_dates": 14,
+      "gross": -421925,
+      "negative_dates": 10,
+      "net": -513448,
+      "net_without_best_two": -618520,
+      "peak_risk": 535753,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 2,
+        "ENTRY_NONFILL": 17
+      },
+      "trades": 18,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -185236
+    },
+    "E032|NIFTY|CHOSEN|PROMPT|1": {
+      "best_two": {
+        "2025-09-02": 89809,
+        "2025-10-14": 91053
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": 1330,
+          "trades": 2
+        },
+        "2025": {
+          "net": 185704,
+          "trades": 16
+        },
+        "2026": {
+          "net": -378087,
+          "trades": 15
+        }
+      },
+      "exits": {
+        "H480": 15,
+        "NET_STOP": 16,
+        "NET_TARGET": 2
+      },
+      "fees": 164803,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 33
+        },
+        "SELL": {
+          "0": 33
+        }
+      },
+      "funded_dates": 23,
+      "gross": -26250,
+      "negative_dates": 16,
+      "net": -191053,
+      "net_without_best_two": -371915,
+      "peak_risk": 510415,
+      "positive_dates": 7,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 33,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -134560
+    },
+    "E032|NIFTY|CHOSEN|PROMPT|10": {
+      "best_two": {
+        "2025-08-07": 106639,
+        "2025-10-14": 84307
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": -1046,
+          "trades": 2
+        },
+        "2025": {
+          "net": 102098,
+          "trades": 16
+        },
+        "2026": {
+          "net": -435293,
+          "trades": 15
+        }
+      },
+      "exits": {
+        "H480": 15,
+        "NET_STOP": 17,
+        "NET_TARGET": 1
+      },
+      "fees": 164791,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 33
+        },
+        "SELL": {
+          "0": 33
+        }
+      },
+      "funded_dates": 23,
+      "gross": -169450,
+      "negative_dates": 17,
+      "net": -334241,
+      "net_without_best_two": -525187,
+      "peak_risk": 519188,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 33,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -146255
+    },
+    "E032|NIFTY|CHOSEN|PROMPT|20": {
+      "best_two": {
+        "2025-09-02": 75566,
+        "2025-10-14": 76811
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": -6044,
+          "trades": 2
+        },
+        "2025": {
+          "net": -66150,
+          "trades": 16
+        },
+        "2026": {
+          "net": -524613,
+          "trades": 15
+        }
+      },
+      "exits": {
+        "H480": 13,
+        "NET_STOP": 19,
+        "NET_TARGET": 1
+      },
+      "fees": 164607,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 33
+        },
+        "SELL": {
+          "0": 33
+        }
+      },
+      "funded_dates": 23,
+      "gross": -432200,
+      "negative_dates": 17,
+      "net": -596807,
+      "net_without_best_two": -749184,
+      "peak_risk": 528936,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 33,
+      "unsold": 0,
+      "winners": 8,
+      "worst_day": -159249
+    },
+    "E032|NIFTY|CHOSEN|PROMPT|40": {
+      "best_two": {
+        "2025-09-02": 83791,
+        "2025-10-14": 61818
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": -27148,
+          "trades": 2
+        },
+        "2025": {
+          "net": -441590,
+          "trades": 16
+        },
+        "2026": {
+          "net": -634800,
+          "trades": 15
+        }
+      },
+      "exits": {
+        "H480": 9,
+        "NET_STOP": 23,
+        "NET_TARGET": 1
+      },
+      "fees": 164288,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 33
+        },
+        "SELL": {
+          "0": 33
+        }
+      },
+      "funded_dates": 23,
+      "gross": -939250,
+      "negative_dates": 19,
+      "net": -1103538,
+      "net_without_best_two": -1249147,
+      "peak_risk": 548433,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 33,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -185236
+    },
+    "E032|NIFTY|OPPOSITE|HARD_CEILING|1": {
+      "best_two": {
+        "2026-03-02": 130351,
+        "2026-04-21": 80868
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -4514,
+          "trades": 2
+        },
+        "2025": {
+          "net": -354130,
+          "trades": 16
+        },
+        "2026": {
+          "net": 130662,
+          "trades": 14
+        }
+      },
+      "exits": {
+        "H480": 19,
+        "NET_STOP": 9,
+        "NET_TARGET": 4
+      },
+      "fees": 159182,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 32
+        },
+        "SELL": {
+          "0": 32
+        }
+      },
+      "funded_dates": 23,
+      "gross": -68800,
+      "negative_dates": 14,
+      "net": -227982,
+      "net_without_best_two": -439201,
+      "peak_risk": 301579,
+      "positive_dates": 9,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 32,
+      "unsold": 0,
+      "winners": 13,
+      "worst_day": -134384
+    },
+    "E032|NIFTY|OPPOSITE|HARD_CEILING|10": {
+      "best_two": {
+        "2026-03-02": 118658,
+        "2026-04-21": 69177
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -6636,
+          "trades": 2
+        },
+        "2025": {
+          "net": -392529,
+          "trades": 15
+        },
+        "2026": {
+          "net": 50765,
+          "trades": 14
+        }
+      },
+      "exits": {
+        "H480": 17,
+        "NET_STOP": 11,
+        "NET_TARGET": 3
+      },
+      "fees": 154400,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 29,
+          "60": 2
+        },
+        "SELL": {
+          "0": 31
+        }
+      },
+      "funded_dates": 23,
+      "gross": -194000,
+      "negative_dates": 17,
+      "net": -348400,
+      "net_without_best_two": -536235,
+      "peak_risk": 301579,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 31,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -132523
+    },
+    "E032|NIFTY|OPPOSITE|HARD_CEILING|20": {
+      "best_two": {
+        "2025-11-11": 41638,
+        "2026-03-02": 119295
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -9986,
+          "trades": 1
+        },
+        "2025": {
+          "net": -472525,
+          "trades": 10
+        },
+        "2026": {
+          "net": -102164,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 11,
+        "NET_STOP": 10,
+        "NET_TARGET": 1
+      },
+      "fees": 110600,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20,
+          "60": 2
+        },
+        "SELL": {
+          "0": 22
+        }
+      },
+      "funded_dates": 18,
+      "gross": -474075,
+      "negative_dates": 15,
+      "net": -584675,
+      "net_without_best_two": -745608,
+      "peak_risk": 316574,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+        "ENTRY_NONFILL": 10
+      },
+      "trades": 22,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -171265
+    },
+    "E032|NIFTY|OPPOSITE|HARD_CEILING|40": {
+      "best_two": {
+        "2024-10-03": 0,
+        "2025-09-02": 2906
+      },
+      "buy_intents": 33,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -326379,
+          "trades": 6
+        },
+        "2026": {
+          "net": -475584,
+          "trades": 9
+        }
+      },
+      "exits": {
+        "H480": 9,
+        "NET_STOP": 6
+      },
+      "fees": 75688,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 10,
+          "60": 5
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 15,
+      "gross": -726275,
+      "negative_dates": 14,
+      "net": -801963,
+      "net_without_best_two": -804869,
+      "peak_risk": 301579,
+      "positive_dates": 1,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+        "ENTRY_NONFILL": 18
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -125334
+    },
+    "E032|NIFTY|OPPOSITE|PROMPT|1": {
+      "best_two": {
+        "2026-03-02": 130351,
+        "2026-04-21": 80868
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -4514,
+          "trades": 2
+        },
+        "2025": {
+          "net": -354130,
+          "trades": 16
+        },
+        "2026": {
+          "net": 130662,
+          "trades": 14
+        }
+      },
+      "exits": {
+        "H480": 19,
+        "NET_STOP": 9,
+        "NET_TARGET": 4
+      },
+      "fees": 159182,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 32
+        },
+        "SELL": {
+          "0": 32
+        }
+      },
+      "funded_dates": 23,
+      "gross": -68800,
+      "negative_dates": 14,
+      "net": -227982,
+      "net_without_best_two": -439201,
+      "peak_risk": 301579,
+      "positive_dates": 9,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 32,
+      "unsold": 0,
+      "winners": 13,
+      "worst_day": -134384
+    },
+    "E032|NIFTY|OPPOSITE|PROMPT|10": {
+      "best_two": {
+        "2026-03-02": 118658,
+        "2026-04-21": 69177
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -9012,
+          "trades": 2
+        },
+        "2025": {
+          "net": -405908,
+          "trades": 16
+        },
+        "2026": {
+          "net": 50765,
+          "trades": 14
+        }
+      },
+      "exits": {
+        "H480": 17,
+        "NET_STOP": 12,
+        "NET_TARGET": 3
+      },
+      "fees": 159155,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 32
+        },
+        "SELL": {
+          "0": 32
+        }
+      },
+      "funded_dates": 23,
+      "gross": -205000,
+      "negative_dates": 17,
+      "net": -364155,
+      "net_without_best_two": -551990,
+      "peak_risk": 304505,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 32,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -132523
+    },
+    "E032|NIFTY|OPPOSITE|PROMPT|20": {
+      "best_two": {
+        "2026-02-17": 68217,
+        "2026-03-02": 119295
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -14011,
+          "trades": 2
+        },
+        "2025": {
+          "net": -631828,
+          "trades": 16
+        },
+        "2026": {
+          "net": -59287,
+          "trades": 14
+        }
+      },
+      "exits": {
+        "H480": 13,
+        "NET_STOP": 17,
+        "NET_TARGET": 2
+      },
+      "fees": 158826,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 32
+        },
+        "SELL": {
+          "0": 32
+        }
+      },
+      "funded_dates": 23,
+      "gross": -546300,
+      "negative_dates": 20,
+      "net": -705126,
+      "net_without_best_two": -892638,
+      "peak_risk": 323702,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 32,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -171265
+    },
+    "E032|NIFTY|OPPOSITE|PROMPT|40": {
+      "best_two": {
+        "2026-02-17": 33467,
+        "2026-03-02": 93307
+      },
+      "buy_intents": 32,
+      "by_year": {
+        "2024": {
+          "net": -30122,
+          "trades": 2
+        },
+        "2025": {
+          "net": -776970,
+          "trades": 16
+        },
+        "2026": {
+          "net": -236633,
+          "trades": 14
+        }
+      },
+      "exits": {
+        "H480": 10,
+        "NET_STOP": 20,
+        "NET_TARGET": 2
+      },
+      "fees": 158725,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 32
+        },
+        "SELL": {
+          "0": 32
+        }
+      },
+      "funded_dates": 23,
+      "gross": -885000,
+      "negative_dates": 20,
+      "net": -1043725,
+      "net_without_best_two": -1170499,
+      "peak_risk": 343577,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 32,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -170544
+    },
+    "E032|SENSEX|CHOSEN|HARD_CEILING|1": {
+      "best_two": {
+        "2025-11-13": 66207,
+        "2026-03-12": 199693
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 41445,
+          "trades": 4
+        },
+        "2026": {
+          "net": -337139,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76794,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -218900,
+      "negative_dates": 8,
+      "net": -295694,
+      "net_without_best_two": -561594,
+      "peak_risk": 468338,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -142400
+    },
+    "E032|SENSEX|CHOSEN|HARD_CEILING|10": {
+      "best_two": {
+        "2025-11-13": 62608,
+        "2026-03-12": 197894
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 34247,
+          "trades": 4
+        },
+        "2026": {
+          "net": -356928,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76781,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -245900,
+      "negative_dates": 8,
+      "net": -322681,
+      "net_without_best_two": -583183,
+      "peak_risk": 470136,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -145998
+    },
+    "E032|SENSEX|CHOSEN|HARD_CEILING|20": {
+      "best_two": {
+        "2025-11-13": 58610,
+        "2026-03-12": 195894
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 26252,
+          "trades": 4
+        },
+        "2026": {
+          "net": -378914,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76762,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -275900,
+      "negative_dates": 8,
+      "net": -352662,
+      "net_without_best_two": -607166,
+      "peak_risk": 472135,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -149995
+    },
+    "E032|SENSEX|CHOSEN|HARD_CEILING|40": {
+      "best_two": {
+        "2025-11-13": 50614,
+        "2026-03-12": 191896
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 58666,
+          "trades": 3
+        },
+        "2026": {
+          "net": -331477,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 3,
+        "NET_TARGET": 2
+      },
+      "fees": 67011,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 12,
+          "60": 1
+        },
+        "SELL": {
+          "0": 13
+        }
+      },
+      "funded_dates": 10,
+      "gross": -205800,
+      "negative_dates": 6,
+      "net": -272811,
+      "net_without_best_two": -515321,
+      "peak_risk": 476131,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 3
+      },
+      "trades": 13,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -157988
+    },
+    "E032|SENSEX|CHOSEN|PROMPT|1": {
+      "best_two": {
+        "2025-11-13": 66207,
+        "2026-03-12": 199693
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 41445,
+          "trades": 4
+        },
+        "2026": {
+          "net": -337139,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76794,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -218900,
+      "negative_dates": 8,
+      "net": -295694,
+      "net_without_best_two": -561594,
+      "peak_risk": 468338,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -142400
+    },
+    "E032|SENSEX|CHOSEN|PROMPT|10": {
+      "best_two": {
+        "2025-11-13": 62608,
+        "2026-03-12": 197894
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 34247,
+          "trades": 4
+        },
+        "2026": {
+          "net": -356928,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76781,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -245900,
+      "negative_dates": 8,
+      "net": -322681,
+      "net_without_best_two": -583183,
+      "peak_risk": 471036,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -145998
+    },
+    "E032|SENSEX|CHOSEN|PROMPT|20": {
+      "best_two": {
+        "2025-11-13": 58610,
+        "2026-03-12": 195894
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 26252,
+          "trades": 4
+        },
+        "2026": {
+          "net": -378914,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76762,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -275900,
+      "negative_dates": 8,
+      "net": -352662,
+      "net_without_best_two": -607166,
+      "peak_risk": 474035,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -149995
+    },
+    "E032|SENSEX|CHOSEN|PROMPT|40": {
+      "best_two": {
+        "2025-11-13": 50614,
+        "2026-03-12": 191896
+      },
+      "buy_intents": 16,
+      "by_year": {
+        "2025": {
+          "net": 10259,
+          "trades": 4
+        },
+        "2026": {
+          "net": -422883,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 5,
+        "NET_TARGET": 2
+      },
+      "fees": 76724,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 15
+        },
+        "SELL": {
+          "0": 15
+        }
+      },
+      "funded_dates": 12,
+      "gross": -335900,
+      "negative_dates": 8,
+      "net": -412624,
+      "net_without_best_two": -655134,
+      "peak_risk": 480032,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 15,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -157988
+    },
+    "E032|SENSEX|OPPOSITE|HARD_CEILING|1": {
+      "best_two": {
+        "2026-04-30": 96939,
+        "2026-10-01": 91918
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -180219,
+          "trades": 4
+        },
+        "2026": {
+          "net": -11184,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 9,
+        "NET_STOP": 7,
+        "NET_TARGET": 1
+      },
+      "fees": 85603,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 17
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -105800,
+      "negative_dates": 9,
+      "net": -191403,
+      "net_without_best_two": -380260,
+      "peak_risk": 277933,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -122847
+    },
+    "E032|SENSEX|OPPOSITE|HARD_CEILING|10": {
+      "best_two": {
+        "2026-04-30": 95141,
+        "2026-10-01": 88321
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -187416,
+          "trades": 4
+        },
+        "2026": {
+          "net": -30568,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 9,
+        "NET_STOP": 7,
+        "NET_TARGET": 1
+      },
+      "fees": 85584,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 16,
+          "60": 1
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -132400,
+      "negative_dates": 9,
+      "net": -217984,
+      "net_without_best_two": -401446,
+      "peak_risk": 277933,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -126445
+    },
+    "E032|SENSEX|OPPOSITE|HARD_CEILING|20": {
+      "best_two": {
+        "2026-04-30": 93141,
+        "2026-10-01": 84324
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -195412,
+          "trades": 4
+        },
+        "2026": {
+          "net": -74528,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 8,
+        "NET_TARGET": 1
+      },
+      "fees": 85540,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 16,
+          "60": 1
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -184400,
+      "negative_dates": 9,
+      "net": -269940,
+      "net_without_best_two": -447405,
+      "peak_risk": 277933,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -130442
+    },
+    "E032|SENSEX|OPPOSITE|HARD_CEILING|40": {
+      "best_two": {
+        "2026-04-30": 89145,
+        "2026-10-01": 76328
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -211405,
+          "trades": 4
+        },
+        "2026": {
+          "net": -121703,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 8,
+        "NET_TARGET": 1
+      },
+      "fees": 85508,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 16,
+          "60": 1
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -247600,
+      "negative_dates": 9,
+      "net": -333108,
+      "net_without_best_two": -498581,
+      "peak_risk": 277933,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -138438
+    },
+    "E032|SENSEX|OPPOSITE|PROMPT|1": {
+      "best_two": {
+        "2026-04-30": 96939,
+        "2026-10-01": 91918
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -180219,
+          "trades": 4
+        },
+        "2026": {
+          "net": -11184,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 9,
+        "NET_STOP": 7,
+        "NET_TARGET": 1
+      },
+      "fees": 85603,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 17
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -105800,
+      "negative_dates": 9,
+      "net": -191403,
+      "net_without_best_two": -380260,
+      "peak_risk": 277933,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -122847
+    },
+    "E032|SENSEX|OPPOSITE|PROMPT|10": {
+      "best_two": {
+        "2026-04-30": 95141,
+        "2026-10-01": 88321
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -187416,
+          "trades": 4
+        },
+        "2026": {
+          "net": -34570,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 9,
+        "NET_STOP": 7,
+        "NET_TARGET": 1
+      },
+      "fees": 85586,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 17
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -136400,
+      "negative_dates": 9,
+      "net": -221986,
+      "net_without_best_two": -405448,
+      "peak_risk": 278834,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -126445
+    },
+    "E032|SENSEX|OPPOSITE|PROMPT|20": {
+      "best_two": {
+        "2026-04-30": 93141,
+        "2026-10-01": 84324
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -195412,
+          "trades": 4
+        },
+        "2026": {
+          "net": -78529,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 8,
+        "NET_TARGET": 1
+      },
+      "fees": 85541,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 17
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -188400,
+      "negative_dates": 9,
+      "net": -273941,
+      "net_without_best_two": -451406,
+      "peak_risk": 279834,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -130442
+    },
+    "E032|SENSEX|OPPOSITE|PROMPT|40": {
+      "best_two": {
+        "2026-04-30": 89145,
+        "2026-10-01": 76328
+      },
+      "buy_intents": 17,
+      "by_year": {
+        "2025": {
+          "net": -211405,
+          "trades": 4
+        },
+        "2026": {
+          "net": -125704,
+          "trades": 13
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 8,
+        "NET_TARGET": 1
+      },
+      "fees": 85509,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 17
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 13,
+      "gross": -251600,
+      "negative_dates": 9,
+      "net": -337109,
+      "net_without_best_two": -502582,
+      "peak_risk": 281835,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -138438
+    },
+    "P21|NIFTY|CHOSEN|HARD_CEILING|1": {
+      "best_two": {
+        "2025-06-12": 103389,
+        "2025-09-02": 89809
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": 135767,
+          "trades": 10
+        },
+        "2026": {
+          "net": -329163,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 12,
+        "NET_TARGET": 1
+      },
+      "fees": 104671,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 21
+        },
+        "SELL": {
+          "0": 21
+        }
+      },
+      "funded_dates": 16,
+      "gross": -88725,
+      "negative_dates": 11,
+      "net": -193396,
+      "net_without_best_two": -386594,
+      "peak_risk": 510415,
+      "positive_dates": 5,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 21,
+      "unsold": 0,
+      "winners": 6,
+      "worst_day": -134560
+    },
+    "P21|NIFTY|CHOSEN|HARD_CEILING|10": {
+      "best_two": {
+        "2025-06-12": 96642,
+        "2025-09-02": 83063
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": 89176,
+          "trades": 9
+        },
+        "2026": {
+          "net": -357430,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 11,
+        "NET_TARGET": 1
+      },
+      "fees": 99879,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 16,
+          "60": 4
+        },
+        "SELL": {
+          "0": 20
+        }
+      },
+      "funded_dates": 16,
+      "gross": -168375,
+      "negative_dates": 11,
+      "net": -268254,
+      "net_without_best_two": -447959,
+      "peak_risk": 516262,
+      "positive_dates": 5,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 20,
+      "unsold": 0,
+      "winners": 6,
+      "worst_day": -146255
+    },
+    "P21|NIFTY|CHOSEN|HARD_CEILING|20": {
+      "best_two": {
+        "2025-04-17": 86055,
+        "2025-06-12": 89146
+      },
+      "buy_intents": 22,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": 4133,
+          "trades": 9
+        },
+        "2026": {
+          "net": -363870,
+          "trades": 8
+        }
+      },
+      "exits": {
+        "H480": 6,
+        "NET_STOP": 10,
+        "NET_TARGET": 1
+      },
+      "fees": 85437,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 13,
+          "60": 4
+        },
+        "SELL": {
+          "0": 17
+        }
+      },
+      "funded_dates": 14,
+      "gross": -274300,
+      "negative_dates": 10,
+      "net": -359737,
+      "net_without_best_two": -534938,
+      "peak_risk": 522759,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 3,
+        "ENTRY_NONFILL": 5
+      },
+      "trades": 17,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -159249
+    },
+    "P21|NIFTY|CHOSEN|HARD_CEILING|40": {
+      "best_two": {
+        "2025-04-17": 71061,
+        "2025-06-12": 74153
+      },
+      "buy_intents": 23,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -4819,
+          "trades": 5
+        },
+        "2026": {
+          "net": -385196,
+          "trades": 8
+        }
+      },
+      "exits": {
+        "H480": 5,
+        "NET_STOP": 8
+      },
+      "fees": 65765,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 4,
+          "60": 9
+        },
+        "SELL": {
+          "0": 13
+        }
+      },
+      "funded_dates": 10,
+      "gross": -324250,
+      "negative_dates": 7,
+      "net": -390015,
+      "net_without_best_two": -535229,
+      "peak_risk": 535753,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 2,
+        "ENTRY_NONFILL": 10
+      },
+      "trades": 13,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -185236
+    },
+    "P21|NIFTY|CHOSEN|PROMPT|1": {
+      "best_two": {
+        "2025-06-12": 103389,
+        "2025-09-02": 89809
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": 135767,
+          "trades": 10
+        },
+        "2026": {
+          "net": -329163,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 12,
+        "NET_TARGET": 1
+      },
+      "fees": 104671,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 21
+        },
+        "SELL": {
+          "0": 21
+        }
+      },
+      "funded_dates": 16,
+      "gross": -88725,
+      "negative_dates": 11,
+      "net": -193396,
+      "net_without_best_two": -386594,
+      "peak_risk": 510415,
+      "positive_dates": 5,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 21,
+      "unsold": 0,
+      "winners": 6,
+      "worst_day": -134560
+    },
+    "P21|NIFTY|CHOSEN|PROMPT|10": {
+      "best_two": {
+        "2025-06-12": 96642,
+        "2025-09-02": 83063
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": 74666,
+          "trades": 10
+        },
+        "2026": {
+          "net": -365258,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 12,
+        "NET_TARGET": 1
+      },
+      "fees": 104667,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 21
+        },
+        "SELL": {
+          "0": 21
+        }
+      },
+      "funded_dates": 16,
+      "gross": -185925,
+      "negative_dates": 11,
+      "net": -290592,
+      "net_without_best_two": -470297,
+      "peak_risk": 519188,
+      "positive_dates": 5,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 21,
+      "unsold": 0,
+      "winners": 6,
+      "worst_day": -146255
+    },
+    "P21|NIFTY|CHOSEN|PROMPT|20": {
+      "best_two": {
+        "2025-06-12": 89146,
+        "2025-09-02": 75566
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -48604,
+          "trades": 10
+        },
+        "2026": {
+          "net": -428595,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 6,
+        "NET_STOP": 14,
+        "NET_TARGET": 1
+      },
+      "fees": 104524,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 21
+        },
+        "SELL": {
+          "0": 21
+        }
+      },
+      "funded_dates": 16,
+      "gross": -372675,
+      "negative_dates": 12,
+      "net": -477199,
+      "net_without_best_two": -641911,
+      "peak_risk": 528936,
+      "positive_dates": 4,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 21,
+      "unsold": 0,
+      "winners": 5,
+      "worst_day": -159249
+    },
+    "P21|NIFTY|CHOSEN|PROMPT|40": {
+      "best_two": {
+        "2025-06-12": 74153,
+        "2025-09-02": 83791
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -241594,
+          "trades": 10
+        },
+        "2026": {
+          "net": -501741,
+          "trades": 11
+        }
+      },
+      "exits": {
+        "H480": 4,
+        "NET_STOP": 16,
+        "NET_TARGET": 1
+      },
+      "fees": 104410,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 21
+        },
+        "SELL": {
+          "0": 21
+        }
+      },
+      "funded_dates": 16,
+      "gross": -638925,
+      "negative_dates": 13,
+      "net": -743335,
+      "net_without_best_two": -901279,
+      "peak_risk": 548433,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4
+      },
+      "trades": 21,
+      "unsold": 0,
+      "winners": 4,
+      "worst_day": -185236
+    },
+    "P21|NIFTY|OPPOSITE|HARD_CEILING|1": {
+      "best_two": {
+        "2025-04-17": 74189,
+        "2026-03-02": 130351
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -132043,
+          "trades": 10
+        },
+        "2026": {
+          "net": 113358,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 11,
+        "NET_STOP": 5,
+        "NET_TARGET": 4
+      },
+      "fees": 99610,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20
+        },
+        "SELL": {
+          "0": 20
+        }
+      },
+      "funded_dates": 16,
+      "gross": 80925,
+      "negative_dates": 8,
+      "net": -18685,
+      "net_without_best_two": -223225,
+      "peak_risk": 301579,
+      "positive_dates": 8,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 20,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -86777
+    },
+    "P21|NIFTY|OPPOSITE|HARD_CEILING|10": {
+      "best_two": {
+        "2025-04-17": 64446,
+        "2026-03-02": 118658
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -159919,
+          "trades": 9
+        },
+        "2026": {
+          "net": 56844,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 10,
+        "NET_STOP": 6,
+        "NET_TARGET": 3
+      },
+      "fees": 94825,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 18,
+          "60": 1
+        },
+        "SELL": {
+          "0": 19
+        }
+      },
+      "funded_dates": 15,
+      "gross": -8250,
+      "negative_dates": 9,
+      "net": -103075,
+      "net_without_best_two": -286179,
+      "peak_risk": 301579,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+        "ENTRY_NONFILL": 1
+      },
+      "trades": 19,
+      "unsold": 0,
+      "winners": 7,
+      "worst_day": -93523
+    },
+    "P21|NIFTY|OPPOSITE|HARD_CEILING|20": {
+      "best_two": {
+        "2025-11-11": 41638,
+        "2026-03-02": 119295
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -265590,
+          "trades": 7
+        },
+        "2026": {
+          "net": -70105,
+          "trades": 7
+        }
+      },
+      "exits": {
+        "H480": 7,
+        "NET_STOP": 6,
+        "NET_TARGET": 1
+      },
+      "fees": 70245,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 13,
+          "60": 1
+        },
+        "SELL": {
+          "0": 14
+        }
+      },
+      "funded_dates": 12,
+      "gross": -265450,
+      "negative_dates": 10,
+      "net": -335695,
+      "net_without_best_two": -496628,
+      "peak_risk": 301579,
+      "positive_dates": 2,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5,
+        "ENTRY_NONFILL": 6
+      },
+      "trades": 14,
+      "unsold": 0,
+      "winners": 2,
+      "worst_day": -101020
+    },
+    "P21|NIFTY|OPPOSITE|HARD_CEILING|40": {
+      "best_two": {
+        "2024-10-03": 0,
+        "2025-09-02": 2906
+      },
+      "buy_intents": 21,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -170190,
+          "trades": 4
+        },
+        "2026": {
+          "net": -363991,
+          "trades": 5
+        }
+      },
+      "exits": {
+        "H480": 5,
+        "NET_STOP": 4
+      },
+      "fees": 45156,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 5,
+          "60": 4
+        },
+        "SELL": {
+          "0": 9
+        }
+      },
+      "funded_dates": 9,
+      "gross": -489025,
+      "negative_dates": 8,
+      "net": -534181,
+      "net_without_best_two": -537087,
+      "peak_risk": 301579,
+      "positive_dates": 1,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 4,
+        "ENTRY_NONFILL": 12
+      },
+      "trades": 9,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -125334
+    },
+    "P21|NIFTY|OPPOSITE|PROMPT|1": {
+      "best_two": {
+        "2025-04-17": 74189,
+        "2026-03-02": 130351
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -132043,
+          "trades": 10
+        },
+        "2026": {
+          "net": 113358,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 11,
+        "NET_STOP": 5,
+        "NET_TARGET": 4
+      },
+      "fees": 99610,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20
+        },
+        "SELL": {
+          "0": 20
+        }
+      },
+      "funded_dates": 16,
+      "gross": 80925,
+      "negative_dates": 8,
+      "net": -18685,
+      "net_without_best_two": -223225,
+      "peak_risk": 301579,
+      "positive_dates": 8,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 20,
+      "unsold": 0,
+      "winners": 9,
+      "worst_day": -86777
+    },
+    "P21|NIFTY|OPPOSITE|PROMPT|10": {
+      "best_two": {
+        "2025-04-17": 60694,
+        "2026-03-02": 118658
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -173298,
+          "trades": 10
+        },
+        "2026": {
+          "net": 56844,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 10,
+        "NET_STOP": 7,
+        "NET_TARGET": 3
+      },
+      "fees": 99579,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20
+        },
+        "SELL": {
+          "0": 20
+        }
+      },
+      "funded_dates": 16,
+      "gross": -16875,
+      "negative_dates": 10,
+      "net": -116454,
+      "net_without_best_two": -295806,
+      "peak_risk": 304505,
+      "positive_dates": 6,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 20,
+      "unsold": 0,
+      "winners": 7,
+      "worst_day": -93523
+    },
+    "P21|NIFTY|OPPOSITE|PROMPT|20": {
+      "best_two": {
+        "2026-02-17": 68217,
+        "2026-03-02": 119295
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -348247,
+          "trades": 10
+        },
+        "2026": {
+          "net": -27228,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 8,
+        "NET_STOP": 10,
+        "NET_TARGET": 2
+      },
+      "fees": 99300,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20
+        },
+        "SELL": {
+          "0": 20
+        }
+      },
+      "funded_dates": 16,
+      "gross": -276175,
+      "negative_dates": 13,
+      "net": -375475,
+      "net_without_best_two": -562987,
+      "peak_risk": 307756,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 20,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -101020
+    },
+    "P21|NIFTY|OPPOSITE|PROMPT|40": {
+      "best_two": {
+        "2026-02-17": 33467,
+        "2026-03-02": 93307
+      },
+      "buy_intents": 20,
+      "by_year": {
+        "2024": {
+          "net": 0,
+          "trades": 0
+        },
+        "2025": {
+          "net": -425527,
+          "trades": 10
+        },
+        "2026": {
+          "net": -152611,
+          "trades": 10
+        }
+      },
+      "exits": {
+        "H480": 6,
+        "NET_STOP": 12,
+        "NET_TARGET": 2
+      },
+      "fees": 99263,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 20
+        },
+        "SELL": {
+          "0": 20
+        }
+      },
+      "funded_dates": 16,
+      "gross": -478875,
+      "negative_dates": 13,
+      "net": -578138,
+      "net_without_best_two": -704912,
+      "peak_risk": 314259,
+      "positive_dates": 3,
+      "refused": {
+        "BUSY_COOLDOWN_OR_PRIOR_ANCHOR": 5
+      },
+      "trades": 20,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -99820
+    },
+    "P21|SENSEX|CHOSEN|HARD_CEILING|1": {
+      "best_two": {
+        "2025-10-09": 43544,
+        "2026-05-27": 23433
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": 29481,
+          "trades": 5
+        },
+        "2026": {
+          "net": 13776,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 2,
+        "NET_STOP": 2,
+        "NET_TARGET": 3
+      },
+      "fees": 33643,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 76900,
+      "negative_dates": 3,
+      "net": 43257,
+      "net_without_best_two": -23720,
+      "peak_risk": 63244,
+      "positive_dates": 3,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -27458
+    },
+    "P21|SENSEX|CHOSEN|HARD_CEILING|10": {
+      "best_two": {
+        "2025-10-09": 41745,
+        "2026-05-27": 21634
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": 20484,
+          "trades": 5
+        },
+        "2026": {
+          "net": 10177,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 2,
+        "NET_STOP": 2,
+        "NET_TARGET": 3
+      },
+      "fees": 33639,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 64300,
+      "negative_dates": 3,
+      "net": 30661,
+      "net_without_best_two": -32718,
+      "peak_risk": 63244,
+      "positive_dates": 3,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -29257
+    },
+    "P21|SENSEX|CHOSEN|HARD_CEILING|20": {
+      "best_two": {
+        "2025-10-09": 39746,
+        "2026-05-27": 44488
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": 3041,
+          "trades": 5
+        },
+        "2026": {
+          "net": 34727,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 2,
+        "NET_STOP": 3,
+        "NET_TARGET": 2
+      },
+      "fees": 33632,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 6,
+          "60": 1
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 71400,
+      "negative_dates": 4,
+      "net": 37768,
+      "net_without_best_two": -46466,
+      "peak_risk": 63244,
+      "positive_dates": 2,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 2,
+      "worst_day": -14894
+    },
+    "P21|SENSEX|CHOSEN|HARD_CEILING|40": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-05": 0
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -34031,
+          "trades": 3
+        },
+        "2026": {
+          "net": 0,
+          "trades": 0
+        }
+      },
+      "exits": {
+        "H480": 1,
+        "NET_STOP": 2
+      },
+      "fees": 14331,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 2,
+          "60": 1
+        },
+        "SELL": {
+          "0": 3
+        }
+      },
+      "funded_dates": 3,
+      "gross": -19700,
+      "negative_dates": 3,
+      "net": -34031,
+      "net_without_best_two": -34031,
+      "peak_risk": 63244,
+      "positive_dates": 0,
+      "refused": {
+        "ENTRY_NONFILL": 4
+      },
+      "trades": 3,
+      "unsold": 0,
+      "winners": 0,
+      "worst_day": -16264
+    },
+    "P21|SENSEX|CHOSEN|PROMPT|1": {
+      "best_two": {
+        "2025-10-09": 43544,
+        "2026-05-27": 23433
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": 29481,
+          "trades": 5
+        },
+        "2026": {
+          "net": 13776,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 2,
+        "NET_STOP": 2,
+        "NET_TARGET": 3
+      },
+      "fees": 33643,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 76900,
+      "negative_dates": 3,
+      "net": 43257,
+      "net_without_best_two": -23720,
+      "peak_risk": 63244,
+      "positive_dates": 3,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -27458
+    },
+    "P21|SENSEX|CHOSEN|PROMPT|10": {
+      "best_two": {
+        "2025-10-09": 41745,
+        "2026-05-27": 21634
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": 20484,
+          "trades": 5
+        },
+        "2026": {
+          "net": 10177,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 2,
+        "NET_STOP": 2,
+        "NET_TARGET": 3
+      },
+      "fees": 33639,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 64300,
+      "negative_dates": 3,
+      "net": 30661,
+      "net_without_best_two": -32718,
+      "peak_risk": 64145,
+      "positive_dates": 3,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 3,
+      "worst_day": -29257
+    },
+    "P21|SENSEX|CHOSEN|PROMPT|20": {
+      "best_two": {
+        "2025-10-09": 39746,
+        "2026-05-27": 44488
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -18670,
+          "trades": 5
+        },
+        "2026": {
+          "net": 34727,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 2,
+        "NET_STOP": 3,
+        "NET_TARGET": 2
+      },
+      "fees": 33643,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 49700,
+      "negative_dates": 4,
+      "net": 16057,
+      "net_without_best_two": -68177,
+      "peak_risk": 65145,
+      "positive_dates": 2,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 2,
+      "worst_day": -31256
+    },
+    "P21|SENSEX|CHOSEN|PROMPT|40": {
+      "best_two": {
+        "2025-10-09": 35749,
+        "2026-05-27": 40491
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -39059,
+          "trades": 5
+        },
+        "2026": {
+          "net": 28230,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 1,
+        "NET_STOP": 4,
+        "NET_TARGET": 2
+      },
+      "fees": 33629,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": 22800,
+      "negative_dates": 4,
+      "net": -10829,
+      "net_without_best_two": -87069,
+      "peak_risk": 67146,
+      "positive_dates": 2,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 2,
+      "worst_day": -35255
+    },
+    "P21|SENSEX|OPPOSITE|HARD_CEILING|1": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 36810
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -125948,
+          "trades": 5
+        },
+        "2026": {
+          "net": -68491,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 1,
+        "NET_STOP": 5,
+        "NET_TARGET": 1
+      },
+      "fees": 33939,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -160500,
+      "negative_dates": 5,
+      "net": -194439,
+      "net_without_best_two": -231249,
+      "peak_risk": 181240,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -92442
+    },
+    "P21|SENSEX|OPPOSITE|HARD_CEILING|10": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 35011
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -134943,
+          "trades": 5
+        },
+        "2026": {
+          "net": -72089,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 1,
+        "NET_STOP": 5,
+        "NET_TARGET": 1
+      },
+      "fees": 33932,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -173100,
+      "negative_dates": 5,
+      "net": -207032,
+      "net_without_best_two": -242043,
+      "peak_risk": 183040,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -96040
+    },
+    "P21|SENSEX|OPPOSITE|HARD_CEILING|20": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 41999
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -133955,
+          "trades": 5
+        },
+        "2026": {
+          "net": -71594,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "NET_STOP": 6,
+        "NET_TARGET": 1
+      },
+      "fees": 33949,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -171600,
+      "negative_dates": 5,
+      "net": -205549,
+      "net_without_best_two": -247548,
+      "peak_risk": 185039,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -100039
+    },
+    "P21|SENSEX|OPPOSITE|HARD_CEILING|40": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 38002
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -132569,
+          "trades": 5
+        },
+        "2026": {
+          "net": -75394,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "NET_STOP": 6,
+        "NET_TARGET": 1
+      },
+      "fees": 33963,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 6,
+          "60": 1
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -174000,
+      "negative_dates": 5,
+      "net": -207963,
+      "net_without_best_two": -245965,
+      "peak_risk": 182446,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -87662
+    },
+    "P21|SENSEX|OPPOSITE|PROMPT|1": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 36810
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -125948,
+          "trades": 5
+        },
+        "2026": {
+          "net": -68491,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 1,
+        "NET_STOP": 5,
+        "NET_TARGET": 1
+      },
+      "fees": 33939,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -160500,
+      "negative_dates": 5,
+      "net": -194439,
+      "net_without_best_two": -231249,
+      "peak_risk": 181240,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -92442
+    },
+    "P21|SENSEX|OPPOSITE|PROMPT|10": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 35011
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -134943,
+          "trades": 5
+        },
+        "2026": {
+          "net": -72089,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "H480": 1,
+        "NET_STOP": 5,
+        "NET_TARGET": 1
+      },
+      "fees": 33932,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -173100,
+      "negative_dates": 5,
+      "net": -207032,
+      "net_without_best_two": -242043,
+      "peak_risk": 183940,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -96040
+    },
+    "P21|SENSEX|OPPOSITE|PROMPT|20": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 41999
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -133955,
+          "trades": 5
+        },
+        "2026": {
+          "net": -71594,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "NET_STOP": 6,
+        "NET_TARGET": 1
+      },
+      "fees": 33949,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -171600,
+      "negative_dates": 5,
+      "net": -205549,
+      "net_without_best_two": -247548,
+      "peak_risk": 186940,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -100039
+    },
+    "P21|SENSEX|OPPOSITE|PROMPT|40": {
+      "best_two": {
+        "2025-07-29": 0,
+        "2025-08-19": 38002
+      },
+      "buy_intents": 7,
+      "by_year": {
+        "2025": {
+          "net": -133570,
+          "trades": 5
+        },
+        "2026": {
+          "net": -75394,
+          "trades": 2
+        }
+      },
+      "exits": {
+        "NET_STOP": 6,
+        "NET_TARGET": 1
+      },
+      "fees": 33964,
+      "fill_lag_seconds": {
+        "BUY": {
+          "0": 7
+        },
+        "SELL": {
+          "0": 7
+        }
+      },
+      "funded_dates": 6,
+      "gross": -175000,
+      "negative_dates": 5,
+      "net": -208964,
+      "net_without_best_two": -246966,
+      "peak_risk": 186347,
+      "positive_dates": 1,
+      "refused": {},
+      "trades": 7,
+      "unsold": 0,
+      "winners": 1,
+      "worst_day": -87662
+    }
+  },
+  "timing_note": "The filled open is the first trade of the minute and can precede a real order's arrival",
+  "units": "paise; sums of separate one-day books",
+  "verdicts": {
+    "CROSS|SENSEX": {
+      "checks": {
+        "every_year_positive": true,
+        "net_positive": true,
+        "without_best_two_positive": false
+      },
+      "hard_ceiling_lane_would_give": "FAIL",
+      "verdict": "FAIL"
+    },
+    "E032|NIFTY": {
+      "checks": {
+        "every_year_positive": false,
+        "net_positive": false,
+        "without_best_two_positive": false
+      },
+      "hard_ceiling_lane_would_give": "FAIL",
+      "verdict": "FAIL"
+    },
+    "E032|SENSEX": {
+      "checks": {
+        "every_year_positive": false,
+        "net_positive": false,
+        "without_best_two_positive": false
+      },
+      "hard_ceiling_lane_would_give": "FAIL",
+      "verdict": "FAIL"
+    },
+    "P21|NIFTY": {
+      "checks": {
+        "every_year_positive": false,
+        "net_positive": false,
+        "without_best_two_positive": false
+      },
+      "hard_ceiling_lane_would_give": "FAIL",
+      "verdict": "FAIL"
+    },
+    "P21|SENSEX": {
+      "funded_dates": 6,
+      "hard_ceiling_lane_would_give": "UNDERPOWERED",
+      "trades": 7,
+      "verdict": "UNDERPOWERED"
+    }
+  }
+}

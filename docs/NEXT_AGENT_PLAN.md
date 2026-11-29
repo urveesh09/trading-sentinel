@@ -1,3 +1,8 @@
+<!-- PROMPT_FILL_RESULTS -->
+## SENSEX prompt-fill re-test: results (2026-11-29, Dev only)
+
+[Report](research/simulation/2026-11-29-expiry-sensex-open/REPORT.md): **no arm passes** at 20 ticks. SENSEX CROSS +Rs 4,357, both years positive, -Rs 684 without its two best days. E03.2 and P21 lose, and the earlier positive NIFTY books depended on the 60 s delay. Separate rebuild: 5,456 books, 0 mismatches. Validator pending. Trade prints, exposed dates; nothing live, pushed or deployed.
+
 <!-- PROMPT_FILL_FREEZE -->
 ## SENSEX prompt-fill re-test: method frozen (2026-11-29, Dev only)
 
