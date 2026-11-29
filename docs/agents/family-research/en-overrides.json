@@ -1,0 +1,68 @@
+{
+ "EN584": {
+  "tag": "NEGATIVE",
+  "what": "EN584–EN593: planning slice",
+  "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PLAN.md",
+  "result": "EN584 | Matched diagnostic. E03.2 ₹3,750.05, P21 ₹2,203.57 on the same one-lot book. All 18 P21 purchases match an E03.2 trade. Both books are negative in 2026 and negative excluding their two best dates. SENSEX normalized…",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md"
+ },
+ "EN604": {
+  "tag": "MECHANICS",
+  "result": "Bounded cache pass after correction: the first date-order comparison used silent dates and could not fail; signalling replacement passed. Older cache users unaudited.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN604.md",
+  "what": "EN604 — Quarantine the cache hazard and audit the references we will reuse",
+  "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md"
+ },
+ "EN605": {
+  "tag": "NOT_TESTED",
+  "result": "Counts only: NIFTY two-phase 8 cues on 5 dates; three phases and SENSEX phases support blocked. All 39 cues rebuild from truncated raw rows.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN605.md"
+ },
+ "EN606": {
+  "tag": "NEGATIVE",
+  "result": "NIFTY two-phase entries lose: -2,743.11 normal / -3,346.96 strict on 4 trades, 3 dates. Rejected.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/REPORT.md"
+ },
+ "EN607": {
+  "tag": "NEGATIVE",
+  "result": "No delay rescue. 1,356.88 of the 1,478.75 consensus shortfall (normal) came from waiting; within-date labels look ordinary.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/ENTRY_CASES.md"
+ },
+ "EN608": {
+  "tag": "MIXED",
+  "result": "SENSEX CROSS without the 1,250 source limit: 89 trades, +9,537.92 normal but -4,941.22 strict. The 84 added trades lose before fees under strict. Unqualified.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/CROSS_ATTRIBUTION.md"
+ },
+ "EN609": {
+  "tag": "MIXED",
+  "result": "Chosen side beats the opposite in every group on exposed dates; full strict book still loses. Not a filter or side-flip rule.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/CROSS_ATTRIBUTION.md"
+ },
+ "EN610": {
+  "tag": "NOT_TESTED",
+  "result": "Afternoon observation registered with zero observations; no collector or intake program.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN610.md"
+ },
+ "EN611": {
+  "tag": "ALIAS",
+  "result": "Alias of the normalized E03 book: all 25 P21 cues are among E03 37. Extra entries lose without two best dates. Native integration not built.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN611.md"
+ },
+ "EN612": {
+  "tag": "NOT_TESTED",
+  "result": "Not opened: no auxiliary passed the registered gate; no combined wallet run.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN612.md"
+ },
+ "EN613": {
+  "tag": "NOT_TESTED",
+  "result": "Not opened: depends on EN612; no continuous cash path.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN613.md",
+  "what": "EN613 — Do auxiliary profits actually rebuild usable capital?",
+  "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md"
+ },
+ "EN614": {
+  "tag": "NEGATIVE",
+  "result": "Opposite-premium veto: NET activation limited (1 cue); EACH rejected, +6,587.75 normal / -7,194.11 strict; removed trades were profitable on net.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN614.md"
+ }
+}

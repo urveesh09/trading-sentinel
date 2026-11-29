@@ -1,3 +1,8 @@
+<!-- EN604_614_DELIVERY -->
+## EN604–614 delivered: no successor qualifies; validation pending
+
+[Report](research/simulation/2026-11-29-expiry-en604/REPORT.md). All supported stages are developed and tested. SENSEX CROSS activity is capped by its in-source ₹1,250 limit; removing it only adds 84 trades that earn with next-open fills and lose when never buying below the signal price. NIFTY phases and the EN614 veto rejected; EN611 aliases E03; EN610 has zero observations; EN612/613 not opened. Gates: 52 engine + 13 + 5 + 11 study tests, both freezes unchanged, 4,832 books rebuilt with 0 mismatches. No external validator. Research and registry-builder changes only (new `en-overrides.json`); runtime, engine, settings and Production unchanged; Dev only, not pushed or deployed. Remaining work is the owner's: SENSEX buy-price evidence, an EN610 intake program, validation.
+
 <!-- EN614_RESULT -->
 ## EN614 outcome recorded: rejected sensitivity
 

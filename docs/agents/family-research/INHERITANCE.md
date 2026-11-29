@@ -1,3 +1,11 @@
+## EN604–EN614 completed (2026-11-29, validation pending)
+
+[Report](../../research/simulation/2026-11-29-expiry-en604/REPORT.md). Reuse [recompute604.py](../../research/simulation/2026-11-29-expiry-en604/recompute604.py) to rebuild
+books of this shape from raw rows, and the truncation pattern in
+[check_cross.py](../../research/simulation/2026-11-29-expiry-en604/check_cross.py) for minute sources. Read
+[cache impact](../../research/simulation/2026-11-29-expiry-en604/CACHE_IMPACT.md) before reusing research signals. The
+owner-stop handovers are history.
+
 ## EN604–EN613 proposal after the inactivity results
 
 Read the [new proposal](../../research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md)

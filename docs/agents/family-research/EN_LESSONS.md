@@ -1,3 +1,14 @@
+## EN604–EN614 results (2026-11-29)
+
+[Report](../../research/simulation/2026-11-29-expiry-en604/REPORT.md). Do not repeat without a new premise or new evidence:
+two-phase agreement (waiting cost more than it selected), fixed entry delays,
+the opposite-premium veto (it removed profitable trades on net), flipping
+CROSS's side, or choosing 2025. More SENSEX filters cannot settle the CROSS
+question: its sign changes only with the assumed buy price, so the next
+evidence is executable asks at the frozen cue times. Method: an isolation or
+prefix check must show non-empty cases, or it can pass without testing
+anything. EN604's first one compared all-zero arrays.
+
 ## Next EN604–EN613 proposal: use the actual new premises
 
 [Plan](../../research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md),

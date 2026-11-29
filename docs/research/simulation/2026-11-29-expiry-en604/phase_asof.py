@@ -69,6 +69,16 @@ def episodes(stream, minimum):
     return cues, log
 
 
+def source_rows(native, end):
+    """Coverage and newest actual source second of the voting bin [end-60, end), per series."""
+    out = {}
+    for kind in ("index", "future"):
+        seconds = [s for s in native[kind]["rows"] if end - LIFE <= s < end]
+        out[kind + "_rows"] = len(seconds)
+        out[kind + "_last_source_second"] = max(seconds, default=None)
+    return out
+
+
 def comparable(cues, mine):
     return [(c["clock"], c["side"], c["spot"], c["episode_start"],
              [v["phase"] for v in c["voters"]] if mine else c["phases"]) for c in cues]
@@ -95,14 +105,25 @@ def run():
                 if not all(v["available"] <= cue["clock"] and v["available"] == v["feature_end"] + 1
                            and cue["clock"] - v["feature_end"] <= LIFE for v in cue["voters"]):
                     raise ValueError("A vote was unavailable or stale " + key)
+                for voter in cue["voters"]:
+                    voter.update(source_rows(native, voter["feature_end"]))
+                    if not voter["index_rows"] or not voter["future_rows"]:
+                        raise ValueError("A vote rests on a bin with no source row " + key)
             fates[minimum].update(e["fate"] for e in log)
             row[f"PHASE{minimum}"] = cues
             checked += len(cues)
         out[key] = row
+    voters = [v for row in out.values() for cues in row.values() for c in cues for v in c["voters"]]
+    coverage = {name: dict(minimum_rows=min(v[name + "_rows"] for v in voters),
+                           bins_below_60_rows=sum(v[name + "_rows"] < LIFE for v in voters),
+                           oldest_last_row_seconds_before_bin_end=max(
+                               v["feature_end"] - v[name + "_last_source_second"] for v in voters))
+                for name in ("index", "future")}
     return dict(family="EN605", scope="Vote availability and second episode machine; no money",
+                votes=len(voters), vote_bin_coverage=coverage,
                 sessions=out, dates=len(out), cues_matched=checked,
                 episode_fates={f"PHASE{k}": dict(v) for k, v in fates.items()},
-                availability_lag_seconds=1, coverage_rule="EN597: a bin needs the declared observed seconds",
+                availability_lag_seconds=1, coverage_rule="As EN597: a bin exists with at least one native row; there is no per-bin minimum",
                 limit="Observed one-second trade bins; not quote freshness or receipt times",
                 source_counts_sha256=S.digest(S.HERE / "EN605-results.json"))
 
@@ -111,3 +132,4 @@ if __name__ == "__main__":
     value = run()
     S.result(S.HERE / sys.argv[1], value)
     print("dates", value["dates"], "cues matched", value["cues_matched"], value["episode_fates"])
+    print("votes", value["votes"], value["vote_bin_coverage"])

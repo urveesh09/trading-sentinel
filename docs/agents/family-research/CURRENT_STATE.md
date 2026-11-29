@@ -1,3 +1,16 @@
+## Latest tester handoff: EN604–EN614 completed (validator not run)
+
+[Report](../../research/simulation/2026-11-29-expiry-en604/REPORT.md) and [checkpoint](../../research/simulation/2026-11-29-expiry-en604/CHECKPOINT.md). No successor
+qualifies. SENSEX CROSS activity is limited by its in-source Rs 1,250 cap;
+the 84 added trades earn +Rs 7,428 with next-open fills and lose Rs 6,567
+when never buying below the signal price. NIFTY two-phase entries and the
+EN614 veto are rejected; EN611 is an alias of E03; EN610 has zero
+observations; EN612/613 were not opened. EN604's first isolation check was
+vacuous and was replaced. Money and cues were rebuilt by a second
+implementation; there is no external validator verdict. Next: owner's choice,
+recommended executable SENSEX buy-price evidence. The planning sections below
+are superseded for results.
+
 ## Latest planner handoff: EN604–EN613 paid entry coverage (not scored)
 
 [Proposal](../../research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md)

@@ -184,7 +184,7 @@
   "result": "EN17/EN51/EN52/EN59 bought pairs | Movement is not enough when decay/costs precede the move; dropping the losing leg isn't a free recovery. | EN428 needs whole-pair affordability, conditional net labels and non-atomic leg…",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 9
+  "mention_files": 10
  },
  {
   "id": "EN18",
@@ -1768,7 +1768,7 @@
   "result": "EN161–EN170:80 predeclared proposed cells, no financial score, no nomination.",
   "result_source": "docs/research/simulation/2026-11-21-expiry-failure-audit-en161/STATUS.md",
   "first_folder": "2026-11-21-expiry-en161",
-  "mention_files": 18
+  "mention_files": 19
  },
  {
   "id": "EN162",
@@ -1812,7 +1812,7 @@
   "result": "EN165 option breadth | The highest-wallet variation still loses34441.39 across339 independent trades,16605.39 fees; gross is already−17836.00. It loses every year and does worse than its random-side and random-time controls.…",
   "result_source": "docs/research/simulation/2026-11-21-expiry-en161/LESSONS14.md",
   "first_folder": "2026-11-21-expiry-en161",
-  "mention_files": 7
+  "mention_files": 8
  },
  {
   "id": "EN166",
@@ -1823,7 +1823,7 @@
   "result": "EN166 strike approach | Best-wallet variation loses13204.12 over56 independent trades, only8 winners. Gross−10468.25 before fees; random affordable strikes are less bad. Being near a convex payoff point does not identify a…",
   "result_source": "docs/research/simulation/2026-11-21-expiry-en161/LESSONS14.md",
   "first_folder": "2026-11-21-expiry-en161",
-  "mention_files": 14
+  "mention_files": 15
  },
  {
   "id": "EN167",
@@ -6421,7 +6421,7 @@
   "result": "EN584 | Matched diagnostic. E03.2 ₹3,750.05, P21 ₹2,203.57 on the same one-lot book. All 18 P21 purchases match an E03.2 trade. Both books are negative in 2026 and negative excluding their two best dates. SENSEX normalized…",
   "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
   "first_folder": "2026-11-29-expiry-en584",
-  "mention_files": 31
+  "mention_files": 37
  },
  {
   "id": "EN585",
@@ -6531,7 +6531,7 @@
   "result": "EN594 whole-expiry activity map and synthetic tests",
   "result_source": "commit fd7ed9d9 (2026-11-29)",
   "first_folder": "2026-11-29-expiry-en594",
-  "mention_files": 19
+  "mention_files": 20
  },
  {
   "id": "EN595",
@@ -6553,7 +6553,7 @@
   "result": "EN596 hidden gates, SENSEX cost ceiling and cache hazard",
   "result_source": "commit 605cab46 (2026-11-29)",
   "first_folder": "2026-11-29-expiry-en594",
-  "mention_files": 11
+  "mention_files": 12
  },
  {
   "id": "EN597",
@@ -6608,7 +6608,7 @@
   "result": "EN601 paid coverage | Done from frozen books | Neither route pays dependably",
   "result_source": "docs/research/simulation/2026-11-29-expiry-en594/REPORT.md",
   "first_folder": "2026-11-29-expiry-en594",
-  "mention_files": 9
+  "mention_files": 10
  },
  {
   "id": "EN602",
@@ -6630,116 +6630,127 @@
   "result": "EN603 synthetic checks show how a fallback displaces parent trades",
   "result_source": "commit acb09085 (2026-11-29)",
   "first_folder": "2026-11-29-expiry-en594",
-  "mention_files": 13
+  "mention_files": 14
  },
  {
   "id": "EN604",
   "number": 604,
-  "tag": "NO_RESULT_LINE",
+  "tag": "MECHANICS",
   "what": "EN604 — Quarantine the cache hazard and audit the references we will reuse",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 7
+  "result": "Bounded cache pass after correction: the first date-order comparison used silent dates and could not fail; signalling replacement passed. Older cache users unaudited.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN604.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 24
  },
  {
   "id": "EN605",
   "number": 605,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NOT_TESTED",
   "what": "EN605 — Reconstruct phase agreement as information available now",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 4
+  "result": "Counts only: NIFTY two-phase 8 cues on 5 dates; three phases and SENSEX phases support blocked. All 39 cues rebuild from truncated raw rows.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN605.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 12
  },
  {
   "id": "EN606",
   "number": 606,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN606 — Price additional phase-supported entries, not the richest clock",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 3
+  "result": "NIFTY two-phase entries lose: -2,743.11 normal / -3,346.96 strict on 4 trades, 3 dates. Rejected.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 11
  },
  {
   "id": "EN607",
   "number": 607,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN607 — Is consensus information, or only fewer/later entries?",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 1
+  "result": "No delay rescue. 1,356.88 of the 1,478.75 consensus shortfall (normal) came from waiting; within-date labels look ordinary.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/ENTRY_CASES.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 10
  },
  {
   "id": "EN608",
   "number": 608,
-  "tag": "NO_RESULT_LINE",
+  "tag": "MIXED",
   "what": "EN608 — SENSEX CROSS with economics in the wallet, not a legacy source cap",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 3
+  "result": "SENSEX CROSS without the 1,250 source limit: 89 trades, +9,537.92 normal but -4,941.22 strict. The 84 added trades lose before fees under strict. Unqualified.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/CROSS_ATTRIBUTION.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 13
  },
  {
   "id": "EN609",
   "number": 609,
-  "tag": "NO_RESULT_LINE",
+  "tag": "MIXED",
   "what": "EN609 — Does expanded CROSS predict direction after its actual costs?",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 1
+  "result": "Chosen side beats the opposite in every group on exposed dates; full strict book still loses. Not a filter or side-flip rule.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/CROSS_ATTRIBUTION.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 9
  },
  {
   "id": "EN610",
   "number": 610,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NOT_TESTED",
   "what": "EN610 — Lock the midday hypothesis before the next unseen expiry",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 3
+  "result": "Afternoon observation registered with zero observations; no collector or intake program.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN610.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 11
  },
  {
   "id": "EN611",
   "number": 611,
-  "tag": "NO_RESULT_LINE",
+  "tag": "ALIAS",
   "what": "EN611 — Existing E03 candidates omitted by P21: source versus management",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 4
+  "result": "Alias of the normalized E03 book: all 25 P21 cues are among E03 37. Extra entries lose without two best dates. Native integration not built.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN611.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 14
  },
  {
   "id": "EN612",
   "number": 612,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NOT_TESTED",
   "what": "EN612 — Causal fallback admission and real parent competition",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 3
+  "result": "Not opened: no auxiliary passed the registered gate; no combined wallet run.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN612.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 12
  },
  {
   "id": "EN613",
   "number": 613,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NOT_TESTED",
   "what": "EN613 — Do auxiliary profits actually rebuild usable capital?",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en604-plan",
-  "mention_files": 4
+  "result": "Not opened: depends on EN612; no continuous cash path.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN613.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 8
+ },
+ {
+  "id": "EN614",
+  "number": 614,
+  "tag": "NEGATIVE",
+  "what": "EN614 conditional learning slot: source-specific opposite-leg response",
+  "what_source": "docs/research/simulation/2026-11-29-expiry-en604/EN614-plan.md",
+  "result": "Opposite-premium veto: NET activation limited (1 cue); EACH rejected, +6,587.75 normal / -7,194.11 strict; removed trades were profitable on net.",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en604/EN614.md",
+  "first_folder": "2026-11-29-expiry-en604",
+  "mention_files": 13
  }
 ]
