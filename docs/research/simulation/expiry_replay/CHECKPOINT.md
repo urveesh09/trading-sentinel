@@ -152,3 +152,13 @@ Opt-in `entry_period`/`entry_phase` separates causal source decisions from
 unchanged native option management.52 shared tests pass. Default parity:
 24 archived books,256 orders;401 raw chunks/158,831 packets. No live changes.
 See the study at `../2026-11-29-expiry-en604` and its A1 afternoon scope.
+# Prompt-fill switch (2026-11-29, Dev only)
+
+Opt-in `BarRules.fill_at_decision_open` (needs `delay=0`) lets the bar starting at
+the decision fill a buy or sale; `audit_bars` checks the same rule on its own.
+Default unchanged: 58 shared tests pass; parity 24 books/256 orders; raw parity
+401 chunks/158,831 packets; and with the switch off 2,432 EN584 books (1,376
+orders) and 3,824 EN604 money books (7,264 orders) reproduce exactly. Freezes
+that hash the old `bar_replay.py`/`audit.py` bytes (EN564, 574, 582, 584, 594,
+604 among them) now fail their file check; run those checks on the files at
+`668f7a3f`. No old freeze or receipt was edited. Not independently validated.

@@ -195,6 +195,8 @@ def audit_bars(tape, settings, rules, row):
     records = stressed or getattr(tape, "record_decision_close", False)
     require(not records or rules.feature_seconds == tape.spec.native_seconds,
             "Decision closes need native-width feature bars")
+    prompt = rules.fill_at_decision_open
+    require(not prompt or settings.delay == 0, "A decision-open fill models no order delay")
     for attempt in row["trace"]:
         token, clock = attempt["token"], attempt["decision"]
         if records:
@@ -221,7 +223,7 @@ def audit_bars(tape, settings, rules, row):
             last = attempt["ttl"] if buy else cal.last_sale
             expected = None
             for index, bar in tape.openings(token, arrival, last):
-                if bar.start <= decision:
+                if bar.start < decision or (bar.start == decision and not prompt):
                     continue
                 raw_ticks = Decimal(str(bar.open)) * 100 / tick
                 rounding = ROUND_CEILING if buy else ROUND_FLOOR

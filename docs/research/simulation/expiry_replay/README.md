@@ -1,5 +1,21 @@
 # Shared offline expiry replay
 
+## Read first: when a trade-bar order fills
+
+By default a trade-bar buy or sale takes the open of a bar that starts **after**
+the decision. On a 60-second tape with decisions on the minute this is a full 60
+seconds later, for entries, stops, targets and timed exits. The delay setting of
+0.25 or 3 seconds does not change that. Count `proxy_open - decision` in saved
+orders before reading any fill stress.
+
+`BarRules(..., fill_at_decision_open=True)` is the opt-in prompt proxy: the bar
+starting at the decision second may fill, with the usual outward rounding and
+adverse ticks. It requires `delay=0`. That first trade can come before a real
+order arrives, so it is an optimistic timing assumption, not an achievable
+price. Check the tape's bars are stamped at their start, and that the signal
+uses nothing from the filling bar, before using it. Defaults are unchanged:
+with the switch off, 2,432 EN584 books and 3,824 EN604 books reproduce exactly.
+
 ## Opt-in external entry clock (EN604–613)
 
 `simulate(..., period=60, entry_period=10, entry_phase=1)` admits a causal

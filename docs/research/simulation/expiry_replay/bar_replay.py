@@ -15,12 +15,23 @@ class BarRules:
     full_bins: bool = True
     # Opt-in buy stress: never fill better than the decision close plus slippage.
     no_better_than_last: bool = False
+    # Opt-in prompt proxy: buys and sells may take the open of the bar that starts
+    # at the decision. That first trade can come before a real order arrives, so it
+    # needs zero modeled delay. The default waits for a strictly later bar.
+    fill_at_decision_open: bool = False
 
     def __post_init__(self):
         if type(self.slippage_ticks) is not int or self.slippage_ticks < 1 or type(self.full_bins) is not bool:
             raise ValueError("Bar proxies need one or more slippage ticks and a coverage rule")
         if type(self.no_better_than_last) is not bool:
             raise ValueError("The no-better-than-last-print rule is on or off")
+        if type(self.fill_at_decision_open) is not bool:
+            raise ValueError("The decision-open fill rule is on or off")
+
+
+def too_early(start, decision, rules):
+    """A bar that cannot fill an order decided at `decision`."""
+    return start < decision or (start == decision and not rules.fill_at_decision_open)
 
 
 def records_decision_close(tape, rules):
@@ -94,6 +105,8 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
         raise ValueError("Trade bars support one lot and whole sales without quote controls")
     if cfg.delay + tape.spec.native_seconds > cal.last_sale - cal.flat:
         raise ValueError("Bar liquidation needs arrival and next-open headroom")
+    if rules.fill_at_decision_open and cfg.delay != 0:
+        raise ValueError("A decision-open fill models no order delay")
     records = records_decision_close(tape, rules)
     if records and rules.feature_seconds != tape.spec.native_seconds:
         raise ValueError("Decision closes need native-width feature bars")
@@ -141,7 +154,7 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
                       if rules.no_better_than_last else 0)
         trace.append(attempt)
         for i, bar in tape.openings(intent.token, arrival, expiry):
-            if bar.start <= clock:
+            if too_early(bar.start, clock, rules):
                 continue
             buy = max(price_proxy(bar.open, tick, rules.slippage_ticks, True), last_print)
             if buy <= intent.limit:
@@ -167,7 +180,7 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
         attempt["exit"] = dict(decided=exit_clock, reason=reason)
         sale_arrival = exit_clock + cfg.delay
         for j, future in tape.openings(intent.token, sale_arrival, cal.last_sale):
-            if future.start <= exit_clock:
+            if too_early(future.start, exit_clock, rules):
                 continue
             price = price_proxy(future.open, tick, rules.slippage_ticks, False)
             if price <= 0:

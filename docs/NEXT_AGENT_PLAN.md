@@ -1,3 +1,8 @@
+<!-- PROMPT_FILL_ENGINE -->
+## Shared replay engine: opt-in prompt fill (2026-11-29, Dev only)
+
+By default trade-bar orders fill at a bar starting after the decision: 60 s later on minute tapes with on-minute decisions, for buys and sales. `BarRules.fill_at_decision_open` (delay 0 only) is the opt-in alternative. Defaults are unchanged (58 engine tests, both parity gates, 6,256 saved books exact). Older freezes that hash the engine files now fail their file check by design. Not validated yet; nothing live.
+
 <!-- EN604_614_MANIFEST -->
 ## EN604–614 delivery manifest hashes committed bytes
 
