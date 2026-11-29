@@ -1,12 +1,13 @@
-## Prompt-fill re-test (2026-11-29, Dev only): no arm passes
+## Prompt-fill re-test (2026-11-29, Dev only): no arm passes, validator PASS
 
 [Results](../../research/simulation/2026-11-29-expiry-sensex-open/REPORT.md).
 Bought and sold at the open of the minute starting at the decision. At 20 ticks
 SENSEX CROSS is positive in total and in both years but -Rs 684 without its two
-best days; its whole profit is in 18 trades that jumped right after the cue.
-E03.2 and P21 lose; their earlier positive NIFTY books depended on the 60 s
-delay. Default trade-bar fills are one bar late: count `proxy_open - decision`.
-One-second rows (11 cues) show 20 ticks is not a safe upper bound. Not live.
+best days. Which trades carry its profit depends on the after-the-fact split, so
+no cause is claimed. E03.2 and P21 lose; their earlier positive NIFTY books
+depended on the 60 s delay. Default trade-bar fills are one bar late: count
+`proxy_open - decision`. One-second rows (11 cues) show 20 ticks is not a safe
+upper bound; whether the decision-minute open was obtainable is open. Not live.
 
 ## Latest tester handoff: EN604–EN614 completed (validator not run)
 

@@ -161,4 +161,9 @@ Default unchanged: 58 shared tests pass; parity 24 books/256 orders; raw parity
 orders) and 3,824 EN604 money books (7,264 orders) reproduce exactly. Freezes
 that hash the old `bar_replay.py`/`audit.py` bytes (EN564, 574, 582, 584, 594,
 604 among them) now fail their file check; run those checks on the files at
-`668f7a3f`. No old freeze or receipt was edited. Not independently validated.
+`668f7a3f`. No old freeze or receipt was edited.
+
+Validator **PASS** (2026-11-29, Claude Opus 5.5, session
+`ecf4d11f-8fb7-42d2-9767-ab7ce89751ad`), within the prompt-fill study's scope:
+default off reproduces saved books, on requires zero delay, and each fill rule's
+audit rejects the other rule's book.

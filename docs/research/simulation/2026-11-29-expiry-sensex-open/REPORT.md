@@ -48,27 +48,38 @@ Same cue and contract, 1 tick, against the saved books that filled 60 s late:
 | E03.2, NIFTY | 25 | +3,750 | -2,912 | 23 of 25 (median 18 ticks) |
 | P21, NIFTY | 18 | +2,204 | -2,364 | 16 of 18 (median 24 ticks) |
 
-**The earlier positive E03.2 and P21 NIFTY books depended on the one-minute
-delay.** At the signal minute they lose even with 1 tick. For these cues, waiting
-a minute usually bought cheaper. That is in effect a different, delayed-entry
-rule, seen only on exposed data. It is not adopted or re-tested here.
+The table compares only trades both books held. For **CROSS the delay did not
+flip the total**: the whole books at 1 tick are +9,538 late (89 trades) and
++8,029 prompt (107). The matched rows leave out the trades the late book missed.
 
-## What the CROSS profit rests on (post-hoc explanation)
+For NIFTY every late trade is matched and the full prompt books also lose (E03.2
+-1,911, P21 -1,934 at 1 tick). So **the earlier positive E03.2 and P21 NIFTY
+books depended on the one-minute delay.** Waiting a minute is in effect a
+different entry rule, seen only on exposed data. It is not adopted or re-tested.
 
-Written after the results; it changes no verdict
-([receipt](posthoc-entry.json)). CROSS at 20 ticks:
+## Where the CROSS profit sits (after-the-fact splits)
 
-| Prompt trades, by what the late book did | Trades | Net |
+Written after the results; they change no verdict and identify no cause. CROSS
+at 20 ticks, split two ways:
+
+| Split by what the late book did ([receipt](posthoc-entry.json)) | Trades | Net |
 |---|---|---|
 | Late book held the same trade | 87 | -8,027 |
-| Late book tried and could not fill | 18 | **+11,721** |
+| Late book tried and could not fill | 18 | +11,721 |
 | Late book never tried | 2 | +663 |
 
-In all 18, the next minute opened above the old 8% buy ceiling. Their options
-rose a median 14% from open to close of the very minute bought; 15 won. So the
-whole profit comes from options that jumped right after the signal. That is
-where "I got the first trade of the minute" is least safe. The prompt book did
-not pick them using the future: it bought every cue. The doubt is the price.
+| Split by the decision-minute open against the signal close | Trades | Net |
+|---|---|---|
+| Opened below | 47 | +7,479 |
+| Opened above | 58 | -2,870 |
+| Equal | 2 | -251 |
+
+The 18 are grouped by the **next** minute's price (all opened above the old 8%
+ceiling), so they were selected by what happened afterwards: 15 won, and their
+options rose a median 14% within the minute bought. That describes them. It does
+not show the profit depends on jumps, and the second split points at a different
+group. The prompt book itself bought every cue without using the future. (The
+second split was raised by the validator and reproduced here.)
 
 ## One-second cross-check (11 of 121 cues)
 
@@ -80,7 +91,8 @@ not pick them using the future: it bought every cue. The doubt is the price.
   about +14, range -32 to +85. **4 of 11 were more than 20 ticks higher.**
 * Highest price in the first 6 seconds: median +28 ticks, maximum +325; 8 of 11
   more than 20 ticks higher.
-* Only 2 of the 18 jump trades are covered: +21 and +85 ticks at 1 second.
+* Two of the 18 trades the late book could not fill are covered: +21 and +85
+  ticks at 1 second. One covered cue (2026-06-25) had no CROSS prompt trade.
 
 The sample is too small to price. It does mean **20 ticks is not a safe upper
 bound** on what a real buy would have paid.
@@ -88,8 +100,9 @@ bound** on what a real buy would have paid.
 ## NIFTY P21 timing
 
 13 of its 25 cues cannot be rebuilt from stored rows. At 20 ticks the 11 trades
-on checked cues made -3,171 and the 10 on unchecked cues -1,601. Both lose, so
-the doubt does not change the verdict.
+on checked cues made -3,171 and the 10 on unchecked cues -1,601. Both lose at
+20 ticks, so the doubt does not change the verdict. At 1 tick the unchecked
+group made +470.
 
 ## Checks
 
@@ -102,6 +115,14 @@ the doubt does not change the verdict.
 | Separate standard-library rebuild | 5,456 books, 5,702 orders, 352 summary figures: 0 mismatches; one-paisa change caught ([receipt](recompute.json)) |
 | Tests | 58 engine, 6 study and 29 EN604 tests pass |
 | Unsold lots | none |
+| **family-validator** (Claude Opus 5.5, medium, claude2, session `ecf4d11f-8fb7-42d2-9767-ab7ce89751ad`) | **PASS**. Its own rebuild matched 5,456/5,456 books. Randomly corrupting rows from the cue second on left CROSS 121/121 and E03.2 57/57 cues unchanged. All 214 CROSS verdict-lane fill bars match the raw export. No unsettled choice changes a verdict |
+
+The validator also noted that `cue_check.py`'s hidden-minute control is weak: the
+hidden minute becomes blank, so a cue vanishes almost automatically. Its
+corruption test above is the stronger evidence for CROSS and E03.2; it did not
+corruption-test the 12 rebuildable NIFTY P21 cues. On covered SENSEX dates,
+1,298 of 1,309 minute opens matched the same minute's first one-second open.
+NIFTY bar stamps still rest on EN575.
 
 ## Corrections and limits
 
@@ -115,10 +136,11 @@ the doubt does not change the verdict.
   check. No old freeze or receipt was edited.
 * This corrects EN604-614: its SENSEX CROSS "normal" and "strict" fills were both
   a minute late, so its gap did not bound a prompt fill, and its "pays only if
-  you buy below the signal price" conclusion does not hold as stated. EN604-614
-  files are unchanged.
-* One author wrote the study and the rebuild. The validator result is in
-  [CHECKPOINT.md](CHECKPOINT.md).
+  you buy below the signal price" conclusion does not hold as stated. Evidence,
+  after the fact: with the same prompt exits, never buying below the signal close
+  costs Rs 1,258 at 1 tick (net +6,771) and Rs 1,259 at 20 ticks (net +3,098).
+  It is not a pass: that can only lower the figure without the best two days.
+  EN604-614 files are unchanged.
 * No quote, order size, queue or latency evidence. No reserved or sealed date was
   priced. No download, live or paper book, push or deployment. Runtime code,
   settings and Production are unchanged.

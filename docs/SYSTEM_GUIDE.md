@@ -1,3 +1,8 @@
+<!-- PROMPT_FILL_VALIDATED -->
+## SENSEX prompt-fill re-test: validator PASS (2026-11-29, Dev only)
+
+family-validator (Claude Opus 5.5, session `ecf4d11f-8fb7-42d2-9767-ab7ce89751ad`) returned **PASS** for `60153dcf`, `c05026e2` and `a306b444`, so the earlier "validator pending" and "not validated" notes are closed. No arm passes the 20-tick rule; no number changed. Report wording was narrowed: the CROSS profit splits are after the fact and show no cause, and the delay did not flip the CROSS total (it did for NIFTY E03.2 and P21). Open: real prices in the seconds after a cue. Nothing live, pushed or deployed.
+
 <!-- PROMPT_FILL_RESULTS -->
 ## SENSEX prompt-fill re-test: results (2026-11-29, Dev only)
 
