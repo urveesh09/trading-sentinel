@@ -1,3 +1,8 @@
+<!-- EN597_METHOD -->
+## EN597 clock method fixed before comparison (counts only)
+
+[clock597.py](research/simulation/2026-11-29-expiry-en594/clock597.py) sets the phase-0 parity limits against the minute tape before any phase or polling comparison is run. No result yet.
+
 <!-- EN596_FIDELITY -->
 ## EN596 hidden gates and fidelity (counts only)
 
