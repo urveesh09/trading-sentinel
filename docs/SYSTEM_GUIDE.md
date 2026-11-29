@@ -1,3 +1,8 @@
+<!-- EN615_LAB_ROSTER -->
+## EN615-EN624 session 1: plan and count-only lab roster (2026-11-29, Dev only)
+
+[Plan](research/simulation/2026-11-29-expiry-en615/PLAN.md) and [roster](research/simulation/2026-11-29-expiry-en615/lab-roster.json) for the 2019-22 NIFTY direction lab (index and futures minutes only, by exact key, no price returned). 180 of 183 expiry dates have enough minutes; 61,685 rows held by two mirrors agree. **The C3 first/last-stamp test depends on its reading:** over all stored rows every year fails (pre-open and post-close stamps exist), over the 09:15-15:29 stamps that minute tapes keep every year passes (A 81, B 99). Neither reading is chosen yet; the owner is asked before any 2019-22 price is read. Nothing scored, live, pushed or deployed.
+
 <!-- PROMPT_FILL_VALIDATED -->
 ## SENSEX prompt-fill re-test: validator PASS (2026-11-29, Dev only)
 
