@@ -1,3 +1,8 @@
+<!-- EN604_614_CHECKS -->
+## EN604–614 resumed: causality, second reconstruction and open-analysis rules
+
+Research only, Dev only; no runtime, engine, setting or Production change. New in `docs/research/simulation/2026-11-29-expiry-en604`: `check_cross.py` (CROSS rebuilt from truncated raw rows: 369 cutoffs, 0 mismatches; 121 hidden-bar controls; uncapped contracts match the original rule), `recompute604.py` (stdlib: 4,832 books / 9,920 orders / 1,296 summary fields, 0 mismatches), and `remaining604.py` with `test_remaining.py` (11 pass). The EN607/608/609/611/612 analysis rules are committed here before their outputs. Same developer session wrote the new checks; no external validator.
+
 <!-- EN604_614_OWNER_STOP -->
 ## EN604–614 owner-requested checkpoint — stopped
 

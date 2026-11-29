@@ -1,0 +1,22 @@
+{
+  "check": "CROSS raw-prefix causality, original-rule parity, profile order",
+  "count_sha256": "ad46a45a8e4e6f98086bbb2b9c28a8273a84a6e53936f5cfb4c92c71e15273e8",
+  "family": "EN608",
+  "limit": "Same data source and builder; proves no later row is used, not that bars were received on time",
+  "money_scored": false,
+  "original_parity": {
+    "capped_cues": 7,
+    "dates": 63,
+    "order_checks": 63,
+    "uncapped_cues": 121
+  },
+  "raw_prefix": {
+    "comparisons": 1476,
+    "cues_confirmed_at_own_clock": 256,
+    "cutoffs": 369,
+    "dates": 63,
+    "hidden_bar_controls": 121,
+    "mismatches": []
+  },
+  "saved_cues_by_fee_and_profile": 256
+}

@@ -1,0 +1,18 @@
+{
+  "books": {
+    "en606_609": 3824,
+    "en614": 1008
+  },
+  "en614_results_sha256": "348ca5510566b1abf798a008a6ca2542b111606288aae8356253481938dd8be3",
+  "mismatching_books": [],
+  "mismatching_summary_fields": [],
+  "money_results_sha256": "8403100acab986e1c9ce604b40e817000fedcb26a08a0a5c3f608bb615688ab5",
+  "not_covered": "Cue generation (see check-cross.json and EN605 prefix checks) and the tariff proxy itself",
+  "orders": {
+    "en606_609": 7264,
+    "en614": 2656
+  },
+  "planted_one_paisa_change_detected": true,
+  "scope": "Standard-library reconstruction from sealed raw rows; second author relative to EN604-614",
+  "summary_fields_checked": 1296
+}
