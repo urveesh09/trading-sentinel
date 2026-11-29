@@ -1,0 +1,84 @@
+{
+  "check": "C11 event parity on exposed dates; no outcome read",
+  "cross_cues_sha256": "81a2690efdedb5745c56831c28913e928c6102497f5df8a1fc458f22c2657a98",
+  "evidence_sha256": "1eefbfc804abf154b379ded8356f992c8343ad70d8d680a79c0b2c20bef88812",
+  "indices": {
+    "NIFTY": {
+      "L1": 171,
+      "L1_dates": 72,
+      "L2": 256,
+      "L2_dates": 74,
+      "L3a": 136,
+      "L3a_dates": 71,
+      "L3b": 266,
+      "L3b_dates": 74,
+      "cross13": 133,
+      "cross13_dates": 67,
+      "cues_added_by_option_checks": 0,
+      "cues_removed_by_option_checks": 4,
+      "dates_where_option_checks_change_L1": [
+        "2026-02-03",
+        "2026-09-15"
+      ],
+      "mismatched_dates": [],
+      "noise_equal": 76,
+      "sessions": 76
+    },
+    "SENSEX": {
+      "L1": 168,
+      "L1_dates": 60,
+      "L2": 337,
+      "L2_dates": 60,
+      "L3a": 150,
+      "L3a_dates": 60,
+      "L3b": 333,
+      "L3b_dates": 62,
+      "cross13": 121,
+      "cross13_dates": 57,
+      "cues_added_by_option_checks": 0,
+      "cues_removed_by_option_checks": 12,
+      "dates_where_option_checks_change_L1": [
+        "2026-02-19",
+        "2026-03-25",
+        "2026-04-09",
+        "2026-04-16",
+        "2026-05-14",
+        "2026-10-01",
+        "2026-10-08"
+      ],
+      "mismatched_dates": [],
+      "noise_equal": 63,
+      "sessions": 63
+    }
+  },
+  "plan_counts": {
+    "NIFTY": {
+      "L2": [
+        256,
+        74
+      ],
+      "L3b": [
+        266,
+        74
+      ],
+      "cross13": [
+        133,
+        67
+      ]
+    },
+    "SENSEX": {
+      "L2": [
+        337,
+        60
+      ],
+      "L3b": [
+        333,
+        62
+      ],
+      "cross13": [
+        121,
+        57
+      ]
+    }
+  }
+}

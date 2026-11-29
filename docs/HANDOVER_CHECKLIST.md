@@ -1,3 +1,8 @@
+<!-- EN617_CODE -->
+## EN617 direction lab: code and exposed parity, not yet frozen (2026-11-29, Dev only)
+
+[Method](research/simulation/2026-11-29-expiry-en615/METHOD617.md): L1-L5, guarded 2019-22 loader, one-time B opening, cut/corrupt causal checks and a separate rebuild. On exposed dates the lab's L1 equals `cross608.events` with the premium and option checks neutralised on 76 NIFTY and 63 SENSEX dates ([parity](research/simulation/2026-11-29-expiry-en615/parity617.json), no outcome read); L1 has 171 NIFTY cues on 72 dates. 21 synthetic tests pass. Waiting for the owner's answer on the C3 stamp reading before any 2019-22 price is read. Nothing live.
+
 <!-- EN615_RESULTS -->
 ## EN615 scorecard: results (2026-11-29, Dev only)
 
