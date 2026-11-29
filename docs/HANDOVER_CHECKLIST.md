@@ -1,3 +1,8 @@
+<!-- EN615_RESULTS -->
+## EN615 scorecard: results (2026-11-29, Dev only)
+
+[Report](research/simulation/2026-11-29-expiry-en615/EN615.md): SENSEX CROSS edge is +Rs 122 a pair against a Rs 40 cost at 1 tick (+124 against 76 at 20) and beats its random-time null (CROSS falsifier not triggered). NIFTY E03.2 and P21 edges (+39, +15) are below their costs (64, 53) and sit mid-null; five lists were tested and CROSS was chosen on these dates, so read one pass with care. Second implementation: 0 mismatches (its first run lacked the stated 100% horizon stop; check615_v2.py adds it). Not validated; nothing live.
+
 <!-- EN615_FREEZE -->
 ## EN615 scorecard: frozen (2026-11-29, Dev only)
 

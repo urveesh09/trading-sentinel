@@ -1,0 +1,10 @@
+{
+  "check": "Second EN615 implementation from raw rows",
+  "mismatches": 0,
+  "planted_one_paisa_detected": true,
+  "isolated": 1804,
+  "horizons": 4200,
+  "null_purchases": 20104,
+  "null_replicates": 2000,
+  "figures": 729
+}
