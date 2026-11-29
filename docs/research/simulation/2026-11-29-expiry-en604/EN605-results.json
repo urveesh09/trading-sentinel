@@ -1,0 +1,794 @@
+{
+  "available_lag_seconds": 1,
+  "default_parent_unchanged": true,
+  "family": "EN605",
+  "lane": "Native underlying cue counts only",
+  "money_scored": false,
+  "prefix_checks": 117,
+  "sessions": {
+    "NIFTY-2026-08-25": {
+      "day": "2026-08-25",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [
+          {
+            "clock": 47391,
+            "end": 47390,
+            "episode_end": 47451,
+            "episode_start": 47391,
+            "phases": [
+              50
+            ],
+            "side": -1,
+            "spot": 24138.75
+          },
+          {
+            "clock": 52331,
+            "end": 52330,
+            "episode_end": 52391,
+            "episode_start": 52331,
+            "phases": [
+              10
+            ],
+            "side": 1,
+            "spot": 24200.8
+          },
+          {
+            "clock": 53301,
+            "end": 53300,
+            "episode_end": 53361,
+            "episode_start": 53301,
+            "phases": [
+              20
+            ],
+            "side": 1,
+            "spot": 24214.55
+          },
+          {
+            "clock": 53781,
+            "end": 53780,
+            "episode_end": 53841,
+            "episode_start": 53781,
+            "phases": [
+              20
+            ],
+            "side": 1,
+            "spot": 24240.5
+          }
+        ],
+        "PHASE2": [
+          {
+            "clock": 52341,
+            "end": 52340,
+            "episode_end": 52391,
+            "episode_start": 52331,
+            "phases": [
+              10,
+              20
+            ],
+            "side": 1,
+            "spot": 24199.25
+          },
+          {
+            "clock": 53351,
+            "end": 53350,
+            "episode_end": 53361,
+            "episode_start": 53301,
+            "phases": [
+              10,
+              20
+            ],
+            "side": 1,
+            "spot": 24218.35
+          },
+          {
+            "clock": 53791,
+            "end": 53790,
+            "episode_end": 53841,
+            "episode_start": 53781,
+            "phases": [
+              20,
+              30
+            ],
+            "side": 1,
+            "spot": 24243.55
+          }
+        ],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 9019,
+        "index": 22500
+      },
+      "stream_sha256": "1e99afed0d5fb4cf2ba47651b78677949a3e4d59f3dc316bd0b130093561748a"
+    },
+    "NIFTY-2026-09-01": {
+      "day": "2026-09-01",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [
+          {
+            "clock": 50161,
+            "end": 50160,
+            "episode_end": 50221,
+            "episode_start": 50161,
+            "phases": [
+              0
+            ],
+            "side": -1,
+            "spot": 23989.95
+          }
+        ],
+        "PHASE1": [
+          {
+            "clock": 48051,
+            "end": 48050,
+            "episode_end": 48111,
+            "episode_start": 48051,
+            "phases": [
+              50
+            ],
+            "side": -1,
+            "spot": 24048.85
+          },
+          {
+            "clock": 49521,
+            "end": 49520,
+            "episode_end": 49581,
+            "episode_start": 49521,
+            "phases": [
+              20
+            ],
+            "side": -1,
+            "spot": 24028.1
+          },
+          {
+            "clock": 50161,
+            "end": 50160,
+            "episode_end": 50221,
+            "episode_start": 50161,
+            "phases": [
+              0
+            ],
+            "side": -1,
+            "spot": 23989.95
+          },
+          {
+            "clock": 50901,
+            "end": 50900,
+            "episode_end": 50961,
+            "episode_start": 50901,
+            "phases": [
+              20
+            ],
+            "side": -1,
+            "spot": 23967.9
+          }
+        ],
+        "PHASE2": [
+          {
+            "clock": 50181,
+            "end": 50180,
+            "episode_end": 50221,
+            "episode_start": 50161,
+            "phases": [
+              0,
+              20
+            ],
+            "side": -1,
+            "spot": 23989.45
+          }
+        ],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 9593,
+        "index": 22500
+      },
+      "stream_sha256": "0ff986fde55597a02c58107833795f2b5878ef5aa5589e7181d181a40415cc4b"
+    },
+    "NIFTY-2026-09-08": {
+      "day": "2026-09-08",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [
+          {
+            "clock": 48591,
+            "end": 48590,
+            "episode_end": 48651,
+            "episode_start": 48591,
+            "phases": [
+              50
+            ],
+            "side": -1,
+            "spot": 23647.6
+          }
+        ],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 8443,
+        "index": 22500
+      },
+      "stream_sha256": "b765fe83be1493d4bb865ec7f56972c6084b1183912d40fb19bebc6a77d9e2d1"
+    },
+    "NIFTY-2026-09-15": {
+      "day": "2026-09-15",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [
+          {
+            "clock": 51541,
+            "end": 51540,
+            "episode_end": 51601,
+            "episode_start": 51541,
+            "phases": [
+              0
+            ],
+            "side": -1,
+            "spot": 23206.35
+          }
+        ],
+        "PHASE1": [
+          {
+            "clock": 51321,
+            "end": 51320,
+            "episode_end": 51381,
+            "episode_start": 51321,
+            "phases": [
+              20
+            ],
+            "side": -1,
+            "spot": 23219.65
+          },
+          {
+            "clock": 51531,
+            "end": 51530,
+            "episode_end": 51591,
+            "episode_start": 51531,
+            "phases": [
+              50
+            ],
+            "side": -1,
+            "spot": 23205.9
+          },
+          {
+            "clock": 52751,
+            "end": 52750,
+            "episode_end": 52811,
+            "episode_start": 52751,
+            "phases": [
+              10
+            ],
+            "side": 1,
+            "spot": 23221.1
+          }
+        ],
+        "PHASE2": [
+          {
+            "clock": 51541,
+            "end": 51540,
+            "episode_end": 51591,
+            "episode_start": 51531,
+            "phases": [
+              0,
+              50
+            ],
+            "side": -1,
+            "spot": 23206.35
+          }
+        ],
+        "PHASE3": [
+          {
+            "clock": 51571,
+            "end": 51570,
+            "episode_end": 51591,
+            "episode_start": 51531,
+            "phases": [
+              0,
+              30,
+              50
+            ],
+            "side": -1,
+            "spot": 23200.35
+          }
+        ]
+      },
+      "source_rows": {
+        "future": 8708,
+        "index": 22500
+      },
+      "stream_sha256": "ec8157b644e538969adb33ce374f82978ef4538a75fd6632af449ab2eb948ae1"
+    },
+    "NIFTY-2026-09-22": {
+      "day": "2026-09-22",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [
+          {
+            "clock": 51481,
+            "end": 51480,
+            "episode_end": 51541,
+            "episode_start": 51481,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 23385.45
+          },
+          {
+            "clock": 51661,
+            "end": 51660,
+            "episode_end": 51721,
+            "episode_start": 51661,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 23393.95
+          }
+        ],
+        "PHASE1": [
+          {
+            "clock": 48891,
+            "end": 48890,
+            "episode_end": 48951,
+            "episode_start": 48891,
+            "phases": [
+              50
+            ],
+            "side": 1,
+            "spot": 23344.95
+          },
+          {
+            "clock": 51481,
+            "end": 51480,
+            "episode_end": 51541,
+            "episode_start": 51481,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 23385.45
+          },
+          {
+            "clock": 51661,
+            "end": 51660,
+            "episode_end": 51721,
+            "episode_start": 51661,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 23393.95
+          }
+        ],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 8448,
+        "index": 22501
+      },
+      "stream_sha256": "b9b0c18c2e4a18cab9b23846d31f4b298a43cf6f77d68ef48d25efd78b4bfe94"
+    },
+    "NIFTY-2026-09-29": {
+      "day": "2026-09-29",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [
+          {
+            "clock": 49861,
+            "end": 49860,
+            "episode_end": 49921,
+            "episode_start": 49861,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 22662.25
+          }
+        ],
+        "PHASE1": [
+          {
+            "clock": 49851,
+            "end": 49850,
+            "episode_end": 49911,
+            "episode_start": 49851,
+            "phases": [
+              50
+            ],
+            "side": 1,
+            "spot": 22661.1
+          }
+        ],
+        "PHASE2": [
+          {
+            "clock": 49861,
+            "end": 49860,
+            "episode_end": 49911,
+            "episode_start": 49851,
+            "phases": [
+              0,
+              50
+            ],
+            "side": 1,
+            "spot": 22662.25
+          }
+        ],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 9720,
+        "index": 22501
+      },
+      "stream_sha256": "2ba395288cd38265b1e0f9aa40db10ebd1d5c8849a1e93773470bdfa16ce2cba"
+    },
+    "NIFTY-2026-10-06": {
+      "day": "2026-10-06",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 9180,
+        "index": 22501
+      },
+      "stream_sha256": "6234fdea27a8234b0a06eeb275482363dae15308df8715f1eb71e4ebef04d48c"
+    },
+    "NIFTY-2026-10-13": {
+      "day": "2026-10-13",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [
+          {
+            "clock": 47651,
+            "end": 47650,
+            "episode_end": 47711,
+            "episode_start": 47651,
+            "phases": [
+              10
+            ],
+            "side": 1,
+            "spot": 22555.9
+          },
+          {
+            "clock": 52641,
+            "end": 52640,
+            "episode_end": 52701,
+            "episode_start": 52641,
+            "phases": [
+              20
+            ],
+            "side": 1,
+            "spot": 22638.3
+          },
+          {
+            "clock": 53591,
+            "end": 53590,
+            "episode_end": 53651,
+            "episode_start": 53591,
+            "phases": [
+              10
+            ],
+            "side": 1,
+            "spot": 22694.05
+          }
+        ],
+        "PHASE2": [
+          {
+            "clock": 52671,
+            "end": 52670,
+            "episode_end": 52701,
+            "episode_start": 52641,
+            "phases": [
+              20,
+              50
+            ],
+            "side": 1,
+            "spot": 22642.45
+          },
+          {
+            "clock": 53601,
+            "end": 53600,
+            "episode_end": 53651,
+            "episode_start": 53591,
+            "phases": [
+              10,
+              20
+            ],
+            "side": 1,
+            "spot": 22696.65
+          }
+        ],
+        "PHASE3": [
+          {
+            "clock": 53611,
+            "end": 53610,
+            "episode_end": 53651,
+            "episode_start": 53591,
+            "phases": [
+              10,
+              20,
+              30
+            ],
+            "side": 1,
+            "spot": 22698.4
+          }
+        ]
+      },
+      "source_rows": {
+        "future": 6178,
+        "index": 22095
+      },
+      "stream_sha256": "c1c71db5796045ea1c9b766f310a8d0a61665b3b211af3f434014297687bd163"
+    },
+    "NIFTY-2026-10-19": {
+      "day": "2026-10-19",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 5752,
+        "index": 22147
+      },
+      "stream_sha256": "aa0c7220668c883aa06618bcdc119ba55cea43378f6347c2420bf6a107237414"
+    },
+    "NIFTY-2026-10-27": {
+      "day": "2026-10-27",
+      "index": "NIFTY",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [
+          {
+            "clock": 46821,
+            "end": 46820,
+            "episode_end": 46881,
+            "episode_start": 46821,
+            "phases": [
+              20
+            ],
+            "side": -1,
+            "spot": 22778.15
+          },
+          {
+            "clock": 47871,
+            "end": 47870,
+            "episode_end": 47931,
+            "episode_start": 47871,
+            "phases": [
+              50
+            ],
+            "side": -1,
+            "spot": 22713.45
+          }
+        ],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 14279,
+        "index": 22082
+      },
+      "stream_sha256": "9595029bd44d3ca804d64224c79608d0bbaf91010fd1cc4bf783e1fe9f9bb243"
+    },
+    "SENSEX-2026-09-24": {
+      "day": "2026-09-24",
+      "index": "SENSEX",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 11268,
+        "index": 10768
+      },
+      "stream_sha256": "63c96029d8ca9ac8d0ef3a6066dceb320665bd81398aae64e08ccf41dde27bbc"
+    },
+    "SENSEX-2026-10-01": {
+      "day": "2026-10-01",
+      "index": "SENSEX",
+      "profiles": {
+        "PHASE0": [
+          {
+            "clock": 47341,
+            "end": 47340,
+            "episode_end": 47401,
+            "episode_start": 47341,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 71795.39
+          },
+          {
+            "clock": 51241,
+            "end": 51240,
+            "episode_end": 51301,
+            "episode_start": 51241,
+            "phases": [
+              0
+            ],
+            "side": 1,
+            "spot": 71488.47
+          }
+        ],
+        "PHASE1": [
+          {
+            "clock": 47331,
+            "end": 47330,
+            "episode_end": 47391,
+            "episode_start": 47331,
+            "phases": [
+              50
+            ],
+            "side": 1,
+            "spot": 71801.45
+          },
+          {
+            "clock": 51221,
+            "end": 51220,
+            "episode_end": 51281,
+            "episode_start": 51221,
+            "phases": [
+              40
+            ],
+            "side": 1,
+            "spot": 71504.09
+          }
+        ],
+        "PHASE2": [
+          {
+            "clock": 47341,
+            "end": 47340,
+            "episode_end": 47391,
+            "episode_start": 47331,
+            "phases": [
+              0,
+              50
+            ],
+            "side": 1,
+            "spot": 71795.39
+          },
+          {
+            "clock": 51231,
+            "end": 51230,
+            "episode_end": 51281,
+            "episode_start": 51221,
+            "phases": [
+              40,
+              50
+            ],
+            "side": 1,
+            "spot": 71491.15
+          }
+        ],
+        "PHASE3": [
+          {
+            "clock": 51241,
+            "end": 51240,
+            "episode_end": 51281,
+            "episode_start": 51221,
+            "phases": [
+              0,
+              40,
+              50
+            ],
+            "side": 1,
+            "spot": 71488.47
+          }
+        ]
+      },
+      "source_rows": {
+        "future": 11283,
+        "index": 10774
+      },
+      "stream_sha256": "6f1bd47830fec8fae1dc64906dedac34ece02f3cb410e01de26d7056ee8572aa"
+    },
+    "SENSEX-2026-10-08": {
+      "day": "2026-10-08",
+      "index": "SENSEX",
+      "profiles": {
+        "PHASE0": [],
+        "PHASE1": [
+          {
+            "clock": 49821,
+            "end": 49820,
+            "episode_end": 49881,
+            "episode_start": 49821,
+            "phases": [
+              20
+            ],
+            "side": -1,
+            "spot": 71576.85
+          },
+          {
+            "clock": 52751,
+            "end": 52750,
+            "episode_end": 52811,
+            "episode_start": 52751,
+            "phases": [
+              10
+            ],
+            "side": 1,
+            "spot": 71594.04
+          },
+          {
+            "clock": 53361,
+            "end": 53360,
+            "episode_end": 53421,
+            "episode_start": 53361,
+            "phases": [
+              20
+            ],
+            "side": -1,
+            "spot": 71501.11
+          }
+        ],
+        "PHASE2": [],
+        "PHASE3": []
+      },
+      "source_rows": {
+        "future": 11274,
+        "index": 10771
+      },
+      "stream_sha256": "6865b982f13997f9c1f11311d7f6245a94bbd894211f6d65d4d613532a59d2a8"
+    }
+  },
+  "source": "3d65f42ab2293b972659ebd4a2e3556452210f13d501ab83b0ca07228bb6eb03",
+  "support": {
+    "NIFTY": {
+      "PHASE0": {
+        "dates": 4,
+        "episodes": 5
+      },
+      "PHASE1": {
+        "dates": 8,
+        "episodes": 21
+      },
+      "PHASE2": {
+        "dates": 5,
+        "episodes": 8
+      },
+      "PHASE3": {
+        "dates": 2,
+        "episodes": 2
+      }
+    },
+    "SENSEX": {
+      "PHASE0": {
+        "dates": 1,
+        "episodes": 2
+      },
+      "PHASE1": {
+        "dates": 2,
+        "episodes": 5
+      },
+      "PHASE2": {
+        "dates": 1,
+        "episodes": 2
+      },
+      "PHASE3": {
+        "dates": 1,
+        "episodes": 1
+      }
+    }
+  },
+  "window": [
+    46800,
+    54000
+  ]
+}

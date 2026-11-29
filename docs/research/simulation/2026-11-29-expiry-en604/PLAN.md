@@ -26,7 +26,8 @@ Report limits of one-lot trade-bar proxies and same-author checks separately.
 
 Rollout: none; no settings/migration, push or deployment. Rollback research
 commits only. Do not alter old freezes to pass new checks. Current status:
-EN604 bounded audit completed; phase source counts computed and awaiting
-their family acceptance note. No monetary score. Shared-engine opt-in
+EN604 bounded audit and EN605 causal counts accepted. NIFTY PHASE2=8 cues
+on5 dates; PHASE3 and SENSEX phase money are support-blocked. No monetary
+score. Shared-engine opt-in
 entry/management-clock extension passed52 tests and both archive/raw default
 parities and is a separate implementation commit before monetary use.

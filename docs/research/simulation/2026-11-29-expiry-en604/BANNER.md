@@ -1,7 +1,6 @@
-## Research engine: external source clock, native management unchanged
+## EN605 causal phase count accepted
 
-The shared offline engine now optionally accepts a finer external entry
-clock while retaining native option observations, later opens and management.
-52 tests pass;24 archived books/256 orders and401 raw chunks/158,831 packets
-reproduce. [Study plan](research/simulation/2026-11-29-expiry-en604/PLAN.md).
-No price interpolation, new monetary score, runtime or Production change.
+[EN605](research/simulation/2026-11-29-expiry-en604/EN605.md): NIFTY has8
+two-phase cues on5 exposed expiry afternoons, clearing a small pilot floor.
+PHASE3/SENSEX phase money remains support-blocked.117 raw-prefix checks and
+13 study fixtures pass. No monetary score, live or Production change.
