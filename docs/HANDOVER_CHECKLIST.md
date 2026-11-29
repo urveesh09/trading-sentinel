@@ -1,3 +1,8 @@
+<!-- EN587_WITNESS_RESULT -->
+## EN587 activation gate
+
+[EN587](research/simulation/2026-11-29-expiry-en584/EN587.md) found zero persistent exit witnesses in the two supported matched paths per lane. The premium-damage exit remains support-blocked, with no new pricing.
+
 <!-- EN586_SLEEVE_RESULT -->
 ## EN586 EARLY-only result
 

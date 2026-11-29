@@ -1,0 +1,46 @@
+{
+  "gate": "At least five changed purchases on three dates and a supported loss mechanism",
+  "money": "NOT_OPENED",
+  "per_arm": {
+    "adverse": {
+      "changed_dates": {
+        "30": [],
+        "60": []
+      },
+      "changed_purchases": {
+        "30": 0,
+        "60": 0
+      },
+      "longest": 0,
+      "supported_intrinsic_gain_losses": 0,
+      "witness_status": {
+        "NOT_ONE_INITIAL_AND_ONE_LOT_SALE": 1,
+        "NO_CAUSAL_ENTRY_INTRINSIC_OR_PREMIUM": 1,
+        "NO_NATIVE_TAPE": 13,
+        "NO_SAME_CONTRACT": 4,
+        "OBSERVED": 2
+      }
+    },
+    "ordinary": {
+      "changed_dates": {
+        "30": [],
+        "60": []
+      },
+      "changed_purchases": {
+        "30": 0,
+        "60": 0
+      },
+      "longest": 0,
+      "supported_intrinsic_gain_losses": 0,
+      "witness_status": {
+        "NOT_ONE_INITIAL_AND_ONE_LOT_SALE": 1,
+        "NO_CAUSAL_ENTRY_INTRINSIC_OR_PREMIUM": 1,
+        "NO_NATIVE_TAPE": 13,
+        "NO_SAME_CONTRACT": 4,
+        "OBSERVED": 2
+      }
+    }
+  },
+  "status": "SUPPORT_BLOCKED",
+  "witnesses_sha256": "1afefc1a55ae54ee44138824cd36789c73aeee1f9b9c9a199127cffd27d4649f"
+}

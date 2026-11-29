@@ -1,0 +1,260 @@
+{
+  "NIFTY/2025-03-06": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "NIFTY/2025-06-12": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "NIFTY/2025-08-07": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "NIFTY/2025-09-02": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "NIFTY/2025-11-11": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      },
+      "C2": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      },
+      "C2": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "NIFTY/2025-12-09": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "NIFTY/2026-02-17": {
+    "adverse": {
+      "C1": {
+        "first_change_clock": {},
+        "longest_persistence": 0,
+        "observed_seconds": 35,
+        "status": "OBSERVED"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "first_change_clock": {},
+        "longest_persistence": 0,
+        "observed_seconds": 35,
+        "status": "OBSERVED"
+      }
+    }
+  },
+  "NIFTY/2026-02-24": {
+    "adverse": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    }
+  },
+  "NIFTY/2026-03-02": {
+    "adverse": {
+      "C1": {
+        "status": "NOT_ONE_INITIAL_AND_ONE_LOT_SALE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NOT_ONE_INITIAL_AND_ONE_LOT_SALE"
+      }
+    }
+  },
+  "NIFTY/2026-04-07": {
+    "adverse": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    }
+  },
+  "NIFTY/2026-04-21": {
+    "adverse": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    }
+  },
+  "NIFTY/2026-05-26": {
+    "adverse": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_SAME_CONTRACT"
+      }
+    }
+  },
+  "NIFTY/2026-09-01": {
+    "adverse": {
+      "C1": {
+        "status": "NO_CAUSAL_ENTRY_INTRINSIC_OR_PREMIUM"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_CAUSAL_ENTRY_INTRINSIC_OR_PREMIUM"
+      }
+    }
+  },
+  "NIFTY/2026-09-22": {
+    "adverse": {
+      "C2": {
+        "first_change_clock": {},
+        "longest_persistence": 0,
+        "observed_seconds": 421,
+        "status": "OBSERVED"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "first_change_clock": {},
+        "longest_persistence": 0,
+        "observed_seconds": 423,
+        "status": "OBSERVED"
+      }
+    }
+  },
+  "SENSEX/2025-08-19": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "SENSEX/2025-09-25": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "SENSEX/2025-10-09": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "SENSEX/2025-12-04": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "SENSEX/2026-01-01": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  },
+  "SENSEX/2026-05-27": {
+    "adverse": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    },
+    "ordinary": {
+      "C1": {
+        "status": "NO_NATIVE_TAPE"
+      }
+    }
+  }
+}
