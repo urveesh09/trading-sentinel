@@ -1,3 +1,8 @@
+<!-- EN595_PREDICATES -->
+## EN595 simultaneous E03.2 conditions (counts only)
+
+[EN595](research/simulation/2026-11-29-expiry-en594/EN595.md): in 13:00-15:00 efficiency fails 94% of NIFTY minutes and the pullback 63%; efficiency passes 1.7% of minutes with a pullback against 8.5% without. Removal counts are diagnoses, not trading rules.
+
 <!-- EN594_MAP -->
 ## EN594 whole-expiry activity map (counts only)
 

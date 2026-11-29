@@ -1,0 +1,1026 @@
+{
+  "NIFTY": {
+    "0915_0930": {
+      "clocks": 1064,
+      "direction_undefined": 0,
+      "evaluable": 228,
+      "failed_predicates_per_clock": {
+        "0": 4,
+        "1": 63,
+        "2": 71,
+        "3": 45,
+        "4": 45
+      },
+      "independent_fail_counts": {
+        "efficiency": 200,
+        "extension": 0,
+        "futures": 83,
+        "move": 0,
+        "pullback": 149,
+        "resume": 88
+      },
+      "invalid": 836,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 46,
+          "added_episodes_without_an_original_cue": 43,
+          "dates_with_added": 38,
+          "new_dates_without_any_original_cue": 38
+        },
+        "extension": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        },
+        "futures": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        },
+        "pullback": {
+          "added_clocks": 17,
+          "added_episodes_without_an_original_cue": 11,
+          "dates_with_added": 11,
+          "new_dates_without_any_original_cue": 10
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    },
+    "0930_1200": {
+      "clocks": 11400,
+      "direction_undefined": 10,
+      "evaluable": 11390,
+      "failed_predicates_per_clock": {
+        "0": 75,
+        "1": 2431,
+        "2": 3821,
+        "3": 2692,
+        "4": 2370,
+        "5": 1
+      },
+      "independent_fail_counts": {
+        "efficiency": 10522,
+        "extension": 92,
+        "futures": 4973,
+        "move": 0,
+        "pullback": 7382,
+        "resume": 4665
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 1974,
+          "added_episodes_without_an_original_cue": 1730,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 33
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "futures": {
+          "added_clocks": 17,
+          "added_episodes_without_an_original_cue": 14,
+          "dates_with_added": 14,
+          "new_dates_without_any_original_cue": 3
+        },
+        "pullback": {
+          "added_clocks": 434,
+          "added_episodes_without_an_original_cue": 268,
+          "dates_with_added": 75,
+          "new_dates_without_any_original_cue": 32
+        },
+        "resume": {
+          "added_clocks": 5,
+          "added_episodes_without_an_original_cue": 5,
+          "dates_with_added": 5,
+          "new_dates_without_any_original_cue": 1
+        }
+      }
+    },
+    "1200_1300": {
+      "clocks": 4560,
+      "direction_undefined": 3,
+      "evaluable": 4557,
+      "failed_predicates_per_clock": {
+        "0": 32,
+        "1": 926,
+        "2": 1592,
+        "3": 1115,
+        "4": 892
+      },
+      "independent_fail_counts": {
+        "efficiency": 4199,
+        "extension": 38,
+        "futures": 2034,
+        "move": 0,
+        "pullback": 2900,
+        "resume": 1852
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 754,
+          "added_episodes_without_an_original_cue": 681,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 52
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 0
+        },
+        "futures": {
+          "added_clocks": 11,
+          "added_episodes_without_an_original_cue": 9,
+          "dates_with_added": 11,
+          "new_dates_without_any_original_cue": 7
+        },
+        "pullback": {
+          "added_clocks": 158,
+          "added_episodes_without_an_original_cue": 104,
+          "dates_with_added": 58,
+          "new_dates_without_any_original_cue": 36
+        },
+        "resume": {
+          "added_clocks": 2,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 2,
+          "new_dates_without_any_original_cue": 2
+        }
+      }
+    },
+    "1300_1430": {
+      "clocks": 6840,
+      "direction_undefined": 8,
+      "evaluable": 6832,
+      "failed_predicates_per_clock": {
+        "0": 28,
+        "1": 1454,
+        "2": 2299,
+        "3": 1633,
+        "4": 1418
+      },
+      "independent_fail_counts": {
+        "efficiency": 6410,
+        "extension": 54,
+        "futures": 2981,
+        "move": 0,
+        "pullback": 4323,
+        "resume": 2855
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 1226,
+          "added_episodes_without_an_original_cue": 1095,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 57
+        },
+        "extension": {
+          "added_clocks": 2,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 2,
+          "new_dates_without_any_original_cue": 2
+        },
+        "futures": {
+          "added_clocks": 8,
+          "added_episodes_without_an_original_cue": 7,
+          "dates_with_added": 8,
+          "new_dates_without_any_original_cue": 7
+        },
+        "pullback": {
+          "added_clocks": 215,
+          "added_episodes_without_an_original_cue": 151,
+          "dates_with_added": 61,
+          "new_dates_without_any_original_cue": 43
+        },
+        "resume": {
+          "added_clocks": 3,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 3,
+          "new_dates_without_any_original_cue": 1
+        }
+      }
+    },
+    "1430_1500": {
+      "clocks": 2280,
+      "direction_undefined": 6,
+      "evaluable": 2274,
+      "failed_predicates_per_clock": {
+        "0": 9,
+        "1": 493,
+        "2": 764,
+        "3": 534,
+        "4": 474
+      },
+      "independent_fail_counts": {
+        "efficiency": 2150,
+        "extension": 11,
+        "futures": 1017,
+        "move": 0,
+        "pullback": 1402,
+        "resume": 939
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 421,
+          "added_episodes_without_an_original_cue": 387,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 69
+        },
+        "extension": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        },
+        "futures": {
+          "added_clocks": 4,
+          "added_episodes_without_an_original_cue": 3,
+          "dates_with_added": 4,
+          "new_dates_without_any_original_cue": 3
+        },
+        "pullback": {
+          "added_clocks": 68,
+          "added_episodes_without_an_original_cue": 44,
+          "dates_with_added": 31,
+          "new_dates_without_any_original_cue": 27
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    },
+    "1500_CLOSE": {
+      "clocks": 2356,
+      "direction_undefined": 8,
+      "evaluable": 2306,
+      "failed_predicates_per_clock": {
+        "0": 10,
+        "1": 463,
+        "2": 799,
+        "3": 611,
+        "4": 423
+      },
+      "independent_fail_counts": {
+        "efficiency": 2134,
+        "extension": 38,
+        "futures": 1009,
+        "move": 0,
+        "pullback": 1461,
+        "resume": 944
+      },
+      "invalid": 42,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 385,
+          "added_episodes_without_an_original_cue": 349,
+          "dates_with_added": 75,
+          "new_dates_without_any_original_cue": 66
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "futures": {
+          "added_clocks": 2,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 2,
+          "new_dates_without_any_original_cue": 0
+        },
+        "pullback": {
+          "added_clocks": 73,
+          "added_episodes_without_an_original_cue": 49,
+          "dates_with_added": 31,
+          "new_dates_without_any_original_cue": 23
+        },
+        "resume": {
+          "added_clocks": 2,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 2,
+          "new_dates_without_any_original_cue": 2
+        }
+      }
+    },
+    "policy_1300_1500": {
+      "clocks": 9120,
+      "direction_undefined": 14,
+      "evaluable": 9106,
+      "failed_predicates_per_clock": {
+        "0": 37,
+        "1": 1947,
+        "2": 3063,
+        "3": 2167,
+        "4": 1892
+      },
+      "failure_masks": {
+        "efficiency": 1647,
+        "efficiency (not evaluable: pullback+resume+futures)": 14,
+        "efficiency+extension": 1,
+        "efficiency+extension+pullback": 32,
+        "efficiency+futures": 472,
+        "efficiency+pullback": 2161,
+        "efficiency+pullback+futures": 569,
+        "efficiency+pullback+resume": 583,
+        "efficiency+pullback+resume+futures": 1891,
+        "efficiency+resume": 296,
+        "efficiency+resume+futures": 908,
+        "extension": 2,
+        "extension+pullback": 29,
+        "extension+pullback+resume+futures": 1,
+        "futures": 12,
+        "pass": 37,
+        "pullback": 283,
+        "pullback+futures": 67,
+        "pullback+resume": 34,
+        "pullback+resume+futures": 75,
+        "resume": 3,
+        "resume+futures": 3
+      },
+      "first_refusal": {
+        "future_disagrees": 12,
+        "low_efficiency": 8574,
+        "no_pullback": 459,
+        "no_resume": 6,
+        "passed": 37,
+        "stretched": 32
+      },
+      "independent_fail_counts": {
+        "efficiency": 8560,
+        "extension": 65,
+        "futures": 3998,
+        "move": 0,
+        "pullback": 5725,
+        "resume": 3794
+      },
+      "invalid": 0,
+      "pair_removal": {
+        "efficiency+extension": {
+          "added_clocks": 1650,
+          "added_episodes_without_an_original_cue": 1485,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 53
+        },
+        "efficiency+futures": {
+          "added_clocks": 2131,
+          "added_episodes_without_an_original_cue": 1798,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 53
+        },
+        "efficiency+pullback": {
+          "added_clocks": 4091,
+          "added_episodes_without_an_original_cue": 2687,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 53
+        },
+        "efficiency+resume": {
+          "added_clocks": 1946,
+          "added_episodes_without_an_original_cue": 1683,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 53
+        },
+        "extension+futures": {
+          "added_clocks": 14,
+          "added_episodes_without_an_original_cue": 12,
+          "dates_with_added": 13,
+          "new_dates_without_any_original_cue": 11
+        },
+        "extension+pullback": {
+          "added_clocks": 314,
+          "added_episodes_without_an_original_cue": 207,
+          "dates_with_added": 68,
+          "new_dates_without_any_original_cue": 45
+        },
+        "extension+resume": {
+          "added_clocks": 5,
+          "added_episodes_without_an_original_cue": 4,
+          "dates_with_added": 5,
+          "new_dates_without_any_original_cue": 3
+        },
+        "pullback+futures": {
+          "added_clocks": 362,
+          "added_episodes_without_an_original_cue": 212,
+          "dates_with_added": 67,
+          "new_dates_without_any_original_cue": 44
+        },
+        "pullback+resume": {
+          "added_clocks": 320,
+          "added_episodes_without_an_original_cue": 200,
+          "dates_with_added": 67,
+          "new_dates_without_any_original_cue": 44
+        },
+        "resume+futures": {
+          "added_clocks": 18,
+          "added_episodes_without_an_original_cue": 14,
+          "dates_with_added": 16,
+          "new_dates_without_any_original_cue": 11
+        }
+      },
+      "pullback_by_efficiency": {
+        "pullback_fail|efficiency_fail": 5236,
+        "pullback_fail|efficiency_pass": 489,
+        "pullback_pass|efficiency_fail": 3324,
+        "pullback_pass|efficiency_pass": 57
+      },
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 1647,
+          "added_episodes_without_an_original_cue": 1482,
+          "dates_with_added": 76,
+          "new_dates_without_any_original_cue": 53
+        },
+        "extension": {
+          "added_clocks": 2,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 2,
+          "new_dates_without_any_original_cue": 2
+        },
+        "futures": {
+          "added_clocks": 12,
+          "added_episodes_without_an_original_cue": 10,
+          "dates_with_added": 12,
+          "new_dates_without_any_original_cue": 10
+        },
+        "pullback": {
+          "added_clocks": 283,
+          "added_episodes_without_an_original_cue": 195,
+          "dates_with_added": 66,
+          "new_dates_without_any_original_cue": 43
+        },
+        "resume": {
+          "added_clocks": 3,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 3,
+          "new_dates_without_any_original_cue": 1
+        }
+      }
+    }
+  },
+  "SENSEX": {
+    "0915_0930": {
+      "clocks": 882,
+      "direction_undefined": 0,
+      "evaluable": 188,
+      "failed_predicates_per_clock": {
+        "0": 3,
+        "1": 34,
+        "2": 67,
+        "3": 46,
+        "4": 38
+      },
+      "independent_fail_counts": {
+        "efficiency": 175,
+        "extension": 0,
+        "futures": 87,
+        "move": 0,
+        "pullback": 116,
+        "resume": 80
+      },
+      "invalid": 694,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 29,
+          "added_episodes_without_an_original_cue": 27,
+          "dates_with_added": 23,
+          "new_dates_without_any_original_cue": 23
+        },
+        "extension": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        },
+        "futures": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "pullback": {
+          "added_clocks": 4,
+          "added_episodes_without_an_original_cue": 3,
+          "dates_with_added": 3,
+          "new_dates_without_any_original_cue": 3
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    },
+    "0930_1200": {
+      "clocks": 9450,
+      "direction_undefined": 0,
+      "evaluable": 9415,
+      "failed_predicates_per_clock": {
+        "0": 37,
+        "1": 1282,
+        "2": 3269,
+        "3": 2982,
+        "4": 1845
+      },
+      "independent_fail_counts": {
+        "efficiency": 8930,
+        "extension": 43,
+        "futures": 5485,
+        "move": 0,
+        "pullback": 5937,
+        "resume": 3751
+      },
+      "invalid": 35,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 1047,
+          "added_episodes_without_an_original_cue": 976,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 38
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "futures": {
+          "added_clocks": 23,
+          "added_episodes_without_an_original_cue": 19,
+          "dates_with_added": 17,
+          "new_dates_without_any_original_cue": 10
+        },
+        "pullback": {
+          "added_clocks": 208,
+          "added_episodes_without_an_original_cue": 146,
+          "dates_with_added": 52,
+          "new_dates_without_any_original_cue": 29
+        },
+        "resume": {
+          "added_clocks": 3,
+          "added_episodes_without_an_original_cue": 2,
+          "dates_with_added": 3,
+          "new_dates_without_any_original_cue": 1
+        }
+      }
+    },
+    "1200_1300": {
+      "clocks": 3780,
+      "direction_undefined": 0,
+      "evaluable": 3780,
+      "failed_predicates_per_clock": {
+        "0": 8,
+        "1": 417,
+        "2": 1371,
+        "3": 1244,
+        "4": 740
+      },
+      "independent_fail_counts": {
+        "efficiency": 3591,
+        "extension": 33,
+        "futures": 2339,
+        "move": 0,
+        "pullback": 2354,
+        "resume": 1534
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 345,
+          "added_episodes_without_an_original_cue": 330,
+          "dates_with_added": 61,
+          "new_dates_without_any_original_cue": 54
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "futures": {
+          "added_clocks": 5,
+          "added_episodes_without_an_original_cue": 5,
+          "dates_with_added": 5,
+          "new_dates_without_any_original_cue": 5
+        },
+        "pullback": {
+          "added_clocks": 66,
+          "added_episodes_without_an_original_cue": 47,
+          "dates_with_added": 29,
+          "new_dates_without_any_original_cue": 25
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    },
+    "1300_1430": {
+      "clocks": 5670,
+      "direction_undefined": 1,
+      "evaluable": 5669,
+      "failed_predicates_per_clock": {
+        "0": 15,
+        "1": 688,
+        "2": 2014,
+        "3": 1844,
+        "4": 1108
+      },
+      "independent_fail_counts": {
+        "efficiency": 5445,
+        "extension": 38,
+        "futures": 3430,
+        "move": 0,
+        "pullback": 3520,
+        "resume": 2247
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 598,
+          "added_episodes_without_an_original_cue": 567,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 53
+        },
+        "extension": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        },
+        "futures": {
+          "added_clocks": 7,
+          "added_episodes_without_an_original_cue": 7,
+          "dates_with_added": 7,
+          "new_dates_without_any_original_cue": 6
+        },
+        "pullback": {
+          "added_clocks": 83,
+          "added_episodes_without_an_original_cue": 64,
+          "dates_with_added": 42,
+          "new_dates_without_any_original_cue": 32
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    },
+    "1430_1500": {
+      "clocks": 1890,
+      "direction_undefined": 0,
+      "evaluable": 1890,
+      "failed_predicates_per_clock": {
+        "0": 5,
+        "1": 298,
+        "2": 679,
+        "3": 567,
+        "4": 341
+      },
+      "independent_fail_counts": {
+        "efficiency": 1797,
+        "extension": 9,
+        "futures": 1041,
+        "move": 0,
+        "pullback": 1133,
+        "resume": 741
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 244,
+          "added_episodes_without_an_original_cue": 229,
+          "dates_with_added": 62,
+          "new_dates_without_any_original_cue": 57
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "futures": {
+          "added_clocks": 4,
+          "added_episodes_without_an_original_cue": 4,
+          "dates_with_added": 4,
+          "new_dates_without_any_original_cue": 4
+        },
+        "pullback": {
+          "added_clocks": 49,
+          "added_episodes_without_an_original_cue": 29,
+          "dates_with_added": 21,
+          "new_dates_without_any_original_cue": 18
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    },
+    "1500_CLOSE": {
+      "clocks": 1953,
+      "direction_undefined": 4,
+      "evaluable": 1949,
+      "failed_predicates_per_clock": {
+        "0": 2,
+        "1": 310,
+        "2": 680,
+        "3": 614,
+        "4": 342,
+        "5": 1
+      },
+      "independent_fail_counts": {
+        "efficiency": 1877,
+        "extension": 18,
+        "futures": 1003,
+        "move": 0,
+        "pullback": 1174,
+        "resume": 813
+      },
+      "invalid": 0,
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 277,
+          "added_episodes_without_an_original_cue": 263,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 61
+        },
+        "extension": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        },
+        "futures": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "pullback": {
+          "added_clocks": 31,
+          "added_episodes_without_an_original_cue": 18,
+          "dates_with_added": 16,
+          "new_dates_without_any_original_cue": 14
+        },
+        "resume": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        }
+      }
+    },
+    "policy_1300_1500": {
+      "clocks": 7560,
+      "direction_undefined": 1,
+      "evaluable": 7559,
+      "failed_predicates_per_clock": {
+        "0": 20,
+        "1": 986,
+        "2": 2693,
+        "3": 2411,
+        "4": 1449
+      },
+      "failure_masks": {
+        "efficiency": 842,
+        "efficiency (not evaluable: pullback+resume+futures)": 1,
+        "efficiency+extension": 2,
+        "efficiency+extension+pullback": 12,
+        "efficiency+extension+pullback+futures": 2,
+        "efficiency+futures": 1129,
+        "efficiency+pullback": 1278,
+        "efficiency+pullback+futures": 1046,
+        "efficiency+pullback+resume": 583,
+        "efficiency+pullback+resume+futures": 1447,
+        "efficiency+resume": 175,
+        "efficiency+resume+futures": 726,
+        "extension": 1,
+        "extension+pullback": 25,
+        "extension+pullback+futures": 5,
+        "futures": 11,
+        "pass": 20,
+        "pullback": 132,
+        "pullback+futures": 66,
+        "pullback+resume": 18,
+        "pullback+resume+futures": 39
+      },
+      "first_refusal": {
+        "future_disagrees": 11,
+        "low_efficiency": 7243,
+        "no_pullback": 255,
+        "passed": 20,
+        "stretched": 31
+      },
+      "independent_fail_counts": {
+        "efficiency": 7242,
+        "extension": 47,
+        "futures": 4471,
+        "move": 0,
+        "pullback": 4653,
+        "resume": 2988
+      },
+      "invalid": 0,
+      "pair_removal": {
+        "efficiency+extension": {
+          "added_clocks": 845,
+          "added_episodes_without_an_original_cue": 798,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 50
+        },
+        "efficiency+futures": {
+          "added_clocks": 1982,
+          "added_episodes_without_an_original_cue": 1702,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 50
+        },
+        "efficiency+pullback": {
+          "added_clocks": 2252,
+          "added_episodes_without_an_original_cue": 1646,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 50
+        },
+        "efficiency+resume": {
+          "added_clocks": 1017,
+          "added_episodes_without_an_original_cue": 932,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 50
+        },
+        "extension+futures": {
+          "added_clocks": 12,
+          "added_episodes_without_an_original_cue": 12,
+          "dates_with_added": 10,
+          "new_dates_without_any_original_cue": 8
+        },
+        "extension+pullback": {
+          "added_clocks": 158,
+          "added_episodes_without_an_original_cue": 109,
+          "dates_with_added": 46,
+          "new_dates_without_any_original_cue": 34
+        },
+        "extension+resume": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "pullback+futures": {
+          "added_clocks": 209,
+          "added_episodes_without_an_original_cue": 121,
+          "dates_with_added": 51,
+          "new_dates_without_any_original_cue": 39
+        },
+        "pullback+resume": {
+          "added_clocks": 150,
+          "added_episodes_without_an_original_cue": 99,
+          "dates_with_added": 47,
+          "new_dates_without_any_original_cue": 35
+        },
+        "resume+futures": {
+          "added_clocks": 11,
+          "added_episodes_without_an_original_cue": 11,
+          "dates_with_added": 10,
+          "new_dates_without_any_original_cue": 8
+        }
+      },
+      "pullback_by_efficiency": {
+        "pullback_fail|efficiency_fail": 4368,
+        "pullback_fail|efficiency_pass": 285,
+        "pullback_pass|efficiency_fail": 2874,
+        "pullback_pass|efficiency_pass": 32
+      },
+      "single_removal": {
+        "efficiency": {
+          "added_clocks": 842,
+          "added_episodes_without_an_original_cue": 795,
+          "dates_with_added": 63,
+          "new_dates_without_any_original_cue": 50
+        },
+        "extension": {
+          "added_clocks": 1,
+          "added_episodes_without_an_original_cue": 1,
+          "dates_with_added": 1,
+          "new_dates_without_any_original_cue": 1
+        },
+        "futures": {
+          "added_clocks": 11,
+          "added_episodes_without_an_original_cue": 11,
+          "dates_with_added": 10,
+          "new_dates_without_any_original_cue": 8
+        },
+        "pullback": {
+          "added_clocks": 132,
+          "added_episodes_without_an_original_cue": 93,
+          "dates_with_added": 46,
+          "new_dates_without_any_original_cue": 34
+        },
+        "resume": {
+          "added_clocks": 0,
+          "added_episodes_without_an_original_cue": 0,
+          "dates_with_added": 0,
+          "new_dates_without_any_original_cue": 0
+        }
+      }
+    }
+  },
+  "en516_receipt_check": {
+    "archive_sha256": "41378026db4cddd37dabfdb13fa9e4b17e07381f7a687bb0d27df646c145f480",
+    "counts": {
+      "dates": 139,
+      "zero_net_move_clocks": 15
+    },
+    "differing_dates": [
+      {
+        "date": "NIFTY-2024-12-26",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 2
+      },
+      {
+        "date": "NIFTY-2025-02-20",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2025-04-03",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2025-04-30",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2025-07-10",
+        "explained_by_zero_net_move": true,
+        "relabelled": 2,
+        "zero_net_move_clocks": 2
+      },
+      {
+        "date": "NIFTY-2025-11-11",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2026-03-02",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2026-06-30",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2026-07-21",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "NIFTY-2026-10-13",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      },
+      {
+        "date": "SENSEX-2025-10-23",
+        "explained_by_zero_net_move": true,
+        "relabelled": 1,
+        "zero_net_move_clocks": 1
+      }
+    ],
+    "unexplained": []
+  },
+  "family": "EN595",
+  "lane": "counts only"
+}
