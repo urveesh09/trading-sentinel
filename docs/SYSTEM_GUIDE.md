@@ -1,3 +1,8 @@
+<!-- EN598_COVERAGE_BLOCKED -->
+## EN598 2026-morning completion blocked at parity (no price)
+
+[Coverage check](research/simulation/2026-11-29-expiry-en594/EN598.md#coverage-check): before 12:00 the older archives hold only one or two contracts a day for 42 of 43 NIFTY 2026 dates, so 0 of 43 pass the committed overlap limits. Nothing was frozen or priced; the original morning limit stands.
+
 <!-- EN598_COVERAGE_METHOD -->
 ## EN598 coverage completion: method fixed before comparison
 

@@ -1,0 +1,872 @@
+{
+  "admitted": 0,
+  "dates": {
+    "2026-01-06": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-01-13": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-01-20": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-01-27": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-02-03": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-02-10": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-02-17": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-02-24": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-03-02": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-03-10": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-03-17": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-03-24": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-03-30": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-04-07": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-04-13": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-04-21": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-04-28": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-05-05": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-05-12": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-05-19": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-05-26": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-06-02": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-06-09": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-06-16": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-06-23": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-06-30": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-07-07": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-07-14": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-07-21": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-07-28": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-08-04": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-08-11": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-08-18": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-08-25": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-09-01": {
+      "admitted": false,
+      "counts": {
+        "both": 600,
+        "close_equal": 600,
+        "contracts_vendor_only": 39,
+        "ohlc_equal": 600,
+        "open_equal": 600,
+        "rebuilt": 600,
+        "traded_flag_equal": 600,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9319727891156463
+      }
+    },
+    "2026-09-08": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-09-15": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-09-22": {
+      "admitted": false,
+      "counts": {
+        "both": 600,
+        "close_equal": 600,
+        "contracts_vendor_only": 39,
+        "ohlc_equal": 600,
+        "open_equal": 600,
+        "rebuilt": 600,
+        "traded_flag_equal": 600,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9319727891156463
+      }
+    },
+    "2026-09-29": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-10-06": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8820
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9523809523809523
+      }
+    },
+    "2026-10-13": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8308
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9494463168030813
+      }
+    },
+    "2026-10-19": {
+      "admitted": false,
+      "counts": {
+        "both": 420,
+        "close_equal": 420,
+        "contracts_vendor_only": 40,
+        "ohlc_equal": 420,
+        "open_equal": 420,
+        "rebuilt": 420,
+        "traded_flag_equal": 420,
+        "vendor": 8408
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 1.0,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.9500475737392959
+      }
+    },
+    "2026-10-27": {
+      "admitted": false,
+      "counts": {
+        "both": 4833,
+        "close_equal": 4810,
+        "contracts_vendor_only": 0,
+        "ohlc_equal": 4809,
+        "open_equal": 4833,
+        "rebuilt": 4833,
+        "traded_flag_equal": 4824,
+        "vendor": 8755
+      },
+      "rebuilt_minutes_before_noon": 165,
+      "shares": {
+        "close_equal": 0.9952410511069729,
+        "open_equal": 1.0,
+        "rebuilt_only": 0.0,
+        "vendor_only": 0.4479725870930897
+      }
+    }
+  },
+  "family": "EN598",
+  "limits": {
+    "close_equal": 0.99,
+    "one_sided": 0.01,
+    "open_equal": 0.99
+  },
+  "stage": "coverage completion parity from 12:00; no price result"
+}
