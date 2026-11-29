@@ -1,3 +1,8 @@
+<!-- EN584_MATCHED_RESULT -->
+## EN584 completed source benchmark
+
+The [EN584 results](research/simulation/2026-11-29-expiry-en584/EN584.md) compare both source feeds in the shared one-lot model on 76 NIFTY dates. Common purchases match and E03.2 has seven extra purchases. Both are negative in 2026; SENSEX normalization remains underpowered.
+
 <!-- EN584_MATCHED_FREEZE -->
 ## EN584 matched benchmark freeze
 
