@@ -1,0 +1,77 @@
+{
+  "family": "EN616",
+  "files": {
+    "2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md": "ac4ebc922e697899b46e4d52b37a5a474e288536b789446cacabc7fa9b8bb6a8",
+    "2026-11-29-expiry-en615-plan/PROPOSAL.md": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+    "2026-11-29-expiry-en615-plan/REVIEW_RESOLUTION.md": "c89099c3b96ea74cf409c6bfbaf135c8cfcfe562775c680f7f29be08dfb5159b",
+    "2026-11-29-expiry-en615-plan/evidence/cross-cues.json": "81a2690efdedb5745c56831c28913e928c6102497f5df8a1fc458f22c2657a98",
+    "2026-11-29-expiry-en615/METHOD616.md": "850424d2729549354762bc43fe0da5a375f4ddbc9d2bda35539fd14ffb51dd9f",
+    "2026-11-29-expiry-en615/PLAN.md": "3a6e26922b5c62496ffa748dc7953fc6aab50053066943642ce46dbe815da649",
+    "2026-11-29-expiry-en615/check616.py": "7972b7421959edfb9fd7be0149f14bdc03660a4cf646e6536ec64ebacce139e3",
+    "2026-11-29-expiry-en615/common615.py": "30f50ca5fdd10b0dce7692ce89e0dbb869b19f4d02890099a8ef1f11e91d2083",
+    "2026-11-29-expiry-en615/spread616.py": "e93fd7ab7e033a4f6512a71d88bb36fb70cceafe93885d76b415f60c4b780cd7",
+    "2026-11-29-expiry-en615/test_spread616.py": "8a3c20f592786e848109572c295adbf08abd1b8b66ae12314d9a38521ca0f28b"
+  },
+  "label": "RETAINED_DERIVED_QUOTES",
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "quote_files": {
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-09-10.pkl": "20644063980940412e3fc591350924ff6f6e3148ba2f6f6f210002db92deddfc",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-09-15.pkl": "02317f6f3d6012b427522ccf38b927013c0b7f914b21e055d4c97ce2fa952a70",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-09-17.pkl": "e042f559089de2e71360700c6ef32aa4bfde96646ec7cf49ccceb32a75c10990",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-09-22.pkl": "48feb47ec33a0463863d0c03cb5928484701b6f98d994045c8ba65fd53c580eb",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-09-24.pkl": "8743c4e1727dd612f67fb0c40e0d1d3cd11a1a1ea13d0efda33c1043d5734d74",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-09-29.pkl": "cf8057298e5e19dec1c42636001985a527ae7695b9cfc28726515ef00336bfe0",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-01.pkl": "37a56a32753977665894d2582889a661fcd850c7d6e9e46627abb4b948638abf",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-06.pkl": "c9bd7a38a88f062f3d2ff80a04d84a8e5caabd432d1163ff073b29751fdac7cb",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-08.pkl": "dc5d0f8a16df1c5e1f91a053ec495788492686c14908ac7dcfeaf938c62dfe46",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-13.pkl": "d3334fc581a9e78fed4657791d3dd814555797c2e5ee2a95f0008e7caca1e94e",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-15.pkl": "24abef61da9614037141cc13d678cc5f0422e8349ae3f32ca5e88b01aa5f1842",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-19.pkl": "9336edbcb1717e00e051a6f1910792271339cec430b47f9f22ceccf6d84dffd7",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-22.pkl": "976ed6d1a3714f89de3e84ad1898802e12ab318e4678dc5b639b88e806a09e35",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-27.pkl": "6dcede3ce15505d5ce7048792434de08cd1a20907f035254c094d4b1e1c6b478",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-10-29.pkl": "12dd890f8596dc8531d939cb23298eae408e3afd5e52ce56a06d11d3268c156e",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-11-03.pkl": "92c309acb5f7344da8f497072984fdb2ce7d451f4594224bbfcd14521281d21c",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-11-05.pkl": "62e9d9f345bccea29bf69d17feedf54f9f62c7c1bac1e997c0fcf6f3c634e303",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-11-09.pkl": "0754945f521b71a7aebc97794d9fe97a37c3c38da895a9935168ac6a5b3c5f02",
+    "2026-11-17-expiry-en/_local/quotes-20261117/quotes-2026-11-12.pkl": "bea07d6f8610ab8dc422ec6125c714dfe44e13c9d86dc1fcf59e566c8585bf08"
+  },
+  "rule": {
+    "bands": [
+      [
+        0,
+        20
+      ],
+      [
+        20,
+        50
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        100,
+        200
+      ],
+      [
+        200,
+        null
+      ]
+    ],
+    "floor": {
+      "NIFTY": 6,
+      "SENSEX": 20
+    },
+    "gate": [
+      200,
+      5
+    ],
+    "minutes": [
+      225,
+      344
+    ],
+    "strikes": 3,
+    "tick": 0.05
+  }
+}

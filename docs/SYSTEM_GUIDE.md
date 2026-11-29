@@ -1,3 +1,8 @@
+<!-- EN616_FREEZE -->
+## EN616 spread measurement: frozen (2026-11-29, Dev only)
+
+[Method](research/simulation/2026-11-29-expiry-en615/METHOD616.md): displayed half-spread of the three nearest strikes, 13:00-14:59, from the 19 retained quote day files (RETAINED_DERIVED_QUOTES, no export opened). Mark = max(ceil(H75 ticks)+1, floor 20 SENSEX / 6 NIFTY); a failed gate gives the floor. No quote read yet. Nothing live.
+
 <!-- EN615_LAB_ROSTER -->
 ## EN615-EN624 session 1: plan and count-only lab roster (2026-11-29, Dev only)
 
