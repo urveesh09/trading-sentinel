@@ -1,0 +1,147 @@
+{
+  "cohort": "SX",
+  "dates_with_one_second_index": 8,
+  "incomplete": {
+    "incomplete": 935,
+    "incomplete_all_four_equal": 935,
+    "incomplete_with_stored_bar": 935,
+    "minute_labels": 1445
+  },
+  "passed": true,
+  "per_date": {
+    "2026-08-20": {
+      "incomplete": 180,
+      "incomplete_all_four_equal": 180,
+      "incomplete_with_stored_bar": 180,
+      "minute_labels": 181,
+      "stamp_is_end": {
+        "all_four_equal": 0,
+        "compared": 1
+      },
+      "stamp_is_start": {
+        "all_four_equal": 1,
+        "compared": 1
+      }
+    },
+    "2026-08-27": {
+      "incomplete": 176,
+      "incomplete_all_four_equal": 176,
+      "incomplete_with_stored_bar": 176,
+      "minute_labels": 180,
+      "stamp_is_end": {
+        "all_four_equal": 1,
+        "compared": 4
+      },
+      "stamp_is_start": {
+        "all_four_equal": 4,
+        "compared": 4
+      }
+    },
+    "2026-09-03": {
+      "incomplete": 179,
+      "incomplete_all_four_equal": 179,
+      "incomplete_with_stored_bar": 179,
+      "minute_labels": 180,
+      "stamp_is_end": {
+        "all_four_equal": 0,
+        "compared": 1
+      },
+      "stamp_is_start": {
+        "all_four_equal": 1,
+        "compared": 1
+      }
+    },
+    "2026-09-10": {
+      "incomplete": 179,
+      "incomplete_all_four_equal": 179,
+      "incomplete_with_stored_bar": 179,
+      "minute_labels": 181,
+      "stamp_is_end": {
+        "all_four_equal": 0,
+        "compared": 2
+      },
+      "stamp_is_start": {
+        "all_four_equal": 2,
+        "compared": 2
+      }
+    },
+    "2026-09-17": {
+      "incomplete": 179,
+      "incomplete_all_four_equal": 179,
+      "incomplete_with_stored_bar": 179,
+      "minute_labels": 180,
+      "stamp_is_end": {
+        "all_four_equal": 0,
+        "compared": 1
+      },
+      "stamp_is_start": {
+        "all_four_equal": 1,
+        "compared": 1
+      }
+    },
+    "2026-09-24": {
+      "incomplete": 15,
+      "incomplete_all_four_equal": 15,
+      "incomplete_with_stored_bar": 15,
+      "minute_labels": 181,
+      "stamp_is_end": {
+        "all_four_equal": 3,
+        "compared": 166
+      },
+      "stamp_is_start": {
+        "all_four_equal": 166,
+        "compared": 166
+      }
+    },
+    "2026-10-01": {
+      "incomplete": 14,
+      "incomplete_all_four_equal": 14,
+      "incomplete_with_stored_bar": 14,
+      "minute_labels": 181,
+      "stamp_is_end": {
+        "all_four_equal": 4,
+        "compared": 167
+      },
+      "stamp_is_start": {
+        "all_four_equal": 167,
+        "compared": 167
+      }
+    },
+    "2026-10-08": {
+      "incomplete": 13,
+      "incomplete_all_four_equal": 13,
+      "incomplete_with_stored_bar": 13,
+      "minute_labels": 181,
+      "stamp_is_end": {
+        "all_four_equal": 3,
+        "compared": 168
+      },
+      "stamp_is_start": {
+        "all_four_equal": 168,
+        "compared": 168
+      }
+    }
+  },
+  "pooled": {
+    "stamp_is_end": {
+      "all_four_equal": 11,
+      "compared": 510,
+      "share": 0.021568627450980392
+    },
+    "stamp_is_start": {
+      "all_four_equal": 510,
+      "compared": 510,
+      "share": 1.0
+    }
+  },
+  "result": "PASS",
+  "rule": {
+    "end_share_at_most": 0.05,
+    "minimum_complete_minutes_each_reading": 300,
+    "start_share_at_least": 0.999,
+    "tolerance": 1e-09
+  },
+  "scope": "Index aggregation only; no probe, return or move",
+  "script_sha256": "01b2a7ac7e0cae9336a2dcb004f20afd713cffaaced719bd802a55d846c24a43",
+  "test": "EN582 stamp test (a)"
+}

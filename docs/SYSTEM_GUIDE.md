@@ -1,3 +1,15 @@
+<!-- EN582_FREEZE -->
+## 2026-11-29 research: EN582 SENSEX direction test frozen
+
+Amendment A1 stage only: no order is priced. SENSEX stamp test (a) passed: 510
+of 510 complete minutes match under start stamps, 11 under end stamps. The
+frozen EN575 estimand is imported unchanged; the new code adds the pass rule
+under both tie readings and the 2025/2026 split. A Day-0 dry run equals EN575's
+Day-0 T and T_pb, a second calculation matches it under both readings, and 8
+synthetic tests pass. At this freeze no SENSEX probe or forward move had been
+computed. No engine, runtime, setting or atlas change. Not pushed or deployed.
+[Plan](research/simulation/2026-11-29-expiry-en582/PLAN.md).
+
 <!-- EN582_GATE_AMENDMENT -->
 ## 2026-11-29 research: a SENSEX direction test now gates all remaining S1 families
 
