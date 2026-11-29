@@ -1,0 +1,2029 @@
+{
+  "eligible_source_files": [
+    "EN605-results.json",
+    "EN608-counts.json"
+  ],
+  "enabled": {
+    "NIFTY": [
+      "PHASE0",
+      "PHASE1",
+      "PHASE2",
+      "DELAY10",
+      "DELAY30"
+    ],
+    "SENSEX": [
+      "CROSS1250",
+      "CROSS_OPEN",
+      "CROSS_OPPOSITE"
+    ]
+  },
+  "paired_cross_common": {
+    "0": {
+      "dates": 57,
+      "episodes": 121
+    },
+    "500": {
+      "dates": 57,
+      "episodes": 121
+    }
+  },
+  "sessions": {
+    "NIFTY-2026-08-25": {
+      "actionable": {
+        "DELAY10|0": [
+          47401,
+          52341,
+          53311,
+          53791
+        ],
+        "DELAY10|500": [
+          47401,
+          52341,
+          53311,
+          53791
+        ],
+        "DELAY30|0": [
+          47421,
+          52361,
+          53331,
+          53811
+        ],
+        "DELAY30|500": [
+          47421,
+          52361,
+          53331,
+          53811
+        ],
+        "PHASE0|0": [],
+        "PHASE0|500": [],
+        "PHASE1|0": [
+          47391,
+          52331,
+          53301,
+          53781
+        ],
+        "PHASE1|500": [
+          47391,
+          52331,
+          53301,
+          53781
+        ],
+        "PHASE2|0": [
+          52341,
+          53351,
+          53791
+        ],
+        "PHASE2|500": [
+          52341,
+          53351,
+          53791
+        ],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-08-25",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-09-01": {
+      "actionable": {
+        "DELAY10|0": [
+          48061,
+          49531,
+          50171,
+          50911
+        ],
+        "DELAY10|500": [
+          48061,
+          49531,
+          50171,
+          50911
+        ],
+        "DELAY30|0": [
+          48081,
+          49551,
+          50191,
+          50931
+        ],
+        "DELAY30|500": [
+          48081,
+          49551,
+          50191,
+          50931
+        ],
+        "PHASE0|0": [
+          50161
+        ],
+        "PHASE0|500": [
+          50161
+        ],
+        "PHASE1|0": [
+          48051,
+          49521,
+          50161,
+          50901
+        ],
+        "PHASE1|500": [
+          48051,
+          49521,
+          50161,
+          50901
+        ],
+        "PHASE2|0": [
+          50181
+        ],
+        "PHASE2|500": [
+          50181
+        ],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-09-01",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-09-08": {
+      "actionable": {
+        "DELAY10|0": [
+          48601
+        ],
+        "DELAY10|500": [
+          48601
+        ],
+        "DELAY30|0": [
+          48621
+        ],
+        "DELAY30|500": [
+          48621
+        ],
+        "PHASE0|0": [],
+        "PHASE0|500": [],
+        "PHASE1|0": [
+          48591
+        ],
+        "PHASE1|500": [
+          48591
+        ],
+        "PHASE2|0": [],
+        "PHASE2|500": [],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-09-08",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-09-15": {
+      "actionable": {
+        "DELAY10|0": [
+          51331,
+          51541,
+          52761
+        ],
+        "DELAY10|500": [
+          51331,
+          51541,
+          52761
+        ],
+        "DELAY30|0": [
+          51351,
+          51561,
+          52781
+        ],
+        "DELAY30|500": [
+          51351,
+          51561,
+          52781
+        ],
+        "PHASE0|0": [
+          51541
+        ],
+        "PHASE0|500": [
+          51541
+        ],
+        "PHASE1|0": [
+          51321,
+          51531,
+          52751
+        ],
+        "PHASE1|500": [
+          51321,
+          51531,
+          52751
+        ],
+        "PHASE2|0": [
+          51541
+        ],
+        "PHASE2|500": [
+          51541
+        ],
+        "PHASE3|0": [
+          51571
+        ],
+        "PHASE3|500": [
+          51571
+        ]
+      },
+      "day": "2026-09-15",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-09-22": {
+      "actionable": {
+        "DELAY10|0": [
+          48901,
+          51491,
+          51671
+        ],
+        "DELAY10|500": [
+          48901,
+          51491,
+          51671
+        ],
+        "DELAY30|0": [
+          48921,
+          51511,
+          51691
+        ],
+        "DELAY30|500": [
+          48921,
+          51511,
+          51691
+        ],
+        "PHASE0|0": [
+          51481,
+          51661
+        ],
+        "PHASE0|500": [
+          51481,
+          51661
+        ],
+        "PHASE1|0": [
+          48891,
+          51481,
+          51661
+        ],
+        "PHASE1|500": [
+          48891,
+          51481,
+          51661
+        ],
+        "PHASE2|0": [],
+        "PHASE2|500": [],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-09-22",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-09-29": {
+      "actionable": {
+        "DELAY10|0": [
+          49861
+        ],
+        "DELAY10|500": [
+          49861
+        ],
+        "DELAY30|0": [
+          49881
+        ],
+        "DELAY30|500": [
+          49881
+        ],
+        "PHASE0|0": [
+          49861
+        ],
+        "PHASE0|500": [
+          49861
+        ],
+        "PHASE1|0": [
+          49851
+        ],
+        "PHASE1|500": [
+          49851
+        ],
+        "PHASE2|0": [
+          49861
+        ],
+        "PHASE2|500": [
+          49861
+        ],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-09-29",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-10-06": {
+      "actionable": {
+        "DELAY10|0": [],
+        "DELAY10|500": [],
+        "DELAY30|0": [],
+        "DELAY30|500": [],
+        "PHASE0|0": [],
+        "PHASE0|500": [],
+        "PHASE1|0": [],
+        "PHASE1|500": [],
+        "PHASE2|0": [],
+        "PHASE2|500": [],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-10-06",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-10-13": {
+      "actionable": {
+        "DELAY10|0": [
+          47661,
+          52651,
+          53601
+        ],
+        "DELAY10|500": [
+          47661,
+          52651,
+          53601
+        ],
+        "DELAY30|0": [
+          47681,
+          52671,
+          53621
+        ],
+        "DELAY30|500": [
+          47681,
+          52671,
+          53621
+        ],
+        "PHASE0|0": [],
+        "PHASE0|500": [],
+        "PHASE1|0": [
+          47651,
+          52641,
+          53591
+        ],
+        "PHASE1|500": [
+          47651,
+          52641,
+          53591
+        ],
+        "PHASE2|0": [
+          52671,
+          53601
+        ],
+        "PHASE2|500": [
+          52671,
+          53601
+        ],
+        "PHASE3|0": [
+          53611
+        ],
+        "PHASE3|500": [
+          53611
+        ]
+      },
+      "day": "2026-10-13",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-10-19": {
+      "actionable": {
+        "DELAY10|0": [],
+        "DELAY10|500": [],
+        "DELAY30|0": [],
+        "DELAY30|500": [],
+        "PHASE0|0": [],
+        "PHASE0|500": [],
+        "PHASE1|0": [],
+        "PHASE1|500": [],
+        "PHASE2|0": [],
+        "PHASE2|500": [],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-10-19",
+      "index": "NIFTY"
+    },
+    "NIFTY-2026-10-27": {
+      "actionable": {
+        "DELAY10|0": [
+          46831,
+          47881
+        ],
+        "DELAY10|500": [
+          46831,
+          47881
+        ],
+        "DELAY30|0": [
+          46851,
+          47901
+        ],
+        "DELAY30|500": [
+          46851,
+          47901
+        ],
+        "PHASE0|0": [],
+        "PHASE0|500": [],
+        "PHASE1|0": [
+          46821,
+          47871
+        ],
+        "PHASE1|500": [
+          46821,
+          47871
+        ],
+        "PHASE2|0": [],
+        "PHASE2|500": [],
+        "PHASE3|0": [],
+        "PHASE3|500": []
+      },
+      "day": "2026-10-27",
+      "index": "NIFTY"
+    },
+    "SENSEX-2025-07-29": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48840
+        ],
+        "CROSS_OPEN|500": [
+          48840
+        ],
+        "CROSS_OPPOSITE|0": [
+          48840
+        ],
+        "CROSS_OPPOSITE|500": [
+          48840
+        ]
+      },
+      "day": "2025-07-29",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-08-05": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [],
+        "CROSS_OPEN|500": [],
+        "CROSS_OPPOSITE|0": [],
+        "CROSS_OPPOSITE|500": []
+      },
+      "day": "2025-08-05",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-08-12": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [],
+        "CROSS_OPEN|500": [],
+        "CROSS_OPPOSITE|0": [],
+        "CROSS_OPPOSITE|500": []
+      },
+      "day": "2025-08-12",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-08-19": {
+      "actionable": {
+        "CROSS1250|0": [
+          53160
+        ],
+        "CROSS1250|500": [
+          53160
+        ],
+        "CROSS_OPEN|0": [
+          50880,
+          53160
+        ],
+        "CROSS_OPEN|500": [
+          50880,
+          53160
+        ],
+        "CROSS_OPPOSITE|0": [
+          50880,
+          53160
+        ],
+        "CROSS_OPPOSITE|500": [
+          50880,
+          53160
+        ]
+      },
+      "day": "2025-08-19",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-08-26": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47640,
+          48420
+        ],
+        "CROSS_OPEN|500": [
+          47640,
+          48420
+        ],
+        "CROSS_OPPOSITE|0": [
+          47640,
+          48420
+        ],
+        "CROSS_OPPOSITE|500": [
+          47640,
+          48420
+        ]
+      },
+      "day": "2025-08-26",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-09-04": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47400,
+          47760,
+          49440,
+          51420
+        ],
+        "CROSS_OPEN|500": [
+          47400,
+          47760,
+          49440,
+          51420
+        ],
+        "CROSS_OPPOSITE|0": [
+          47400,
+          47760,
+          49440,
+          51420
+        ],
+        "CROSS_OPPOSITE|500": [
+          47400,
+          47760,
+          49440,
+          51420
+        ]
+      },
+      "day": "2025-09-04",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-09-11": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          52740
+        ],
+        "CROSS_OPEN|500": [
+          52740
+        ],
+        "CROSS_OPPOSITE|0": [
+          52740
+        ],
+        "CROSS_OPPOSITE|500": [
+          52740
+        ]
+      },
+      "day": "2025-09-11",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-09-18": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          46860,
+          47760
+        ],
+        "CROSS_OPEN|500": [
+          46860,
+          47760
+        ],
+        "CROSS_OPPOSITE|0": [
+          46860,
+          47760
+        ],
+        "CROSS_OPPOSITE|500": [
+          46860,
+          47760
+        ]
+      },
+      "day": "2025-09-18",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-09-25": {
+      "actionable": {
+        "CROSS1250|0": [
+          52860,
+          53520
+        ],
+        "CROSS1250|500": [
+          52860,
+          53520
+        ],
+        "CROSS_OPEN|0": [
+          47880,
+          48000,
+          52860,
+          53520
+        ],
+        "CROSS_OPEN|500": [
+          47880,
+          48000,
+          52860,
+          53520
+        ],
+        "CROSS_OPPOSITE|0": [
+          47880,
+          48000,
+          52860,
+          53520
+        ],
+        "CROSS_OPPOSITE|500": [
+          47880,
+          48000,
+          52860,
+          53520
+        ]
+      },
+      "day": "2025-09-25",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-10-01": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [],
+        "CROSS_OPEN|500": [],
+        "CROSS_OPPOSITE|0": [],
+        "CROSS_OPPOSITE|500": []
+      },
+      "day": "2025-10-01",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-10-09": {
+      "actionable": {
+        "CROSS1250|0": [
+          52620
+        ],
+        "CROSS1250|500": [
+          52620
+        ],
+        "CROSS_OPEN|0": [
+          52620
+        ],
+        "CROSS_OPEN|500": [
+          52620
+        ],
+        "CROSS_OPPOSITE|0": [
+          52620
+        ],
+        "CROSS_OPPOSITE|500": [
+          52620
+        ]
+      },
+      "day": "2025-10-09",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-10-16": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48060,
+          50940
+        ],
+        "CROSS_OPEN|500": [
+          48060,
+          50940
+        ],
+        "CROSS_OPPOSITE|0": [
+          48060,
+          50940
+        ],
+        "CROSS_OPPOSITE|500": [
+          48060,
+          50940
+        ]
+      },
+      "day": "2025-10-16",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-10-23": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          50100
+        ],
+        "CROSS_OPEN|500": [
+          50100
+        ],
+        "CROSS_OPPOSITE|0": [
+          50100
+        ],
+        "CROSS_OPPOSITE|500": [
+          50100
+        ]
+      },
+      "day": "2025-10-23",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-10-30": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47940,
+          51720,
+          52020,
+          53520
+        ],
+        "CROSS_OPEN|500": [
+          47940,
+          51720,
+          52020,
+          53520
+        ],
+        "CROSS_OPPOSITE|0": [
+          47940,
+          51720,
+          52020,
+          53520
+        ],
+        "CROSS_OPPOSITE|500": [
+          47940,
+          51720,
+          52020,
+          53520
+        ]
+      },
+      "day": "2025-10-30",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-11-06": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47160,
+          49740
+        ],
+        "CROSS_OPEN|500": [
+          47160,
+          49740
+        ],
+        "CROSS_OPPOSITE|0": [
+          47160,
+          49740
+        ],
+        "CROSS_OPPOSITE|500": [
+          47160,
+          49740
+        ]
+      },
+      "day": "2025-11-06",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-11-13": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47640,
+          50400,
+          52560
+        ],
+        "CROSS_OPEN|500": [
+          47640,
+          50400,
+          52560
+        ],
+        "CROSS_OPPOSITE|0": [
+          47640,
+          50400,
+          52560
+        ],
+        "CROSS_OPPOSITE|500": [
+          47640,
+          50400,
+          52560
+        ]
+      },
+      "day": "2025-11-13",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-11-20": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          52620
+        ],
+        "CROSS_OPEN|500": [
+          52620
+        ],
+        "CROSS_OPPOSITE|0": [
+          52620
+        ],
+        "CROSS_OPPOSITE|500": [
+          52620
+        ]
+      },
+      "day": "2025-11-20",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-11-27": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          46920,
+          48180,
+          52980
+        ],
+        "CROSS_OPEN|500": [
+          46920,
+          48180,
+          52980
+        ],
+        "CROSS_OPPOSITE|0": [
+          46920,
+          48180,
+          52980
+        ],
+        "CROSS_OPPOSITE|500": [
+          46920,
+          48180,
+          52980
+        ]
+      },
+      "day": "2025-11-27",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-12-04": {
+      "actionable": {
+        "CROSS1250|0": [
+          53580
+        ],
+        "CROSS1250|500": [
+          53580
+        ],
+        "CROSS_OPEN|0": [
+          53580
+        ],
+        "CROSS_OPEN|500": [
+          53580
+        ],
+        "CROSS_OPPOSITE|0": [
+          53580
+        ],
+        "CROSS_OPPOSITE|500": [
+          53580
+        ]
+      },
+      "day": "2025-12-04",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-12-11": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47100,
+          50400,
+          51720
+        ],
+        "CROSS_OPEN|500": [
+          47100,
+          50400,
+          51720
+        ],
+        "CROSS_OPPOSITE|0": [
+          47100,
+          50400,
+          51720
+        ],
+        "CROSS_OPPOSITE|500": [
+          47100,
+          50400,
+          51720
+        ]
+      },
+      "day": "2025-12-11",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-12-18": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47160
+        ],
+        "CROSS_OPEN|500": [
+          47160
+        ],
+        "CROSS_OPPOSITE|0": [
+          47160
+        ],
+        "CROSS_OPPOSITE|500": [
+          47160
+        ]
+      },
+      "day": "2025-12-18",
+      "index": "SENSEX"
+    },
+    "SENSEX-2025-12-24": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47580,
+          52020
+        ],
+        "CROSS_OPEN|500": [
+          47580,
+          52020
+        ],
+        "CROSS_OPPOSITE|0": [
+          47580,
+          52020
+        ],
+        "CROSS_OPPOSITE|500": [
+          47580,
+          52020
+        ]
+      },
+      "day": "2025-12-24",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-01-01": {
+      "actionable": {
+        "CROSS1250|0": [
+          52620
+        ],
+        "CROSS1250|500": [
+          52620
+        ],
+        "CROSS_OPEN|0": [
+          52620
+        ],
+        "CROSS_OPEN|500": [
+          52620
+        ],
+        "CROSS_OPPOSITE|0": [
+          52620
+        ],
+        "CROSS_OPPOSITE|500": [
+          52620
+        ]
+      },
+      "day": "2026-01-01",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-01-08": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          46860,
+          49620,
+          51720
+        ],
+        "CROSS_OPEN|500": [
+          46860,
+          49620,
+          51720
+        ],
+        "CROSS_OPPOSITE|0": [
+          46860,
+          49620,
+          51720
+        ],
+        "CROSS_OPPOSITE|500": [
+          46860,
+          49620,
+          51720
+        ]
+      },
+      "day": "2026-01-08",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-01-14": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48120,
+          48840
+        ],
+        "CROSS_OPEN|500": [
+          48120,
+          48840
+        ],
+        "CROSS_OPPOSITE|0": [
+          48120,
+          48840
+        ],
+        "CROSS_OPPOSITE|500": [
+          48120,
+          48840
+        ]
+      },
+      "day": "2026-01-14",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-01-22": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48660,
+          48900,
+          49140,
+          49980,
+          52320
+        ],
+        "CROSS_OPEN|500": [
+          48660,
+          48900,
+          49140,
+          49980,
+          52320
+        ],
+        "CROSS_OPPOSITE|0": [
+          48660,
+          48900,
+          49140,
+          49980,
+          52320
+        ],
+        "CROSS_OPPOSITE|500": [
+          48660,
+          48900,
+          49140,
+          49980,
+          52320
+        ]
+      },
+      "day": "2026-01-22",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-01-29": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48840,
+          49500
+        ],
+        "CROSS_OPEN|500": [
+          48840,
+          49500
+        ],
+        "CROSS_OPPOSITE|0": [
+          48840,
+          49500
+        ],
+        "CROSS_OPPOSITE|500": [
+          48840,
+          49500
+        ]
+      },
+      "day": "2026-01-29",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-02-05": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          52860
+        ],
+        "CROSS_OPEN|500": [
+          52860
+        ],
+        "CROSS_OPPOSITE|0": [
+          52860
+        ],
+        "CROSS_OPPOSITE|500": [
+          52860
+        ]
+      },
+      "day": "2026-02-05",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-02-12": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          49740
+        ],
+        "CROSS_OPEN|500": [
+          49740
+        ],
+        "CROSS_OPPOSITE|0": [
+          49740
+        ],
+        "CROSS_OPPOSITE|500": [
+          49740
+        ]
+      },
+      "day": "2026-02-12",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-02-19": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48120
+        ],
+        "CROSS_OPEN|500": [
+          48120
+        ],
+        "CROSS_OPPOSITE|0": [
+          48120
+        ],
+        "CROSS_OPPOSITE|500": [
+          48120
+        ]
+      },
+      "day": "2026-02-19",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-02-26": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47100
+        ],
+        "CROSS_OPEN|500": [
+          47100
+        ],
+        "CROSS_OPPOSITE|0": [
+          47100
+        ],
+        "CROSS_OPPOSITE|500": [
+          47100
+        ]
+      },
+      "day": "2026-02-26",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-03-05": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47100,
+          50040,
+          52800,
+          52860,
+          52920
+        ],
+        "CROSS_OPEN|500": [
+          47100,
+          50040,
+          52800,
+          52860,
+          52920
+        ],
+        "CROSS_OPPOSITE|0": [
+          47100,
+          50040,
+          52800,
+          52860,
+          52920
+        ],
+        "CROSS_OPPOSITE|500": [
+          47100,
+          50040,
+          52800,
+          52860,
+          52920
+        ]
+      },
+      "day": "2026-03-05",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-03-12": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48360,
+          48660,
+          50400,
+          51120
+        ],
+        "CROSS_OPEN|500": [
+          48360,
+          48660,
+          50400,
+          51120
+        ],
+        "CROSS_OPPOSITE|0": [
+          48360,
+          48660,
+          50400,
+          51120
+        ],
+        "CROSS_OPPOSITE|500": [
+          48360,
+          48660,
+          50400,
+          51120
+        ]
+      },
+      "day": "2026-03-12",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-03-19": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47640
+        ],
+        "CROSS_OPEN|500": [
+          47640
+        ],
+        "CROSS_OPPOSITE|0": [
+          47640
+        ],
+        "CROSS_OPPOSITE|500": [
+          47640
+        ]
+      },
+      "day": "2026-03-19",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-03-25": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          51840
+        ],
+        "CROSS_OPEN|500": [
+          51840
+        ],
+        "CROSS_OPPOSITE|0": [
+          51840
+        ],
+        "CROSS_OPPOSITE|500": [
+          51840
+        ]
+      },
+      "day": "2026-03-25",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-04-02": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          46920,
+          47220,
+          48300
+        ],
+        "CROSS_OPEN|500": [
+          46920,
+          47220,
+          48300
+        ],
+        "CROSS_OPPOSITE|0": [
+          46920,
+          47220,
+          48300
+        ],
+        "CROSS_OPPOSITE|500": [
+          46920,
+          47220,
+          48300
+        ]
+      },
+      "day": "2026-04-02",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-04-09": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48120
+        ],
+        "CROSS_OPEN|500": [
+          48120
+        ],
+        "CROSS_OPPOSITE|0": [
+          48120
+        ],
+        "CROSS_OPPOSITE|500": [
+          48120
+        ]
+      },
+      "day": "2026-04-09",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-04-16": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          49440,
+          52320
+        ],
+        "CROSS_OPEN|500": [
+          49440,
+          52320
+        ],
+        "CROSS_OPPOSITE|0": [
+          49440,
+          52320
+        ],
+        "CROSS_OPPOSITE|500": [
+          49440,
+          52320
+        ]
+      },
+      "day": "2026-04-16",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-04-23": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48000,
+          49620
+        ],
+        "CROSS_OPEN|500": [
+          48000,
+          49620
+        ],
+        "CROSS_OPPOSITE|0": [
+          48000,
+          49620
+        ],
+        "CROSS_OPPOSITE|500": [
+          48000,
+          49620
+        ]
+      },
+      "day": "2026-04-23",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-04-30": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47160,
+          48660,
+          49320
+        ],
+        "CROSS_OPEN|500": [
+          47160,
+          48660,
+          49320
+        ],
+        "CROSS_OPPOSITE|0": [
+          47160,
+          48660,
+          49320
+        ],
+        "CROSS_OPPOSITE|500": [
+          47160,
+          48660,
+          49320
+        ]
+      },
+      "day": "2026-04-30",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-05-07": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          46860,
+          47460,
+          47940,
+          53280
+        ],
+        "CROSS_OPEN|500": [
+          46860,
+          47460,
+          47940,
+          53280
+        ],
+        "CROSS_OPPOSITE|0": [
+          46860,
+          47460,
+          47940,
+          53280
+        ],
+        "CROSS_OPPOSITE|500": [
+          46860,
+          47460,
+          47940,
+          53280
+        ]
+      },
+      "day": "2026-05-07",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-05-14": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47040
+        ],
+        "CROSS_OPEN|500": [
+          47040
+        ],
+        "CROSS_OPPOSITE|0": [
+          47040
+        ],
+        "CROSS_OPPOSITE|500": [
+          47040
+        ]
+      },
+      "day": "2026-05-14",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-05-21": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48840,
+          49080,
+          52980
+        ],
+        "CROSS_OPEN|500": [
+          48840,
+          49080,
+          52980
+        ],
+        "CROSS_OPPOSITE|0": [
+          48840,
+          49080,
+          52980
+        ],
+        "CROSS_OPPOSITE|500": [
+          48840,
+          49080,
+          52980
+        ]
+      },
+      "day": "2026-05-21",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-05-27": {
+      "actionable": {
+        "CROSS1250|0": [
+          52080
+        ],
+        "CROSS1250|500": [
+          52080
+        ],
+        "CROSS_OPEN|0": [
+          52080,
+          52980
+        ],
+        "CROSS_OPEN|500": [
+          52080,
+          52980
+        ],
+        "CROSS_OPPOSITE|0": [
+          52080,
+          52980
+        ],
+        "CROSS_OPPOSITE|500": [
+          52080,
+          52980
+        ]
+      },
+      "day": "2026-05-27",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-06-04": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47220,
+          47700,
+          53520
+        ],
+        "CROSS_OPEN|500": [
+          47220,
+          47700,
+          53520
+        ],
+        "CROSS_OPPOSITE|0": [
+          47220,
+          47700,
+          53520
+        ],
+        "CROSS_OPPOSITE|500": [
+          47220,
+          47700,
+          53520
+        ]
+      },
+      "day": "2026-06-04",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-06-11": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47280,
+          47640,
+          48180
+        ],
+        "CROSS_OPEN|500": [
+          47280,
+          47640,
+          48180
+        ],
+        "CROSS_OPPOSITE|0": [
+          47280,
+          47640,
+          48180
+        ],
+        "CROSS_OPPOSITE|500": [
+          47280,
+          47640,
+          48180
+        ]
+      },
+      "day": "2026-06-11",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-06-18": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47520,
+          51540
+        ],
+        "CROSS_OPEN|500": [
+          47520,
+          51540
+        ],
+        "CROSS_OPPOSITE|0": [
+          47520,
+          51540
+        ],
+        "CROSS_OPPOSITE|500": [
+          47520,
+          51540
+        ]
+      },
+      "day": "2026-06-18",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-06-25": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47040,
+          47280,
+          51060,
+          51240
+        ],
+        "CROSS_OPEN|500": [
+          47040,
+          47280,
+          51060,
+          51240
+        ],
+        "CROSS_OPPOSITE|0": [
+          47040,
+          47280,
+          51060,
+          51240
+        ],
+        "CROSS_OPPOSITE|500": [
+          47040,
+          47280,
+          51060,
+          51240
+        ]
+      },
+      "day": "2026-06-25",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-07-02": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [],
+        "CROSS_OPEN|500": [],
+        "CROSS_OPPOSITE|0": [],
+        "CROSS_OPPOSITE|500": []
+      },
+      "day": "2026-07-02",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-07-09": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47040,
+          48240,
+          49140
+        ],
+        "CROSS_OPEN|500": [
+          47040,
+          48240,
+          49140
+        ],
+        "CROSS_OPPOSITE|0": [
+          47040,
+          48240,
+          49140
+        ],
+        "CROSS_OPPOSITE|500": [
+          47040,
+          48240,
+          49140
+        ]
+      },
+      "day": "2026-07-09",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-07-16": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48660,
+          49320
+        ],
+        "CROSS_OPEN|500": [
+          48660,
+          49320
+        ],
+        "CROSS_OPPOSITE|0": [
+          48660,
+          49320
+        ],
+        "CROSS_OPPOSITE|500": [
+          48660,
+          49320
+        ]
+      },
+      "day": "2026-07-16",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-07-23": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [],
+        "CROSS_OPEN|500": [],
+        "CROSS_OPPOSITE|0": [],
+        "CROSS_OPPOSITE|500": []
+      },
+      "day": "2026-07-23",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-07-30": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47580
+        ],
+        "CROSS_OPEN|500": [
+          47580
+        ],
+        "CROSS_OPPOSITE|0": [
+          47580
+        ],
+        "CROSS_OPPOSITE|500": [
+          47580
+        ]
+      },
+      "day": "2026-07-30",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-08-06": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          50400
+        ],
+        "CROSS_OPEN|500": [
+          50400
+        ],
+        "CROSS_OPPOSITE|0": [
+          50400
+        ],
+        "CROSS_OPPOSITE|500": [
+          50400
+        ]
+      },
+      "day": "2026-08-06",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-08-13": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          49440,
+          50820
+        ],
+        "CROSS_OPEN|500": [
+          49440,
+          50820
+        ],
+        "CROSS_OPPOSITE|0": [
+          49440,
+          50820
+        ],
+        "CROSS_OPPOSITE|500": [
+          49440,
+          50820
+        ]
+      },
+      "day": "2026-08-13",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-08-20": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [],
+        "CROSS_OPEN|500": [],
+        "CROSS_OPPOSITE|0": [],
+        "CROSS_OPPOSITE|500": []
+      },
+      "day": "2026-08-20",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-08-27": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          50160
+        ],
+        "CROSS_OPEN|500": [
+          50160
+        ],
+        "CROSS_OPPOSITE|0": [
+          50160
+        ],
+        "CROSS_OPPOSITE|500": [
+          50160
+        ]
+      },
+      "day": "2026-08-27",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-09-03": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          48360,
+          50640
+        ],
+        "CROSS_OPEN|500": [
+          48360,
+          50640
+        ],
+        "CROSS_OPPOSITE|0": [
+          48360,
+          50640
+        ],
+        "CROSS_OPPOSITE|500": [
+          48360,
+          50640
+        ]
+      },
+      "day": "2026-09-03",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-09-10": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          52620
+        ],
+        "CROSS_OPEN|500": [
+          52620
+        ],
+        "CROSS_OPPOSITE|0": [
+          52620
+        ],
+        "CROSS_OPPOSITE|500": [
+          52620
+        ]
+      },
+      "day": "2026-09-10",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-09-17": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          51420
+        ],
+        "CROSS_OPEN|500": [
+          51420
+        ],
+        "CROSS_OPPOSITE|0": [
+          51420
+        ],
+        "CROSS_OPPOSITE|500": [
+          51420
+        ]
+      },
+      "day": "2026-09-17",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-09-24": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47100,
+          47460,
+          49500
+        ],
+        "CROSS_OPEN|500": [
+          47100,
+          47460,
+          49500
+        ],
+        "CROSS_OPPOSITE|0": [
+          47100,
+          47460,
+          49500
+        ],
+        "CROSS_OPPOSITE|500": [
+          47100,
+          47460,
+          49500
+        ]
+      },
+      "day": "2026-09-24",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-10-01": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          46860,
+          49320
+        ],
+        "CROSS_OPEN|500": [
+          46860,
+          49320
+        ],
+        "CROSS_OPPOSITE|0": [
+          46860,
+          49320
+        ],
+        "CROSS_OPPOSITE|500": [
+          46860,
+          49320
+        ]
+      },
+      "day": "2026-10-01",
+      "index": "SENSEX"
+    },
+    "SENSEX-2026-10-08": {
+      "actionable": {
+        "CROSS1250|0": [],
+        "CROSS1250|500": [],
+        "CROSS_OPEN|0": [
+          47700
+        ],
+        "CROSS_OPEN|500": [
+          47700
+        ],
+        "CROSS_OPPOSITE|0": [
+          47700
+        ],
+        "CROSS_OPPOSITE|500": [
+          47700
+        ]
+      },
+      "day": "2026-10-08",
+      "index": "SENSEX"
+    }
+  },
+  "stage": "COUNTS_ONLY_NO_MONEY",
+  "support": {
+    "NIFTY": {
+      "DELAY10": {
+        "0": {
+          "dates": 8,
+          "episodes": 21
+        },
+        "500": {
+          "dates": 8,
+          "episodes": 21
+        }
+      },
+      "DELAY30": {
+        "0": {
+          "dates": 8,
+          "episodes": 21
+        },
+        "500": {
+          "dates": 8,
+          "episodes": 21
+        }
+      },
+      "PHASE0": {
+        "0": {
+          "dates": 4,
+          "episodes": 5
+        },
+        "500": {
+          "dates": 4,
+          "episodes": 5
+        }
+      },
+      "PHASE1": {
+        "0": {
+          "dates": 8,
+          "episodes": 21
+        },
+        "500": {
+          "dates": 8,
+          "episodes": 21
+        }
+      },
+      "PHASE2": {
+        "0": {
+          "dates": 5,
+          "episodes": 8
+        },
+        "500": {
+          "dates": 5,
+          "episodes": 8
+        }
+      },
+      "PHASE3": {
+        "0": {
+          "dates": 2,
+          "episodes": 2
+        },
+        "500": {
+          "dates": 2,
+          "episodes": 2
+        }
+      }
+    },
+    "SENSEX": {
+      "CROSS1250": {
+        "0": {
+          "dates": 6,
+          "episodes": 7
+        },
+        "500": {
+          "dates": 6,
+          "episodes": 7
+        }
+      },
+      "CROSS_OPEN": {
+        "0": {
+          "dates": 57,
+          "episodes": 121
+        },
+        "500": {
+          "dates": 57,
+          "episodes": 121
+        }
+      },
+      "CROSS_OPPOSITE": {
+        "0": {
+          "dates": 57,
+          "episodes": 121
+        },
+        "500": {
+          "dates": 57,
+          "episodes": 121
+        }
+      }
+    }
+  }
+}

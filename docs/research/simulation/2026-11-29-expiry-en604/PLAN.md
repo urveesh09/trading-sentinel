@@ -30,4 +30,7 @@ EN604 bounded audit and EN605 causal counts accepted. NIFTY PHASE2=8 cues
 on5 dates; PHASE3 and SENSEX phase money are support-blocked. No monetary
 score. Shared-engine opt-in
 entry/management-clock extension passed52 tests and both archive/raw default
-parities and is a separate implementation commit before monetary use.
+parities and is separate commit539c4d0c. The new harness reproduces1,216
+EN584 books/800 orders on76 dates. Actionable counts and the EN606–609
+money freeze are written; no new profits have been computed. Run NIFTY
+(EN606/607) and SENSEX(EN608/609) as separate fresh-process batches.

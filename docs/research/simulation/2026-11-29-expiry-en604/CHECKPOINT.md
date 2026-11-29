@@ -9,9 +9,23 @@ CROSS has121 cues on57 dates; old source1250 has7/6, parity on63 dates.
 No new money score. Next: complete monetary harness parity, commit the
 immutable EN606–609 financial freeze, run once and reconcile.
 
-The EN594 normalized harness parity command is running in exec session80360
-at this checkpoint; poll rather than start it twice. No provider/Production
-action. Do not edit frozen source while the eventual monetary run is active.
+Harness parity completed:1,216 EN584 books/800 orders identical. Monetary
+counts and money-freeze.json are written, including source, scientific
+runtime, dated snapshots, raw underlying hash, admission settings and all
+sixteen fee/fill scenarios. No active process or new profit at this checkpoint.
+Commit the freeze before run. Do not edit its files during scoring.
+
+Next commands (Dev root, ML Python with -B):
+
+```
+money606.py run NIFTY
+money606.py run SENSEX
+money606.py merge
+verify604.py verification-money.json
+```
+
+Scripts are in this study directory. Each batch creates only new files;
+do not rescore existing book members. No provider or Production action.
 
 Use `C:/Users/Urveesh/sentinel-ml-venv/Scripts/python.exe` with `-B`.
 Shared engine: docs/research/simulation/expiry_replay. Exact old code/data

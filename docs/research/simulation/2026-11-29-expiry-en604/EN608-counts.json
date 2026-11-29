@@ -1,0 +1,3977 @@
+{
+  "family": "EN608",
+  "money_scored": false,
+  "old_source_parity_dates": 63,
+  "sessions": {
+    "SENSEX-2025-07-29": {
+      "dated_lot": 20,
+      "day": "2025-07-29",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48840,
+              "mark": 78.15,
+              "right": "CE",
+              "side": 1,
+              "source_index": 258,
+              "spot": 81112.61,
+              "strike": 81100.0,
+              "symbol": "SENSEX-2025-07-29-81100-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48840,
+              "mark": 78.15,
+              "right": "CE",
+              "side": 1,
+              "source_index": 258,
+              "spot": 81112.61,
+              "strike": 81100.0,
+              "symbol": "SENSEX-2025-07-29-81100-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-08-05": {
+      "dated_lot": 20,
+      "day": "2025-08-05",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-08-12": {
+      "dated_lot": 20,
+      "day": "2025-08-12",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-08-19": {
+      "dated_lot": 20,
+      "day": "2025-08-19",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [
+            {
+              "clock": 53160,
+              "mark": 53.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 330,
+              "spot": 81572.3,
+              "strike": 81600.0,
+              "symbol": "SENSEX-2025-08-19-81600-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 50880,
+              "mark": 68.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 292,
+              "spot": 81478.15,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-08-19-81500-PE"
+            },
+            {
+              "clock": 53160,
+              "mark": 53.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 330,
+              "spot": 81572.3,
+              "strike": 81600.0,
+              "symbol": "SENSEX-2025-08-19-81600-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [
+            {
+              "clock": 53160,
+              "mark": 53.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 330,
+              "spot": 81572.3,
+              "strike": 81600.0,
+              "symbol": "SENSEX-2025-08-19-81600-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 50880,
+              "mark": 68.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 292,
+              "spot": 81478.15,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-08-19-81500-PE"
+            },
+            {
+              "clock": 53160,
+              "mark": 53.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 330,
+              "spot": 81572.3,
+              "strike": 81600.0,
+              "symbol": "SENSEX-2025-08-19-81600-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-08-26": {
+      "dated_lot": 20,
+      "day": "2025-08-26",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47640,
+              "mark": 94.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 238,
+              "spot": 81084.52,
+              "strike": 81100.0,
+              "symbol": "SENSEX-2025-08-26-81100-PE"
+            },
+            {
+              "clock": 48420,
+              "mark": 82.2,
+              "right": "CE",
+              "side": 1,
+              "source_index": 251,
+              "spot": 81122.73,
+              "strike": 81100.0,
+              "symbol": "SENSEX-2025-08-26-81100-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47640,
+              "mark": 94.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 238,
+              "spot": 81084.52,
+              "strike": 81100.0,
+              "symbol": "SENSEX-2025-08-26-81100-PE"
+            },
+            {
+              "clock": 48420,
+              "mark": 82.2,
+              "right": "CE",
+              "side": 1,
+              "source_index": 251,
+              "spot": 81122.73,
+              "strike": 81100.0,
+              "symbol": "SENSEX-2025-08-26-81100-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-09-04": {
+      "dated_lot": 20,
+      "day": "2025-09-04",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47400,
+              "mark": 114.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 234,
+              "spot": 80991.68,
+              "strike": 81000.0,
+              "symbol": "SENSEX-2025-09-04-81000-PE"
+            },
+            {
+              "clock": 47760,
+              "mark": 124.45,
+              "right": "CE",
+              "side": 1,
+              "source_index": 240,
+              "spot": 81000.82,
+              "strike": 81000.0,
+              "symbol": "SENSEX-2025-09-04-81000-CE"
+            },
+            {
+              "clock": 49440,
+              "mark": 108.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 268,
+              "spot": 80874.81,
+              "strike": 80900.0,
+              "symbol": "SENSEX-2025-09-04-80900-PE"
+            },
+            {
+              "clock": 51420,
+              "mark": 115.5,
+              "right": "PE",
+              "side": -1,
+              "source_index": 301,
+              "spot": 80757.74,
+              "strike": 80800.0,
+              "symbol": "SENSEX-2025-09-04-80800-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47400,
+              "mark": 114.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 234,
+              "spot": 80991.68,
+              "strike": 81000.0,
+              "symbol": "SENSEX-2025-09-04-81000-PE"
+            },
+            {
+              "clock": 47760,
+              "mark": 124.45,
+              "right": "CE",
+              "side": 1,
+              "source_index": 240,
+              "spot": 81000.82,
+              "strike": 81000.0,
+              "symbol": "SENSEX-2025-09-04-81000-CE"
+            },
+            {
+              "clock": 49440,
+              "mark": 108.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 268,
+              "spot": 80874.81,
+              "strike": 80900.0,
+              "symbol": "SENSEX-2025-09-04-80900-PE"
+            },
+            {
+              "clock": 51420,
+              "mark": 115.5,
+              "right": "PE",
+              "side": -1,
+              "source_index": 301,
+              "spot": 80757.74,
+              "strike": 80800.0,
+              "symbol": "SENSEX-2025-09-04-80800-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-09-11": {
+      "dated_lot": 20,
+      "day": "2025-09-11",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52740,
+              "mark": 74.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 323,
+              "spot": 81560.69,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-09-11-81500-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52740,
+              "mark": 74.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 323,
+              "spot": 81560.69,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-09-11-81500-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-09-18": {
+      "dated_lot": 20,
+      "day": "2025-09-18",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 86.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 225,
+              "spot": 82847.85,
+              "strike": 82900.0,
+              "symbol": "SENSEX-2025-09-18-82900-PE"
+            },
+            {
+              "clock": 47760,
+              "mark": 64.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 240,
+              "spot": 82797.98,
+              "strike": 82800.0,
+              "symbol": "SENSEX-2025-09-18-82800-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 86.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 225,
+              "spot": 82847.85,
+              "strike": 82900.0,
+              "symbol": "SENSEX-2025-09-18-82900-PE"
+            },
+            {
+              "clock": 47760,
+              "mark": 64.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 240,
+              "spot": 82797.98,
+              "strike": 82800.0,
+              "symbol": "SENSEX-2025-09-18-82800-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-09-25": {
+      "dated_lot": 20,
+      "day": "2025-09-25",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [
+            {
+              "clock": 52860,
+              "mark": 58.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 325,
+              "spot": 81357.27,
+              "strike": 81400.0,
+              "symbol": "SENSEX-2025-09-25-81400-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 43.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 81274.86,
+              "strike": 81300.0,
+              "symbol": "SENSEX-2025-09-25-81300-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 47880,
+              "mark": 76.0,
+              "right": "PE",
+              "side": -1,
+              "source_index": 242,
+              "spot": 81463.07,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-09-25-81500-PE"
+            },
+            {
+              "clock": 48000,
+              "mark": 105.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 244,
+              "spot": 81535.34,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-09-25-81500-CE"
+            },
+            {
+              "clock": 52860,
+              "mark": 58.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 325,
+              "spot": 81357.27,
+              "strike": 81400.0,
+              "symbol": "SENSEX-2025-09-25-81400-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 43.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 81274.86,
+              "strike": 81300.0,
+              "symbol": "SENSEX-2025-09-25-81300-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [
+            {
+              "clock": 52860,
+              "mark": 58.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 325,
+              "spot": 81357.27,
+              "strike": 81400.0,
+              "symbol": "SENSEX-2025-09-25-81400-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 43.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 81274.86,
+              "strike": 81300.0,
+              "symbol": "SENSEX-2025-09-25-81300-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 47880,
+              "mark": 76.0,
+              "right": "PE",
+              "side": -1,
+              "source_index": 242,
+              "spot": 81463.07,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-09-25-81500-PE"
+            },
+            {
+              "clock": 48000,
+              "mark": 105.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 244,
+              "spot": 81535.34,
+              "strike": 81500.0,
+              "symbol": "SENSEX-2025-09-25-81500-CE"
+            },
+            {
+              "clock": 52860,
+              "mark": 58.75,
+              "right": "PE",
+              "side": -1,
+              "source_index": 325,
+              "spot": 81357.27,
+              "strike": 81400.0,
+              "symbol": "SENSEX-2025-09-25-81400-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 43.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 81274.86,
+              "strike": 81300.0,
+              "symbol": "SENSEX-2025-09-25-81300-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-10-01": {
+      "dated_lot": 20,
+      "day": "2025-10-01",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-10-09": {
+      "dated_lot": 20,
+      "day": "2025-10-09",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [
+            {
+              "clock": 52620,
+              "mark": 54.85,
+              "right": "CE",
+              "side": 1,
+              "source_index": 321,
+              "spot": 82035.67,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2025-10-09-82000-CE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 54.85,
+              "right": "CE",
+              "side": 1,
+              "source_index": 321,
+              "spot": 82035.67,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2025-10-09-82000-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [
+            {
+              "clock": 52620,
+              "mark": 54.85,
+              "right": "CE",
+              "side": 1,
+              "source_index": 321,
+              "spot": 82035.67,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2025-10-09-82000-CE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 54.85,
+              "right": "CE",
+              "side": 1,
+              "source_index": 321,
+              "spot": 82035.67,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2025-10-09-82000-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-10-16": {
+      "dated_lot": 20,
+      "day": "2025-10-16",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48060,
+              "mark": 92.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 245,
+              "spot": 83213.3,
+              "strike": 83200.0,
+              "symbol": "SENSEX-2025-10-16-83200-CE"
+            },
+            {
+              "clock": 50940,
+              "mark": 97.65,
+              "right": "CE",
+              "side": 1,
+              "source_index": 293,
+              "spot": 83426.34,
+              "strike": 83400.0,
+              "symbol": "SENSEX-2025-10-16-83400-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48060,
+              "mark": 92.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 245,
+              "spot": 83213.3,
+              "strike": 83200.0,
+              "symbol": "SENSEX-2025-10-16-83200-CE"
+            },
+            {
+              "clock": 50940,
+              "mark": 97.65,
+              "right": "CE",
+              "side": 1,
+              "source_index": 293,
+              "spot": 83426.34,
+              "strike": 83400.0,
+              "symbol": "SENSEX-2025-10-16-83400-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-10-23": {
+      "dated_lot": 20,
+      "day": "2025-10-23",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 50100,
+              "mark": 88.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 279,
+              "spot": 84971.34,
+              "strike": 85000.0,
+              "symbol": "SENSEX-2025-10-23-85000-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 50100,
+              "mark": 88.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 279,
+              "spot": 84971.34,
+              "strike": 85000.0,
+              "symbol": "SENSEX-2025-10-23-85000-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-10-30": {
+      "dated_lot": 20,
+      "day": "2025-10-30",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47940,
+              "mark": 119.75,
+              "right": "CE",
+              "side": 1,
+              "source_index": 243,
+              "spot": 84610.44,
+              "strike": 84600.0,
+              "symbol": "SENSEX-2025-10-30-84600-CE"
+            },
+            {
+              "clock": 51720,
+              "mark": 115.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 306,
+              "spot": 84509.39,
+              "strike": 84500.0,
+              "symbol": "SENSEX-2025-10-30-84500-CE"
+            },
+            {
+              "clock": 52020,
+              "mark": 71.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 311,
+              "spot": 84482.5,
+              "strike": 84500.0,
+              "symbol": "SENSEX-2025-10-30-84500-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 75.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 84391.03,
+              "strike": 84400.0,
+              "symbol": "SENSEX-2025-10-30-84400-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47940,
+              "mark": 119.75,
+              "right": "CE",
+              "side": 1,
+              "source_index": 243,
+              "spot": 84610.44,
+              "strike": 84600.0,
+              "symbol": "SENSEX-2025-10-30-84600-CE"
+            },
+            {
+              "clock": 51720,
+              "mark": 115.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 306,
+              "spot": 84509.39,
+              "strike": 84500.0,
+              "symbol": "SENSEX-2025-10-30-84500-CE"
+            },
+            {
+              "clock": 52020,
+              "mark": 71.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 311,
+              "spot": 84482.5,
+              "strike": 84500.0,
+              "symbol": "SENSEX-2025-10-30-84500-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 75.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 84391.03,
+              "strike": 84400.0,
+              "symbol": "SENSEX-2025-10-30-84400-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-11-06": {
+      "dated_lot": 20,
+      "day": "2025-11-06",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47160,
+              "mark": 93.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 230,
+              "spot": 83594.52,
+              "strike": 83600.0,
+              "symbol": "SENSEX-2025-11-06-83600-PE"
+            },
+            {
+              "clock": 49740,
+              "mark": 110.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 273,
+              "spot": 83467.63,
+              "strike": 83500.0,
+              "symbol": "SENSEX-2025-11-06-83500-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47160,
+              "mark": 93.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 230,
+              "spot": 83594.52,
+              "strike": 83600.0,
+              "symbol": "SENSEX-2025-11-06-83600-PE"
+            },
+            {
+              "clock": 49740,
+              "mark": 110.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 273,
+              "spot": 83467.63,
+              "strike": 83500.0,
+              "symbol": "SENSEX-2025-11-06-83500-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-11-13": {
+      "dated_lot": 20,
+      "day": "2025-11-13",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47640,
+              "mark": 100.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 238,
+              "spot": 84807.78,
+              "strike": 84800.0,
+              "symbol": "SENSEX-2025-11-13-84800-CE"
+            },
+            {
+              "clock": 50400,
+              "mark": 127.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 284,
+              "spot": 84665.69,
+              "strike": 84700.0,
+              "symbol": "SENSEX-2025-11-13-84700-PE"
+            },
+            {
+              "clock": 52560,
+              "mark": 87.2,
+              "right": "PE",
+              "side": -1,
+              "source_index": 320,
+              "spot": 84585.8,
+              "strike": 84600.0,
+              "symbol": "SENSEX-2025-11-13-84600-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47640,
+              "mark": 100.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 238,
+              "spot": 84807.78,
+              "strike": 84800.0,
+              "symbol": "SENSEX-2025-11-13-84800-CE"
+            },
+            {
+              "clock": 50400,
+              "mark": 127.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 284,
+              "spot": 84665.69,
+              "strike": 84700.0,
+              "symbol": "SENSEX-2025-11-13-84700-PE"
+            },
+            {
+              "clock": 52560,
+              "mark": 87.2,
+              "right": "PE",
+              "side": -1,
+              "source_index": 320,
+              "spot": 84585.8,
+              "strike": 84600.0,
+              "symbol": "SENSEX-2025-11-13-84600-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-11-20": {
+      "dated_lot": 20,
+      "day": "2025-11-20",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 71.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 321,
+              "spot": 85708.79,
+              "strike": 85700.0,
+              "symbol": "SENSEX-2025-11-20-85700-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 71.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 321,
+              "spot": 85708.79,
+              "strike": 85700.0,
+              "symbol": "SENSEX-2025-11-20-85700-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-11-27": {
+      "dated_lot": 20,
+      "day": "2025-11-27",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46920,
+              "mark": 105.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 226,
+              "spot": 85788.74,
+              "strike": 85800.0,
+              "symbol": "SENSEX-2025-11-27-85800-PE"
+            },
+            {
+              "clock": 48180,
+              "mark": 141.3,
+              "right": "PE",
+              "side": -1,
+              "source_index": 247,
+              "spot": 85583.26,
+              "strike": 85600.0,
+              "symbol": "SENSEX-2025-11-27-85600-PE"
+            },
+            {
+              "clock": 52980,
+              "mark": 81.0,
+              "right": "PE",
+              "side": -1,
+              "source_index": 327,
+              "spot": 85677.57,
+              "strike": 85700.0,
+              "symbol": "SENSEX-2025-11-27-85700-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46920,
+              "mark": 105.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 226,
+              "spot": 85788.74,
+              "strike": 85800.0,
+              "symbol": "SENSEX-2025-11-27-85800-PE"
+            },
+            {
+              "clock": 48180,
+              "mark": 141.3,
+              "right": "PE",
+              "side": -1,
+              "source_index": 247,
+              "spot": 85583.26,
+              "strike": 85600.0,
+              "symbol": "SENSEX-2025-11-27-85600-PE"
+            },
+            {
+              "clock": 52980,
+              "mark": 81.0,
+              "right": "PE",
+              "side": -1,
+              "source_index": 327,
+              "spot": 85677.57,
+              "strike": 85700.0,
+              "symbol": "SENSEX-2025-11-27-85700-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-12-04": {
+      "dated_lot": 20,
+      "day": "2025-12-04",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [
+            {
+              "clock": 53580,
+              "mark": 55.45,
+              "right": "CE",
+              "side": 1,
+              "source_index": 337,
+              "spot": 85224.32,
+              "strike": 85200.0,
+              "symbol": "SENSEX-2025-12-04-85200-CE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 53580,
+              "mark": 55.45,
+              "right": "CE",
+              "side": 1,
+              "source_index": 337,
+              "spot": 85224.32,
+              "strike": 85200.0,
+              "symbol": "SENSEX-2025-12-04-85200-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [
+            {
+              "clock": 53580,
+              "mark": 55.45,
+              "right": "CE",
+              "side": 1,
+              "source_index": 337,
+              "spot": 85224.32,
+              "strike": 85200.0,
+              "symbol": "SENSEX-2025-12-04-85200-CE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 53580,
+              "mark": 55.45,
+              "right": "CE",
+              "side": 1,
+              "source_index": 337,
+              "spot": 85224.32,
+              "strike": 85200.0,
+              "symbol": "SENSEX-2025-12-04-85200-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-12-11": {
+      "dated_lot": 20,
+      "day": "2025-12-11",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 124.5,
+              "right": "PE",
+              "side": -1,
+              "source_index": 229,
+              "spot": 84696.21,
+              "strike": 84700.0,
+              "symbol": "SENSEX-2025-12-11-84700-PE"
+            },
+            {
+              "clock": 50400,
+              "mark": 97.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 284,
+              "spot": 84795.18,
+              "strike": 84800.0,
+              "symbol": "SENSEX-2025-12-11-84800-PE"
+            },
+            {
+              "clock": 51720,
+              "mark": 88.65,
+              "right": "CE",
+              "side": 1,
+              "source_index": 306,
+              "spot": 84800.93,
+              "strike": 84800.0,
+              "symbol": "SENSEX-2025-12-11-84800-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 124.5,
+              "right": "PE",
+              "side": -1,
+              "source_index": 229,
+              "spot": 84696.21,
+              "strike": 84700.0,
+              "symbol": "SENSEX-2025-12-11-84700-PE"
+            },
+            {
+              "clock": 50400,
+              "mark": 97.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 284,
+              "spot": 84795.18,
+              "strike": 84800.0,
+              "symbol": "SENSEX-2025-12-11-84800-PE"
+            },
+            {
+              "clock": 51720,
+              "mark": 88.65,
+              "right": "CE",
+              "side": 1,
+              "source_index": 306,
+              "spot": 84800.93,
+              "strike": 84800.0,
+              "symbol": "SENSEX-2025-12-11-84800-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-12-18": {
+      "dated_lot": 20,
+      "day": "2025-12-18",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47160,
+              "mark": 90.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 230,
+              "spot": 84674.16,
+              "strike": 84700.0,
+              "symbol": "SENSEX-2025-12-18-84700-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47160,
+              "mark": 90.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 230,
+              "spot": 84674.16,
+              "strike": 84700.0,
+              "symbol": "SENSEX-2025-12-18-84700-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2025-12-24": {
+      "dated_lot": 20,
+      "day": "2025-12-24",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47580,
+              "mark": 72.8,
+              "right": "PE",
+              "side": -1,
+              "source_index": 237,
+              "spot": 85498.18,
+              "strike": 85500.0,
+              "symbol": "SENSEX-2025-12-24-85500-PE"
+            },
+            {
+              "clock": 52020,
+              "mark": 72.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 311,
+              "spot": 85367.01,
+              "strike": 85400.0,
+              "symbol": "SENSEX-2025-12-24-85400-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47580,
+              "mark": 72.8,
+              "right": "PE",
+              "side": -1,
+              "source_index": 237,
+              "spot": 85498.18,
+              "strike": 85500.0,
+              "symbol": "SENSEX-2025-12-24-85500-PE"
+            },
+            {
+              "clock": 52020,
+              "mark": 72.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 311,
+              "spot": 85367.01,
+              "strike": 85400.0,
+              "symbol": "SENSEX-2025-12-24-85400-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-01-01": {
+      "dated_lot": 20,
+      "day": "2026-01-01",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [
+            {
+              "clock": 52620,
+              "mark": 50.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 321,
+              "spot": 85297.2,
+              "strike": 85300.0,
+              "symbol": "SENSEX-2026-01-01-85300-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 50.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 321,
+              "spot": 85297.2,
+              "strike": 85300.0,
+              "symbol": "SENSEX-2026-01-01-85300-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [
+            {
+              "clock": 52620,
+              "mark": 50.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 321,
+              "spot": 85297.2,
+              "strike": 85300.0,
+              "symbol": "SENSEX-2026-01-01-85300-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 50.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 321,
+              "spot": 85297.2,
+              "strike": 85300.0,
+              "symbol": "SENSEX-2026-01-01-85300-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-01-08": {
+      "dated_lot": 20,
+      "day": "2026-01-08",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 110.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 225,
+              "spot": 84274.01,
+              "strike": 84300.0,
+              "symbol": "SENSEX-2026-01-08-84300-PE"
+            },
+            {
+              "clock": 49620,
+              "mark": 121.55,
+              "right": "CE",
+              "side": 1,
+              "source_index": 271,
+              "spot": 84341.85,
+              "strike": 84300.0,
+              "symbol": "SENSEX-2026-01-08-84300-CE"
+            },
+            {
+              "clock": 51720,
+              "mark": 76.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 306,
+              "spot": 84417.82,
+              "strike": 84400.0,
+              "symbol": "SENSEX-2026-01-08-84400-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 110.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 225,
+              "spot": 84274.01,
+              "strike": 84300.0,
+              "symbol": "SENSEX-2026-01-08-84300-PE"
+            },
+            {
+              "clock": 49620,
+              "mark": 121.55,
+              "right": "CE",
+              "side": 1,
+              "source_index": 271,
+              "spot": 84341.85,
+              "strike": 84300.0,
+              "symbol": "SENSEX-2026-01-08-84300-CE"
+            },
+            {
+              "clock": 51720,
+              "mark": 76.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 306,
+              "spot": 84417.82,
+              "strike": 84400.0,
+              "symbol": "SENSEX-2026-01-08-84400-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-01-14": {
+      "dated_lot": 20,
+      "day": "2026-01-14",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48120,
+              "mark": 105.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 246,
+              "spot": 83591.37,
+              "strike": 83600.0,
+              "symbol": "SENSEX-2026-01-14-83600-PE"
+            },
+            {
+              "clock": 48840,
+              "mark": 82.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 258,
+              "spot": 83493.58,
+              "strike": 83500.0,
+              "symbol": "SENSEX-2026-01-14-83500-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48120,
+              "mark": 105.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 246,
+              "spot": 83591.37,
+              "strike": 83600.0,
+              "symbol": "SENSEX-2026-01-14-83600-PE"
+            },
+            {
+              "clock": 48840,
+              "mark": 82.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 258,
+              "spot": 83493.58,
+              "strike": 83500.0,
+              "symbol": "SENSEX-2026-01-14-83500-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-01-22": {
+      "dated_lot": 20,
+      "day": "2026-01-22",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48660,
+              "mark": 153.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 255,
+              "spot": 81884.97,
+              "strike": 81900.0,
+              "symbol": "SENSEX-2026-01-22-81900-PE"
+            },
+            {
+              "clock": 48900,
+              "mark": 197.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 259,
+              "spot": 82026.25,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2026-01-22-82000-CE"
+            },
+            {
+              "clock": 49140,
+              "mark": 129.25,
+              "right": "PE",
+              "side": -1,
+              "source_index": 263,
+              "spot": 81994.02,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2026-01-22-82000-PE"
+            },
+            {
+              "clock": 49980,
+              "mark": 159.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 277,
+              "spot": 82111.11,
+              "strike": 82100.0,
+              "symbol": "SENSEX-2026-01-22-82100-CE"
+            },
+            {
+              "clock": 52320,
+              "mark": 140.7,
+              "right": "CE",
+              "side": 1,
+              "source_index": 316,
+              "spot": 82201.68,
+              "strike": 82200.0,
+              "symbol": "SENSEX-2026-01-22-82200-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48660,
+              "mark": 153.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 255,
+              "spot": 81884.97,
+              "strike": 81900.0,
+              "symbol": "SENSEX-2026-01-22-81900-PE"
+            },
+            {
+              "clock": 48900,
+              "mark": 197.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 259,
+              "spot": 82026.25,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2026-01-22-82000-CE"
+            },
+            {
+              "clock": 49140,
+              "mark": 129.25,
+              "right": "PE",
+              "side": -1,
+              "source_index": 263,
+              "spot": 81994.02,
+              "strike": 82000.0,
+              "symbol": "SENSEX-2026-01-22-82000-PE"
+            },
+            {
+              "clock": 49980,
+              "mark": 159.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 277,
+              "spot": 82111.11,
+              "strike": 82100.0,
+              "symbol": "SENSEX-2026-01-22-82100-CE"
+            },
+            {
+              "clock": 52320,
+              "mark": 140.7,
+              "right": "CE",
+              "side": 1,
+              "source_index": 316,
+              "spot": 82201.68,
+              "strike": 82200.0,
+              "symbol": "SENSEX-2026-01-22-82200-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-01-29": {
+      "dated_lot": 20,
+      "day": "2026-01-29",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48840,
+              "mark": 175.8,
+              "right": "CE",
+              "side": 1,
+              "source_index": 258,
+              "spot": 82433.75,
+              "strike": 82400.0,
+              "symbol": "SENSEX-2026-01-29-82400-CE"
+            },
+            {
+              "clock": 49500,
+              "mark": 164.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 269,
+              "spot": 82543.35,
+              "strike": 82500.0,
+              "symbol": "SENSEX-2026-01-29-82500-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48840,
+              "mark": 175.8,
+              "right": "CE",
+              "side": 1,
+              "source_index": 258,
+              "spot": 82433.75,
+              "strike": 82400.0,
+              "symbol": "SENSEX-2026-01-29-82400-CE"
+            },
+            {
+              "clock": 49500,
+              "mark": 164.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 269,
+              "spot": 82543.35,
+              "strike": 82500.0,
+              "symbol": "SENSEX-2026-01-29-82500-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-02-05": {
+      "dated_lot": 20,
+      "day": "2026-02-05",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52860,
+              "mark": 90.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 325,
+              "spot": 83291.11,
+              "strike": 83300.0,
+              "symbol": "SENSEX-2026-02-05-83300-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52860,
+              "mark": 90.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 325,
+              "spot": 83291.11,
+              "strike": 83300.0,
+              "symbol": "SENSEX-2026-02-05-83300-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-02-12": {
+      "dated_lot": 20,
+      "day": "2026-02-12",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 49740,
+              "mark": 83.45,
+              "right": "PE",
+              "side": -1,
+              "source_index": 273,
+              "spot": 83753.76,
+              "strike": 83800.0,
+              "symbol": "SENSEX-2026-02-12-83800-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 49740,
+              "mark": 83.45,
+              "right": "PE",
+              "side": -1,
+              "source_index": 273,
+              "spot": 83753.76,
+              "strike": 83800.0,
+              "symbol": "SENSEX-2026-02-12-83800-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-02-19": {
+      "dated_lot": 20,
+      "day": "2026-02-19",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48120,
+              "mark": 162.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 246,
+              "spot": 83046.34,
+              "strike": 83000.0,
+              "symbol": "SENSEX-2026-02-19-83000-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48120,
+              "mark": 162.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 246,
+              "spot": 83046.34,
+              "strike": 83000.0,
+              "symbol": "SENSEX-2026-02-19-83000-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-02-26": {
+      "dated_lot": 20,
+      "day": "2026-02-26",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 125.15,
+              "right": "CE",
+              "side": 1,
+              "source_index": 229,
+              "spot": 82133.36,
+              "strike": 82100.0,
+              "symbol": "SENSEX-2026-02-26-82100-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 125.15,
+              "right": "CE",
+              "side": 1,
+              "source_index": 229,
+              "spot": 82133.36,
+              "strike": 82100.0,
+              "symbol": "SENSEX-2026-02-26-82100-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-03-05": {
+      "dated_lot": 20,
+      "day": "2026-03-05",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 180.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 229,
+              "spot": 79542.99,
+              "strike": 79600.0,
+              "symbol": "SENSEX-2026-03-05-79600-PE"
+            },
+            {
+              "clock": 50040,
+              "mark": 134.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 278,
+              "spot": 79381.63,
+              "strike": 79400.0,
+              "symbol": "SENSEX-2026-03-05-79400-PE"
+            },
+            {
+              "clock": 52800,
+              "mark": 122.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 324,
+              "spot": 79655.36,
+              "strike": 79600.0,
+              "symbol": "SENSEX-2026-03-05-79600-CE"
+            },
+            {
+              "clock": 52860,
+              "mark": 179.9,
+              "right": "CE",
+              "side": 1,
+              "source_index": 325,
+              "spot": 79794.97,
+              "strike": 79700.0,
+              "symbol": "SENSEX-2026-03-05-79700-CE"
+            },
+            {
+              "clock": 52920,
+              "mark": 188.3,
+              "right": "CE",
+              "side": 1,
+              "source_index": 326,
+              "spot": 79907.85,
+              "strike": 79800.0,
+              "symbol": "SENSEX-2026-03-05-79800-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 180.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 229,
+              "spot": 79542.99,
+              "strike": 79600.0,
+              "symbol": "SENSEX-2026-03-05-79600-PE"
+            },
+            {
+              "clock": 50040,
+              "mark": 134.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 278,
+              "spot": 79381.63,
+              "strike": 79400.0,
+              "symbol": "SENSEX-2026-03-05-79400-PE"
+            },
+            {
+              "clock": 52800,
+              "mark": 122.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 324,
+              "spot": 79655.36,
+              "strike": 79600.0,
+              "symbol": "SENSEX-2026-03-05-79600-CE"
+            },
+            {
+              "clock": 52860,
+              "mark": 179.9,
+              "right": "CE",
+              "side": 1,
+              "source_index": 325,
+              "spot": 79794.97,
+              "strike": 79700.0,
+              "symbol": "SENSEX-2026-03-05-79700-CE"
+            },
+            {
+              "clock": 52920,
+              "mark": 188.3,
+              "right": "CE",
+              "side": 1,
+              "source_index": 326,
+              "spot": 79907.85,
+              "strike": 79800.0,
+              "symbol": "SENSEX-2026-03-05-79800-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-03-12": {
+      "dated_lot": 20,
+      "day": "2026-03-12",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48360,
+              "mark": 200.7,
+              "right": "CE",
+              "side": 1,
+              "source_index": 250,
+              "spot": 76453.9,
+              "strike": 76400.0,
+              "symbol": "SENSEX-2026-03-12-76400-CE"
+            },
+            {
+              "clock": 48660,
+              "mark": 191.05,
+              "right": "CE",
+              "side": 1,
+              "source_index": 255,
+              "spot": 76507.2,
+              "strike": 76500.0,
+              "symbol": "SENSEX-2026-03-12-76500-CE"
+            },
+            {
+              "clock": 50400,
+              "mark": 138.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 284,
+              "spot": 76376.12,
+              "strike": 76400.0,
+              "symbol": "SENSEX-2026-03-12-76400-PE"
+            },
+            {
+              "clock": 51120,
+              "mark": 129.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 296,
+              "spot": 76289.52,
+              "strike": 76300.0,
+              "symbol": "SENSEX-2026-03-12-76300-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48360,
+              "mark": 200.7,
+              "right": "CE",
+              "side": 1,
+              "source_index": 250,
+              "spot": 76453.9,
+              "strike": 76400.0,
+              "symbol": "SENSEX-2026-03-12-76400-CE"
+            },
+            {
+              "clock": 48660,
+              "mark": 191.05,
+              "right": "CE",
+              "side": 1,
+              "source_index": 255,
+              "spot": 76507.2,
+              "strike": 76500.0,
+              "symbol": "SENSEX-2026-03-12-76500-CE"
+            },
+            {
+              "clock": 50400,
+              "mark": 138.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 284,
+              "spot": 76376.12,
+              "strike": 76400.0,
+              "symbol": "SENSEX-2026-03-12-76400-PE"
+            },
+            {
+              "clock": 51120,
+              "mark": 129.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 296,
+              "spot": 76289.52,
+              "strike": 76300.0,
+              "symbol": "SENSEX-2026-03-12-76300-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-03-19": {
+      "dated_lot": 20,
+      "day": "2026-03-19",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47640,
+              "mark": 156.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 238,
+              "spot": 74898.24,
+              "strike": 74900.0,
+              "symbol": "SENSEX-2026-03-19-74900-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47640,
+              "mark": 156.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 238,
+              "spot": 74898.24,
+              "strike": 74900.0,
+              "symbol": "SENSEX-2026-03-19-74900-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-03-25": {
+      "dated_lot": 20,
+      "day": "2026-03-25",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 51840,
+              "mark": 168.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 308,
+              "spot": 75352.12,
+              "strike": 75400.0,
+              "symbol": "SENSEX-2026-03-25-75400-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 51840,
+              "mark": 168.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 308,
+              "spot": 75352.12,
+              "strike": 75400.0,
+              "symbol": "SENSEX-2026-03-25-75400-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-04-02": {
+      "dated_lot": 20,
+      "day": "2026-04-02",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46920,
+              "mark": 192.65,
+              "right": "CE",
+              "side": 1,
+              "source_index": 226,
+              "spot": 72228.35,
+              "strike": 72200.0,
+              "symbol": "SENSEX-2026-04-02-72200-CE"
+            },
+            {
+              "clock": 47220,
+              "mark": 239.55,
+              "right": "PE",
+              "side": -1,
+              "source_index": 231,
+              "spot": 72021.56,
+              "strike": 72100.0,
+              "symbol": "SENSEX-2026-04-02-72100-PE"
+            },
+            {
+              "clock": 48300,
+              "mark": 213.85,
+              "right": "CE",
+              "side": 1,
+              "source_index": 249,
+              "spot": 72328.2,
+              "strike": 72300.0,
+              "symbol": "SENSEX-2026-04-02-72300-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46920,
+              "mark": 192.65,
+              "right": "CE",
+              "side": 1,
+              "source_index": 226,
+              "spot": 72228.35,
+              "strike": 72200.0,
+              "symbol": "SENSEX-2026-04-02-72200-CE"
+            },
+            {
+              "clock": 47220,
+              "mark": 239.55,
+              "right": "PE",
+              "side": -1,
+              "source_index": 231,
+              "spot": 72021.56,
+              "strike": 72100.0,
+              "symbol": "SENSEX-2026-04-02-72100-PE"
+            },
+            {
+              "clock": 48300,
+              "mark": 213.85,
+              "right": "CE",
+              "side": 1,
+              "source_index": 249,
+              "spot": 72328.2,
+              "strike": 72300.0,
+              "symbol": "SENSEX-2026-04-02-72300-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-04-09": {
+      "dated_lot": 20,
+      "day": "2026-04-09",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48120,
+              "mark": 181.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 246,
+              "spot": 76669.81,
+              "strike": 76700.0,
+              "symbol": "SENSEX-2026-04-09-76700-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48120,
+              "mark": 181.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 246,
+              "spot": 76669.81,
+              "strike": 76700.0,
+              "symbol": "SENSEX-2026-04-09-76700-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-04-16": {
+      "dated_lot": 20,
+      "day": "2026-04-16",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 49440,
+              "mark": 132.25,
+              "right": "CE",
+              "side": 1,
+              "source_index": 268,
+              "spot": 77809.71,
+              "strike": 77800.0,
+              "symbol": "SENSEX-2026-04-16-77800-CE"
+            },
+            {
+              "clock": 52320,
+              "mark": 147.0,
+              "right": "CE",
+              "side": 1,
+              "source_index": 316,
+              "spot": 78051.14,
+              "strike": 78000.0,
+              "symbol": "SENSEX-2026-04-16-78000-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 49440,
+              "mark": 132.25,
+              "right": "CE",
+              "side": 1,
+              "source_index": 268,
+              "spot": 77809.71,
+              "strike": 77800.0,
+              "symbol": "SENSEX-2026-04-16-77800-CE"
+            },
+            {
+              "clock": 52320,
+              "mark": 147.0,
+              "right": "CE",
+              "side": 1,
+              "source_index": 316,
+              "spot": 78051.14,
+              "strike": 78000.0,
+              "symbol": "SENSEX-2026-04-16-78000-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-04-23": {
+      "dated_lot": 20,
+      "day": "2026-04-23",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48000,
+              "mark": 118.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 244,
+              "spot": 77913.09,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-04-23-77900-CE"
+            },
+            {
+              "clock": 49620,
+              "mark": 92.25,
+              "right": "CE",
+              "side": 1,
+              "source_index": 271,
+              "spot": 77802.3,
+              "strike": 77800.0,
+              "symbol": "SENSEX-2026-04-23-77800-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48000,
+              "mark": 118.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 244,
+              "spot": 77913.09,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-04-23-77900-CE"
+            },
+            {
+              "clock": 49620,
+              "mark": 92.25,
+              "right": "CE",
+              "side": 1,
+              "source_index": 271,
+              "spot": 77802.3,
+              "strike": 77800.0,
+              "symbol": "SENSEX-2026-04-23-77800-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-04-30": {
+      "dated_lot": 20,
+      "day": "2026-04-30",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47160,
+              "mark": 139.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 230,
+              "spot": 76685.13,
+              "strike": 76700.0,
+              "symbol": "SENSEX-2026-04-30-76700-PE"
+            },
+            {
+              "clock": 48660,
+              "mark": 125.8,
+              "right": "CE",
+              "side": 1,
+              "source_index": 255,
+              "spot": 76917.26,
+              "strike": 76900.0,
+              "symbol": "SENSEX-2026-04-30-76900-CE"
+            },
+            {
+              "clock": 49320,
+              "mark": 127.35,
+              "right": "CE",
+              "side": 1,
+              "source_index": 266,
+              "spot": 77030.23,
+              "strike": 77000.0,
+              "symbol": "SENSEX-2026-04-30-77000-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47160,
+              "mark": 139.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 230,
+              "spot": 76685.13,
+              "strike": 76700.0,
+              "symbol": "SENSEX-2026-04-30-76700-PE"
+            },
+            {
+              "clock": 48660,
+              "mark": 125.8,
+              "right": "CE",
+              "side": 1,
+              "source_index": 255,
+              "spot": 76917.26,
+              "strike": 76900.0,
+              "symbol": "SENSEX-2026-04-30-76900-CE"
+            },
+            {
+              "clock": 49320,
+              "mark": 127.35,
+              "right": "CE",
+              "side": 1,
+              "source_index": 266,
+              "spot": 77030.23,
+              "strike": 77000.0,
+              "symbol": "SENSEX-2026-04-30-77000-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-05-07": {
+      "dated_lot": 20,
+      "day": "2026-05-07",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 192.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 225,
+              "spot": 78151.68,
+              "strike": 78100.0,
+              "symbol": "SENSEX-2026-05-07-78100-CE"
+            },
+            {
+              "clock": 47460,
+              "mark": 152.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 235,
+              "spot": 78096.24,
+              "strike": 78100.0,
+              "symbol": "SENSEX-2026-05-07-78100-PE"
+            },
+            {
+              "clock": 47940,
+              "mark": 185.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 243,
+              "spot": 77939.18,
+              "strike": 78000.0,
+              "symbol": "SENSEX-2026-05-07-78000-PE"
+            },
+            {
+              "clock": 53280,
+              "mark": 86.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 332,
+              "spot": 77863.43,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-05-07-77900-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 192.4,
+              "right": "CE",
+              "side": 1,
+              "source_index": 225,
+              "spot": 78151.68,
+              "strike": 78100.0,
+              "symbol": "SENSEX-2026-05-07-78100-CE"
+            },
+            {
+              "clock": 47460,
+              "mark": 152.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 235,
+              "spot": 78096.24,
+              "strike": 78100.0,
+              "symbol": "SENSEX-2026-05-07-78100-PE"
+            },
+            {
+              "clock": 47940,
+              "mark": 185.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 243,
+              "spot": 77939.18,
+              "strike": 78000.0,
+              "symbol": "SENSEX-2026-05-07-78000-PE"
+            },
+            {
+              "clock": 53280,
+              "mark": 86.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 332,
+              "spot": 77863.43,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-05-07-77900-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-05-14": {
+      "dated_lot": 20,
+      "day": "2026-05-14",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47040,
+              "mark": 190.75,
+              "right": "CE",
+              "side": 1,
+              "source_index": 228,
+              "spot": 75522.38,
+              "strike": 75500.0,
+              "symbol": "SENSEX-2026-05-14-75500-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47040,
+              "mark": 190.75,
+              "right": "CE",
+              "side": 1,
+              "source_index": 228,
+              "spot": 75522.38,
+              "strike": 75500.0,
+              "symbol": "SENSEX-2026-05-14-75500-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-05-21": {
+      "dated_lot": 20,
+      "day": "2026-05-21",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48840,
+              "mark": 143.3,
+              "right": "CE",
+              "side": 1,
+              "source_index": 258,
+              "spot": 75117.19,
+              "strike": 75100.0,
+              "symbol": "SENSEX-2026-05-21-75100-CE"
+            },
+            {
+              "clock": 49080,
+              "mark": 147.35,
+              "right": "CE",
+              "side": 1,
+              "source_index": 262,
+              "spot": 75214.44,
+              "strike": 75200.0,
+              "symbol": "SENSEX-2026-05-21-75200-CE"
+            },
+            {
+              "clock": 52980,
+              "mark": 104.2,
+              "right": "CE",
+              "side": 1,
+              "source_index": 327,
+              "spot": 75325.67,
+              "strike": 75300.0,
+              "symbol": "SENSEX-2026-05-21-75300-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48840,
+              "mark": 143.3,
+              "right": "CE",
+              "side": 1,
+              "source_index": 258,
+              "spot": 75117.19,
+              "strike": 75100.0,
+              "symbol": "SENSEX-2026-05-21-75100-CE"
+            },
+            {
+              "clock": 49080,
+              "mark": 147.35,
+              "right": "CE",
+              "side": 1,
+              "source_index": 262,
+              "spot": 75214.44,
+              "strike": 75200.0,
+              "symbol": "SENSEX-2026-05-21-75200-CE"
+            },
+            {
+              "clock": 52980,
+              "mark": 104.2,
+              "right": "CE",
+              "side": 1,
+              "source_index": 327,
+              "spot": 75325.67,
+              "strike": 75300.0,
+              "symbol": "SENSEX-2026-05-21-75300-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-05-27": {
+      "dated_lot": 20,
+      "day": "2026-05-27",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [
+            {
+              "clock": 52080,
+              "mark": 52.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 312,
+              "spot": 75882.48,
+              "strike": 75900.0,
+              "symbol": "SENSEX-2026-05-27-75900-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 52080,
+              "mark": 52.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 312,
+              "spot": 75882.48,
+              "strike": 75900.0,
+              "symbol": "SENSEX-2026-05-27-75900-PE"
+            },
+            {
+              "clock": 52980,
+              "mark": 76.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 327,
+              "spot": 75778.52,
+              "strike": 75800.0,
+              "symbol": "SENSEX-2026-05-27-75800-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [
+            {
+              "clock": 52080,
+              "mark": 52.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 312,
+              "spot": 75882.48,
+              "strike": 75900.0,
+              "symbol": "SENSEX-2026-05-27-75900-PE"
+            }
+          ],
+          "CROSS_OPEN": [
+            {
+              "clock": 52080,
+              "mark": 52.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 312,
+              "spot": 75882.48,
+              "strike": 75900.0,
+              "symbol": "SENSEX-2026-05-27-75900-PE"
+            },
+            {
+              "clock": 52980,
+              "mark": 76.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 327,
+              "spot": 75778.52,
+              "strike": 75800.0,
+              "symbol": "SENSEX-2026-05-27-75800-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-06-04": {
+      "dated_lot": 20,
+      "day": "2026-06-04",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47220,
+              "mark": 135.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 231,
+              "spot": 74278.28,
+              "strike": 74300.0,
+              "symbol": "SENSEX-2026-06-04-74300-PE"
+            },
+            {
+              "clock": 47700,
+              "mark": 203.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 239,
+              "spot": 74109.26,
+              "strike": 74200.0,
+              "symbol": "SENSEX-2026-06-04-74200-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 69.45,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 74392.12,
+              "strike": 74400.0,
+              "symbol": "SENSEX-2026-06-04-74400-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47220,
+              "mark": 135.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 231,
+              "spot": 74278.28,
+              "strike": 74300.0,
+              "symbol": "SENSEX-2026-06-04-74300-PE"
+            },
+            {
+              "clock": 47700,
+              "mark": 203.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 239,
+              "spot": 74109.26,
+              "strike": 74200.0,
+              "symbol": "SENSEX-2026-06-04-74200-PE"
+            },
+            {
+              "clock": 53520,
+              "mark": 69.45,
+              "right": "PE",
+              "side": -1,
+              "source_index": 336,
+              "spot": 74392.12,
+              "strike": 74400.0,
+              "symbol": "SENSEX-2026-06-04-74400-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-06-11": {
+      "dated_lot": 20,
+      "day": "2026-06-11",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47280,
+              "mark": 156.3,
+              "right": "PE",
+              "side": -1,
+              "source_index": 232,
+              "spot": 74299.79,
+              "strike": 74300.0,
+              "symbol": "SENSEX-2026-06-11-74300-PE"
+            },
+            {
+              "clock": 47640,
+              "mark": 161.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 238,
+              "spot": 74182.61,
+              "strike": 74200.0,
+              "symbol": "SENSEX-2026-06-11-74200-PE"
+            },
+            {
+              "clock": 48180,
+              "mark": 148.8,
+              "right": "PE",
+              "side": -1,
+              "source_index": 247,
+              "spot": 74074.75,
+              "strike": 74100.0,
+              "symbol": "SENSEX-2026-06-11-74100-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47280,
+              "mark": 156.3,
+              "right": "PE",
+              "side": -1,
+              "source_index": 232,
+              "spot": 74299.79,
+              "strike": 74300.0,
+              "symbol": "SENSEX-2026-06-11-74300-PE"
+            },
+            {
+              "clock": 47640,
+              "mark": 161.05,
+              "right": "PE",
+              "side": -1,
+              "source_index": 238,
+              "spot": 74182.61,
+              "strike": 74200.0,
+              "symbol": "SENSEX-2026-06-11-74200-PE"
+            },
+            {
+              "clock": 48180,
+              "mark": 148.8,
+              "right": "PE",
+              "side": -1,
+              "source_index": 247,
+              "spot": 74074.75,
+              "strike": 74100.0,
+              "symbol": "SENSEX-2026-06-11-74100-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-06-18": {
+      "dated_lot": 20,
+      "day": "2026-06-18",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47520,
+              "mark": 101.55,
+              "right": "CE",
+              "side": 1,
+              "source_index": 236,
+              "spot": 77305.28,
+              "strike": 77300.0,
+              "symbol": "SENSEX-2026-06-18-77300-CE"
+            },
+            {
+              "clock": 51540,
+              "mark": 81.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 303,
+              "spot": 77189.95,
+              "strike": 77200.0,
+              "symbol": "SENSEX-2026-06-18-77200-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47520,
+              "mark": 101.55,
+              "right": "CE",
+              "side": 1,
+              "source_index": 236,
+              "spot": 77305.28,
+              "strike": 77300.0,
+              "symbol": "SENSEX-2026-06-18-77300-CE"
+            },
+            {
+              "clock": 51540,
+              "mark": 81.7,
+              "right": "PE",
+              "side": -1,
+              "source_index": 303,
+              "spot": 77189.95,
+              "strike": 77200.0,
+              "symbol": "SENSEX-2026-06-18-77200-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-06-25": {
+      "dated_lot": 20,
+      "day": "2026-06-25",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47040,
+              "mark": 125.7,
+              "right": "CE",
+              "side": 1,
+              "source_index": 228,
+              "spot": 77609.54,
+              "strike": 77600.0,
+              "symbol": "SENSEX-2026-06-25-77600-CE"
+            },
+            {
+              "clock": 47280,
+              "mark": 121.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 232,
+              "spot": 77578.49,
+              "strike": 77600.0,
+              "symbol": "SENSEX-2026-06-25-77600-PE"
+            },
+            {
+              "clock": 51060,
+              "mark": 128.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 295,
+              "spot": 77471.9,
+              "strike": 77500.0,
+              "symbol": "SENSEX-2026-06-25-77500-PE"
+            },
+            {
+              "clock": 51240,
+              "mark": 116.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 298,
+              "spot": 77382.4,
+              "strike": 77400.0,
+              "symbol": "SENSEX-2026-06-25-77400-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47040,
+              "mark": 125.7,
+              "right": "CE",
+              "side": 1,
+              "source_index": 228,
+              "spot": 77609.54,
+              "strike": 77600.0,
+              "symbol": "SENSEX-2026-06-25-77600-CE"
+            },
+            {
+              "clock": 47280,
+              "mark": 121.15,
+              "right": "PE",
+              "side": -1,
+              "source_index": 232,
+              "spot": 77578.49,
+              "strike": 77600.0,
+              "symbol": "SENSEX-2026-06-25-77600-PE"
+            },
+            {
+              "clock": 51060,
+              "mark": 128.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 295,
+              "spot": 77471.9,
+              "strike": 77500.0,
+              "symbol": "SENSEX-2026-06-25-77500-PE"
+            },
+            {
+              "clock": 51240,
+              "mark": 116.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 298,
+              "spot": 77382.4,
+              "strike": 77400.0,
+              "symbol": "SENSEX-2026-06-25-77400-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-07-02": {
+      "dated_lot": 20,
+      "day": "2026-07-02",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-07-09": {
+      "dated_lot": 20,
+      "day": "2026-07-09",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47040,
+              "mark": 125.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 228,
+              "spot": 77016.33,
+              "strike": 77000.0,
+              "symbol": "SENSEX-2026-07-09-77000-CE"
+            },
+            {
+              "clock": 48240,
+              "mark": 123.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 248,
+              "spot": 76963.37,
+              "strike": 77000.0,
+              "symbol": "SENSEX-2026-07-09-77000-PE"
+            },
+            {
+              "clock": 49140,
+              "mark": 114.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 263,
+              "spot": 77110.36,
+              "strike": 77100.0,
+              "symbol": "SENSEX-2026-07-09-77100-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47040,
+              "mark": 125.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 228,
+              "spot": 77016.33,
+              "strike": 77000.0,
+              "symbol": "SENSEX-2026-07-09-77000-CE"
+            },
+            {
+              "clock": 48240,
+              "mark": 123.95,
+              "right": "PE",
+              "side": -1,
+              "source_index": 248,
+              "spot": 76963.37,
+              "strike": 77000.0,
+              "symbol": "SENSEX-2026-07-09-77000-PE"
+            },
+            {
+              "clock": 49140,
+              "mark": 114.95,
+              "right": "CE",
+              "side": 1,
+              "source_index": 263,
+              "spot": 77110.36,
+              "strike": 77100.0,
+              "symbol": "SENSEX-2026-07-09-77100-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-07-16": {
+      "dated_lot": 20,
+      "day": "2026-07-16",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48660,
+              "mark": 103.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 255,
+              "spot": 77293.94,
+              "strike": 77300.0,
+              "symbol": "SENSEX-2026-07-16-77300-PE"
+            },
+            {
+              "clock": 49320,
+              "mark": 111.8,
+              "right": "PE",
+              "side": -1,
+              "source_index": 266,
+              "spot": 77178.6,
+              "strike": 77200.0,
+              "symbol": "SENSEX-2026-07-16-77200-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48660,
+              "mark": 103.6,
+              "right": "PE",
+              "side": -1,
+              "source_index": 255,
+              "spot": 77293.94,
+              "strike": 77300.0,
+              "symbol": "SENSEX-2026-07-16-77300-PE"
+            },
+            {
+              "clock": 49320,
+              "mark": 111.8,
+              "right": "PE",
+              "side": -1,
+              "source_index": 266,
+              "spot": 77178.6,
+              "strike": 77200.0,
+              "symbol": "SENSEX-2026-07-16-77200-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-07-23": {
+      "dated_lot": 20,
+      "day": "2026-07-23",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-07-30": {
+      "dated_lot": 20,
+      "day": "2026-07-30",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47580,
+              "mark": 123.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 237,
+              "spot": 77669.2,
+              "strike": 77700.0,
+              "symbol": "SENSEX-2026-07-30-77700-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47580,
+              "mark": 123.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 237,
+              "spot": 77669.2,
+              "strike": 77700.0,
+              "symbol": "SENSEX-2026-07-30-77700-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-08-06": {
+      "dated_lot": 20,
+      "day": "2026-08-06",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 50400,
+              "mark": 296.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 284,
+              "spot": 78871.09,
+              "strike": 78800.0,
+              "symbol": "SENSEX-2026-08-06-78800-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 50400,
+              "mark": 296.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 284,
+              "spot": 78871.09,
+              "strike": 78800.0,
+              "symbol": "SENSEX-2026-08-06-78800-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-08-13": {
+      "dated_lot": 20,
+      "day": "2026-08-13",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 49440,
+              "mark": 137.2,
+              "right": "CE",
+              "side": 1,
+              "source_index": 268,
+              "spot": 77914.44,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-08-13-77900-CE"
+            },
+            {
+              "clock": 50820,
+              "mark": 75.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 291,
+              "spot": 77894.8,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-08-13-77900-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 49440,
+              "mark": 137.2,
+              "right": "CE",
+              "side": 1,
+              "source_index": 268,
+              "spot": 77914.44,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-08-13-77900-CE"
+            },
+            {
+              "clock": 50820,
+              "mark": 75.9,
+              "right": "PE",
+              "side": -1,
+              "source_index": 291,
+              "spot": 77894.8,
+              "strike": 77900.0,
+              "symbol": "SENSEX-2026-08-13-77900-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-08-20": {
+      "dated_lot": 20,
+      "day": "2026-08-20",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": []
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-08-27": {
+      "dated_lot": 20,
+      "day": "2026-08-27",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 50160,
+              "mark": 70.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 280,
+              "spot": 77186.75,
+              "strike": 77200.0,
+              "symbol": "SENSEX-2026-08-27-77200-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 50160,
+              "mark": 70.4,
+              "right": "PE",
+              "side": -1,
+              "source_index": 280,
+              "spot": 77186.75,
+              "strike": 77200.0,
+              "symbol": "SENSEX-2026-08-27-77200-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-09-03": {
+      "dated_lot": 20,
+      "day": "2026-09-03",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48360,
+              "mark": 119.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 250,
+              "spot": 76561.45,
+              "strike": 76600.0,
+              "symbol": "SENSEX-2026-09-03-76600-PE"
+            },
+            {
+              "clock": 50640,
+              "mark": 154.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 288,
+              "spot": 76620.3,
+              "strike": 76600.0,
+              "symbol": "SENSEX-2026-09-03-76600-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 48360,
+              "mark": 119.1,
+              "right": "PE",
+              "side": -1,
+              "source_index": 250,
+              "spot": 76561.45,
+              "strike": 76600.0,
+              "symbol": "SENSEX-2026-09-03-76600-PE"
+            },
+            {
+              "clock": 50640,
+              "mark": 154.1,
+              "right": "CE",
+              "side": 1,
+              "source_index": 288,
+              "spot": 76620.3,
+              "strike": 76600.0,
+              "symbol": "SENSEX-2026-09-03-76600-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-09-10": {
+      "dated_lot": 20,
+      "day": "2026-09-10",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 142.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 321,
+              "spot": 74691.92,
+              "strike": 74700.0,
+              "symbol": "SENSEX-2026-09-10-74700-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 52620,
+              "mark": 142.85,
+              "right": "PE",
+              "side": -1,
+              "source_index": 321,
+              "spot": 74691.92,
+              "strike": 74700.0,
+              "symbol": "SENSEX-2026-09-10-74700-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-09-17": {
+      "dated_lot": 20,
+      "day": "2026-09-17",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 51420,
+              "mark": 176.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 301,
+              "spot": 74378.1,
+              "strike": 74400.0,
+              "symbol": "SENSEX-2026-09-17-74400-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 51420,
+              "mark": 176.35,
+              "right": "PE",
+              "side": -1,
+              "source_index": 301,
+              "spot": 74378.1,
+              "strike": 74400.0,
+              "symbol": "SENSEX-2026-09-17-74400-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-09-24": {
+      "dated_lot": 20,
+      "day": "2026-09-24",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 193.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 229,
+              "spot": 74012.4,
+              "strike": 74000.0,
+              "symbol": "SENSEX-2026-09-24-74000-CE"
+            },
+            {
+              "clock": 47460,
+              "mark": 153.65,
+              "right": "PE",
+              "side": -1,
+              "source_index": 235,
+              "spot": 73999.48,
+              "strike": 74000.0,
+              "symbol": "SENSEX-2026-09-24-74000-PE"
+            },
+            {
+              "clock": 49500,
+              "mark": 185.2,
+              "right": "PE",
+              "side": -1,
+              "source_index": 269,
+              "spot": 73768.91,
+              "strike": 73800.0,
+              "symbol": "SENSEX-2026-09-24-73800-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47100,
+              "mark": 193.5,
+              "right": "CE",
+              "side": 1,
+              "source_index": 229,
+              "spot": 74012.4,
+              "strike": 74000.0,
+              "symbol": "SENSEX-2026-09-24-74000-CE"
+            },
+            {
+              "clock": 47460,
+              "mark": 153.65,
+              "right": "PE",
+              "side": -1,
+              "source_index": 235,
+              "spot": 73999.48,
+              "strike": 74000.0,
+              "symbol": "SENSEX-2026-09-24-74000-PE"
+            },
+            {
+              "clock": 49500,
+              "mark": 185.2,
+              "right": "PE",
+              "side": -1,
+              "source_index": 269,
+              "spot": 73768.91,
+              "strike": 73800.0,
+              "symbol": "SENSEX-2026-09-24-73800-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-10-01": {
+      "dated_lot": 20,
+      "day": "2026-10-01",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 237.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 225,
+              "spot": 71627.52,
+              "strike": 71600.0,
+              "symbol": "SENSEX-2026-10-01-71600-CE"
+            },
+            {
+              "clock": 49320,
+              "mark": 168.5,
+              "right": "PE",
+              "side": -1,
+              "source_index": 266,
+              "spot": 71573.27,
+              "strike": 71600.0,
+              "symbol": "SENSEX-2026-10-01-71600-PE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 46860,
+              "mark": 237.6,
+              "right": "CE",
+              "side": 1,
+              "source_index": 225,
+              "spot": 71627.52,
+              "strike": 71600.0,
+              "symbol": "SENSEX-2026-10-01-71600-CE"
+            },
+            {
+              "clock": 49320,
+              "mark": 168.5,
+              "right": "PE",
+              "side": -1,
+              "source_index": 266,
+              "spot": 71573.27,
+              "strike": 71600.0,
+              "symbol": "SENSEX-2026-10-01-71600-PE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    },
+    "SENSEX-2026-10-08": {
+      "dated_lot": 20,
+      "day": "2026-10-08",
+      "index": "SENSEX",
+      "profiles_by_fee": {
+        "0": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47700,
+              "mark": 139.0,
+              "right": "CE",
+              "side": 1,
+              "source_index": 239,
+              "spot": 71705.73,
+              "strike": 71700.0,
+              "symbol": "SENSEX-2026-10-08-71700-CE"
+            }
+          ]
+        },
+        "500": {
+          "CROSS1250": [],
+          "CROSS_OPEN": [
+            {
+              "clock": 47700,
+              "mark": 139.0,
+              "right": "CE",
+              "side": 1,
+              "source_index": 239,
+              "spot": 71705.73,
+              "strike": 71700.0,
+              "symbol": "SENSEX-2026-10-08-71700-CE"
+            }
+          ]
+        }
+      },
+      "source_settings": {
+        "approach_noise": 0,
+        "hold": 24,
+        "premium_confirmation": 2
+      }
+    }
+  },
+  "source_ceiling_not_wallet_limit": true,
+  "stage": "COUNT_ONLY",
+  "support": {
+    "0": {
+      "CROSS1250": {
+        "dates": 6,
+        "episodes": 7
+      },
+      "CROSS_OPEN": {
+        "dates": 57,
+        "episodes": 121
+      }
+    },
+    "500": {
+      "CROSS1250": {
+        "dates": 6,
+        "episodes": 7
+      },
+      "CROSS_OPEN": {
+        "dates": 57,
+        "episodes": 121
+      }
+    }
+  }
+}

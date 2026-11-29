@@ -59,7 +59,8 @@ def scopes():
 
 
 def bound_files():
-    files = list(HERE.glob("*.py")) + [HERE / "PLAN.md", HERE / "AMENDMENT_A1.md"]
+    files = list(HERE.glob("*.py")) + [HERE / "AMENDMENT_A1.md",
+            SIM / "2026-11-29-expiry-en604-plan/PROPOSAL.md", B.COVERAGE]
     files += [BASE / n for n in ("benchmark.py", "benchmark-counts.json", "source-counts.json", "minute_inputs.py")]
     files += [PRE / n for n in ("common594.py", "clock597.py", "table594.py", "entries594.py")]
     files += list((SIM / "expiry_replay").glob("*.py"))

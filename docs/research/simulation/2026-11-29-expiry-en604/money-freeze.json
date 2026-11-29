@@ -1,0 +1,247 @@
+{
+  "afternoon_only": true,
+  "enabled": {
+    "NIFTY": [
+      "PHASE0",
+      "PHASE1",
+      "PHASE2",
+      "DELAY10",
+      "DELAY30"
+    ],
+    "SENSEX": [
+      "CROSS1250",
+      "CROSS_OPEN",
+      "CROSS_OPPOSITE"
+    ]
+  },
+  "exposure": "ALREADY_EXPOSED_DEVELOPMENT",
+  "files": {
+    "C:\\Users\\Urveesh\\sentinel-operations\\breeze-history-20261029\\data\\breeze-history.sqlite": "3d65f42ab2293b972659ebd4a2e3556452210f13d501ab83b0ca07228bb6eb03",
+    "docs/research/simulation/2026-11-27-expiry-en476/economics-coverage43.json": "4d5eb38c1f79f39fa8081e1727f7de170b45d7fde9210da535addb68ee08bd33",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-08-25.sqlite": "5a26cf6e2785b196cef29cf25afca48dc85c6982fbbd744955d2a13cbed2db7c",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-09-01.sqlite": "888cbeda6c7089a51b11d11d57eb52d011d810a1215d7d2dbc5b660e7726931a",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-09-08.sqlite": "fc3af7c08ecca2d0a70ebf6f3ef9567c9ef11c5886c139f6e24cf2737ddd81ce",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-09-15.sqlite": "9269899ed118148b5a3353a7809f5ab5772ff00fc0a23cc4d7b19543f4087013",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-09-22.sqlite": "36876eaf6c2b2f69c97875f44a3ed9f48de55bae8b806c00d09bfb41dbe3bb0c",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-09-29.sqlite": "23290d4e249e4a8bbb00a7e98cedf0a7da14789b78f7af449ae55fc0cc10bff5",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-10-06.sqlite": "7d8d65707a705078f445cb7e49ad5d0f025bbf2ab5f9200ea5658d1fec895b19",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-10-13.sqlite": "29a9c24701814d1e4950df77a73f7bd417b7601be1b197b714b19b5c1c23334d",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-10-19.sqlite": "fd9272d02ba34b06f413597236cb6324b30901ec6261bd7bc5dc1fbf3f7a0cd6",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/NIFTY-2026-10-27.sqlite": "97d8a181343185467f2593a640911c76c67b5e3dfd56d129a6bb1bd1a1d7f4d7",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-07-29.sqlite": "dc441cc52222c6e75a36356ad051162d68fb759885141a222fc4a43c121fabfe",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-08-05.sqlite": "52b7f7d32e9682b2aaf941e8bc3fd043396e6fa0680c19d2edf7e75d852dfd94",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-08-12.sqlite": "5ae5714296c9bb526f2fea3139fc4a6a61b5f7cd19c87e781849e238b98f71c2",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-08-19.sqlite": "b891cdf003286c4ffab80a2cbce9fafcd3efa78c7b92f2c9637bc5ca526f7970",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-08-26.sqlite": "692694edf03dd8315ed82a031d2085ba18c32a67c2ea5f227bf20b2db3baef14",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-09-04.sqlite": "98d3caabef63c87834facd9a5620653c8ec5aa142851efdded577e3bc76432cd",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-09-11.sqlite": "79374fa09c6c59a76d1ade949530fd50aa0d889287f4df7d544e9c452b7cfe9d",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-09-18.sqlite": "fed4752d6cf5ad7ba9fafe1e2e776d917b01545f9cff1b6b9710bc8a37b0d380",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-09-25.sqlite": "dd8470861fb4e79f554f190e302d2ca06009a04c6e91644e0815db664ee508fe",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-10-01.sqlite": "4910b66d47e646c1f284a931a667fba32724acddc7063d220b0cceb37fc2539e",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-10-09.sqlite": "6234c540202cf3e4bacbe5aa3348ac54c51acc55003bac13b231f775d0374300",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-10-16.sqlite": "f666be500148b5dac5896925fa318cf92a5666d5c99c85a00133a1881c80cf48",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-10-23.sqlite": "1cc17d6bb7d1020a3ba55d1de6929d564093854946ebd490a2a4ed1252b0046a",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-10-30.sqlite": "2a85377ff60f7d88cb97f66349a2c9054d249f6601541fdd5740a2696a46647c",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-11-06.sqlite": "ba7c43e13caeef2d6e5754ebfcb054942a066468fbca01ad80b4b2707100f593",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-11-13.sqlite": "e7ab8514b347f3bddead8d6d076a7d164656b282d6730402450242fe5037d19c",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-11-20.sqlite": "7b8add1903590c3b97581e29081758d57516f8fdc946fc5b3f5364ff7f8c9360",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-11-27.sqlite": "3355733bde304948e3a0de4106dd954aa563d7bb28100848a0dc9fe96ce74cdc",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-12-04.sqlite": "4a10d92fd28e8e6bc1872917ef615ee3a59a8ffde143339e67bec248dc7b7853",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-12-11.sqlite": "fbd62c45368fbc478e09f0c7cdfd82322a54f6ca264587df25a5e4916427cc8a",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-12-18.sqlite": "a31dc47e989c80477277df56a8f279dac6102279def72ebad33c2da1b01066f2",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2025-12-24.sqlite": "1f1a6f7362876315e7b4c95167c950c2ba51d6710828975b3835684723fad760",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-01-01.sqlite": "245ef69899128241620c7b2e5834f961ebeb68b38f3cf2d0c10a676348e67505",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-01-08.sqlite": "686c69037d4d130d14bf57cd048c4a6a4a551e52f7f0fc4c8e8aa8ba73e50d82",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-01-14.sqlite": "3e33776ad691cb17946528a315da16c53198c6d19dae7141f78196f86e4c8ffc",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-01-22.sqlite": "9d633a1f6eb4ba7ae000619fc900cf42dadbf6b2d61f0dfb7af767cf7b4028a6",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-01-29.sqlite": "bda15a693dea3b67a67b8201a24cb728badedf0ab972ac50daed85ba2e9a859a",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-02-05.sqlite": "bcc59fc7da7f85c7cee5186d582df14b84e08c91c181d6f54bfbe92df5ac2434",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-02-12.sqlite": "0d1048f233ef3dc496793931d6488ab0070ba84ac24ae5607ce9e8d9ae2b2444",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-02-19.sqlite": "caa87a4128f0c8a2476aa15f45b0f2f5ec3f9bd1bbba667aae0e04298ac130ee",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-02-26.sqlite": "bf74a624fc79dd0914d68c5c38522ef789d6b93f93a1bcbc2104aa386d557de5",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-03-05.sqlite": "408310c745721d9c66a72883bf74cd1ab5d50ce0d006ca13f269aaff39bdfa20",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-03-12.sqlite": "e3c9d696e64f5d52f75e3e967845101999207de3c740ebab8473a287c9737048",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-03-19.sqlite": "9a50903619611d79123cabcccbfe326ad7c4a44b2d8ae629cbaef41f144d93aa",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-03-25.sqlite": "5088d3f613974032521c4e837d3eb1b304bd4c2fa37be2a9f4c45454a65b9c79",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-04-02.sqlite": "cc7fa5d31a53da123e1b90e1dd23a3d4ec9b8fb7895eb4911a41fbe00d35b563",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-04-09.sqlite": "82345f1d5c5eb934d53ced17c85ede38d1a9b02afc66ffa65495c88661a78b88",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-04-16.sqlite": "2e786e03bccdb4cd74ed1dd158937e0a85bc808ef7fdefecca272e3d045506c2",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-04-23.sqlite": "be3f5731adfdec803c0bd8693af9c8e05d8d9c9f7217af1b1c0c413327c36759",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-04-30.sqlite": "41662b7087418b0669d7a33c5f1c89dfcbf90c6ba4aac61df07159927d3ee9ec",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-05-07.sqlite": "ed38b88a1aa60da362474215a79c0f553334307bd7b5f30c9cdf8292c078919e",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-05-14.sqlite": "87aaf5514e65264a78df3bf33f43ce033335f60a7c06d7f6da503d892246ccfa",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-05-21.sqlite": "2563718dd9d58fecb490e4ec426b29abbbb2b62a13c953f0803a69d65c4f5c8d",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-05-27.sqlite": "e0b972bd822449cabc549667d02555332f9bbac9f88c9bdfef57175783c333d7",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-06-04.sqlite": "237deebc2ca0106cb3aa0d01e8e3f8f0cc5a1ad1daa1a4a3b321c4286d31554b",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-06-11.sqlite": "86ee190a8b3251a68f4c3b7d4efaa9190f9eebaf4e677c6bae1916ed4e2c8971",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-06-18.sqlite": "222ecb3abb0a51f62de81d3162651e416f06ca7615b23d5f8207066123285aeb",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-06-25.sqlite": "52de6332480ccd915029c2a4ff0c8b54051280c00d8cdd620bb463cf90ed225c",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-07-02.sqlite": "195d6ee5e58c9456c912906741eb0e3ae9eabb4858a46eeecbecf03dfa8fd990",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-07-09.sqlite": "3ffe90cff8026e2aa7af8da27d1708cde9c4b5ba16926df3a23f6233c92589c7",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-07-16.sqlite": "113341f63caf87c60ed0da471a203a9fa79ce4c7e0c262c1117f1f27d75b3f06",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-07-23.sqlite": "73bcc5fa4b0980f76558558e5183323b7492484a205ec9801d82f2725b6d6cfe",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-07-30.sqlite": "1539c71a73ab16ad74d23250b6a61c30de133cb9c98a1c108f5315d9249ed881",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-08-06.sqlite": "7431e858216d1816530c99446b212987c23e2366df5f86e3503ca7ff4a3deb3b",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-08-13.sqlite": "461a6d8ffee973198e41aa7a9c465024fbf38b37b036cf894fdcb903913de5cf",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-08-20.sqlite": "e6130bdde1f7090f139c3e4b33a0532827cab1b6cb69f8bc4df3180d5b9c9608",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-08-27.sqlite": "484fb798eb56852fa06fca99e41b5843a351119aa7c4883dd3aceb999c5d8693",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-09-03.sqlite": "8c8ead0968b43d6f8a93655d49aabc54750ba0e54463ca761516d29f2199469f",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-09-10.sqlite": "b77aa0760fd55f5270cbf5c83ef3b512a8743a862ab3366ecbc6cd5313f09e69",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-09-17.sqlite": "716c38c63204c7dde4ad7c40852afa1565f1427e7675df717ea5c85cfdd2e87c",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-09-24.sqlite": "53438b689ef99ed5f803948872054ff3270969128a6ab0a1e512f3b6216f6801",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-10-01.sqlite": "e43be27fa5249fa4def95cfe12828aa771727a9b64c0b0c0639908a1d1c20552",
+    "docs/research/simulation/2026-11-29-expiry-en584/_local/benchmark-minute/SENSEX-2026-10-08.sqlite": "933594f8aa12c60b9e1801e7cd67519928f0f7c7baf5e5d8b2868e0638bde4ea",
+    "docs/research/simulation/2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+    "docs/research/simulation/2026-11-29-expiry-en584/benchmark.py": "0245279a02171628602d6d920149eb794053e5f82bd5be32644d8163ae5ff04b",
+    "docs/research/simulation/2026-11-29-expiry-en584/minute_inputs.py": "0a5a975c7197b23399cec067c0d67211420937bb0ceddbc94b59dbb8c217e80f",
+    "docs/research/simulation/2026-11-29-expiry-en584/source-counts.json": "72073344eb8173b09434d0776f9b4a17d0f75e4e8599ceb2baedb81bdd44adae",
+    "docs/research/simulation/2026-11-29-expiry-en594/clock597.py": "e7bcabf353bac6514f4656414f6f48031879dccd53a92b260a44f9a7b1c66db3",
+    "docs/research/simulation/2026-11-29-expiry-en594/common594.py": "4cb25ab1ffeb6f145e6d9fd892a71f53499f17440e0dcbc3782f8efbd180969c",
+    "docs/research/simulation/2026-11-29-expiry-en594/entries594.py": "3764e5b52304909fbd18b6cc00866f3bd9181b460b0ad7d7798a9d3dc2778039",
+    "docs/research/simulation/2026-11-29-expiry-en594/table594.py": "d945b9c32c655f8c2a764766e5f4740244b81f62bca46c7efe7d9fc5ce69c0ed",
+    "docs/research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md": "f52f16eefcb0ecc864effac660c20481b5a7ca278bba11b46c636116b1559a44",
+    "docs/research/simulation/2026-11-29-expiry-en604/AMENDMENT_A1.md": "7ea7d3155421f8d56ad62f561954121437b984ad368f8536505f399b3482ec98",
+    "docs/research/simulation/2026-11-29-expiry-en604/EN605-results.json": "2aeb99b60d2fcd59ebf7e7bf8870d151ae716a3d5d9d5308a1453582f9dac872",
+    "docs/research/simulation/2026-11-29-expiry-en604/EN608-counts.json": "ad46a45a8e4e6f98086bbb2b9c28a8273a84a6e53936f5cfb4c92c71e15273e8",
+    "docs/research/simulation/2026-11-29-expiry-en604/audit604.py": "324e8fa7ef9b40522a2f7f07ed661fedd421ac71d209c46685ae12c1603743b6",
+    "docs/research/simulation/2026-11-29-expiry-en604/cross608.py": "b94a6c70eefef8b705ab1a77dbb826b83c3f7d99bcacbe6fae3b0da044c44a8f",
+    "docs/research/simulation/2026-11-29-expiry-en604/harness-parity.json": "c42267149eecee3dd008d677d2a6e8d1bcbbb30c7100d35b67e29876bdf7276f",
+    "docs/research/simulation/2026-11-29-expiry-en604/money-counts.json": "1de28bddf56c81ea564dfe86baa8dca06d37c3046110014cd793d94cc43a920e",
+    "docs/research/simulation/2026-11-29-expiry-en604/money606.py": "c4eb79a6ae14dcd70b4836967f2be7de9d6be3dfb12afbaf1c2f40fd4d99b0f4",
+    "docs/research/simulation/2026-11-29-expiry-en604/phase605.py": "a95396c0ec60491881b17e5036a7fc0557b3685b12c35c69ce43e8d311f9e04b",
+    "docs/research/simulation/2026-11-29-expiry-en604/study604.py": "9b88503953a65633ce0ab878cf71e575b036397fe9f4af4374893f7fffdf1ff6",
+    "docs/research/simulation/2026-11-29-expiry-en604/test_study.py": "987a3b6bc120a8ee5290f1f8591c375d7da593876afd7c2e36f867f9a19e40e6",
+    "docs/research/simulation/2026-11-29-expiry-en604/verify604.py": "e852251cf4e8945d65244ef9b6a5a421a6e03482a693f640bf4cb52905bbfe4b",
+    "docs/research/simulation/expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "docs/research/simulation/expiry_replay/audit.py": "e866b4ecf5e018351c0a502f991eea911e6056ad21061268cc20c3414462a6db",
+    "docs/research/simulation/expiry_replay/bar_replay.py": "cc5112953cfb595d71724f88f060f38d39e561be12fe5ae5287f4f22c0fa28d8",
+    "docs/research/simulation/expiry_replay/bar_snapshot.py": "0d5eb4a6640b8bfbb94309a9ab91bf66da40443f6be35d0b95736d679e99c63e",
+    "docs/research/simulation/expiry_replay/bars.py": "16406019041a46c90fc695cda207a7b035c59429fba5ad75686dba5d876b4e4e",
+    "docs/research/simulation/expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "docs/research/simulation/expiry_replay/cp_underlying.py": "f8ffc83a41a7b19ed62e7bf4866a5e79df6b51ae1750e3ffbe8b19514e3a31da",
+    "docs/research/simulation/expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "docs/research/simulation/expiry_replay/evidence.py": "877c2517a2ad1d9323b3e411223c85299fda9ef95006b15c79b181df25a28811",
+    "docs/research/simulation/expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "docs/research/simulation/expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "docs/research/simulation/expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+    "docs/research/simulation/expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+    "docs/research/simulation/expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "docs/research/simulation/expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "docs/research/simulation/expiry_replay/test_bars.py": "f90633f2db7f7a2794a3952d7a4bfc123e601004e5637b58e48ff19ec2d0f421",
+    "docs/research/simulation/expiry_replay/test_cp_underlying.py": "c53cd80e41558039b0448bd22db49eb31ec02d69504739b985dbff7c3a04e686",
+    "docs/research/simulation/expiry_replay/test_engine.py": "4843ebce7fea7f105ef7a204bbbe29290244e62fb27d419cefa8e212842df80e",
+    "docs/research/simulation/expiry_replay/test_entry_clock.py": "8b2cf537251b52107e077339ee1096fea5320936d7a47004272e98949cc9bc08",
+    "docs/research/simulation/expiry_replay/test_protection.py": "2eaa5aefa9c20e6655bb28da8851166a64f5fe6f10b4945e3ebbc2ef79033545",
+    "docs/research/simulation/expiry_replay/workflow.py": "6c1930ae66b7ee04b2eb30e85bf90748ccfc2f8b805e1aa8d5f74a63e888cbc3"
+  },
+  "kind": "EN606-609 fixed afternoon entry studies",
+  "lanes": {
+    "NIFTY": "HYBRID_NATIVE_SIGNAL_MINUTE_EXECUTION_PROXY",
+    "SENSEX": "MINUTE_TRADE_BAR_PROXY"
+  },
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "risk": {
+    "opening": 3000000,
+    "physical_lots": 1,
+    "shared_allowance": 1000000
+  },
+  "scenarios": [
+    [
+      0.25,
+      1,
+      0,
+      false
+    ],
+    [
+      0.25,
+      1,
+      0,
+      true
+    ],
+    [
+      0.25,
+      1,
+      500,
+      false
+    ],
+    [
+      0.25,
+      1,
+      500,
+      true
+    ],
+    [
+      0.25,
+      3,
+      0,
+      false
+    ],
+    [
+      0.25,
+      3,
+      0,
+      true
+    ],
+    [
+      0.25,
+      3,
+      500,
+      false
+    ],
+    [
+      0.25,
+      3,
+      500,
+      true
+    ],
+    [
+      3,
+      1,
+      0,
+      false
+    ],
+    [
+      3,
+      1,
+      0,
+      true
+    ],
+    [
+      3,
+      1,
+      500,
+      false
+    ],
+    [
+      3,
+      1,
+      500,
+      true
+    ],
+    [
+      3,
+      3,
+      0,
+      false
+    ],
+    [
+      3,
+      3,
+      0,
+      true
+    ],
+    [
+      3,
+      3,
+      500,
+      false
+    ],
+    [
+      3,
+      3,
+      500,
+      true
+    ]
+  ]
+}
