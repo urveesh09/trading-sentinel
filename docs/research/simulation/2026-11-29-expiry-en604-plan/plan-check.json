@@ -1,0 +1,83 @@
+{
+  "scope": "PLAN_METADATA_AND_SAVED_RECEIPTS_ONLY_NOT_MARKET_OR_STRATEGY_VALIDATION",
+  "families": [
+    "EN604",
+    "EN605",
+    "EN606",
+    "EN607",
+    "EN608",
+    "EN609",
+    "EN610",
+    "EN611",
+    "EN612",
+    "EN613"
+  ],
+  "links": 11,
+  "prior_receipt_hashes": {
+    "docs/research/simulation/2026-11-29-expiry-en594/REPORT.md": "9095fbf10b285cff7731043e24e9227abdda49a917171b8b04a04ed5fe992ad1",
+    "docs/research/simulation/2026-11-29-expiry-en594/EN594-results.json": "2444cf66b2be3ce11b7c01f757faafc573235b05db67ba1a1724cf25a8dc40ea",
+    "docs/research/simulation/2026-11-29-expiry-en594/EN595-results.json": "0f0d72be352a2949b16a17dd3c5e677ed8396032d6f2c371876b3848470d7b93",
+    "docs/research/simulation/2026-11-29-expiry-en594/EN596-cache.json": "86efce6a44d55032e3bee9592cc61c281a836bc7909e95c400f7df2c3017e9fe",
+    "docs/research/simulation/2026-11-29-expiry-en594/EN596-cross.json": "c87055b79af717aa2343250c2dde143e13665d4ee114153088e72941c0a19faf",
+    "docs/research/simulation/2026-11-29-expiry-en594/EN597-results.json": "358c0327507771ec2bc1e65114a7c2ad2e9bd45da329cbd92c3ef382044ff560",
+    "docs/research/simulation/2026-11-29-expiry-en594/EN598-599-results.json": "f7f8afa8d4d52bf764d55e7b3593d28b12bfac34ccb197de78d0c07039e57634",
+    "docs/research/simulation/2026-11-29-expiry-en594/recompute-entries.json": "baaafeaeecc825a63738909b30ef091feda3b90cfbe4e5ad83224f0f33b46dd8",
+    "docs/research/simulation/2026-11-29-expiry-en594/verification.json": "901508e504590e6e454d6b0feb3367c38121c9f5a258be356b9ac1771d85a0f3",
+    "docs/research/simulation/2026-11-29-expiry-en594/table-parity.json": "ed31b4fef33712d113b59b2a7d657e68a6b1fed3133b7527ab8cf9e257e8e340"
+  },
+  "facts": {
+    "nifty_dates": 76,
+    "nifty_no_afternoon_signal": 53,
+    "phase_dates": 13,
+    "retrospective_phase_union": {
+      "dates": 10,
+      "dates_silent_at_phase0_but_not_elsewhere": 5,
+      "episodes": 27,
+      "missed_by_phase0": 20,
+      "number_of_phases_seeing_an_episode": {
+        "1": 16,
+        "2": 7,
+        "3": 3,
+        "4": 1
+      },
+      "seen_by_phase0": 7
+    },
+    "retrospective_phase_split": {
+      "NIFTY": {
+        "union": 22,
+        "dates": 8,
+        "multiple": 9,
+        "multiple_dates": 5
+      },
+      "SENSEX": {
+        "union": 5,
+        "dates": 2,
+        "multiple": 2,
+        "multiple_dates": 1
+      }
+    },
+    "cross_count_summary": {
+      "no_source_ceiling": {
+        "dates": 57,
+        "dates_without_a_source_thesis": 51,
+        "thesis_clocks": 121
+      },
+      "owner_10000": {
+        "dates": 57,
+        "dates_without_a_source_thesis": 51,
+        "thesis_clocks": 121
+      },
+      "source_1250": {
+        "dates": 6,
+        "dates_without_a_source_thesis": 0,
+        "thesis_clocks": 7
+      }
+    },
+    "morning_a_paise": 827392,
+    "morning_b_paise": 199476,
+    "morning_b_without_best_two_paise": -483605,
+    "morning_b_no_eventual_e03_signal_paise": -198258
+  },
+  "proposal_sha256": "f52f16eefcb0ecc864effac660c20481b5a7ca278bba11b46c636116b1559a44",
+  "packet_sha256": "03823da1db40644c3137b6938de5c42ce789b81786ccd51267eed40f936574f6"
+}

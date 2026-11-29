@@ -1,3 +1,16 @@
+## Latest planner handoff: EN604–EN613 paid entry coverage (not scored)
+
+[Proposal](../../research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md)
+and [checkpoint](../../research/simulation/2026-11-29-expiry-en604-plan/CHECKPOINT.md).
+After tester162fb5f0: bounded cache/reference audit first, causal as-of
+phase agreement and paid controls, separate SENSEX CROSS source-cap test,
+locked prospective midday observation and an E03-only native complement.
+Shared funding/continuous cash studies require a surviving auxiliary.
+Expiry days only, NIFTY/SENSEX separate; current parents/forward freeze and
+Gold/non-expiry F&O unchanged. Ten proposed, unimplemented/unscored slots.
+Owner waived external plan validation. Source/receipt and planning checks
+only; no raw tape, new score, acquisition/export, push or deployment.
+
 ## Latest tester handoff: EN594–EN603 delivered (no validator, owner waived)
 
 [Report](../../research/simulation/2026-11-29-expiry-en594/REPORT.md) and [checkpoint](../../research/simulation/2026-11-29-expiry-en594/CHECKPOINT.md). NIFTY E03.2

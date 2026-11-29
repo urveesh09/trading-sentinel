@@ -1,0 +1,94 @@
+{
+  "scope": "NAVIGATION_ONLY_INHERITED_EN584_REPORT_POINTER",
+  "preserved_fields": [
+    "tag",
+    "what",
+    "what_source",
+    "result",
+    "result_source"
+  ],
+  "builder_generated": {
+    "id": "EN584",
+    "number": 584,
+    "tag": "UNCLEAR",
+    "what": "EN584–EN593: planning slice",
+    "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PLAN.md",
+    "result": "EN598 and EN599 counts and EN584 harness parity, before any new price",
+    "result_source": "commit c64fdb8e (2026-11-29)",
+    "first_folder": "2026-11-29-expiry-en584",
+    "mention_files": 31
+  },
+  "restored": {
+    "id": "EN584",
+    "number": 584,
+    "tag": "NEGATIVE",
+    "what": "EN584–EN593: planning slice",
+    "what_source": "docs/research/simulation/2026-11-29-expiry-en584-plan/PLAN.md",
+    "result": "EN584 | Matched diagnostic. E03.2 ₹3,750.05, P21 ₹2,203.57 on the same one-lot book. All 18 P21 purchases match an E03.2 trade. Both books are negative in 2026 and negative excluding their two best dates. SENSEX normalized…",
+    "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
+    "first_folder": "2026-11-29-expiry-en584",
+    "mention_files": 31
+  },
+  "planned_status_overrides": [
+    {
+      "id": "EN604",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN605",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN606",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN607",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN608",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN609",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN610",
+      "previous_tag": "NOT_TESTED",
+      "previous_result": "EN610 is registration only.",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN611",
+      "previous_tag": "UNCLEAR",
+      "previous_result": "EN611 reuses normalized evidence before any native management extension.",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN612",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    },
+    {
+      "id": "EN613",
+      "previous_tag": "NO_RESULT_LINE",
+      "previous_result": "",
+      "reason": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED"
+    }
+  ]
+}

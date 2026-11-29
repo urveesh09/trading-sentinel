@@ -1,0 +1,157 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+  "base_dev_sha": "162fb5f0bcd3c62e97204b3c146c0eca3ef3ab2e",
+  "external_review": "WAIVED_BY_OWNER",
+  "expiry_only": true,
+  "indices_separate": true,
+  "capital": {
+    "wallet_rupees": 30000,
+    "session_all_in_limit_rupees": 10000,
+    "new_ticket_cap": null
+  },
+  "raw_market_access_this_turn": false,
+  "families": [
+    {
+      "id": "EN604",
+      "title": "Quarantine the cache hazard and audit the references we will reuse",
+      "nearest_prior": [
+        "EN596",
+        "EN584"
+      ],
+      "next_stage": "CACHE_DEPENDENCY_AND_BOUNDED_PARITY_AUDIT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN604"
+    },
+    {
+      "id": "EN605",
+      "title": "Reconstruct phase agreement as information available now",
+      "nearest_prior": [
+        "EN597",
+        "EN562",
+        "EN549"
+      ],
+      "next_stage": "CAUSAL_PHASE_COUNTS_AND_PREFIX_TESTS",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN605"
+    },
+    {
+      "id": "EN606",
+      "title": "Price additional phase-supported entries, not the richest clock",
+      "nearest_prior": [
+        "EN597",
+        "EN598"
+      ],
+      "next_stage": "COUNT_ALIAS_THEN_PHASE_ENTRY_PILOT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN606"
+    },
+    {
+      "id": "EN607",
+      "title": "Is consensus information, or only fewer/later entries?",
+      "nearest_prior": [
+        "EN279",
+        "EN71",
+        "EN82"
+      ],
+      "next_stage": "MATCHED_PHASE_ATTRIBUTION_AND_FIXED_CONTROLS",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN607"
+    },
+    {
+      "id": "EN608",
+      "title": "SENSEX CROSS with economics in the wallet, not a legacy source cap",
+      "nearest_prior": [
+        "EN166",
+        "EN596",
+        "EN547"
+      ],
+      "next_stage": "SENSEX_COUNT_THEN_FIXED_SOURCE_CAP_CONTRAST",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN608"
+    },
+    {
+      "id": "EN609",
+      "title": "Does expanded CROSS predict direction after its actual costs?",
+      "nearest_prior": [
+        "EN166",
+        "EN33",
+        "EN75",
+        "EN83"
+      ],
+      "next_stage": "PAIRED_CROSS_DIRECTION_AND_COST_CONTROLS",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN609"
+    },
+    {
+      "id": "EN610",
+      "title": "Lock the midday hypothesis before the next unseen expiry",
+      "nearest_prior": [
+        "EN598",
+        "EN601",
+        "EN584"
+      ],
+      "next_stage": "PROSPECTIVE_REGISTRATION_ONLY",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN610"
+    },
+    {
+      "id": "EN611",
+      "title": "Existing E03 candidates omitted by P21: source versus management",
+      "nearest_prior": [
+        "EN584",
+        "EN586",
+        "EN106"
+      ],
+      "next_stage": "NORMALIZED_ALIAS_THEN_CONDITIONAL_NATIVE_COMPLEMENT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN611"
+    },
+    {
+      "id": "EN612",
+      "title": "Causal fallback admission and real parent competition",
+      "nearest_prior": [
+        "EN238",
+        "EN573",
+        "EN603"
+      ],
+      "next_stage": "SURVIVOR_GATED_SHARED_WALLET_PILOT",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN612"
+    },
+    {
+      "id": "EN613",
+      "title": "Do auxiliary profits actually rebuild usable capital?",
+      "nearest_prior": [
+        "EN201",
+        "EN218",
+        "EN242",
+        "EN278",
+        "EN313",
+        "EN516"
+      ],
+      "next_stage": "SURVIVOR_GATED_SUPPORTED_CONTINUITY",
+      "money_now": false,
+      "status": "PROPOSED_NOT_IMPLEMENTED_NOT_SCORED",
+      "rules_file": "PROPOSAL.md",
+      "rules_section": "EN613"
+    }
+  ]
+}

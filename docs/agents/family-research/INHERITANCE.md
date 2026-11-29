@@ -1,3 +1,13 @@
+## EN604–EN613 proposal after the inactivity results
+
+Read the [new proposal](../../research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md)
+and [evidence scope](../../research/simulation/2026-11-29-expiry-en604-plan/EVIDENCE.md).
+This is planning only, following tester162fb5f0. EN597 retrospective phase
+clusters are not causal entry labels; use the new as-of episode contract.
+EN596's source-level SENSEX ceiling differs from outer wallet sizing.
+Audit cache dependencies before a new score. No parent-empty-day hindsight
+router or imagined profit funding; preserve existing reference identities.
+
 ## EN594–EN603 delivered (2026-11-29)
 
 [Report](../../research/simulation/2026-11-29-expiry-en594/REPORT.md). EN598 morning is a fragile lead; EN599 rejected;

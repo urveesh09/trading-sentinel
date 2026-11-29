@@ -1,3 +1,17 @@
+## Next EN604–EN613 proposal: use the actual new premises
+
+[Plan](../../research/simulation/2026-11-29-expiry-en604-plan/PROPOSAL.md),
+not results. The EN594–603 source/receipt review supports selectivity as
+NIFTY's activity bottleneck. Six shifted grids reveal more descriptions,
+not independent information or paid setups; their final historical cluster
+phase counts cannot route first entries. SENSEX's old ₹1,250 restriction is
+inside CROSS and needs an explicit separate source-price contrast, not an
+assumed wallet fix. Reject staged trend memory; lock the 12:00–13:00 lead
+prospectively rather than tune its 2026 winners. The demonstrated cache
+hazard requires a bounded dependency audit, not a claim that every older
+result is invalid. Profits on retrospectively parent-empty days are not an
+online selector, and E03-empty and P21-empty are different cohorts.
+
 ## EN594–EN603 results (2026-11-29)
 
 [Report](../../research/simulation/2026-11-29-expiry-en594/REPORT.md). Do not relax efficiency, add minute offsets or remove
