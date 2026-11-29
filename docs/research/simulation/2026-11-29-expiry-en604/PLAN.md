@@ -29,4 +29,4 @@ commits only. Do not alter old freezes to pass new checks. Current status:
 EN604 bounded audit completed; phase source counts computed and awaiting
 their family acceptance note. No monetary score. Shared-engine opt-in
 entry/management-clock extension passed52 tests and both archive/raw default
-parities, and will be committed separately before money uses it.
+parities and is a separate implementation commit before monetary use.

@@ -146,3 +146,9 @@ Verdict: **PASS** for engine commit ecf9a087 within its stated scope.
 - Parity shows equivalence with the earlier accepted engine lineage, not a
   second independent model of the market; the TRADE_BAR_PROXY lane has no
   depth and supports one-lot timing claims only.
+# EN604–613 external source clock extension (Dev only)
+
+Opt-in `entry_period`/`entry_phase` separates causal source decisions from
+unchanged native option management.52 shared tests pass. Default parity:
+24 archived books,256 orders;401 raw chunks/158,831 packets. No live changes.
+See the study at `../2026-11-29-expiry-en604` and its A1 afternoon scope.

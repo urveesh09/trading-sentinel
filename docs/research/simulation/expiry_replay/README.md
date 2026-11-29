@@ -1,5 +1,19 @@
 # Shared offline expiry replay
 
+## Opt-in external entry clock (EN604–613)
+
+`simulate(..., period=60, entry_period=10, entry_phase=1)` admits a causal
+external source on10-second clocks while retaining60-second option feature
+bars and the original60-second management schedule. It never interpolates
+prices; buys still use later eligible native opens. Defaults are unchanged.
+`bar_cues` requires `allow_subnative_decisions=True` for this count-only
+source clock. A minute option tape still cannot supply second-width prices.
+Use the HYBRID_NATIVE_SIGNAL_MINUTE_EXECUTION_PROXY label and bind external
+source availability independently. Do not call this subsecond execution.
+52 shared tests pass;24 archived books/256 orders and401 raw chunks/158,831
+packets reproduce. New fixture checks cover a :11 cue's already-completed
+mark and later minute open, nonfill, invalid clocks and default identity.
+
 Write a policy and a dated study manifest. Reuse this package for data access,
 clocks, orders, fees, cash, the session-risk ledger, and independent audit.
 The package lives in Dev research. Only the optional parity commands import

@@ -28,12 +28,15 @@ def records_decision_close(tape, rules):
     return rules.no_better_than_last or getattr(tape, "record_decision_close", False)
 
 
-def bar_cues(tape, enter, rules, *, period, phase=0, first=None):
+def bar_cues(tape, enter, rules, *, period, phase=0, first=None, allow_subnative_decisions=False):
     tape.interval(rules.feature_seconds)
     cal = tape.spec.calendar
     start = cal.entry_open if first is None else first
+    if type(allow_subnative_decisions) is not bool:
+        raise ValueError("Subnative source decisions are explicitly opt-in")
+    minimum = 1 if allow_subnative_decisions else tape.spec.native_seconds
     if (type(start) is not int or not 0 <= start <= cal.entry_open or type(period) is not int
-            or period < tape.spec.native_seconds or type(phase) is not int or not 0 <= phase < period):
+            or period < minimum or type(phase) is not int or not 0 <= phase < period):
         raise ValueError("Invalid historical bar decision clock")
     for clock in range(start + (phase - start) % period, cal.entry_end, period):
         view = BarView(tape, clock, rules.feature_seconds, rules.full_bins)
@@ -77,9 +80,16 @@ def marked_sale(view, token, units, tariff, rules):
 
 
 def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, exit_policy=None,
-             filled_exit_policy=None):
+             filled_exit_policy=None, entry_period=None, entry_phase=None):
     """One wallet per date and arm; open bars serve as explicit proxy fill prices."""
     cfg, cal, fee = tape_settings, tape.spec.calendar, tape.spec.tariff
+    if (type(period) is not int or period < tape.spec.native_seconds
+            or type(phase) is not int or not 0 <= phase < period):
+        raise ValueError("Cannot infer subnative management prices")
+    if entry_period is None and entry_phase is not None:
+        raise ValueError("An entry phase requires an explicit entry period")
+    source_period = period if entry_period is None else entry_period
+    source_phase = phase if entry_phase is None else entry_phase
     if cfg.sizing != "one" or cfg.sale_mode != "whole" or cfg.exit_same_receipt_batch:
         raise ValueError("Trade bars support one lot and whole sales without quote controls")
     if cfg.delay + tape.spec.native_seconds > cal.last_sale - cal.flat:
@@ -93,7 +103,8 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
     orders, trace, refused = [], [], Counter()
     peak, ready, reset = 0, cal.entry_open, cal.entry_open
     tick = tape.spec.tick_paise
-    for clock, intent in bar_cues(tape, enter, rules, period=period, phase=phase, first=first):
+    for clock, intent in bar_cues(tape, enter, rules, period=source_period, phase=source_phase,
+                                  first=first, allow_subnative_decisions=entry_period is not None):
         if len(trace) == cfg.max_intents:
             break
         anchor = clock if intent.anchor is None else intent.anchor
