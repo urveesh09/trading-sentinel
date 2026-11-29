@@ -3,8 +3,9 @@
 **Frozen label: SIGN_ONLY.** T stays positive on the 52 T1 dates at under half
 its Day-0 size. It is not distinguishable from the same-day placebo (p = .177),
 and without its two largest dates it is zero (-0.004). **The transfer is not
-established.** No order was priced, so there is no money result. No
-family-validator verdict is recorded in this file.
+established.** No order was priced, so there is no money result. family-validator:
+PASS ([VALIDATION.md](VALIDATION.md)). That means the work matches its plan and
+the numbers reconcile, not that the idea works.
 
 Freeze f98dbb9b, gates 475a817c, receipt `EN575-results.json`. A second
 calculation (`recompute575-t1.json`) matches every probe, every per-date value

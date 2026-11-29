@@ -4,8 +4,9 @@
 label is SIGN_ONLY: T +0.205, p .177, without the two largest dates -0.004,
 T_pb +0.151; the transfer is not established ([TRANSFER.md](TRANSFER.md)). Before
 the freeze, both calculations were made to accept a date with no afternoon U (T1
-2024-07-11); D0 output is unchanged. Remaining: one validator pass. The next
-batch is not started.
+2024-07-11); D0 output is unchanged. family-validator returned PASS for both
+families in one pass ([VALIDATION.md](VALIDATION.md)). Batch I is closed. The
+next batch is not started.
 On 2026-11-29 the owner also allowed validation: one family-validator pass
 (claude-opus-5-5, medium, separate claude2 relay session) over the batch after
 both families are committed. See [CHECKPOINT.md](CHECKPOINT.md) and

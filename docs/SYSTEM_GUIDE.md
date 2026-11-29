@@ -1,3 +1,13 @@
+<!-- EN575_VALIDATED -->
+## 2026-11-29 research: EN574 and EN575 validated, Batch I closed
+
+family-validator (claude-opus-5-5, medium) returned
+[PASS](research/simulation/2026-11-28-expiry-en574/VALIDATION.md) for both and
+changed no tracked file. PASS means the work matches its plan and reconciles;
+EN575 stays SIGN_ONLY with the transfer not established. One BRIDGE.md statement
+about archive access is corrected; no number, code, runtime or atlas change.
+Not pushed or deployed. EN576-EN583 not started; four owner questions are open.
+
 <!-- EN575_RESULT -->
 ## 2026-11-29 research: EN575 SIGN_ONLY, transfer not established
 

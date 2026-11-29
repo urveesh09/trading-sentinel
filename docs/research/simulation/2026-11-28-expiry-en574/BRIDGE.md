@@ -3,8 +3,8 @@
 Outcome: **every blocking check passes.** The shared engine can read the
 expiries that have only one-second option bars and a one-minute index, and it
 reproduces the S1 probe source on all 42 derivation dates. This is
-infrastructure. It prices no order, claims no market edge and has no
-family-validator verdict yet.
+infrastructure. It prices no order and claims no market edge. family-validator:
+PASS ([VALIDATION.md](VALIDATION.md)).
 
 ## Blocking checks
 
@@ -84,8 +84,13 @@ rebuild. The snapshot guard trusts the caller's exposure argument.
 
 No queue, depth, receipt time or size claim. U is a synthetic close-only series.
 T1 and SX tapes were loaded for the census and the stamp gate, which build U in
-memory; no probe, day direction or forward move was computed on them. The
-archive was queried read-only for D0 and T1 option minute bars only.
+memory; EN574 computed no probe, day direction or forward move on them. The
+study's scripts read the archive in two places: the snapshot build, which copied
+all 209 D0, T1, C1 and SX dates inside SQLite (see the defect above for its
+repeat copy), and the stamp gate, read-only for D0 and T1 option minute bars.
+K and O are revealed at 09:16:00, as the plan says, although a bar ending then
+is visible at 09:16:01 under the 1 s lag. S1 starts at 13:00 and is unaffected;
+check this before a morning rule uses the parity lane.
 
 ## Commands
 

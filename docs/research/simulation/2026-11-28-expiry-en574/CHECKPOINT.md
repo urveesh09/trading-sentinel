@@ -1,8 +1,8 @@
 # EN574-EN583 Batch I checkpoint (state of record)
 
-Batch I is complete as of 2026-11-29: EN574 and EN575 are tested. **Validation
-is pending.** Resume notes: [INHERITANCE.md](INHERITANCE.md). Plan slice:
-[PLAN.md](PLAN.md).
+Batch I is closed as of 2026-11-29: EN574 and EN575 are tested and
+**family-validator returned PASS for both** ([VALIDATION.md](VALIDATION.md)).
+Resume notes: [INHERITANCE.md](INHERITANCE.md). Plan slice: [PLAN.md](PLAN.md).
 
 ## Status by family
 
@@ -24,7 +24,34 @@ No order was priced and no money result exists. No successor.
 | 4a73a4e2 | EN574 results |
 | f98dbb9b | EN575 freeze (scorer, second calculation, Day-0 reproduction) |
 | 475a817c | EN575 count gate and condition C2 |
-| next after 475a817c | EN575 results (see `git log -- .`) |
+| 3e57c6c3 | EN575 results (the commit the validator checked) |
+| next after 3e57c6c3 | validator record and one corrected statement |
+
+## Validation
+
+One pass, 2026-11-29: claude-opus-5-5, medium effort, claude-delegate relay on
+claude2, session `e12a8d17-c92c-4431-b0c9-d2783be4a1aa`. **EN574 PASS, EN575
+PASS.** It changed no tracked file. It re-ran the gates and wrote its own
+recalculation from sections 4.2-4.5; it did not recode the probe-origin
+matching, paid population or parity-versus-cash block, and did not re-run
+`score575.py count`, `c2` or `score`. The tester confirmed that HEAD, the index
+and unrelated edits were unchanged and that its 8 gate outputs have the same
+SHA256 as the committed receipts. It found one inaccurate statement in BRIDGE.md
+about archive access, now corrected; no number changed, so no second pass.
+Relay result: `validator-run/result.json` in that session's scratchpad (not
+durable); its scripts are in the ignored `_local/validator/`.
+
+Open questions it raised for the owner:
+
+1. Keep the rounding-dependent IEEE tie reading for EN576 onward, or register
+   exact paise?
+2. Is the disclosed C1 copy acceptable, leaving that date in the sealed cohort?
+   It found no outcome exposure in the code. That no price was viewed rests on
+   the script and the tester's account.
+3. Fix `sessions574.py`, and make the snapshot guard look up the sealed cohort
+   itself, before any rebuild?
+4. Run the money stages? T > 0 opens them, but they reuse T1 and cannot confirm
+   this weak direction result.
 
 ## Verified by the tester
 
@@ -122,11 +149,10 @@ trusts the caller's exposure argument.
 
 ## Next
 
-1. One family-validator pass over this batch: claude-opus-5-5, medium, separate
-   claude2 relay session (VALIDATOR.md). Record its verdict here.
-2. The next batch is **not** started. The frozen rules leave J (EN576, EN577,
-   EN581) open because T > 0, with the weak support stated in TRANSFER.md. It is
-   the owner's choice and needs a fresh tester.
+Nothing remains in Batch I. The next batch is **not** started. The frozen rules
+leave J (EN576, EN577, EN581) open because T > 0, with the weak support stated
+in TRANSFER.md. It is the owner's choice and needs a fresh tester, which should
+first get answers to the open questions above.
 
 ## Blockers
 

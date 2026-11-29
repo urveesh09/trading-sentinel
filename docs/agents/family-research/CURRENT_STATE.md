@@ -1,8 +1,9 @@
 # Verified navigation checkpoint — 2026-11-28
 
-## Latest tester handoff: EN574 and EN575 tested, validation pending
+## Latest tester handoff: EN574 and EN575 tested and validated (PASS)
 
-Batch I is complete (2026-11-29). Read the
+Batch I is closed (2026-11-29). family-validator (claude-opus-5-5, medium)
+returned PASS for both; its open questions are in the checkpoint. Read the
 [checkpoint](../../research/simulation/2026-11-28-expiry-en574/CHECKPOINT.md)
 first. [EN574](../../research/simulation/2026-11-28-expiry-en574/BRIDGE.md)
 passes every blocking check. It is infrastructure: an opt-in parity underlying

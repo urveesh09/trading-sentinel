@@ -18,8 +18,9 @@ the proposal disagree, the proposal and its resolution win.
   show real results.
 * On 2026-11-29 the owner asked to continue and get it done.
 * **Sections 6A and 6B below are done** (kept as the record of what was planned).
-  EN575 is SIGN_ONLY. What remains is the validator pass; see CHECKPOINT.md,
-  which is the current state. Do not re-run the T1 score.
+  EN575 is SIGN_ONLY. family-validator returned PASS on 2026-11-29 and nothing
+  remains in this batch. CHECKPOINT.md is the current state. Do not re-run the
+  T1 score.
 
 ## 2. Governing documents and identities
 
