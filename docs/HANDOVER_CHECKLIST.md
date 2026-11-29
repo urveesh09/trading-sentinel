@@ -1,3 +1,8 @@
+<!-- EN598_COVERAGE_METHOD -->
+## EN598 coverage completion: method fixed before comparison
+
+The EN598 morning run used snapshots whose 2026 option bars start at 12:00, although sealed 1 s snapshots hold those mornings. [coverage598.py](research/simulation/2026-11-29-expiry-en594/coverage598.py) fixes the overlap parity limits before any comparison; the original result stays on record.
+
 <!-- EN603_SYNTHETIC -->
 ## EN603 synthetic preservation boundary
 
