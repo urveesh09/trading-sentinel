@@ -72,8 +72,9 @@ class Day:
         return None if change is None or direction is None else direction * change
 
     def null_mean(self, horizon=480):
-        rows = [self.signed(t, self.direction(t), horizon) for t in NULL_CLOCKS]
-        return mean(y for y in rows if y is not None)
+        """None when the date has no usable null clock, as when U stops before 13:00."""
+        rows = [y for t in NULL_CLOCKS if (y := self.signed(t, self.direction(t), horizon)) is not None]
+        return mean(rows) if rows else None
 
 
 def load_day(date, path, arithmetic=IEEE, *, allow_prospective=False):
@@ -152,6 +153,8 @@ def pullback(days, *, bins=5, lag=120, horizon=480):
             y = day.signed(t, direction, horizon)
             if y is not None:
                 pool[t] = (direction * (now - then), y)
+        if not pool:
+            continue
         ranked = sorted(r for r, _ in pool.values())
         cuts = [ranked[len(ranked) * q // bins] for q in range(1, bins)]
         members = [[] for _ in range(bins)]

@@ -1,3 +1,13 @@
+<!-- EN575_FREEZE -->
+## 2026-11-29 research: EN575 direction test frozen before T1 signals
+
+[freeze575](research/simulation/2026-11-28-expiry-en574/freeze575.json) binds
+the section 4.5 estimand, gates, labels and secondaries. On Day 0 the scorer
+reproduces 291 planner numbers and a second calculation matches with no
+mismatch. No T1 probe, direction or forward move has been computed. Direction
+only; no order, money, runtime or atlas change. Next: count gate, condition C2,
+then one score.
+
 <!-- EN574_RESULT -->
 ## 2026-11-29 research: EN574 parity-underlying bridge tested (validation pending)
 
