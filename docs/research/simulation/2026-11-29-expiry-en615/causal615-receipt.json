@@ -1,0 +1,32 @@
+{
+  "changed_by_later_rows": 0,
+  "check": "Cut and corrupted rows from the cue second leave every decision unchanged",
+  "lists": {
+    "CROSS|SENSEX": {
+      "control_changed": 121,
+      "cues_checked": 121,
+      "with_null_contract": 121
+    },
+    "E032|NIFTY": {
+      "control_changed": 37,
+      "cues_checked": 37,
+      "with_null_contract": 37
+    },
+    "E032|SENSEX": {
+      "control_changed": 20,
+      "cues_checked": 20,
+      "with_null_contract": 19
+    },
+    "P21|NIFTY": {
+      "control_changed": 25,
+      "cues_checked": 25,
+      "with_null_contract": 25
+    },
+    "P21|SENSEX": {
+      "control_changed": 7,
+      "cues_checked": 7,
+      "with_null_contract": 7
+    }
+  },
+  "results_read": false
+}

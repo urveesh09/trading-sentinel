@@ -1,0 +1,106 @@
+{
+  "family": "EN615",
+  "files": {
+    "2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md": "ac4ebc922e697899b46e4d52b37a5a474e288536b789446cacabc7fa9b8bb6a8",
+    "2026-11-29-expiry-en615-plan/PROPOSAL.md": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+    "2026-11-29-expiry-en615-plan/REVIEW_RESOLUTION.md": "c89099c3b96ea74cf409c6bfbaf135c8cfcfe562775c680f7f29be08dfb5159b",
+    "2026-11-29-expiry-en615/METHOD615.md": "a99d63a1f34b94c6f993eb30c71130337b640ec08e25fe444bd434d72302369a",
+    "2026-11-29-expiry-en615/PLAN.md": "3a6e26922b5c62496ffa748dc7953fc6aab50053066943642ce46dbe815da649",
+    "2026-11-29-expiry-en615/causal615-receipt.json": "59d51d06010f7f7fa5844c37b11e27d7c57767decb1e6f26e6de25ab27941ae1",
+    "2026-11-29-expiry-en615/causal615.py": "63040bcc4b9187585151f658058932048bb1752018796c0d026c0684b75dca60",
+    "2026-11-29-expiry-en615/check615.py": "c1aaf14503febff3bd5dec1bc68ef2d7385d209e3aebb89d84164f58f016257c",
+    "2026-11-29-expiry-en615/common615.py": "30f50ca5fdd10b0dce7692ce89e0dbb869b19f4d02890099a8ef1f11e91d2083",
+    "2026-11-29-expiry-en615/results616.json": "5b0ca2db6e11fcee091f0d8bc1542d79a8490601d264aaad9661af8534c92bf1",
+    "2026-11-29-expiry-en615/score615.py": "288863e10ef6bc064e6b4cf00f296beb5d4e715b7abc0ae02675cc9c21566bef",
+    "2026-11-29-expiry-en615/test_score615.py": "9ead841e0a1cf88d04ddeb2ffb7d94cd64c687bd549631973117a9f8ca107f89",
+    "2026-11-29-expiry-sensex-open/cross_open.py": "197279e29e69a2d843bda3b032244b78478956015211947e01776445624ab795",
+    "2026-11-29-expiry-sensex-open/freeze.json": "fce206ce072b1d75fc701340757cab08d784a8b585b1a0bc33458febac1ce15b",
+    "2026-11-29-expiry-sensex-open/promptfill.py": "e5c4fba59b937c924238d4303280295291fd4c255c0dd7febc72cb84d105ea14",
+    "2026-11-29-expiry-sensex-open/recompute_pf.py": "56752d44fef31cae4d0eb806f95194e203cf257565fd693442ae70d3e1573808",
+    "2026-11-29-expiry-sensex-open/results.json": "f0d00ff711959ed4eccf0cb1765afd30e35ee27028191b4fddc7074c7e07e2a7",
+    "expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "expiry_replay/audit.py": "69c7d11d99348d54db8b48f5706b5affd2936cada110cb30737c8b9dcf2835f7",
+    "expiry_replay/bar_replay.py": "55c931649942f99b3c477ccc6f60d52c4bbf0228a81bbd4583f2543fab66f7b3",
+    "expiry_replay/bar_snapshot.py": "0d5eb4a6640b8bfbb94309a9ab91bf66da40443f6be35d0b95736d679e99c63e",
+    "expiry_replay/bars.py": "16406019041a46c90fc695cda207a7b035c59429fba5ad75686dba5d876b4e4e",
+    "expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "expiry_replay/cp_underlying.py": "f8ffc83a41a7b19ed62e7bf4866a5e79df6b51ae1750e3ffbe8b19514e3a31da",
+    "expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "expiry_replay/evidence.py": "877c2517a2ad1d9323b3e411223c85299fda9ef95006b15c79b181df25a28811",
+    "expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+    "expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+    "expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "expiry_replay/workflow.py": "6c1930ae66b7ee04b2eb30e85bf90748ccfc2f8b805e1aa8d5f74a63e888cbc3"
+  },
+  "horizons": [
+    [
+      "3m",
+      180
+    ],
+    [
+      "8m",
+      480
+    ],
+    [
+      "15m",
+      900
+    ],
+    [
+      "30m",
+      1800
+    ],
+    [
+      "1512",
+      1000000
+    ]
+  ],
+  "levels": {
+    "NIFTY": [
+      1,
+      6,
+      10,
+      20,
+      40
+    ],
+    "SENSEX": [
+      1,
+      10,
+      20,
+      40
+    ]
+  },
+  "lists": [
+    [
+      "CROSS",
+      "SENSEX"
+    ],
+    [
+      "E032",
+      "SENSEX"
+    ],
+    [
+      "P21",
+      "SENSEX"
+    ],
+    [
+      "E032",
+      "NIFTY"
+    ],
+    [
+      "P21",
+      "NIFTY"
+    ]
+  ],
+  "mark": {
+    "NIFTY": 6,
+    "SENSEX": 20
+  },
+  "null_verdict_ticks": 1,
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "replicates": 200,
+  "seed": 615
+}

@@ -1,3 +1,8 @@
+<!-- EN615_FREEZE -->
+## EN615 scorecard: frozen (2026-11-29, Dev only)
+
+[Method](research/simulation/2026-11-29-expiry-en615/METHOD615.md): the plan's saved-book table must reproduce to the rupee; then each cue bought alone (chosen and opposite, prompt fill, 1/6/10/20/40 ticks), 200 seeded random-time replicates (CROSS judged at 1 tick) and a time-only horizon table. Cut and corrupted-row checks passed on all 210 in-window cues before scoring. Exposed dates; nothing live.
+
 <!-- EN616_RESULTS -->
 ## EN616 spread measurement: results (2026-11-29, Dev only)
 
