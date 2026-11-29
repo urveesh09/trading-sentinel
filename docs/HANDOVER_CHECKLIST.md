@@ -1,3 +1,8 @@
+<!-- EN617_RESULTS -->
+## EN617 direction lab: results (2026-11-29, Dev only)
+
+[Report](research/simulation/2026-11-29-expiry-en615/EN617.md). B (2021-22, opened once after A choice `f6791fe9`): **L1 not shown (-0.02), so the NIFTY index-only direction claim is closed**; L5 (day direction at 14:30) +0.22, p 0.08 against 0.0167, **not shown**, with little power (date spread 1.59 vs 1 assumed). EN620 and EN621 money do not open (L5 not shown; L4 failed A). L2 A mean negative flags any EN619 NIFTY pass (C12). Exposed SENSEX is shown in index points: thin futures make the volatility scaling unusable. Independent rebuilds 0 mismatches. Not validated; nothing live.
+
 <!-- EN617_A -->
 ## EN617 direction lab: A scored, choice committed before B (2026-11-29, Dev only)
 

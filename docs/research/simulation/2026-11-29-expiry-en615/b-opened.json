@@ -1,0 +1,11 @@
+{
+  "a_results_sha256": "bc1f40f849699de51ae9ffffb949eca22f248db96a0940b76172afdf046c44ed",
+  "dates": 99,
+  "freeze_sha256": "e85190de48c3cd8385b32b9d1b2b51492948eb75cd4438d14c94d12ba86ca87c",
+  "opened_utc": "2026-11-29T16:11:02+00:00",
+  "rules": [
+    "L1",
+    "L5",
+    "L3a"
+  ]
+}

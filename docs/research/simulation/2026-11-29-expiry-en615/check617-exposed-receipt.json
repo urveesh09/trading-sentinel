@@ -1,0 +1,9 @@
+{
+  "check": "Independent lab rebuild",
+  "stage": "exposed",
+  "mismatches": 0,
+  "planted_change_detected": true,
+  "cues": 593,
+  "outcomes": 2372,
+  "figures": 286
+}
