@@ -1,0 +1,12 @@
+{
+  "auxiliaries_in_frozen_order": [
+    {"family": "EN590", "status": "DATA_BLOCKED"},
+    {"family": "EN591", "status": "DATA_BLOCKED"},
+    {"family": "EN592", "status": "DATA_BLOCKED"},
+    {"family": "EN589", "status": "SOURCE_SEMANTICS_BLOCKED"}
+  ],
+  "modeled_integration_orders": 0,
+  "selected": null,
+  "status": "NO_INTEGRATION",
+  "forward_reference": "forward-freeze.json"
+}

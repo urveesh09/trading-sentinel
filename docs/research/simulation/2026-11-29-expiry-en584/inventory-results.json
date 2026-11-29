@@ -1,0 +1,241 @@
+{
+  "EN588": {
+    "counts": {
+      "NIFTY": {
+        "any_decision_chain_dates": 0,
+        "any_later_chain_dates": 0,
+        "certified_next_listed_receipt_dates": 0,
+        "thesis_clocks": 25,
+        "thesis_dates": 16
+      },
+      "SENSEX": {
+        "any_decision_chain_dates": 0,
+        "any_later_chain_dates": 0,
+        "certified_next_listed_receipt_dates": 0,
+        "thesis_clocks": 7,
+        "thesis_dates": 6
+      }
+    },
+    "dates": {
+      "NIFTY": {
+        "2025-02-06": {
+          "causal_decision_menu": {
+            "882": []
+          },
+          "later_series": []
+        },
+        "2025-03-06": {
+          "causal_decision_menu": {
+            "882": []
+          },
+          "later_series": []
+        },
+        "2025-04-17": {
+          "causal_decision_menu": {
+            "833": [],
+            "880": []
+          },
+          "later_series": []
+        },
+        "2025-06-12": {
+          "causal_decision_menu": {
+            "818": []
+          },
+          "later_series": []
+        },
+        "2025-08-07": {
+          "causal_decision_menu": {
+            "849": []
+          },
+          "later_series": []
+        },
+        "2025-09-02": {
+          "causal_decision_menu": {
+            "840": [],
+            "843": []
+          },
+          "later_series": []
+        },
+        "2025-11-11": {
+          "causal_decision_menu": {
+            "804": [],
+            "805": [],
+            "834": []
+          },
+          "later_series": []
+        },
+        "2025-12-09": {
+          "causal_decision_menu": {
+            "870": []
+          },
+          "later_series": []
+        },
+        "2026-02-17": {
+          "causal_decision_menu": {
+            "872": [],
+            "883": []
+          },
+          "later_series": []
+        },
+        "2026-02-24": {
+          "causal_decision_menu": {
+            "859": []
+          },
+          "later_series": []
+        },
+        "2026-03-02": {
+          "causal_decision_menu": {
+            "841": [],
+            "850": [],
+            "851": []
+          },
+          "later_series": []
+        },
+        "2026-04-07": {
+          "causal_decision_menu": {
+            "817": []
+          },
+          "later_series": []
+        },
+        "2026-04-21": {
+          "causal_decision_menu": {
+            "883": []
+          },
+          "later_series": []
+        },
+        "2026-05-26": {
+          "causal_decision_menu": {
+            "881": [],
+            "885": []
+          },
+          "later_series": []
+        },
+        "2026-09-01": {
+          "causal_decision_menu": {
+            "836": []
+          },
+          "later_series": []
+        },
+        "2026-09-22": {
+          "causal_decision_menu": {
+            "858": [],
+            "861": []
+          },
+          "later_series": []
+        }
+      },
+      "SENSEX": {
+        "2025-08-19": {
+          "causal_decision_menu": {
+            "886": []
+          },
+          "later_series": []
+        },
+        "2025-09-25": {
+          "causal_decision_menu": {
+            "881": [],
+            "892": []
+          },
+          "later_series": []
+        },
+        "2025-10-09": {
+          "causal_decision_menu": {
+            "877": []
+          },
+          "later_series": []
+        },
+        "2025-12-04": {
+          "causal_decision_menu": {
+            "893": []
+          },
+          "later_series": []
+        },
+        "2026-01-01": {
+          "causal_decision_menu": {
+            "877": []
+          },
+          "later_series": []
+        },
+        "2026-05-27": {
+          "causal_decision_menu": {
+            "868": []
+          },
+          "later_series": []
+        }
+      }
+    },
+    "disposition": "DATA_BLOCKED",
+    "limitation": "Historical next-listed token/catalogue and aligned option order evidence are required"
+  },
+  "EN589": {
+    "disposition": "SOURCE_SEMANTICS_BLOCKED",
+    "early_feature_start": 780,
+    "full_day_wallet": "NOT_OPENED",
+    "original_e03_start": 780,
+    "source": "P21 EARLY / EN87 / E03_ENV, original causal OI criterion",
+    "support": {
+      "midday": {
+        "all_windows_with_option": 33,
+        "expected_minutes": 4560,
+        "unchanged_source_permitted_minutes": 0,
+        "warm_index_futures_minutes": 4560,
+        "with_minute_option_observation": 4517
+      },
+      "morning": {
+        "all_windows_with_option": 33,
+        "expected_minutes": 11400,
+        "unchanged_source_permitted_minutes": 0,
+        "warm_index_futures_minutes": 11400,
+        "with_minute_option_observation": 4950
+      }
+    }
+  },
+  "EN590": {
+    "catalogue_types": {
+      "CE": 246,
+      "FUT": 4,
+      "INDEX": 3,
+      "PE": 246
+    },
+    "chunks": 401,
+    "cited_prior": "EN506 joint Q coverage",
+    "disposition": "DATA_BLOCKED",
+    "futures_with_normalized_depth": 1,
+    "limitation": "The NPZ includes one futures depth schema; legacy tape adapters strip those fields. The raw export covers at most one eligible expiry",
+    "maximum_eligible_joint_expiries": 1,
+    "required_dates": 5,
+    "required_events": 30
+  },
+  "EN591": {
+    "catalogue_types": {
+      "CE": 246,
+      "FUT": 4,
+      "INDEX": 3,
+      "PE": 246
+    },
+    "certified_joint_dates": 0,
+    "cited_prior": "EN508",
+    "disposition": "DATA_BLOCKED",
+    "limitation": "No dated top-ten weight and synchronized stock/index/futures/options receipt panel in the eligible export",
+    "required_dates": 5,
+    "required_events": 30
+  },
+  "EN592": {
+    "certified_joint_releases": 0,
+    "cited_prior": "EN509 and EN533",
+    "disposition": "DATA_BLOCKED",
+    "limitation": "No immutable official RBI text/hash with actual first-received time and joined eligible Q execution",
+    "required_releases": 10
+  },
+  "inspected": {
+    "catalogue_sha256": "2c4fbf4729924967947e43a551d0eb870a3ba4449bed5382d4546a2b6e3e2f19",
+    "predecessor_sha256": "664b1411cd6197d564d92445ca10893920e9b4620d7220980780c2b05348c39d",
+    "q_next_expiry": {
+      "date": "2026-11-17",
+      "indexed_later_listings": 164,
+      "later_tokens_with_received_keys": 0
+    },
+    "raw_manifest_sha256": "3ea0a7ad2dc5334f5ff9bfaedadb6df6aaaebc1c587597cc396f99cc3c055eec",
+    "scope": "Existing exposed Q metadata and predecessor coverage only"
+  }
+}

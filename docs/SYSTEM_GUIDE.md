@@ -1,3 +1,8 @@
+<!-- EN588_593_COVERAGE -->
+## EN588–593 closed at their registered gates
+
+The [coverage and integration decisions](research/simulation/2026-11-29-expiry-en584/DISPOSITIONS.md) record missing next-expiry and received information, the original earlier-window restriction and no eligible auxiliary.
+
 <!-- EN587_WITNESS_RESULT -->
 ## EN587 activation gate
 
