@@ -1,0 +1,159 @@
+{
+ "draws": 20000,
+ "scope": "Planning approximations from Day-0 and T1 per-date values.",
+ "seed": 20261129,
+ "shapes": {
+  "Day-0 spread": {
+   "both_pass_if_independent": {
+    "T1 estimate": 0.1012,
+    "none": 0.0004
+   },
+   "observed_placebo_q95_at_41": 0.2887,
+   "sizes": {
+    "SENSEX, 45 cue dates": {
+     "T1 estimate": {
+      "placebo_scaled": 0.294,
+      "t_stand_in": 0.447
+     },
+     "full Day-0": {
+      "placebo_scaled": 0.908,
+      "t_stand_in": 0.959
+     },
+     "full Day-0 on 2026 dates only": {
+      "placebo_scaled": 0.557,
+      "t_stand_in": 0.68
+     },
+     "half Day-0": {
+      "placebo_scaled": 0.357,
+      "t_stand_in": 0.506
+     },
+     "none": {
+      "placebo_scaled": 0.019,
+      "t_stand_in": 0.048
+     }
+    },
+    "SENSEX, 57 cue dates": {
+     "T1 estimate": {
+      "placebo_scaled": 0.368,
+      "t_stand_in": 0.517
+     },
+     "full Day-0": {
+      "placebo_scaled": 0.96,
+      "t_stand_in": 0.985
+     },
+     "full Day-0 on 2026 dates only": {
+      "placebo_scaled": 0.657,
+      "t_stand_in": 0.775
+     },
+     "half Day-0": {
+      "placebo_scaled": 0.43,
+      "t_stand_in": 0.592
+     },
+     "none": {
+      "placebo_scaled": 0.02,
+      "t_stand_in": 0.047
+     }
+    },
+    "sealed days, 41 cue dates": {
+     "T1 estimate": {
+      "placebo_scaled": 0.275,
+      "t_stand_in": 0.421
+     },
+     "full Day-0": {
+      "placebo_scaled": 0.88,
+      "t_stand_in": 0.945
+     },
+     "half Day-0": {
+      "placebo_scaled": 0.332,
+      "t_stand_in": 0.485
+     },
+     "none": {
+      "placebo_scaled": 0.02,
+      "t_stand_in": 0.048
+     }
+    }
+   },
+   "twenty_2025_dates_show_T_above_zero": {
+    "full Day-0": 0.987,
+    "half Day-0": 0.872,
+    "none": 0.502
+   }
+  },
+  "T1 spread": {
+   "both_pass_if_independent": {
+    "T1 estimate": 0.0778,
+    "none": 0.0051
+   },
+   "observed_placebo_q95_at_41": 0.3666,
+   "sizes": {
+    "SENSEX, 45 cue dates": {
+     "T1 estimate": {
+      "placebo_scaled": 0.27,
+      "t_stand_in": 0.229
+     },
+     "full Day-0": {
+      "placebo_scaled": 0.669,
+      "t_stand_in": 0.607
+     },
+     "full Day-0 on 2026 dates only": {
+      "placebo_scaled": 0.399,
+      "t_stand_in": 0.34
+     },
+     "half Day-0": {
+      "placebo_scaled": 0.306,
+      "t_stand_in": 0.251
+     },
+     "none": {
+      "placebo_scaled": 0.069,
+      "t_stand_in": 0.048
+     }
+    },
+    "SENSEX, 57 cue dates": {
+     "T1 estimate": {
+      "placebo_scaled": 0.31,
+      "t_stand_in": 0.248
+     },
+     "full Day-0": {
+      "placebo_scaled": 0.75,
+      "t_stand_in": 0.687
+     },
+     "full Day-0 on 2026 dates only": {
+      "placebo_scaled": 0.468,
+      "t_stand_in": 0.403
+     },
+     "half Day-0": {
+      "placebo_scaled": 0.341,
+      "t_stand_in": 0.288
+     },
+     "none": {
+      "placebo_scaled": 0.071,
+      "t_stand_in": 0.047
+     }
+    },
+    "sealed days, 41 cue dates": {
+     "T1 estimate": {
+      "placebo_scaled": 0.251,
+      "t_stand_in": 0.211
+     },
+     "full Day-0": {
+      "placebo_scaled": 0.637,
+      "t_stand_in": 0.576
+     },
+     "half Day-0": {
+      "placebo_scaled": 0.285,
+      "t_stand_in": 0.243
+     },
+     "none": {
+      "placebo_scaled": 0.072,
+      "t_stand_in": 0.046
+     }
+    }
+   },
+   "twenty_2025_dates_show_T_above_zero": {
+    "full Day-0": 0.9,
+    "half Day-0": 0.741,
+    "none": 0.492
+   }
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+  "proposal_document_sha256": "ac93de27f53bb6b4ae92c3cbb15c1254d4fef3767dc5916a822bd962451a8977",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN576",
+      "verdict": "PROCEED_PILOT",
+      "reason": "T1 paid 2x2 opens only after SENSEX_PASS; falsification, support floor and NBLP are unchanged from R2. G2 and G7 only tighten it. G4 does not say which arithmetic drives its gate, so clarify that before its freeze.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G2, G4, G7",
+        "PROPOSAL-R2 EN576 falsification and support",
+        "TRANSFER.md SIGN_ONLY result",
+        "cpf.py IEEE and EXACT readings"
+      ],
+      "unchecked": [
+        "T1 fills and costs not simulated by reviewer",
+        "S1 sign under exact paise unknown"
+      ],
+      "next_action": "After SENSEX_PASS, state IEEE primary for money, and make a non-positive exact-paise S1 net fail trigger (ii) (M4)."
+    },
+    {
+      "id": "EN577",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Necessity null and carry stay as reviewed in R2, and G7 stops it after a failed or underpowered EN576. Packet wording still carries the known C5 error.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G7",
+        "PROPOSAL-R2 EN577 (A)-(C)",
+        "REVIEW_RESOLUTION condition C5",
+        "packet.json EN577 data_support"
+      ],
+      "unchecked": [
+        "null power",
+        "emission counts under exact paise"
+      ],
+      "next_action": "Run only after EN576 is scored, supported and not falsified; correct the data_support wording per C5."
+    },
+    {
+      "id": "EN578",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Tightened gate: SENSEX_PASS, EN576 not failed, S1 T1 gross above zero. It can only refine a passing S1.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G2 and G7",
+        "PROPOSAL-R2 section 6 and EN578",
+        "packet.json EN578"
+      ],
+      "unchecked": [
+        "breach-fade counts on T1"
+      ],
+      "next_action": "Run in batch K under the amended gates."
+    },
+    {
+      "id": "EN579",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Same gates; only the ceiling can be adopted, and no rescue path to C1 appears.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G2 and G7",
+        "PROPOSAL-R2 EN579 and section 6"
+      ],
+      "unchecked": [
+        "real receipt latency"
+      ],
+      "next_action": "Run in batch K under the amended gates."
+    },
+    {
+      "id": "EN580",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Same gates with matched purchases first; the amendment does not change the exit rules.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G2 and G7",
+        "PROPOSAL-R2 EN580"
+      ],
+      "unchecked": [
+        "T1 matched purchases not built"
+      ],
+      "next_action": "Run in batch K under the amended gates."
+    },
+    {
+      "id": "EN581",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Label-only aligned entry, closed if EN576 fails or is underpowered, as in R2 apart from the extra gates.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G2 and G7",
+        "PROPOSAL-R2 EN581",
+        "packet.json EN581"
+      ],
+      "unchecked": [
+        "fill coverage"
+      ],
+      "next_action": "Run after EN576 is supported, in batch J."
+    },
+    {
+      "id": "EN582",
+      "verdict": "REVISE",
+      "reason": "The SENSEX direction stage is the right next test. H1: stamp test (a) as written is probably unattainable, since five of eight native dates have 88-90% of index seconds and the others about 99.7%, and a failure would close the S1 line because of data gaps. I proposed the 99.9% threshold in R2 without checking coverage. H2: the money stage could run before EN576. The power table also misses the registered placebo and a 2026-only effect.",
+      "checked_evidence": [
+        "cohort-register.json SENSEX native_index_second_rows 6337-6481 on five dates and 7180-7184 on three",
+        "gates574.py index_gate and minute_convention 55-bar rule",
+        "gate_power.py and gate-power.json",
+        "d0-575.json and EN575-results.json placebo quantiles",
+        "packet.json and AMENDMENT-A1 G1, G2, G7",
+        "census574.json SX coverage"
+      ],
+      "unchecked": [
+        "actual SENSEX second-gap pattern and mismatch rate",
+        "SENSEX parity fidelity",
+        "SENSEX cue-date count",
+        "hand power approximations not simulated"
+      ],
+      "next_action": "Repair test (a) to complete 60-second minutes with at least 300, at least 99.9% start and at most 5% end, and STAMP_UNAVAILABLE rather than a failed gate below 300; state that the money stage follows a supported, non-falsified EN576; add M1-M3 disclosures; resubmit."
+    },
+    {
+      "id": "EN583",
+      "verdict": "PROCEED_PILOT",
+      "reason": "G3 adds concentration conditions to triggers (ii) and (iii) and owner approval that cannot override a failed trigger; SENSEX_PASS is required and does not change EN575's label. C1 is not easier to spend. G6 must be widened and land earlier, and the 2025 disclosure made unconditional.",
+      "checked_evidence": [
+        "AMENDMENT-A1 G3, G4, G5, G6",
+        "bar_snapshot.py snapshot and mixed_snapshot",
+        "cp_underlying.py and bars.py allow_session use",
+        "EN564 sealed manifest NIFTY-2024-01-11 labelled EXPOSED",
+        "sessions574.py:113-118",
+        "REVIEW_RESOLUTION C4"
+      ],
+      "unchecked": [
+        "C1 contents, correctly sealed",
+        "whether any price was viewed on 2024-01-11 beyond the code",
+        "joint pass probability"
+      ],
+      "next_action": "Keep C1 sealed. Enforce the committed C1 list inside allow_session and the evidence.py tape before batch J, apply M2 and M4, and fix the packet evidence reference."
+    }
+  ]
+}

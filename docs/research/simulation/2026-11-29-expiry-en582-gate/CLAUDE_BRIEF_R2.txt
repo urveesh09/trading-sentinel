@@ -1,0 +1,24 @@
+Family-verifier round 2 (the final focused exchange) for Amendment A1, same persistent session. You are still read-only; your final message is your deliverable. The planner will not write to the repository while you run.
+
+All paths are in C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-29-expiry-en582-gate\
+Revised document: AMENDMENT-A1-R2.md
+Document SHA256: 34d13fa93b514be2c63b397c6d88cba0dfacdbb4c38b43c100ffa6f4d8e5936c
+Packet: packet-a1r2.json. Your R1 review stays as saved (CLAUDE_REVIEW_R1.md); AMENDMENT-A1.md is unchanged.
+Issue table with every R1 finding, the planner's own check and the resolution: ISSUES_A1.md. Recalculated odds: gate_power_r2.py and gate-power-r2.json.
+
+Please reconsider each R1 item and correct your own errors as well as the planner's. In particular:
+1. H1: the redefined stamp test (a) (complete minutes only, 300 floor, 99.9% with no mismatch possible at 510, end reading at most 5%), and the change that any stamp failure BLOCKS and returns to the planner instead of closing the line. The planner's count-only check: 510 of 1,440 minutes complete, 501 on three dates. Is it sound and attainable, and does blocked-not-closed open any path?
+2. H2: the EN582 money order.
+3. M1/M2: the corrected table and the 2026-only row, and the planner's decision NOT to require 2025 SX T > 0 for EN583.
+4. M4, M5, M6, the section 1 rewording and the clerical packet fixes.
+5. Any contradiction revision 2 introduced within itself, with R2 of the plan or its resolution, or with packet-a1r2.json.
+
+Give exactly one final verdict per family EN576-EN583 for this hash. Separate remaining hard defects from preferences, give exact repairs, and say what you did not check. Do not approve because you were asked.
+
+End your final message with exactly these two blocks and nothing after them:
+<<<REVIEW_MD
+(round-2 review following docs/agents/family-research/REVIEW_TEMPLATE.md; reviewer identity: Claude Code family-verifier, model + session)
+REVIEW_MD>>>
+<<<REVIEW_JSON
+(review packet per docs/agents/family-research/PACKETS.md: proposal_document_sha256 of AMENDMENT-A1-R2.md, qualified_profit false, one entry per family with id, verdict from PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE, reason, non-empty checked_evidence, non-empty unchecked, next_action)
+REVIEW_JSON>>>

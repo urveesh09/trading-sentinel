@@ -1,0 +1,145 @@
+{
+ "draws": 20000,
+ "scope": "Planning arithmetic on Day-0 and T1 per-date values. t-test stands in for the placebo.",
+ "seed": 20261129,
+ "sensex_days_shared_with": {
+  "C1_NIFTY_sealed_confirmation": 0,
+  "D0_NIFTY_derivation": 0,
+  "NIFTY_2026_exposed_not_used": 0,
+  "T1_NIFTY_transfer": 0
+ },
+ "shapes": {
+  "Day-0 spread": {
+   "dates": 41,
+   "sd": 0.906,
+   "sizes": {
+    "SENSEX if only 45 cue dates": {
+     "T1 estimate": {
+      "four_part_rule": 0.438,
+      "p_and_pullback_only": 0.438
+     },
+     "full Day-0": {
+      "four_part_rule": 0.959,
+      "p_and_pullback_only": 0.959
+     },
+     "half Day-0": {
+      "four_part_rule": 0.516,
+      "p_and_pullback_only": 0.516
+     },
+     "none": {
+      "four_part_rule": 0.047,
+      "p_and_pullback_only": 0.047
+     }
+    },
+    "SENSEX, about 57 cue dates": {
+     "T1 estimate": {
+      "four_part_rule": 0.521,
+      "p_and_pullback_only": 0.521
+     },
+     "full Day-0": {
+      "four_part_rule": 0.985,
+      "p_and_pullback_only": 0.985
+     },
+     "half Day-0": {
+      "four_part_rule": 0.591,
+      "p_and_pullback_only": 0.591
+     },
+     "none": {
+      "four_part_rule": 0.049,
+      "p_and_pullback_only": 0.049
+     }
+    },
+    "sealed days, about 41 cue dates": {
+     "T1 estimate": {
+      "four_part_rule": 0.421,
+      "p_and_pullback_only": 0.421
+     },
+     "full Day-0": {
+      "four_part_rule": 0.943,
+      "p_and_pullback_only": 0.943
+     },
+     "half Day-0": {
+      "four_part_rule": 0.478,
+      "p_and_pullback_only": 0.478
+     },
+     "none": {
+      "four_part_rule": 0.048,
+      "p_and_pullback_only": 0.048
+     }
+    }
+   }
+  },
+  "T1 spread": {
+   "dates": 41,
+   "sd": 1.625,
+   "sizes": {
+    "SENSEX if only 45 cue dates": {
+     "T1 estimate": {
+      "four_part_rule": 0.225,
+      "p_and_pullback_only": 0.225
+     },
+     "full Day-0": {
+      "four_part_rule": 0.605,
+      "p_and_pullback_only": 0.605
+     },
+     "half Day-0": {
+      "four_part_rule": 0.251,
+      "p_and_pullback_only": 0.251
+     },
+     "none": {
+      "four_part_rule": 0.045,
+      "p_and_pullback_only": 0.045
+     }
+    },
+    "SENSEX, about 57 cue dates": {
+     "T1 estimate": {
+      "four_part_rule": 0.249,
+      "p_and_pullback_only": 0.249
+     },
+     "full Day-0": {
+      "four_part_rule": 0.692,
+      "p_and_pullback_only": 0.692
+     },
+     "half Day-0": {
+      "four_part_rule": 0.28,
+      "p_and_pullback_only": 0.28
+     },
+     "none": {
+      "four_part_rule": 0.047,
+      "p_and_pullback_only": 0.047
+     }
+    },
+    "sealed days, about 41 cue dates": {
+     "T1 estimate": {
+      "four_part_rule": 0.212,
+      "p_and_pullback_only": 0.212
+     },
+     "full Day-0": {
+      "four_part_rule": 0.576,
+      "p_and_pullback_only": 0.576
+     },
+     "half Day-0": {
+      "four_part_rule": 0.239,
+      "p_and_pullback_only": 0.239
+     },
+     "none": {
+      "four_part_rule": 0.046,
+      "p_and_pullback_only": 0.046
+     }
+    }
+   }
+  }
+ },
+ "t1_split": {
+  "before 2024-11-20": {
+   "dates": 15,
+   "mean": 0.604,
+   "median": 0.674
+  },
+  "from 2024-11-20": {
+   "dates": 26,
+   "mean": -0.025,
+   "median": -0.033
+  }
+ }
+}

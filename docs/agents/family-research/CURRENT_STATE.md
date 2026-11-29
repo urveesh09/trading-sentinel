@@ -1,4 +1,18 @@
-# Verified navigation checkpoint — 2026-11-28
+# Verified navigation checkpoint — 2026-11-29
+
+## Latest planner handoff: Amendment A1, SENSEX direction before any S1 pricing
+
+This governs order and gates for EN576–EN583. Read
+[amendment A1](../../research/simulation/2026-11-29-expiry-en582-gate/README.md):
+REVIEW_RESOLUTION.md (conditions B1, B2), then AMENDMENT-A1-R2.md, then the
+EN574 plan for everything unchanged. **Next run: EN582's SENSEX direction stage
+alone**, with a fresh tester, then validator, then stop. No order is priced. Only
+a pass of the four-part rule under both tie readings opens batch J, after an
+engine safeguard for the sealed dates. A scored miss closes EN576–EN583 for this
+round. All eight verdicts are PROCEED_PILOT after two read-only rounds. No SENSEX
+probe or forward move has been computed for S1. The open questions in the Batch I
+checkpoint are answered in REVIEW_RESOLUTION.md. No successor, push or
+deployment.
 
 ## Latest tester handoff: EN574 and EN575 tested and validated (PASS)
 
@@ -14,7 +28,7 @@ Day 0's +0.453, placebo p .177, -0.004 without the two largest dates, T_pb
 exposed for this direction question. C1 stays sealed; one disclosed copy-only
 slip is in the checkpoint. EN576-EN583 are not started.
 
-## Latest planner handoff: EN574–EN583 (supersedes the EN564 planning snapshot below)
+## Earlier planner handoff: EN574–EN583 (order and gates amended by A1 above)
 
 EN564–573 were implemented and delivered after the snapshot below was written
 ([report](../../research/simulation/2026-11-28-expiry-en564/REPORT.md),

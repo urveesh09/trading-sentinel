@@ -1,3 +1,22 @@
+<!-- EN582_GATE_AMENDMENT -->
+## 2026-11-29 research: a SENSEX direction test now gates all remaining S1 families
+
+[Amendment A1](research/simulation/2026-11-29-expiry-en582-gate/README.md)
+answers EN575's SIGN_ONLY. The next run is EN582's SENSEX direction stage alone.
+No S1 order is priced unless it passes T > 0, placebo p <= .05, T without its two
+largest dates > 0 and T_pb > 0 under both tie readings; a scored miss closes
+EN576-EN583 for this round and leaves the sealed cohort unopened. Two read-only
+rounds by the claude2 family-verifier: EN582 went REVISE to PROCEED_PILOT, the
+other seven are PROCEED_PILOT. Read its REVIEW_RESOLUTION.md for binding
+conditions B1 and B2 and the order of work. Before batch J the engine itself must
+refuse sealed dates. Planning odds are modest: an effect of the 2024-25 size
+passes about 31-37%, and a 2026-only Day-0-size effect about 47-66%.
+
+Planning only: no SENSEX probe or forward move, no order, and no engine, runtime,
+setting, migration or atlas change. Dev only; not pushed or deployed. Checks: both
+review packets pass `check_agents.py`; 42 engine and 22 + 9 study tests pass; the
+EN575 headline recomputes from its receipt.
+
 <!-- EN574_PLANNER -->
 ## Claude-reviewed next-ten expiry plan: EN574–EN583
 

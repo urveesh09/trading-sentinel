@@ -1,0 +1,253 @@
+{
+  "document": "AMENDMENT-A1.md",
+  "document_sha256": "ac93de27f53bb6b4ae92c3cbb15c1254d4fef3767dc5916a822bd962451a8977",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN576",
+      "question": "Does buying the day-direction leg after a failed counter-day probe pay after one-lot costs, and is it specific to that event?",
+      "mechanism": "The day leg is usually in the money; the failed counter probe times it.",
+      "nearest_prior": [
+        "EN565",
+        "EN569",
+        "EN541",
+        "EN244",
+        "EN32"
+      ],
+      "difference": "Conditional relative of EN565 opposite on a new underlying and new dates; the 2x2 isolates event from leg type.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). T1 parity sessions with dated 25/50/75 lots; at least 10 funded dates and 30 campaigns.",
+      "contrasts": [
+        "S1 counter-day fade",
+        "with-day fade",
+        "counter-day follow",
+        "with-day follow (same leg as S1)",
+        "every arm under no-better-than-last-print stress"
+      ],
+      "falsification": "At .25s base or NBLP: S1 net<=0 or at most the same-leg with-day follow arm; C1 stays sealed. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result.",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN577",
+      "question": "Is S1 just owning the day-direction leg in the afternoon?",
+      "mechanism": "Same-leg bucket-matched and trailing-move-matched money nulls plus a two-clock carry separate probe value from day momentum and an ordinary pullback.",
+      "nearest_prior": [
+        "EN23",
+        "round-8 ALIGN_DAY",
+        "EN576",
+        "EN89",
+        "EN249",
+        "EN283"
+      ],
+      "difference": "Explicit necessity control on the same leg, wallet and exits; carry cannot enter the confirmation.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). T1; two sets of 100 seeded nulls priced at both delays.",
+      "contrasts": [
+        "100-draw every-second time-bucket necessity null (gap-neutral reported)",
+        "100-draw trailing-move pullback null",
+        "13:30:06 and 14:00:06 day-leg carry with a 15:00 clock exit"
+      ],
+      "falsification": "Time-bucket percentile below 80 (base or NBLP) keeps C1 sealed; below 80 on the pullback null forbids a probe-specific money claim. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result. Also NOT_OPENED if EN576 is falsified or underpowered (G7).",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN578",
+      "question": "Does waiting for the return confirmation pay compared with fading the counter-day probe at the breach?",
+      "mechanism": "Earlier entry is cheaper but includes probes that never return.",
+      "nearest_prior": [
+        "EN565",
+        "EN555",
+        "EN536",
+        "EN541"
+      ],
+      "difference": "Same probe detector and day condition, new fade side; EN565 compared the continuation side.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). T1; opens only if S1 .25s gross is positive.",
+      "contrasts": [
+        "return fade (S1 reused)",
+        "breach fade"
+      ],
+      "falsification": "Breach fade not better at both delays keeps the return confirmation. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result. Also NOT_OPENED if EN576 is falsified or underpowered (G7).",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN579",
+      "question": "Does S1 survive a ten-second cadence, and does the one-percent ceiling select bad fills?",
+      "mechanism": "Latency decay and ceiling-driven adverse selection decide deployability.",
+      "nearest_prior": [
+        "EN562",
+        "EN557",
+        "EN275",
+        "EN503"
+      ],
+      "difference": "Arrival and ceiling decomposition on a new source's identical probes.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). T1; opens with EN578's gate.",
+      "contrasts": [
+        "arrival .25/1/3/10 s",
+        "ceiling 1% and 3%"
+      ],
+      "falsification": "S1 net<=0 at 10s records the speed required; only a ceiling may be adopted. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result. Also NOT_OPENED if EN576 is falsified or underpowered (G7).",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN580",
+      "question": "After a failed counter-day probe, should the position exit if the probe resumes, or be held longer?",
+      "mechanism": "A thesis stop at a new probe extreme limits a wrong thesis; 900s mainly falsifies letting it run.",
+      "nearest_prior": [
+        "EN571",
+        "EN561",
+        "EN541",
+        "EN560",
+        "EN22",
+        "EN11"
+      ],
+      "difference": "Probe-extreme invalidation tied to this source, tested on identical purchases first.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). T1 funded S1 purchases; opens with EN578's gate.",
+      "contrasts": [
+        "C-S 480s reused",
+        "probe-resumption invalidation",
+        "900s maximum hold"
+      ],
+      "falsification": "No adoption unless matched and whole-book rules in section 6 pass. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result. Also NOT_OPENED if EN576 is falsified or underpowered (G7).",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN581",
+      "question": "Does S1's money survive when entry waits for the first minute close at or after the return?",
+      "mechanism": "Decouples the fill from the prints that formed the cue and aligns money with the direction estimand.",
+      "nearest_prior": [
+        "EN579",
+        "EN555",
+        "EN89"
+      ],
+      "difference": "Replaces R1 probe origin (moved to EN574). Entry at the estimand reference minute plus 6 s (past the minute-boundary premium), not a fixed latency. Reviewer-proposed hypothesis.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). T1; runs whenever EN576 is supported; all scenarios including NBLP.",
+      "contrasts": [
+        "S1 at the return (reused)",
+        "aligned entry 6 s after the first minute close at or after the return"
+      ],
+      "falsification": "Aligned .25s net<=0 with S1 positive labels any later pass entry-microstructure dependent; never adoptable. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result. Also NOT_OPENED if EN576 is falsified or underpowered (G7).",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN582",
+      "question": "Does the frozen S1 direction sign hold on SENSEX strongly enough to justify pricing any trade?",
+      "mechanism": "Rule-unseen direction replication on new calendar days, run before any order, as the gate on all pricing.",
+      "nearest_prior": [
+        "EN446",
+        "EN460",
+        "EN565"
+      ],
+      "difference": "Moved ahead of pricing. Direction stage first and alone; its frozen four-part result gates every later stage.",
+      "data_support": "SX 63 exposed expiries (22 in 2025, 41 in 2026), no calendar day shared with D0, T1 or C1; SENSEX stamp tests; at least 30 dates with a counter-day cue.",
+      "contrasts": [
+        "counter-day T with circular-shift placebo, under IEEE and exact paise",
+        "trailing-move matched T_pb",
+        "2025 and 2026 separately (reported only)",
+        "S1 money stage, deferred until after SENSEX_PASS and the EN576 rules"
+      ],
+      "falsification": "SENSEX_PASS needs T>0, p<=.05, T without two largest>0 and T_pb>0 under both arithmetics; otherwise the S1 line closes for this round. T<=0 also forbids SENSEX use.",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json"
+      ]
+    },
+    {
+      "id": "EN583",
+      "question": "Does one frozen successor pass direction, cost, concentration, necessity and support on sealed NIFTY expiries?",
+      "mechanism": "A single untouched confirmation after predeclared T1 selection.",
+      "nearest_prior": [
+        "EN501",
+        "EN516",
+        "EN476"
+      ],
+      "difference": "The only confirmatory test; one score, no variants.",
+      "data_support": "Opens only after SENSEX_PASS (A1 G2). C1 52 sealed NIFTY 2024-2025 dates; all R2 triggers, plus T1 net without two best dates>0 (base and NBLP) in triggers (ii) and (iii), the owner's explicit approval and the G6 safeguard.",
+      "contrasts": [
+        "S-final versus its own 100-draw every-second time-bucket null, base and NBLP",
+        "reported only: pullback null, gap-neutral percentile, with-day follow, aligned entry"
+      ],
+      "falsification": "S1 itself must pass on T1 before any adoption can matter; failing any of five criteria means not qualified; direction failure retires the premise. Without SENSEX_PASS it is NOT_OPENED, which is not a losing result. Also NOT_OPENED if EN576 is falsified or underpowered (G7).",
+      "evidence": [
+        "../2026-11-28-expiry-en574/TRANSFER.md",
+        "../2026-11-28-expiry-en574/VALIDATION.md",
+        "../2026-11-28-expiry-en574/BRIDGE.md",
+        "gate-power.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md",
+        "../2026-11-28-expiry-en574-plan/REVIEW_RESOLUTION.md",
+        "../2026-11-28-expiry-en574-plan/EVIDENCE.md",
+        "../2026-11-28-expiry-en574-plan/derivation-results.json",
+        "../2026-11-28-expiry-en574-plan/cohort-register.json",
+        "../2026-11-28-expiry-en574-plan/PROPOSAL.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "proposal_document_sha256": "34d13fa93b514be2c63b397c6d88cba0dfacdbb4c38b43c100ffa6f4d8e5936c",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN576",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Opens only after SENSEX_PASS and the G6 safeguard, with R2's falsification and support unchanged. M4 settled money arithmetic: IEEE primary, with an exact-paise check for the EN583 trigger.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G2, G4, G6, G7",
+        "packet-a1r2.json EN576",
+        "ISSUES_A1.md M4 and M5"
+      ],
+      "unchecked": [
+        "T1 fills and costs",
+        "G6 code not yet written"
+      ],
+      "next_action": "Land G6, then batch J only after SENSEX_PASS."
+    },
+    {
+      "id": "EN577",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Necessity null and carry as reviewed; closed after a falsified or underpowered EN576. The packet pricing text now matches R2 condition C5.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G7",
+        "packet-a1r2.json EN577 data_support",
+        "REVIEW_RESOLUTION condition C5 (read in R1)"
+      ],
+      "unchecked": [
+        "null power"
+      ],
+      "next_action": "Run after EN576 is scored, supported and not falsified."
+    },
+    {
+      "id": "EN578",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Conditional on SENSEX_PASS, an EN576 that has not failed, and S1 T1 gross above zero; can only refine a passing S1.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G2 and G7",
+        "packet-a1r2.json EN578"
+      ],
+      "unchecked": [
+        "breach-fade counts on T1"
+      ],
+      "next_action": "Run in batch K under the amended gates."
+    },
+    {
+      "id": "EN579",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Same gates; only the ceiling is adoptable and no path to C1 opens.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G2 and G7",
+        "packet-a1r2.json EN579"
+      ],
+      "unchecked": [
+        "real receipt latency"
+      ],
+      "next_action": "Run in batch K under the amended gates."
+    },
+    {
+      "id": "EN580",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Same gates; matched purchases first and exit rules unchanged.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G2 and G7",
+        "packet-a1r2.json EN580"
+      ],
+      "unchecked": [
+        "T1 matched purchases not built"
+      ],
+      "next_action": "Run in batch K under the amended gates."
+    },
+    {
+      "id": "EN581",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Label-only aligned entry, closed if EN576 fails or is underpowered.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G2 and G7",
+        "packet-a1r2.json EN581"
+      ],
+      "unchecked": [
+        "fill coverage on T1"
+      ],
+      "next_action": "Run in batch J after EN576 is supported and not falsified."
+    },
+    {
+      "id": "EN582",
+      "verdict": "PROCEED_PILOT",
+      "reason": "H1 and H2 are resolved. Test (a) uses complete minutes with a 300 floor, 99.9% start and 5% end, and 510 counted minutes make it attainable. A stamp failure blocks without opening any pricing path, and the money stage follows EN576. Conditions B1 (no re-thresholding a failed stamp test on the same evidence) and B2 (1e-9 tolerance, end-reading floor of 300) are tightening. The odds and the 2026-only disclosure are corrected.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G1, G2, section 3",
+        "gate_power_r2.py and gate-power-r2.json figures against the table",
+        "ISSUES_A1.md H1 and H2",
+        "EN564 coverage native row counts (R1)",
+        "gates574.json D0 index equality (R1)"
+      ],
+      "unchecked": [
+        "planner's complete-minute count not repeated",
+        "SENSEX second-gap pattern",
+        "SENSEX cue-date count",
+        "SENSEX parity fidelity"
+      ],
+      "next_action": "Run the direction stage alone under B1 and B2: stamp (a), scorer and recomputation, freeze, count gate, stamp (b), one score, validator, stop."
+    },
+    {
+      "id": "EN583",
+      "verdict": "PROCEED_PILOT",
+      "reason": "G3, G4 and G6 only tighten: added concentration in (ii) and (iii), exact-paise check, owner approval that cannot override a failed trigger, unconditional 2025/2026 disclosure and a broader seal guard. Declining the 2025 T>0 rule is reasonable: it blocks a persistent half-size effect 13-26% of the time.",
+      "checked_evidence": [
+        "AMENDMENT-A1-R2 G3, G4, G5, G6",
+        "packet-a1r2.json EN583",
+        "gate-power-r2.json twenty_2025_dates figures"
+      ],
+      "unchecked": [
+        "C1 contents, correctly sealed",
+        "joint pass probability with money conditions",
+        "G6 code not yet written"
+      ],
+      "next_action": "Keep C1 sealed. Key the G6 list by underlying and date, and state that earlier freezes reproduce only at their own commits (P1)."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+You are family-verifier for Trading Sentinel, resuming your persistent session. You reviewed EN574-EN583 (R1 and R2). Read and follow .claude/agents/family-verifier.md as your complete role. You run read-only: you cannot write files, so your final message is your deliverable. The planner will not write to the repository while you run.
+
+Review: a planner AMENDMENT written after EN575 was scored, which reorders and gates the unrun families.
+Document: C:\Users\Urveesh\Desktop\trading-sentinel\docs\research\simulation\2026-11-29-expiry-en582-gate\AMENDMENT-A1.md
+Document SHA256: ac93de27f53bb6b4ae92c3cbb15c1254d4fef3767dc5916a822bd962451a8977
+Packet: packet.json in the same folder (EN576-EN583). Base HEAD: 5c9e247fa86f4be09f4a64ef6d4c9c34c5737376
+
+New since your R2 review (read these first), under docs/research/simulation/2026-11-28-expiry-en574/: TRANSFER.md (EN575 SIGN_ONLY), VALIDATION.md (family-validator PASS for EN574 and EN575), CHECKPOINT.md (four open questions), BRIDGE.md, sessions574.py, EN575-results.json.
+In the amendment folder: gate_power.py and gate-power.json (planning arithmetic on already-scored Day-0 and T1 per-date values only; no SENSEX or sealed price or outcome was read).
+Governing and unchanged: ../2026-11-28-expiry-en574-plan/PROPOSAL-R2.md and REVIEW_RESOLUTION.md.
+
+Owner request this answers: after the tester's Batch I report, "tell me if we are to continue with the next families or not; if we are, tell me directly; if you are making changes, get them validated as well." The planner's answer is: continue, but run EN582's SENSEX direction stage next, alone, and price nothing unless it passes.
+
+Do not approve because you were asked to. Independently check, at least:
+1. Is every change tightening only? Find any path where A1 opens a stage earlier, loosens a bar, spends the sealed cohort more easily, or leaves a new rescue path. Include section interactions with R2 (EN575 PULLBACK_ONLY handling, EN576/EN577 support and falsification, K's gate, the EN583 triggers, C1-C5, the batch table).
+2. Is the SENSEX gate the right next step? Challenge the choice of the full four-part rule (too strict given the power table, or too weak), the alternatives rejected, and whether 41 of 63 SX dates falling in 2026 (the period that produced the rule, alternate days) makes a pass misleading, and whether G3's owner-approval statement handles that adequately.
+3. Check gate_power.py for errors and whether section 3 states its meaning honestly, including the joint-pass numbers and the claim about the without-two condition under a t statistic.
+4. Check the evidence claims in section 1 (SENSEX never computed for S1; no shared calendar day; coverage; study.py:260-283).
+5. G4 (float tie defect, which you and the planner both missed), G5 (copied sealed date; check sessions574.py and expiry_replay/bar_snapshot.py yourself) and G6.
+Correct your own earlier errors. Separate hard defects from preferences, give exact repairs and say what you did not check. Nothing here is a profit claim.
+
+Give exactly one verdict per family EN576-EN583 for this document hash. A verdict covers the family under the amended gates.
+
+End your final message with exactly these two blocks and nothing after them:
+<<<REVIEW_MD
+(full review following docs/agents/family-research/REVIEW_TEMPLATE.md; reviewer identity: Claude Code family-verifier, model + session)
+REVIEW_MD>>>
+<<<REVIEW_JSON
+(review packet per docs/agents/family-research/PACKETS.md: proposal_document_sha256 of AMENDMENT-A1.md, qualified_profit false, one entry per family with id, verdict from PROCEED_RESEARCH|PROCEED_PILOT|REVISE|ALIAS_REUSE|DATA_BLOCKED|SUPPORT_BLOCKED|RETIRE, reason, non-empty checked_evidence, non-empty unchecked, next_action)
+REVIEW_JSON>>>
