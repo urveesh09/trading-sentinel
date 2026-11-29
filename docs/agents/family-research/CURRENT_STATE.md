@@ -1,3 +1,15 @@
+## Latest tester handoff: EN615-EN617 session 1 (2026-11-29, Dev only, not validated)
+
+[Report](../../research/simulation/2026-11-29-expiry-en615/REPORT.md) and
+[checkpoint](../../research/simulation/2026-11-29-expiry-en615/CHECKPOINT.md).
+EN615: only SENSEX CROSS has direction edge above cost (+122 vs 40 at 1 tick)
+and beats random timing. EN616: marks stay NIFTY 6 / SENSEX 20 ticks. EN617:
+2019-22 B opened once; NIFTY strike crossing not shown (index-only claim
+closed), day direction at 14:30 not shown (p 0.08, low power). The owner chose
+the 09:15-15:29 reading of the stamp test before any 2019-22 price. EN620/EN621
+money stays closed. Next: session 2, EN618 and EN619. The owner waived the
+validator for this session. Nothing live, pushed or deployed.
+
 ## Prompt-fill re-test (2026-11-29, Dev only): no arm passes, validator PASS
 
 [Results](../../research/simulation/2026-11-29-expiry-sensex-open/REPORT.md).

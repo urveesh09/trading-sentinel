@@ -1,3 +1,8 @@
+<!-- EN615_SESSION1 -->
+## EN615-EN617 session 1 complete (2026-11-29, Dev only, not validated)
+
+[Report](research/simulation/2026-11-29-expiry-en615/REPORT.md), [checkpoint](research/simulation/2026-11-29-expiry-en615/CHECKPOINT.md). Only SENSEX CROSS picks direction by more than its cost; marks are NIFTY 6 / SENSEX 20 ticks; on 2019-22 NIFTY strike crossing is not shown (index-only claim closed) and day direction at 14:30 is not shown (p 0.08, low power). EN620/EN621 money does not open. Remaining: EN618-619 (session 2), EN620-622, EN623-624. Engine tests 58, parity and raw parity pass; engine unchanged. Nothing live, pushed or deployed.
+
 <!-- EN617_RESULTS -->
 ## EN617 direction lab: results (2026-11-29, Dev only)
 
