@@ -1,3 +1,8 @@
+<!-- EN594_REGISTRY -->
+## Family registry rows for EN594-603
+
+Regenerated navigation rows; the EN584 row was restored by hand because the builder took a later commit title as its result. Open the cited report before relying on a row.
+
 <!-- EN594_603_DELIVERY -->
 ## EN594-603 delivered (Dev research; no validator, owner waived)
 

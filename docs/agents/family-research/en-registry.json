@@ -151,7 +151,7 @@
   "result": "EN14/EN30 second push | Sometimes beats chasing, not robust new-data profitability. | EN427 distinguishes fresh confirmed leg events from remembered failed signals; no inherited alpha assumption.",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 33
+  "mention_files": 34
  },
  {
   "id": "EN15",
@@ -327,7 +327,7 @@
   "result": "EN14/EN30 second push | Sometimes beats chasing, not robust new-data profitability. | EN427 distinguishes fresh confirmed leg events from remembered failed signals; no inherited alpha assumption.",
   "result_source": "docs/research/simulation/2026-11-26-expiry-en421-plan/PAST_LESSONS39.md",
   "first_folder": "2026-11-17-expiry-en",
-  "mention_files": 25
+  "mention_files": 26
  },
  {
   "id": "EN31",
@@ -976,7 +976,7 @@
   "result": "EN89, better entry price. -3,531.18 / -3,296.83 on 31 parents.",
   "result_source": "docs/research/simulation/2026-11-18-expiry-en86/LESSONS8.md",
   "first_folder": "2026-11-18-expiry-en86",
-  "mention_files": 12
+  "mention_files": 13
  },
  {
   "id": "EN90",
@@ -1823,7 +1823,7 @@
   "result": "EN166 strike approach | Best-wallet variation loses13204.12 over56 independent trades, only8 winners. Gross−10468.25 before fees; random affordable strikes are less bad. Being near a convex payoff point does not identify a…",
   "result_source": "docs/research/simulation/2026-11-21-expiry-en161/LESSONS14.md",
   "first_folder": "2026-11-21-expiry-en161",
-  "mention_files": 10
+  "mention_files": 12
  },
  {
   "id": "EN167",
@@ -3110,7 +3110,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-24-expiry-en279",
-  "mention_files": 12
+  "mention_files": 13
  },
  {
   "id": "EN284",
@@ -3363,7 +3363,7 @@
   "result": "EN306 remember UNCERTAIN impulses | Negative everywhere (−0.05k to −2.6k). Without the state transition: −8.8k and the account halts. Impulses during UNCERTAIN are bad entries",
   "result_source": "docs/research/simulation/2026-11-25-expiry-en299/LESSONS29.md",
   "first_folder": "2026-11-24-expiry-en299-proposal",
-  "mention_files": 10
+  "mention_files": 13
  },
  {
   "id": "EN307",
@@ -5530,7 +5530,7 @@
   "result": "EN503 | All allowed entry clocks under one observed route, native source comparison, randomized controls, minute stress and one received expiry | On NIFTY, 9 of 794 ordinary +20% hindsight episodes matched P21's clock and side.…",
   "result_source": "docs/research/simulation/2026-11-27-expiry-en501/REPORT.md",
   "first_folder": "2026-11-27-expiry-en501",
-  "mention_files": 18
+  "mention_files": 19
  },
  {
   "id": "EN504",
@@ -5673,7 +5673,7 @@
   "result": "EN516 tests46.py passed 95 tests and reconstructed 19,515 transitions",
   "result_source": "docs/research/simulation/expiry_replay/CHECKPOINT.md",
   "first_folder": "2026-11-27-expiry-en501-plan",
-  "mention_files": 37
+  "mention_files": 40
  },
  {
   "id": "EN517",
@@ -5684,7 +5684,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-27-expiry-en516-plan",
-  "mention_files": 8
+  "mention_files": 9
  },
  {
   "id": "EN518",
@@ -5717,7 +5717,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-27-expiry-en516-plan",
-  "mention_files": 5
+  "mention_files": 6
  },
  {
   "id": "EN521",
@@ -5750,7 +5750,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-27-expiry-en516-plan",
-  "mention_files": 9
+  "mention_files": 11
  },
  {
   "id": "EN524",
@@ -6036,7 +6036,7 @@
   "result": "",
   "result_source": "",
   "first_folder": "2026-11-28-expiry-budget-amendment",
-  "mention_files": 7
+  "mention_files": 8
  },
  {
   "id": "EN550",
@@ -6201,7 +6201,7 @@
   "result": "EN564 prices no strategy. It delivered the as-of source, deadline support,",
   "result_source": "docs/research/simulation/2026-11-28-expiry-en564/REPORT.md",
   "first_folder": "2026-11-28-expiry-en564",
-  "mention_files": 37
+  "mention_files": 38
  },
  {
   "id": "EN565",
@@ -6421,7 +6421,7 @@
   "result": "EN584 | Matched diagnostic. E03.2 ₹3,750.05, P21 ₹2,203.57 on the same one-lot book. All 18 P21 purchases match an E03.2 trade. Both books are negative in 2026 and negative excluding their two best dates. SENSEX normalized…",
   "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
   "first_folder": "2026-11-29-expiry-en584",
-  "mention_files": 20
+  "mention_files": 28
  },
  {
   "id": "EN585",
@@ -6432,7 +6432,7 @@
   "result": "EN585 | Completed funnel. 60 of 76 NIFTY and 57 of 63 SENSEX dates had no observed thesis. Native loss attribution could split two of 11 ordinary NIFTY losing campaigns.",
   "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
   "first_folder": "2026-11-29-expiry-en584",
-  "mention_files": 8
+  "mention_files": 11
  },
  {
   "id": "EN586",
@@ -6476,7 +6476,7 @@
   "result": "EN589 | SOURCE_SEMANTICS_BLOCKED. Moving the outer window leaves two independent 13:00 source gates intact.",
   "result_source": "docs/research/simulation/2026-11-29-expiry-en584/REPORT.md",
   "first_folder": "2026-11-29-expiry-en584",
-  "mention_files": 5
+  "mention_files": 6
  },
  {
   "id": "EN590",
@@ -6525,111 +6525,111 @@
  {
   "id": "EN594",
   "number": 594,
-  "tag": "NO_RESULT_LINE",
-  "what": "EN594–EN603 plan slice",
-  "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PLAN.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 5
+  "tag": "UNCLEAR",
+  "what": "EN594-EN603 implementation plan slice",
+  "what_source": "docs/research/simulation/2026-11-29-expiry-en594/PLAN.md",
+  "result": "EN594 whole-expiry activity map and synthetic tests",
+  "result_source": "commit fd7ed9d9 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 15
  },
  {
   "id": "EN595",
   "number": 595,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN595 — Every source predicate, including simultaneous failures",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 1
+  "result": "EN595 simultaneous predicate diagnosis",
+  "result_source": "commit 3257e9a8 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 5
  },
  {
   "id": "EN596",
   "number": 596,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN596 — Hidden gates, archived zeros and adapter fidelity",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 1
+  "result": "EN596 hidden gates, SENSEX cost ceiling and cache hazard",
+  "result_source": "commit 605cab46 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 9
  },
  {
   "id": "EN597",
   "number": 597,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN597 — Is inactivity a feature-clock problem or a polling problem?",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 1
+  "result": "EN597 polling finds nothing new; the minute grid decides which setups exist",
+  "result_source": "commit 12d56a64 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 7
  },
  {
   "id": "EN598",
   "number": 598,
-  "tag": "NO_RESULT_LINE",
+  "tag": "POSITIVE_LEAD",
   "what": "EN598 — Explicitly retime the source, not just its outer dispatcher",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 2
+  "result": "EN598 stays a fragile lead; the 2026 morning completion is blocked at parity",
+  "result_source": "commit 33f727ff (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 17
  },
  {
   "id": "EN599",
   "number": 599,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN599 — Let a certified trend form a pullback; do not remember a weak signal",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 2
+  "result": "EN599 staged entry adds losing trades; one-minute grace is inert",
+  "result_source": "commit 56178225 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 13
  },
  {
   "id": "EN600",
   "number": 600,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN600 — Does a real thesis fail to become an affordable executable option?",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 1
+  "result": "EN600 to EN602 find no lost expression and no qualifying fallback",
+  "result_source": "commit 937570eb (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 7
  },
  {
   "id": "EN601",
   "number": 601,
-  "tag": "NO_RESULT_LINE",
+  "tag": "UNCLEAR",
   "what": "EN601 — Paid coverage and false-positive ledger for the extra entries",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 2
+  "result": "EN601 paid coverage | Done from frozen books | Neither route pays dependably",
+  "result_source": "docs/research/simulation/2026-11-29-expiry-en594/REPORT.md",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 7
  },
  {
   "id": "EN602",
   "number": 602,
-  "tag": "NO_RESULT_LINE",
+  "tag": "NEGATIVE",
   "what": "EN602 — A narrow fallback after parents can no longer open a new trade",
   "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PROPOSAL.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 2
+  "result": "EN600 to EN602 find no lost expression and no qualifying fallback",
+  "result_source": "commit 937570eb (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 9
  },
  {
   "id": "EN603",
   "number": 603,
-  "tag": "NO_RESULT_LINE",
-  "what": "EN594–EN603 plan slice",
-  "what_source": "docs/research/simulation/2026-11-29-expiry-en594-plan/PLAN.md",
-  "result": "",
-  "result_source": "",
-  "first_folder": "2026-11-29-expiry-en594-plan",
-  "mention_files": 5
+  "tag": "UNCLEAR",
+  "what": "EN594-EN603 implementation plan slice",
+  "what_source": "docs/research/simulation/2026-11-29-expiry-en594/PLAN.md",
+  "result": "EN603 synthetic checks show how a fallback displaces parent trades",
+  "result_source": "commit acb09085 (2026-11-29)",
+  "first_folder": "2026-11-29-expiry-en594",
+  "mention_files": 12
  }
 ]

@@ -7,7 +7,7 @@ open the source before citing a line. The tag is read from the result line only;
 that line has no outcome words, not that the slot was untested. Money signs inside tables are
 not parsed: a scored row with negative totals can still be tagged by its words.
 
-Tags: UNCLEAR 314, POSITIVE_LEAD 90, NO_RESULT_LINE 73, NEGATIVE 71, MIXED 29, DATA_BLOCKED 12, ALIAS 8, NOT_TESTED 4, SUPPORT_BLOCKED 2.
+Tags: UNCLEAR 320, POSITIVE_LEAD 91, NEGATIVE 74, NO_RESULT_LINE 63, MIXED 29, DATA_BLOCKED 12, ALIAS 8, NOT_TESTED 4, SUPPORT_BLOCKED 2.
 Search: `grep -i "retest\|stall" docs/agents/family-research/EN_REGISTRY.md`.
 
 | EN | Tag | What it was | Result / disposition | Result source |
@@ -605,13 +605,13 @@ Search: `grep -i "retest\|stall" docs/agents/family-research/EN_REGISTRY.md`.
 | EN591 | DATA_BLOCKED | EN591 — A constituent innovation that has not reached the index option | EN591 / DATA_BLOCKED. No admitted synchronized constituent/weight panel. | 2026-11-29-expiry-en584/REPORT.md |
 | EN592 | DATA_BLOCKED | EN592 — A received official catalyst, not news attached to a candle afterward | EN592 / DATA_BLOCKED. No immutable official release joined to actual first-received time and eligible execution evidence. | 2026-11-29-expiry-en584/REPORT.md |
 | EN593 | UNCLEAR | EN584–EN593: planning slice | EN588 to EN593 record unmet coverage and integration gates | commit 7c9eba83 (2026-11-29) |
-| EN594 | NO_RESULT_LINE | EN594–EN603 plan slice | — | 2026-11-29-expiry-en594-plan/PLAN.md |
-| EN595 | NO_RESULT_LINE | EN595 — Every source predicate, including simultaneous failures | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN596 | NO_RESULT_LINE | EN596 — Hidden gates, archived zeros and adapter fidelity | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN597 | NO_RESULT_LINE | EN597 — Is inactivity a feature-clock problem or a polling problem? | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN598 | NO_RESULT_LINE | EN598 — Explicitly retime the source, not just its outer dispatcher | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN599 | NO_RESULT_LINE | EN599 — Let a certified trend form a pullback; do not remember a weak signal | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN600 | NO_RESULT_LINE | EN600 — Does a real thesis fail to become an affordable executable option? | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN601 | NO_RESULT_LINE | EN601 — Paid coverage and false-positive ledger for the extra entries | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN602 | NO_RESULT_LINE | EN602 — A narrow fallback after parents can no longer open a new trade | — | 2026-11-29-expiry-en594-plan/PROPOSAL.md |
-| EN603 | NO_RESULT_LINE | EN594–EN603 plan slice | — | 2026-11-29-expiry-en594-plan/PLAN.md |
+| EN594 | UNCLEAR | EN594-EN603 implementation plan slice | EN594 whole-expiry activity map and synthetic tests | commit fd7ed9d9 (2026-11-29) |
+| EN595 | UNCLEAR | EN595 — Every source predicate, including simultaneous failures | EN595 simultaneous predicate diagnosis | commit 3257e9a8 (2026-11-29) |
+| EN596 | UNCLEAR | EN596 — Hidden gates, archived zeros and adapter fidelity | EN596 hidden gates, SENSEX cost ceiling and cache hazard | commit 605cab46 (2026-11-29) |
+| EN597 | UNCLEAR | EN597 — Is inactivity a feature-clock problem or a polling problem? | EN597 polling finds nothing new; the minute grid decides which setups exist | commit 12d56a64 (2026-11-29) |
+| EN598 | POSITIVE_LEAD | EN598 — Explicitly retime the source, not just its outer dispatcher | EN598 stays a fragile lead; the 2026 morning completion is blocked at parity | commit 33f727ff (2026-11-29) |
+| EN599 | NEGATIVE | EN599 — Let a certified trend form a pullback; do not remember a weak signal | EN599 staged entry adds losing trades; one-minute grace is inert | commit 56178225 (2026-11-29) |
+| EN600 | NEGATIVE | EN600 — Does a real thesis fail to become an affordable executable option? | EN600 to EN602 find no lost expression and no qualifying fallback | commit 937570eb (2026-11-29) |
+| EN601 | UNCLEAR | EN601 — Paid coverage and false-positive ledger for the extra entries | EN601 paid coverage / Done from frozen books / Neither route pays dependably | 2026-11-29-expiry-en594/REPORT.md |
+| EN602 | NEGATIVE | EN602 — A narrow fallback after parents can no longer open a new trade | EN600 to EN602 find no lost expression and no qualifying fallback | commit 937570eb (2026-11-29) |
+| EN603 | UNCLEAR | EN594-EN603 implementation plan slice | EN603 synthetic checks show how a fallback displaces parent trades | commit acb09085 (2026-11-29) |
