@@ -1,0 +1,8 @@
+{
+  "check": "Switch off: saved books reproduced exactly",
+  "differences": 0,
+  "en584_books": 2432,
+  "en584_orders": 1376,
+  "en604_books": 3824,
+  "en604_orders": 7264
+}

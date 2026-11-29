@@ -1,0 +1,885 @@
+{
+  "check": "Raw-prefix timing of E03.2 and P21 cues; no money",
+  "cues": [
+    {
+      "clock": 49740,
+      "control": 0,
+      "day": "2024-10-31",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50640,
+      "control": 0,
+      "day": "2024-10-31",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48480,
+      "control": 0,
+      "day": "2025-02-06",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52920,
+      "control": 0,
+      "day": "2025-02-06",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52920,
+      "control": 0,
+      "day": "2025-02-06",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 52920,
+      "control": 0,
+      "day": "2025-03-06",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52920,
+      "control": 0,
+      "day": "2025-03-06",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 49980,
+      "control": 0,
+      "day": "2025-04-17",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52800,
+      "control": 0,
+      "day": "2025-04-17",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 49980,
+      "day": "2025-04-17",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 52800,
+      "control": 0,
+      "day": "2025-04-17",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 47580,
+      "control": 0,
+      "day": "2025-06-12",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 49080,
+      "control": 0,
+      "day": "2025-06-12",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 49080,
+      "day": "2025-06-12",
+      "index": "NIFTY",
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 47820,
+      "control": 0,
+      "day": "2025-08-07",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50940,
+      "control": 0,
+      "day": "2025-08-07",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50940,
+      "day": "2025-08-07",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 52080,
+      "control": 0,
+      "day": "2025-08-21",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50400,
+      "control": 0,
+      "day": "2025-09-02",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50580,
+      "control": 0,
+      "day": "2025-09-02",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50400,
+      "day": "2025-09-02",
+      "index": "NIFTY",
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 50580,
+      "day": "2025-09-02",
+      "index": "NIFTY",
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 48540,
+      "control": 0,
+      "day": "2025-10-14",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48240,
+      "control": 0,
+      "day": "2025-11-11",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48300,
+      "control": 0,
+      "day": "2025-11-11",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50040,
+      "control": 0,
+      "day": "2025-11-11",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48240,
+      "day": "2025-11-11",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 48300,
+      "day": "2025-11-11",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 50040,
+      "day": "2025-11-11",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 52080,
+      "control": 0,
+      "day": "2025-11-25",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52200,
+      "control": 0,
+      "day": "2025-12-09",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52200,
+      "control": 0,
+      "day": "2025-12-09",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 52320,
+      "control": 0,
+      "day": "2026-02-17",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52980,
+      "control": 0,
+      "day": "2026-02-17",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52320,
+      "control": 0,
+      "day": "2026-02-17",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 52980,
+      "control": 0,
+      "day": "2026-02-17",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 51540,
+      "control": 0,
+      "day": "2026-02-24",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51540,
+      "day": "2026-02-24",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 50460,
+      "control": 0,
+      "day": "2026-03-02",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51000,
+      "control": 0,
+      "day": "2026-03-02",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51060,
+      "control": 0,
+      "day": "2026-03-02",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50460,
+      "day": "2026-03-02",
+      "index": "NIFTY",
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 51000,
+      "day": "2026-03-02",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 51060,
+      "day": "2026-03-02",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 49020,
+      "control": 0,
+      "day": "2026-04-07",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 49020,
+      "day": "2026-04-07",
+      "index": "NIFTY",
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "ARCHIVE_ONLY"
+    },
+    {
+      "clock": 50160,
+      "control": 0,
+      "day": "2026-04-21",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52980,
+      "control": 0,
+      "day": "2026-04-21",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52980,
+      "control": 0,
+      "day": "2026-04-21",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 52860,
+      "control": 0,
+      "day": "2026-05-26",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 53100,
+      "control": 0,
+      "day": "2026-05-26",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52860,
+      "control": 0,
+      "day": "2026-05-26",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 53100,
+      "control": 0,
+      "day": "2026-05-26",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 48960,
+      "control": 0,
+      "day": "2026-08-04",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50160,
+      "control": 0,
+      "day": "2026-09-01",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50160,
+      "control": 0,
+      "day": "2026-09-01",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 51540,
+      "control": 0,
+      "day": "2026-09-15",
+      "index": "NIFTY",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51480,
+      "control": 0,
+      "day": "2026-09-22",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51660,
+      "control": 0,
+      "day": "2026-09-22",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51480,
+      "control": 0,
+      "day": "2026-09-22",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 51660,
+      "control": 0,
+      "day": "2026-09-22",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 49860,
+      "control": 0,
+      "day": "2026-09-29",
+      "index": "NIFTY",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 53160,
+      "control": 0,
+      "day": "2025-08-19",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 51360,
+      "control": 0,
+      "day": "2025-08-26",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51600,
+      "control": 0,
+      "day": "2025-08-26",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52860,
+      "control": 0,
+      "day": "2025-09-25",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 53520,
+      "control": 0,
+      "day": "2025-09-25",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 52620,
+      "control": 0,
+      "day": "2025-10-09",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 53760,
+      "control": 0,
+      "day": "2025-10-30",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 49980,
+      "control": 0,
+      "day": "2025-11-13",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50160,
+      "control": 0,
+      "day": "2025-11-13",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50700,
+      "control": 0,
+      "day": "2025-11-13",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 53580,
+      "control": 0,
+      "day": "2025-12-04",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 52620,
+      "control": 0,
+      "day": "2026-01-01",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 46800,
+      "control": 0,
+      "day": "2026-01-22",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52620,
+      "control": 0,
+      "day": "2026-01-22",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 50580,
+      "control": 0,
+      "day": "2026-02-19",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 53160,
+      "control": 0,
+      "day": "2026-03-05",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48540,
+      "control": 0,
+      "day": "2026-03-12",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48840,
+      "control": 0,
+      "day": "2026-03-12",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 53460,
+      "control": 0,
+      "day": "2026-03-12",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52980,
+      "control": 0,
+      "day": "2026-04-30",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 49320,
+      "control": 0,
+      "day": "2026-05-21",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48120,
+      "control": 0,
+      "day": "2026-05-27",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 52080,
+      "control": 0,
+      "day": "2026-05-27",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "P21_ARCHIVED_THESIS",
+      "status": "PASS"
+    },
+    {
+      "clock": 51600,
+      "control": 0,
+      "day": "2026-06-25",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 48840,
+      "control": 0,
+      "day": "2026-09-17",
+      "index": "SENSEX",
+      "seen": -1,
+      "side": -1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 47340,
+      "control": 0,
+      "day": "2026-10-01",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    },
+    {
+      "clock": 51240,
+      "control": 0,
+      "day": "2026-10-01",
+      "index": "SENSEX",
+      "seen": 1,
+      "side": 1,
+      "source": "E03.2_RAW",
+      "status": "PASS"
+    }
+  ],
+  "limit": "Same data and builders; shows no later row is used, not that bars arrived on time",
+  "table": {
+    "NIFTY|E03.2_RAW": {
+      "PASS": 37
+    },
+    "NIFTY|P21_ARCHIVED_THESIS": {
+      "ARCHIVE_ONLY": 13,
+      "PASS": 12
+    },
+    "SENSEX|E03.2_RAW": {
+      "PASS": 20
+    },
+    "SENSEX|P21_ARCHIVED_THESIS": {
+      "PASS": 7
+    }
+  }
+}

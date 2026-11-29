@@ -1,3 +1,8 @@
+<!-- PROMPT_FILL_FREEZE -->
+## SENSEX prompt-fill re-test: method frozen (2026-11-29, Dev only)
+
+[Method](research/simulation/2026-11-29-expiry-sensex-open/PLAN.md): the 121 no-limit CROSS cues plus E03.2 and P21 (both indices), bought and sold at the open of the minute starting at the decision, 1/10/20/40 ticks. Pass needs a positive total at 20 ticks, in every year, and without the best two days. Cue timing was checked from cut raw rows first; 13 NIFTY P21 cues cannot be rebuilt. No new price scored yet. Nothing live.
+
 <!-- PROMPT_FILL_ENGINE -->
 ## Shared replay engine: opt-in prompt fill (2026-11-29, Dev only)
 

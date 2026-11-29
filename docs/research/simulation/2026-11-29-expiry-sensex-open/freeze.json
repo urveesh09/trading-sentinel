@@ -1,0 +1,91 @@
+{
+  "arms": {
+    "NIFTY": [
+      "E032",
+      "P21"
+    ],
+    "SENSEX": [
+      "CROSS",
+      "E032",
+      "P21"
+    ]
+  },
+  "files": {
+    "2026-11-27-expiry-en476/economics-coverage43.json": "4d5eb38c1f79f39fa8081e1727f7de170b45d7fde9210da535addb68ee08bd33",
+    "2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+    "2026-11-29-expiry-en584/benchmark.py": "0245279a02171628602d6d920149eb794053e5f82bd5be32644d8163ae5ff04b",
+    "2026-11-29-expiry-en604/EN608-counts.json": "ad46a45a8e4e6f98086bbb2b9c28a8273a84a6e53936f5cfb4c92c71e15273e8",
+    "2026-11-29-expiry-en604/check-cross.json": "443a207ec92ce5eb57e922dfe9a48e196d7c89d267fafce1d9427950688e2a09",
+    "2026-11-29-expiry-en604/cross608.py": "b94a6c70eefef8b705ab1a77dbb826b83c3f7d99bcacbe6fae3b0da044c44a8f",
+    "2026-11-29-expiry-en604/money606.py": "c4eb79a6ae14dcd70b4836967f2be7de9d6be3dfb12afbaf1c2f40fd4d99b0f4",
+    "2026-11-29-expiry-en604/study604.py": "9b88503953a65633ce0ab878cf71e575b036397fe9f4af4374893f7fffdf1ff6",
+    "2026-11-29-expiry-sensex-open/PLAN.md": "03bb53b38bd76b55c0d41b85a3c4feff6771989d9daa79514eea440f78c5e203",
+    "2026-11-29-expiry-sensex-open/README.md": "60d7920dd03ed2d84b180fa8909710449aee8161907e9b26b376e86eca02b06d",
+    "2026-11-29-expiry-sensex-open/check_open.py": "01a72c606bc9b1054c1a6ef08faf2b13e93913b88285fddf42383f0e3bf7c2af",
+    "2026-11-29-expiry-sensex-open/cross_open.py": "197279e29e69a2d843bda3b032244b78478956015211947e01776445624ab795",
+    "2026-11-29-expiry-sensex-open/cue-check.json": "0eda610b84b7e433170de0ce5e9404436aeab3cc2cdf1dc238628d664c6b0380",
+    "2026-11-29-expiry-sensex-open/cue_check.py": "2bd445b6b7d0b1a3208315731f7200cc458ffb27ab35068b2ed9aa27e128094a",
+    "2026-11-29-expiry-sensex-open/parity-off.json": "5af26d8b879ffda2c8ea5df1b01513211a4182b891c806f90a3738af08e77d71",
+    "2026-11-29-expiry-sensex-open/parity_off.py": "75d6c2869256bbdceb64d10adf6895834d4a93436d3100232d5ab19a50d6c0ee",
+    "2026-11-29-expiry-sensex-open/promptfill.py": "e5c4fba59b937c924238d4303280295291fd4c255c0dd7febc72cb84d105ea14",
+    "2026-11-29-expiry-sensex-open/recompute_pf.py": "56752d44fef31cae4d0eb806f95194e203cf257565fd693442ae70d3e1573808",
+    "2026-11-29-expiry-sensex-open/second_check.py": "741085da0c195a21ec969020815e6be8654084645d301eafb119e14c0268de3c",
+    "2026-11-29-expiry-sensex-open/test_promptfill.py": "349d53b422a392e208a5d46a62fea8d468098967b022520b163be7d7dddcf868",
+    "expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "expiry_replay/audit.py": "69c7d11d99348d54db8b48f5706b5affd2936cada110cb30737c8b9dcf2835f7",
+    "expiry_replay/bar_replay.py": "55c931649942f99b3c477ccc6f60d52c4bbf0228a81bbd4583f2543fab66f7b3",
+    "expiry_replay/bar_snapshot.py": "0d5eb4a6640b8bfbb94309a9ab91bf66da40443f6be35d0b95736d679e99c63e",
+    "expiry_replay/bars.py": "16406019041a46c90fc695cda207a7b035c59429fba5ad75686dba5d876b4e4e",
+    "expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "expiry_replay/cp_underlying.py": "f8ffc83a41a7b19ed62e7bf4866a5e79df6b51ae1750e3ffbe8b19514e3a31da",
+    "expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "expiry_replay/evidence.py": "877c2517a2ad1d9323b3e411223c85299fda9ef95006b15c79b181df25a28811",
+    "expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+    "expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+    "expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "expiry_replay/workflow.py": "6c1930ae66b7ee04b2eb30e85bf90748ccfc2f8b805e1aa8d5f74a63e888cbc3"
+  },
+  "kind": "Prompt-fill re-test, exposed expiry afternoons, one lot, separate daily books",
+  "lanes": [
+    "PROMPT",
+    "HARD_CEILING"
+  ],
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "settings": {
+    "allowance": 1000000,
+    "cooldown": 60,
+    "delay": 0,
+    "exit_same_receipt_batch": false,
+    "fill_mode": "ttl",
+    "hold": 480,
+    "max_intents": 6,
+    "opening": 3000000,
+    "sale_mode": "whole",
+    "sizing": "one",
+    "stop_percent": 35,
+    "target_percent": 50,
+    "ttl": 60
+  },
+  "sides": [
+    "CHOSEN",
+    "OPPOSITE"
+  ],
+  "ticks": [
+    1,
+    10,
+    20,
+    40
+  ],
+  "verdict": {
+    "lane": "PROMPT",
+    "minimum_dates": 3,
+    "minimum_trades": 10,
+    "rule": "net>0, each calendar year of the panel net>0, net without best two days>0",
+    "side": "CHOSEN",
+    "ticks": 20
+  }
+}
