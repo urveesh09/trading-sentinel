@@ -1,0 +1,3708 @@
+{
+  "clock_ledger_sha256": "1112e30b9695ed21af4980853045906f696f4f0b0821e00339f7eda77969dc35",
+  "gap": "Source input conditions can be combined. The predecessor did not retain all failed admission predicates per candidate timestamp.",
+  "indices": {
+    "NIFTY": {
+      "archived_reachability_at_zero_extra_minutes": {
+        "adverse": {
+          "100": {
+            "ABSENT_SOURCE": 146,
+            "CAPTURED_ON_NATIVE_TRANCHE": 2,
+            "CLOSED_BEFORE_OBSERVED_TARGET": 1,
+            "EXPRESSION_OR_SIZE": 1,
+            "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 5,
+            "WRONG_SIDE": 3
+          },
+          "20": {
+            "ABSENT_SOURCE": 495,
+            "CAPTURED_ON_NATIVE_TRANCHE": 3,
+            "EXPRESSION_OR_SIZE": 1,
+            "LATE_THESIS": 3,
+            "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 6,
+            "WRONG_SIDE": 10
+          },
+          "50": {
+            "ABSENT_SOURCE": 283,
+            "CAPTURED_ON_NATIVE_TRANCHE": 3,
+            "EXPRESSION_OR_SIZE": 1,
+            "LATE_THESIS": 2,
+            "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 3,
+            "WRONG_SIDE": 7
+          }
+        },
+        "ordinary": {
+          "100": {
+            "ABSENT_SOURCE": 166,
+            "CAPTURED_ON_NATIVE_TRANCHE": 2,
+            "CLOSED_BEFORE_OBSERVED_TARGET": 1,
+            "EXPRESSION_OR_SIZE": 1,
+            "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 5,
+            "WRONG_SIDE": 3
+          },
+          "20": {
+            "ABSENT_SOURCE": 558,
+            "CAPTURED_ON_NATIVE_TRANCHE": 3,
+            "EXPRESSION_OR_SIZE": 2,
+            "LATE_THESIS": 5,
+            "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 5,
+            "WRONG_SIDE": 12
+          },
+          "50": {
+            "ABSENT_SOURCE": 295,
+            "CAPTURED_ON_NATIVE_TRANCHE": 3,
+            "EXPRESSION_OR_SIZE": 1,
+            "LATE_THESIS": 4,
+            "NATIVE_ENTRY_REFUSED_OR_UNFILLED": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 3,
+            "WRONG_SIDE": 9
+          }
+        }
+      },
+      "dates": 76,
+      "full_clock_rows": 9120,
+      "native_loss_identity": {
+        "adverse": {
+          "EXTRINSIC_LOSS_WITHOUT_INTRINSIC_GAIN": 1,
+          "UNKNOWN_EXACT_MODEL_CLOCK_OR_TRADE_OPEN": 6,
+          "UNKNOWN_NATIVE_COVERAGE": 3
+        },
+        "ordinary": {
+          "EXTRINSIC_LOSS_WITHOUT_INTRINSIC_GAIN": 2,
+          "UNKNOWN_EXACT_MODEL_CLOCK_OR_TRADE_OPEN": 6,
+          "UNKNOWN_NATIVE_COVERAGE": 3
+        }
+      },
+      "observed_flags": {
+        "EARLY_BASE_SIGNAL_ABSENT": 2065,
+        "LATE_BASE_SIGNAL_ABSENT": 2271,
+        "LATE_FUTURES_PROOF|ORIGINAL_EXPRESSION_REFUSED": 2,
+        "ORIGINAL_EXPRESSION_REFUSED": 2,
+        "PRIOR_OI_MAGNITUDE_OR_SIDE": 2,
+        "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 21,
+        "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 4748,
+        "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|ORIGINAL_EXPRESSION_REFUSED": 1
+      },
+      "original_expressions": 20,
+      "per_day": {
+        "2024-10-03": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2024-10-17": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2024-10-31": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 2,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 88
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2024-11-14": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2024-11-28": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2024-12-12": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2024-12-26": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-01-09": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-01-23": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-02-06": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 29,
+            "ORIGINAL_EXPRESSION_REFUSED": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "THESIS_WITHOUT_ORIGINAL_EXPRESSION",
+            "ordinary": "THESIS_WITHOUT_ORIGINAL_EXPRESSION"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-02-20": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-03-06": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 29,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-03-06-22550-CE",
+                "decision_minute": 882,
+                "execution_open_minute": 882,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-03-06-22550-CE",
+                "decision_minute": 886,
+                "execution_open_minute": 886,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-03-06-22550-CE",
+                "decision_minute": 882,
+                "execution_open_minute": 882,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-03-06-22550-CE",
+                "decision_minute": 886,
+                "execution_open_minute": 886,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-03-20": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-04-03": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-04-17": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 29,
+            "LATE_FUTURES_PROOF|ORIGINAL_EXPRESSION_REFUSED": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "LIMIT_OR_CAPACITY_NONFILL",
+            "ordinary": "LIMIT_OR_CAPACITY_NONFILL"
+          },
+          "theses": 2,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-04-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-05-15": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-05-29": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-06-12": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 2,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 88
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 818,
+                "execution_open_minute": 818,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 826,
+                "execution_open_minute": 826,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 829,
+                "execution_open_minute": 829,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 830,
+                "execution_open_minute": 830,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 830,
+                "execution_open_minute": 830,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 830,
+                "execution_open_minute": 830,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 818,
+                "execution_open_minute": 818,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 826,
+                "execution_open_minute": 826,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 829,
+                "execution_open_minute": 829,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 830,
+                "execution_open_minute": 830,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 830,
+                "execution_open_minute": 830,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-06-12-24850-PE",
+                "decision_minute": 830,
+                "execution_open_minute": 830,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-06-26": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-07-10": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-07-24": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-08-07": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 2,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 88
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 849,
+                "execution_open_minute": 849,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 857,
+                "execution_open_minute": 857,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 858,
+                "execution_open_minute": 858,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 849,
+                "execution_open_minute": 849,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 857,
+                "execution_open_minute": 857,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 858,
+                "execution_open_minute": 858,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-08-07-24450-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-08-21": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-02": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 2,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 2,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 88
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 2,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 840,
+                "execution_open_minute": 840,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 843,
+                "execution_open_minute": 843,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 844,
+                "execution_open_minute": 844,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 848,
+                "execution_open_minute": 848,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 848,
+                "execution_open_minute": 848,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 848,
+                "execution_open_minute": 848,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 840,
+                "execution_open_minute": 840,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 843,
+                "execution_open_minute": 843,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 844,
+                "execution_open_minute": 844,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 847,
+                "execution_open_minute": 847,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 847,
+                "execution_open_minute": 847,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-09-02-24550-PE",
+                "decision_minute": 847,
+                "execution_open_minute": 847,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-16": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-14": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-28": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-11-11": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 3,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 3,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 87
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 3,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-11-11-25650-CE",
+                "decision_minute": 804,
+                "execution_open_minute": 804,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-11-11-25650-CE",
+                "decision_minute": 816,
+                "execution_open_minute": 816,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C2",
+                "contract": "NIFTY-2025-11-11-25700-CE",
+                "decision_minute": 834,
+                "execution_open_minute": 834,
+                "side": "BUY",
+                "tranche": "C2:0"
+              },
+              {
+                "campaign": "C2",
+                "contract": "NIFTY-2025-11-11-25700-CE",
+                "decision_minute": 837,
+                "execution_open_minute": 837,
+                "side": "SELL",
+                "tranche": "C2:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-11-11-25650-CE",
+                "decision_minute": 804,
+                "execution_open_minute": 804,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-11-11-25650-CE",
+                "decision_minute": 816,
+                "execution_open_minute": 816,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C2",
+                "contract": "NIFTY-2025-11-11-25700-CE",
+                "decision_minute": 834,
+                "execution_open_minute": 834,
+                "side": "BUY",
+                "tranche": "C2:0"
+              },
+              {
+                "campaign": "C2",
+                "contract": "NIFTY-2025-11-11-25700-CE",
+                "decision_minute": 837,
+                "execution_open_minute": 837,
+                "side": "SELL",
+                "tranche": "C2:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-11-25": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-12-09": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 29,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-12-09-25800-PE",
+                "decision_minute": 870,
+                "execution_open_minute": 870,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-12-09-25800-PE",
+                "decision_minute": 878,
+                "execution_open_minute": 878,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-12-09-25800-PE",
+                "decision_minute": 870,
+                "execution_open_minute": 870,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2025-12-09-25800-PE",
+                "decision_minute": 878,
+                "execution_open_minute": 878,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-12-23": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-06": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-13": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-20": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-27": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-03": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-10": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-17": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 28,
+            "LATE_FUTURES_PROOF|ORIGINAL_EXPRESSION_REFUSED": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 2,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-02-17-25650-PE",
+                "decision_minute": 872,
+                "execution_open_minute": 872,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-02-17-25650-PE",
+                "decision_minute": 873,
+                "execution_open_minute": 873,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-02-17-25650-PE",
+                "decision_minute": 872,
+                "execution_open_minute": 872,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-02-17-25650-PE",
+                "decision_minute": 873,
+                "execution_open_minute": 873,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-24": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "LIMIT_OR_CAPACITY_NONFILL",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-02-24-25500-CE",
+                "decision_minute": 859,
+                "execution_open_minute": 859,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-02-24-25500-CE",
+                "decision_minute": 864,
+                "execution_open_minute": 864,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-02": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 2,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 2,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 87,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|ORIGINAL_EXPRESSION_REFUSED": 1
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 3,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 850,
+                "execution_open_minute": 850,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 853,
+                "execution_open_minute": 853,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 855,
+                "execution_open_minute": 855,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 856,
+                "execution_open_minute": 856,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 856,
+                "execution_open_minute": 856,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 856,
+                "execution_open_minute": 856,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 850,
+                "execution_open_minute": 850,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 853,
+                "execution_open_minute": 853,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 855,
+                "execution_open_minute": 855,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 856,
+                "execution_open_minute": 856,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 856,
+                "execution_open_minute": 856,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-03-02-24850-CE",
+                "decision_minute": 856,
+                "execution_open_minute": 856,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-10": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-17": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-24": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-07": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-07-23200-CE",
+                "decision_minute": 817,
+                "execution_open_minute": 817,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-07-23200-CE",
+                "decision_minute": 829,
+                "execution_open_minute": 829,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-07-23200-CE",
+                "decision_minute": 817,
+                "execution_open_minute": 817,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-07-23200-CE",
+                "decision_minute": 829,
+                "execution_open_minute": 829,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-13": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-21": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 29,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT": 1,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 89
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-21-24500-PE",
+                "decision_minute": 883,
+                "execution_open_minute": 883,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-21-24500-PE",
+                "decision_minute": 888,
+                "execution_open_minute": 888,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-21-24500-PE",
+                "decision_minute": 883,
+                "execution_open_minute": 883,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-04-21-24500-PE",
+                "decision_minute": 888,
+                "execution_open_minute": 888,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-28": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-05": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-12": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-19": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PROTECTED_PRIOR_OI_STATE_NOT_REBUILT|EARLY_BASE_SIGNAL_ABSENT": 90
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-26": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 28,
+            "ORIGINAL_EXPRESSION_REFUSED": 1
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 2,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-05-26-23850-PE",
+                "decision_minute": 881,
+                "execution_open_minute": 881,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-05-26-23850-PE",
+                "decision_minute": 883,
+                "execution_open_minute": 883,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-05-26-23850-PE",
+                "decision_minute": 881,
+                "execution_open_minute": 881,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-05-26-23850-PE",
+                "decision_minute": 883,
+                "execution_open_minute": 883,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-02": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-09": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-16": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-23": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-07": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-14": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-21": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-28": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-04": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 89,
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PRIOR_OI_MAGNITUDE_OR_SIDE": 1
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-11": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-18": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-25": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-01": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 89,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-09-01-23950-PE",
+                "decision_minute": 836,
+                "execution_open_minute": 836,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-09-01-23950-PE",
+                "decision_minute": 838,
+                "execution_open_minute": 838,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-09-01-23950-PE",
+                "decision_minute": 836,
+                "execution_open_minute": 836,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-09-01-23950-PE",
+                "decision_minute": 838,
+                "execution_open_minute": 838,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-08": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-15": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-22": {
+          "eligible_minutes": 120,
+          "native": "SUPPORTED",
+          "original_expressions": 2,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 88,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 2,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C2",
+                "contract": "NIFTY-2026-09-22-23500-CE",
+                "decision_minute": 861,
+                "execution_open_minute": 861,
+                "side": "BUY",
+                "tranche": "C2:0"
+              },
+              {
+                "campaign": "C2",
+                "contract": "NIFTY-2026-09-22-23500-CE",
+                "decision_minute": 873,
+                "execution_open_minute": 873,
+                "side": "SELL",
+                "tranche": "C2:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-09-22-23500-CE",
+                "decision_minute": 858,
+                "execution_open_minute": 858,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "NIFTY-2026-09-22-23500-CE",
+                "decision_minute": 870,
+                "execution_open_minute": 870,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-29": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 89,
+            "LATE_BASE_SIGNAL_ABSENT": 30,
+            "PRIOR_OI_MAGNITUDE_OR_SIDE": 1
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-10-06": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-10-13": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-10-19": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-10-27": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {
+            "EARLY_BASE_SIGNAL_ABSENT": 90,
+            "LATE_BASE_SIGNAL_ABSENT": 30
+          },
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        }
+      },
+      "source_theses": 25,
+      "stages": {
+        "adverse": {
+          "FUNDED": 13,
+          "LIMIT_OR_CAPACITY_NONFILL": 2,
+          "NO_OBSERVED_THESIS": 60,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 1
+        },
+        "ordinary": {
+          "FUNDED": 14,
+          "LIMIT_OR_CAPACITY_NONFILL": 1,
+          "NO_OBSERVED_THESIS": 60,
+          "THESIS_WITHOUT_ORIGINAL_EXPRESSION": 1
+        }
+      },
+      "warm_clock_rows": 9120
+    },
+    "SENSEX": {
+      "archived_reachability_at_zero_extra_minutes": {
+        "adverse": {
+          "100": {
+            "ABSENT_SOURCE": 124,
+            "EXPRESSION_OR_SIZE": 2,
+            "LATE_THESIS": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 2
+          },
+          "20": {
+            "ABSENT_SOURCE": 386,
+            "EXPRESSION_OR_SIZE": 2,
+            "LATE_THESIS": 2,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 2
+          },
+          "50": {
+            "ABSENT_SOURCE": 202,
+            "EXPRESSION_OR_SIZE": 2,
+            "LATE_THESIS": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 2
+          }
+        },
+        "ordinary": {
+          "100": {
+            "ABSENT_SOURCE": 129,
+            "EXPRESSION_OR_SIZE": 3,
+            "LATE_THESIS": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 1
+          },
+          "20": {
+            "ABSENT_SOURCE": 418,
+            "EXPRESSION_OR_SIZE": 3,
+            "LATE_THESIS": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 2,
+            "WRONG_SIDE": 1
+          },
+          "50": {
+            "ABSENT_SOURCE": 217,
+            "EXPRESSION_OR_SIZE": 3,
+            "LATE_THESIS": 1,
+            "SOURCE_OUTSIDE_QUALIFYING_CLOCKS": 1,
+            "WRONG_SIDE": 1
+          }
+        }
+      },
+      "dates": 63,
+      "full_clock_rows": 7560,
+      "native_loss_identity": {
+        "adverse": {
+          "UNKNOWN_NATIVE_COVERAGE": 2
+        },
+        "ordinary": {
+          "UNKNOWN_NATIVE_COVERAGE": 2
+        }
+      },
+      "observed_flags": {
+        "ORIGINAL_EXPRESSION_REFUSED": 1
+      },
+      "original_expressions": 6,
+      "per_day": {
+        "2025-07-29": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-08-05": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-08-12": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-08-19": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-08-19-81600-PE",
+                "decision_minute": 886,
+                "execution_open_minute": 886,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-08-19-81600-PE",
+                "decision_minute": 887,
+                "execution_open_minute": 887,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-08-19-81600-PE",
+                "decision_minute": 886,
+                "execution_open_minute": 886,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-08-19-81600-PE",
+                "decision_minute": 887,
+                "execution_open_minute": 887,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-08-26": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-04": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-11": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-18": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-09-25": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {
+            "ORIGINAL_EXPRESSION_REFUSED": 1
+          },
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 2,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "decision_minute": 892,
+                "execution_open_minute": 892,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "decision_minute": 910,
+                "execution_open_minute": 910,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "decision_minute": 892,
+                "execution_open_minute": 892,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-09-25-81300-PE",
+                "decision_minute": 910,
+                "execution_open_minute": 910,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-01": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-09": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 877,
+                "execution_open_minute": 877,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 882,
+                "execution_open_minute": 882,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 883,
+                "execution_open_minute": 883,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 913,
+                "execution_open_minute": 913,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 913,
+                "execution_open_minute": 913,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 913,
+                "execution_open_minute": 913,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 877,
+                "execution_open_minute": 877,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-10-09-82000-CE",
+                "decision_minute": 882,
+                "execution_open_minute": 882,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-16": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-23": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-10-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-11-06": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-11-13": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-11-20": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-11-27": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-12-04": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "decision_minute": 893,
+                "execution_open_minute": 893,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "decision_minute": 909,
+                "execution_open_minute": 909,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "decision_minute": 893,
+                "execution_open_minute": 893,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2025-12-04-85200-CE",
+                "decision_minute": 909,
+                "execution_open_minute": 909,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2025-12-11": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-12-18": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2025-12-24": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-01": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-01-01-85300-PE",
+                "decision_minute": 877,
+                "execution_open_minute": 877,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-01-01-85300-PE",
+                "decision_minute": 901,
+                "execution_open_minute": 901,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-01-01-85300-PE",
+                "decision_minute": 877,
+                "execution_open_minute": 877,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-01-01-85300-PE",
+                "decision_minute": 901,
+                "execution_open_minute": 901,
+                "side": "SELL",
+                "tranche": "C1:0"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-08": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-14": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-22": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-01-29": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-05": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-12": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-19": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-02-26": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-05": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-12": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-19": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-03-25": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-02": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-09": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-16": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-23": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-04-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-07": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-14": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-21": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-05-27": {
+          "eligible_minutes": 120,
+          "native": "NO_INDEPENDENT_NATIVE_INDEX_OR_OPTIONS",
+          "original_expressions": 1,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "FUNDED",
+            "ordinary": "FUNDED"
+          },
+          "theses": 1,
+          "transitions": {
+            "adverse": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 868,
+                "execution_open_minute": 868,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 870,
+                "execution_open_minute": 870,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 872,
+                "execution_open_minute": 872,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 891,
+                "execution_open_minute": 891,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 891,
+                "execution_open_minute": 891,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 891,
+                "execution_open_minute": 891,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ],
+            "ordinary": [
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 868,
+                "execution_open_minute": 868,
+                "side": "BUY",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 870,
+                "execution_open_minute": 870,
+                "side": "BUY",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 872,
+                "execution_open_minute": 872,
+                "side": "BUY",
+                "tranche": "C1:2"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 891,
+                "execution_open_minute": 891,
+                "side": "SELL",
+                "tranche": "C1:0"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 891,
+                "execution_open_minute": 891,
+                "side": "SELL",
+                "tranche": "C1:1"
+              },
+              {
+                "campaign": "C1",
+                "contract": "SENSEX-2026-05-27-75900-PE",
+                "decision_minute": 891,
+                "execution_open_minute": 891,
+                "side": "SELL",
+                "tranche": "C1:2"
+              }
+            ]
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-04": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-11": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-18": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-06-25": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-02": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-09": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-16": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-23": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-07-30": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-06": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-13": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-20": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-08-27": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-03": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-10": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-17": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-09-24": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-10-01": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        },
+        "2026-10-08": {
+          "eligible_minutes": 120,
+          "native": "NO_FUNDED_CAMPAIGN",
+          "original_expressions": 0,
+          "simultaneous_flags": {},
+          "stages": {
+            "adverse": "NO_OBSERVED_THESIS",
+            "ordinary": "NO_OBSERVED_THESIS"
+          },
+          "theses": 0,
+          "transitions": {
+            "adverse": [],
+            "ordinary": []
+          },
+          "warm_minutes": 120
+        }
+      },
+      "source_theses": 7,
+      "stages": {
+        "adverse": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        },
+        "ordinary": {
+          "FUNDED": 6,
+          "NO_OBSERVED_THESIS": 57
+        }
+      },
+      "warm_clock_rows": 7560
+    }
+  },
+  "scope": "Existing protected-calendar P21 thesis and funded lifecycle diagnostic. No new order."
+}

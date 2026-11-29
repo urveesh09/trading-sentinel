@@ -1,3 +1,8 @@
+<!-- EN585_FUNNEL_RESULT -->
+## EN585 completed P21 funnel and loss attribution
+
+The [EN585 receipt](research/simulation/2026-11-29-expiry-en584/EN585.md) covers 16,680 eligible clocks. Most inactivity is before original selection. Exact independent native matching supports only a few funded-loss decompositions; incomplete paths remain unknown.
+
 <!-- EN584_MATCHED_RESULT -->
 ## EN584 completed source benchmark
 
