@@ -1,0 +1,42 @@
+{
+  "absent": {
+    "E03.2_OPERATIONAL": "Exact offline identity unavailable"
+  },
+  "books": {
+    "EN527-Q": {
+      "fidelity": "Q received-depth proxy",
+      "file": "docs/research/simulation/2026-11-28-expiry-en553/entry-freeze.json",
+      "policy": "plain retest, base fees, one lot, C0, .25s/3s; independent session wallet",
+      "sha256": "f9fb996d7501c651ef2c9c3f098c037bd742f807c85ffa32ff3236b41dd60249"
+    },
+    "P21-10K": {
+      "fidelity": "M dated-cost owner-budget proxy",
+      "file": "docs/research/simulation/2026-11-28-expiry-en516/budget-v3-freeze.json",
+      "policy": "full_remaining; actual picker and paid adds, continuous FIFO wallet and sweep",
+      "sha256": "1f7d53c886da91565a074d8703b6effc3e572c2709b47421977bf9a3416ce5c2"
+    },
+    "P21-LEGACY": {
+      "fidelity": "M dated-cost exact proxy",
+      "file": "docs/research/simulation/2026-11-27-expiry-en501/economics-v2-freeze.json",
+      "policy": "native management, original adds, continuous legacy floor and sweep",
+      "sha256": "343d03c408ed66454819339cb6072c4f749a60a76f29f05a5dcca432f4709426"
+    }
+  },
+  "calendar": "Chronological official input roster with each listed book present; missing is unknown",
+  "economic_funded_expiries": 20,
+  "files": {
+    "docs/research/simulation/2026-11-27-expiry-en501/economics-v2-freeze.json": "343d03c408ed66454819339cb6072c4f749a60a76f29f05a5dcca432f4709426",
+    "docs/research/simulation/2026-11-28-expiry-en516/budget-v3-freeze.json": "1f7d53c886da91565a074d8703b6effc3e572c2709b47421977bf9a3416ce5c2",
+    "docs/research/simulation/2026-11-28-expiry-en553/entry-freeze.json": "f9fb996d7501c651ef2c9c3f098c037bd742f807c85ffa32ff3236b41dd60249",
+    "docs/research/simulation/2026-11-29-expiry-en584/archives.py": "34759e5ae692012194117989c16a5abf3241902707f9904665335f0988555f00",
+    "docs/research/simulation/2026-11-29-expiry-en584/forward.py": "2e2378a996f971f983b9763e661fe1fbff78dbf5b0b5310974ba20fb184f1789",
+    "docs/research/simulation/expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3"
+  },
+  "lanes": [
+    "ordinary",
+    "adverse"
+  ],
+  "mechanics_expiries": 10,
+  "opening": "Strictly later IST session than the first commit of this executable freeze",
+  "primary": "P21-10K"
+}

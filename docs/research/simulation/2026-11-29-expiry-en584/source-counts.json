@@ -1,0 +1,4518 @@
+{
+  "indices": {
+    "NIFTY": {
+      "branches": {
+        "EARLY": 3,
+        "LATE": 9
+      },
+      "dates": {
+        "2024-10-03": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2024-10-17": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2024-10-31": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [
+            [
+              829,
+              1
+            ],
+            [
+              844,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2024-11-14": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2024-11-28": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2024-12-12": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2024-12-26": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 25,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-01-09": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-01-23": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-02-06": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              808,
+              1
+            ],
+            [
+              882,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 882,
+              "full_contract": null,
+              "full_limit": null,
+              "legacy_contract": null,
+              "legacy_limit": null,
+              "side": 1
+            }
+          ]
+        },
+        "2025-02-20": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-03-06": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              882,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 882,
+              "full_contract": "NIFTY-2025-03-06-22550-CE",
+              "full_limit": 9.15,
+              "legacy_contract": "NIFTY-2025-03-06-22550-CE",
+              "legacy_limit": 9.15,
+              "side": 1
+            }
+          ]
+        },
+        "2025-03-20": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-04-03": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-04-17": {
+          "arch_early_theses": 1,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              833,
+              1
+            ],
+            [
+              880,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 880,
+              "full_contract": null,
+              "full_limit": null,
+              "legacy_contract": null,
+              "legacy_limit": null,
+              "side": 1
+            }
+          ]
+        },
+        "2025-04-30": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-05-15": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-05-29": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-06-12": {
+          "arch_early_theses": 1,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              793,
+              1
+            ],
+            [
+              818,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-06-26": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-07-10": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-07-24": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-08-07": {
+          "arch_early_theses": 1,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              797,
+              -1
+            ],
+            [
+              849,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-08-21": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              868,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-09-02": {
+          "arch_early_theses": 2,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              840,
+              -1
+            ],
+            [
+              843,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-09-16": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-09-30": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-10-14": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              809,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-10-28": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-11-11": {
+          "arch_early_theses": 3,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              804,
+              1
+            ],
+            [
+              805,
+              1
+            ],
+            [
+              834,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-11-25": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              868,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2025-12-09": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [
+            [
+              870,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 870,
+              "full_contract": "NIFTY-2025-12-09-25800-PE",
+              "full_limit": 16.3,
+              "legacy_contract": "NIFTY-2025-12-09-25800-PE",
+              "legacy_limit": 16.15,
+              "side": -1
+            }
+          ]
+        },
+        "2025-12-23": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 60,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 150,
+              "warm": 150
+            }
+          },
+          "dated_lot": 75,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-01-06": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-01-13": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-01-20": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-01-27": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-02-03": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-02-10": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-02-17": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              872,
+              -1
+            ],
+            [
+              883,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 872,
+              "full_contract": "NIFTY-2026-02-17-25650-PE",
+              "full_limit": 13.7,
+              "legacy_contract": "NIFTY-2026-02-17-25650-PE",
+              "legacy_limit": 13.7,
+              "side": -1
+            },
+            {
+              "branch": "LATE",
+              "clock": 883,
+              "full_contract": null,
+              "full_limit": null,
+              "legacy_contract": null,
+              "legacy_limit": null,
+              "side": 1
+            }
+          ]
+        },
+        "2026-02-24": {
+          "arch_early_theses": 1,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              859,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-03-02": {
+          "arch_early_theses": 3,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              841,
+              -1
+            ],
+            [
+              850,
+              1
+            ],
+            [
+              851,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-03-10": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-03-17": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-03-24": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-03-30": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-04-07": {
+          "arch_early_theses": 1,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              817,
+              1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-04-13": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-04-21": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              836,
+              1
+            ],
+            [
+              883,
+              -1
+            ]
+          ],
+          "exact_p21": false,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 883,
+              "full_contract": "NIFTY-2026-04-21-24500-PE",
+              "full_limit": 5.95,
+              "legacy_contract": "NIFTY-2026-04-21-24500-PE",
+              "legacy_limit": 5.95,
+              "side": -1
+            }
+          ]
+        },
+        "2026-04-28": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-05-05": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-05-12": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-05-19": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": false,
+          "p21": []
+        },
+        "2026-05-26": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              881,
+              -1
+            ],
+            [
+              885,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "LATE",
+              "clock": 881,
+              "full_contract": "NIFTY-2026-05-26-23850-PE",
+              "full_limit": 5.8,
+              "legacy_contract": "NIFTY-2026-05-26-23850-PE",
+              "legacy_limit": 5.8,
+              "side": -1
+            },
+            {
+              "branch": "LATE",
+              "clock": 885,
+              "full_contract": null,
+              "full_limit": null,
+              "legacy_contract": null,
+              "legacy_limit": null,
+              "side": -1
+            }
+          ]
+        },
+        "2026-06-02": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-09": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-16": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-23": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-30": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-07": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-14": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-21": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-28": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-04": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              816,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-11": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-18": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-25": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-01": {
+          "arch_early_theses": 1,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              836,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "EARLY",
+              "clock": 836,
+              "full_contract": "NIFTY-2026-09-01-23950-PE",
+              "full_limit": 18.8,
+              "legacy_contract": "NIFTY-2026-09-01-23950-PE",
+              "legacy_limit": 18.65,
+              "side": -1
+            }
+          ]
+        },
+        "2026-09-08": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-15": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              859,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-22": {
+          "arch_early_theses": 2,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              858,
+              1
+            ],
+            [
+              861,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "EARLY",
+              "clock": 858,
+              "full_contract": "NIFTY-2026-09-22-23500-CE",
+              "full_limit": 10.4,
+              "legacy_contract": "NIFTY-2026-09-22-23500-CE",
+              "legacy_limit": 10.4,
+              "side": 1
+            },
+            {
+              "branch": "EARLY",
+              "clock": 861,
+              "full_contract": "NIFTY-2026-09-22-23500-CE",
+              "full_limit": 11.55,
+              "legacy_contract": "NIFTY-2026-09-22-23500-CE",
+              "legacy_limit": 11.55,
+              "side": 1
+            }
+          ]
+        },
+        "2026-09-29": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [
+            [
+              831,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-10-06": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-10-13": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-10-19": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-10-27": {
+          "arch_early_theses": 0,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 65,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        }
+      },
+      "original_full_expressions": {
+        "EARLY": 3,
+        "LATE": 5
+      }
+    },
+    "SENSEX": {
+      "branches": {
+        "CROSS": 7
+      },
+      "dates": {
+        "2025-07-29": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-08-05": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-08-12": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-08-19": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "CROSS",
+              "clock": 886,
+              "full_contract": "SENSEX-2025-08-19-81600-PE",
+              "full_limit": 58.25,
+              "legacy_contract": "SENSEX-2025-08-19-81600-PE",
+              "legacy_limit": 58.25,
+              "side": -1
+            }
+          ]
+        },
+        "2025-08-26": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              856,
+              -1
+            ],
+            [
+              860,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-09-04": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-09-11": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-09-18": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-09-25": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "CROSS",
+              "clock": 881,
+              "full_contract": "SENSEX-2025-09-25-81400-PE",
+              "full_limit": 63.55,
+              "legacy_contract": "SENSEX-2025-09-25-81400-PE",
+              "legacy_limit": 63.55,
+              "side": -1
+            },
+            {
+              "branch": "CROSS",
+              "clock": 892,
+              "full_contract": "SENSEX-2025-09-25-81300-PE",
+              "full_limit": 46.85,
+              "legacy_contract": "SENSEX-2025-09-25-81300-PE",
+              "legacy_limit": 46.85,
+              "side": -1
+            }
+          ]
+        },
+        "2025-10-01": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-10-09": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "CROSS",
+              "clock": 877,
+              "full_contract": "SENSEX-2025-10-09-82000-CE",
+              "full_limit": 59.3,
+              "legacy_contract": "SENSEX-2025-10-09-82000-CE",
+              "legacy_limit": 59.3,
+              "side": 1
+            }
+          ]
+        },
+        "2025-10-16": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 115
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-10-23": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-10-30": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              896,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-11-06": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-11-13": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              833,
+              -1
+            ],
+            [
+              836,
+              -1
+            ],
+            [
+              845,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-11-20": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-11-27": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-12-04": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "CROSS",
+              "clock": 893,
+              "full_contract": "SENSEX-2025-12-04-85200-CE",
+              "full_limit": 59.95,
+              "legacy_contract": "SENSEX-2025-12-04-85200-CE",
+              "legacy_limit": 59.95,
+              "side": 1
+            }
+          ]
+        },
+        "2025-12-11": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-12-18": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2025-12-24": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-01-01": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "CROSS",
+              "clock": 877,
+              "full_contract": "SENSEX-2026-01-01-85300-PE",
+              "full_limit": 54.15,
+              "legacy_contract": "SENSEX-2026-01-01-85300-PE",
+              "legacy_limit": 54.15,
+              "side": -1
+            }
+          ]
+        },
+        "2026-01-08": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-01-14": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-01-22": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              780,
+              -1
+            ],
+            [
+              877,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-01-29": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-02-05": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-02-12": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-02-19": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              843,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-02-26": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-03-05": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              886,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-03-12": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              809,
+              1
+            ],
+            [
+              814,
+              1
+            ],
+            [
+              891,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-03-19": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-03-25": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-04-02": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-04-09": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-04-16": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-04-23": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-04-30": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              883,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-05-07": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-05-14": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-05-21": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              822,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-05-27": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              802,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": [
+            {
+              "branch": "CROSS",
+              "clock": 868,
+              "full_contract": "SENSEX-2026-05-27-75900-PE",
+              "full_limit": 57.25,
+              "legacy_contract": "SENSEX-2026-05-27-75900-PE",
+              "legacy_limit": 57.25,
+              "side": -1
+            }
+          ]
+        },
+        "2026-06-04": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-11": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-18": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-06-25": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              860,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-02": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-09": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-16": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-23": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-07-30": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-06": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-13": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-20": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-08-27": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-03": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-10": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-17": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              814,
+              -1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-09-24": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-10-01": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [
+            [
+              789,
+              1
+            ],
+            [
+              854,
+              1
+            ]
+          ],
+          "exact_p21": true,
+          "p21": []
+        },
+        "2026-10-08": {
+          "arch_early_theses": null,
+          "coverage": {
+            "early": {
+              "expected": 90,
+              "option_minutes": 90,
+              "warm": 90
+            },
+            "late": {
+              "expected": 30,
+              "option_minutes": 30,
+              "warm": 30
+            },
+            "midday": {
+              "expected": 60,
+              "option_minutes": 59,
+              "warm": 60
+            },
+            "morning": {
+              "expected": 150,
+              "option_minutes": 0,
+              "warm": 150
+            }
+          },
+          "dated_lot": 20,
+          "e032": [],
+          "exact_p21": true,
+          "p21": []
+        }
+      },
+      "original_full_expressions": {
+        "CROSS": 7
+      }
+    }
+  },
+  "original_inputs": {
+    "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-03-expiry-e02\\_local\\2024.sqlite": "ac38844416ccdebb1223f01e44fead2d94bc668253d5364d0eb524e792250009",
+    "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-03-expiry-e02\\_local\\2025.sqlite": "32cc03107ecc20625bf1bfad7c5f48358f98bddb12e3c00664d32246a98dfae1",
+    "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-17-expiry-en\\_local\\exam2026.sqlite": "5ba416041cddec916392fc30a3ce2f592bfd8c5bc29a6c99844ae3e80b34cdc0"
+  },
+  "original_oi_inputs": {
+    "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-02-expiry-e02\\_local\\data.sqlite": "ded2fbbb116ad5353f0d95e437dc31668aeb56e052fe5a9d443e7235bde4cb7b",
+    "C:\\Users\\Urveesh\\Desktop\\trading-sentinel\\docs\\research\\simulation\\2026-11-17-expiry-en\\_local\\exam2026.sqlite": "5ba416041cddec916392fc30a3ce2f592bfd8c5bc29a6c99844ae3e80b34cdc0"
+  },
+  "production_signal_sha256": "fcc24174ecf7746ea55aad6a2ef1e78bf24eed1089220a61d591a4052420ad47",
+  "scope": "Affirmatively exposed common minute dates; seal trumps old exposure labels"
+}

@@ -1,3 +1,8 @@
+<!-- EN584_MATCHED_FREEZE -->
+## EN584 matched benchmark freeze
+
+The guarded minute count and shared-engine one-lot comparison are frozen in the [Dev study](research/simulation/2026-11-29-expiry-en584/PLAN.md). NIFTY meets the actionable count gate. SENSEX has seven P21 episodes. The separate forward scoreboard is registered from this commit date.
+
 <!-- EN584_ENGINE_SEAL -->
 ## EN584 protected expiry evidence
 

@@ -1,0 +1,3790 @@
+{
+  "NIFTY": {
+    "ready": true,
+    "sessions": {
+      "2024-10-03": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "abbd415affa074c9eb1c878ef23b9c2ad2c6e003f5e8b5565bb764ee4fa9648c",
+        "disposition": "COVERED"
+      },
+      "2024-10-17": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "fb448d3040492feebde1510e76936c69d155a9b7827cd59c1a5711e2b189d45c",
+        "disposition": "COVERED"
+      },
+      "2024-10-31": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                49740,
+                1
+              ],
+              [
+                50640,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                49740,
+                1
+              ],
+              [
+                50640,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              49740,
+              1
+            ],
+            [
+              50640,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "c4df14bf49e854ed11a33d4373d457d444780eb77bbf483a90d692098ae9b049",
+        "disposition": "COVERED"
+      },
+      "2024-11-14": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "ae01d385e2d2a827fce0f9345f10d9efc55c23fb1c76fb36ce97395488a10875",
+        "disposition": "COVERED"
+      },
+      "2024-11-28": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "ccda3cad1e80953d606df6b3fe9d5d034f49c3601ac60d4538d1116ba11603ae",
+        "disposition": "COVERED"
+      },
+      "2024-12-12": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "5eb0ac08c7adf9cfc74b8226f0d73cb8a16f36941b0e02d74def768418eb067d",
+        "disposition": "COVERED"
+      },
+      "2024-12-26": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "e07ed3df09cc4dbef3e43d26352893fc51220b829af8cfbaf6df2a933f38400a",
+        "disposition": "COVERED"
+      },
+      "2025-01-09": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "f8fc85f05043db55f402537e2aec8bbe247553a0dc1df99970517e632d0b6a9f",
+        "disposition": "COVERED"
+      },
+      "2025-01-23": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "12d0a201fb3fdcef964f513089a323108f73de9c52b772a30a57454a190eaee1",
+        "disposition": "COVERED"
+      },
+      "2025-02-06": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48480,
+                1
+              ],
+              [
+                52920,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52920,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48480,
+                1
+              ],
+              [
+                52920,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52920,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48480,
+              1
+            ],
+            [
+              52920,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52920,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "df8de538eae932e98fc1406e0c0b73820cffbe62b8892cabb51fe8d881e20198",
+        "disposition": "COVERED"
+      },
+      "2025-02-20": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "9ca4517ffc9ae83f175cec2e01eea7b704cfce74c1fc7dd080664c9136314607",
+        "disposition": "COVERED"
+      },
+      "2025-03-06": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52920,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52920,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52920,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52920,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52920,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52920,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "ba4979185e487150a09bd3c4ec92b6c2f8d2c0da585f4e11df055e7d8acda6bc",
+        "disposition": "COVERED"
+      },
+      "2025-03-20": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "5277f584c8550f5416f7e589f0d79d092712242cea11362adf919f6fab02c9ce",
+        "disposition": "COVERED"
+      },
+      "2025-04-03": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "a37eedf33dd821bb3dee7740f63c5fce836478eacd7584d1d7d4156dc32d17cf",
+        "disposition": "COVERED"
+      },
+      "2025-04-17": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                49980,
+                1
+              ],
+              [
+                52800,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                49980,
+                1
+              ],
+              [
+                52800,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                49980,
+                1
+              ],
+              [
+                52800,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                49980,
+                1
+              ],
+              [
+                52800,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              49980,
+              1
+            ],
+            [
+              52800,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              49980,
+              1
+            ],
+            [
+              52800,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "90873de39efc115e92539ce5aa646f5f88926ac7d69be514964d1b09c9a11b75",
+        "disposition": "COVERED"
+      },
+      "2025-04-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "884279c7c4d8624a35519145ced474df53290b0c6c045fb6f1190bb0a34ef653",
+        "disposition": "COVERED"
+      },
+      "2025-05-15": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "288f73adbf4db5183dd95f26c6d96163bb9cddff30663b1c385dd42d57b91b85",
+        "disposition": "COVERED"
+      },
+      "2025-05-29": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "3a5428d69e46fc012bc950b9515d1d9694a12c05e118d883f5e78752e92b9023",
+        "disposition": "COVERED"
+      },
+      "2025-06-12": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                47580,
+                1
+              ],
+              [
+                49080,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                49080,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                47580,
+                1
+              ],
+              [
+                49080,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                49080,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              47580,
+              1
+            ],
+            [
+              49080,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              49080,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "054d74e3cd4cafa07b184484a2364fd43b600ffcf9e5c50b5a0a317d29913e3d",
+        "disposition": "COVERED"
+      },
+      "2025-06-26": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "be653c3b5f038d08f60dcf8e6fd0ec28be71648a0ce57d3fc83aeecdd844c573",
+        "disposition": "COVERED"
+      },
+      "2025-07-10": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "cc6b78599337b5be928057b543370bdd05a515a370c122e9cc034f8f0823119f",
+        "disposition": "COVERED"
+      },
+      "2025-07-24": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "f548e87581a44b3fdc8f4fe7ecc0501021f6a2283721659fd429bfd4e9fb6e43",
+        "disposition": "COVERED"
+      },
+      "2025-08-07": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                47820,
+                -1
+              ],
+              [
+                50940,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50940,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                47820,
+                -1
+              ],
+              [
+                50940,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50940,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              47820,
+              -1
+            ],
+            [
+              50940,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              50940,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "01fb6bd84186605cf977bc5ac637b97bc41d1dd0b1a4b1c87ead4463c6cfc6b3",
+        "disposition": "COVERED"
+      },
+      "2025-08-21": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52080,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52080,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52080,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "47372b11d222866330cb47c86b45a16ed6de77ce8fc5a8ed894b3363d9225e80",
+        "disposition": "COVERED"
+      },
+      "2025-09-02": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                50400,
+                -1
+              ],
+              [
+                50580,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50400,
+                -1
+              ],
+              [
+                50580,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                50400,
+                -1
+              ],
+              [
+                50580,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50400,
+                -1
+              ],
+              [
+                50580,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              50400,
+              -1
+            ],
+            [
+              50580,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              50400,
+              -1
+            ],
+            [
+              50580,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "7bf357f0c9dbb7eb3adafb5a00951255602f2d743f98b3c51c321e53e878ee28",
+        "disposition": "COVERED"
+      },
+      "2025-09-16": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "8ddf9f5a3a52fffff3417d51b69adea4b597c4f491af442c35e2cda759ea5545",
+        "disposition": "COVERED"
+      },
+      "2025-09-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "a7fee9be9c8077d1f29ce83ce3316921fb98fd181eb867ef944894c751397b35",
+        "disposition": "COVERED"
+      },
+      "2025-10-14": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48540,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48540,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48540,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "7374123c0686f63888b445c82f11b2427d58000c553ee039f18d5643cac101c9",
+        "disposition": "COVERED"
+      },
+      "2025-10-28": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "a554321a1e871045ad90387cd37524a0cc557bf8e90e7d6a05a9e26c240b26cf",
+        "disposition": "COVERED"
+      },
+      "2025-11-11": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48240,
+                1
+              ],
+              [
+                48300,
+                1
+              ],
+              [
+                50040,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                48240,
+                1
+              ],
+              [
+                48300,
+                1
+              ],
+              [
+                50040,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48240,
+                1
+              ],
+              [
+                48300,
+                1
+              ],
+              [
+                50040,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                48240,
+                1
+              ],
+              [
+                48300,
+                1
+              ],
+              [
+                50040,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48240,
+              1
+            ],
+            [
+              48300,
+              1
+            ],
+            [
+              50040,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              48240,
+              1
+            ],
+            [
+              48300,
+              1
+            ],
+            [
+              50040,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "c43dd48844f9ce1846f077cdf82c8f24ec58e1ccf9e3aad0d4f9536beb483fb5",
+        "disposition": "COVERED"
+      },
+      "2025-11-25": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52080,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52080,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52080,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "35ae2c1ddd3be71ac75c269e70d69b0b7f77bd684372a0ae94e505248287f5fe",
+        "disposition": "COVERED"
+      },
+      "2025-12-09": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52200,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52200,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52200,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52200,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52200,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52200,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "d51bc0edb50697e01d778f003ab1b2294f17a6c88886110d56cf5e85d79a4236",
+        "disposition": "COVERED"
+      },
+      "2025-12-23": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "bd8dbc3c15ac44117a82a1df32f063072889e45156ca4ee5e6f738f7c588efa2",
+        "disposition": "COVERED"
+      },
+      "2026-01-06": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "8f2e41fc2afda838ab928311e9fa18d8bf56b58054683a11b454edf8f3d51eb5",
+        "disposition": "COVERED"
+      },
+      "2026-01-13": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "06df2a6f80216b01d71233531ae727f5c8d71e773ca4bbfc21779263d645fed8",
+        "disposition": "COVERED"
+      },
+      "2026-01-20": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "daa292dbc18594d9c70c3388251032aeabf65ab7e189823cecdb06de03490609",
+        "disposition": "COVERED"
+      },
+      "2026-01-27": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "95fca4ab84714c16fa39cffd5cffd2964cb14156a3b3f9fa4113d7c14d60a9c9",
+        "disposition": "COVERED"
+      },
+      "2026-02-03": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "711ff1fa1ebf15c39c37ec5da2c559c29017a49cb1ff3b4d151065c13a81beec",
+        "disposition": "COVERED"
+      },
+      "2026-02-10": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "d2f9a3358a75719a9529a8a9d7da8a7f365070e3189b53ea034a3e9b86f1947c",
+        "disposition": "COVERED"
+      },
+      "2026-02-17": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52320,
+                -1
+              ],
+              [
+                52980,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52320,
+                -1
+              ],
+              [
+                52980,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52320,
+                -1
+              ],
+              [
+                52980,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52320,
+                -1
+              ],
+              [
+                52980,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52320,
+              -1
+            ],
+            [
+              52980,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52320,
+              -1
+            ],
+            [
+              52980,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "46ee36d758975cffe958957d26ddd722b5e8e0da0800c2b659224566e6192728",
+        "disposition": "COVERED"
+      },
+      "2026-02-24": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                51540,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                51540,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                51540,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                51540,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              51540,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              51540,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "ad68b59032f391d707e97b85d15bbb0913dbc98db350283cfb9388541c0f5a99",
+        "disposition": "COVERED"
+      },
+      "2026-03-02": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                50460,
+                -1
+              ],
+              [
+                51000,
+                1
+              ],
+              [
+                51060,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50460,
+                -1
+              ],
+              [
+                51000,
+                1
+              ],
+              [
+                51060,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                50460,
+                -1
+              ],
+              [
+                51000,
+                1
+              ],
+              [
+                51060,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50460,
+                -1
+              ],
+              [
+                51000,
+                1
+              ],
+              [
+                51060,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              50460,
+              -1
+            ],
+            [
+              51000,
+              1
+            ],
+            [
+              51060,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              50460,
+              -1
+            ],
+            [
+              51000,
+              1
+            ],
+            [
+              51060,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "854de4be37117d280b13ee7b22147c2a91b3f76b0b0e83671887b454304363bd",
+        "disposition": "COVERED"
+      },
+      "2026-03-10": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "1486a28211e8d6805ae51f647c4db87aab30259361d1d433fd4075ad8bf9fa58",
+        "disposition": "COVERED"
+      },
+      "2026-03-17": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "f4c4689c53e3debd1b155decd785fc6e6c3b0992bc8c4c164259ef57f9c24913",
+        "disposition": "COVERED"
+      },
+      "2026-03-24": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "0f71507fa3a1395e0228e820c93c639bb4636da5e89e458ae6d8c4f0a39d48f0",
+        "disposition": "COVERED"
+      },
+      "2026-03-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "087f5c9138f653ac5ccd92be8feb96a3c9e5f444a843935c61b4efcebd7e0626",
+        "disposition": "COVERED"
+      },
+      "2026-04-07": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                49020,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                49020,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                49020,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                49020,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              49020,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              49020,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "a5b50d0620508e4b692a4ea2324bf689fc8843621f08d467e405a99222c74755",
+        "disposition": "COVERED"
+      },
+      "2026-04-13": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "95fed0068bf1c6ae18f73de9f63d73de8beab5d3be6d18a631e0239f18416832",
+        "disposition": "COVERED"
+      },
+      "2026-04-21": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                50160,
+                1
+              ],
+              [
+                52980,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52980,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                50160,
+                1
+              ],
+              [
+                52980,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52980,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              50160,
+              1
+            ],
+            [
+              52980,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52980,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "3e3dc63a6b95e7baac55f9358132346a3dcb998c1628f6fdb88a4c07410bc7a2",
+        "disposition": "COVERED"
+      },
+      "2026-04-28": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "24116ac4bef538c2f5ea886d963f78dd372fab8b59fa82ce5cef1bc84e908938",
+        "disposition": "COVERED"
+      },
+      "2026-05-05": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "5d15dd26fae5801e7871a4429b4932d48febad16a43886c7ebb345265684c72e",
+        "disposition": "COVERED"
+      },
+      "2026-05-12": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "80451b334f3fabdddab77d8286f549cd421acfa7774ca0a350e646b223a72398",
+        "disposition": "COVERED"
+      },
+      "2026-05-19": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "c64c2b36ee329c78882f309ab9c6b1fce2dfc2e3166004b427d79515ffa7bcb6",
+        "disposition": "COVERED"
+      },
+      "2026-05-26": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52860,
+                -1
+              ],
+              [
+                53100,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52860,
+                -1
+              ],
+              [
+                53100,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52860,
+                -1
+              ],
+              [
+                53100,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52860,
+                -1
+              ],
+              [
+                53100,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52860,
+              -1
+            ],
+            [
+              53100,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52860,
+              -1
+            ],
+            [
+              53100,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "a0cb17b0506362fe6269b215a28577309816d652331ab451f5fe81b0f24079fd",
+        "disposition": "COVERED"
+      },
+      "2026-06-02": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "be99aa1f8488765a78ac3a152a41ca3d5f87d50913205797523ae8e7800a88c7",
+        "disposition": "COVERED"
+      },
+      "2026-06-09": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "b9d0a616a98556af7754ac81185c1f161669adecc9dd525d859ebab75bbb015b",
+        "disposition": "COVERED"
+      },
+      "2026-06-16": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "d6810ea0fa70c24d787ab864005ec62d668bec09ed9b9703e00c221f868ae3c8",
+        "disposition": "COVERED"
+      },
+      "2026-06-23": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "c31feeb5aba4ec6c2e41dcf41473c7cc29abf28919bcbddf955da38092d8bed9",
+        "disposition": "COVERED"
+      },
+      "2026-06-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "67fa3b197c14523421c4b69da82e6039559eccb65fc03087684624c080c3079f",
+        "disposition": "COVERED"
+      },
+      "2026-07-07": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "7ed03f965e0347eea1a3ac2d2b5e4c4652be5c48eb35584f579af8a44f4e5432",
+        "disposition": "COVERED"
+      },
+      "2026-07-14": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "e54a775d856e9289ca9206bd00df31362378a44b30b8c6fd9313323a1b638c5b",
+        "disposition": "COVERED"
+      },
+      "2026-07-21": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "0bf5d3e9597c1887f7f7ce59866c2f57cf7b3c1e0b0333979c53dcc8c9efca9b",
+        "disposition": "COVERED"
+      },
+      "2026-07-28": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "0a2bbdd7cde94cf1ddb1c62ac8b59226e10b1b753178c842f8ef7f2fedff6b06",
+        "disposition": "COVERED"
+      },
+      "2026-08-04": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48960,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48960,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48960,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "cd3cfddda7cbb01aa8001221590dfbcde141f70caf8403e8a769dea27ada42b0",
+        "disposition": "COVERED"
+      },
+      "2026-08-11": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "67827e78c5b4194d4b207708f2f2263ebf56433d5b039743c4f88bf5e62bc26c",
+        "disposition": "COVERED"
+      },
+      "2026-08-18": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "9191c5def464abb457962940a1ec5c03961e0aa750907455ea9d42b9dbc11afa",
+        "disposition": "COVERED"
+      },
+      "2026-08-25": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "5a26cf6e2785b196cef29cf25afca48dc85c6982fbbd744955d2a13cbed2db7c",
+        "disposition": "COVERED"
+      },
+      "2026-09-01": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                50160,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50160,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                50160,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                50160,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              50160,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              50160,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "888cbeda6c7089a51b11d11d57eb52d011d810a1215d7d2dbc5b660e7726931a",
+        "disposition": "COVERED"
+      },
+      "2026-09-08": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "fc3af7c08ecca2d0a70ebf6f3ef9567c9ef11c5886c139f6e24cf2737ddd81ce",
+        "disposition": "COVERED"
+      },
+      "2026-09-15": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                51540,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                51540,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              51540,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "9269899ed118148b5a3353a7809f5ab5772ff00fc0a23cc4d7b19543f4087013",
+        "disposition": "COVERED"
+      },
+      "2026-09-22": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                51480,
+                1
+              ],
+              [
+                51660,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                51480,
+                1
+              ],
+              [
+                51660,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                51480,
+                1
+              ],
+              [
+                51660,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                51480,
+                1
+              ],
+              [
+                51660,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              51480,
+              1
+            ],
+            [
+              51660,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              51480,
+              1
+            ],
+            [
+              51660,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "36876eaf6c2b2f69c97875f44a3ed9f48de55bae8b806c00d09bfb41dbe3bb0c",
+        "disposition": "COVERED"
+      },
+      "2026-09-29": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                49860,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                49860,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              49860,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "23290d4e249e4a8bbb00a7e98cedf0a7da14789b78f7af449ae55fc0cc10bff5",
+        "disposition": "COVERED"
+      },
+      "2026-10-06": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "7d8d65707a705078f445cb7e49ad5d0f025bbf2ab5f9200ea5658d1fec895b19",
+        "disposition": "COVERED"
+      },
+      "2026-10-13": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "29a9c24701814d1e4950df77a73f7bd417b7601be1b197b714b19b5c1c23334d",
+        "disposition": "COVERED"
+      },
+      "2026-10-19": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "fd9272d02ba34b06f413597236cb6324b30901ec6261bd7bc5dc1fbf3f7a0cd6",
+        "disposition": "COVERED"
+      },
+      "2026-10-27": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "97d8a181343185467f2593a640911c76c67b5e3dfd56d129a6bb1bd1a1d7f4d7",
+        "disposition": "COVERED"
+      }
+    },
+    "support": {
+      "0": {
+        "E03.2_RAW": {
+          "dates": 23,
+          "episodes": 35
+        },
+        "P21_ARCHIVED_THESIS": {
+          "dates": 16,
+          "episodes": 23
+        }
+      },
+      "500": {
+        "E03.2_RAW": {
+          "dates": 23,
+          "episodes": 35
+        },
+        "P21_ARCHIVED_THESIS": {
+          "dates": 16,
+          "episodes": 23
+        }
+      }
+    }
+  },
+  "SENSEX": {
+    "ready": false,
+    "sessions": {
+      "2025-07-29": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "dc441cc52222c6e75a36356ad051162d68fb759885141a222fc4a43c121fabfe",
+        "disposition": "COVERED"
+      },
+      "2025-08-05": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "52b7f7d32e9682b2aaf941e8bc3fd043396e6fa0680c19d2edf7e75d852dfd94",
+        "disposition": "COVERED"
+      },
+      "2025-08-12": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "5ae5714296c9bb526f2fea3139fc4a6a61b5f7cd19c87e781849e238b98f71c2",
+        "disposition": "COVERED"
+      },
+      "2025-08-19": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                53160,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                53160,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": [
+            [
+              53160,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "b891cdf003286c4ffab80a2cbce9fafcd3efa78c7b92f2c9637bc5ca526f7970",
+        "disposition": "COVERED"
+      },
+      "2025-08-26": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                51360,
+                -1
+              ],
+              [
+                51600,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                51360,
+                -1
+              ],
+              [
+                51600,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              51360,
+              -1
+            ],
+            [
+              51600,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "692694edf03dd8315ed82a031d2085ba18c32a67c2ea5f227bf20b2db3baef14",
+        "disposition": "COVERED"
+      },
+      "2025-09-04": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "98d3caabef63c87834facd9a5620653c8ec5aa142851efdded577e3bc76432cd",
+        "disposition": "COVERED"
+      },
+      "2025-09-11": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "79374fa09c6c59a76d1ade949530fd50aa0d889287f4df7d544e9c452b7cfe9d",
+        "disposition": "COVERED"
+      },
+      "2025-09-18": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "fed4752d6cf5ad7ba9fafe1e2e776d917b01545f9cff1b6b9710bc8a37b0d380",
+        "disposition": "COVERED"
+      },
+      "2025-09-25": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52860,
+                -1
+              ],
+              [
+                53520,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52860,
+                -1
+              ],
+              [
+                53520,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52860,
+              -1
+            ],
+            [
+              53520,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "dd8470861fb4e79f554f190e302d2ca06009a04c6e91644e0815db664ee508fe",
+        "disposition": "COVERED"
+      },
+      "2025-10-01": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "4910b66d47e646c1f284a931a667fba32724acddc7063d220b0cceb37fc2539e",
+        "disposition": "COVERED"
+      },
+      "2025-10-09": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52620,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52620,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52620,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "6234c540202cf3e4bacbe5aa3348ac54c51acc55003bac13b231f775d0374300",
+        "disposition": "COVERED"
+      },
+      "2025-10-16": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "f666be500148b5dac5896925fa318cf92a5666d5c99c85a00133a1881c80cf48",
+        "disposition": "COVERED"
+      },
+      "2025-10-23": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "1cc17d6bb7d1020a3ba55d1de6929d564093854946ebd490a2a4ed1252b0046a",
+        "disposition": "COVERED"
+      },
+      "2025-10-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                53760,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                53760,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              53760,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "2a85377ff60f7d88cb97f66349a2c9054d249f6601541fdd5740a2696a46647c",
+        "disposition": "COVERED"
+      },
+      "2025-11-06": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "ba7c43e13caeef2d6e5754ebfcb054942a066468fbca01ad80b4b2707100f593",
+        "disposition": "COVERED"
+      },
+      "2025-11-13": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                49980,
+                -1
+              ],
+              [
+                50160,
+                -1
+              ],
+              [
+                50700,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                49980,
+                -1
+              ],
+              [
+                50160,
+                -1
+              ],
+              [
+                50700,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              49980,
+              -1
+            ],
+            [
+              50160,
+              -1
+            ],
+            [
+              50700,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "e7ab8514b347f3bddead8d6d076a7d164656b282d6730402450242fe5037d19c",
+        "disposition": "COVERED"
+      },
+      "2025-11-20": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "7b8add1903590c3b97581e29081758d57516f8fdc946fc5b3f5364ff7f8c9360",
+        "disposition": "COVERED"
+      },
+      "2025-11-27": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "3355733bde304948e3a0de4106dd954aa563d7bb28100848a0dc9fe96ce74cdc",
+        "disposition": "COVERED"
+      },
+      "2025-12-04": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                53580,
+                1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                53580,
+                1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": [
+            [
+              53580,
+              1
+            ]
+          ]
+        },
+        "database_sha256": "4a10d92fd28e8e6bc1872917ef615ee3a59a8ffde143339e67bec248dc7b7853",
+        "disposition": "COVERED"
+      },
+      "2025-12-11": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "fbd62c45368fbc478e09f0c7cdfd82322a54f6ca264587df25a5e4916427cc8a",
+        "disposition": "COVERED"
+      },
+      "2025-12-18": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "a31dc47e989c80477277df56a8f279dac6102279def72ebad33c2da1b01066f2",
+        "disposition": "COVERED"
+      },
+      "2025-12-24": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "1f1a6f7362876315e7b4c95167c950c2ba51d6710828975b3835684723fad760",
+        "disposition": "COVERED"
+      },
+      "2026-01-01": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52620,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52620,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52620,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "245ef69899128241620c7b2e5834f961ebeb68b38f3cf2d0c10a676348e67505",
+        "disposition": "COVERED"
+      },
+      "2026-01-08": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "686c69037d4d130d14bf57cd048c4a6a4a551e52f7f0fc4c8e8aa8ba73e50d82",
+        "disposition": "COVERED"
+      },
+      "2026-01-14": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "3e33776ad691cb17946528a315da16c53198c6d19dae7141f78196f86e4c8ffc",
+        "disposition": "COVERED"
+      },
+      "2026-01-22": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                46800,
+                -1
+              ],
+              [
+                52620,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                46800,
+                -1
+              ],
+              [
+                52620,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              46800,
+              -1
+            ],
+            [
+              52620,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "9d633a1f6eb4ba7ae000619fc900cf42dadbf6b2d61f0dfb7af767cf7b4028a6",
+        "disposition": "COVERED"
+      },
+      "2026-01-29": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "bda15a693dea3b67a67b8201a24cb728badedf0ab972ac50daed85ba2e9a859a",
+        "disposition": "COVERED"
+      },
+      "2026-02-05": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "bcc59fc7da7f85c7cee5186d582df14b84e08c91c181d6f54bfbe92df5ac2434",
+        "disposition": "COVERED"
+      },
+      "2026-02-12": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "0d1048f233ef3dc496793931d6488ab0070ba84ac24ae5607ce9e8d9ae2b2444",
+        "disposition": "COVERED"
+      },
+      "2026-02-19": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              50580,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "caa87a4128f0c8a2476aa15f45b0f2f5ec3f9bd1bbba667aae0e04298ac130ee",
+        "disposition": "COVERED"
+      },
+      "2026-02-26": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "bf74a624fc79dd0914d68c5c38522ef789d6b93f93a1bcbc2104aa386d557de5",
+        "disposition": "COVERED"
+      },
+      "2026-03-05": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                53160,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                53160,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              53160,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "408310c745721d9c66a72883bf74cd1ab5d50ce0d006ca13f269aaff39bdfa20",
+        "disposition": "COVERED"
+      },
+      "2026-03-12": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48540,
+                1
+              ],
+              [
+                48840,
+                1
+              ],
+              [
+                53460,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48540,
+                1
+              ],
+              [
+                48840,
+                1
+              ],
+              [
+                53460,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48540,
+              1
+            ],
+            [
+              48840,
+              1
+            ],
+            [
+              53460,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "e3c9d696e64f5d52f75e3e967845101999207de3c740ebab8473a287c9737048",
+        "disposition": "COVERED"
+      },
+      "2026-03-19": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "9a50903619611d79123cabcccbfe326ad7c4a44b2d8ae629cbaef41f144d93aa",
+        "disposition": "COVERED"
+      },
+      "2026-03-25": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "5088d3f613974032521c4e837d3eb1b304bd4c2fa37be2a9f4c45454a65b9c79",
+        "disposition": "COVERED"
+      },
+      "2026-04-02": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "cc7fa5d31a53da123e1b90e1dd23a3d4ec9b8fb7895eb4911a41fbe00d35b563",
+        "disposition": "COVERED"
+      },
+      "2026-04-09": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "82345f1d5c5eb934d53ced17c85ede38d1a9b02afc66ffa65495c88661a78b88",
+        "disposition": "COVERED"
+      },
+      "2026-04-16": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "2e786e03bccdb4cd74ed1dd158937e0a85bc808ef7fdefecca272e3d045506c2",
+        "disposition": "COVERED"
+      },
+      "2026-04-23": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "be3f5731adfdec803c0bd8693af9c8e05d8d9c9f7217af1b1c0c413327c36759",
+        "disposition": "COVERED"
+      },
+      "2026-04-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                52980,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                52980,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              52980,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "41662b7087418b0669d7a33c5f1c89dfcbf90c6ba4aac61df07159927d3ee9ec",
+        "disposition": "COVERED"
+      },
+      "2026-05-07": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "ed38b88a1aa60da362474215a79c0f553334307bd7b5f30c9cdf8292c078919e",
+        "disposition": "COVERED"
+      },
+      "2026-05-14": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "87aaf5514e65264a78df3bf33f43ce033335f60a7c06d7f6da503d892246ccfa",
+        "disposition": "COVERED"
+      },
+      "2026-05-21": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                49320,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                49320,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              49320,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "2563718dd9d58fecb490e4ec426b29abbbb2b62a13c953f0803a69d65c4f5c8d",
+        "disposition": "COVERED"
+      },
+      "2026-05-27": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48120,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52080,
+                -1
+              ]
+            ]
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48120,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": [
+              [
+                52080,
+                -1
+              ]
+            ]
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48120,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": [
+            [
+              52080,
+              -1
+            ]
+          ]
+        },
+        "database_sha256": "e0b972bd822449cabc549667d02555332f9bbac9f88c9bdfef57175783c333d7",
+        "disposition": "COVERED"
+      },
+      "2026-06-04": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "237deebc2ca0106cb3aa0d01e8e3f8f0cc5a1ad1daa1a4a3b321c4286d31554b",
+        "disposition": "COVERED"
+      },
+      "2026-06-11": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "86ee190a8b3251a68f4c3b7d4efaa9190f9eebaf4e677c6bae1916ed4e2c8971",
+        "disposition": "COVERED"
+      },
+      "2026-06-18": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "222ecb3abb0a51f62de81d3162651e416f06ca7615b23d5f8207066123285aeb",
+        "disposition": "COVERED"
+      },
+      "2026-06-25": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                51600,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                51600,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              51600,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "52de6332480ccd915029c2a4ff0c8b54051280c00d8cdd620bb463cf90ed225c",
+        "disposition": "COVERED"
+      },
+      "2026-07-02": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "195d6ee5e58c9456c912906741eb0e3ae9eabb4858a46eeecbecf03dfa8fd990",
+        "disposition": "COVERED"
+      },
+      "2026-07-09": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "3ffe90cff8026e2aa7af8da27d1708cde9c4b5ba16926df3a23f6233c92589c7",
+        "disposition": "COVERED"
+      },
+      "2026-07-16": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "113341f63caf87c60ed0da471a203a9fa79ce4c7e0c262c1117f1f27d75b3f06",
+        "disposition": "COVERED"
+      },
+      "2026-07-23": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "73bcc5fa4b0980f76558558e5183323b7492484a205ec9801d82f2725b6d6cfe",
+        "disposition": "COVERED"
+      },
+      "2026-07-30": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "1539c71a73ab16ad74d23250b6a61c30de133cb9c98a1c108f5315d9249ed881",
+        "disposition": "COVERED"
+      },
+      "2026-08-06": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "7431e858216d1816530c99446b212987c23e2366df5f86e3503ca7ff4a3deb3b",
+        "disposition": "COVERED"
+      },
+      "2026-08-13": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "461a6d8ffee973198e41aa7a9c465024fbf38b37b036cf894fdcb903913de5cf",
+        "disposition": "COVERED"
+      },
+      "2026-08-20": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "e6130bdde1f7090f139c3e4b33a0532827cab1b6cb69f8bc4df3180d5b9c9608",
+        "disposition": "COVERED"
+      },
+      "2026-08-27": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "484fb798eb56852fa06fca99e41b5843a351119aa7c4883dd3aceb999c5d8693",
+        "disposition": "COVERED"
+      },
+      "2026-09-03": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "8c8ead0968b43d6f8a93655d49aabc54750ba0e54463ca761516d29f2199469f",
+        "disposition": "COVERED"
+      },
+      "2026-09-10": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "b77aa0760fd55f5270cbf5c83ef3b512a8743a862ab3366ecbc6cd5313f09e69",
+        "disposition": "COVERED"
+      },
+      "2026-09-17": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                48840,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                48840,
+                -1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              48840,
+              -1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "716c38c63204c7dde4ad7c40852afa1565f1427e7675df717ea5c85cfdd2e87c",
+        "disposition": "COVERED"
+      },
+      "2026-09-24": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "53438b689ef99ed5f803948872054ff3270969128a6ab0a1e512f3b6216f6801",
+        "disposition": "COVERED"
+      },
+      "2026-10-01": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [
+              [
+                47340,
+                1
+              ],
+              [
+                51240,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [
+              [
+                47340,
+                1
+              ],
+              [
+                51240,
+                1
+              ]
+            ],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [
+            [
+              47340,
+              1
+            ],
+            [
+              51240,
+              1
+            ]
+          ],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "e43be27fa5249fa4def95cfe12828aa771727a9b64c0b0c0639908a1d1c20552",
+        "disposition": "COVERED"
+      },
+      "2026-10-08": {
+        "actionable": {
+          "0": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          },
+          "500": {
+            "E03.2_RAW": [],
+            "P21_ARCHIVED_THESIS": []
+          }
+        },
+        "clocks": {
+          "E03.2_RAW": [],
+          "P21_ARCHIVED_THESIS": []
+        },
+        "database_sha256": "933594f8aa12c60b9e1801e7cd67519928f0f7c7baf5e5d8b2868e0638bde4ea",
+        "disposition": "COVERED"
+      }
+    },
+    "support": {
+      "0": {
+        "E03.2_RAW": {
+          "dates": 12,
+          "episodes": 19
+        },
+        "P21_ARCHIVED_THESIS": {
+          "dates": 6,
+          "episodes": 7
+        }
+      },
+      "500": {
+        "E03.2_RAW": {
+          "dates": 12,
+          "episodes": 19
+        },
+        "P21_ARCHIVED_THESIS": {
+          "dates": 6,
+          "episodes": 7
+        }
+      }
+    }
+  }
+}

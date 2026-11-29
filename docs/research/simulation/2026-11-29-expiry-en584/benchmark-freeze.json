@@ -1,0 +1,143 @@
+{
+  "calendar": {
+    "entry_end": 54000,
+    "entry_open": 46800,
+    "first_bar": 556,
+    "flat": 54720,
+    "last_bar": 914,
+    "last_sale": 54840
+  },
+  "exit": "Common 35% fee-net stop, 50% fee-net target, 480s and 15:12 request by 15:14",
+  "files": {
+    "2026-11-27-expiry-en476/economics-coverage43.json": "4d5eb38c1f79f39fa8081e1727f7de170b45d7fde9210da535addb68ee08bd33",
+    "2026-11-27-expiry-en486/intent-NIFTY-P21.json": "0805d183c43983d1832db70abfd19051b7ac4001617fa71c0dfb9425dadcb59a",
+    "2026-11-27-expiry-en486/intent-SENSEX-P21.json": "08e962cf3a7d4c627cb786d470998135714d1a2177818ca5a0402aaa4bf54fee",
+    "2026-11-28-expiry-en516/anatomy46.json": "41378026db4cddd37dabfdb13fa9e4b17e07381f7a687bb0d27df646c145f480",
+    "2026-11-29-expiry-en584-plan/PROPOSAL.md": "954ce5870bea9ab805fbe9a807e3fd3743b197be5b472c78ad4be2d402306bec",
+    "2026-11-29-expiry-en584/PLAN.md": "1465080bd68e60aeb7c415ee67765ee4d12cf4a391f6652c1fddf44b1bc57d84",
+    "2026-11-29-expiry-en584/archives.py": "34759e5ae692012194117989c16a5abf3241902707f9904665335f0988555f00",
+    "2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+    "2026-11-29-expiry-en584/benchmark.py": "0245279a02171628602d6d920149eb794053e5f82bd5be32644d8163ae5ff04b",
+    "2026-11-29-expiry-en584/minute_inputs.py": "0a5a975c7197b23399cec067c0d67211420937bb0ceddbc94b59dbb8c217e80f",
+    "2026-11-29-expiry-en584/preflight.py": "413912d9058a9f11bf006a356ada78b4eec95ee9b61e54b5fa2dfde863888cc2",
+    "2026-11-29-expiry-en584/source-counts.json": "72073344eb8173b09434d0776f9b4a17d0f75e4e8599ceb2baedb81bdd44adae",
+    "expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "expiry_replay/audit.py": "e866b4ecf5e018351c0a502f991eea911e6056ad21061268cc20c3414462a6db",
+    "expiry_replay/bar_replay.py": "eabfa98b7005ec1ba4825852f0a4bafad8d9a9228105dce4ec0c07f3f589d158",
+    "expiry_replay/bar_snapshot.py": "0d5eb4a6640b8bfbb94309a9ab91bf66da40443f6be35d0b95736d679e99c63e",
+    "expiry_replay/bars.py": "16406019041a46c90fc695cda207a7b035c59429fba5ad75686dba5d876b4e4e",
+    "expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "expiry_replay/cp_underlying.py": "f8ffc83a41a7b19ed62e7bf4866a5e79df6b51ae1750e3ffbe8b19514e3a31da",
+    "expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "expiry_replay/evidence.py": "877c2517a2ad1d9323b3e411223c85299fda9ef95006b15c79b181df25a28811",
+    "expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+    "expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+    "expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "expiry_replay/workflow.py": "6c1930ae66b7ee04b2eb30e85bf90748ccfc2f8b805e1aa8d5f74a63e888cbc3"
+  },
+  "kind": "Conditional archived thesis source benchmark",
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "qty": "One dated lot, no adds; independent 30k daily opening / 10k all-in",
+  "scenarios": [
+    [
+      0.25,
+      1,
+      0,
+      false
+    ],
+    [
+      0.25,
+      1,
+      0,
+      true
+    ],
+    [
+      0.25,
+      1,
+      500,
+      false
+    ],
+    [
+      0.25,
+      1,
+      500,
+      true
+    ],
+    [
+      0.25,
+      3,
+      0,
+      false
+    ],
+    [
+      0.25,
+      3,
+      0,
+      true
+    ],
+    [
+      0.25,
+      3,
+      500,
+      false
+    ],
+    [
+      0.25,
+      3,
+      500,
+      true
+    ],
+    [
+      3,
+      1,
+      0,
+      false
+    ],
+    [
+      3,
+      1,
+      0,
+      true
+    ],
+    [
+      3,
+      1,
+      500,
+      false
+    ],
+    [
+      3,
+      1,
+      500,
+      true
+    ],
+    [
+      3,
+      3,
+      0,
+      false
+    ],
+    [
+      3,
+      3,
+      0,
+      true
+    ],
+    [
+      3,
+      3,
+      500,
+      false
+    ],
+    [
+      3,
+      3,
+      500,
+      true
+    ]
+  ]
+}
