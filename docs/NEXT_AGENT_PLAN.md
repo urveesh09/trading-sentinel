@@ -1,3 +1,8 @@
+<!-- EN594_MAP -->
+## EN594 whole-expiry activity map (counts only)
+
+[EN594](research/simulation/2026-11-29-expiry-en594/EN594.md): NIFTY E03.2 is silent in 13:00-15:00 on 53 of 76 dates because its pattern does not form there; 40 of those 53 show it at other hours (counterfactual), 13 never. Pricing snapshots hold all-day option bars only for 33 NIFTY 2024-25 dates. Tests added; no runtime change.
+
 <!-- EN594_FOUNDATION -->
 ## 2026-11-29 EN594-603 foundation and checkpoint (no family result yet)
 

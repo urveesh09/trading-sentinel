@@ -24,7 +24,7 @@ def validity(minute, spot, future, i):
     if i < 11:
         return "warmup"
     clocks = minute[i - 11:i + 1]
-    if any(int(b) - int(a) != 1 for a, b in zip(clocks, clocks[1:])):
+    if any(b - a != 1 for a, b in zip(clocks, clocks[1:])):                  # exact: no truncation
         return "bar_gap"
     for k in range(i - 11, i + 1):
         if not _good(spot[k]) or not _good(future[k]):

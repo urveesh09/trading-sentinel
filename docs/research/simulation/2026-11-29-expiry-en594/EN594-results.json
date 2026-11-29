@@ -1,0 +1,1633 @@
+{
+  "family": "EN594",
+  "indices": {
+    "NIFTY": {
+      "date_split": {
+        "NO_PATTERN_ALL_DAY": 13,
+        "PATTERN_ONLY_OUTSIDE_WINDOW": 40,
+        "SIGNAL_IN_WINDOW": 23
+      },
+      "dates": 76,
+      "e032_clock_mismatch_with_en584": [],
+      "normalized_date_waterfall": {
+        "E03.2_RAW": {
+          "ATTEMPT_NOT_FILLED": 3,
+          "FUNDED": 20,
+          "NO_THESIS": 53
+        },
+        "P21_ARCHIVED_THESIS": {
+          "FUNDED": 16,
+          "NO_THESIS": 60
+        }
+      },
+      "outside_only_by_window": {
+        "0915_0930": 2,
+        "0930_1200": 29,
+        "1200_1300": 18,
+        "1500_CLOSE": 7
+      },
+      "per_date": {
+        "2024-10-03": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2024-10-17": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2024-10-31": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2024-11-14": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2024-11-28": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2024-12-12": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2024-12-26": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-01-09": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0915_0930",
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-01-23": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-02-06": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0915_0930",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-02-20": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-03-06": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-03-20": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-04-03": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-04-17": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 8
+        },
+        "2025-04-30": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-05-15": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-05-29": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-06-12": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-06-26": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-07-10": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-07-24": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-08-07": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-08-21": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-09-02": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-09-16": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-09-30": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-10-14": {
+          "E03.2_RAW": "ATTEMPT_NOT_FILLED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-10-28": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-11-11": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 3,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-11-25": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-12-09": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-12-23": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-01-06": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-01-13": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-01-20": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-01-27": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-02-03": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-02-10": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-02-17": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-02-24": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 5
+        },
+        "2026-03-02": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 3,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-03-10": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-03-17": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-03-24": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-03-30": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-04-07": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-04-13": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-04-21": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-04-28": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-05-05": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-05-12": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-05-19": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-05-26": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0915_0930",
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-06-02": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-06-09": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-06-16": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-06-23": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-06-30": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0915_0930",
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-07-07": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-07-14": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-07-21": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-07-28": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-08-04": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-08-11": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-08-18": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-08-25": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-09-01": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-09-08": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-09-15": {
+          "E03.2_RAW": "ATTEMPT_NOT_FILLED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-09-22": {
+          "E03.2_RAW": "FUNDED",
+          "P21_ARCHIVED_THESIS": "FUNDED",
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-09-29": {
+          "E03.2_RAW": "ATTEMPT_NOT_FILLED",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "1200_1300",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-10-06": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-10-13": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-10-19": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-10-27": {
+          "E03.2_RAW": "NO_THESIS",
+          "P21_ARCHIVED_THESIS": "NO_THESIS",
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        }
+      },
+      "windows": {
+        "0915_0930": {
+          "clocks": {
+            "futures_readable": 1064,
+            "grid_clocks": 1064,
+            "index_readable": 1064,
+            "option_traded": 462,
+            "pattern_episodes": 4,
+            "pattern_pass_clocks": 4,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 224,
+            "state:OUTSIDE_POLICY_PATTERN": 4,
+            "state:UNKNOWN_INPUT": 836,
+            "twelve_bar_valid": 228
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 76,
+            "dates_with_pattern": 4
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        },
+        "0930_1200": {
+          "clocks": {
+            "futures_readable": 11400,
+            "grid_clocks": 11400,
+            "index_readable": 11400,
+            "option_traded": 4950,
+            "pattern_episodes": 69,
+            "pattern_pass_clocks": 75,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 11325,
+            "state:OUTSIDE_POLICY_PATTERN": 75,
+            "twelve_bar_valid": 11400
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 43
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        },
+        "1200_1300": {
+          "clocks": {
+            "futures_readable": 4560,
+            "grid_clocks": 4560,
+            "index_readable": 4560,
+            "option_traded": 4517,
+            "pattern_episodes": 29,
+            "pattern_pass_clocks": 32,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 4528,
+            "state:OUTSIDE_POLICY_PATTERN": 32,
+            "twelve_bar_valid": 4560
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 24
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        },
+        "1300_1430": {
+          "clocks": {
+            "futures_readable": 6840,
+            "grid_clocks": 6840,
+            "index_readable": 6840,
+            "option_traded": 6840,
+            "pattern_episodes": 26,
+            "pattern_pass_clocks": 28,
+            "state:SIGNAL": 28,
+            "state:ZERO": 6812,
+            "twelve_bar_valid": 6840
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 19
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "E03.2 window"
+        },
+        "1430_1500": {
+          "clocks": {
+            "futures_readable": 2280,
+            "grid_clocks": 2280,
+            "index_readable": 2280,
+            "option_traded": 2280,
+            "pattern_episodes": 9,
+            "pattern_pass_clocks": 9,
+            "state:SIGNAL": 9,
+            "state:ZERO": 2271,
+            "twelve_bar_valid": 2280
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 7
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "E03.2 window"
+        },
+        "1500_CLOSE": {
+          "clocks": {
+            "futures_readable": 2356,
+            "grid_clocks": 2356,
+            "index_readable": 2342,
+            "option_traded": 2356,
+            "pattern_episodes": 10,
+            "pattern_pass_clocks": 10,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 2304,
+            "state:OUTSIDE_POLICY_PATTERN": 10,
+            "state:UNKNOWN_INPUT": 42,
+            "twelve_bar_valid": 2314
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 3,
+            "dates_with_pattern": 10
+          },
+          "marks_only_after_1512": true,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        }
+      }
+    },
+    "SENSEX": {
+      "date_split": {
+        "NO_PATTERN_ALL_DAY": 28,
+        "PATTERN_ONLY_OUTSIDE_WINDOW": 22,
+        "SIGNAL_IN_WINDOW": 13
+      },
+      "dates": 63,
+      "e032_clock_mismatch_with_en584": [],
+      "normalized_date_waterfall": {
+        "E03.2_RAW": {
+          "ELIGIBLE_NOT_PRICED": 12,
+          "NO_THESIS": 50,
+          "THESIS_WITHOUT_ELIGIBLE_CONTRACT": 1
+        },
+        "P21_ARCHIVED_THESIS": {
+          "ELIGIBLE_NOT_PRICED": 6,
+          "NO_THESIS": 57
+        }
+      },
+      "outside_only_by_window": {
+        "0915_0930": 1,
+        "0930_1200": 19,
+        "1200_1300": 5,
+        "1500_CLOSE": 1
+      },
+      "per_date": {
+        "2025-07-29": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-08-05": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-08-12": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-08-19": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-08-26": {
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0915_0930"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2025-09-04": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-09-11": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-09-18": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-09-25": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-10-01": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-10-09": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0915_0930",
+            "0930_1200",
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-10-16": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-10-23": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-10-30": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-11-06": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-11-13": {
+          "in_window": 3,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2025-11-20": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-11-27": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2025-12-04": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-12-11": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2025-12-18": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2025-12-24": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-01-01": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-01-08": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-01-14": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-01-22": {
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 3
+        },
+        "2026-01-29": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-02-05": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-02-12": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-02-19": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "1500_CLOSE"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-02-26": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-03-05": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-03-12": {
+          "in_window": 3,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-03-19": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-03-25": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-04-02": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-04-09": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-04-16": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-04-23": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-04-30": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-05-07": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-05-14": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-05-21": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-05-27": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-06-04": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-06-11": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-06-18": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-06-25": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-07-02": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-07-09": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 1
+        },
+        "2026-07-16": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-07-23": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-07-30": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-08-06": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-08-13": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-08-20": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-08-27": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-09-03": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-09-10": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        },
+        "2026-09-17": {
+          "in_window": 1,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-09-24": {
+          "in_window": 0,
+          "kind": "PATTERN_ONLY_OUTSIDE_WINDOW",
+          "outside_windows": [
+            "0930_1200"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 2
+        },
+        "2026-10-01": {
+          "in_window": 2,
+          "kind": "SIGNAL_IN_WINDOW",
+          "outside_windows": [
+            "0930_1200",
+            "1200_1300"
+          ],
+          "unknown_in_window": 0,
+          "whole_day": 4
+        },
+        "2026-10-08": {
+          "in_window": 0,
+          "kind": "NO_PATTERN_ALL_DAY",
+          "outside_windows": [],
+          "unknown_in_window": 0,
+          "whole_day": 0
+        }
+      },
+      "windows": {
+        "0915_0930": {
+          "clocks": {
+            "futures_readable": 881,
+            "grid_clocks": 882,
+            "index_readable": 882,
+            "option_traded": 0,
+            "pattern_episodes": 2,
+            "pattern_pass_clocks": 3,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 185,
+            "state:OUTSIDE_POLICY_PATTERN": 3,
+            "state:UNKNOWN_INPUT": 694,
+            "twelve_bar_valid": 188
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 63,
+            "dates_with_pattern": 2
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        },
+        "0930_1200": {
+          "clocks": {
+            "futures_readable": 9426,
+            "grid_clocks": 9450,
+            "index_readable": 9426,
+            "option_traded": 0,
+            "pattern_episodes": 35,
+            "pattern_pass_clocks": 37,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 9378,
+            "state:OUTSIDE_POLICY_PATTERN": 37,
+            "state:UNKNOWN_INPUT": 35,
+            "twelve_bar_valid": 9415
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 1,
+            "dates_with_pattern": 25
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        },
+        "1200_1300": {
+          "clocks": {
+            "futures_readable": 3780,
+            "grid_clocks": 3780,
+            "index_readable": 3780,
+            "option_traded": 3717,
+            "pattern_episodes": 7,
+            "pattern_pass_clocks": 8,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 3772,
+            "state:OUTSIDE_POLICY_PATTERN": 8,
+            "twelve_bar_valid": 3780
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 7
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        },
+        "1300_1430": {
+          "clocks": {
+            "futures_readable": 5670,
+            "grid_clocks": 5670,
+            "index_readable": 5670,
+            "option_traded": 5670,
+            "pattern_episodes": 15,
+            "pattern_pass_clocks": 15,
+            "state:SIGNAL": 15,
+            "state:ZERO": 5655,
+            "twelve_bar_valid": 5670
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 10
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "E03.2 window"
+        },
+        "1430_1500": {
+          "clocks": {
+            "futures_readable": 1890,
+            "grid_clocks": 1890,
+            "index_readable": 1890,
+            "option_traded": 1890,
+            "pattern_episodes": 5,
+            "pattern_pass_clocks": 5,
+            "state:SIGNAL": 5,
+            "state:ZERO": 1885,
+            "twelve_bar_valid": 1890
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 5
+          },
+          "marks_only_after_1512": false,
+          "source_policy": "E03.2 window"
+        },
+        "1500_CLOSE": {
+          "clocks": {
+            "futures_readable": 1953,
+            "grid_clocks": 1953,
+            "index_readable": 1953,
+            "option_traded": 1953,
+            "pattern_episodes": 2,
+            "pattern_pass_clocks": 2,
+            "state:OUTSIDE_POLICY_NO_PATTERN": 1951,
+            "state:OUTSIDE_POLICY_PATTERN": 2,
+            "twelve_bar_valid": 1953
+          },
+          "dates": {
+            "dates_with_any_unknown_clock": 0,
+            "dates_with_pattern": 2
+          },
+          "marks_only_after_1512": true,
+          "source_policy": "outside the E03.2 window: counterfactual"
+        }
+      }
+    }
+  },
+  "lane": "existing minute tapes; counts only",
+  "protected_dates_on_legacy_calendar": {
+    "NIFTY": 52,
+    "SENSEX": 0
+  }
+}
