@@ -1,0 +1,88 @@
+{
+  "disposition": "NOT_OPENED",
+  "family": "EN600",
+  "indices": {
+    "NIFTY": {
+      "atm_or_itm1_could_express": {
+        "cues": 0,
+        "dates": 0,
+        "episodes": 0
+      },
+      "by_source": {
+        "E03.2": {
+          "EXPRESSED": 37,
+          "refused_only_at_legacy_2500": 0
+        },
+        "EN598_MORNING_added": {
+          "EXPRESSED": 71,
+          "NO_OPTION_DATA_AT_CLOCK": 36,
+          "refused_only_at_legacy_2500": 0
+        },
+        "EN599_GRACE3_added": {
+          "EXPRESSED": 22,
+          "refused_only_at_legacy_2500": 0
+        }
+      },
+      "refused_with_data": []
+    },
+    "SENSEX": {
+      "atm_or_itm1_could_express": {
+        "cues": 0,
+        "dates": 0,
+        "episodes": 0
+      },
+      "by_source": {
+        "E03.2": {
+          "EXPRESSED": 19,
+          "NO_FRESH_OPTION_WITHIN_REACH": 1,
+          "refused_only_at_legacy_2500": 0
+        },
+        "EN598_MORNING_added": {
+          "EXPRESSED": 8,
+          "NO_OPTION_DATA_AT_CLOCK": 37,
+          "refused_only_at_legacy_2500": 0
+        },
+        "EN599_GRACE3_added": {
+          "EXPRESSED": 12,
+          "NO_FRESH_OPTION_WITHIN_REACH": 1,
+          "refused_only_at_legacy_2500": 0
+        }
+      },
+      "refused_with_data": [
+        {
+          "atm": false,
+          "atm_or_itm1_observed_and_affordable": false,
+          "date": "2026-02-19",
+          "itm1": false,
+          "minute": 843,
+          "side": -1,
+          "source": "E03.2",
+          "state": "NO_FRESH_OPTION_WITHIN_REACH"
+        },
+        {
+          "atm": false,
+          "atm_or_itm1_observed_and_affordable": false,
+          "date": "2026-02-19",
+          "itm1": false,
+          "minute": 849,
+          "side": -1,
+          "source": "EN599_GRACE3_added",
+          "state": "NO_FRESH_OPTION_WITHIN_REACH"
+        }
+      ]
+    }
+  },
+  "money_gate": {
+    "observed_nifty": {
+      "cues": 0,
+      "dates": 0,
+      "episodes": 0
+    },
+    "opened": false,
+    "required": {
+      "dates": 3,
+      "episodes": 10
+    }
+  },
+  "stage": "expression audit; counts only"
+}

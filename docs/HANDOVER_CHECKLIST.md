@@ -1,3 +1,8 @@
+<!-- EN600_EN602 -->
+## EN600-EN602 expression, paid ledger and fallback gate
+
+[EN600](research/simulation/2026-11-29-expiry-en594/EN600.md) NOT_OPENED: no NIFTY signal with option data lacked an eligible contract. [EN601](research/simulation/2026-11-29-expiry-en594/EN601.md) lists every added signal; neither route shows it pays across years without its best days. [EN602](research/simulation/2026-11-29-expiry-en594/EN602.md) NOT_OPENED: no route passes the fallback gate.
+
 <!-- EN599_RESULT -->
 ## EN599 staged trend-then-pullback entry rejected
 

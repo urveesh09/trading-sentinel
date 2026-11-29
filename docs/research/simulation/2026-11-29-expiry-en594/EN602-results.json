@@ -1,0 +1,41 @@
+{
+  "disposition": "NOT_OPENED",
+  "family": "EN602",
+  "gate_candidates": {
+    "EN598_MORNING": {
+      "nets": {
+        "A": 827392,
+        "A_plus5": 780392,
+        "B": 199476,
+        "B_plus5": 152476
+      },
+      "passes": false,
+      "without_two_best": {
+        "A": 144311,
+        "B": -483605
+      }
+    },
+    "EN599_GRACE3": {
+      "nets": {
+        "A": -23504,
+        "A_plus5": -38881,
+        "B": -309613,
+        "B_plus5": -326613
+      },
+      "passes": false,
+      "without_two_best": {
+        "A": -188036,
+        "B": -455421
+      }
+    }
+  },
+  "post_parent_window": {
+    "late_clone_raw_cues": {
+      "NIFTY": 1,
+      "SENSEX": 1
+    },
+    "morning_source_note": "A morning source acts before the parents and can never use this slot",
+    "note": "A fallback may only act after both parents stop opening trades at 15:00"
+  },
+  "qualified": []
+}
