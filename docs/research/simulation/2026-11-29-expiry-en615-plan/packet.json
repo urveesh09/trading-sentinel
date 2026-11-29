@@ -1,0 +1,215 @@
+{
+  "document": "PROPOSAL.md",
+  "document_sha256": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "families": [
+    {
+      "id": "EN615",
+      "question": "How much direction edge must an entry have, and does CROSS have it?",
+      "mechanism": "Edge versus cost per date replaces a total on one exit for every later family.",
+      "nearest_prior": [
+        "EN608",
+        "EN585",
+        "EN603"
+      ],
+      "difference": "Date-level opposite-side edge, random-time null and horizon table on identical books.",
+      "data_support": "Saved prompt-fill books, 139 exposed dates.",
+      "contrasts": [
+        "chosen",
+        "opposite",
+        "random-time null"
+      ],
+      "falsification": "CROSS is not above its null in 2025 and 2026.",
+      "evidence": [
+        "evidence/direction_vs_cost.py",
+        "2026-11-29-expiry-sensex-open/results.json"
+      ]
+    },
+    {
+      "id": "EN616",
+      "question": "How many ticks does a buyer really give up, per index?",
+      "mechanism": "Measured half-spread replaces an arbitrary 20 ticks.",
+      "nearest_prior": [
+        "EN18",
+        "EN25"
+      ],
+      "difference": "Uses displayed quotes on exposed expiries; no outcome read.",
+      "data_support": "Forward-panel snapshots on the exact archive.py dates; gate 200 snapshots on 5 dates per index.",
+      "contrasts": [
+        "H50",
+        "H75",
+        "H90"
+      ],
+      "falsification": "Gate failure falls back to 0.8% of premium.",
+      "evidence": [
+        "evidence/quote_and_second_presence.py",
+        "2026-11-17-expiry-en/archive.py"
+      ]
+    },
+    {
+      "id": "EN617",
+      "question": "Is crossing a strike better than crossing a half-strike?",
+      "mechanism": "Gamma/hedging concentration at strikes versus plain momentum.",
+      "nearest_prior": [
+        "EN166",
+        "EN564",
+        "EN33"
+      ],
+      "difference": "183 unseen NIFTY expiry index/futures dates and a placebo level.",
+      "data_support": "2019-2022 index and futures minutes only, no option rows.",
+      "contrasts": [
+        "L1",
+        "L3 half-step"
+      ],
+      "falsification": "L1 fails the confirm half B.",
+      "evidence": [
+        "evidence/lab_dates.py",
+        "evidence/lattice_count.py"
+      ]
+    },
+    {
+      "id": "EN618",
+      "question": "Does the SENSEX CROSS rule pay on NIFTY without the limit?",
+      "mechanism": "ATM contract, two premium rises, prompt fill, one lot.",
+      "nearest_prior": [
+        "EN166",
+        "EN608"
+      ],
+      "difference": "EN166 was capped, late filled and lost; this is uncapped and prompt; alias check first.",
+      "data_support": "133 cues on 67 dates.",
+      "contrasts": [
+        "chosen",
+        "opposite",
+        "random-time null"
+      ],
+      "falsification": "Fails the common PASS rule.",
+      "evidence": [
+        "evidence/cross-cues.json",
+        "2026-11-29-expiry-en604/cross608.py"
+      ]
+    },
+    {
+      "id": "EN619",
+      "question": "Do cues the 13:00 grid cannot see earn their cost?",
+      "mechanism": "Any strike, both directions, each once; trend and reversal afternoons.",
+      "nearest_prior": [
+        "EN553",
+        "EN608"
+      ],
+      "difference": "Different signal from EN553's rolling menus; incremental cues judged alone.",
+      "data_support": "SENSEX 238/60 vs 121/57; NIFTY 191/68 vs 133/67.",
+      "contrasts": [
+        "lattice",
+        "CROSS13",
+        "incremental",
+        "FIRST/CASCADE/RECROSS labels"
+      ],
+      "falsification": "Incremental net <= 0 at the mark.",
+      "evidence": [
+        "evidence/lattice_count.py"
+      ]
+    },
+    {
+      "id": "EN620",
+      "question": "Does the day's move continue from 14:30 to close on expiry?",
+      "mechanism": "Unconditional daily direction entry, coverage of every afternoon.",
+      "nearest_prior": [
+        "EN23",
+        "EN575",
+        "EN598"
+      ],
+      "difference": "Direction only on 183 unseen dates; money only after B.",
+      "data_support": "2019-2022 index and futures minutes.",
+      "contrasts": [
+        "L5"
+      ],
+      "falsification": "Fails A or B.",
+      "evidence": [
+        "evidence/lab_dates.py"
+      ]
+    },
+    {
+      "id": "EN621",
+      "question": "Does futures crossing a strike before spot give a better entry?",
+      "mechanism": "Less chasing; level-specific lead.",
+      "nearest_prior": [
+        "EN33",
+        "EN38",
+        "EN78",
+        "EN24"
+      ],
+      "difference": "Level-specific lead on unseen dates instead of general lag.",
+      "data_support": "2019-2022 minutes; at least 40 dates with cues.",
+      "contrasts": [
+        "L4"
+      ],
+      "falsification": "A/B fails or leads mostly resolve back.",
+      "evidence": [
+        "evidence/lab_dates.py"
+      ]
+    },
+    {
+      "id": "EN622",
+      "question": "How much is gone by the minute close, and are early crosses reliable?",
+      "mechanism": "Second-level decision versus minute close.",
+      "nearest_prior": [
+        "EN504",
+        "EN562",
+        "EN597"
+      ],
+      "difference": "Different signal; CROSS13 level set with holds; direction only.",
+      "data_support": "Index one-second on exposed 2026 NIFTY and EN582 SENSEX cue dates; money needs 60 cues on 20 dates.",
+      "contrasts": [
+        "HOLD10",
+        "HOLD30"
+      ],
+      "falsification": "Early holds fail before minute close more than extra points pay.",
+      "evidence": [
+        "evidence/quote_and_second_presence.py"
+      ]
+    },
+    {
+      "id": "EN623",
+      "question": "When is buying an option cheap regardless of direction?",
+      "mechanism": "Implied versus realised ratio as an entry-timing map.",
+      "nearest_prior": [
+        "EN36",
+        "EN399",
+        "EN428"
+      ],
+      "difference": "All ATM minutes on 139 dates, both sides, 2024-25 fit, 2026 confirm.",
+      "data_support": "139 exposed dates, date as unit.",
+      "contrasts": [
+        "lowest tercile",
+        "other terciles"
+      ],
+      "falsification": "Does not repeat in 2026 in both indices.",
+      "evidence": [
+        "2026-11-29-expiry-en584/minute_inputs.py"
+      ]
+    },
+    {
+      "id": "EN624",
+      "question": "Can one account cover every afternoon without the fallback hurting the default?",
+      "mechanism": "Causal 14:00 fallback and forward registration.",
+      "nearest_prior": [
+        "EN603",
+        "EN593",
+        "EN610"
+      ],
+      "difference": "Survivors only, time-gated routing, forward bid/ask lock.",
+      "data_support": "Conditional on survivors; forward starts at zero observations.",
+      "contrasts": [
+        "default alone",
+        "default plus fallback"
+      ],
+      "falsification": "Combined does not beat default or is not positive without two best dates.",
+      "evidence": [
+        "2026-11-29-expiry-en594/EN603-results.json"
+      ]
+    }
+  ]
+}

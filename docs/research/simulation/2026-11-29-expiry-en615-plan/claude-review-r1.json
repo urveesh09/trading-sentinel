@@ -1,0 +1,164 @@
+{
+  "proposal_document_sha256": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+  "qualified_profit": false,
+  "families": [
+    {
+      "id": "EN615",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Cost-versus-edge scorecard is new and its arithmetic agrees with receipts, but the stated falsifier is nearly unfalsifiable and day-net differences mix activity with direction. Binding C8.",
+      "checked_evidence": [
+        "PROPOSAL.md lines 118-130",
+        "evidence/direction_vs_cost.py",
+        "2026-11-29-expiry-sensex-open/results.json CROSS chosen and opposite entries at 1 and 20 ticks",
+        "Recomputed edge, random-buyer and fee-share figures from OUTPUTS.md and REPORT.md"
+      ],
+      "unchecked": [
+        "t values and the saved books were not rerun",
+        "Horizon table does not exist yet"
+      ],
+      "next_action": "Reproduce the table, then use isolated paired one-cue purchases and the seeded null in C8"
+    },
+    {
+      "id": "EN616",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Measuring the displayed spread is useful and the gate is attainable, but the proposed mark could rescue the closed SENSEX verdict and the export, hash check and spot source are unspecified. Binding C5 and C10.",
+      "checked_evidence": [
+        "2026-11-17-expiry-en/archive.py",
+        "2026-11-17-expiry-en/rec2026.py lines 1-90",
+        "2026-11-17-expiry-en/ANATOMY3.md EN18 section",
+        "2026-11-17-expiry-en/DATA_REQUESTS.md missing index and futures dates",
+        "2026-11-29-expiry-sensex-open/REPORT.md one-second cross-check"
+      ],
+      "unchecked": [
+        "No quote file was opened",
+        "Export manifest hashes not recomputed"
+      ],
+      "next_action": "Use export 20261117T103003Z sealed dates only, apply the mark floor 20 SENSEX and 6 NIFTY, commit before EN618 and EN619"
+    },
+    {
+      "id": "EN617",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Placebo levels and the 2019-2022 index and futures panel are a genuine new contrast and A/B selection is valid, but session order breaks the one-time B opening, the single front contract and stamps are not shown and authorisation is self-granted. Binding C1 to C4 and C11.",
+      "checked_evidence": [
+        "evidence/lab_dates.py",
+        "2026-11-16-sn366/sn366_build.py and 2026-11-17-sn476/sn482_build.py mirror rules",
+        "2026-11-16-sn316/seal-sn316.json uses",
+        "2026-11-20-expiry-en146/data13.py sigma",
+        "Recomputed power at true mean .25 and .30"
+      ],
+      "unchecked": [
+        "2019-2022 rows, stamps and futures contract coverage",
+        "Document hash not recomputed"
+      ],
+      "next_action": "Count-only roster, stamp checks, owner message, then A results and choice committed before B is opened once"
+    },
+    {
+      "id": "EN618",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Uncapped prompt-filled NIFTY transfer is a different population from EN166, but the adverse figure cites cell 0003 rather than matching cell 0004 (-14,722 on 56) and the alias gate can never trigger. Binding C5, C7, C8 and C9.",
+      "checked_evidence": [
+        "2026-11-21-expiry-en161/LESSONS14.md and ANATOMY14-tables.md lines 576 and 588",
+        "2026-11-21-expiry-en161/policies14.py crossing",
+        "2026-11-29-expiry-en604/cross608.py and money606.py",
+        "evidence/cross-cues.json NIFTY cue and date counts"
+      ],
+      "unchecked": [
+        "Usable option contracts for NIFTY cues on the tapes",
+        "EN166 family-grid axis order beyond LESSONS14 line 111"
+      ],
+      "next_action": "Score once at the mark with CROSS-named profiles and contract identity tests; no rescue split"
+    },
+    {
+      "id": "EN619",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Incremental cues are an attainable activity test, but the incremental book is undefined, the lattice book inherits closed CROSS13 trades and the six-attempt limit is undisclosed. Binding C5, C6, C7 and C8.",
+      "checked_evidence": [
+        "evidence/lattice_count.py and OUTPUTS.md counts",
+        "2026-11-29-expiry-en604/cross608.py availability test",
+        "expiry_replay/engine.py Settings.max_intents and bar_replay.py simulate"
+      ],
+      "unchecked": [
+        "Lattice recount with the availability test",
+        "EN553 source, read only through lessons and registry"
+      ],
+      "next_action": "Recount, freeze three separate books per index, judge the incremental-only book at the mark"
+    },
+    {
+      "id": "EN620",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Cheap unconditional direction test with EN23 and SN125 as adverse priors; the ambiguous 14:30 close and the undefined money contract, whose 480 s hold conflicts with the 15:12 horizon, need fixing. Binding C1 to C4 and C13.",
+      "checked_evidence": [
+        "2026-11-17-expiry-en/ANATOMY3.md EN23 section",
+        "docs/SN_STRATEGY_HISTORY.md line 534",
+        "2026-11-29-expiry-en584/benchmark.py CALENDAR",
+        "expiry_replay/engine.py Settings.hold"
+      ],
+      "unchecked": [
+        "Presence of the 09:15 index open on the roster",
+        "No direction value computed"
+      ],
+      "next_action": "Run L5 inside the lab; money only after a B pass under C13"
+    },
+    {
+      "id": "EN621",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Level-specific futures lead is new against adverse general-lag evidence, but the cross is undefined and the money stage would price a different rule. Binding C1 to C4, C7 and C14.",
+      "checked_evidence": [
+        "PROPOSAL.md lines 218-233",
+        "EN_REGISTRY.md EN24, EN33, EN38 and EN78 lines",
+        "2026-11-29-expiry-en604/cross608.py basis rule"
+      ],
+      "unchecked": [
+        "Lead counts on any date",
+        "EN33, EN38 and EN78 source code"
+      ],
+      "next_action": "Code the exact rule in C14 inside the lab and require 40 A dates with a lead"
+    },
+    {
+      "id": "EN622",
+      "verdict": "PROCEED_PILOT",
+      "reason": "NIFTY direction-only hold test is bounded and causal, but SENSEX has a one-second index on only 8 EN582 dates (510 complete minutes), so that part is SUPPORT_BLOCKED and the falsifier was vague. Binding C15; money stays DATA_BLOCKED.",
+      "checked_evidence": [
+        "2026-11-29-expiry-en582/SENSEX.md gate table",
+        "evidence/OUTPUTS.md one-second cue coverage 21 and 11",
+        "2026-11-28-expiry-en564/REPORT.md SENSEX support lines"
+      ],
+      "unchecked": [
+        "NIFTY one-second coverage per date",
+        "EN504, EN562 and EN597 source"
+      ],
+      "next_action": "Count NIFTY 2026 support, then compare all holds with minute-close cues on date means"
+    },
+    {
+      "id": "EN623",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Unconditional cost map differs from EN36, EN399 and EN428, though EN36 is adverse; horizon, tercile source, multiplicity and the late-window cutoff were undefined. Binding C16.",
+      "checked_evidence": [
+        "2026-11-17-expiry-en/ANATOMY4.md EN36 section",
+        "2026-11-26-expiry-en421/REPORT.md EN428 line",
+        "2026-11-26-expiry-en381/REPORT.md EN399 line",
+        "First SENSEX panel date from the saved book list"
+      ],
+      "unchecked": [
+        "ATM both-leg freshness counts",
+        "EN399 and EN428 source"
+      ],
+      "next_action": "Freeze terciles before 2026 and test the 8-minute primary at p .025 in each index"
+    },
+    {
+      "id": "EN624",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The 14:00 routing is causal and forward registration is harmless, but opening on one survivor leaves no fallback and EN618 and EN619 are nested. Binding C17; part A is conditional.",
+      "checked_evidence": [
+        "PROPOSAL.md lines 276-295",
+        "EN_REGISTRY.md EN603 and EN610 lines",
+        "2026-11-29-expiry-en604/cross608.py and evidence/lattice_count.py nesting"
+      ],
+      "unchecked": [
+        "No assembly code exists",
+        "Recorder export availability for the forward lock"
+      ],
+      "next_action": "Run B at zero observations; open A per index only with two passing non-nested sources"
+    }
+  ]
+}
