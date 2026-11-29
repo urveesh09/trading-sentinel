@@ -1,3 +1,8 @@
+<!-- EN586_SLEEVE_FREEZE -->
+## EN586 branch test freeze
+
+The [branch support receipt](research/simulation/2026-11-29-expiry-en584/EN586-counts.json) admits EARLY only versus combined. LATE and SENSEX CROSS fall below the episode floor. The native one-lot/no-add replay is conditional on two changed dates in the standardized comparison.
+
 <!-- EN585_FUNNEL_RESULT -->
 ## EN585 completed P21 funnel and loss attribution
 

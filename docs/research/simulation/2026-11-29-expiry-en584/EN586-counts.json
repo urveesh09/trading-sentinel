@@ -1,0 +1,161 @@
+{
+  "clock_ledger_sha256": "1112e30b9695ed21af4980853045906f696f4f0b0821e00339f7eda77969dc35",
+  "combined_normalized_reference": "EN584-results.json",
+  "full_three_arm_contrast": "LATE_UNDERPOWERED",
+  "indices": {
+    "NIFTY": {
+      "counts": {
+        "EARLY": {
+          "actionable_dates": [
+            "2025-04-17",
+            "2025-06-12",
+            "2025-08-07",
+            "2025-09-02",
+            "2025-11-11",
+            "2026-02-24",
+            "2026-03-02",
+            "2026-04-07",
+            "2026-09-01",
+            "2026-09-22"
+          ],
+          "actionable_episodes": 14,
+          "raw_dates": 10,
+          "raw_episodes": 14
+        },
+        "LATE": {
+          "actionable_dates": [
+            "2025-02-06",
+            "2025-03-06",
+            "2025-04-17",
+            "2025-12-09",
+            "2026-02-17",
+            "2026-04-21",
+            "2026-05-26"
+          ],
+          "actionable_episodes": 9,
+          "raw_dates": 7,
+          "raw_episodes": 9
+        }
+      },
+      "gate": "UNDERPOWERED",
+      "observed_combined_book_contribution": {
+        "adverse": {
+          "EARLY": {
+            "daily_net_paise": {
+              "2025-06-12": 187072,
+              "2025-08-07": 541362,
+              "2025-09-02": 234319,
+              "2025-11-11": -25644,
+              "2026-03-02": -187076,
+              "2026-04-07": -38822,
+              "2026-09-01": -48790,
+              "2026-09-22": -21779
+            },
+            "funded_dates": 8,
+            "net_2026_paise": -296467,
+            "net_paise": 640642,
+            "without_best_two_paise": -135039
+          },
+          "LATE": {
+            "daily_net_paise": {
+              "2025-03-06": -83723,
+              "2025-12-09": -62833,
+              "2026-02-17": -66032,
+              "2026-04-21": -89447,
+              "2026-05-26": -79747
+            },
+            "funded_dates": 5,
+            "net_2026_paise": -235226,
+            "net_paise": -381782,
+            "without_best_two_paise": -381782
+          }
+        },
+        "ordinary": {
+          "EARLY": {
+            "daily_net_paise": {
+              "2025-06-12": 202813,
+              "2025-08-07": 561972,
+              "2025-09-02": 193513,
+              "2025-11-11": -18148,
+              "2026-02-24": -99131,
+              "2026-03-02": -175381,
+              "2026-04-07": -34924,
+              "2026-09-01": -45866,
+              "2026-09-22": -31473
+            },
+            "funded_dates": 9,
+            "net_2026_paise": -386775,
+            "net_paise": 553375,
+            "without_best_two_paise": -211410
+          },
+          "LATE": {
+            "daily_net_paise": {
+              "2025-03-06": -79225,
+              "2025-12-09": -56085,
+              "2026-02-17": -62133,
+              "2026-04-21": -86199,
+              "2026-05-26": -74873
+            },
+            "funded_dates": 5,
+            "net_2026_paise": -223205,
+            "net_paise": -358515,
+            "without_best_two_paise": -358515
+          }
+        }
+      }
+    },
+    "SENSEX": {
+      "counts": {
+        "CROSS": {
+          "actionable_dates": [
+            "2025-08-19",
+            "2025-09-25",
+            "2025-10-09",
+            "2025-12-04",
+            "2026-01-01",
+            "2026-05-27"
+          ],
+          "actionable_episodes": 7,
+          "raw_dates": 6,
+          "raw_episodes": 7
+        }
+      },
+      "gate": "UNDERPOWERED",
+      "observed_combined_book_contribution": {
+        "adverse": {
+          "CROSS": {
+            "daily_net_paise": {
+              "2025-08-19": -123564,
+              "2025-09-25": 452929,
+              "2025-10-09": 776918,
+              "2025-12-04": 221970,
+              "2026-01-01": -21057,
+              "2026-05-27": 378786
+            },
+            "funded_dates": 6,
+            "net_2026_paise": 357729,
+            "net_paise": 1685982,
+            "without_best_two_paise": 456135
+          }
+        },
+        "ordinary": {
+          "CROSS": {
+            "daily_net_paise": {
+              "2025-08-19": -119365,
+              "2025-09-25": 463518,
+              "2025-10-09": 201416,
+              "2025-12-04": 231162,
+              "2026-01-01": -16659,
+              "2026-05-27": 398561
+            },
+            "funded_dates": 6,
+            "net_2026_paise": 381902,
+            "net_paise": 1158633,
+            "without_best_two_paise": 296554
+          }
+        }
+      }
+    }
+  },
+  "status": "COUNTED"
+}

@@ -1,0 +1,16 @@
+{
+  "active": "NIFTY EARLY only versus frozen combined; LATE-only and SENSEX money underpowered",
+  "files": {
+    "2026-11-28-expiry-en516/budget-v3-freeze.json": "1f7d53c886da91565a074d8703b6effc3e572c2709b47421977bf9a3416ce5c2",
+    "2026-11-28-expiry-en516/budget46.py": "6179460fb0e8161c9d13da275a22d90cf9a04fcef7afb0263db0a3e1fc0bfcb2",
+    "2026-11-29-expiry-en584/EN584-results.json": "bea64265e5174953ef13520789db884d808e1b76ad4e0479ca32025a1c605c1c",
+    "2026-11-29-expiry-en584/EN585-results.json": "c7672a16346f1ac73d588b555038a729b451208971eb370c12508180416e8889",
+    "2026-11-29-expiry-en584/EN586-counts.json": "d1ad7d049ef2bdde1ba0db2e3b2565f95d8bf45eefe89b156f3fc10f9ba992cc",
+    "2026-11-29-expiry-en584/attribution.py": "ccb2af042ce275257e7323f9a0f27fe4d40fbf178b8586691e1516d6e5552534",
+    "2026-11-29-expiry-en584/benchmark-freeze.json": "40530dafd2ca6934796004d4da58eb28baaec54651522bd993583804996a40fb",
+    "2026-11-29-expiry-en584/sleeves.py": "7f16e46c214841224471de9783b5e87d108f42e208a68656cc93d23f97c14c5f"
+  },
+  "min_changed_dates": 2,
+  "native": "If normalized orders differ on two or more dates, run both through BUDGET_ONE_LOT with add=False and native exits",
+  "normalized": "EN584 one-lot C0 clock, eight-percent limit, all 16 cost/arrival scenarios"
+}

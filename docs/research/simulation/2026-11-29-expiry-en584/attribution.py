@@ -148,7 +148,7 @@ def persist(native, minute, spec, orders):
                 longest_persistence=maximum, first_change_clock=first)
 
 
-def source_dispatch(tape, spec, exact, records):
+def dispatch_plans(tape, spec, exact, records):
     known = tape.base14["S"]
     if tape.und == "NIFTY" and not exact:
         # Recover the frozen EARLY output only as an input to the original
@@ -173,7 +173,7 @@ def source_dispatch(tape, spec, exact, records):
         assert event["source_rule"] == M.E.ENGINE.encode(plan["r"])
         routed[clock] = M.branch(tape, plan)
     assert routed.keys() == records.keys()
-    return routed
+    return emitted, routed
 
 
 def funnel(minute, spec, exact, archived, old):
@@ -184,7 +184,7 @@ def funnel(minute, spec, exact, archived, old):
     for r in market.values():
         if (r["day"], r["index"]) != (minute.day, minute.und):
             raise ValueError("Misbound frozen market event")
-    active_branches = source_dispatch(minute, sp, exact, market)
+    _, active_branches = dispatch_plans(minute, sp, exact, market)
     expressed = {int(minute.minute[int(i)]) for i in archived["exact_clocks"]}
     ref = M.E.ENGINE.L4
     exact_orders = {arm: defaultdict(list) for arm in old}
