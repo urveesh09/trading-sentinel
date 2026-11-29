@@ -1,7 +1,10 @@
-## EN614 learning contrast frozen before money
+## EN604–614 owner-requested checkpoint — stopped
 
-[Plan](research/simulation/2026-11-29-expiry-en604/EN614-plan.md): a fixed
-opposite-premium veto on expanded SENSEX CROSS. Primary NET is almost an
-alias(1 changed cue/date), so no money; EACH has7 changed cues/dates.
-Rules/data/counts frozen;56 unchanged date controls reused.5 tests pass.
-No new614 profit, live or Production change. Afternoon-only scope preserved.
+No research job is running. Development stays local in Dev; nothing pushed
+or deployed. EN614 has already scored and verified: do not rerun it.
+No successor or independent validator PASS is claimed. Final documentation,
+EN610–614 dispositions and any bounded review remain for explicit resume.
+
+Tester/developer: [complete inheritance](research/simulation/2026-11-29-expiry-en604/INHERITANCE_EN604_614.md).
+Planner: [lessons and next evidence](research/simulation/2026-11-29-expiry-en604/PLANNER_HANDOFF.md).
+Current status: [checkpoint](research/simulation/2026-11-29-expiry-en604/CHECKPOINT.md).

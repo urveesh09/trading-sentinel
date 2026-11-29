@@ -48,3 +48,13 @@ opposite-premium response on the same SENSEX source. Before any new money,
 NET is activation-limited(1 changed cue/date); EACH changes7 cues/dates and
 is a bounded sensitivity pilot. Reuse56 unchanged controls; replay7 dates.
 EN614-freeze.json is written before scoring. No other new family is opened.
+
+## Owner-requested stop checkpoint
+
+EN614 has now scored and reconciled: the fixed EACH veto worsens both
+entry-price models; NET stays count-only. EN610 registration and EN611
+attribution are saved. EN612/613 remain unopened for lack of an eligible
+auxiliary. No successor qualifies. No process remains active. Do not rerun
+scores. Finish documentation/dispositions and bounded review only after
+explicit resume. See CHECKPOINT.md, INHERITANCE_EN604_614.md and
+PLANNER_HANDOFF.md for authoritative state and unfinished work.

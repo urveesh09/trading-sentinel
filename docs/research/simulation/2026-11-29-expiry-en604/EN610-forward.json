@@ -1,0 +1,37 @@
+{
+  "family": "EN610",
+  "stage": "OFFLINE_AFTERNOON_REGISTRATION_ZERO_OBSERVATIONS",
+  "registered_on_ist": "2026-11-29",
+  "first_session_strictly_after": "2026-11-29",
+  "expiry_only": true,
+  "indices_separate": [
+    "NIFTY",
+    "SENSEX"
+  ],
+  "entry_window_seconds": [
+    46800,
+    54000
+  ],
+  "flat_request_seconds": 54720,
+  "last_sale_seconds": 54840,
+  "opening_cash_paise": 3000000,
+  "shared_session_allowance_paise": 1000000,
+  "live_book_started": false,
+  "observations": [],
+  "money_metrics": null,
+  "mechanics_review_complete_expiries_per_index": 10,
+  "economic_review_funded_expiries_per_index": 20,
+  "administrative_checkpoint_eligible_expiries_per_index": 52,
+  "existing_parent_forward_registration_unchanged": true,
+  "sources": {
+    "E03_NORMALIZED": "reference only; exact operational book unavailable",
+    "P21_10K": "reference only; original frozen source/management",
+    "SENSEX_CROSS_OPEN": "unqualified entry-price diagnostic, not a trade nomination"
+  },
+  "not_registered": [
+    "morning/midday expansion",
+    "retired NIFTY phase policy as a profit candidate"
+  ],
+  "intake_limit": "No collector or new-date replay invoked; separately authorized evidence, dated metadata and audited replay required before intake",
+  "source_freeze_sha256": "4412c25d21611880613a995de2d91f7822b5d5a32dc020074071064354346023"
+}

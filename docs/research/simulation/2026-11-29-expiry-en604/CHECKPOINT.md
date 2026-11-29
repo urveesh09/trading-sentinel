@@ -1,24 +1,31 @@
-# EN604–614 implementation checkpoint
+# EN604–614 OWNER-REQUESTED STOP
 
-Owner A1: expiry afternoons13:00–15:00, no morning expansion. Existing
-parent policies stay unchanged. Counts and EN606–609 money completed,
-committed and reconciled:3,824 books,7,264 orders,4,688 source attempts.
-Verifier schema repair is verify604_v2.py; original frozen file preserved.
-52 shared and13 study tests pass. Engine539c4d0c defaults reproduce24
-archived books/256 orders and401 chunks/158,831 packets; normalized old
-harness parity reproduces1,216 books/800 orders.
+Stopped immediately at the owner's quota checkpoint. No process, tester,
+validator or scoring job remains active. Resume only when the owner asks.
 
-EN606/607 NIFTY failed paid screen. EN608 SENSEX is active on50 dates,
-ordinary positive but strict negative. EN609 conditional common-fill
-chosen-side advantage cannot route an entry. No source qualifies yet.
+Read INHERITANCE_EN604_614.md first (tester/developer), then
+PLANNER_HANDOFF.md (next planner). Both contain exact evidence, limitations,
+commits, file map and remaining work. CHECKPOINT_MANIFEST.json inventories
+saved files. Resolve the checkpoint commit with git log; the base before
+this save is 460e01288c609ea197f1d6e930a1eda33fe1c1f1.
 
-Additional EN614 is registered before its new profits: primary NET drops
-only1 cue/date and stays count-only. EACH drops7 cues on7 dates. Its
-freeze is written, with56 date controls reused. Commit before run.
-Next: ML Python -B follow614.py run; then cash/raw-fill verification and
-EN610–613 dispositions/afternoon forward registration. No process active.
+EN604–609 have outcome commits. EN614 has already scored and verified;
+do not run follow614.py run again. EN610 registration and EN611 attribution
+are saved but lack individual outcome acceptance commits. EN612/613 were
+not opened: no qualifying auxiliary. Final EN614 prose, family dispositions,
+consolidated report and registry updates remain. See the inheritance.
 
-Do not rerun money606.py run or overwrite result members. Existing money
-runs are immutable and no source may be changed during the EN614 score.
-Use C:/Users/Urveesh/sentinel-ml-venv/Scripts/python.exe. No provider,
-Production export/write, live book, push or deployment is authorized.
+Existing completed checks: 70 mechanics tests; 3,936 newly replayed books
+and 7,488 new modeled orders checked; 16 fresh-process reruns matched.
+Reused controls are separate. No new experiments ran at this checkpoint.
+No independent external validator verdict exists.
+
+No successor qualifies. Expanded SENSEX CROSS is active but loses under
+strict entry prices. NIFTY phase consensus and the extra opposite-premium
+veto did not improve the paid screen. Monetary totals are independent daily
+books, not continuous-wallet returns. Fees remain proxies.
+
+Preserve ignored local ledgers and prior evidence paths. Do not overwrite
+scores or read C1/reserved data. No provider calls, downloads, Production
+exports/changes, live books, pushes or deployments were performed here.
+All work is local Dev. Original policies and normal F&O are unchanged.

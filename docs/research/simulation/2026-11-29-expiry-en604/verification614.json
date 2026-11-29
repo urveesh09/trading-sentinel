@@ -1,0 +1,13 @@
+{
+  "checked": {
+    "new_books": 112,
+    "new_orders": 224,
+    "reused_books": 896,
+    "reused_orders": 2432,
+    "source_attempts": 1616
+  },
+  "external_validator": false,
+  "family": "EN614",
+  "result_sha256": "348ca5510566b1abf798a008a6ca2542b111606288aae8356253481938dd8be3",
+  "scope": "Shared raw-fill audit plus same-author cash/cue/reuse reconstruction"
+}

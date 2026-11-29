@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "case": 0,
+      "date": "2026-08-25",
+      "identical": true,
+      "index": "NIFTY",
+      "no_better_than_signal": false,
+      "profile": "PHASE2",
+      "sha256": "5e709af6ff79946b0532aa184084e78e28f0b54e134faffbf2edc89c1d1234e5"
+    },
+    {
+      "case": 1,
+      "date": "2026-08-25",
+      "identical": true,
+      "index": "NIFTY",
+      "no_better_than_signal": true,
+      "profile": "PHASE2",
+      "sha256": "8684e3e81713fd21ed64950b4d36d48f90fd251e4f9bf364eaf774294b18dd24"
+    },
+    {
+      "case": 2,
+      "date": "2026-09-01",
+      "identical": true,
+      "index": "NIFTY",
+      "no_better_than_signal": false,
+      "profile": "PHASE1",
+      "sha256": "944641e59077c72dc92e102747bf523feb19e33c64912862bb1d6f643d15f901"
+    },
+    {
+      "case": 3,
+      "date": "2026-09-01",
+      "identical": true,
+      "index": "NIFTY",
+      "no_better_than_signal": true,
+      "profile": "PHASE1",
+      "sha256": "1f473e48124e0c243e0a379c0fa5422b60a5843186adb1c41cbac2cc04b258b7"
+    },
+    {
+      "case": 4,
+      "date": "2026-09-15",
+      "identical": true,
+      "index": "NIFTY",
+      "no_better_than_signal": false,
+      "profile": "DELAY10",
+      "sha256": "161deee8db07f6c306e5bcc5d6e35878737a75384e8ed28ddda01ec8170b18ec"
+    },
+    {
+      "case": 5,
+      "date": "2026-09-15",
+      "identical": true,
+      "index": "NIFTY",
+      "no_better_than_signal": true,
+      "profile": "DELAY10",
+      "sha256": "fb35e6d6c19d16ec04d6e3c9154c393ee43335f97733ccc8728ae27ffdf40e93"
+    },
+    {
+      "case": 6,
+      "date": "2025-11-13",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": false,
+      "profile": "CROSS1250",
+      "sha256": "019dc1dcde6044a7b05c966b596a711eec4a35785d4802b395ff039d5a95e10c"
+    },
+    {
+      "case": 7,
+      "date": "2025-11-13",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": true,
+      "profile": "CROSS1250",
+      "sha256": "019dc1dcde6044a7b05c966b596a711eec4a35785d4802b395ff039d5a95e10c"
+    },
+    {
+      "case": 8,
+      "date": "2026-04-30",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": false,
+      "profile": "CROSS_OPEN",
+      "sha256": "8c26e3d55a524b41a0e8b5fa51ecb66f8816355c3b69045cce4fcfe04f02f03e"
+    },
+    {
+      "case": 9,
+      "date": "2026-04-30",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": true,
+      "profile": "CROSS_OPEN",
+      "sha256": "97a5bcc37e94d93bf5074048a38a4d4d04e41605a5c8fb0be05a899839888997"
+    },
+    {
+      "case": 10,
+      "date": "2026-09-17",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": false,
+      "profile": "CROSS_OPPOSITE",
+      "sha256": "1d7a23418bc77824900a756e417721b13915fe56156b6db256919207f0d8d4ba"
+    },
+    {
+      "case": 11,
+      "date": "2026-09-17",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": true,
+      "profile": "CROSS_OPPOSITE",
+      "sha256": "4ca9a6a5aa7557ec1beb3abbf692fc5c13f7b2f051c83d716db6d97f9b03d855"
+    },
+    {
+      "case": 12,
+      "date": "2025-08-19",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": false,
+      "profile": "CROSS614_EACH",
+      "sha256": "fe4d1a7d9752badd2fa66598652ba01f31c4af7890051a6807ec6c1231a28a67"
+    },
+    {
+      "case": 13,
+      "date": "2025-08-19",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": true,
+      "profile": "CROSS614_EACH",
+      "sha256": "f7b89bb4286f4ce8d78281e42d8085ddef22afb7f8c87b383e7680b365bd598d"
+    },
+    {
+      "case": 14,
+      "date": "2026-09-17",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": false,
+      "profile": "CROSS614_EACH",
+      "sha256": "019dc1dcde6044a7b05c966b596a711eec4a35785d4802b395ff039d5a95e10c"
+    },
+    {
+      "case": 15,
+      "date": "2026-09-17",
+      "identical": true,
+      "index": "SENSEX",
+      "no_better_than_signal": true,
+      "profile": "CROSS614_EACH",
+      "sha256": "019dc1dcde6044a7b05c966b596a711eec4a35785d4802b395ff039d5a95e10c"
+    }
+  ],
+  "scope": "16 specified cases in16 fresh interpreters"
+}

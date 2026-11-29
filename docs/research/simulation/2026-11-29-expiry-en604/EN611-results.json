@@ -1,0 +1,65 @@
+{
+  "family": "EN611",
+  "normalized_stage": "ALIAS_REUSE",
+  "native_stage": "NOT_OPENED_UNQUALIFIED_COMPLEMENT_REQUIRES_NATIVE_ENGINE_CONTRACT",
+  "results": {
+    "0.25|1|0|0": {
+      "daily": {
+        "2024-10-31": -8876,
+        "2025-02-06": -29617,
+        "2025-06-12": 3913,
+        "2025-08-07": 94332,
+        "2025-08-21": 24051,
+        "2025-11-25": 61420,
+        "2026-08-04": 9425
+      },
+      "dates": 7,
+      "net": 154648,
+      "without_best_two": -1104
+    },
+    "0.25|1|0|1": {
+      "daily": {
+        "2024-10-31": -4760,
+        "2025-02-06": -32618,
+        "2025-06-12": -21224,
+        "2025-08-07": 92832,
+        "2025-08-21": -13404,
+        "2025-11-25": 59110,
+        "2026-08-04": 8124
+      },
+      "dates": 7,
+      "net": 88060,
+      "without_best_two": -63882
+    },
+    "0.25|1|500|1": {
+      "daily": {
+        "2024-10-31": -9380,
+        "2025-02-06": -33618,
+        "2025-06-12": -22224,
+        "2025-08-07": 91832,
+        "2025-08-21": -14404,
+        "2025-11-25": 58110,
+        "2026-08-04": 7124
+      },
+      "dates": 7,
+      "net": 77440,
+      "without_best_two": -72502
+    },
+    "3|3|500|1": {
+      "daily": {
+        "2024-10-31": -9880,
+        "2025-02-06": -35117,
+        "2025-06-12": -23723,
+        "2025-08-07": 90332,
+        "2025-08-21": -15904,
+        "2025-11-25": 56611,
+        "2026-08-04": 5825
+      },
+      "dates": 7,
+      "net": 68144,
+      "without_best_two": -78799
+    }
+  },
+  "new_money_scored": false,
+  "reason": "Incremental normalized entries are tail-dependent under both principal fills; no independent native paid-add integration was represented by the one-lot engine."
+}
