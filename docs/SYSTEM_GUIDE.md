@@ -1,3 +1,8 @@
+<!-- EN617_A -->
+## EN617 direction lab: A scored, choice committed before B (2026-11-29, Dev only)
+
+[A receipt](research/simulation/2026-11-29-expiry-en615/a-results.json), 81 NIFTY dates of 2019-20: stamp-lag test passed (lag 0 0.90/0.94); date means L1 -0.04, L2 -0.12, L4 -0.11, L5 +0.06 (t 0.37, +0.03 skipped). **Goes to B: L1 and L5.** L2 and L4 A means are not positive. Independent rebuild before B: 0 mismatches; cut/corrupt checks passed. Nothing live.
+
 <!-- EN617_FREEZE -->
 ## EN617 direction lab: frozen (2026-11-29, Dev only)
 
