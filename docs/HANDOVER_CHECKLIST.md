@@ -1,3 +1,8 @@
+<!-- EN614_RESULT -->
+## EN614 outcome recorded: rejected sensitivity
+
+The opposite-premium veto (EACH) removed 7 SENSEX cues; the 6 that had traded netted +₹2,950.17 normal / +₹2,252.89 strict, so net falls to +₹6,587.75 / −₹7,194.11. The registered NET form stayed count-only. All 1,008 books rebuilt from raw rows. Fixed filter retired; no successor.
+
 <!-- EN612_613_NOT_OPENED -->
 ## EN612 and EN613 recorded as not opened
 
