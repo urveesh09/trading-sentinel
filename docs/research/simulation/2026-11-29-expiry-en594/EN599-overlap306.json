@@ -1,0 +1,8 @@
+{
+  "added_cues": 22,
+  "arms": 9,
+  "ledger_index_sha256": "895a8e3215fc697ae3a58999892a4696a8642de8fc7e7a2efd9664d879d37765",
+  "note": "Any EN306 arm's first-entry intent, parent entries included, so this is an upper bound; side not compared",
+  "same_minute": 0,
+  "within_one_minute": 0
+}

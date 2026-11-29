@@ -1,3 +1,8 @@
+<!-- EN599_RESULT -->
+## EN599 staged trend-then-pullback entry rejected
+
+[EN599](research/simulation/2026-11-29-expiry-en594/EN599.md): a one-minute memory adds no trade; three minutes adds 22 signals that lose in 16/16 settings (-Rs 235.04 A, -Rs 3,096.13 B). No overlap with EN306 entry intents.
+
 <!-- EN598_RESULT -->
 ## EN598 morning clone priced (research only)
 
