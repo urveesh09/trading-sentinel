@@ -4,7 +4,10 @@
 
 EN582's SENSEX direction stage is tested. **Frozen verdict SIGN_ONLY under both
 tie readings, not SENSEX_PASS** ([SENSEX.md](SENSEX.md)). Amendment A1 (G2)
-therefore closes the S1 line for this round. **Validation: pending.**
+therefore closes the S1 line for this round. **family-validator: PASS** on its one
+pass, no repo file changed ([VALIDATION.md](VALIDATION.md): claude-opus-5-5,
+medium, session `cf7c0313-e826-4cbc-8a4c-e90a9e14b70c`). PASS means the work
+matches its plan; it says nothing about profit.
 
 | Family or stage | State |
 |---|---|
@@ -20,7 +23,7 @@ No S1 order has been priced. SIGN_ONLY is not a falsification.
 ## Commits (Dev only, not pushed or deployed)
 
 Base `d07fdb42`. Freeze `ea4179e2`, count gate and stamp test (b) `a186d2bd`,
-then the result commit that adds this file.
+result `7bb90b81`, then the commit that records the validator verdict.
 
 ## Commands
 
@@ -68,7 +71,9 @@ Production change. The earlier disclosed copy of NIFTY 2024-01-11 still stands.
 
 ## What is left
 
-Nothing is open in the S1 line for this round. The next step is the owner's.
+Nothing is open in the S1 line for this round. The next step is the owner's. The
+validator asks whether to accept the closure, which A1 already requires, and
+whether to build the G6 safeguard now as standalone work.
 
 * A later S1 pricing would need a **new registration** that states the SX and T1
   results and treats neither set of dates as untouched.

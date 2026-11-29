@@ -1,3 +1,13 @@
+<!-- EN582_VALIDATED -->
+## 2026-11-29 research: EN582 direction stage validated
+
+family-validator (claude-opus-5-5, medium) returned
+[PASS](research/simulation/2026-11-29-expiry-en582/VALIDATION.md) and changed no
+repo file. PASS means the work matches its plan; the verdict stays SIGN_ONLY, not
+SENSEX_PASS, so the S1 line is closed for this round and the sealed cohort stays
+sealed. One rounding slip in the report's descriptive range is corrected; no
+receipt, code, runtime or atlas change. Not pushed or deployed.
+
 <!-- EN582_RESULT -->
 ## 2026-11-29 research: EN582 SENSEX direction is SIGN_ONLY; the S1 line closes for this round
 

@@ -8,7 +8,7 @@ priced, and the sealed cohort C1 stays sealed.
 This is a direction test. No order, fill, fee or money was computed, so it is
 neither a losing trading result nor a profitable one. SIGN_ONLY is not a
 falsification. EN575's label (transfer to 2024-25 NIFTY not established) is
-unchanged.
+unchanged. family-validator: **PASS** ([VALIDATION.md](VALIDATION.md)).
 
 ## Gates, all passed before the one score
 
@@ -39,7 +39,7 @@ Day 0's p uses its 5,000 draws; the others use 10,000.
 * The placebo's middle 90% runs from -0.208 to +0.211. An observed +0.047 is
   ordinary under no effect.
 * The standard error is about 0.10. A rough two-standard-error range, -0.16 to
-  +0.25, holds both zero and T1's +0.205 and stops well short of Day 0's +0.453.
+  +0.26, holds both zero and T1's +0.205 and stops well short of Day 0's +0.453.
   This range is a description added after scoring, not part of the rule.
 * The A1 planning table put a pass at 75-96% for a full Day-0-size effect and at
   31-37% for a T1-size effect. So the miss counts against a Day-0-size effect on
@@ -112,7 +112,8 @@ None can pass or rescue the verdict.
   EN575's standard-library raw reader, IEEE series and minute move; the rest is
   rewritten. It matched every per-date value, probe, count, label, year row and
   both stamp tests under both readings, with no mismatch. It does not recompute
-  the secondaries in the table above or the parity-against-cash figures.
+  the secondaries in the table above or the parity-against-cash figures;
+  family-validator recomputed those with its own code and they match.
 
 ## Files
 

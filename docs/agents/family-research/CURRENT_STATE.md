@@ -9,7 +9,8 @@ All three data gates passed. On 57 SENSEX cue dates T was +0.047, p .361, -0.003
 without the two largest dates and T_pb +0.058; exact paise reads the same. This
 is not SENSEX_PASS, so under A1 EN576-EN581, the EN582 money stage and EN583 are
 NOT_OPENED, no S1 order is priced and C1 stays sealed. It is not a falsification
-or a money result. family-validator: pending.
+or a money result. family-validator (claude-opus-5-5, medium) returned
+[PASS](../../research/simulation/2026-11-29-expiry-en582/VALIDATION.md).
 
 ## Planner handoff: Amendment A1, SENSEX direction before any S1 pricing
 
