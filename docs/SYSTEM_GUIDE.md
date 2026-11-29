@@ -1,3 +1,8 @@
+<!-- EN586_SLEEVE_RESULT -->
+## EN586 EARLY-only result
+
+[EN586](research/simulation/2026-11-29-expiry-en584/EN586.md) reran the supported EARLY-only contrast in the shared book and native minute dispatcher. Removing LATE improved exposed net. EARLY remained negative in 2026 and concentration checks under entry stress.
+
 <!-- EN586_SLEEVE_FREEZE -->
 ## EN586 branch test freeze
 
