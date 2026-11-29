@@ -1,3 +1,8 @@
+<!-- EN596_FIDELITY -->
+## EN596 hidden gates and fidelity (counts only)
+
+[EN596](research/simulation/2026-11-29-expiry-en594/EN596.md): NIFTY P21 reconstructs exactly where rebuildable. SENSEX CROSS contains a Rs 1,250 one-lot limit inside the signal: without it 57 dates would signal instead of 6; EN166 history argues against removing it. An id-keyed research cache can pass signals between dates; guarded here, older date-by-date studies unchecked.
+
 <!-- EN595_PREDICATES -->
 ## EN595 simultaneous E03.2 conditions (counts only)
 

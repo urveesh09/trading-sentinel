@@ -1,0 +1,25 @@
+{
+  "examples": [
+    "Research source is not this tape's own: NIFTY 2025-04-30 vec_e032",
+    "Research source is not this tape's own: NIFTY 2025-08-07 vec_e032",
+    "Research source is not this tape's own: NIFTY 2025-10-14 vec_e032",
+    "Research source is not this tape's own: NIFTY 2025-11-25 vec_e032",
+    "Research source is not this tape's own: NIFTY 2026-01-13 vec_e032",
+    "Research source is not this tape's own: NIFTY 2026-02-10 vec_e032"
+  ],
+  "family": "EN596",
+  "mechanism": {
+    "own_signal_values": [
+      0
+    ],
+    "served_the_planted_entry": true
+  },
+  "note": "Which dates collide depends on memory allocation, so the count can differ between runs.",
+  "observed_in_the_first_builder": [
+    "2025-03-20 read the entry written for 2025-02-06 (bar 808)",
+    "2025-09-16 read the entry written for 2025-04-17 (bar 833)"
+  ],
+  "pre_fix_walk_dates_the_guard_rejected": 13,
+  "scope": "Deliberate reproduction in a scratch walk; no result uses these arrays",
+  "yielded_tapes": 76
+}

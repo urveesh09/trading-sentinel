@@ -1,0 +1,1695 @@
+{
+  "dates": 63,
+  "evaluations_refused_only_by_the_ceiling": 176,
+  "family": "EN596",
+  "mismatching_dates": [],
+  "per_date": {
+    "2025-07-29": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          814,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          814,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-08-05": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [],
+      "owner_10000": [],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-08-12": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [],
+      "owner_10000": [],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-08-19": {
+      "archived_p21_thesis": [
+        [
+          886,
+          -1
+        ]
+      ],
+      "no_source_ceiling": [
+        [
+          848,
+          -1
+        ],
+        [
+          886,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          848,
+          -1
+        ],
+        [
+          886,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [
+        [
+          886,
+          -1
+        ]
+      ],
+      "source_equals_archived_thesis": true
+    },
+    "2025-08-26": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          794,
+          -1
+        ],
+        [
+          807,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          794,
+          -1
+        ],
+        [
+          807,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-09-04": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          790,
+          -1
+        ],
+        [
+          796,
+          1
+        ],
+        [
+          824,
+          -1
+        ],
+        [
+          857,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          790,
+          -1
+        ],
+        [
+          796,
+          1
+        ],
+        [
+          824,
+          -1
+        ],
+        [
+          857,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 5,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-09-11": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          879,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          879,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-09-18": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          781,
+          -1
+        ],
+        [
+          796,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          781,
+          -1
+        ],
+        [
+          796,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-09-25": {
+      "archived_p21_thesis": [
+        [
+          881,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "no_source_ceiling": [
+        [
+          798,
+          -1
+        ],
+        [
+          800,
+          1
+        ],
+        [
+          881,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          798,
+          -1
+        ],
+        [
+          800,
+          1
+        ],
+        [
+          881,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [
+        [
+          881,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "source_equals_archived_thesis": true
+    },
+    "2025-10-01": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [],
+      "owner_10000": [],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-10-09": {
+      "archived_p21_thesis": [
+        [
+          877,
+          1
+        ]
+      ],
+      "no_source_ceiling": [
+        [
+          877,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          877,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [
+        [
+          877,
+          1
+        ]
+      ],
+      "source_equals_archived_thesis": true
+    },
+    "2025-10-16": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          801,
+          1
+        ],
+        [
+          849,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          801,
+          1
+        ],
+        [
+          849,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-10-23": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          835,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          835,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-10-30": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          799,
+          1
+        ],
+        [
+          862,
+          1
+        ],
+        [
+          867,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          799,
+          1
+        ],
+        [
+          862,
+          1
+        ],
+        [
+          867,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 6,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-11-06": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          786,
+          -1
+        ],
+        [
+          829,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          786,
+          -1
+        ],
+        [
+          829,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-11-13": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          794,
+          1
+        ],
+        [
+          840,
+          -1
+        ],
+        [
+          876,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          794,
+          1
+        ],
+        [
+          840,
+          -1
+        ],
+        [
+          876,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 5,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-11-20": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          877,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          877,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-11-27": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          782,
+          -1
+        ],
+        [
+          803,
+          -1
+        ],
+        [
+          883,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          782,
+          -1
+        ],
+        [
+          803,
+          -1
+        ],
+        [
+          883,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-12-04": {
+      "archived_p21_thesis": [
+        [
+          893,
+          1
+        ]
+      ],
+      "no_source_ceiling": [
+        [
+          893,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          893,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [
+        [
+          893,
+          1
+        ]
+      ],
+      "source_equals_archived_thesis": true
+    },
+    "2025-12-11": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          785,
+          -1
+        ],
+        [
+          840,
+          -1
+        ],
+        [
+          862,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          785,
+          -1
+        ],
+        [
+          840,
+          -1
+        ],
+        [
+          862,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 5,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-12-18": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          786,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          786,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2025-12-24": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          793,
+          -1
+        ],
+        [
+          867,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          793,
+          -1
+        ],
+        [
+          867,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-01-01": {
+      "archived_p21_thesis": [
+        [
+          877,
+          -1
+        ]
+      ],
+      "no_source_ceiling": [
+        [
+          877,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          877,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [
+        [
+          877,
+          -1
+        ]
+      ],
+      "source_equals_archived_thesis": true
+    },
+    "2026-01-08": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          781,
+          -1
+        ],
+        [
+          827,
+          1
+        ],
+        [
+          862,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          781,
+          -1
+        ],
+        [
+          827,
+          1
+        ],
+        [
+          862,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-01-14": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          802,
+          -1
+        ],
+        [
+          814,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          802,
+          -1
+        ],
+        [
+          814,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-01-22": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          811,
+          -1
+        ],
+        [
+          815,
+          1
+        ],
+        [
+          819,
+          -1
+        ],
+        [
+          833,
+          1
+        ],
+        [
+          872,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          811,
+          -1
+        ],
+        [
+          815,
+          1
+        ],
+        [
+          819,
+          -1
+        ],
+        [
+          833,
+          1
+        ],
+        [
+          872,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 8,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-01-29": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          814,
+          1
+        ],
+        [
+          825,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          814,
+          1
+        ],
+        [
+          825,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-02-05": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          881,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          881,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-02-12": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          829,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          829,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-02-19": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          802,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          802,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-02-26": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          785,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          785,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-03-05": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          785,
+          -1
+        ],
+        [
+          834,
+          -1
+        ],
+        [
+          880,
+          1
+        ],
+        [
+          881,
+          1
+        ],
+        [
+          882,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          785,
+          -1
+        ],
+        [
+          834,
+          -1
+        ],
+        [
+          880,
+          1
+        ],
+        [
+          881,
+          1
+        ],
+        [
+          882,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 7,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-03-12": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          806,
+          1
+        ],
+        [
+          811,
+          1
+        ],
+        [
+          840,
+          -1
+        ],
+        [
+          852,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          806,
+          1
+        ],
+        [
+          811,
+          1
+        ],
+        [
+          840,
+          -1
+        ],
+        [
+          852,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 8,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-03-19": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          794,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          794,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-03-25": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          864,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          864,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-04-02": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          782,
+          1
+        ],
+        [
+          787,
+          -1
+        ],
+        [
+          805,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          782,
+          1
+        ],
+        [
+          787,
+          -1
+        ],
+        [
+          805,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-04-09": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          802,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          802,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-04-16": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          824,
+          1
+        ],
+        [
+          872,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          824,
+          1
+        ],
+        [
+          872,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-04-23": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          800,
+          1
+        ],
+        [
+          827,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          800,
+          1
+        ],
+        [
+          827,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-04-30": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          786,
+          -1
+        ],
+        [
+          811,
+          1
+        ],
+        [
+          822,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          786,
+          -1
+        ],
+        [
+          811,
+          1
+        ],
+        [
+          822,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-05-07": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          781,
+          1
+        ],
+        [
+          791,
+          -1
+        ],
+        [
+          799,
+          -1
+        ],
+        [
+          888,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          781,
+          1
+        ],
+        [
+          791,
+          -1
+        ],
+        [
+          799,
+          -1
+        ],
+        [
+          888,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 7,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-05-14": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          784,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          784,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-05-21": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          814,
+          1
+        ],
+        [
+          818,
+          1
+        ],
+        [
+          883,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          814,
+          1
+        ],
+        [
+          818,
+          1
+        ],
+        [
+          883,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-05-27": {
+      "archived_p21_thesis": [
+        [
+          868,
+          -1
+        ]
+      ],
+      "no_source_ceiling": [
+        [
+          868,
+          -1
+        ],
+        [
+          883,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          868,
+          -1
+        ],
+        [
+          883,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [
+        [
+          868,
+          -1
+        ]
+      ],
+      "source_equals_archived_thesis": true
+    },
+    "2026-06-04": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          787,
+          -1
+        ],
+        [
+          795,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          787,
+          -1
+        ],
+        [
+          795,
+          -1
+        ],
+        [
+          892,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 5,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-06-11": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          788,
+          -1
+        ],
+        [
+          794,
+          -1
+        ],
+        [
+          803,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          788,
+          -1
+        ],
+        [
+          794,
+          -1
+        ],
+        [
+          803,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 4,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-06-18": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          792,
+          1
+        ],
+        [
+          859,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          792,
+          1
+        ],
+        [
+          859,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-06-25": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          784,
+          1
+        ],
+        [
+          788,
+          -1
+        ],
+        [
+          851,
+          -1
+        ],
+        [
+          854,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          784,
+          1
+        ],
+        [
+          788,
+          -1
+        ],
+        [
+          851,
+          -1
+        ],
+        [
+          854,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 6,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-07-02": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [],
+      "owner_10000": [],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-07-09": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          784,
+          1
+        ],
+        [
+          804,
+          -1
+        ],
+        [
+          819,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          784,
+          1
+        ],
+        [
+          804,
+          -1
+        ],
+        [
+          819,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 6,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-07-16": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          811,
+          -1
+        ],
+        [
+          822,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          811,
+          -1
+        ],
+        [
+          822,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 6,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-07-23": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [],
+      "owner_10000": [],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-07-30": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          793,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          793,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-08-06": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          840,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          840,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-08-13": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          824,
+          1
+        ],
+        [
+          847,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          824,
+          1
+        ],
+        [
+          847,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-08-20": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [],
+      "owner_10000": [],
+      "refused_by_1250_evaluations": 0,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-08-27": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          836,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          836,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 2,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-09-03": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          806,
+          -1
+        ],
+        [
+          844,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          806,
+          -1
+        ],
+        [
+          844,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 6,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-09-10": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          877,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          877,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-09-17": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          857,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          857,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-09-24": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          785,
+          1
+        ],
+        [
+          791,
+          -1
+        ],
+        [
+          825,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          785,
+          1
+        ],
+        [
+          791,
+          -1
+        ],
+        [
+          825,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 5,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-10-01": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          781,
+          1
+        ],
+        [
+          822,
+          -1
+        ]
+      ],
+      "owner_10000": [
+        [
+          781,
+          1
+        ],
+        [
+          822,
+          -1
+        ]
+      ],
+      "refused_by_1250_evaluations": 3,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    },
+    "2026-10-08": {
+      "archived_p21_thesis": [],
+      "no_source_ceiling": [
+        [
+          795,
+          1
+        ]
+      ],
+      "owner_10000": [
+        [
+          795,
+          1
+        ]
+      ],
+      "refused_by_1250_evaluations": 1,
+      "source_1250": [],
+      "source_equals_archived_thesis": true
+    }
+  },
+  "refused_one_lot_cost_rupees": {
+    "max": 5992.66,
+    "median": 2414.6800000000003,
+    "min": 1291.72
+  },
+  "scope": "SENSEX CROSS source, counts only; nothing is priced or traded",
+  "source": {
+    "family": "EN166",
+    "id": "EN166:0004",
+    "settings": {
+      "approach_noise": 0,
+      "hold": 24,
+      "premium_confirmation": 2
+    }
+  },
+  "source_matches_archive_on_dates": 63,
+  "summary": {
+    "no_source_ceiling": {
+      "dates": 57,
+      "dates_without_a_source_thesis": 51,
+      "thesis_clocks": 121
+    },
+    "owner_10000": {
+      "dates": 57,
+      "dates_without_a_source_thesis": 51,
+      "thesis_clocks": 121
+    },
+    "source_1250": {
+      "dates": 6,
+      "dates_without_a_source_thesis": 0,
+      "thesis_clocks": 7
+    }
+  }
+}
