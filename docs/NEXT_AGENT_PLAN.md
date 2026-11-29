@@ -1,3 +1,8 @@
+<!-- EN598_COUNTS -->
+## EN598/EN599 counts and harness parity (no new price)
+
+[Counts](research/simulation/2026-11-29-expiry-en594/EN598-599-counts.json): NIFTY morning clone 66 eligible episodes on 39 dates and three-minute staged additions 22 on 20 dates meet the floor; the post-15:00 clone (1) and one-minute grace (0 additions) do not. The harness reproduces all 1,216 retained EN584 E03.2 books.
+
 <!-- EN597_RESULT -->
 ## EN597 polling and feature clock (counts only)
 

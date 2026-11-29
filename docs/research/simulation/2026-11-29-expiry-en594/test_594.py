@@ -177,3 +177,98 @@ class CacheScope(TestCase):
             cache[(id(tape), "made inside")] = 3
         self.assertNotIn((id(tape), "made inside"), cache)
         self.assertIn((id(other), "keep"), cache)
+
+
+def judged(minute, close=100.0, side=1, er=.8, atr=2.0, fail=(), valid=True):
+    states = {n: (P.FAIL if n in fail else P.PASS) for n in P.MARKET}
+    result = dict(valid=valid, invalid=None if valid else "invalid_bar", direction=side if valid else 0,
+                  er=er * side if valid else None, atr=atr, states=states)
+    return minute, close, result
+
+
+class StagedMachine(TestCase):
+    def run_machine(self, rows, grace):
+        import entries594 as E
+        minutes, closes, results = zip(*rows)
+        cues, log = E.staged(minutes, closes, results, grace)
+        return [(m, d, a) for m, d, a in cues], [kind for _, kind, _ in log]
+
+    def arm(self, minute, **kw):
+        return judged(minute, fail=("pullback", "resume"), **kw)             # strong, no pullback yet
+
+    def ready(self, minute, **kw):
+        return judged(minute, er=.5, fail=("efficiency",), **kw)             # only efficiency missing
+
+    def test_grace_one_expires_where_grace_three_still_fires(self):
+        rows = [self.arm(800), judged(801, er=.4, fail=("efficiency", "resume")), self.ready(802)]
+        self.assertEqual(self.run_machine(rows, 1)[0], [])
+        self.assertEqual(self.run_machine(rows, 3)[0], [(802, 1, 800)])
+
+    def test_first_arm_wins_and_is_not_refreshed(self):
+        rows = [self.arm(800), self.arm(801, close=105.0), self.ready(802, close=104.0)]
+        cues, log = self.run_machine(rows, 1)
+        self.assertEqual((cues, log[:2]), ([], ["ARM", "EXPIRED"]))
+
+    def test_cancellations(self):
+        for row, reason in ((judged(801, side=-1, er=.5, fail=("efficiency",)), "CANCEL_REVERSAL"),
+                            (self.ready(801, close=97.9), "CANCEL_RETRACE"),
+                            (judged(801, valid=False), "CANCEL_HISTORY")):
+            cues, log = self.run_machine([self.arm(800), row, self.ready(802)], 3)
+            self.assertIn(reason, log)
+            self.assertEqual(cues, [], reason)
+        self.assertEqual(self.run_machine([self.arm(800), self.ready(801, close=98.0)], 1)[0], [(801, 1, 800)])
+
+    def test_one_cue_per_arm_and_the_source_cutoff(self):
+        rows = [self.arm(800), self.ready(801), self.ready(802)]
+        self.assertEqual(self.run_machine(rows, 3)[0], [(801, 1, 800)])
+        self.assertEqual(self.run_machine([self.arm(899), self.ready(900)], 3)[0], [])
+        self.assertEqual(self.run_machine([self.arm(779), self.ready(780)], 3)[0], [])
+
+    def test_other_failures_block_the_cue(self):
+        for broken in ("extension", "pullback", "resume", "futures"):
+            rows = [self.arm(800), judged(801, er=.5, fail=("efficiency", broken))]
+            self.assertEqual(self.run_machine(rows, 3)[0], [], broken)
+
+
+class LateWindow(TestCase):
+    """15:03 is the last cue that fills at 15:04 and still completes 480 s at the 15:12 flat request."""
+
+    def test_timing_on_a_synthetic_minute_tape(self):
+        from contextlib import closing
+        from pathlib import Path
+        import sqlite3
+        from tempfile import TemporaryDirectory
+        import entries594 as E
+        from docs.research.simulation.expiry_replay.bars import BarSession, BarTape
+        from docs.research.simulation.expiry_replay.engine import Settings
+        from docs.research.simulation.expiry_replay.bar_replay import BarRules, simulate
+        from docs.research.simulation.expiry_replay.evidence import File, Tariff
+        from docs.research.simulation.expiry_replay.workflow import RESEARCH, digest
+
+        day = "2030-01-01"
+        with TemporaryDirectory(dir=RESEARCH) as folder:
+            path = Path(folder) / "bars.sqlite"
+            with closing(sqlite3.connect(path)) as conn, conn:
+                conn.execute("CREATE TABLE candles(kind TEXT, underlying TEXT, expiry TEXT, strike REAL,"
+                             " opt TEXT, interval TEXT, datetime TEXT, open REAL, high REAL, low REAL,"
+                             " close REAL, volume REAL)")
+                for start in range(555, 914):
+                    stamp = f"{day} {start // 60:02d}:{start % 60:02d}:00"
+                    for kind, strike, side, price in (("index", 0, "", 20_000.0), ("option", 20_100, "CE", 10.0)):
+                        conn.execute("INSERT INTO candles VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                                     (kind, "NIFTY", day if side else "", strike, side, "1minute", stamp,
+                                      price, price, price, price, 100))
+            for low, high, cue, filled, decided, reason, sold in (
+                    (900, 904, 903, 904, 912, "FLAT", 913), (900, 904, 902, 903, 911, "H480", 912),
+                    (900, 904, 904, None, None, None, None), (570, 780, 779, 780, 788, "H480", 789)):
+                spec = BarSession(day, "NIFTY", 65, 5, "synthetic", 60, 0, None, E.calendar(low, high),
+                                  Tariff(2360, .0005, .0015, 65, "synthetic"), File(path, digest(path)))
+                tape = BarTape(spec)
+                enter = E.make_policy(tape, "x", [(cue * 60, 1)], (low, high))
+                orders = simulate(tape, Settings(.25, ttl=60), BarRules(60, 1), enter, period=60)["orders"]
+                if filled is None:
+                    self.assertEqual(orders, [])
+                    continue
+                buy, sale = orders
+                self.assertEqual((buy["proxy_open"], sale["decision"], sale["reason"], sale["proxy_open"]),
+                                 (filled * 60, decided * 60, reason, sold * 60), cue)

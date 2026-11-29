@@ -1,0 +1,8 @@
+{
+  "identical": {
+    "books": 1216,
+    "dates": 76,
+    "orders": 800
+  },
+  "stage": "harness parity against EN584's retained E03.2 books; no new decision was priced"
+}
