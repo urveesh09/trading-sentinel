@@ -1,3 +1,15 @@
+<!-- EN644-RESULT -->
+## EN644 result: OPTION_ONLY, E03.2's one-minute dip is in the option prints, not in the index (2026-11-30, Dev only, local commit, not validated)
+
+On the 37 NIFTY E03.2 cues (23 used dates) only 19 (51.4%, under the 55% line) saw the index give back anything in the next minute,
+median -0.14 bp; so EN645 (2019-22 index test, sentence L1) is skipped by the rule, C1X is not reached and EN646 does not open;
+EN648 (recorder asks from 2026-12-08) is the remaining test. The option dip itself is real in the saved prints: buying a minute
+later was cheaper on 23 of 25 matched cues, median 18 ticks (Rs 67.50 a lot), against a random-minute decay baseline of 8 ticks
+(Rs 23.75), so DECAY_ONLY is false. Money (description): lane A -Rs 2,912 vs B1 +3,750 on the 25 matched cues; B1 drops 8 cues
+that earned +1,002 in lane A; three dates carry 55% of the gain; B2 (two minutes later) is worse than B1. Lane B2 as the plan wrote
+it cannot run (AMENDMENT A1); built as the same contract re-issued at T+60. Separate rebuild 1,779 comparisons, 0 mismatches. Details
+`docs/research/simulation/2026-11-30-expiry-en643/EN643.md`.
+
 <!-- EN643-RESULT -->
 ## EN643 result: what E03.2 pays (2026-11-30, Dev only, local commit, not validated)
 
