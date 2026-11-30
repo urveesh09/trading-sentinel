@@ -1,3 +1,10 @@
+<!-- EN643-CHECKPOINT -->
+## EN643-EN649 run 1 checkpoint (2026-11-30, Dev only, local commits, validator pending)
+
+Plan `docs/research/simulation/2026-11-30-expiry-en643-plan/`, checkpoint `CHECKPOINT.md`. EN643 priced (lane B1 +Rs 3,750, A -1,911 at Rs 20; STT 0.15% present, no
+fix), EN644 OPTION_ONLY (index gave back on only 51.4% of cues), so EN645 (L1) and EN646 (C1X) are not run, EN647 NIFTY only, EN648 registered before 2026-12-08 (forward
+from 2026-12-08, needs the owner's exports). Commits `1ece164b`, `13b3edd5`, `253cda84`, `fbe08aae`, `cbcc4b08`. Next: validator, then the owner's decisions listed in the checkpoint.
+
 <!-- EN648-REGISTRATION -->
 ## EN648 registered (2026-11-30, Dev only, local commit, before the 2026-12-08 deadline, not validated)
 
