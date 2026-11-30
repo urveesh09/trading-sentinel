@@ -1,3 +1,8 @@
+<!-- EN619-RESULT -->
+## EN619 rolling two-way lattice: not a lead on either index (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en618/EN619.md): added-only accounts NIFTY 47 trades -Rs 20,560 (6 ticks), SENSEX 91 trades -Rs 17,010 (20 ticks), negative even at 1 tick; the lattice earns less than CROSS13 on both and trades only 1 and 3 more afternoons. Added trades falsified; keep the 13:00 grid; EN625's test (g) will not open. [Separate rebuild](research/simulation/2026-11-30-expiry-en618/check619-receipt.json): 0 mismatches. Nothing live.
+
 <!-- EN618-RESULT -->
 ## EN618 NIFTY CROSS with no price limit: FAIL (2026-11-30, Dev only, not validated)
 
