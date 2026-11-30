@@ -1,3 +1,8 @@
+<!-- EN623-FROZEN -->
+## EN623 frozen before any return; S-F and N-F forward rules added (2026-11-30, Dev only)
+
+[Method](research/simulation/2026-11-30-expiry-en630/METHOD623.md): cheapness cuts fitted from price ratios only on 33 NIFTY (2024-25) and 22 SENSEX (2025) dates, causal check passed, 5,500 ratios rebuilt separately with 0 mismatches. The ratio is straddle / (index sigma in points x sqrt(minutes left)); [the freeze](research/simulation/2026-11-30-expiry-en630/freeze623.json) binds it. [Addendum](research/simulation/2026-11-30-expiry-en630/REGISTRATION628-ADDENDUM-623.md) registers the cheap-straddle forward arms. No return has been computed.
+
 <!-- EN628-REGISTERED -->
 ## EN628 and EN635 forward rules registered, zero observations (2026-11-30, Dev only)
 
