@@ -1,3 +1,16 @@
+<!-- EN642-FREEZE -->
+## EN642 rule and code frozen (2026-11-30, Dev only, local commit, not validated)
+
+Extra run on the owner's instruction, description only: at 15:15, 15:20, 15:25 and 15:28 on the 56 NIFTY 2025-26
+evaluation dates, who misses the official closing value by less, the option market (K + C - P at the strike nearest the
+index, from each leg's last trade in the last two minutes) or our frozen EN637 model / the no-fit blend `w A + (1 - w) I`?
+Decision fixed before any figure: close the settlement idea for NIFTY (and recommend not opening SENSEX) if the market's
+rms miss is at or below both of ours at 15:20 and 15:25; a lead only if one of ours beats it by at least 1 point at both;
+otherwise unclear. No trading rule, no money figure, no download, no engine run; the 56 dates then count as seen for EN638.
+Files in `docs/research/simulation/2026-11-30-expiry-en636/`: `EN642.md` (rule and exact definitions), `en642.py`,
+`test_en642.py` (17 synthetic tests; study folder 35 OK), `check642.py` (separate rebuild from raw rows),
+`freeze642.json` (hashes). Configuration or migration impact: none. Nothing pushed, deployed or run live.
+
 <!-- EN636-CHECKPOINT -->
 ## EN636-EN641 run 1 (NIFTY) checkpoint (2026-11-30, Dev only, not validated)
 
