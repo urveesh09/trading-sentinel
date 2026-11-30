@@ -1,3 +1,8 @@
+<!-- EN626-PILOT-NOTE -->
+## EN626 pilot note: break-even comparison corrected (2026-11-30, Dev only)
+
+[Pilot](research/simulation/2026-11-30-expiry-en630/EN626P.md): the 35-38 tick break-even is charged on both sides, the measured delay on the buy only; the note no longer sets them side by side. No figure changed.
+
 <!-- EN626-PILOT-RESULT -->
 ## EN626/EN631/EN632 pilot result on the 11 stored signals (2026-11-30, Dev only, not validated)
 
