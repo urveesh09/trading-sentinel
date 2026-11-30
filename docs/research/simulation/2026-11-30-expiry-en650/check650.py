@@ -5,7 +5,7 @@ quote reader, contract picker and bootstrap, written from PROPOSAL section 4 and
 
 It rebuilds the burst list, the BASE minutes, E03.2's pick for every burst and BASE draw (the rules of plan(): out-of-the-money within
 min(200 points, ATR x sqrt(930 - minute)), a spread within 10% of the ask, an ask in the Rs 5-20 band, one lot of visible depth), ask0 / ask60 /
-ask120 for every measured burst and 50 BASE draws, and E, its bootstrap p and standard error. Any difference is written down, never hidden.
+ask120 for every measured burst and (amendment 1) every picked BASE draw, and E, its bootstrap p and standard error. Any difference is written down, never hidden.
 """
 from collections import defaultdict
 from datetime import date
@@ -182,7 +182,7 @@ def check(results, conn, export, days, files=None):
     for kind in ("bursts", "cues", "base"):
         for r in results[kind]:
             claimed[(kind, r["day"])].append(r)
-    base_values, burst_rows, measured_checked, base_seen = defaultdict(list), [], 0, 0
+    base_values, burst_rows, measured_checked = defaultdict(list), [], 0
     for day in days:
         ix, fu = bars(conn, day)
         day_quotes, lots = quotes(next((Path(export) / "quotes" / day).glob("*.jsonl.gz")), day)
@@ -209,14 +209,9 @@ def check(results, conn, export, days, files=None):
             same(f"{day} {kind} {t} {side} type", key[1], claimed_row["type"])
             same(f"{day} {kind} {t} {side} lot", lots[key], claimed_row["lot"])
             m = measures(day_quotes, key, t * 60)
-            base_seen += kind == "base"
-            full = kind == "bursts" or (base_seen - 1) % 12 == 0                 # every burst and every twelfth draw (50 of the 600)
-            if full:
-                measured_checked += kind == "base"
-                for name in ("ask0", "ask60", "ask120", "drop60", "drop120"):
-                    same(f"{day} {kind} {t} {side} {name}", m[name], claimed_row[name])
-            else:
-                same(f"{day} {kind} {t} {side} drop60", m["drop60"], claimed_row["drop60"])
+            measured_checked += kind == "base"                                   # amendment 1: every picked draw, not a sample of 50
+            for name in ("ask0", "ask60", "ask120", "drop60", "drop120"):
+                same(f"{day} {kind} {t} {side} {name}", m[name], claimed_row[name])
             if kind == "base" and m["drop60"] is not None:
                 base_values[(day, side)].append(m["drop60"])
             if kind == "bursts":

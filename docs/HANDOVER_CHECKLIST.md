@@ -1,3 +1,12 @@
+<!-- EN650-RESULT -->
+## EN650 result: NO_ASK_DIP, real asks do not fall after an E03.2-style move (2026-11-30, Dev only, local commit; validator pending)
+
+Study folder `docs/research/simulation/2026-11-30-expiry-en650/` (`EN650.md`, `results650.json`, `anatomy650.json`). On the ten S650 afternoons (export 20261130T103004Z, day-file hashes equal) 61 bursts: 32 picked by E03.2's
+own `plan()` and measured on 9 days, 29 with no contract it accepts. E (mean ask fall minus the same day's same side's random-minute fall) = **-Rs 4.83 a lot**, standard error 32.3, p .535 -> **NO_ASK_DIP**; EN649 does not open.
+The ask follows the index's next minute: it fell a mean Rs 100 a lot when the index gave back (17 bursts) and rose Rs 144 when it kept going (15), so the one-minute wait is a bet on the index. The spread at the pick is
+1 tick (the engine charges one each way), and the real ask 27 s after T was below the replay's lane A buy price: the replay's entry cost is not understated. The 90% interval (-57 to +50) cannot exclude a dip up to about
+Rs 50; 2025 has no asks. Separate rebuild 3,897 comparisons, 0 mismatches (checker widened by `freeze650-amend1.json` after the score; first pass kept). 52 tests. Not validated, not a deployment, no profit promised.
+
 <!-- EN650-FREEZE -->
 ## EN650 frozen: do real asks fall a minute after an E03.2-style move? (2026-11-30, Dev only, local commit, before any quote record was read)
 

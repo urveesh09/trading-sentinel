@@ -43,7 +43,7 @@ class Checker(unittest.TestCase):
         out = self.run_check(self.results)
         self.assertEqual(out["mismatches"], 0, out["problems"])
         self.assertGreater(out["compared"], 300)
-        self.assertEqual(out["base_measures_fully_checked"], 5)                         # 60 base draws, every twelfth
+        self.assertEqual(out["base_measures_fully_checked"], sum(r["picked"] for r in self.results["base"]))     # every picked draw (amendment 1)
 
     def test_a_wrong_ask_is_found(self):
         bad = deepcopy(self.results)

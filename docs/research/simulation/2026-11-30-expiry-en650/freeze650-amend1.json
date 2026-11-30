@@ -1,0 +1,39 @@
+{
+ "amends": "freeze650.json (commit 1814fde7)",
+ "changed": [
+  "check650.py (full check of every picked BASE draw)",
+  "test_check650.py (one assertion)"
+ ],
+ "first_pass_check_sha256": "f4b645b362b0eefc30ade6defcea973923f5394f026687cdfce11b819126d77f",
+ "git_head_at_amendment": "1814fde7e72368d65f753bbb395807c3288e6986",
+ "hashes": {
+  "docs/research/simulation/2026-11-30-expiry-en650/check650.py": "177a9bd88056003f3465bb083122b706838c16e70ec6dc34d98399d95ff358a8",
+  "docs/research/simulation/2026-11-30-expiry-en650/make_freeze650_amend1.py": "f8802be313d165d2174088832521552b603bf7b2b4270a34b959b153d0c2c0cc",
+  "docs/research/simulation/2026-11-30-expiry-en650/test_check650.py": "2fb3c41e527e534d402ecf6f6ca45a5727151f54764c189fbfe197c515572d00"
+ },
+ "original_freeze_sha256": "0339383e08ac6bc19cbc016a671c15ace1eef688344b8ad13115cdcbaa5e5d18",
+ "reason": "the plan names 50 BASE measures; the first pass fully checked 31 (every twelfth picked draw); every picked draw is now checked",
+ "results650_sha256": "f85a9371f508087e841a555d4bf9f42982dd5ee984f7985ecbdf6f6f44c9a4f7",
+ "unchanged": "en650.py and every other frozen file (hashes below equal the freeze); results650.json is the scored file",
+ "unchanged_frozen_hashes_still_equal": {
+  "docs/research/simulation/2026-11-27-expiry-en476/economics43.py": "d7d66248dc222cdc7ea5e46649c1499a568a441040845325052474636388122f",
+  "docs/research/simulation/2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+  "docs/research/simulation/2026-11-30-expiry-en643/common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "docs/research/simulation/2026-11-30-expiry-en643/en648.py": "8244b9e4754b0a02fb102ae921f8db9438c3c84dcef60b76d529fbedc940735b",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/AMENDMENT.md": "913de489857b41a4a164f7287b396e33c7de614d13c3e09469667381d5a309ce",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/PROPOSAL.md": "55feec59c83210728ce6aab4c4117eb20b0ab854055a3e199b38fb8f54d51fa5",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/evidence/evidence650.json": "fc6f55e0b2b1d6854d88d78aa5496a0a8927baf4b7f5e96f14defc9095457906",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/evidence/evidence650.py": "8d8fae817a59001e7d111ee1f84d3944d489b928926546bb35dcf6d99740a162",
+  "docs/research/simulation/2026-11-30-expiry-en650/bursts650.json": "7a79873bb984dc34f700578b5cc2afe998b9d7e17e1fd51bbf9b24ddef9c672e",
+  "docs/research/simulation/2026-11-30-expiry-en650/cue_parity650.json": "1a42cbc71f989362cb571ba5e3e063c8cb540e765c479957182f4c7891ce11f6",
+  "docs/research/simulation/2026-11-30-expiry-en650/en650.py": "5b78df51dc8eb770a510b342f54d0f1550d63c9118cbb2b80db99e5d02e720ab",
+  "docs/research/simulation/2026-11-30-expiry-en650/make_freeze650.py": "d0ac384c393355e89757848568fbf5f1fa49ca0f34bc34f35b6b65da92fa6659",
+  "docs/research/simulation/2026-11-30-expiry-en650/synth650.py": "8bb67796b22222f4db4131d5c546ad844822c7a0725edab7ae8bb80c061b2bf6",
+  "docs/research/simulation/2026-11-30-expiry-en650/test_en650.py": "226a3ebfb8f43ff75823230b97d8cf7a98bd8d3515fd8c4c7f7d426c0673b824",
+  "docs/research/simulation/expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+  "docs/research/simulation/expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+  "python-engine/expiry_e02.py": "b0dbd4d7e257b8274166425c5924cc66f8dcd3f19f1e60059be1e573640a9b02",
+  "python-engine/expiry_paper.py": "6c6b681082f3782b50fce0185b18173dea68a95ba4a8e3a22581d8ec088db9d9"
+ },
+ "written": "2026-11-30, after the score and before the checker was re-run"
+}

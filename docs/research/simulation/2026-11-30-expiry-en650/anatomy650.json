@@ -1,0 +1,170 @@
+{
+ "base_unpicked": {
+  "n": 232,
+  "of": 600
+ },
+ "by_side_and_index": {
+  "CALL gave back": {
+   "label": "CALL gave back",
+   "mean_d1_bp": -3.618350139458069,
+   "mean_drop60": 145.84375,
+   "mean_excess": 156.50261574074074,
+   "mean_ltp_drop60": 145.03125,
+   "n": 8,
+   "share_ask_fell_at_least_fee": 0.875
+  },
+  "CALL kept going": {
+   "label": "CALL kept going",
+   "mean_d1_bp": 4.136701664891217,
+   "mean_drop60": -157.85714285714286,
+   "mean_excess": -147.85876811594204,
+   "mean_ltp_drop60": -163.89285714285714,
+   "n": 7,
+   "share_ask_fell_at_least_fee": 0.14285714285714285
+  },
+  "PUT gave back": {
+   "label": "PUT gave back",
+   "mean_d1_bp": -2.405834078382937,
+   "mean_drop60": 59.94444444444444,
+   "mean_excess": 67.23813377439109,
+   "mean_ltp_drop60": 58.5,
+   "n": 9,
+   "share_ask_fell_at_least_fee": 0.7777777777777778
+  },
+  "PUT kept going": {
+   "label": "PUT kept going",
+   "mean_d1_bp": 3.836265229837,
+   "mean_drop60": -131.625,
+   "mean_excess": -122.08636086744639,
+   "mean_ltp_drop60": -133.25,
+   "n": 8,
+   "share_ask_fell_at_least_fee": 0.0
+  }
+ },
+ "days_measured": 9,
+ "days_with_positive_mean_excess": 7,
+ "index_in_the_next_minute": {
+  "gave_back": {
+   "label": "index gave back or stood still (d1 <= 0)",
+   "mean_d1_bp": -2.9764298718300584,
+   "mean_drop60": 100.36764705882354,
+   "mean_excess": 109.24494881737915,
+   "mean_ltp_drop60": 99.22058823529412,
+   "n": 17,
+   "share_ask_fell_at_least_fee": 0.8235294117647058
+  },
+  "kept_going": {
+   "label": "index kept going (d1 > 0)",
+   "mean_d1_bp": 3.9764688995289683,
+   "mean_drop60": -143.86666666666667,
+   "mean_excess": -134.11348425007773,
+   "mean_ltp_drop60": -147.55,
+   "n": 15,
+   "share_ask_fell_at_least_fee": 0.06666666666666667
+  },
+  "rank_correlation_drop60_with_d1": -0.7283724340175952
+ },
+ "largest": [
+  {
+   "d1_bp": -5.958532134297519,
+   "day": "2026-10-27",
+   "drop60": 390.0,
+   "excess": 396.11,
+   "side": "CALL",
+   "t": 880
+  },
+  {
+   "d1_bp": -9.027292734676346,
+   "day": "2026-10-27",
+   "drop60": 325.0,
+   "excess": 331.11,
+   "side": "CALL",
+   "t": 895
+  },
+  {
+   "d1_bp": -3.0817794194367827,
+   "day": "2026-10-06",
+   "drop60": 201.5,
+   "excess": 193.375,
+   "side": "CALL",
+   "t": 882
+  }
+ ],
+ "mean_excess_all": -4.829316682991237,
+ "mean_excess_by_day": {
+  "2026-09-22": 48.74999999999999,
+  "2026-09-29": 21.793055555555558,
+  "2026-10-06": 13.722222222222229,
+  "2026-10-13": -163.125,
+  "2026-10-19": 33.20175438596491,
+  "2026-10-27": 55.777222222222235,
+  "2026-11-03": 98.2851430976431,
+  "2026-11-09": 18.717592592592595,
+  "2026-11-17": -106.75543478260867
+ },
+ "mean_excess_without_top2_and_bottom2": 3.889530933724301,
+ "mean_excess_without_top_and_bottom": 1.8708955381426828,
+ "median_excess": 23.959722222222222,
+ "note": "description only; post-hoc cut after the score; 32 bursts on 9 days",
+ "real_ask_against_the_replays_lane_a_buy_price": {
+  "base": {
+   "mean": -12.602581521739227,
+   "median": -9.750000000000139,
+   "n": 368,
+   "share_real_ask_above_replay_price": 0.4375,
+   "share_within_two_ticks": 0.09239130434782608
+  },
+  "bursts": {
+   "mean": -2.5390625000000817,
+   "median": -8.125000000000115,
+   "n": 32,
+   "share_real_ask_above_replay_price": 0.4375,
+   "share_within_two_ticks": 0.09375
+  },
+  "note": "rupees a lot; ask0 is the first snapshot 20-40 s after T, the replay price is the open of the bar stamped T plus one tick"
+ },
+ "share_ask_rose": 0.4375,
+ "share_excess_at_least_fee": 0.5,
+ "smallest": [
+  {
+   "d1_bp": 5.904849259039832,
+   "day": "2026-11-17",
+   "drop60": -617.5,
+   "excess": -606.775,
+   "side": "PUT",
+   "t": 788
+  },
+  {
+   "d1_bp": 8.61662413448072,
+   "day": "2026-10-27",
+   "drop60": -390.0,
+   "excess": -383.89,
+   "side": "CALL",
+   "t": 876
+  },
+  {
+   "d1_bp": 3.1323552443782137,
+   "day": "2026-10-13",
+   "drop60": -367.25,
+   "excess": -364.625,
+   "side": "CALL",
+   "t": 888
+  }
+ ],
+ "unpicked_bursts": {
+  "by_day": {
+   "2026-09-15": 4,
+   "2026-09-22": 3,
+   "2026-09-29": 1,
+   "2026-10-06": 3,
+   "2026-10-13": 2,
+   "2026-10-19": 3,
+   "2026-10-27": 4,
+   "2026-11-03": 1,
+   "2026-11-09": 7,
+   "2026-11-17": 1
+  },
+  "n": 29,
+  "of": 61
+ }
+}
