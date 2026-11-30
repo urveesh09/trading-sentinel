@@ -1,3 +1,8 @@
+<!-- EN622-632-NOTES -->
+## EN622 not opened; EN626 DATA_BLOCKED; EN631 and EN632 not opened (2026-11-30, Dev only)
+
+[EN622](research/simulation/2026-11-30-expiry-en630/EN622.md), [EN626](research/simulation/2026-11-30-expiry-en630/EN626.md), [EN631](research/simulation/2026-11-30-expiry-en630/EN631.md), [EN632](research/simulation/2026-11-30-expiry-en630/EN632.md): no download (owner: use existing data), the download skill has no one-second path, and the saved Breeze login dates from 2026-11-25. CROSS's order-delay cost stays unmeasured, so EN625 uses mark 20, reports 40 and carries UNMEASURED_DELAY. Nothing was changed in the skill.
+
 <!-- EN630-STAGE1 -->
 ## EN630 stage 1 (exposed, report only): in the money slightly better, weak (2026-11-30, Dev only, not validated)
 
