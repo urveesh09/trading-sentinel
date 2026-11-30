@@ -1,3 +1,11 @@
+<!-- EN650-FREEZE -->
+## EN650 frozen: do real asks fall a minute after an E03.2-style move? (2026-11-30, Dev only, local commit, before any quote record was read)
+
+Plan `docs/research/simulation/2026-11-30-expiry-en650-plan/` (PROPOSAL SHA-256 `55feec59...d51fa5`, not independently reviewed; tester `AMENDMENT.md` A1-A8), study folder
+`docs/research/simulation/2026-11-30-expiry-en650/` (`EN650.md`, `freeze650.json`). Owner sentence S650 only; no ticket limit; one lot; buying only. Before the freeze: the 61 bursts recounted from index and
+future bars (34 put, 27 call, equal to the plan day by day), E03.2's own `signal()` rebuilt on the same bars equal to EN584's clocks on its 7 days (4 cues), the gate on synthetic cases, a separate
+rebuild (`check650.py`) tested on an invented day. No quote record, ask or option price had been read. Tests: 52 in the folder. Nothing is validated, pushed or deployed; no profit is promised.
+
 <!-- EN648-AMEND2 -->
 ## EN648 amendment 2: age of the picked book (2026-11-30, Dev only, local commit, before any forward day)
 

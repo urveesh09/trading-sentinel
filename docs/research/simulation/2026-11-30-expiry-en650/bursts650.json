@@ -1,0 +1,343 @@
+{
+ "days": {
+  "2026-09-15": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 812
+    },
+    {
+     "side": "PUT",
+     "t": 851
+    },
+    {
+     "side": "PUT",
+     "t": 856
+    },
+    {
+     "side": "PUT",
+     "t": 887
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-09-22": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 834
+    },
+    {
+     "side": "PUT",
+     "t": 841
+    },
+    {
+     "side": "CALL",
+     "t": 853
+    },
+    {
+     "side": "CALL",
+     "t": 858
+    },
+    {
+     "side": "CALL",
+     "t": 861
+    },
+    {
+     "side": "CALL",
+     "t": 866
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-09-29": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 803
+    },
+    {
+     "side": "PUT",
+     "t": 819
+    },
+    {
+     "side": "CALL",
+     "t": 832
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-10-06": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 782
+    },
+    {
+     "side": "PUT",
+     "t": 807
+    },
+    {
+     "side": "CALL",
+     "t": 844
+    },
+    {
+     "side": "PUT",
+     "t": 867
+    },
+    {
+     "side": "CALL",
+     "t": 882
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-10-13": {
+   "bursts": [
+    {
+     "side": "CALL",
+     "t": 874
+    },
+    {
+     "side": "CALL",
+     "t": 883
+    },
+    {
+     "side": "CALL",
+     "t": 888
+    },
+    {
+     "side": "CALL",
+     "t": 891
+    },
+    {
+     "side": "CALL",
+     "t": 896
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-10-19": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 799
+    },
+    {
+     "side": "PUT",
+     "t": 803
+    },
+    {
+     "side": "PUT",
+     "t": 808
+    },
+    {
+     "side": "CALL",
+     "t": 822
+    },
+    {
+     "side": "CALL",
+     "t": 843
+    },
+    {
+     "side": "PUT",
+     "t": 865
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-10-27": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 781
+    },
+    {
+     "side": "PUT",
+     "t": 784
+    },
+    {
+     "side": "PUT",
+     "t": 793
+    },
+    {
+     "side": "PUT",
+     "t": 803
+    },
+    {
+     "side": "PUT",
+     "t": 810
+    },
+    {
+     "side": "PUT",
+     "t": 844
+    },
+    {
+     "side": "PUT",
+     "t": 855
+    },
+    {
+     "side": "CALL",
+     "t": 876
+    },
+    {
+     "side": "CALL",
+     "t": 880
+    },
+    {
+     "side": "CALL",
+     "t": 895
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-11-03": {
+   "bursts": [
+    {
+     "side": "CALL",
+     "t": 797
+    },
+    {
+     "side": "PUT",
+     "t": 829
+    },
+    {
+     "side": "PUT",
+     "t": 834
+    },
+    {
+     "side": "PUT",
+     "t": 867
+    },
+    {
+     "side": "CALL",
+     "t": 877
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-11-09": {
+   "bursts": [
+    {
+     "side": "CALL",
+     "t": 783
+    },
+    {
+     "side": "CALL",
+     "t": 786
+    },
+    {
+     "side": "PUT",
+     "t": 797
+    },
+    {
+     "side": "PUT",
+     "t": 801
+    },
+    {
+     "side": "CALL",
+     "t": 816
+    },
+    {
+     "side": "CALL",
+     "t": 832
+    },
+    {
+     "side": "CALL",
+     "t": 853
+    },
+    {
+     "side": "CALL",
+     "t": 857
+    },
+    {
+     "side": "PUT",
+     "t": 897
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  },
+  "2026-11-17": {
+   "bursts": [
+    {
+     "side": "PUT",
+     "t": 785
+    },
+    {
+     "side": "PUT",
+     "t": 788
+    },
+    {
+     "side": "PUT",
+     "t": 791
+    },
+    {
+     "side": "CALL",
+     "t": 818
+    },
+    {
+     "side": "CALL",
+     "t": 831
+    },
+    {
+     "side": "PUT",
+     "t": 858
+    },
+    {
+     "side": "PUT",
+     "t": 887
+    },
+    {
+     "side": "PUT",
+     "t": 891
+    }
+   ],
+   "future_minutes": 146,
+   "index_minutes": 146
+  }
+ },
+ "equal": true,
+ "per_day_equal": {
+  "2026-09-15": true,
+  "2026-09-22": true,
+  "2026-09-29": true,
+  "2026-10-06": true,
+  "2026-10-13": true,
+  "2026-10-19": true,
+  "2026-10-27": true,
+  "2026-11-03": true,
+  "2026-11-09": true,
+  "2026-11-17": true
+ },
+ "planned_per_day": {
+  "2026-09-15": 4,
+  "2026-09-22": 6,
+  "2026-09-29": 3,
+  "2026-10-06": 5,
+  "2026-10-13": 5,
+  "2026-10-19": 6,
+  "2026-10-27": 10,
+  "2026-11-03": 5,
+  "2026-11-09": 9,
+  "2026-11-17": 8
+ },
+ "planned_sides": {
+  "CALL": 27,
+  "PUT": 34
+ },
+ "planned_total": 61,
+ "sides": {
+  "CALL": 27,
+  "PUT": 34
+ },
+ "total": 61
+}

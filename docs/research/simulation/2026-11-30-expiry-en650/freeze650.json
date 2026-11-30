@@ -1,0 +1,73 @@
+{
+ "before_freeze": {
+  "bursts": 61,
+  "cue_parity_equal_on_en584_days": true,
+  "cues_on_en584_days": 4,
+  "en584_days": 7,
+  "per_day": {
+   "2026-09-15": 4,
+   "2026-09-22": 6,
+   "2026-09-29": 3,
+   "2026-10-06": 5,
+   "2026-10-13": 5,
+   "2026-10-19": 6,
+   "2026-10-27": 10,
+   "2026-11-03": 5,
+   "2026-11-09": 9,
+   "2026-11-17": 8
+  },
+  "sides": {
+   "CALL": 27,
+   "PUT": 34
+  }
+ },
+ "constants": {
+  "alpha": 0.05,
+  "base_seed": 650,
+  "bootstrap_seed": 6501,
+  "budget": 30000,
+  "burst": {
+   "bars": 12,
+   "min_efficiency": 0.4,
+   "min_move_bp": 3.0,
+   "spacing_minutes": 3
+  },
+  "draws_per_day": 30,
+  "first_T": "13:00",
+  "last_T": "14:57",
+  "min_bursts": 30,
+  "min_days": 6,
+  "resamples": 10000,
+  "threshold_rupees": 23.6,
+  "tick": 0.05
+ },
+ "family": "EN650 (do real asks fall a minute after an E03.2-style move?)",
+ "frozen": "2026-11-30, before any quote record, ask or option price was read",
+ "git_head_at_freeze": "66f93d1456ed13813cd50399476e2c0a766c66a6",
+ "hashes": {
+  "docs/research/simulation/2026-11-27-expiry-en476/economics43.py": "d7d66248dc222cdc7ea5e46649c1499a568a441040845325052474636388122f",
+  "docs/research/simulation/2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+  "docs/research/simulation/2026-11-30-expiry-en643/common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "docs/research/simulation/2026-11-30-expiry-en643/en648.py": "8244b9e4754b0a02fb102ae921f8db9438c3c84dcef60b76d529fbedc940735b",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/AMENDMENT.md": "913de489857b41a4a164f7287b396e33c7de614d13c3e09469667381d5a309ce",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/PROPOSAL.md": "55feec59c83210728ce6aab4c4117eb20b0ab854055a3e199b38fb8f54d51fa5",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/evidence/evidence650.json": "fc6f55e0b2b1d6854d88d78aa5496a0a8927baf4b7f5e96f14defc9095457906",
+  "docs/research/simulation/2026-11-30-expiry-en650-plan/evidence/evidence650.py": "8d8fae817a59001e7d111ee1f84d3944d489b928926546bb35dcf6d99740a162",
+  "docs/research/simulation/2026-11-30-expiry-en650/bursts650.json": "7a79873bb984dc34f700578b5cc2afe998b9d7e17e1fd51bbf9b24ddef9c672e",
+  "docs/research/simulation/2026-11-30-expiry-en650/check650.py": "b835a11b8457337d029db3ec1cf041dfb0a993bf61b7187467800d8a2fa9194c",
+  "docs/research/simulation/2026-11-30-expiry-en650/cue_parity650.json": "1a42cbc71f989362cb571ba5e3e063c8cb540e765c479957182f4c7891ce11f6",
+  "docs/research/simulation/2026-11-30-expiry-en650/en650.py": "5b78df51dc8eb770a510b342f54d0f1550d63c9118cbb2b80db99e5d02e720ab",
+  "docs/research/simulation/2026-11-30-expiry-en650/make_freeze650.py": "d0ac384c393355e89757848568fbf5f1fa49ca0f34bc34f35b6b65da92fa6659",
+  "docs/research/simulation/2026-11-30-expiry-en650/synth650.py": "8bb67796b22222f4db4131d5c546ad844822c7a0725edab7ae8bb80c061b2bf6",
+  "docs/research/simulation/2026-11-30-expiry-en650/test_check650.py": "ef6820eca2854f2d1323c53d5ea96b1b17546119189bb51051d99417f7b6306d",
+  "docs/research/simulation/2026-11-30-expiry-en650/test_en650.py": "226a3ebfb8f43ff75823230b97d8cf7a98bd8d3515fd8c4c7f7d426c0673b824",
+  "docs/research/simulation/expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+  "docs/research/simulation/expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+  "python-engine/expiry_e02.py": "b0dbd4d7e257b8274166425c5924cc66f8dcd3f19f1e60059be1e573640a9b02",
+  "python-engine/expiry_paper.py": "6c6b681082f3782b50fce0185b18173dea68a95ba4a8e3a22581d8ec088db9d9"
+ },
+ "owner_sentence": "S650 in EN650.md (word for word); no other day, no copy, no other use",
+ "read_before_freeze": "index and front-future one-minute rows of the ten S650 afternoons (burst recount, cue parity); no option row, no quote record, no ask, no price of any option",
+ "rule_note": "EN650.md",
+ "rule_note_sha256_at_freeze": "da5692d7f785a07979a39a3a0d225c168603c56398e1a8ffce12e23bf57c7e9b"
+}
