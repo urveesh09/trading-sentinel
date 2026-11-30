@@ -14,6 +14,7 @@ from types import SimpleNamespace
 import json
 import lzma
 import math
+import re
 import sys
 
 import numpy as np
@@ -40,6 +41,14 @@ GAP_BEFORE, GAP_AFTER = 12 * 60, 30 * 60
 
 
 # ----------------------------------------------------------------------------- reading a day
+def check_day_name(name):
+    """A recorder day folder is named YYYY-MM-DD and is on or after the registration start; anything else is refused."""
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(name)) or str(name) < START_DATE:
+        raise ValueError(f"EN648 reads only day folders named YYYY-MM-DD from {START_DATE}: {name!r}")
+    date.fromisoformat(name)
+    return name
+
+
 def seconds_of_day(recv_ns):
     t = datetime.fromtimestamp(recv_ns / 1e9, IST)
     return t.hour * 3600 + t.minute * 60 + t.second + t.microsecond / 1e6
@@ -319,6 +328,8 @@ def bootstrap_difference(cue_values, base_values, seed=BOOT_SEED, resamples=BOOT
 
 def judge(day_records):
     """FORWARD_DIP / NO_FORWARD_DIP at the first 20 measured cues in date order; NOT_YET before that."""
+    for d in day_records:
+        check_day_name(d["day"])
     cues = [dict(c, day=d["day"]) for d in sorted(day_records, key=lambda d: d["day"]) for c in d["cues"]
             if c["measured"] and c.get("drop60_rupees_per_lot") is not None]
     if len(cues) < JUDGE_CUES:
@@ -353,9 +364,7 @@ def judge(day_records):
 def main(argv):
     if argv[0] == "day":
         folder = Path(argv[1])
-        day = folder.name
-        if day < START_DATE:
-            raise ValueError(f"EN648 reads only expiries from {START_DATE}")
+        day = check_day_name(folder.name)
         record = process_day(load_day(folder, day))
         C.write_json(argv[2], record)
         print(day, "cues", len(record["cues"]), "measured", sum(c["measured"] for c in record["cues"]), "excluded", record["excluded"])

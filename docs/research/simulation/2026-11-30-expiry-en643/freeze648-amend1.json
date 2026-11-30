@@ -1,0 +1,29 @@
+{
+ "amends": "freeze648.json (registration commit cbcc4b08)",
+ "changed": [
+  "en648.py (check_day_name, used by `day` and `judge`)",
+  "test_en648.py (3 tests)"
+ ],
+ "git_head_at_amendment": "54de278fad92de0efd55f51d5534f3d970ddaced",
+ "hashes": {
+  "common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "en648.py": "205c74a6854f8e2c43246d197b9b610b0eee118a456a22cbfc54bb126212065d",
+  "make_freeze648_amend1.py": "ce4809bae63c2fdc856386b91d0c6d6d1b25eba089b57ab05da62d5021948195",
+  "synth648.py": "31c890c566ef492d24c94a9981704eac1274525a07021286fccc2893ff1606ef",
+  "test_en648.py": "b2b1a692683c96e29e1893c98bcad5bdd5538ad58ca50a91f3ba501586cdeafb"
+ },
+ "original_freeze_sha256": "8ddaa0a8d573d8016a2dfe53484b8b42e6d6bf4534b05a2908b109eb01f9bc7f",
+ "original_hashes_of_unchanged_files": {
+  "common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/AMENDMENT.md": "1c17178267a3001e076fd574c3825eac5fe5a93ab8830290df88223437d3bb86",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/PROPOSAL.md": "f089c74f93de0a03211206b9fe646957d532ed60b62a9fba12f6af464e44559b",
+  "make_freeze648.py": "8cd311766a2f12ce46989ae346d708ba590a396c557d219d19bf37649e1494ab",
+  "python-engine/expiry_e02.py": "b0dbd4d7e257b8274166425c5924cc66f8dcd3f19f1e60059be1e573640a9b02",
+  "python-engine/expiry_paper.py": "6c6b681082f3782b50fce0185b18173dea68a95ba4a8e3a22581d8ec088db9d9",
+  "python-engine/tick_recorder.py": "d1e16d2a161ebd884a680c1aabda2fa68ef1d734c5a09ecf695c7fddce40d2ae",
+  "synth648.py": "31c890c566ef492d24c94a9981704eac1274525a07021286fccc2893ff1606ef"
+ },
+ "reason": "validator question 2: the date refusal compared the folder name as text, so a prefixed name could pass; judge did not re-check record dates",
+ "unchanged": "every rule, constant, measure and the judgement in EN648.md",
+ "written": "2026-11-30, before any forward day exists"
+}

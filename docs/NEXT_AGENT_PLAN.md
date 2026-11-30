@@ -1,3 +1,11 @@
+<!-- EN648-AMEND1 -->
+## EN643-EN648 validator verdict FIXED and EN648 amendment 1 (2026-11-30, Dev only, local commits)
+
+The family-validator re-ran every command (7 outputs byte-identical), recomputed the EN643 money from raw orders, rebuilt lanes A/B1/B2 on three dates from raw
+minute data, recounted EN647 and checked EN648 imports E03.2's own `signal()` and `plan()`: one prose defect (B1's 2026 is -1,782 at Rs 20 and -1,263 free), fixed in
+`54de278f` and `88edad85`; no result changed. EN648 amendment 1 (`freeze648-amend1.json`): a day folder must be named `YYYY-MM-DD` and be on or after 2026-12-08,
+checked by `day` and `judge` (3 tests, 58 in the folder); no rule changed; tested, not re-validated. Details in `CHECKPOINT.md`.
+
 <!-- EN643-CHECKPOINT -->
 ## EN643-EN649 run 1 checkpoint (2026-11-30, Dev only, local commits, validator pending)
 

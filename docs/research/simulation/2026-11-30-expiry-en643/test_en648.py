@@ -178,6 +178,26 @@ class OneDay(unittest.TestCase):
                 X.main(["day", str(old), str(Path(root) / "x.json")])
 
 
+class DayNames(unittest.TestCase):
+    def test_only_plain_dates_from_the_start_are_accepted(self):
+        self.assertEqual(X.check_day_name("2026-12-08"), "2026-12-08")
+        self.assertEqual(X.check_day_name("2027-03-02"), "2027-03-02")
+        for bad in ("2026-12-07", "2026-11-17", "export-2026-11-17", "x2026-12-08", "2026-12-08-old", "2026-13-40", "", "latest"):
+            with self.assertRaises(ValueError, msg=bad):
+                X.check_day_name(bad)
+
+    def test_a_prefixed_folder_name_is_refused_by_the_day_command(self):
+        with tempfile.TemporaryDirectory() as root:
+            odd = Path(root) / "export-2026-11-17"
+            odd.mkdir()
+            with self.assertRaises(ValueError):
+                X.main(["day", str(odd), str(Path(root) / "x.json")])
+
+    def test_judge_refuses_a_record_from_before_the_start(self):
+        with self.assertRaises(ValueError):
+            X.judge([record("2026-11-17", [80.0] * 20, [0.0] * 20)])
+
+
 def record(day_str, cue_drops, base_drops):
     cues = [dict(clock=49000 + i * 600, measured=True, drop60_rupees_per_lot=v, drop120_rupees_per_lot=v, c8=1.0, c30=2.0,
                  touched={"5": True, "10": False, "20": False}) for i, v in enumerate(cue_drops)]

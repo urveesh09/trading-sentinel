@@ -63,4 +63,18 @@ NIFTY 2023 untouched. Validator: see the last section.
 
 ## Validator
 
-(see the next commit)
+**FIXED** (family-validator subagent, Claude Opus 5.5, medium, one pass; result in the session, agent `adcec984bc71e524c`). It re-ran
+every command into a scratch folder (7 outputs byte-identical), recomputed the EN643 money from the raw orders (B1 +3,750.05, A
+-1,910.53, Rs 0 / 10 / 15 rows, 2 and 3 lots, break-even 83.56, STT in all 30 sessions from 2026-04-01), rebuilt lanes A, B1, B2 on
+three dates against the raw minute data (same contract, 0 / 60 / 120 s, every fill one tick off the open, inside its limit), recounted
+EN647 from the raw history (20 cues, 3 stale), and checked EN648 imports E03.2's own `signal()` and `plan()`. **One defect, prose
+only:** EN643.md said B1's 2026 loses -1,782 "even with free brokerage"; -1,782 is the Rs 20 figure and the Rs 0 figure is -1,263
+(validator commit `54de278f`; the same line in the three shared guides fixed in `88edad85`). No result file changed. Not checked by
+the validator: EN584 and prompt-fill fills beyond the three rebuild dates, check644's own pass/fail logic, the full text of EN648.md,
+and that the scripts ran only after the freeze (the hashes prove the committed code ran, not when).
+
+Its three questions: (1) EN648 stamps every option quote fresh at T (looser than live's 20 s) by design; (2) the date refusal
+compared names as text, **fixed after the validator in `freeze648-amend1.json`** (tested, not re-validated); (3) `plan()` uses E03.2's
+lot caps with the Rs 30,000 budget, which only affects which contract is picked.
+
+Commits after run 1: `6293cee1` checkpoint, `54de278f` validator fix, `88edad85` guide wording, EN648 amendment 1 (next commit).
