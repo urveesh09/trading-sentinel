@@ -1,0 +1,66 @@
+{
+ "source": "2026-11-29-expiry-en615/results615.json",
+ "list": "CROSS|SENSEX",
+ "levels": {
+  "1": {
+   "chosen_net": {
+    "dates": 57,
+    "mean": 174.9,
+    "sd": 1151.2,
+    "t": 1.15
+   },
+   "edge": {
+    "dates": 57,
+    "mean": 259.3,
+    "sd": 949.5,
+    "t": 2.06
+   },
+   "average_of_sides": {
+    "dates": 57,
+    "mean": -84.5,
+    "sd": 312.8,
+    "t": -2.04
+   }
+  },
+  "20": {
+   "chosen_net": {
+    "dates": 57,
+    "mean": 101.1,
+    "sd": 1139.7,
+    "t": 0.67
+   },
+   "edge": {
+    "dates": 57,
+    "mean": 262.4,
+    "sd": 953.0,
+    "t": 2.08
+   },
+   "average_of_sides": {
+    "dates": 57,
+    "mean": -161.3,
+    "sd": 304.5,
+    "t": -4.0
+   }
+  },
+  "40": {
+   "chosen_net": {
+    "dates": 57,
+    "mean": -32.2,
+    "sd": 1131.7,
+    "t": -0.22
+   },
+   "edge": {
+    "dates": 57,
+    "mean": 234.6,
+    "sd": 949.0,
+    "t": 1.87
+   },
+   "average_of_sides": {
+    "dates": 57,
+    "mean": -266.8,
+    "sd": 329.7,
+    "t": -6.11
+   }
+  }
+ }
+}

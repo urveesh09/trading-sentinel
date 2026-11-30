@@ -1,0 +1,575 @@
+{
+ "note": "counts and presence only; no price column selected",
+ "older_sensex": {
+  "2024-05-31": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-06-07": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-06-14": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-06-21": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-06-28": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-07-05": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-07-12": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-07-19": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-07-26": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-08-02": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 0,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-08-09": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-08-23": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-08-30": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 0,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-09-06": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-09-27",
+   "front_future_rows_1200_1529_of_210": 187
+  },
+  "2024-09-13": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-09-27",
+   "front_future_rows_1200_1529_of_210": 185
+  },
+  "2024-09-20": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-09-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-09-27": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-09-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-10-04": {
+   "option_1minute_rows_1200_1530": 8812,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-10-25",
+   "front_future_rows_1200_1529_of_210": 189
+  },
+  "2024-10-11": {
+   "option_1minute_rows_1200_1530": 8820,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-10-25",
+   "front_future_rows_1200_1529_of_210": 173
+  },
+  "2024-10-18": {
+   "option_1minute_rows_1200_1530": 8823,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-10-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-10-25": {
+   "option_1minute_rows_1200_1530": 8820,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-10-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-10-31": {
+   "option_1minute_rows_1200_1530": 8823,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-10-31",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-11-08": {
+   "option_1minute_rows_1200_1530": 8823,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-11-29",
+   "front_future_rows_1200_1529_of_210": 138
+  },
+  "2024-11-14": {
+   "option_1minute_rows_1200_1530": 8822,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-11-29",
+   "front_future_rows_1200_1529_of_210": 166
+  },
+  "2024-11-22": {
+   "option_1minute_rows_1200_1530": 0,
+   "option_1minute_contracts": 0,
+   "option_1second_contracts": 0,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": null,
+   "front_future_rows_1200_1529_of_210": 0
+  },
+  "2024-11-29": {
+   "option_1minute_rows_1200_1530": 8822,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-11-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-12-06": {
+   "option_1minute_rows_1200_1530": 8809,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-12-27",
+   "front_future_rows_1200_1529_of_210": 143
+  },
+  "2024-12-13": {
+   "option_1minute_rows_1200_1530": 8771,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-12-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-12-20": {
+   "option_1minute_rows_1200_1530": 8790,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-12-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2024-12-27": {
+   "option_1minute_rows_1200_1530": 8824,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2024-12-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-01-03": {
+   "option_1minute_rows_1200_1530": 8819,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-01-28",
+   "front_future_rows_1200_1529_of_210": 191
+  },
+  "2025-01-07": {
+   "option_1minute_rows_1200_1530": 8823,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-01-28",
+   "front_future_rows_1200_1529_of_210": 207
+  },
+  "2025-01-14": {
+   "option_1minute_rows_1200_1530": 8821,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-01-28",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-01-21": {
+   "option_1minute_rows_1200_1530": 8754,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-01-28",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-01-28": {
+   "option_1minute_rows_1200_1530": 8787,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-01-28",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-02-04": {
+   "option_1minute_rows_1200_1530": 8823,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-02-25",
+   "front_future_rows_1200_1529_of_210": 206
+  },
+  "2025-02-11": {
+   "option_1minute_rows_1200_1530": 8781,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-02-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-02-18": {
+   "option_1minute_rows_1200_1530": 8824,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-02-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-02-25": {
+   "option_1minute_rows_1200_1530": 8819,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-02-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-03-04": {
+   "option_1minute_rows_1200_1530": 8819,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-03-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-03-11": {
+   "option_1minute_rows_1200_1530": 8780,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 0,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-03-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-03-18": {
+   "option_1minute_rows_1200_1530": 8759,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-03-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-03-25": {
+   "option_1minute_rows_1200_1530": 8646,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-03-25",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-04-01": {
+   "option_1minute_rows_1200_1530": 8781,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-04-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-04-08": {
+   "option_1minute_rows_1200_1530": 8770,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-04-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-04-15": {
+   "option_1minute_rows_1200_1530": 8821,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-04-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-04-22": {
+   "option_1minute_rows_1200_1530": 8805,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-04-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-04-29": {
+   "option_1minute_rows_1200_1530": 8655,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-04-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-05-06": {
+   "option_1minute_rows_1200_1530": 8846,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-05-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-05-13": {
+   "option_1minute_rows_1200_1530": 8842,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-05-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-05-20": {
+   "option_1minute_rows_1200_1530": 8845,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-05-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-05-27": {
+   "option_1minute_rows_1200_1530": 8847,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-05-27",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-06-03": {
+   "option_1minute_rows_1200_1530": 8849,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-06-24",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-06-10": {
+   "option_1minute_rows_1200_1530": 8849,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-06-24",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-06-17": {
+   "option_1minute_rows_1200_1530": 8845,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-06-24",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-06-24": {
+   "option_1minute_rows_1200_1530": 8849,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-06-24",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-07-01": {
+   "option_1minute_rows_1200_1530": 8852,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-07-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-07-08": {
+   "option_1minute_rows_1200_1530": 8850,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-07-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-07-15": {
+   "option_1minute_rows_1200_1530": 8639,
+   "option_1minute_contracts": 41,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-07-29",
+   "front_future_rows_1200_1529_of_210": 210
+  },
+  "2025-07-22": {
+   "option_1minute_rows_1200_1530": 8846,
+   "option_1minute_contracts": 42,
+   "option_1second_contracts": 2,
+   "index_1minute_rows_1200_1529_of_210": 210,
+   "front_future": "2025-07-29",
+   "front_future_rows_1200_1529_of_210": 210
+  }
+ },
+ "request12_priority_B": {
+  "jobs": 1797,
+  "dates": [
+   "2024-10-04",
+   "2024-10-11",
+   "2024-10-18",
+   "2024-10-25",
+   "2024-10-31",
+   "2024-11-08",
+   "2024-11-14",
+   "2024-11-22",
+   "2024-11-29",
+   "2024-12-06",
+   "2024-12-13",
+   "2024-12-20",
+   "2024-12-27",
+   "2025-01-03",
+   "2025-01-07",
+   "2025-01-14",
+   "2025-01-21",
+   "2025-01-28",
+   "2025-02-04",
+   "2025-02-11",
+   "2025-02-18",
+   "2025-02-25",
+   "2025-03-04",
+   "2025-03-11",
+   "2025-03-18",
+   "2025-03-25",
+   "2025-04-01",
+   "2025-04-08",
+   "2025-04-15",
+   "2025-04-22",
+   "2025-04-29",
+   "2025-05-06",
+   "2025-05-13",
+   "2025-05-20",
+   "2025-05-27",
+   "2025-06-03",
+   "2025-06-10",
+   "2025-06-17",
+   "2025-06-24",
+   "2025-07-01",
+   "2025-07-08",
+   "2025-07-15",
+   "2025-07-22"
+  ],
+  "exposure_note": {
+   "central_registry": "No dedicated exposure registry located in repository search",
+   "older_SENSEX": "Previously acquired/partly inspected history; newly acquired values sealed pending research handoff",
+   "C": "Existing frozen round11 cohort; strategy records supply metadata only"
+  }
+ },
+ "nifty_2019_22_options": {
+  "expiries_with_option_rows": 183,
+  "expiries_with_expiry_day_option_rows": 0,
+  "trading_days_with_rows_per_expiry_min_max": [
+   2,
+   8
+  ]
+ },
+ "sensex_exposed_futures_staleness": {
+  "dates": 63,
+  "minute_slots_1300_1459": 7560,
+  "rows": 7560,
+  "zero_volume_rows": 1925,
+  "stale_share": 0.2546
+ },
+ "option_oi_presence": {
+  "NIFTY 2025-06-26": {
+   "rows": 63393,
+   "oi_above_zero": 63369
+  },
+  "NIFTY 2026-03-10": {
+   "rows": 63001,
+   "oi_above_zero": 63000
+  },
+  "NIFTY 2026-10-27": {
+   "rows": 79082,
+   "oi_above_zero": 79082
+  },
+  "SENSEX 2026-03-05": {
+   "rows": 65839,
+   "oi_above_zero": 0
+  },
+  "SENSEX 2025-03-18": {
+   "rows": 48887,
+   "oi_above_zero": 0
+  }
+ }
+}

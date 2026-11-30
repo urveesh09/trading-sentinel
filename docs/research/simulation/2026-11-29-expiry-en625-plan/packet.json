@@ -1,0 +1,133 @@
+{
+  "document": "PROPOSAL.md",
+  "document_sha256": "733d71284221b4dbae93b401f4ed4c2a0fcd6ec08a10157ac73ee79c23e550e2",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "families": [
+    {
+      "id": "EN625",
+      "question": "Does the unmodified SENSEX CROSS rule pick direction by more than it costs on 42 SENSEX expiries outside the 63 it was found on?",
+      "mechanism": "The only entry whose direction edge beat cost and random timing (EN615); a one-time test on dates it was not selected on separates a real edge from selection among EN166's 80 cells.",
+      "nearest_prior": [
+        "EN166",
+        "EN604",
+        "EN608",
+        "EN615"
+      ],
+      "difference": "New dates (request-12 panel 2024-10-04 to 2025-07-22), no price cap, prompt fill, isolated C8 scoring; EN166:0004 traded 5 times on 24 of them under a Rs 1,250 cap.",
+      "data_support": "42 expiries with a 41-42 contract one-minute option panel, index 210/210, front future 138-210/210; G1 17 never scored, G2 25 transport or shared; sealed pending owner sentence; expected about 80 cues on 38 dates.",
+      "contrasts": [
+        "chosen vs opposite (C8)",
+        "random-time null",
+        "L1 without premium (premium role)",
+        "conditional EN619 incremental",
+        "conditional EN627 U-lead"
+      ],
+      "falsification": "Edge at the mark <= 0 rejects CROSS as a default; p >= .05 or net <= 0 or net <= 0 without two best dates leaves it NOT_CONFIRMED with no historical retest.",
+      "evidence": [
+        "evidence/presence625.json",
+        "evidence/exposure625.json",
+        "evidence/net_t625.json",
+        "../2026-11-29-expiry-en615/results615.json",
+        "../2026-11-21-expiry-en161/tails14.json"
+      ]
+    },
+    {
+      "id": "EN626",
+      "question": "What does a buy sent 1-10 seconds after a SENSEX CROSS decision trade at, against the minute's first trade assumed so far?",
+      "mechanism": "CROSS's margin (Rs 48 a trade at 20 ticks) is smaller than delays seen on 4 of 11 checked cues; entry-price substitution at registered delays measures the cost its verdict depends on.",
+      "nearest_prior": [
+        "EN616",
+        "EN622",
+        "EN504",
+        "EN562",
+        "EN18"
+      ],
+      "difference": "Every cue, delays fixed before any second is read, entry price only with EN615's exits held fixed.",
+      "data_support": "121 EN615 cues on 57 dates; 11 with one-second rows; 240 windows need an owner-authorised download (<= 260 requests). Phase B on EN625's cues (<= 200).",
+      "contrasts": [
+        "k = 0 parity",
+        "k = 1, 2, 3, 5, 10 s",
+        "chosen and opposite"
+      ],
+      "falsification": "Chosen net at k = 3 s <= 0 or edge <= cost at k = 3 s: CROSS is not tradeable at a 3-second order on its own dates.",
+      "evidence": [
+        "evidence/windows625.py",
+        "../2026-11-29-expiry-en615-plan/evidence/OUTPUTS.md",
+        "../2026-11-29-expiry-en615/EN616.md"
+      ]
+    },
+    {
+      "id": "EN627",
+      "question": "When the option-implied SENSEX price U = K + CE - PE crosses a strike before the index, does the index follow over 8 minutes by more than cost?",
+      "mechanism": "SENSEX futures have zero volume in 25.5% of afternoon minutes, so the option chain is SENSEX's live derivative price and may lead the index.",
+      "nearest_prior": [
+        "EN621",
+        "EN574",
+        "EN33",
+        "EN38",
+        "EN78"
+      ],
+      "difference": "Option-implied lead on the index whose futures are stale; standalone cues, not a CROSS filter.",
+      "data_support": "63 exposed SENSEX dates for exploration (count first); a pass enters EN625 as conditional test (h).",
+      "contrasts": [
+        "all U-lead cues",
+        "added-only cues",
+        "random-time null"
+      ],
+      "falsification": "Fails the exploration gate (>= 40 pairs on 20 dates, net > 0 at 20 ticks, t >= 1.5, above null, both years > 0): closed with no variant.",
+      "evidence": [
+        "evidence/presence625.json",
+        "../2026-11-29-expiry-en615/EN617.md",
+        "../expiry_replay/cp_underlying.py"
+      ]
+    },
+    {
+      "id": "EN628",
+      "question": "On every expiry after registration, what do registered entries earn at TR01 received quotes, and when does the evidence say continue or stop?",
+      "mechanism": "New expiries are the only clean evidence and received quotes the only real fill prices; a fixed judging and kill rule stops drift.",
+      "nearest_prior": [
+        "EN624",
+        "EN610",
+        "EN593",
+        "EN584"
+      ],
+      "difference": "Judging rule, -Rs 10,000 kill, 3-second registered latency, received-quote fills; implements EN624 part B.",
+      "data_support": "Zero observations now; about 18 NIFTY and 17 SENSEX expiries by 2027-03-31; needs owner exports within TR01's 35-day retention.",
+      "contrasts": [
+        "SENSEX CROSS13",
+        "NIFTY CROSS13",
+        "survivors",
+        "random-time control"
+      ],
+      "falsification": "STOP at -Rs 10,000 cumulative or, at review, edge <= cost, net <= 0, or net <= 0 without the two best dates.",
+      "evidence": [
+        "../2026-11-29-expiry-en615-plan/PROPOSAL.md",
+        "../2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md"
+      ]
+    },
+    {
+      "id": "EN629",
+      "question": "If EN618's NIFTY CROSS passes on exposed dates, does it hold on 2019-22 NIFTY expiry afternoons no EN option rule has priced?",
+      "mechanism": "Gives a NIFTY pass a fresh test without spending C1 or NIFTY 2023.",
+      "nearest_prior": [
+        "EN617",
+        "EN618",
+        "EN166"
+      ],
+      "difference": "Option prices on 2019-22 expiry afternoons (never downloaded: 0 of 183 expiries hold expiry-day option rows).",
+      "data_support": "Conditional on EN618 PASS; availability check then about 1,800 requests on 180 roster dates; needs a 2019-22 loader with dated lots and fees.",
+      "contrasts": [
+        "EN618 rule unchanged",
+        "2019-20 and 2021-22 halves"
+      ],
+      "falsification": "Not opened if EN618 fails; if opened, p >= .05, net <= 0, net <= 0 without two best dates, or a half <= 0 closes NIFTY CROSS.",
+      "evidence": [
+        "evidence/presence625.json",
+        "../2026-11-29-expiry-en615/b-results.json"
+      ]
+    }
+  ]
+}

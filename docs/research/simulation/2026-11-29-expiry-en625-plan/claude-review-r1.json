@@ -1,0 +1,125 @@
+{
+  "proposal_document_sha256": "733d71284221b4dbae93b401f4ed4c2a0fcd6ec08a10157ac73ee79c23e550e2",
+  "qualified_profit": false,
+  "reviewer": "Claude Code family-verifier, claude-opus-5-5 (high), session 22877bdf-e053-48a7-a0e9-922e1b6834d3",
+  "families": [
+    {
+      "id": "EN625",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The rule trace and figures hold, but the dated SENSEX lot code covers only 2025-07-29 onward (all 42 dates would be dropped), G1 is exactly EN136's coverage failures, the exposure statement is EN-only, the null verdict hardcodes years, and planning read OI on one sealed date. C1, C2, C3, C4, C5, C6, C15, C16, C18 are BLOCKER conditions.",
+      "checked_evidence": [
+        "PROPOSAL.md and packet.json read in full",
+        "results615.json CROSS|SENSEX: edge 12215.9 and 12362.8 paise/pair, t 2.06 and 2.08; cost 3978.7 and 7599.9; null share 0.035 at 1 and 20 ticks",
+        "net_t625.json internal consistency (101.1, 262.4, -161.3)",
+        "economics43.py:52 SENSEX lot range 2025-07-29 to 2026-10-08",
+        "transport12.json exclusions: the 17 G1 dates match the coverage failures excluding 2024-11-14, 2024-11-22 and 2026-11-19",
+        "presence625.json front-future minutes",
+        "SN_TESTING_PROCEDURE.md:213 and SN_STRATEGY_HISTORY.md SENSEX 2024-26 use",
+        "cross608/cross_open settings trace and score615.null_summary hardcoded years",
+        "power arithmetic 52% at 38 dates, about 28% at 15"
+      ],
+      "unchecked": [
+        "Document hash",
+        "SQLite row counts and the C1 registry content",
+        "Raw books behind t and bootstrap p",
+        "SENSEX lot and tariffs in 2024-25 and why 2024-10-18 and 2024-10-25 failed EN136's underlying gate",
+        "Support after loading"
+      ],
+      "next_action": "Apply C1-C6, C15, C16 and C18 wording, build and parity-test the EN625-only loader, freeze before sentence 1, then run once."
+    },
+    {
+      "id": "EN626",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Worth measuring, but the raw entry, exit record, population and parity threshold are undefined or mis-cited, and phase B could rescue EN625. C7, C8, C9 and C17 are BLOCKER conditions.",
+      "checked_evidence": [
+        "windows625.py logic (cue metadata only)",
+        "EN615 exits: H480 90, NET_STOP 17, NET_TARGET 14 at 20 ticks",
+        "Break-even near 35 ticks by interpolation between 20 and 40 ticks",
+        "score615.isolated tick treatment"
+      ],
+      "unchecked": [
+        "240 windows output",
+        "Breeze one-second availability for the cue contracts",
+        "The 11 cues' one-second prices"
+      ],
+      "next_action": "Adopt C7, C8, C9 and C17 wording, freeze the delays and cue-list hash, then run phase A only after sentence 2."
+    },
+    {
+      "id": "EN627",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A standalone question with a low prior (L4 failed, EN582 already used U on these 63 dates), an under-specified rule and a power statement that covers only one condition. C10 and C11 are BLOCKER conditions.",
+      "checked_evidence": [
+        "cp_underlying.py and EN574/EN582 notes",
+        "EN582: 57 of 63 dates, SIGN_ONLY",
+        "t >= 1.5 arithmetic (60% at 40 dates, 72% at 57, null 6.7%)"
+      ],
+      "unchecked": [
+        "Cue and fresh-leg counts (the proposal leaves them to the tester)",
+        "U against index offset on SENSEX minutes"
+      ],
+      "next_action": "Adopt C10 and C11, count cues first, then explore on exposed dates only."
+    },
+    {
+      "id": "EN628",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A useful registration with no data, but the strike range is too narrow for availability, the fallback needs unauthorised one-second rows, the review date is ambiguous and CONTINUE could reach a rule that failed. C12 and C13 are BLOCKER conditions.",
+      "checked_evidence": [
+        "en_lab4.py:50,159 SENSEX cover 400 points, step 100",
+        "Proposal sentence 4 (one-minute only)",
+        "EN624-B duplication and power 1.23 at 20 dates"
+      ],
+      "unchecked": [
+        "Whether TR01 records both indices",
+        "TR01 depth at T+3 s",
+        "Operating characteristics beyond hand arithmetic"
+      ],
+      "next_action": "Replace sentence 4 and the judging bullet with C12 and C13, then register."
+    },
+    {
+      "id": "EN629",
+      "verdict": "DATA_BLOCKED",
+      "reason": "Conditional on EN618 passing; the anchor plus or minus 2 strikes cannot satisfy the availability rule, the sentence does not authorise re-reading 2019-22 index and futures minutes, and no dated lot or tariff source for 2019-22 exists. C14 is the BLOCKER condition.",
+      "checked_evidence": [
+        "en_lab4.py:159-172 strike requirement",
+        "economics43.py nifty_lot starts 2023-01-01",
+        "EN617 L1 A -0.040 and B -0.024 on these dates",
+        "Request arithmetic 180 x 10"
+      ],
+      "unchecked": [
+        "Breeze availability of 2019-22 expiry-day options",
+        "2019-22 lots and fees"
+      ],
+      "next_action": "Keep registered as DATA_BLOCKED and near-filler; reopen only after EN618 PASSES with C14 wording and an owner sentence."
+    }
+  ],
+  "conditions": {
+    "BLOCKER": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "ADVICE": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+    ]
+  }
+}
