@@ -1,3 +1,8 @@
+<!-- EN630-FROZEN -->
+## EN630 stage 1 frozen before any in-the-money result (2026-11-30, Dev only)
+
+[Method](research/simulation/2026-11-30-expiry-en630/METHOD630.md): CROSS one strike in the money, paired with the signal's own contract, mirrored opposite. The extra spread allowance D = 3 ticks comes from quotes only (10 SENSEX days, 2,101 samples, rebuilt separately); every exposed signal sends exactly the intended contract. [Freeze](research/simulation/2026-11-30-expiry-en630/freeze630.json).
+
 <!-- EN627-RESULT -->
 ## EN627 SENSEX option-implied lead: FAIL (2026-11-30, Dev only, not validated)
 

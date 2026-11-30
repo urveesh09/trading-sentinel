@@ -1,0 +1,64 @@
+{
+  "D": 3,
+  "dates_with_pairs": 10,
+  "days": {
+    "2026-09-10": {
+      "median_ticks": 2.9999999999995453,
+      "minutes_and_rights": 204,
+      "sha256": "20644063980940412e3fc591350924ff6f6e3148ba2f6f6f210002db92deddfc"
+    },
+    "2026-09-17": {
+      "median_ticks": 2.9999999999995453,
+      "minutes_and_rights": 210,
+      "sha256": "e042f559089de2e71360700c6ef32aa4bfde96646ec7cf49ccceb32a75c10990"
+    },
+    "2026-09-24": {
+      "median_ticks": 3.0000000000001137,
+      "minutes_and_rights": 206,
+      "sha256": "8743c4e1727dd612f67fb0c40e0d1d3cd11a1a1ea13d0efda33c1043d5734d74"
+    },
+    "2026-10-01": {
+      "median_ticks": 3.0000000000001137,
+      "minutes_and_rights": 63,
+      "sha256": "37a56a32753977665894d2582889a661fcd850c7d6e9e46627abb4b948638abf"
+    },
+    "2026-10-08": {
+      "median_ticks": 3.0000000000001137,
+      "minutes_and_rights": 238,
+      "sha256": "dc5d0f8a16df1c5e1f91a053ec495788492686c14908ac7dcfeaf938c62dfe46"
+    },
+    "2026-10-15": {
+      "median_ticks": 3.0000000000001137,
+      "minutes_and_rights": 238,
+      "sha256": "24abef61da9614037141cc13d678cc5f0422e8349ae3f32ca5e88b01aa5f1842"
+    },
+    "2026-10-22": {
+      "median_ticks": 3.000000000000398,
+      "minutes_and_rights": 240,
+      "sha256": "976ed6d1a3714f89de3e84ad1898802e12ab318e4678dc5b639b88e806a09e35"
+    },
+    "2026-10-29": {
+      "median_ticks": 2.9999999999998295,
+      "minutes_and_rights": 224,
+      "sha256": "12dd890f8596dc8531d939cb23298eae408e3afd5e52ce56a06d11d3268c156e"
+    },
+    "2026-11-05": {
+      "median_ticks": 3.0000000000001137,
+      "minutes_and_rights": 238,
+      "sha256": "62e9d9f345bccea29bf69d17feedf54f9f62c7c1bac1e997c0fcf6f3c634e303"
+    },
+    "2026-11-12": {
+      "median_ticks": 3.0000000000001137,
+      "minutes_and_rights": 240,
+      "sha256": "bea07d6f8610ab8dc422ec6125c714dfe44e13c9d86dc1fcf59e566c8585bf08"
+    }
+  },
+  "family": "EN630",
+  "index": "SENSEX",
+  "label": "RETAINED_DERIVED_QUOTES",
+  "median_over_dates_ticks": 3.0000000000001137,
+  "money_read": false,
+  "pooled_median_ticks": 3.0000000000001137,
+  "pooled_samples": 2101,
+  "stage": "SPREAD_ONLY"
+}
