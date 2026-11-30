@@ -27,6 +27,12 @@ Since expiry-v5 (owner order, 2026-11-03) E03.2 is the expiry book's MAIN paper 
 the expiry outbox (queued by the scheduler; this module still sends nothing), and the expiry day
 summary and owner rule read its book. NIFTY figures only; SENSEX is a forward paper test.
 
+EN651 (2026-11-30, owner-agreed after EN647): E03.2 opens new tickets on NIFTY only unless ``EXPIRY_E032_SENSEX_ENABLED`` is
+set (``entry_underlyings``). ``E032.underlyings`` stays the whole set E03.2 can manage, so a SENSEX ticket that is already open is
+still read from SENSEX's own source, exited, settled and told (``held_underlying``); on a SENSEX day with nothing open the tick
+returns ``NOT_BUYING_SENSEX`` and the day summary says plainly that E03.2 is not buying SENSEX. E02, E03 and E03.1 are NIFTY only
+as before and nothing else changes.
+
 EN01 (2026-11-17 audit, docs/EXPIRY_RESEARCH_EN.md): one exit attempt per quote snapshot (a latched exit
 and the flat sale never share one displayed bid), a notice for every sale, and a leg still open after its
 session is settled (``settle``: SETTLED_ASSUMED at our sampled post-auction intrinsic before NSE CAS 2.0,
@@ -378,6 +384,31 @@ def _sample(state,row):
     return completed
 
 
+def entry_underlyings(variant):
+    """[EN651] The indexes this variant may open NEW tickets on. E03.2 buys SENSEX only when the owner turns it on; every other
+    variant buys what its ``underlyings`` says. Open tickets are managed whatever this says."""
+    if variant.play=='E032' and 'SENSEX' in variant.underlyings and not getattr(_settings(),'EXPIRY_E032_SENSEX_ENABLED',False):
+        return tuple(n for n in variant.underlyings if n!='SENSEX')
+    return variant.underlyings
+
+
+def _settings():
+    from config import settings
+    return settings
+
+
+def held_underlying(path):
+    """[EN651] The underlying of the ticket a variant's state DB holds open (read-only), or None."""
+    path=Path(path)
+    if not path.exists():return None
+    try:
+        with closing(sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True,timeout=1)) as c:
+            r=c.execute('SELECT payload FROM e02_state WHERE id=1').fetchone()
+    except sqlite3.OperationalError:return None
+    p=json.loads(r[0]).get('position') if r else None
+    return (p.get('underlying') or 'NIFTY') if p else None
+
+
 def has_open_book(db_path,variant=E02):
     path=Path(path_for(db_path,variant))
     if not path.exists():return False
@@ -452,12 +483,14 @@ def day_results(db_path,variant=None):
 def summary_lines(db_path,day,underlying,variant=None):
     """The main ticket's part of the expiry day summary: today's tickets and this underlying's record."""
     variant=variant or E032;name=label(variant);mine=[p for p in positions(db_path,variant) if p.get('underlying','NIFTY')==underlying]
+    not_buying=variant.play=='E032' and underlying not in entry_underlyings(variant)
     lines=[f"  MAIN {name} (expiry-v5): E03.1's afternoon trend pullback, a put ticket at twice the reserve (Rs 2,500), an 8% buy limit, "
            f"everything sold from 15:14; own Rs 25,000 paper book, fitted on seen NIFTY 2024/2025"
-           +(", untested on SENSEX until now" if underlying=='SENSEX' else "")]
+           +((", not buying SENSEX since EN651 (its SENSEX paper book lost Rs 2,957 on 15 trades, EN647): a decision, not an error; NIFTY only, "
+              "EXPIRY_E032_SENSEX_ENABLED turns it back on" if not_buying else ", untested on SENSEX until now") if underlying=='SENSEX' else "")]
     today=[p for p in mine if p['day']==day]
     if not today:
-        lines.append(f"  {name}: no trade")
+        lines.append(f"  {name}: no trade"+(" (not buying SENSEX today, by choice)" if not_buying else ""))
         path = Path(path_for(db_path, variant))
         if variant == E032 and path.exists():
             try:
@@ -557,10 +590,18 @@ def run_tick(db_path,*,enabled=False,now=None,book=None,variant=E02,keep_notices
     with closing(sqlite3.connect(source.resolve().as_uri()+'?mode=ro',uri=True,timeout=1)) as src:
         src.row_factory=sqlite3.Row
         latest=underlying=None
+        allowed=entry_underlyings(variant);held=held_underlying(destination)
         for name in variant.underlyings:        # NIFTY expires on Tuesdays, SENSEX on Thursdays
             row=src.execute("SELECT * FROM expiry_paper_ticks WHERE day=? AND underlying=? ORDER BY ts DESC LIMIT 1",(now.date().isoformat(),name)).fetchone()
             if row is not None and (latest is None or row['ts']>latest['ts']):latest,underlying=row,name
+        if held in variant.underlyings and held!=underlying:
+            # [EN651] A ticket that is open is read from its own index, whichever index ticked last.
+            row=src.execute("SELECT * FROM expiry_paper_ticks WHERE day=? AND underlying=? ORDER BY ts DESC LIMIT 1",(now.date().isoformat(),held)).fetchone()
+            if row is not None:latest,underlying=row,held
         if latest is None:return {'status':'NO_NIFTY_SOURCE' if variant.underlyings==('NIFTY',) else 'NO_EXPIRY_SOURCE'}
+        if underlying not in allowed and held is None:
+            # [EN651] A choice, not an error: nothing is open and no new ticket is wanted on this index.
+            return {'status':f'NOT_BUYING_{underlying}','underlying':underlying,'variant':variant.play,'notices':[]}
         spec=UNDERLYINGS[underlying];notes=[]
         observed=datetime.fromisoformat(latest['ts'])
         if not -5<=(now-observed).total_seconds()<=20:return {'status':'STALE_SOURCE'}
@@ -625,7 +666,7 @@ def run_tick(db_path,*,enabled=False,now=None,book=None,variant=E02,keep_notices
                     for ev in events:notes.append((f"{position['day']}:{position['underlying']}:{variant.play}:{position['id']}:{ev['ts']}:{ev['action']}",exit_text(variant,position,ev)))
                     if position['status']=='CLOSED':
                         state['cash']=round(state['cash']+position['net_pnl'],2);state['peak']=max(state['peak'],state['cash']);state['last_close']=now.isoformat();state['position']=None
-                if enabled and not state['position']:
+                if enabled and not state['position'] and underlying in allowed:
                     day=state['day']
                     cool=not state['last_close'] or now-datetime.fromisoformat(state['last_close'])>=timedelta(minutes=5)
                     if completed and completed['end']!=state['last_decided']:

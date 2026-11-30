@@ -1,3 +1,14 @@
+<!-- EN651 -->
+## EN651: E03.2 buys NIFTY only by default (2026-11-30, Dev commit only: not pushed, not deployed; validator pending)
+
+Owner-agreed after EN647. `python-engine/config.py` adds `EXPIRY_E032_SENSEX_ENABLED` (default False); `python-engine/expiry_e02.py` adds `entry_underlyings` (E03.2 may open new tickets on NIFTY only unless the setting is on) and
+`held_underlying`, and `run_tick` reads an open ticket from its own index, returns `NOT_BUYING_SENSEX` (a choice, nothing written) on a SENSEX day with nothing open, and opens no new ticket on an index that is not allowed;
+`summary_lines` says plainly that E03.2 is not buying SENSEX. `E032.underlyings` stays `('NIFTY','SENSEX')` (what it can manage): narrowing it alone would strand an open SENSEX leg (shown by a test). An open SENSEX leg still
+exits, is told and settles (flat sale, latched stop, next NIFTY tick, hourly reconcile). E02, E03, E03.1, the A/B/C book and NIFTY are unchanged (NIFTY byte-identical with the setting off and on). 17 new tests in
+`python-engine/tests/test_expiry_e032_nifty_only.py`; two existing tests that assumed default SENSEX buys were changed (`test_expiry_main_e032.py`); each safeguard was removed once and a test failed. Replay anatomy: it removes
+15 at-once SENSEX trades on 12 used days, -Rs 2,956.94 (4 winning days +3,394.94, 8 losing days -6,351.88; 2025 +414, 2026 -3,371); NIFTY (33 trades, -Rs 1,910.53) is unchanged. Rollback: set the setting to true or revert.
+The owner promotes it through GitHub. `docs/SYSTEM_CODE_ATLAS.md` regenerated. Details: `docs/research/simulation/2026-11-30-expiry-en650/EN651.md`. No profit is promised.
+
 <!-- EN650-RESULT -->
 ## EN650 result: NO_ASK_DIP, real asks do not fall after an E03.2-style move (2026-11-30, Dev only, local commit; validator pending)
 

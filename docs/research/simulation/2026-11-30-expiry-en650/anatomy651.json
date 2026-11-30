@@ -1,0 +1,185 @@
+{
+ "best_day": {
+  "contracts": [
+   "76500-CE"
+  ],
+  "day": "2026-03-12",
+  "fees": 56.07,
+  "net": 1996.93,
+  "orders": 2,
+  "trades": 1
+ },
+ "by_year": {
+  "2025": {
+   "days": 3,
+   "net": 414.45,
+   "trades": 4
+  },
+  "2026": {
+   "days": 9,
+   "net": -3371.39,
+   "trades": 11
+  }
+ },
+ "losing_days": {
+  "n": 8,
+  "net": -6351.88
+ },
+ "note": "description only; the 15 SENSEX trades of E03.2's at-once (prompt-fill) replay on used dates, one tick each way; the live paper book is not part of this",
+ "per_day": [
+  {
+   "contracts": [
+    "80900-PE"
+   ],
+   "day": "2025-08-26",
+   "fees": 48.52,
+   "net": 158.48,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "84300-PE"
+   ],
+   "day": "2025-10-30",
+   "fees": 48.1,
+   "net": -406.1,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "84800-PE",
+    "84500-PE"
+   ],
+   "day": "2025-11-13",
+   "fees": 99.93,
+   "net": 662.07,
+   "orders": 4,
+   "trades": 2
+  },
+  {
+   "contracts": [
+    "82000-PE",
+    "82300-CE"
+   ],
+   "day": "2026-01-22",
+   "fees": 103.33,
+   "net": -1258.33,
+   "orders": 4,
+   "trades": 2
+  },
+  {
+   "contracts": [
+    "80000-CE"
+   ],
+   "day": "2026-03-05",
+   "fees": 49.45,
+   "net": -1187.45,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "76500-CE"
+   ],
+   "day": "2026-03-12",
+   "fees": 56.07,
+   "net": 1996.93,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "77300-CE"
+   ],
+   "day": "2026-04-30",
+   "fees": 48.94,
+   "net": -402.94,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "75300-CE"
+   ],
+   "day": "2026-05-21",
+   "fees": 50.63,
+   "net": -1088.63,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "75800-PE"
+   ],
+   "day": "2026-05-27",
+   "fees": 49.81,
+   "net": -20.81,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "77300-PE"
+   ],
+   "day": "2026-06-25",
+   "fees": 52.54,
+   "net": 577.46,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "74300-PE"
+   ],
+   "day": "2026-09-17",
+   "fees": 52.62,
+   "net": -563.62,
+   "orders": 2,
+   "trades": 1
+  },
+  {
+   "contracts": [
+    "71800-CE",
+    "71500-CE"
+   ],
+   "day": "2026-10-01",
+   "fees": 108.0,
+   "net": -1424.0,
+   "orders": 4,
+   "trades": 2
+  }
+ ],
+ "removed": {
+  "days": 12,
+  "fees": 767.94,
+  "gross_before_fees": -2189.0,
+  "net": -2956.94,
+  "trades": 15
+ },
+ "whole_book": {
+  "both_before": -4867.47,
+  "both_trades_before": 48,
+  "nifty_at_once_net": -1910.53,
+  "nifty_at_once_trades": 33,
+  "nifty_only_after": -1910.53,
+  "sensex_at_once_net": -2956.94,
+  "sensex_at_once_trades": 15
+ },
+ "winning_days": {
+  "n": 4,
+  "net": 3394.94
+ },
+ "worst_day": {
+  "contracts": [
+   "71800-CE",
+   "71500-CE"
+  ],
+  "day": "2026-10-01",
+  "fees": 108.0,
+  "net": -1424.0,
+  "orders": 4,
+  "trades": 2
+ }
+}

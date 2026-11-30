@@ -1,0 +1,44 @@
+{
+ "added": [
+  "_settings",
+  "entry_underlyings",
+  "held_underlying"
+ ],
+ "base_commit": "7af03b16",
+ "changed": [
+  "run_tick",
+  "summary_lines"
+ ],
+ "compared": "ast of each top-level function, class and assignment (line endings and comments do not count)",
+ "effect_on_frozen_studies": "EN648 (signal, plan, Reading, E032) and EN650 (plan, signal, Reading, E032, UNDERLYINGS) call only definitions listed in proven_identical; their freeze files hash the whole old file, so re-run them from a checkout of the base commit",
+ "file": "python-engine/expiry_e02.py",
+ "identical_count": 50,
+ "new_sha256_lf": "550f9893510e09b45ad71e9d410df9cd23d57b63b8c37d77a0e8a7234b7b49f2",
+ "old_sha256_lf": "fcc24174ecf7746ea55aad6a2ef1e78bf24eed1089220a61d591a4052420ad47",
+ "proven_identical": [
+  "Reading",
+  "Variant",
+  "E02",
+  "E03",
+  "E031",
+  "E032",
+  "UNDERLYINGS",
+  "signal",
+  "plan",
+  "_lots",
+  "logged_quote",
+  "usable",
+  "consume",
+  "ticket_scale",
+  "day_scale",
+  "flat_time",
+  "policy_for",
+  "settle",
+  "action",
+  "reconcile",
+  "held_contracts",
+  "has_open_book",
+  "_count"
+ ],
+ "removed": []
+}

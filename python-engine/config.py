@@ -957,6 +957,10 @@ class Settings(BaseSettings):
     # Fitted on seen NIFTY 2024/2025, unqualified, independently funded paper only; no real orders.
     # On (owner order, Nov 3): it is the expiry book's main paper ticket, on NIFTY and SENSEX.
     EXPIRY_E032_SHADOW_ENABLED:      bool  = True
+    # EN651 (2026-11-30, owner-agreed after EN647): E03.2 opens new tickets on NIFTY only. On SENSEX its expected gain
+    # per trade (+Rs 4) is far below its cost (Rs 150) and its paper book lost Rs 2,957 on 15 trades. True turns SENSEX
+    # buys back on, with no code change. A SENSEX ticket that is already open is managed, sold and settled either way.
+    EXPIRY_E032_SENSEX_ENABLED:      bool  = False
     # Which strategy is the expiry book's main ticket: "E032" (expiry-v5: E03.2's notices and summary,
     # A, B and C trade on as shadows without Telegram trades) or "ABC" (the book until expiry-v4).
     EXPIRY_MAIN_STRATEGY:            str   = "E032"

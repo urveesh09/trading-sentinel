@@ -33,7 +33,9 @@ def test_sensex_ticket_keeps_the_rupees_a_lot_four_strikes_and_twice_the_put_res
     assert X.E031.underlyings==('NIFTY',) and X.E032.underlyings==('NIFTY','SENSEX')
 
 
-def test_run_tick_follows_the_index_that_expires_today(tmp_path):
+def test_run_tick_follows_the_index_that_expires_today(tmp_path,monkeypatch):
+    # [EN651] E03.2 no longer buys SENSEX by default (tests/test_expiry_e032_nifty_only.py); this is the setting-on behaviour.
+    monkeypatch.setattr(xp.settings,'EXPIRY_E032_SENSEX_ENABLED',True)
     base=source(tmp_path);now=datetime(2026,11,5,13,5,tzinfo=EP.IST);add(base,now,spot=80000.,underlying='SENSEX')
     out=X.run_tick(base,enabled=True,now=now,book=SimpleNamespace(by_symbol={}),variant=X.E032)
     assert out['status']=='OBSERVING' and out['underlying']=='SENSEX' and out['notices']==[]
@@ -91,7 +93,9 @@ def test_summary_and_owner_rule_read_e032_on_its_days_and_a_b_c_before(tmp_path,
         xp._save_state(conn,'2026-11-05','SENSEX',new,datetime(2026,11,5,15,45,tzinfo=EP.IST))
         summary=xp.format_day_summary(conn,'2026-11-05','SENSEX',new)
         owner=xp.owner_rule_lines(conn,'2026-11-05')
-    assert 'MAIN E03.2 (expiry-v5)' in summary and 'untested on SENSEX' in summary
+    # [EN651] By default E03.2 is not buying SENSEX: the summary says so plainly (the setting-on wording is pinned in
+    # tests/test_expiry_e032_nifty_only.py); a ticket it bought before the change is still reported below.
+    assert 'MAIN E03.2 (expiry-v5)' in summary and 'not buying SENSEX since EN651' in summary and 'a decision, not an error' in summary
     assert 'E03.2: 2 lots S bought 20.00, CLOSED, net Rs -180.50 after fees Rs 40.50' in summary
     assert 'A, B and C, the main book until expiry-v5, now shadows (no Telegram trades):' in summary and 'A+B+C day:' in summary
     assert 'main book lost 2 of 2' in owner[0]                    # Oct 6 by A+B+C (-500), Nov 5 by E03.2 (-180.50)
