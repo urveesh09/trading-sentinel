@@ -1,0 +1,550 @@
+{
+  "dates_dropped": [],
+  "days": {
+    "2024-10-04": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_FUTURES_BAR": 15
+      },
+      "cues": 0,
+      "front_future": "2024-10-25",
+      "future_rows": 189,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8812,
+      "snapshot_sha256": "02dbf45918662acdf62e7f7d5d00eedf8aefae390c6523e9dbe0b26019249e4a"
+    },
+    "2024-10-11": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_FUTURES_BAR": 24
+      },
+      "cues": 0,
+      "front_future": "2024-10-25",
+      "future_rows": 173,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "c6b48942e8c214736fc10340cc6b61d823380a9dec667f85c5b17a4645fa8776"
+    },
+    "2024-10-18": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 23
+      },
+      "cues": 0,
+      "front_future": "2024-10-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "bce2437cc375ce3e794f4e60fcbecb43e1fdc83e2177285240533a4d0ae01479"
+    },
+    "2024-10-25": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 1
+      },
+      "cues": 0,
+      "front_future": "2024-10-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "bbfb9b593adfbee2bb6a0155d57d8ccfb2b6ba93b26e5b697284609c94592e04"
+    },
+    "2024-10-31": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 3
+      },
+      "cues": 2,
+      "front_future": "2024-10-31",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "68f13b5583810e788ffa5624ce489937d1f18637675a5c09864d4603dc4d7fd2"
+    },
+    "2024-11-08": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_FUTURES_BAR": 14
+      },
+      "cues": 0,
+      "front_future": "2024-11-29",
+      "future_rows": 138,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "aa52fbaa8968cf8de7c69f01c13c0819c155b13666d3c4a636a8ead26570b35f"
+    },
+    "2024-11-14": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_FUTURES_BAR": 26
+      },
+      "cues": 0,
+      "front_future": "2024-11-29",
+      "future_rows": 166,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8818,
+      "snapshot_sha256": "4f544b4097e446369d3365302b0dc07d900f4f3356ea4c8f6f866b0b0548e47b"
+    },
+    "2024-11-29": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 3
+      },
+      "cues": 1,
+      "front_future": "2024-11-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "a4e664efb804a8a7807b9ca3554f7a8da994990111d703dbfa3140e21c1f0fb9"
+    },
+    "2024-12-06": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_FUTURES_BAR": 11
+      },
+      "cues": 0,
+      "front_future": "2024-12-27",
+      "future_rows": 143,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8808,
+      "snapshot_sha256": "b36ff7c2e41b4fe47916d0a58da6459a7efbbe370a990ae7777899dd1b937b08"
+    },
+    "2024-12-13": {
+      "blocked": {},
+      "cues": 1,
+      "front_future": "2024-12-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8766,
+      "snapshot_sha256": "ca7a46ee3efd4bb08eacfd0f2c2f265dac4ea2f7c93b668923473880dad1474e"
+    },
+    "2024-12-20": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 2,
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 3
+      },
+      "cues": 0,
+      "front_future": "2024-12-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8786,
+      "snapshot_sha256": "4811d8b9a2983165a81539cab057f463d590d852861dfd8c88c2de6a40727f33"
+    },
+    "2024-12-27": {
+      "blocked": {},
+      "cues": 1,
+      "front_future": "2024-12-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8819,
+      "snapshot_sha256": "6bdd8de942099f3ca1d00c22afcff4a9500a5274fba7716e9e174ac9a0a1939e"
+    },
+    "2025-01-03": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_FUTURES_BAR": 7,
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 5
+      },
+      "cues": 0,
+      "front_future": "2025-01-28",
+      "future_rows": 191,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8819,
+      "snapshot_sha256": "fcce7dfdac6b4e2c8d67002a0245e6e0d997f3c53d649604661143fa97047de1"
+    },
+    "2025-01-07": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 9
+      },
+      "cues": 0,
+      "front_future": "2025-01-28",
+      "future_rows": 207,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "00f47dc27ea8bcfa2b44d171b3b09d718367f8410ce1c77f074b28026217b697"
+    },
+    "2025-01-14": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 12
+      },
+      "cues": 0,
+      "front_future": "2025-01-28",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8818,
+      "snapshot_sha256": "c7e04152e75f8837924e54fe70abcf5326e3f9d02df1cb25280bcf2e7f3f18c2"
+    },
+    "2025-01-21": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 4
+      },
+      "cues": 2,
+      "front_future": "2025-01-28",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8746,
+      "snapshot_sha256": "72229fa1dce0e805724658d5264ea72edbd96aba6c034a6e5c16c5b11df55e1b"
+    },
+    "2025-01-28": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 2
+      },
+      "cues": 4,
+      "front_future": "2025-01-28",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8787,
+      "snapshot_sha256": "07889aa9a68368be6bba8dc99022600674933403e82c9de963f6922126b24c83"
+    },
+    "2025-02-04": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 13
+      },
+      "cues": 0,
+      "front_future": "2025-02-25",
+      "future_rows": 206,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8819,
+      "snapshot_sha256": "057036746354c5e30811640aa0613103c43d8044b56d164868cda57c0c9c6433"
+    },
+    "2025-02-11": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 3
+      },
+      "cues": 0,
+      "front_future": "2025-02-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8778,
+      "snapshot_sha256": "ff671ce225ae5eb884b1e65bbc0b653f8f49a2af24658d5992456446309ed4e4"
+    },
+    "2025-02-18": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 5
+      },
+      "cues": 0,
+      "front_future": "2025-02-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8818,
+      "snapshot_sha256": "f02a7a2ed7233113c3849b5a588bbe8d5fbe8ef5caf9e964aefad9a933c87e17"
+    },
+    "2025-02-25": {
+      "blocked": {},
+      "cues": 1,
+      "front_future": "2025-02-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8815,
+      "snapshot_sha256": "584ed5c490cde00ac8555ba8dc0ca1f73a2b521bf181f1ef229599cc16f6f243"
+    },
+    "2025-03-04": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 17
+      },
+      "cues": 0,
+      "front_future": "2025-03-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8814,
+      "snapshot_sha256": "61185cad64c5f9ae6a05e6762c08922643b01e3e804c32d47b2e807762688ca3"
+    },
+    "2025-03-11": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 11
+      },
+      "cues": 0,
+      "front_future": "2025-03-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8780,
+      "snapshot_sha256": "31bcad921c2bd32e895bbf0e991b4077ef8f94787bb43be727ec4fdd506dff6a"
+    },
+    "2025-03-18": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 5
+      },
+      "cues": 0,
+      "front_future": "2025-03-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8759,
+      "snapshot_sha256": "bb3d3ddf6d88352cdc6409984324cb3ef8e39db267ec67de83825f74a36078ee"
+    },
+    "2025-03-25": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 7
+      },
+      "cues": 1,
+      "front_future": "2025-03-25",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8645,
+      "snapshot_sha256": "38bdd657abc66a0833029446ee5e32957577f958a1f75379a16267dfa23cb8e7"
+    },
+    "2025-04-01": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 15
+      },
+      "cues": 0,
+      "front_future": "2025-04-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8781,
+      "snapshot_sha256": "967cc146f29a2b57534ed65402488730eb234a325ef7cc4f2ba3f1d5f43b4b86"
+    },
+    "2025-04-08": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 13
+      },
+      "cues": 0,
+      "front_future": "2025-04-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8770,
+      "snapshot_sha256": "8c9178e82e36189f0b19148e7d8a694385a2f08252b233392591e173b22fa0b8"
+    },
+    "2025-04-15": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 12
+      },
+      "cues": 0,
+      "front_future": "2025-04-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8819,
+      "snapshot_sha256": "3cfdbd4c723b8549089550a5fa2d6b25363a95d5df3dba56f49eb96738a70748"
+    },
+    "2025-04-22": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 35
+      },
+      "cues": 0,
+      "front_future": "2025-04-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8805,
+      "snapshot_sha256": "2850faa119f4c5cfd076e4a24964d104a2f9eb63d0315337c8276726e1f7d68f"
+    },
+    "2025-04-29": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 8
+      },
+      "cues": 0,
+      "front_future": "2025-04-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8655,
+      "snapshot_sha256": "721c01ff3c030c942d47a9333c3ca42c152fb64fb0c492360e99ce96ab098ab8"
+    },
+    "2025-05-06": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 14
+      },
+      "cues": 0,
+      "front_future": "2025-05-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "ca3bff3aee1849970c6f0ad4b92e16a01129b0cf5bc01675e22b5f3986594528"
+    },
+    "2025-05-13": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 13
+      },
+      "cues": 2,
+      "front_future": "2025-05-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8818,
+      "snapshot_sha256": "229a6eaf0ed1554833fcb56716087be692d5d5ce3d37ed941708a1ab26138577"
+    },
+    "2025-05-20": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 3
+      },
+      "cues": 1,
+      "front_future": "2025-05-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "2c9f2832e6b1e8c3fe2d929bae0d5e4289bab42c2de1acdc4792007e50a11d57"
+    },
+    "2025-05-27": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 1
+      },
+      "cues": 2,
+      "front_future": "2025-05-27",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "0d15ed3778f127b45bd84ce6ee6b67fa3e471d4209ef0cffd4412c277ba3e37a"
+    },
+    "2025-06-03": {
+      "blocked": {
+        "CROSSING_BLOCKED_MISSING_STRIKE_AVAILABILITY": 1,
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 5
+      },
+      "cues": 1,
+      "front_future": "2025-06-24",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "5ceb3858ba3db32c120e792d195beeadb6345a7cab81b7501d10768d7fbe94ff"
+    },
+    "2025-06-10": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 8
+      },
+      "cues": 0,
+      "front_future": "2025-06-24",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "5db40a43b60a1e04c781d68be23e04b034b13dd4d0c8abce953f7b3a8a68e6e4"
+    },
+    "2025-06-17": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 1
+      },
+      "cues": 1,
+      "front_future": "2025-06-24",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8818,
+      "snapshot_sha256": "b5b89258a2fb27617deda2612585ee37f28d7b2128ca55a10e29f3809faedfcd"
+    },
+    "2025-06-24": {
+      "blocked": {},
+      "cues": 1,
+      "front_future": "2025-06-24",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "0cc63a540aeaf420b724cefcb90aecb2e7932c11073ae27a5263bb590ed31aa7"
+    },
+    "2025-07-01": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 6
+      },
+      "cues": 0,
+      "front_future": "2025-07-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "f9f208fd8a6d1b77b824f70830351a1d402fc494ff2ef663b7ffc294608b33b4"
+    },
+    "2025-07-08": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 18
+      },
+      "cues": 0,
+      "front_future": "2025-07-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "5431af5f637da2301cab036a78b3ba1f0860b7a7efde1884bdc117db32146364"
+    },
+    "2025-07-15": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 8
+      },
+      "cues": 0,
+      "front_future": "2025-07-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 41,
+      "option_rows": 8610,
+      "snapshot_sha256": "6838cd47433badac0c180c27c80de658eadbdaab69b3f1579212c88f82d7ae91"
+    },
+    "2025-07-22": {
+      "blocked": {
+        "CROSSING_BLOCKED_ZERO_FUTURES_SIGMA": 9
+      },
+      "cues": 0,
+      "front_future": "2025-07-29",
+      "future_rows": 210,
+      "index_rows": 210,
+      "invalid_candles_in_panel": 0,
+      "option_contracts": 42,
+      "option_rows": 8820,
+      "snapshot_sha256": "91239a3d8ffc3f721a34f9c6611a78a2ff51c628f4acc75941a68a5e75816e52"
+    }
+  },
+  "family": "EN625",
+  "marker_sha256": "14ee4487faa8fd9c5a09ed8d8f8212df25d93bcd82026ad32b2147d67e6cd4a2",
+  "why_2024_10_18_and_25_load": "EN136 refused them as UNDERLYING_OR_LEGACY_SOURCE_GATE with 192 and 194 front-future minutes, under its 200-minute floor. This loader has no coverage floor: it uses the rows there are, a missing futures bar blocks signals that need it, and no bar is filled.",
+  "written": "before any price was scored"
+}

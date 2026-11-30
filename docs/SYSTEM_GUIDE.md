@@ -1,3 +1,8 @@
+<!-- EN625-RESULT -->
+## EN625 opened once: SUPPORT_BLOCKED, 21 signals on 42 older SENSEX dates (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en630/EN625.md): 17 pairs on 12 dates against the 30 on 15 needed, so no verdict. Mostly the older SENSEX futures were too thinly traded for CROSS's futures measure. What there is points the wrong way (chosen -Rs 9,103 at 20 ticks, edge -Rs 205, index -39 points). Test (i) also SUPPORT_BLOCKED; [EN634](research/simulation/2026-11-30-expiry-en630/EN634.md): the 3-minute-exit finding did not repeat; [EN633](research/simulation/2026-11-30-expiry-en630/EN633.md) not opened. All forward arms CONTROL_ONLY. [Separate rebuild](research/simulation/2026-11-30-expiry-en630/check625-receipt.json): 0 mismatches. Nothing live.
+
 <!-- EN625-FROZEN -->
 ## EN625 frozen before the one opening (2026-11-30, Dev only)
 
