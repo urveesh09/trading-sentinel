@@ -1,3 +1,8 @@
+<!-- EN636-DATA -->
+## EN636-EN641 run 1: data checks and amendment before any fit (2026-11-30, Dev only, not validated)
+
+Tester plan slice [PLAN.md](research/simulation/2026-11-30-expiry-en636/PLAN.md) and [AMENDMENT.md](research/simulation/2026-11-30-expiry-en636-plan/AMENDMENT.md) for the last-half-hour plan ([PROPOSAL.md](research/simulation/2026-11-30-expiry-en636-plan/PROPOSAL.md), SHA256 checked). Run 1 is NIFTY only (no D1/O1/R1 sentence given). The plan's own settlement check found that on 11 of the 83 NIFTY dates (2024-01-04 to 2024-05-16) the stored daily close is the 15:29 last tick, not the official close; they are dropped (72 dates kept: 2024: 16, 2025: 26, 2026: 30). The check was also loosened to a majority rule so two 2026 dates with one or two stale deep-option prints are kept, rather than dropped for the very quantity EN638 tests. Index minute bars are start-stamped (375 per date). [Evidence](research/simulation/2026-11-30-expiry-en636/verify636.json). No fit, no score, no download; local commit only.
+
 <!-- EN636-ENGINE -->
 ## engine: late calendar and cash settlement, for EN636-EN641 (2026-11-30, Dev only, not validated)
 
