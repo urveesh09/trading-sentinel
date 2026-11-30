@@ -1,3 +1,8 @@
+<!-- EN627-RESULT -->
+## EN627 SENSEX option-implied lead: FAIL (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en630/EN627.md): 192 cues on 61 dates; at 20 ticks chosen net -Rs 32,263, direction edge -Rs 60 a cue (t -1.17) against a Rs 113 cost; added-only edge -Rs 192 (t -2.90). Five of six gate conditions fail, so EN625 test (h) is not opened. [Separate rebuild](research/simulation/2026-11-30-expiry-en630/check627-receipt.json): 0 mismatches. Nothing live.
+
 <!-- EN627-FROZEN -->
 ## EN627 U-lead frozen before its score (2026-11-30, Dev only)
 

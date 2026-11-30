@@ -1,0 +1,12 @@
+{
+  "check": "Second EN627 implementation from raw rows",
+  "mismatches": 0,
+  "planted_one_paisa_detected": true,
+  "cue_rows": 192,
+  "single_purchases": 1536,
+  "figures": 194,
+  "horizon_sales": 3840,
+  "null_purchases": 16860,
+  "null_replicate_sets": 2,
+  "account_books": 126
+}
