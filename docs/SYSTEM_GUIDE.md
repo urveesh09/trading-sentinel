@@ -43,7 +43,7 @@ it cannot run (AMENDMENT A1); built as the same contract re-issued at T+60. Sepa
 
 Accounting on the saved NIFTY books, no verdict. Lane B1 (buy a minute late, 25 trades) +Rs 3,750 at Rs 20 brokerage, +4,045 at
 Rs 15, +4,340 at Rs 10, +4,930 at Rs 0; lane A (buy at once, 33 trades) -Rs 1,911 at Rs 20 and still -353 at Rs 0, so no fee
-change rescues it. 2025 earns all of B1 (+5,621); 2026 loses -1,782 even free; without its two best dates B1 is -749. Lots per
+change rescues it. 2025 earns all of B1 (+5,621); 2026 loses -1,782 at Rs 20 and -1,263 free; without its two best dates B1 is -749. Lots per
 order only multiply (3 lots B1 +13,610 on paper, same fill price assumed). All 30 sessions from 2026-04-01 carry the 0.15% sale
 STT: no fix needed. Separate rebuild 260 comparisons, 0 mismatches; 9 tests. Details `docs/research/simulation/2026-11-30-expiry-en643/EN643.md`.
 
