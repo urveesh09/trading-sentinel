@@ -1,3 +1,8 @@
+<!-- EN618-619-FROZEN -->
+## EN618 and EN619 frozen before either score (2026-11-30, Dev only)
+
+[EN618 freeze](research/simulation/2026-11-30-expiry-en618/freeze618.json) and [EN619 freeze](research/simulation/2026-11-30-expiry-en618/freeze619.json) bind code, methods, cue lists, counts, parity, causal and rebuild checks, marks (NIFTY 6, SENSEX 20 ticks) and the engine. Next: EN618 scored once, then EN619. Nothing live.
+
 <!-- EN618-PREPARED -->
 ## EN618/EN619 prepared: counts, parity, causal and rebuild checks (2026-11-30, Dev only, nothing scored)
 

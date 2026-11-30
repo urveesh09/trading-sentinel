@@ -1,0 +1,98 @@
+{
+  "family": "EN618",
+  "files": {
+    "2026-11-27-expiry-en476/economics-coverage43.json": "4d5eb38c1f79f39fa8081e1727f7de170b45d7fde9210da535addb68ee08bd33",
+    "2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+    "2026-11-29-expiry-en584/benchmark.py": "0245279a02171628602d6d920149eb794053e5f82bd5be32644d8163ae5ff04b",
+    "2026-11-29-expiry-en604/cross608.py": "b94a6c70eefef8b705ab1a77dbb826b83c3f7d99bcacbe6fae3b0da044c44a8f",
+    "2026-11-29-expiry-en604/money606.py": "c4eb79a6ae14dcd70b4836967f2be7de9d6be3dfb12afbaf1c2f40fd4d99b0f4",
+    "2026-11-29-expiry-en604/study604.py": "9b88503953a65633ce0ab878cf71e575b036397fe9f4af4374893f7fffdf1ff6",
+    "2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md": "ac4ebc922e697899b46e4d52b37a5a474e288536b789446cacabc7fa9b8bb6a8",
+    "2026-11-29-expiry-en615-plan/PROPOSAL.md": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+    "2026-11-29-expiry-en615-plan/REVIEW_RESOLUTION.md": "c89099c3b96ea74cf409c6bfbaf135c8cfcfe562775c680f7f29be08dfb5159b",
+    "2026-11-29-expiry-en615/a-results.json": "bc1f40f849699de51ae9ffffb949eca22f248db96a0940b76172afdf046c44ed",
+    "2026-11-29-expiry-en615/causal615.py": "63040bcc4b9187585151f658058932048bb1752018796c0d026c0684b75dca60",
+    "2026-11-29-expiry-en615/check615.py": "c1aaf14503febff3bd5dec1bc68ef2d7385d209e3aebb89d84164f58f016257c",
+    "2026-11-29-expiry-en615/check615_v2.py": "6ae7ec77a32c7bbb7b64b2425e82cbef9bf48645d9b7036682572afb138894fd",
+    "2026-11-29-expiry-en615/common615.py": "30f50ca5fdd10b0dce7692ce89e0dbb869b19f4d02890099a8ef1f11e91d2083",
+    "2026-11-29-expiry-en615/lab_load.py": "7e4c989f134c115f584bfde972bd134bef709875507ed2108c8fde5fe46fb7d6",
+    "2026-11-29-expiry-en615/lab_roster.py": "2d2c769b6f366b0d4affc9eed318456c5f06821458ede05ac50297a47be8e43e",
+    "2026-11-29-expiry-en615/lab_rules.py": "4fe3f979bb47d14a8dac4c4e89eaf85c548af896e5f0e5ffd7e296c751eb4180",
+    "2026-11-29-expiry-en615/lab_run.py": "d8c28c765ffc0e039d2c27e54eaa605310ce997d66a68b3a60e505ced9f28b14",
+    "2026-11-29-expiry-en615/parity617.py": "2dcfa3db28690ffc9ab0e314f33d2dc76e022cae238d1d9b895dc1c52d6734c4",
+    "2026-11-29-expiry-en615/results616.json": "5b0ca2db6e11fcee091f0d8bc1542d79a8490601d264aaad9661af8534c92bf1",
+    "2026-11-29-expiry-en615/score615.py": "288863e10ef6bc064e6b4cf00f296beb5d4e715b7abc0ae02675cc9c21566bef",
+    "2026-11-29-expiry-en615/test_score615.py": "9ead841e0a1cf88d04ddeb2ffb7d94cd64c687bd549631973117a9f8ca107f89",
+    "2026-11-29-expiry-sensex-open/cross_open.py": "197279e29e69a2d843bda3b032244b78478956015211947e01776445624ab795",
+    "2026-11-29-expiry-sensex-open/promptfill.py": "e5c4fba59b937c924238d4303280295291fd4c255c0dd7febc72cb84d105ea14",
+    "2026-11-29-expiry-sensex-open/recompute_pf.py": "56752d44fef31cae4d0eb806f95194e203cf257565fd693442ae70d3e1573808",
+    "2026-11-29-expiry-sensex-open/results.json": "f0d00ff711959ed4eccf0cb1765afd30e35ee27028191b4fddc7074c7e07e2a7",
+    "2026-11-30-expiry-en618/METHOD618.md": "8813307d30eaa193e96d2e5525f247ffea25256b94267c6b568df0da0f29e05c",
+    "2026-11-30-expiry-en618/PLAN.md": "56cc06dcd51fa5a9ad45e5898a893646dbf773ce45821ab2a794b24d1dbe8af4",
+    "2026-11-30-expiry-en618/causal618.json": "da028b9f598dc983d266b4dd6332910ccda7e787e8e57db9d562df7f33422245",
+    "2026-11-30-expiry-en618/causal618.py": "bad8292911dfecd2a381e0a33f0aa6f101aec0bcf882eec5789a683ae278b485",
+    "2026-11-30-expiry-en618/check618-cues-receipt.json": "3931bf8b3692b9c11978b2adcedf83f84a1247624cb0a0a7197d99602440edc1",
+    "2026-11-30-expiry-en618/check618.py": "7a3eeaa582cca91f416eade2a2470a00b0035905f10881ea728c50ef6b6bc18b",
+    "2026-11-30-expiry-en618/common618.py": "d7827e99a8bf187f2433365b7044ba46b4e5e94341599a3050e0597cfa0d6381",
+    "2026-11-30-expiry-en618/counts618.json": "bd25b4ad5e860c85ac43b17285d5bc21452a652fa11e1557e97a8079cce01a98",
+    "2026-11-30-expiry-en618/cues618.py": "035d439210a0d22abc62bbe038f76b60423a47735a0605bd8670e9794b9ee747",
+    "2026-11-30-expiry-en618/money618.py": "0f549448d02383a978f32ab251c2841ab09c18eedef366bdf83b28bb21adff40",
+    "2026-11-30-expiry-en618/parity618.json": "f8299562d95465a530791676dc0f15e3cc4ef30b0c61488b1b225c41591fd8a6",
+    "2026-11-30-expiry-en618/parity618.py": "be48bbc69a7b6442c886c05925fa8f0ccc4204b261ba3e6e09e94d834a821221",
+    "2026-11-30-expiry-en618/study618.py": "bdf89221e5c7307f67d7459887d3244ef55a4707f2cbfc0e5d7e484894c134ad",
+    "2026-11-30-expiry-en618/test_618.py": "ce8e74ef4a8b078a5c9099469e1b2a17a310ebd3a71c98445af544649b0639bf",
+    "expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "expiry_replay/audit.py": "69c7d11d99348d54db8b48f5706b5affd2936cada110cb30737c8b9dcf2835f7",
+    "expiry_replay/bar_replay.py": "55c931649942f99b3c477ccc6f60d52c4bbf0228a81bbd4583f2543fab66f7b3",
+    "expiry_replay/bar_snapshot.py": "0d5eb4a6640b8bfbb94309a9ab91bf66da40443f6be35d0b95736d679e99c63e",
+    "expiry_replay/bars.py": "16406019041a46c90fc695cda207a7b035c59429fba5ad75686dba5d876b4e4e",
+    "expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "expiry_replay/cp_underlying.py": "f8ffc83a41a7b19ed62e7bf4866a5e79df6b51ae1750e3ffbe8b19514e3a31da",
+    "expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "expiry_replay/evidence.py": "877c2517a2ad1d9323b3e411223c85299fda9ef95006b15c79b181df25a28811",
+    "expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "expiry_replay/protected-sessions.json": "ea028eae39857105a4ed526c755ebfa2a88f89d4e2ecab236e3c9bcb174e29b3",
+    "expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+    "expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "expiry_replay/workflow.py": "6c1930ae66b7ee04b2eb30e85bf90748ccfc2f8b805e1aa8d5f74a63e888cbc3"
+  },
+  "gate": null,
+  "indices": [
+    "NIFTY"
+  ],
+  "judged_years": [
+    "2025",
+    "2026"
+  ],
+  "levels": {
+    "NIFTY": [
+      1,
+      6,
+      10,
+      20,
+      40
+    ]
+  },
+  "lists": [
+    "CROSS13"
+  ],
+  "mark": {
+    "NIFTY": 6
+  },
+  "null": {
+    "replicates": 200,
+    "seed": 615,
+    "verdict_ticks": 1
+  },
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "risk": {
+    "allowance": 1000000,
+    "lane": "PROMPT",
+    "lots": 1,
+    "opening": 3000000
+  },
+  "yardstick_list": "CROSS13"
+}
