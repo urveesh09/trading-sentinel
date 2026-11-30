@@ -1,3 +1,15 @@
+<!-- EN642-RESULT -->
+## EN642 result: CLOSE, the option market guesses the official closing value better than we do (2026-11-30, Dev only, local commit, not validated)
+
+Description only, NIFTY 2025-26, 56 dates, rule frozen in `5f40f890` before any figure. Typical miss (rms, index points) of the
+official closing value at 15:15 / 15:20 / 15:25 / 15:28: option market (K + C - P at the nearest strike) 7.68 / 4.66 / 2.10 / 0.72;
+frozen EN637 mean 8.27 / 5.02 / 3.79 / 3.71; no-fit blend 8.16 / 4.82 / 3.27 / 3.15. Under the fixed rule the verdict is CLOSE:
+the market is at or below both of ours at 15:20 (a tie, bootstrap range crosses zero) and 15:25 (clear). The settlement idea is
+closed for NIFTY, EN638-EN640 stay NOT_OPENED, and the rule recommends not opening SENSEX (D1/O1 not needed). The 56 dates now
+count as seen for EN638. Separate rebuild from raw rows: 224 rows, 0 mismatches; study tests 35 OK. No trading rule, no money
+figure, no download, no engine run, nothing pushed or deployed; the validator was not run (owner's instruction).
+Details: `docs/research/simulation/2026-11-30-expiry-en636/EN642.md`, plan-folder `CHECKPOINT.md`.
+
 <!-- EN642-FREEZE -->
 ## EN642 rule and code frozen (2026-11-30, Dev only, local commit, not validated)
 

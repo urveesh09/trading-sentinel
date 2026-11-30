@@ -1,0 +1,7 @@
+{
+ "rows_compared": 224,
+ "mismatches": 0,
+ "first_mismatches": [],
+ "worst_abs_difference": 1.4551915228366852e-11,
+ "note": "rebuilt from raw history rows with expiry = the date, nothing imported from the study"
+}

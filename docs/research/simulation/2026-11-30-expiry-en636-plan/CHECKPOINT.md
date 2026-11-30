@@ -12,7 +12,8 @@ migration change. Branch `codex/production-correction-hedge-p0`, local commits o
 | EN637 (NIFTY) | **gate FAILED** on the 56 evaluation dates; one scoring, no refit |
 | EN638, EN639, EN640 (NIFTY) | **NOT_OPENED** by the frozen gate rule; EN638/EN639 coded, tested and frozen, never run on evaluation dates |
 | EN636 (NIFTY) | **scored**: random tickets lose (cheap −₹95 on ₹155; nearest −₹78 on ₹577; 0 of 2,000 cheap runs ahead) |
-| EN641 | not touched; needs sentence R1; **registration commit is due before 2026-12-08** |
+| EN642 (extra, owner's instruction, description only) | **CLOSE** (rule `5f40f890`, result next commit): the option market's rms miss of the official value is at or below both of ours at 15:20 (4.66 vs 5.02 / 4.82; a tie) and at 15:25 (2.10 vs 3.79 / 3.27; clear), and 0.72 vs 3.7 / 3.1 at 15:28. Settlement idea closed for NIFTY; rule recommends **not opening SENSEX**. The 56 dates now count as seen for EN638 |
+| EN641 | not touched; needs sentence R1; **registration commit is due before 2026-12-08**. The planner's advice after EN642: skip R1 (NIFTY could only register random batting, already answered, and the fade, closed by the gate); the owner decides |
 | SENSEX (all families) | not started; needs D1 (and O1 for the 42 older dates as fit dates) |
 
 ## Commits (all local)
@@ -24,7 +25,9 @@ migration change. Branch `codex/production-correction-hedge-p0`, local commits o
 | Joint freeze EN636-EN639 (rules, seeds, roster, hashes) | `7582a7c8` |
 | EN637 result (gate fails; EN638/EN639 not opened) | `6612ba28` |
 | EN636 result | `515cfee8` |
-| This checkpoint | next commit |
+| This checkpoint (run 1) | `96edaf93` |
+| EN642 rule, code, hashes, before any figure | `5f40f890` |
+| EN642 result and checkpoint update | next commit |
 
 Study folder `docs/research/simulation/2026-11-30-expiry-en636/` (notes `EN636.md`, `EN637.md`, `EN638.md`;
 `PLAN.md`). Plan folder is the planner's, unchanged except `AMENDMENT.md` and this file.
@@ -71,7 +74,19 @@ No process is running.
 * The shared guides carry another author's CRLF tail: use `stage_docs636.py stage|verify <marker> <section.md>`.
 * `check636.py` re-implements everything with no engine, policy or estimator import; keep it that way.
 
-## Next runs
+## EN642 (extra run after run 1; `EN642.md` in the study folder)
+
+Who guesses the official close better, the option market (K + C - P at the nearest strike) or our frozen EN637 mean /
+the no-fit blend? NIFTY 2025-26, 56 dates, 15:15 / 15:20 / 15:25 / 15:28. **CLOSE**: market rms 7.68 / 4.66 / 2.10 / 0.72
+points; frozen 8.27 / 5.02 / 3.79 / 3.71; blend 8.16 / 4.82 / 3.27 / 3.15. 15:20 alone is a tie (bootstrap 90% range
+crosses zero); 15:25 and 15:28 are clear. In 2026 the market leads at every clock; in 2025 ours were level at 15:15-15:25.
+Separate rebuild from raw rows: 224 rows, 0 mismatches. 17 new tests (study folder 35 OK). Run with
+`en642.py <out>`, `check642.py <results> <out>`; `make_freeze642.py` wrote `freeze642.json` before any figure.
+Consequences: EN638/EN639/EN640 stay NOT_OPENED for NIFTY; **SENSEX not recommended** (D1/O1 not needed); R1 is the
+owner's call (advice: skip). The only untried angle is constituent-level prices (the known part of our estimate is off
+by about 3 points even at 15:28, which two minutes of random walk cannot explain): untested, needs new data and a new plan.
+
+## Next runs (as written after run 1; superseded by the EN642 result above unless the owner says otherwise)
 
 * **Run 2 (needs R1, owner's sentence):** EN639 and EN640 are NOT_OPENED for NIFTY by the gate. What remains is the
   **EN641 registration commit before 2026-12-08**. Under the plan, model arms (F638, F639) register only for an index
