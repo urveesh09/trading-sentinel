@@ -1,0 +1,28 @@
+{
+ "amend1_freeze_sha256": "218256c5e56bfeb0eb388188cdbaedb3bcddec0aaab9b047a6fed4064d3be8fd",
+ "amends": "freeze648.json (registration commit cbcc4b08) and freeze648-amend1.json",
+ "changed": [
+  "en648.py (book_age_s in measure, amendment2_book_age in judge)",
+  "test_en648.py (7 tests)",
+  "EN648.md (Amendment 2)"
+ ],
+ "engine_hashes_equal_to_registration": {
+  "python-engine/expiry_e02.py": "b0dbd4d7e257b8274166425c5924cc66f8dcd3f19f1e60059be1e573640a9b02",
+  "python-engine/expiry_paper.py": "6c6b681082f3782b50fce0185b18173dea68a95ba4a8e3a22581d8ec088db9d9",
+  "python-engine/tick_recorder.py": "d1e16d2a161ebd884a680c1aabda2fa68ef1d734c5a09ecf695c7fddce40d2ae"
+ },
+ "git_head_at_amendment": "c5ea84b00f37ce8c8975cdfaadbad173f39f3d0f",
+ "hashes": {
+  "EN648.md": "766f609cc32d4ff8005242a2a5cb926936221b2e3f51f83385ea4ea5dd0b2715",
+  "common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "en648.py": "8244b9e4754b0a02fb102ae921f8db9438c3c84dcef60b76d529fbedc940735b",
+  "make_freeze648_amend2.py": "5b30d8d2ffe7f52d93616a1d0fcf91063b27dc9b656b5a2d2bfa16799d5abe0e",
+  "synth648.py": "31c890c566ef492d24c94a9981704eac1274525a07021286fccc2893ff1606ef",
+  "test_en648.py": "53581aa830add7f9a71d7022f23bacd5e2a25183c878a815e97c4ae287731889"
+ },
+ "original_freeze_sha256": "8ddaa0a8d573d8016a2dfe53484b8b42e6d6bf4534b05a2908b109eb01f9bc7f",
+ "plan_sha256": "55feec59c83210728ce6aab4c4117eb20b0ab854055a3e199b38fb8f54d51fa5",
+ "reason": "EN650 plan section 6: record the age of the picked book at T and describe the figures without books older than 20 s",
+ "unchanged": "every rule, constant, measure and the verdict in EN648.md; the E03.2 and recorder modules it imports",
+ "written": "2026-11-30, before any forward day exists"
+}

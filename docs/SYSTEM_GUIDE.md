@@ -1,3 +1,11 @@
+<!-- EN648-AMEND2 -->
+## EN648 amendment 2: age of the picked book (2026-11-30, Dev only, local commit, before any forward day)
+
+From section 6 of the EN650 plan (`docs/research/simulation/2026-11-30-expiry-en650-plan/PROPOSAL.md`). Every measured EN648 cue and baseline draw now records `book_age_s` (T minus the receive time of the picked
+contract's last packet), and `judge` adds `amendment2_book_age`: the ages, and the judgement's figures for all books next to the same figures without books older than 20 s. It is description only; no rule, constant,
+measure or verdict changed (7 new tests, 65 in `docs/research/simulation/2026-11-30-expiry-en643/`; the old output is identical apart from the new fields). `freeze648-amend2.json`. Tested on an invented day only; not
+re-validated yet. EN648 still needs the owner's TR01 exports from 2026-12-08. Nothing here is a profit claim, a deployment or a Production change.
+
 <!-- EN648-AMEND1 -->
 ## EN643-EN648 validator verdict FIXED and EN648 amendment 1 (2026-11-30, Dev only, local commits)
 

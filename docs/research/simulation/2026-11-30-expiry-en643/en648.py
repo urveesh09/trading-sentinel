@@ -35,6 +35,7 @@ FLAT = 15 * 3600 + 14 * 60                                          # 15:14, E03
 CADENCE = 8 * 60                                                    # a cue counts 8 minutes after the previous counted cue
 DRAWS, SEED, BOOT_SEED, BOOT = 5, 648, 6481, 10_000
 JUDGE_CUES, FEE_RUPEES, ALPHA = 20, 23.60, 0.05
+FRESH_SECONDS = 20                                                   # amendment 2: description only, live E03.2's freshness check
 TOUCH_TICKS = (5, 10, 20)
 BUDGET = 30_000.0                                                    # research wallet; no ticket limit (owner rule)
 GAP_BEFORE, GAP_AFTER = 12 * 60, 30 * 60
@@ -249,7 +250,9 @@ def measure(day, symbol, direction, clock):
     """Asks at the cue, +60 s and +120 s, touches within 60 s, and the index after the cue. Rupees; lot from the recorder."""
     token = next(t for t, m in day["options"].items() if m["tradingsymbol"] == symbol)
     meta, rows = day["options"][token], day["series"][token]
-    ask0 = best_ask(last_at(rows, clock) or {})
+    book0 = last_at(rows, clock)
+    ask0 = best_ask(book0 or {})
+    book_age = None if book0 is None else clock - book0["sec"]           # amendment 2: age of the picked book at T (description only)
     a60, a120 = (best_ask(last_at(rows, clock + s) or {}) for s in (60, 120))
     tick, lot = float(meta["tick_size"]), int(meta["lot_size"])
     window = [best_ask(r) for r in rows if clock < r["sec"] <= clock + 60]
@@ -265,7 +268,7 @@ def measure(day, symbol, direction, clock):
                drop120_rupees_per_lot=None if ask0 is None or a120 is None else (ask0 - a120) * lot,
                touched={str(k): (None if ask0 is None else bool(window) and min(window) <= ask0 - k * tick + 1e-9) for k in TOUCH_TICKS},
                index_plus_1m=i1, index_plus_8m=px(clock + 480), index_plus_30m=px(clock + 1800),
-               c8=move(480), c30=move(1800))
+               c8=move(480), c30=move(1800), book_age_s=book_age)
     return out
 
 
@@ -326,6 +329,36 @@ def bootstrap_difference(cue_values, base_values, seed=BOOT_SEED, resamples=BOOT
     return c[ci].mean(axis=1) - b[bi].mean(axis=1)
 
 
+def figures(cues, base):
+    """The judgement's own figures for a set of measured cues and baseline draws (used for the amendment 2 description only)."""
+    out = dict(cues=len(cues), baseline_draws=len(base))
+    if not cues or not base:
+        return dict(out, mean_cue_drop60=None, mean_baseline_drop60=None, difference=None, p_one_sided=None)
+    values = [c["drop60_rupees_per_lot"] for c in cues]
+    other = [b["drop60_rupees_per_lot"] for b in base]
+    boot = bootstrap_difference(values, other)
+    both = [c for c in cues if c.get("drop120_rupees_per_lot") is not None]
+    return dict(out, mean_cue_drop60=float(np.mean(values)), mean_baseline_drop60=float(np.mean(other)),
+                difference=float(np.mean(values) - np.mean(other)), p_one_sided=float((boot <= FEE_RUPEES).mean()),
+                drop120_mean=float(np.mean([c["drop120_rupees_per_lot"] for c in both])) if both else None,
+                touched={k: dict(cues=float(np.mean([bool(c["touched"][k]) for c in cues])),
+                                 baseline=float(np.mean([bool(b["touched"][k]) for b in base])))
+                         for k in map(str, TOUCH_TICKS)})
+
+
+def fresh_description(cues, base):
+    """Amendment 2: the same figures with picked books older than 20 s at T left out, beside the full set. Never part of the verdict."""
+    age = lambda r: r.get("book_age_s")
+    fresh_cues = [c for c in cues if age(c) is not None and age(c) <= FRESH_SECONDS]
+    fresh_base = [b for b in base if age(b) is not None and age(b) <= FRESH_SECONDS]
+    ages = lambda rows: sorted(age(r) for r in rows if age(r) is not None)
+    median = lambda v: None if not v else float(np.median(v))
+    return dict(note="description only, not part of the verdict", max_age_seconds=FRESH_SECONDS,
+                cue_ages=dict(n=len(ages(cues)), median=median(ages(cues)), older_than_max=sum(a > FRESH_SECONDS for a in ages(cues))),
+                baseline_ages=dict(n=len(ages(base)), median=median(ages(base)), older_than_max=sum(a > FRESH_SECONDS for a in ages(base))),
+                all_books=figures(cues, base), fresh_books_only=figures(fresh_cues, fresh_base))
+
+
 def judge(day_records):
     """FORWARD_DIP / NO_FORWARD_DIP at the first 20 measured cues in date order; NOT_YET before that."""
     for d in day_records:
@@ -358,7 +391,7 @@ def judge(day_records):
                                  baseline=float(np.mean([bool(b["touched"][k]) for b in measured_base])) if measured_base else None)
                          for k in map(str, TOUCH_TICKS)},
                 c8=dict(n=len(c8), mean=float(np.mean(c8)) if c8 else None), c30=dict(n=len(c30), mean=float(np.mean(c30)) if c30 else None),
-                last_day=last_day)
+                last_day=last_day, amendment2_book_age=fresh_description(cues, measured_base))
 
 
 def main(argv):

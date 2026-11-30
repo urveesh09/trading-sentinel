@@ -198,10 +198,12 @@ class DayNames(unittest.TestCase):
             X.judge([record("2026-11-17", [80.0] * 20, [0.0] * 20)])
 
 
-def record(day_str, cue_drops, base_drops):
+def record(day_str, cue_drops, base_drops, cue_ages=None, base_ages=None):
     cues = [dict(clock=49000 + i * 600, measured=True, drop60_rupees_per_lot=v, drop120_rupees_per_lot=v, c8=1.0, c30=2.0,
-                 touched={"5": True, "10": False, "20": False}) for i, v in enumerate(cue_drops)]
-    base = [dict(clock=1, measured=True, drop60_rupees_per_lot=v, touched={"5": False, "10": False, "20": False}) for v in base_drops]
+                 touched={"5": True, "10": False, "20": False}, **({} if cue_ages is None else dict(book_age_s=cue_ages[i])))
+            for i, v in enumerate(cue_drops)]
+    base = [dict(clock=1, measured=True, drop60_rupees_per_lot=v, touched={"5": False, "10": False, "20": False},
+                 **({} if base_ages is None else dict(book_age_s=base_ages[i]))) for i, v in enumerate(base_drops)]
     return dict(day=day_str, cues=cues, baseline=base)
 
 
@@ -242,6 +244,79 @@ class Judgement(unittest.TestCase):
         a = X.bootstrap_difference([1.0, 2, 3], [0.0, 1, 2], resamples=500)
         b = X.bootstrap_difference([1.0, 2, 3], [0.0, 1, 2], resamples=500)
         self.assertTrue((a == b).all())
+
+
+class Amendment2(unittest.TestCase):
+    """EN648 amendment 2: the picked book's age at T, and a side-by-side description without books older than 20 s."""
+
+    def test_the_age_of_the_picked_book_at_the_cue_is_recorded(self):
+        with tempfile.TemporaryDirectory() as root:
+            d = day(root, ask_path=[(-10, 12.0), (10, 11.9), (40, 11.0), (100, 11.2)])      # a packet 10 s before the cue
+            m = X.measure(d, f"NIFTY{S.DAY}24100CE", 1, S.CUE)
+            self.assertAlmostEqual(m["book_age_s"], 10.0, places=3)
+            self.assertAlmostEqual(m["drop60_rupees_per_lot"], 65.0)              # the measures themselves are unchanged
+        with tempfile.TemporaryDirectory() as root:
+            d = day(root, ask_path=ASK_PATH)                                       # the last packet was the minute's own, 59 s earlier
+            self.assertAlmostEqual(X.measure(d, f"NIFTY{S.DAY}24100CE", 1, S.CUE)["book_age_s"], 59.0, places=3)
+
+    def test_no_packet_at_or_before_the_clock_gives_no_age(self):
+        with tempfile.TemporaryDirectory() as root:
+            d = day(root, ask_path=ASK_PATH)
+            m = X.measure(d, f"NIFTY{S.DAY}24100CE", 1, 12 * 3600)
+            self.assertIsNone(m["book_age_s"])
+            self.assertIsNone(m["ask0"])
+
+    def test_cues_and_baseline_draws_carry_the_age_through_a_day(self):
+        with tempfile.TemporaryDirectory() as root:
+            d = day(root, ask_path=ASK_PATH)
+            r = X.process_day(d)
+            rows = [c for c in r["cues"] if c["measured"]] + [b for b in r["baseline"] if b["measured"]]
+            self.assertTrue(rows)
+            self.assertTrue(all(x["book_age_s"] is not None and 0 <= x["book_age_s"] <= 3600 for x in rows))
+
+    def test_the_description_splits_at_twenty_seconds_and_twenty_is_fresh(self):
+        cue_ages = [5.0, 20.0, 20.5, 40.0] * 5
+        base_ages = [0.0, 19.9, 21.0, 30.0] * 5
+        cue_drops = [100.0, 80.0, -40.0, -20.0] * 5
+        base_drops = [10.0, 0.0, 50.0, 60.0] * 5
+        r = X.judge([record("2026-12-08", cue_drops, base_drops, cue_ages, base_ages)])
+        a = r["amendment2_book_age"]
+        self.assertEqual(a["max_age_seconds"], 20)
+        self.assertEqual(a["cue_ages"], dict(n=20, median=20.25, older_than_max=10))
+        self.assertEqual(a["baseline_ages"], dict(n=20, median=20.45, older_than_max=10))
+        self.assertEqual((a["all_books"]["cues"], a["all_books"]["baseline_draws"]), (20, 20))
+        f = a["fresh_books_only"]
+        self.assertEqual((f["cues"], f["baseline_draws"]), (10, 10))                  # 5.0 and 20.0 kept, 20.5 and 40.0 left out
+        self.assertAlmostEqual(f["mean_cue_drop60"], 90.0)
+        self.assertAlmostEqual(f["mean_baseline_drop60"], 5.0)
+        self.assertAlmostEqual(f["difference"], 85.0)
+
+    def test_the_verdict_and_every_old_figure_are_the_same_with_or_without_ages(self):
+        rng = np.random.default_rng(7)
+        cues, base = list(60 + rng.normal(0, 8, 20)), list(rng.normal(5, 8, 40))
+        plain = X.judge([record("2026-12-08", cues, base)])
+        aged = X.judge([record("2026-12-08", cues, base, [90.0] * 20, [90.0] * 40)])     # every book is old: the fresh set is empty
+        self.assertEqual(aged["verdict"], plain["verdict"])
+        self.assertEqual({k: v for k, v in aged.items() if k != "amendment2_book_age"},
+                         {k: v for k, v in plain.items() if k != "amendment2_book_age"})
+        self.assertEqual(aged["amendment2_book_age"]["fresh_books_only"]["cues"], 0)
+        self.assertIsNone(aged["amendment2_book_age"]["fresh_books_only"]["difference"])
+        self.assertIsNone(plain["amendment2_book_age"]["cue_ages"]["median"])            # no ages recorded: nothing to say, nothing fails
+
+    def test_the_all_books_figures_equal_the_judgements_own(self):
+        rng = np.random.default_rng(8)
+        cues, base = list(40 + rng.normal(0, 10, 20)), list(rng.normal(0, 10, 30))
+        r = X.judge([record("2026-12-08", cues, base, [10.0] * 20, [10.0] * 30)])
+        a = r["amendment2_book_age"]["all_books"]
+        self.assertAlmostEqual(a["mean_cue_drop60"], r["mean_cue_drop60"])
+        self.assertAlmostEqual(a["mean_baseline_drop60"], r["mean_baseline_drop60"])
+        self.assertAlmostEqual(a["difference"], r["difference"])
+        self.assertAlmostEqual(a["p_one_sided"], r["p_one_sided"])
+        self.assertEqual(r["amendment2_book_age"]["fresh_books_only"], a)                   # all books fresh: the two columns agree
+
+    def test_not_yet_stays_not_yet(self):
+        r = X.judge([record("2026-12-08", [80.0] * 19, [0.0] * 20, [1.0] * 19, [1.0] * 20)])
+        self.assertEqual(r, dict(verdict="NOT_YET", cues=19, needed=20))
 
 
 if __name__ == "__main__":
