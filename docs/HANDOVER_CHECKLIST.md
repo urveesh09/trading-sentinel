@@ -1,3 +1,11 @@
+<!-- EN650-CHECKPOINT -->
+## EN650-EN651 run 2 checkpoint (2026-11-30/12-01, Dev only, local commits; validation pending)
+
+Plan `docs/research/simulation/2026-11-30-expiry-en650-plan/`, checkpoint `CHECKPOINT.md`. EN648 amendment 2 (`66f93d14`: book age at T, description only), EN650 NO_ASK_DIP (`1814fde7` freeze before any quote record,
+`7af03b16` result: 32 measured bursts on 9 days, E -Rs 4.83 a lot, p .535; the ask follows the index's next minute; EN649 does not open), EN651 (`47be0bef`: E03.2 buys NIFTY only by default, setting
+`EXPIRY_E032_SENSEX_ENABLED`, open SENSEX legs still exit; not pushed, not deployed; the owner promotes it). The family-validator was stopped before returning a verdict: nothing here is called validated.
+Owner: promote EN651 through GitHub when wanted; TR01 exports for EN648 are now optional. No profit is promised.
+
 <!-- EN651 -->
 ## EN651: E03.2 buys NIFTY only by default (2026-11-30, Dev commit only: not pushed, not deployed; validator pending)
 
