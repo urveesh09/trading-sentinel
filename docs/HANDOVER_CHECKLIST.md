@@ -1,3 +1,8 @@
+<!-- EN618-RESULT -->
+## EN618 NIFTY CROSS with no price limit: FAIL (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en618/EN618.md): at the 6-tick mark 122 trades, net -Rs 9,505 (2025 +6,016, 2026 -14,869); -4,972 even at 1 tick. Direction edge +Rs 18 a pair (t 0.23) against a Rs 92 cost; not above random timing. NIFTY CROSS is closed and EN629 does not open. [Separate rebuild](research/simulation/2026-11-30-expiry-en618/check618-receipt.json): 0 mismatches; one checker definition corrected in a v2 with no figure changed. Next: EN619 under its committed freeze. Nothing live.
+
 <!-- EN618-619-FROZEN -->
 ## EN618 and EN619 frozen before either score (2026-11-30, Dev only)
 

@@ -1,0 +1,15 @@
+{
+  "check": "Second EN618 implementation from raw rows",
+  "results_sha256": "0102310b4bc5069268698131b2248fb367fb3236a0f394e0dd117838503f089c",
+  "cue_rows_compared": 827,
+  "planted_one_paisa_detected": true,
+  "mismatches": 0,
+  "books": 760,
+  "orders": 2450,
+  "cue_labels": 1330,
+  "isolated": 1330,
+  "horizons": 2660,
+  "null_purchases": 13394,
+  "null_replicates": 400,
+  "figures": 283
+}
