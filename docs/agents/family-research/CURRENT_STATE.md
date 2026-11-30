@@ -1,3 +1,7 @@
+## Update: EN626/EN631/EN632 pilot on stored one-second rows (2026-11-30, Dev only, not validated)
+
+[Pilot](../../research/simulation/2026-11-30-expiry-en630/EN626P.md) (owner instruction; corrects "not run" below): only 11 of 121 SENSEX CROSS signals have one-second rows. 3-second delay cost 41 ticks on average (middle value 5, three large jumps), above the plan's 40-tick cap but too few for a verdict; quick exits worse; a waiting order filled 9 and missed 2 winners. The 11 made Rs 4,996 of CROSS's Rs 5,763. No verdict, no forward arm.
+
 ## EN622-EN635 tested (2026-11-30, Dev only, not validated)
 
 [Report](../../research/simulation/2026-11-30-expiry-en630/REPORT.md) and [checkpoint](../../research/simulation/2026-11-30-expiry-en630/CHECKPOINT.md). No entry confirmed. EN625 opened the 42 older SENSEX expiries once: SUPPORT_BLOCKED (21 CROSS signals; older futures too thinly traded), and what there was lost (chosen -Rs 9,103; index -39 points). EN623 and EN627 fail; EN630 in the money weak on past dates and no verdict on older ones; quick-exit finding did not repeat; EN626/631/632 not run (no one-second data); EN624 not opened; EN629 stays closed. EN628/EN635 registered at `7649e018` with zero observations, all arms control-only; the owner exports TR01 within 35 days of each expiry; the recording tool is not built. No download, nothing pushed or live, Production not edited.

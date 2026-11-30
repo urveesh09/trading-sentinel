@@ -1,3 +1,8 @@
+<!-- EN626-PILOT-RESULT -->
+## EN626/EN631/EN632 pilot result on the 11 stored signals (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en630/EN626P.md): 3-second delay cost averaged 41 ticks (middle value 5); second-by-second exits beat minute exits by Rs 156 a signal; quick exits worse; the waiting order missed two winners. 11 of 121 signals, unusually profitable ones: no verdict. [Separate rebuild](research/simulation/2026-11-30-expiry-en630/check626-receipt.json): 0 mismatches. Report and checkpoint updated. Nothing live.
+
 <!-- EN626-PILOT-FROZEN -->
 ## EN626/EN631/EN632 pilot on stored one-second rows, frozen (2026-11-30, Dev only)
 

@@ -1,0 +1,2414 @@
+{
+  "en626": {
+    "common_signals": 11,
+    "delays": {
+      "0": {
+        "above_20_ticks": 1,
+        "chosen_net": 517720,
+        "chosen_net_common": 517720,
+        "edge": {
+          "by_year": {
+            "2025": {
+              "dates": 3,
+              "edge_per_pair": 39268.833333333336,
+              "pairs": 3,
+              "t": 1.4833046197679522
+            },
+            "2026": {
+              "dates": 8,
+              "edge_per_pair": 35632.875,
+              "pairs": 8,
+              "t": 1.144519067443279
+            }
+          },
+          "dates": 11,
+          "edge_per_pair": 36624.5,
+          "pairs": 11,
+          "t": 1.5879477452316422
+        },
+        "filled": 11,
+        "max_over_raw_ticks": 23.0,
+        "mean_over_raw_ticks": 3.5454545454545454,
+        "median_over_raw_ticks": 0.0,
+        "unfilled": 0
+      },
+      "1": {
+        "above_20_ticks": 5,
+        "chosen_net": 501112,
+        "chosen_net_common": 501112,
+        "edge": {
+          "by_year": {
+            "2025": {
+              "dates": 3,
+              "edge_per_pair": 39885.666666666664,
+              "pairs": 3,
+              "t": 1.5103260483289263
+            },
+            "2026": {
+              "dates": 8,
+              "edge_per_pair": 34019.5625,
+              "pairs": 8,
+              "t": 1.108231284727625
+            }
+          },
+          "dates": 11,
+          "edge_per_pair": 35619.40909090909,
+          "pairs": 11,
+          "t": 1.5643506117060209
+        },
+        "filled": 11,
+        "max_over_raw_ticks": 85.0,
+        "mean_over_raw_ticks": 18.636363636363637,
+        "median_over_raw_ticks": 16.0,
+        "unfilled": 0
+      },
+      "10": {
+        "above_20_ticks": 5,
+        "chosen_net": 453592,
+        "chosen_net_common": 453592,
+        "edge": {
+          "by_year": {
+            "2025": {
+              "dates": 3,
+              "edge_per_pair": 40719.166666666664,
+              "pairs": 3,
+              "t": 1.5739735019039118
+            },
+            "2026": {
+              "dates": 8,
+              "edge_per_pair": 28773.6875,
+              "pairs": 8,
+              "t": 0.9896633410967269
+            }
+          },
+          "dates": 11,
+          "edge_per_pair": 32031.545454545456,
+          "pairs": 11,
+          "t": 1.4780148947418563
+        },
+        "filled": 11,
+        "max_over_raw_ticks": 338.0,
+        "mean_over_raw_ticks": 61.81818181818182,
+        "median_over_raw_ticks": 3.0,
+        "unfilled": 0
+      },
+      "2": {
+        "above_20_ticks": 5,
+        "chosen_net": 477202,
+        "chosen_net_common": 477202,
+        "edge": {
+          "by_year": {
+            "2025": {
+              "dates": 3,
+              "edge_per_pair": 40402.5,
+              "pairs": 3,
+              "t": 1.5371977168340147
+            },
+            "2026": {
+              "dates": 8,
+              "edge_per_pair": 32400.1875,
+              "pairs": 8,
+              "t": 1.0489286116554986
+            }
+          },
+          "dates": 11,
+          "edge_per_pair": 34582.63636363636,
+          "pairs": 11,
+          "t": 1.5097635818487822
+        },
+        "filled": 11,
+        "max_over_raw_ticks": 225.0,
+        "mean_over_raw_ticks": 40.36363636363637,
+        "median_over_raw_ticks": 19.0,
+        "unfilled": 0
+      },
+      "3": {
+        "above_20_ticks": 4,
+        "chosen_net": 476402,
+        "chosen_net_common": 476402,
+        "edge": {
+          "by_year": {
+            "2025": {
+              "dates": 3,
+              "edge_per_pair": 39168.666666666664,
+              "pairs": 3,
+              "t": 1.5513334529359564
+            },
+            "2026": {
+              "dates": 8,
+              "edge_per_pair": 31606.125,
+              "pairs": 8,
+              "t": 1.038911032180955
+            }
+          },
+          "dates": 11,
+          "edge_per_pair": 33668.63636363636,
+          "pairs": 11,
+          "t": 1.4951588579149555
+        },
+        "filled": 11,
+        "max_over_raw_ticks": 300.0,
+        "mean_over_raw_ticks": 41.09090909090909,
+        "median_over_raw_ticks": 5.0,
+        "unfilled": 0
+      },
+      "5": {
+        "above_20_ticks": 4,
+        "chosen_net": 485807,
+        "chosen_net_common": 485807,
+        "edge": {
+          "by_year": {
+            "2025": {
+              "dates": 3,
+              "edge_per_pair": 40135.666666666664,
+              "pairs": 3,
+              "t": 1.5269045247408937
+            },
+            "2026": {
+              "dates": 8,
+              "edge_per_pair": 31374.875,
+              "pairs": 8,
+              "t": 1.0663334552203674
+            }
+          },
+          "dates": 11,
+          "edge_per_pair": 33764.181818181816,
+          "pairs": 11,
+          "t": 1.5412127136887346
+        },
+        "filled": 11,
+        "max_over_raw_ticks": 266.0,
+        "mean_over_raw_ticks": 32.54545454545455,
+        "median_over_raw_ticks": -11.0,
+        "unfilled": 0
+      }
+    },
+    "entry_3_above_ceiling": 1,
+    "parity_pass": true,
+    "parity_share": {
+      "CHOSEN": 1.0,
+      "OPPOSITE": 1.0
+    },
+    "pilot_mark": 40,
+    "rows": [
+      {
+        "clock": 47160,
+        "day": "2025-11-06",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 10080,
+            "delays": {
+              "0": {
+                "net": 73836,
+                "over_raw_ticks": 0.0,
+                "price": 9295,
+                "second": 0
+              },
+              "1": {
+                "net": 71735,
+                "over_raw_ticks": 21.0,
+                "price": 9400,
+                "second": 1
+              },
+              "10": {
+                "net": 76837,
+                "over_raw_ticks": -30.0,
+                "price": 9145,
+                "second": 10
+              },
+              "2": {
+                "net": 71635,
+                "over_raw_ticks": 22.0,
+                "price": 9405,
+                "second": 2
+              },
+              "3": {
+                "net": 73336,
+                "over_raw_ticks": 5.0,
+                "price": 9320,
+                "second": 3
+              },
+              "5": {
+                "net": 73836,
+                "over_raw_ticks": 0.0,
+                "price": 9295,
+                "second": 5
+              }
+            },
+            "first_open": 9295,
+            "raw": 9295
+          },
+          "OPPOSITE": {
+            "ceiling": 10540,
+            "delays": {
+              "0": {
+                "net": -75379,
+                "over_raw_ticks": 0.0,
+                "price": 9915,
+                "second": 0
+              },
+              "1": {
+                "net": -75779,
+                "over_raw_ticks": 4.0,
+                "price": 9935,
+                "second": 1
+              },
+              "10": {
+                "net": -71878,
+                "over_raw_ticks": -35.0,
+                "price": 9740,
+                "second": 10
+              },
+              "2": {
+                "net": -73378,
+                "over_raw_ticks": -20.0,
+                "price": 9815,
+                "second": 2
+              },
+              "3": {
+                "net": -71678,
+                "over_raw_ticks": -37.0,
+                "price": 9730,
+                "second": 3
+              },
+              "5": {
+                "net": -73478,
+                "over_raw_ticks": -19.0,
+                "price": 9820,
+                "second": 5
+              }
+            },
+            "first_open": 9915,
+            "raw": 9915
+          }
+        }
+      },
+      {
+        "clock": 46920,
+        "day": "2025-11-27",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 11435,
+            "delays": {
+              "0": {
+                "net": 65608,
+                "over_raw_ticks": 7.0,
+                "price": 10390,
+                "second": 0
+              },
+              "1": {
+                "net": 67609,
+                "over_raw_ticks": -13.0,
+                "price": 10290,
+                "second": 1
+              },
+              "10": {
+                "net": 66008,
+                "over_raw_ticks": 3.0,
+                "price": 10370,
+                "second": 10
+              },
+              "2": {
+                "net": 69710,
+                "over_raw_ticks": -34.0,
+                "price": 10185,
+                "second": 2
+              },
+              "3": {
+                "net": 64507,
+                "over_raw_ticks": 18.0,
+                "price": 10445,
+                "second": 3
+              },
+              "5": {
+                "net": 67609,
+                "over_raw_ticks": -13.0,
+                "price": 10290,
+                "second": 5
+              }
+            },
+            "first_open": 10355,
+            "raw": 10355
+          },
+          "OPPOSITE": {
+            "ceiling": 9410,
+            "delays": {
+              "0": {
+                "net": -45884,
+                "over_raw_ticks": 1.0,
+                "price": 8890,
+                "second": 0
+              },
+              "1": {
+                "net": -48485,
+                "over_raw_ticks": 27.0,
+                "price": 9020,
+                "second": 1
+              },
+              "10": {
+                "net": -49885,
+                "over_raw_ticks": 41.0,
+                "price": 9090,
+                "second": 10
+              },
+              "2": {
+                "net": -51086,
+                "over_raw_ticks": 53.0,
+                "price": 9150,
+                "second": 2
+              },
+              "3": {
+                "net": -46184,
+                "over_raw_ticks": 4.0,
+                "price": 8905,
+                "second": 3
+              },
+              "5": {
+                "net": -49285,
+                "over_raw_ticks": 35.0,
+                "price": 9060,
+                "second": 5
+              }
+            },
+            "first_open": 8885,
+            "raw": 8885
+          }
+        }
+      },
+      {
+        "clock": 47580,
+        "day": "2025-12-24",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 7860,
+            "delays": {
+              "0": {
+                "net": -21459,
+                "over_raw_ticks": 0.0,
+                "price": 7280,
+                "second": 0
+              },
+              "1": {
+                "net": -21559,
+                "over_raw_ticks": 1.0,
+                "price": 7285,
+                "second": 1
+              },
+              "10": {
+                "net": -18358,
+                "over_raw_ticks": -31.0,
+                "price": 7125,
+                "second": 10
+              },
+              "2": {
+                "net": -21059,
+                "over_raw_ticks": -4.0,
+                "price": 7260,
+                "second": 2
+              },
+              "3": {
+                "net": -18558,
+                "over_raw_ticks": -29.0,
+                "price": 7135,
+                "second": 3
+              },
+              "5": {
+                "net": -20359,
+                "over_raw_ticks": -11.0,
+                "price": 7225,
+                "second": 5
+              }
+            },
+            "first_open": 7280,
+            "raw": 7280
+          },
+          "OPPOSITE": {
+            "ceiling": 6975,
+            "delays": {
+              "0": {
+                "net": 3635,
+                "over_raw_ticks": 0.0,
+                "price": 6460,
+                "second": 0
+              },
+              "1": {
+                "net": 2735,
+                "over_raw_ticks": 9.0,
+                "price": 6505,
+                "second": 1
+              },
+              "10": {
+                "net": 1935,
+                "over_raw_ticks": 17.0,
+                "price": 6545,
+                "second": 10
+              },
+              "2": {
+                "net": 2335,
+                "over_raw_ticks": 13.0,
+                "price": 6525,
+                "second": 2
+              },
+              "3": {
+                "net": 2135,
+                "over_raw_ticks": 15.0,
+                "price": 6535,
+                "second": 3
+              },
+              "5": {
+                "net": 3035,
+                "over_raw_ticks": 6.0,
+                "price": 6490,
+                "second": 5
+              }
+            },
+            "first_open": 6460,
+            "raw": 6460
+          }
+        }
+      },
+      {
+        "clock": 52620,
+        "day": "2026-01-01",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 5405,
+            "delays": {
+              "0": {
+                "net": 96,
+                "over_raw_ticks": 0.0,
+                "price": 4920,
+                "second": 0
+              },
+              "1": {
+                "net": -1504,
+                "over_raw_ticks": 16.0,
+                "price": 5000,
+                "second": 1
+              },
+              "10": {
+                "net": 5198,
+                "over_raw_ticks": -51.0,
+                "price": 4665,
+                "second": 10
+              },
+              "2": {
+                "net": -2705,
+                "over_raw_ticks": 28.0,
+                "price": 5060,
+                "second": 2
+              },
+              "3": {
+                "net": -4,
+                "over_raw_ticks": 1.0,
+                "price": 4925,
+                "second": 3
+              },
+              "5": {
+                "net": 2497,
+                "over_raw_ticks": -24.0,
+                "price": 4800,
+                "second": 5
+              }
+            },
+            "first_open": 4920,
+            "raw": 4920
+          },
+          "OPPOSITE": {
+            "ceiling": 2920,
+            "delays": {
+              "0": {
+                "net": -17897,
+                "over_raw_ticks": 0.0,
+                "price": 2640,
+                "second": 0
+              },
+              "1": {
+                "net": -15296,
+                "over_raw_ticks": -26.0,
+                "price": 2510,
+                "second": 1
+              },
+              "10": {
+                "net": -19598,
+                "over_raw_ticks": 17.0,
+                "price": 2725,
+                "second": 10
+              },
+              "2": {
+                "net": -16496,
+                "over_raw_ticks": -14.0,
+                "price": 2570,
+                "second": 2
+              },
+              "3": {
+                "net": -16296,
+                "over_raw_ticks": -16.0,
+                "price": 2560,
+                "second": 3
+              },
+              "5": {
+                "net": -19498,
+                "over_raw_ticks": 16.0,
+                "price": 2720,
+                "second": 5
+              }
+            },
+            "first_open": 2640,
+            "raw": 2640
+          }
+        }
+      },
+      {
+        "clock": 48840,
+        "day": "2026-01-29",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 18985,
+            "delays": {
+              "0": {
+                "net": -16747,
+                "over_raw_ticks": 8.0,
+                "price": 17875,
+                "second": 0
+              },
+              "1": {
+                "net": -15147,
+                "over_raw_ticks": -8.0,
+                "price": 17795,
+                "second": 1
+              },
+              "10": {
+                "net": -19548,
+                "over_raw_ticks": 36.0,
+                "price": 18015,
+                "second": 10
+              },
+              "2": {
+                "net": -15247,
+                "over_raw_ticks": -7.0,
+                "price": 17800,
+                "second": 2
+              },
+              "3": {
+                "net": -9444,
+                "over_raw_ticks": -65.0,
+                "price": 17510,
+                "second": 3
+              },
+              "5": {
+                "net": -6243,
+                "over_raw_ticks": -97.0,
+                "price": 17350,
+                "second": 5
+              }
+            },
+            "first_open": 17835,
+            "raw": 17835
+          },
+          "OPPOSITE": {
+            "ceiling": 10665,
+            "delays": {
+              "0": {
+                "net": -24341,
+                "over_raw_ticks": 0.0,
+                "price": 9675,
+                "second": 0
+              },
+              "1": {
+                "net": -24341,
+                "over_raw_ticks": 0.0,
+                "price": 9675,
+                "second": 2
+              },
+              "10": {
+                "net": -19939,
+                "over_raw_ticks": -44.0,
+                "price": 9455,
+                "second": 10
+              },
+              "2": {
+                "net": -24341,
+                "over_raw_ticks": 0.0,
+                "price": 9675,
+                "second": 2
+              },
+              "3": {
+                "net": -24441,
+                "over_raw_ticks": 1.0,
+                "price": 9680,
+                "second": 3
+              },
+              "5": {
+                "net": -26142,
+                "over_raw_ticks": 18.0,
+                "price": 9765,
+                "second": 5
+              }
+            },
+            "first_open": 9675,
+            "raw": 9675
+          }
+        }
+      },
+      {
+        "clock": 51120,
+        "day": "2026-03-12",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 13975,
+            "delays": {
+              "0": {
+                "net": -126511,
+                "over_raw_ticks": 0.0,
+                "price": 12765,
+                "second": 0
+              },
+              "1": {
+                "net": -124010,
+                "over_raw_ticks": -25.0,
+                "price": 12640,
+                "second": 1
+              },
+              "10": {
+                "net": -126111,
+                "over_raw_ticks": -4.0,
+                "price": 12745,
+                "second": 10
+              },
+              "2": {
+                "net": -128412,
+                "over_raw_ticks": 19.0,
+                "price": 12860,
+                "second": 2
+              },
+              "3": {
+                "net": -127011,
+                "over_raw_ticks": 5.0,
+                "price": 12790,
+                "second": 3
+              },
+              "5": {
+                "net": -118508,
+                "over_raw_ticks": -80.0,
+                "price": 12365,
+                "second": 5
+              }
+            },
+            "first_open": 12765,
+            "raw": 12765
+          },
+          "OPPOSITE": {
+            "ceiling": 15260,
+            "delays": {
+              "0": {
+                "net": 182692,
+                "over_raw_ticks": 0.0,
+                "price": 14650,
+                "second": 0
+              },
+              "1": {
+                "net": 183993,
+                "over_raw_ticks": -13.0,
+                "price": 14585,
+                "second": 1
+              },
+              "10": {
+                "net": 184693,
+                "over_raw_ticks": -20.0,
+                "price": 14550,
+                "second": 10
+              },
+              "2": {
+                "net": 188695,
+                "over_raw_ticks": -60.0,
+                "price": 14350,
+                "second": 2
+              },
+              "3": {
+                "net": 186794,
+                "over_raw_ticks": -41.0,
+                "price": 14445,
+                "second": 4
+              },
+              "5": {
+                "net": 187494,
+                "over_raw_ticks": -48.0,
+                "price": 14410,
+                "second": 5
+              }
+            },
+            "first_open": 14650,
+            "raw": 14650
+          }
+        }
+      },
+      {
+        "clock": 48300,
+        "day": "2026-04-02",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 23095,
+            "delays": {
+              "0": {
+                "net": 118238,
+                "over_raw_ticks": 23.0,
+                "price": 21920,
+                "second": 0
+              },
+              "1": {
+                "net": 122640,
+                "over_raw_ticks": -21.0,
+                "price": 21700,
+                "second": 1
+              },
+              "10": {
+                "net": 86725,
+                "over_raw_ticks": 338.0,
+                "price": 23495,
+                "second": 10
+              },
+              "2": {
+                "net": 124341,
+                "over_raw_ticks": -38.0,
+                "price": 21615,
+                "second": 2
+              },
+              "3": {
+                "net": 128342,
+                "over_raw_ticks": -78.0,
+                "price": 21415,
+                "second": 3
+              },
+              "5": {
+                "net": 123941,
+                "over_raw_ticks": -34.0,
+                "price": 21635,
+                "second": 5
+              }
+            },
+            "first_open": 21805,
+            "raw": 21805
+          },
+          "OPPOSITE": {
+            "ceiling": 19270,
+            "delays": {
+              "0": {
+                "net": -93861,
+                "over_raw_ticks": 2.0,
+                "price": 17565,
+                "second": 0
+              },
+              "1": {
+                "net": -92360,
+                "over_raw_ticks": -13.0,
+                "price": 17490,
+                "second": 1
+              },
+              "10": {
+                "net": -71551,
+                "over_raw_ticks": -221.0,
+                "price": 16450,
+                "second": 10
+              },
+              "2": {
+                "net": -94061,
+                "over_raw_ticks": 4.0,
+                "price": 17575,
+                "second": 2
+              },
+              "3": {
+                "net": -93561,
+                "over_raw_ticks": -1.0,
+                "price": 17550,
+                "second": 3
+              },
+              "5": {
+                "net": -87458,
+                "over_raw_ticks": -62.0,
+                "price": 17245,
+                "second": 5
+              }
+            },
+            "first_open": 17555,
+            "raw": 17555
+          }
+        }
+      },
+      {
+        "clock": 48000,
+        "day": "2026-04-23",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 12805,
+            "delays": {
+              "0": {
+                "net": 135470,
+                "over_raw_ticks": 0.0,
+                "price": 11830,
+                "second": 0
+              },
+              "1": {
+                "net": 126966,
+                "over_raw_ticks": 85.0,
+                "price": 12255,
+                "second": 1
+              },
+              "10": {
+                "net": 112360,
+                "over_raw_ticks": 231.0,
+                "price": 12985,
+                "second": 10
+              },
+              "2": {
+                "net": 123165,
+                "over_raw_ticks": 123.0,
+                "price": 12445,
+                "second": 2
+              },
+              "3": {
+                "net": 117863,
+                "over_raw_ticks": 176.0,
+                "price": 12710,
+                "second": 3
+              },
+              "5": {
+                "net": 108859,
+                "over_raw_ticks": 266.0,
+                "price": 13160,
+                "second": 5
+              }
+            },
+            "first_open": 11830,
+            "raw": 11830
+          },
+          "OPPOSITE": {
+            "ceiling": 10735,
+            "delays": {
+              "0": {
+                "net": -77540,
+                "over_raw_ticks": 0.0,
+                "price": 9935,
+                "second": 0
+              },
+              "1": {
+                "net": -70738,
+                "over_raw_ticks": -68.0,
+                "price": 9595,
+                "second": 2
+              },
+              "10": {
+                "net": -64835,
+                "over_raw_ticks": -127.0,
+                "price": 9300,
+                "second": 10
+              },
+              "2": {
+                "net": -70738,
+                "over_raw_ticks": -68.0,
+                "price": 9595,
+                "second": 2
+              },
+              "3": {
+                "net": -67336,
+                "over_raw_ticks": -102.0,
+                "price": 9425,
+                "second": 3
+              },
+              "5": {
+                "net": -61434,
+                "over_raw_ticks": -161.0,
+                "price": 9130,
+                "second": 6
+              }
+            },
+            "first_open": 9935,
+            "raw": 9935
+          }
+        }
+      },
+      {
+        "clock": 49320,
+        "day": "2026-04-30",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 13750,
+            "delays": {
+              "0": {
+                "net": 135327,
+                "over_raw_ticks": 1.0,
+                "price": 12785,
+                "second": 0
+              },
+              "1": {
+                "net": 130725,
+                "over_raw_ticks": 47.0,
+                "price": 13015,
+                "second": 1
+              },
+              "10": {
+                "net": 113218,
+                "over_raw_ticks": 222.0,
+                "price": 13890,
+                "second": 10
+              },
+              "2": {
+                "net": 125523,
+                "over_raw_ticks": 99.0,
+                "price": 13275,
+                "second": 2
+              },
+              "3": {
+                "net": 125823,
+                "over_raw_ticks": 96.0,
+                "price": 13260,
+                "second": 3
+              },
+              "5": {
+                "net": 127124,
+                "over_raw_ticks": 83.0,
+                "price": 13195,
+                "second": 5
+              }
+            },
+            "first_open": 12780,
+            "raw": 12780
+          },
+          "OPPOSITE": {
+            "ceiling": 10335,
+            "delays": {
+              "0": {
+                "net": -71338,
+                "over_raw_ticks": 0.0,
+                "price": 9620,
+                "second": 0
+              },
+              "1": {
+                "net": -72338,
+                "over_raw_ticks": 10.0,
+                "price": 9670,
+                "second": 1
+              },
+              "10": {
+                "net": -60833,
+                "over_raw_ticks": -105.0,
+                "price": 9095,
+                "second": 10
+              },
+              "2": {
+                "net": -70938,
+                "over_raw_ticks": -4.0,
+                "price": 9600,
+                "second": 2
+              },
+              "3": {
+                "net": -69837,
+                "over_raw_ticks": -15.0,
+                "price": 9545,
+                "second": 3
+              },
+              "5": {
+                "net": -67836,
+                "over_raw_ticks": -35.0,
+                "price": 9445,
+                "second": 5
+              }
+            },
+            "first_open": 9620,
+            "raw": 9620
+          }
+        }
+      },
+      {
+        "clock": 51240,
+        "day": "2026-06-25",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 12630,
+            "delays": {
+              "0": {
+                "net": 112325,
+                "over_raw_ticks": 0.0,
+                "price": 11605,
+                "second": 0
+              },
+              "1": {
+                "net": 105822,
+                "over_raw_ticks": 65.0,
+                "price": 11930,
+                "second": 1
+              },
+              "10": {
+                "net": 120428,
+                "over_raw_ticks": -81.0,
+                "price": 11200,
+                "second": 10
+              },
+              "2": {
+                "net": 89815,
+                "over_raw_ticks": 225.0,
+                "price": 12730,
+                "second": 2
+              },
+              "3": {
+                "net": 82312,
+                "over_raw_ticks": 300.0,
+                "price": 13105,
+                "second": 3
+              },
+              "5": {
+                "net": 88515,
+                "over_raw_ticks": 238.0,
+                "price": 12795,
+                "second": 5
+              }
+            },
+            "first_open": 11605,
+            "raw": 11605
+          },
+          "OPPOSITE": {
+            "ceiling": 6310,
+            "delays": {
+              "0": {
+                "net": -43714,
+                "over_raw_ticks": 0.0,
+                "price": 5810,
+                "second": 0
+              },
+              "1": {
+                "net": -43514,
+                "over_raw_ticks": -2.0,
+                "price": 5800,
+                "second": 1
+              },
+              "10": {
+                "net": -42114,
+                "over_raw_ticks": -16.0,
+                "price": 5730,
+                "second": 10
+              },
+              "2": {
+                "net": -42214,
+                "over_raw_ticks": -15.0,
+                "price": 5735,
+                "second": 2
+              },
+              "3": {
+                "net": -35911,
+                "over_raw_ticks": -78.0,
+                "price": 5420,
+                "second": 3
+              },
+              "5": {
+                "net": -31309,
+                "over_raw_ticks": -124.0,
+                "price": 5190,
+                "second": 5
+              }
+            },
+            "first_open": 5810,
+            "raw": 5810
+          }
+        }
+      },
+      {
+        "clock": 50400,
+        "day": "2026-08-06",
+        "sides": {
+          "CHOSEN": {
+            "ceiling": 32030,
+            "delays": {
+              "0": {
+                "net": 41537,
+                "over_raw_ticks": 0.0,
+                "price": 29430,
+                "second": 0
+              },
+              "1": {
+                "net": 37835,
+                "over_raw_ticks": 37.0,
+                "price": 29615,
+                "second": 1
+              },
+              "10": {
+                "net": 36835,
+                "over_raw_ticks": 47.0,
+                "price": 29665,
+                "second": 10
+              },
+              "2": {
+                "net": 40436,
+                "over_raw_ticks": 11.0,
+                "price": 29485,
+                "second": 2
+              },
+              "3": {
+                "net": 39236,
+                "over_raw_ticks": 23.0,
+                "price": 29545,
+                "second": 3
+              },
+              "5": {
+                "net": 38536,
+                "over_raw_ticks": 30.0,
+                "price": 29580,
+                "second": 5
+              }
+            },
+            "first_open": 29430,
+            "raw": 29430
+          },
+          "OPPOSITE": {
+            "ceiling": 25795,
+            "delays": {
+              "0": {
+                "net": -24392,
+                "over_raw_ticks": 0.0,
+                "price": 24060,
+                "second": 0
+              },
+              "1": {
+                "net": -26392,
+                "over_raw_ticks": 20.0,
+                "price": 24160,
+                "second": 1
+              },
+              "10": {
+                "net": -37097,
+                "over_raw_ticks": 127.0,
+                "price": 24695,
+                "second": 10
+              },
+              "2": {
+                "net": -31394,
+                "over_raw_ticks": 70.0,
+                "price": 24410,
+                "second": 2
+              },
+              "3": {
+                "net": -27993,
+                "over_raw_ticks": 36.0,
+                "price": 24240,
+                "second": 4
+              },
+              "5": {
+                "net": -31094,
+                "over_raw_ticks": 67.0,
+                "price": 24395,
+                "second": 5
+              }
+            },
+            "first_open": 24060,
+            "raw": 24060
+          }
+        }
+      }
+    ],
+    "standard_20_tick_chosen_net": 499610
+  },
+  "en631": {
+    "20": {
+      "e_sec_minus_e_min": {
+        "better": 6,
+        "by_year": {
+          "2025": 22169,
+          "2026": 142045
+        },
+        "mean": 14928.545454545454,
+        "sd": 28470.8339019553,
+        "signals": 11,
+        "t": 1.739056330734749,
+        "total": 164214,
+        "total_without_best_two": 41524,
+        "worse": 5
+      },
+      "q1_minus_e_sec": {
+        "better": 0,
+        "by_year": {
+          "2025": -51129,
+          "2026": -205613
+        },
+        "mean": -23340.18181818182,
+        "sd": 41309.72498290973,
+        "signals": 11,
+        "t": -1.8739080364638059,
+        "total": -256742,
+        "total_without_best_two": -256742,
+        "worse": 4
+      },
+      "q2_minus_e_sec": {
+        "better": 2,
+        "by_year": {
+          "2025": -120731,
+          "2026": -556433
+        },
+        "mean": -61560.36363636364,
+        "sd": 81471.63458194848,
+        "signals": 11,
+        "t": -2.5060578345741806,
+        "total": -677164,
+        "total_without_best_two": -743772,
+        "worse": 9
+      },
+      "rows": [
+        {
+          "clock": 47160,
+          "day": "2025-11-06",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 25802,
+              "reason": "H480",
+              "sale_second": 47700
+            },
+            "E_SEC": {
+              "net": 68942,
+              "reason": "H480",
+              "sale_second": 47643
+            },
+            "Q1": {
+              "net": 17813,
+              "reason": "QUICK_10",
+              "sale_second": 47199
+            },
+            "Q2": {
+              "net": 6729,
+              "reason": "T60",
+              "sale_second": 47223
+            }
+          },
+          "filled": true,
+          "premium": 186400
+        },
+        {
+          "clock": 46920,
+          "day": "2025-11-27",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 63708,
+              "reason": "H480",
+              "sale_second": 47460
+            },
+            "E_SEC": {
+              "net": 48529,
+              "reason": "H480",
+              "sale_second": 47403
+            },
+            "Q1": {
+              "net": 48529,
+              "reason": "H480",
+              "sale_second": 47403
+            },
+            "Q2": {
+              "net": -13085,
+              "reason": "T60",
+              "sale_second": 46983
+            }
+          },
+          "filled": true,
+          "premium": 208900
+        },
+        {
+          "clock": 47580,
+          "day": "2025-12-24",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": -17559,
+              "reason": "H480",
+              "sale_second": 48120
+            },
+            "E_SEC": {
+              "net": -23351,
+              "reason": "H480",
+              "sale_second": 48063
+            },
+            "Q1": {
+              "net": -23351,
+              "reason": "H480",
+              "sale_second": 48063
+            },
+            "Q2": {
+              "net": -20255,
+              "reason": "T60",
+              "sale_second": 47643
+            }
+          },
+          "filled": true,
+          "premium": 142700
+        },
+        {
+          "clock": 52620,
+          "day": "2026-01-01",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 5089,
+              "reason": "H480",
+              "sale_second": 53160
+            },
+            "E_SEC": {
+              "net": -503,
+              "reason": "H480",
+              "sale_second": 53103
+            },
+            "Q1": {
+              "net": -503,
+              "reason": "H480",
+              "sale_second": 53103
+            },
+            "Q2": {
+              "net": -9291,
+              "reason": "T60",
+              "sale_second": 52683
+            }
+          },
+          "filled": true,
+          "premium": 98500
+        },
+        {
+          "clock": 48840,
+          "day": "2026-01-29",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": -5649,
+              "reason": "H480",
+              "sale_second": 49380
+            },
+            "E_SEC": {
+              "net": -2254,
+              "reason": "H480",
+              "sale_second": 49323
+            },
+            "Q1": {
+              "net": -2254,
+              "reason": "H480",
+              "sale_second": 49323
+            },
+            "Q2": {
+              "net": -22726,
+              "reason": "T60",
+              "sale_second": 48903
+            }
+          },
+          "filled": true,
+          "premium": 350200
+        },
+        {
+          "clock": 51120,
+          "day": "2026-03-12",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": -127011,
+              "reason": "NET_STOP",
+              "sale_second": 51300
+            },
+            "E_SEC": {
+              "net": -96454,
+              "reason": "NET_STOP",
+              "sale_second": 51245
+            },
+            "Q1": {
+              "net": -96454,
+              "reason": "NET_STOP",
+              "sale_second": 51245
+            },
+            "Q2": {
+              "net": -32942,
+              "reason": "T60",
+              "sale_second": 51183
+            }
+          },
+          "filled": true,
+          "premium": 255800
+        },
+        {
+          "clock": 48300,
+          "day": "2026-04-02",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 129140,
+              "reason": "H480",
+              "sale_second": 48840
+            },
+            "E_SEC": {
+              "net": 208690,
+              "reason": "NET_TARGET",
+              "sale_second": 48588
+            },
+            "Q1": {
+              "net": 208690,
+              "reason": "NET_TARGET",
+              "sale_second": 48588
+            },
+            "Q2": {
+              "net": -40040,
+              "reason": "T60",
+              "sale_second": 48363
+            }
+          },
+          "filled": true,
+          "premium": 428300
+        },
+        {
+          "clock": 48000,
+          "day": "2026-04-23",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 99698,
+              "reason": "H480",
+              "sale_second": 48540
+            },
+            "E_SEC": {
+              "net": 130639,
+              "reason": "NET_TARGET",
+              "sale_second": 48246
+            },
+            "Q1": {
+              "net": 33123,
+              "reason": "QUICK_10",
+              "sale_second": 48047
+            },
+            "Q2": {
+              "net": 39212,
+              "reason": "T60",
+              "sale_second": 48063
+            }
+          },
+          "filled": true,
+          "premium": 254200
+        },
+        {
+          "clock": 49320,
+          "day": "2026-04-30",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 135704,
+              "reason": "NET_TARGET",
+              "sale_second": 49680
+            },
+            "E_SEC": {
+              "net": 135205,
+              "reason": "NET_TARGET",
+              "sale_second": 49493
+            },
+            "Q1": {
+              "net": 30702,
+              "reason": "QUICK_10",
+              "sale_second": 49421
+            },
+            "Q2": {
+              "net": -4332,
+              "reason": "T60",
+              "sale_second": 49383
+            }
+          },
+          "filled": true,
+          "premium": 265200
+        },
+        {
+          "clock": 51240,
+          "day": "2026-06-25",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 24321,
+              "reason": "H480",
+              "sale_second": 51780
+            },
+            "E_SEC": {
+              "net": 35201,
+              "reason": "H480",
+              "sale_second": 51723
+            },
+            "Q1": {
+              "net": 31607,
+              "reason": "QUICK_10",
+              "sale_second": 51356
+            },
+            "Q2": {
+              "net": -19696,
+              "reason": "T60",
+              "sale_second": 51303
+            }
+          },
+          "filled": true,
+          "premium": 262100
+        },
+        {
+          "clock": 50400,
+          "day": "2026-08-06",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 39735,
+              "reason": "H480",
+              "sale_second": 50940
+            },
+            "E_SEC": {
+              "net": 32548,
+              "reason": "H480",
+              "sale_second": 50883
+            },
+            "Q1": {
+              "net": 32548,
+              "reason": "H480",
+              "sale_second": 50883
+            },
+            "Q2": {
+              "net": -23546,
+              "reason": "T60",
+              "sale_second": 50463
+            }
+          },
+          "filled": true,
+          "premium": 590900
+        }
+      ],
+      "ticks": 20,
+      "totals": {
+        "E_MIN": 372978,
+        "E_SEC": 537192,
+        "Q1": 280450,
+        "Q2": -139972
+      },
+      "unfilled": 0
+    },
+    "40": {
+      "e_sec_minus_e_min": {
+        "better": 6,
+        "by_year": {
+          "2025": 22169,
+          "2026": 149831
+        },
+        "mean": 15636.363636363636,
+        "sd": 30277.424574335007,
+        "signals": 11,
+        "t": 1.7128257107883278,
+        "total": 172000,
+        "total_without_best_two": 41525,
+        "worse": 5
+      },
+      "q1_minus_e_sec": {
+        "better": 0,
+        "by_year": {
+          "2025": -47933,
+          "2026": -205612
+        },
+        "mean": -23049.545454545456,
+        "sd": 41105.51349968429,
+        "signals": 11,
+        "t": -1.8597673974211812,
+        "total": -253545,
+        "total_without_best_two": -253545,
+        "worse": 4
+      },
+      "q2_minus_e_sec": {
+        "better": 2,
+        "by_year": {
+          "2025": -120733,
+          "2026": -564218
+        },
+        "mean": -62268.27272727273,
+        "sd": 83274.16923763444,
+        "signals": 11,
+        "t": -2.4800066919977164,
+        "total": -684951,
+        "total_without_best_two": -751558,
+        "worse": 9
+      },
+      "rows": [
+        {
+          "clock": 47160,
+          "day": "2025-11-06",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 23805,
+              "reason": "H480",
+              "sale_second": 47700
+            },
+            "E_SEC": {
+              "net": 66945,
+              "reason": "H480",
+              "sale_second": 47643
+            },
+            "Q1": {
+              "net": 19012,
+              "reason": "QUICK_10",
+              "sale_second": 47208
+            },
+            "Q2": {
+              "net": 4731,
+              "reason": "T60",
+              "sale_second": 47223
+            }
+          },
+          "filled": true,
+          "premium": 186400
+        },
+        {
+          "clock": 46920,
+          "day": "2025-11-27",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 61711,
+              "reason": "H480",
+              "sale_second": 47460
+            },
+            "E_SEC": {
+              "net": 46532,
+              "reason": "H480",
+              "sale_second": 47403
+            },
+            "Q1": {
+              "net": 46532,
+              "reason": "H480",
+              "sale_second": 47403
+            },
+            "Q2": {
+              "net": -15082,
+              "reason": "T60",
+              "sale_second": 46983
+            }
+          },
+          "filled": true,
+          "premium": 208900
+        },
+        {
+          "clock": 47580,
+          "day": "2025-12-24",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": -19556,
+              "reason": "H480",
+              "sale_second": 48120
+            },
+            "E_SEC": {
+              "net": -25348,
+              "reason": "H480",
+              "sale_second": 48063
+            },
+            "Q1": {
+              "net": -25348,
+              "reason": "H480",
+              "sale_second": 48063
+            },
+            "Q2": {
+              "net": -22253,
+              "reason": "T60",
+              "sale_second": 47643
+            }
+          },
+          "filled": true,
+          "premium": 142700
+        },
+        {
+          "clock": 52620,
+          "day": "2026-01-01",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 3092,
+              "reason": "H480",
+              "sale_second": 53160
+            },
+            "E_SEC": {
+              "net": -2501,
+              "reason": "H480",
+              "sale_second": 53103
+            },
+            "Q1": {
+              "net": -2501,
+              "reason": "H480",
+              "sale_second": 53103
+            },
+            "Q2": {
+              "net": -11289,
+              "reason": "T60",
+              "sale_second": 52683
+            }
+          },
+          "filled": true,
+          "premium": 98500
+        },
+        {
+          "clock": 48840,
+          "day": "2026-01-29",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": -7647,
+              "reason": "H480",
+              "sale_second": 49380
+            },
+            "E_SEC": {
+              "net": -4251,
+              "reason": "H480",
+              "sale_second": 49323
+            },
+            "Q1": {
+              "net": -4251,
+              "reason": "H480",
+              "sale_second": 49323
+            },
+            "Q2": {
+              "net": -24723,
+              "reason": "T60",
+              "sale_second": 48903
+            }
+          },
+          "filled": true,
+          "premium": 350200
+        },
+        {
+          "clock": 51120,
+          "day": "2026-03-12",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": -129009,
+              "reason": "NET_STOP",
+              "sale_second": 51300
+            },
+            "E_SEC": {
+              "net": -98451,
+              "reason": "NET_STOP",
+              "sale_second": 51245
+            },
+            "Q1": {
+              "net": -98451,
+              "reason": "NET_STOP",
+              "sale_second": 51245
+            },
+            "Q2": {
+              "net": -34939,
+              "reason": "T60",
+              "sale_second": 51183
+            }
+          },
+          "filled": true,
+          "premium": 255800
+        },
+        {
+          "clock": 48300,
+          "day": "2026-04-02",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 127144,
+              "reason": "H480",
+              "sale_second": 48840
+            },
+            "E_SEC": {
+              "net": 214479,
+              "reason": "NET_TARGET",
+              "sale_second": 48603
+            },
+            "Q1": {
+              "net": 214479,
+              "reason": "NET_TARGET",
+              "sale_second": 48603
+            },
+            "Q2": {
+              "net": -42037,
+              "reason": "T60",
+              "sale_second": 48363
+            }
+          },
+          "filled": true,
+          "premium": 428300
+        },
+        {
+          "clock": 48000,
+          "day": "2026-04-23",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 97701,
+              "reason": "H480",
+              "sale_second": 48540
+            },
+            "E_SEC": {
+              "net": 128643,
+              "reason": "NET_TARGET",
+              "sale_second": 48246
+            },
+            "Q1": {
+              "net": 31127,
+              "reason": "QUICK_10",
+              "sale_second": 48047
+            },
+            "Q2": {
+              "net": 37216,
+              "reason": "T60",
+              "sale_second": 48063
+            }
+          },
+          "filled": true,
+          "premium": 254200
+        },
+        {
+          "clock": 49320,
+          "day": "2026-04-30",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 133708,
+              "reason": "NET_TARGET",
+              "sale_second": 49680
+            },
+            "E_SEC": {
+              "net": 133209,
+              "reason": "NET_TARGET",
+              "sale_second": 49493
+            },
+            "Q1": {
+              "net": 28706,
+              "reason": "QUICK_10",
+              "sale_second": 49421
+            },
+            "Q2": {
+              "net": -6328,
+              "reason": "T60",
+              "sale_second": 49383
+            }
+          },
+          "filled": true,
+          "premium": 265200
+        },
+        {
+          "clock": 51240,
+          "day": "2026-06-25",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 22325,
+              "reason": "H480",
+              "sale_second": 51780
+            },
+            "E_SEC": {
+              "net": 33204,
+              "reason": "H480",
+              "sale_second": 51723
+            },
+            "Q1": {
+              "net": 29611,
+              "reason": "QUICK_10",
+              "sale_second": 51356
+            },
+            "Q2": {
+              "net": -21692,
+              "reason": "T60",
+              "sale_second": 51303
+            }
+          },
+          "filled": true,
+          "premium": 262100
+        },
+        {
+          "clock": 50400,
+          "day": "2026-08-06",
+          "entry_second": 3,
+          "exits": {
+            "E_MIN": {
+              "net": 37739,
+              "reason": "H480",
+              "sale_second": 50940
+            },
+            "E_SEC": {
+              "net": 30552,
+              "reason": "H480",
+              "sale_second": 50883
+            },
+            "Q1": {
+              "net": 30552,
+              "reason": "H480",
+              "sale_second": 50883
+            },
+            "Q2": {
+              "net": -25542,
+              "reason": "T60",
+              "sale_second": 50463
+            }
+          },
+          "filled": true,
+          "premium": 590900
+        }
+      ],
+      "ticks": 40,
+      "totals": {
+        "E_MIN": 351013,
+        "E_SEC": 523013,
+        "Q1": 269468,
+        "Q2": -161938
+      },
+      "unfilled": 0
+    }
+  },
+  "en632": {
+    "20": {
+      "fill_rate": 0.8181818181818182,
+      "filled": 9,
+      "limit_minus_prompt": {
+        "better": 5,
+        "by_year": {
+          "2025": 10475,
+          "2026": -187441
+        },
+        "mean": -16087.818181818182,
+        "sd": 61924.67560160196,
+        "signals": 11,
+        "t": -0.8616477371286899,
+        "total": -176966,
+        "total_without_best_two": -263968,
+        "worse": 6
+      },
+      "limit_minus_prompt_on_filled": 88878,
+      "limit_total": 360226,
+      "missed": 2,
+      "prompt_net_on_filled": 271348,
+      "prompt_net_on_missed": 265844,
+      "prompt_total": 537192,
+      "rows": [
+        {
+          "clock": 47160,
+          "day": "2025-11-06",
+          "limit": 9335,
+          "limit_book": {
+            "fill_second": 3,
+            "net": 68642,
+            "reason": "H480",
+            "sale_second": 47643
+          },
+          "prompt": {
+            "net": 68942,
+            "reason": "H480",
+            "sale_second": 47643
+          }
+        },
+        {
+          "clock": 46920,
+          "day": "2025-11-27",
+          "limit": 10590,
+          "limit_book": {
+            "fill_second": 1,
+            "net": 60208,
+            "reason": "H480",
+            "sale_second": 47401
+          },
+          "prompt": {
+            "net": 48529,
+            "reason": "H480",
+            "sale_second": 47403
+          }
+        },
+        {
+          "clock": 47580,
+          "day": "2025-12-24",
+          "limit": 7280,
+          "limit_book": {
+            "fill_second": 1,
+            "net": -24255,
+            "reason": "H480",
+            "sale_second": 48061
+          },
+          "prompt": {
+            "net": -23351,
+            "reason": "H480",
+            "sale_second": 48063
+          }
+        },
+        {
+          "clock": 52620,
+          "day": "2026-01-01",
+          "limit": 5005,
+          "limit_book": {
+            "fill_second": 1,
+            "net": 3588,
+            "reason": "H480",
+            "sale_second": 53101
+          },
+          "prompt": {
+            "net": -503,
+            "reason": "H480",
+            "sale_second": 53103
+          }
+        },
+        {
+          "clock": 48840,
+          "day": "2026-01-29",
+          "limit": 17580,
+          "limit_book": {
+            "fill_second": 3,
+            "net": -3655,
+            "reason": "H480",
+            "sale_second": 49323
+          },
+          "prompt": {
+            "net": -2254,
+            "reason": "H480",
+            "sale_second": 49323
+          }
+        },
+        {
+          "clock": 51120,
+          "day": "2026-03-12",
+          "limit": 12940,
+          "limit_book": {
+            "fill_second": 1,
+            "net": -99455,
+            "reason": "NET_STOP",
+            "sale_second": 51245
+          },
+          "prompt": {
+            "net": -96454,
+            "reason": "NET_STOP",
+            "sale_second": 51245
+          }
+        },
+        {
+          "clock": 48300,
+          "day": "2026-04-02",
+          "limit": 21385,
+          "limit_book": {
+            "fill_second": 3,
+            "net": 209291,
+            "reason": "NET_TARGET",
+            "sale_second": 48588
+          },
+          "prompt": {
+            "net": 208690,
+            "reason": "NET_TARGET",
+            "sale_second": 48588
+          }
+        },
+        {
+          "clock": 48000,
+          "day": "2026-04-23",
+          "limit": 11860,
+          "limit_book": null,
+          "prompt": {
+            "net": 130639,
+            "reason": "NET_TARGET",
+            "sale_second": 48246
+          }
+        },
+        {
+          "clock": 49320,
+          "day": "2026-04-30",
+          "limit": 12735,
+          "limit_book": null,
+          "prompt": {
+            "net": 135205,
+            "reason": "NET_TARGET",
+            "sale_second": 49493
+          }
+        },
+        {
+          "clock": 51240,
+          "day": "2026-06-25",
+          "limit": 11695,
+          "limit_book": {
+            "fill_second": 9,
+            "net": 110524,
+            "reason": "NET_TARGET",
+            "sale_second": 51360
+          },
+          "prompt": {
+            "net": 35201,
+            "reason": "H480",
+            "sale_second": 51723
+          }
+        },
+        {
+          "clock": 50400,
+          "day": "2026-08-06",
+          "limit": 29660,
+          "limit_book": {
+            "fill_second": 1,
+            "net": 35338,
+            "reason": "H480",
+            "sale_second": 50881
+          },
+          "prompt": {
+            "net": 32548,
+            "reason": "H480",
+            "sale_second": 50883
+          }
+        }
+      ],
+      "screen_conditions_not_applied": {
+        "better_on_filled_alone": true,
+        "fill_rate_at_least_60": true,
+        "in_2025": true,
+        "in_2026": false,
+        "limit_at_least_prompt": false,
+        "without_best_two": false
+      },
+      "signals": 11,
+      "ticks": 20
+    },
+    "40": {
+      "fill_rate": 0.8181818181818182,
+      "filled": 9,
+      "limit_minus_prompt": {
+        "better": 4,
+        "by_year": {
+          "2025": 10475,
+          "2026": -191234
+        },
+        "mean": -16432.636363636364,
+        "sd": 61009.23851233144,
+        "signals": 11,
+        "t": -0.8933219044115103,
+        "total": -180759,
+        "total_without_best_two": -267761,
+        "worse": 7
+      },
+      "limit_minus_prompt_on_filled": 81093,
+      "limit_total": 342254,
+      "missed": 2,
+      "prompt_net_on_filled": 261161,
+      "prompt_net_on_missed": 261852,
+      "prompt_total": 523013,
+      "rows": [
+        {
+          "clock": 47160,
+          "day": "2025-11-06",
+          "limit": 9335,
+          "limit_book": {
+            "fill_second": 3,
+            "net": 66645,
+            "reason": "H480",
+            "sale_second": 47643
+          },
+          "prompt": {
+            "net": 66945,
+            "reason": "H480",
+            "sale_second": 47643
+          }
+        },
+        {
+          "clock": 46920,
+          "day": "2025-11-27",
+          "limit": 10590,
+          "limit_book": {
+            "fill_second": 1,
+            "net": 58211,
+            "reason": "H480",
+            "sale_second": 47401
+          },
+          "prompt": {
+            "net": 46532,
+            "reason": "H480",
+            "sale_second": 47403
+          }
+        },
+        {
+          "clock": 47580,
+          "day": "2025-12-24",
+          "limit": 7280,
+          "limit_book": {
+            "fill_second": 1,
+            "net": -26252,
+            "reason": "H480",
+            "sale_second": 48061
+          },
+          "prompt": {
+            "net": -25348,
+            "reason": "H480",
+            "sale_second": 48063
+          }
+        },
+        {
+          "clock": 52620,
+          "day": "2026-01-01",
+          "limit": 5005,
+          "limit_book": {
+            "fill_second": 1,
+            "net": 1590,
+            "reason": "H480",
+            "sale_second": 53101
+          },
+          "prompt": {
+            "net": -2501,
+            "reason": "H480",
+            "sale_second": 53103
+          }
+        },
+        {
+          "clock": 48840,
+          "day": "2026-01-29",
+          "limit": 17580,
+          "limit_book": {
+            "fill_second": 3,
+            "net": -5652,
+            "reason": "H480",
+            "sale_second": 49323
+          },
+          "prompt": {
+            "net": -4251,
+            "reason": "H480",
+            "sale_second": 49323
+          }
+        },
+        {
+          "clock": 51120,
+          "day": "2026-03-12",
+          "limit": 12940,
+          "limit_book": {
+            "fill_second": 1,
+            "net": -101452,
+            "reason": "NET_STOP",
+            "sale_second": 51245
+          },
+          "prompt": {
+            "net": -98451,
+            "reason": "NET_STOP",
+            "sale_second": 51245
+          }
+        },
+        {
+          "clock": 48300,
+          "day": "2026-04-02",
+          "limit": 21385,
+          "limit_book": {
+            "fill_second": 3,
+            "net": 207295,
+            "reason": "NET_TARGET",
+            "sale_second": 48588
+          },
+          "prompt": {
+            "net": 214479,
+            "reason": "NET_TARGET",
+            "sale_second": 48603
+          }
+        },
+        {
+          "clock": 48000,
+          "day": "2026-04-23",
+          "limit": 11860,
+          "limit_book": null,
+          "prompt": {
+            "net": 128643,
+            "reason": "NET_TARGET",
+            "sale_second": 48246
+          }
+        },
+        {
+          "clock": 49320,
+          "day": "2026-04-30",
+          "limit": 12735,
+          "limit_book": null,
+          "prompt": {
+            "net": 133209,
+            "reason": "NET_TARGET",
+            "sale_second": 49493
+          }
+        },
+        {
+          "clock": 51240,
+          "day": "2026-06-25",
+          "limit": 11695,
+          "limit_book": {
+            "fill_second": 9,
+            "net": 108527,
+            "reason": "NET_TARGET",
+            "sale_second": 51360
+          },
+          "prompt": {
+            "net": 33204,
+            "reason": "H480",
+            "sale_second": 51723
+          }
+        },
+        {
+          "clock": 50400,
+          "day": "2026-08-06",
+          "limit": 29660,
+          "limit_book": {
+            "fill_second": 1,
+            "net": 33342,
+            "reason": "H480",
+            "sale_second": 50881
+          },
+          "prompt": {
+            "net": 30552,
+            "reason": "H480",
+            "sale_second": 50883
+          }
+        }
+      ],
+      "screen_conditions_not_applied": {
+        "better_on_filled_alone": true,
+        "fill_rate_at_least_60": true,
+        "in_2025": true,
+        "in_2026": false,
+        "limit_at_least_prompt": false,
+        "without_best_two": false
+      },
+      "signals": 11,
+      "ticks": 40
+    }
+  },
+  "family": "EN626, EN631, EN632 pilot",
+  "freeze_sha256": "969df59401dd2a62b2d0353367acbb991601df1cddb8d6cc309a4e1e70ba7a34",
+  "label": "PILOT on 11 of 121 signals; ALREADY_READ first seconds; no verdict, screen or forward arm",
+  "one_second_rows": {
+    "2025-11-06 47160": {
+      "CHOSEN": 941,
+      "OPPOSITE": 945
+    },
+    "2025-11-27 46920": {
+      "CHOSEN": 944,
+      "OPPOSITE": 954
+    },
+    "2025-12-24 47580": {
+      "CHOSEN": 954,
+      "OPPOSITE": 951
+    },
+    "2026-01-01 52620": {
+      "CHOSEN": 952,
+      "OPPOSITE": 959
+    },
+    "2026-01-29 48840": {
+      "CHOSEN": 947,
+      "OPPOSITE": 949
+    },
+    "2026-03-12 51120": {
+      "CHOSEN": 938,
+      "OPPOSITE": 896
+    },
+    "2026-04-02 48300": {
+      "CHOSEN": 951,
+      "OPPOSITE": 947
+    },
+    "2026-04-23 48000": {
+      "CHOSEN": 942,
+      "OPPOSITE": 932
+    },
+    "2026-04-30 49320": {
+      "CHOSEN": 942,
+      "OPPOSITE": 941
+    },
+    "2026-06-25 51240": {
+      "CHOSEN": 931,
+      "OPPOSITE": 941
+    },
+    "2026-08-06 50400": {
+      "CHOSEN": 939,
+      "OPPOSITE": 937
+    }
+  },
+  "reproduced_en615_exits": 121,
+  "units": "paise unless stated"
+}
