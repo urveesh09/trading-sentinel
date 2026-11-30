@@ -1,0 +1,140 @@
+{
+  "document": "PROPOSAL.md",
+  "document_sha256": "a0b85d2ac2ff706cac7448bc4145d31f80d78fb4d854d6afbfd9f457d2787813",
+  "wallet_rupees": 30000,
+  "session_loss_rupees": 10000,
+  "risk_scope": "shared_session",
+  "candidate_fixed_ticket_cap_rupees": null,
+  "families": [
+    {
+      "id": "EN630",
+      "question": "On identical SENSEX CROSS cues, does the option one strike in the money earn more than the cue's own option?",
+      "mechanism": "CROSS's cost (about Rs 76 a buy at 20 ticks) is paid per lot whatever the delta; an in-the-money option carries more direction per rupee of decay and fees, so a real edge converts better.",
+      "nearest_prior": [
+        "EN558",
+        "EN421",
+        "EN486",
+        "EN615"
+      ],
+      "difference": "Only source with a measured direction edge; identical cues; one registered contract (K-100 CE / K+100 PE); tested once on the 42 older SENSEX dates as EN625 test (i).",
+      "data_support": "ITM contract present at decision and signal minutes for 119 of 121 committed cues on 57 exposed dates; older panel holds 41-42 contracts a date.",
+      "contrasts": [
+        "ITM minus cue contract, paired",
+        "ITM chosen vs mirrored opposite (edge vs cost)",
+        "stage 1 exposed description"
+      ],
+      "falsification": "Paired difference <= 0 on the older dates rejects ITM for CROSS; otherwise NOT_SHOWN unless p < alpha_i, > 0 without two best dates and ITM net > 0.",
+      "evidence": [
+        "evidence/itm630.json",
+        "../2026-11-29-expiry-en615/results615.json"
+      ]
+    },
+    {
+      "id": "EN631",
+      "question": "How far do minute-bar exits misstate the same exit checked every second, and do quick exits in the first two minutes beat the standard exit on identical CROSS buys?",
+      "mechanism": "Live orders are managed by the second; EN626 holds exits fixed from minute bars (C8). Minute history says 3-minute exits lose (t -2.45), so a second-level check settles the owner's quick-exit idea.",
+      "nearest_prior": [
+        "EN571",
+        "EN314",
+        "EN562",
+        "EN626"
+      ],
+      "difference": "CROSS's own cues, every one, exits re-evaluated on one-second prints after EN626's k = 3 s entry; same download, longer window.",
+      "data_support": "EN626 phase A rows for 121 cues with the window lengthened to up to +900 s (sentence 2'), at most 260 requests; 11 cues ALREADY_READ.",
+      "contrasts": [
+        "E-SEC minus E-MIN",
+        "Q1 (+10% within 120 s) minus E-SEC",
+        "Q2 (60 s) minus E-SEC"
+      ],
+      "falsification": "Description only. A quick-exit arm is screened out unless paired > 0 overall, in 2025, in 2026, without two best dates, and EN634's 3-minute total is not negative.",
+      "evidence": [
+        "evidence/exits630.json",
+        "../2026-11-29-expiry-en625-plan/CLAUDE_REVIEW_R1.md"
+      ]
+    },
+    {
+      "id": "EN632",
+      "question": "If the CROSS buy is a 30-second limit at the signal's own price, how many cues fill, and do filled plus missed cues beat prompt buys?",
+      "mechanism": "EN626 measures delay cost of a prompt order; a resting limit is the usual remedy and its risk is adverse selection.",
+      "nearest_prior": [
+        "EN557",
+        "EN41",
+        "EN516",
+        "EN626"
+      ],
+      "difference": "CROSS's cues; trade-through fill on one-second prints (print <= L - 1 tick); missed cues counted.",
+      "data_support": "Same EN626 phase A rows (121 cues).",
+      "contrasts": [
+        "limit book vs prompt book",
+        "prompt net of missed vs filled cues"
+      ],
+      "falsification": "Screen only: fill rate >= 60% and limit total >= prompt total overall, in 2025, in 2026 and without two best dates, else not registered forward. NOT_OPENED on DATA_MISMATCH.",
+      "evidence": [
+        "../2026-11-29-expiry-en625-plan/PROPOSAL.md"
+      ]
+    },
+    {
+      "id": "EN633",
+      "question": "If EN623 passes, does buying both ATM options at EN623's cheap minute earn money on the 42 older SENSEX dates?",
+      "mechanism": "Buyer's version of the sideways-day idea: no direction needed when options are priced below the move that follows; EN623 tests the premise on exposed dates.",
+      "nearest_prior": [
+        "EN17",
+        "EN59",
+        "EN36",
+        "EN428",
+        "EN623"
+      ],
+      "difference": "Entered only at EN623's frozen cheap state, one straddle an afternoon, on dates EN623 never saw; EN625 test (j).",
+      "data_support": "Older panel index 210/210 and ATM contracts present; at most 42 dates, fewer with a cheap minute; opens only if EN623 passes.",
+      "contrasts": [
+        "cheap-minute straddle",
+        "same afternoon first non-cheap minute straddle (report)"
+      ],
+      "falsification": "p >= .0125 or mean <= 0 without two best dates: not shown; EN623 fail or (j) fail closes the cheap-option premise for expiry afternoons.",
+      "evidence": [
+        "../2026-11-29-expiry-en615-plan/PROPOSAL.md"
+      ]
+    },
+    {
+      "id": "EN634",
+      "question": "On the 42 older SENSEX dates, do CROSS's hold-time patterns repeat (quick exits worse, 15-minute gains from a few days)?",
+      "mechanism": "Exit changes on 57 dates swing by Rs 2,451 a date and need about 770 dates to prove; new dates can only decide which exit arms are judged forward.",
+      "nearest_prior": [
+        "EN615",
+        "EN96",
+        "EN279"
+      ],
+      "difference": "Same horizon code on dates CROSS was not found on; description only; drives forward arm activation.",
+      "data_support": "Rides EN625's one opening (sentence 1'); about 80 cues on about 38 dates expected.",
+      "contrasts": [
+        "3, 8, 15, 30 min and 15:12 minus standard, paired",
+        "combined 99-date view"
+      ],
+      "falsification": "No pass. S-C stays CONTROL_ONLY unless the older-date 15-minute paired total > 0; S-E stays closed if the 3-minute total is negative.",
+      "evidence": [
+        "evidence/exits630.json"
+      ]
+    },
+    {
+      "id": "EN635",
+      "question": "On every expiry after registration, do the improved arms earn more than the plain rules at received quotes?",
+      "mechanism": "New expiries are the only evidence that can judge exits and fills; two expiries a week are lost while registration waits.",
+      "nearest_prior": [
+        "EN628",
+        "EN624",
+        "EN610",
+        "EN593"
+      ],
+      "difference": "Adds frozen arms S-B..S-F and N-A, N-B, N-F with activation conditions to EN628's registration commit, before any counted expiry.",
+      "data_support": "Zero observations; about 21 expiries of each index by 2027-04-30; one recorder export exists (Nov 16-17); owner exports within 35 days.",
+      "contrasts": [
+        "each arm vs S-A or N-A on identical buys",
+        "random-time control"
+      ],
+      "falsification": "EN625-plan C13: STOP at -Rs 10,000 per arm; CONTINUE needs net > 0 and > 0 without two best dates; non-activated arms are CONTROL_ONLY.",
+      "evidence": [
+        "../2026-11-29-expiry-en625-plan/CLAUDE_REVIEW_R1.md"
+      ]
+    }
+  ]
+}

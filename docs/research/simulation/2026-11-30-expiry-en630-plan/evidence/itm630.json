@@ -1,0 +1,25 @@
+{
+ "source": "cross-cues.json",
+ "dates": 57,
+ "tally": {
+  "cues": 121,
+  "cue_contract_at_T": 121,
+  "itm_at_T": 119,
+  "itm_at_T_and_signal_bar": 119
+ },
+ "missing": [
+  {
+   "day": "2026-02-19",
+   "clock": 48120,
+   "itm_strike": 82900.0,
+   "right": "CE"
+  },
+  {
+   "day": "2026-10-08",
+   "clock": 47700,
+   "itm_strike": 71600.0,
+   "right": "CE"
+  }
+ ],
+ "note": "Presence only; no price, volume or OI value was read."
+}

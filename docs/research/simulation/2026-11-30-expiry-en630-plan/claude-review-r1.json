@@ -1,0 +1,129 @@
+{
+  "proposal_document_sha256": "a0b85d2ac2ff706cac7448bc4145d31f80d78fb4d854d6afbfd9f457d2787813",
+  "qualified_profit": false,
+  "reviewer": "Claude Code family-verifier, claude-opus-5-5 (high), session 22877bdf-e053-48a7-a0e9-922e1b6834d3",
+  "families": [
+    {
+      "id": "EN630",
+      "verdict": "PROCEED_PILOT",
+      "reason": "The question is worth one test on the only source with a measured direction edge, but one lot against one lot is not equal risk, the opposite contract is ambiguous, D must use SENSEX quote days only, and LEAD_ONLY wording is inconsistent. C1, C2, C3 and C14 are BLOCKER conditions.",
+      "checked_evidence": [
+        "itm630.json 119 of 121 (chosen ITM contract only)",
+        "money606.entry lines 39-64 buy the cue strike; score615.score_list moneyness and null assertions",
+        "EN_LESSONS line 194 equal-risk expression rule; EN421-EN440, EN558 registry lines",
+        "Power arithmetic 41% and 30% at about 60 rupees a cue",
+        "EN616 quote days: 9 NIFTY, 10 SENSEX"
+      ],
+      "unchecked": [
+        "Quote values of the ITM contracts",
+        "Opposite-leg row presence",
+        "Date sd of the paired difference"
+      ],
+      "next_action": "Adopt C1-C3 and C14 wording, freeze D and the ITM events, run stage 1 as report only, then (i) inside EN625's opening."
+    },
+    {
+      "id": "EN631",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A useful fidelity measurement, but the existing engine cannot score it as written, the 3-minute evidence makes the quick-exit arm unlikely, and Q1 repeats a do-not-repeat premise. C4, C5, C12 and C13 are BLOCKER conditions.",
+      "checked_evidence": [
+        "BarTape needs exactly one index stream; simulate buys at a bar open",
+        "bar_replay._exit first-check rule and minute cadence",
+        "exits630.json 3-minute -15,692, t -2.45",
+        "EN_LESSONS line 154 early profit taking",
+        "expiry-targets/20261124/PLAN.md 961-row windows"
+      ],
+      "unchecked": [
+        "One-second availability for the cue contracts",
+        "Real one-second exit figures"
+      ],
+      "next_action": "Build the separate scorer, reproduce at least 20 EN615 exits, freeze the rules, then read rows only after 2'."
+    },
+    {
+      "id": "EN632",
+      "verdict": "PROCEED_PILOT",
+      "reason": "A cheap screen on the same rows, but it depends on 2' and its screen can pass by skipping cues rather than by skill. C6, C12 and C13 are BLOCKER conditions.",
+      "checked_evidence": [
+        "EN557 and EN41-85 lessons",
+        "Screen definition and trade-through rule",
+        "Sentence 2 text for EN626 only"
+      ],
+      "unchecked": [
+        "Fill rate",
+        "Prompt book at k = 3"
+      ],
+      "next_action": "Adopt the C6 wording; NOT_OPENED if 2' is absent or EN626 returns DATA_MISMATCH."
+    },
+    {
+      "id": "EN633",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Conditional, but it contradicts EN623's C16 horizon and minute limits and can spend alpha on a likely loser. C7, C3 and C14 are BLOCKER conditions.",
+      "checked_evidence": [
+        "EN623 C16: 8 minutes primary, 30 minutes reported only, minutes 13:00-14:39, relative PASS",
+        "Two-leg account rules in bar_replay (one lot, one position)",
+        "EN17, EN51, EN52, EN59, EN36, EN428 registry and lesson lines"
+      ],
+      "unchecked": [
+        "EN623's result",
+        "Straddle premium on the older dates"
+      ],
+      "next_action": "Open (j) only if EN623 passes and its SENSEX absolute lowest-tercile return is above zero; otherwise NOT_OPENED."
+    },
+    {
+      "id": "EN634",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Description that rides EN625's opening; the 99-date view mixes selected and new dates and the S-C switch is a coin flip under no effect. C8 and C14 are BLOCKER conditions.",
+      "checked_evidence": [
+        "exits630.json 15-minute sd 2,451, t 0.67; 770-date arithmetic about 777",
+        "horizon_sale takes only a tape and can be reused",
+        "EN615.md horizon caution"
+      ],
+      "unchecked": [
+        "Support after the older loader exists"
+      ],
+      "next_action": "Add to EN625's freeze before the marker and report as description only."
+    },
+    {
+      "id": "EN635",
+      "verdict": "PROCEED_PILOT",
+      "reason": "Registering early is useful, but several arms are not yet defined at session 3, N-A, N-B and straddle arms cannot reach 30 pairs in about 21 expiries, and many arms open a rescue path. C9, C10, C11 and C12 are BLOCKER conditions.",
+      "checked_evidence": [
+        "E03.2 NIFTY 37 cues on 23 of 76 dates (about 10 pairs in 21 expiries)",
+        "C13 20 expiries and 30 pairs, EN628 order, EN624 part B",
+        "22 Tuesdays and 22 Thursdays to 2027-04-30",
+        "9 x 0.25 false CONTINUE arithmetic"
+      ],
+      "unchecked": [
+        "Whether TR01 records both indices and the needed strikes",
+        "Reproduction of E03.2 cues from downloaded rows",
+        "Forward data"
+      ],
+      "next_action": "Register the fully written arms at session 3 only, add later arms by commit, and mark insufficient arms as such."
+    }
+  ],
+  "conditions": {
+    "BLOCKER": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14"
+    ],
+    "ADVICE": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+    ]
+  }
+}

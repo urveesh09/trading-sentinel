@@ -1,0 +1,59 @@
+{
+ "source": "a-results.json",
+ "rule": "L2 (EN617 rolling lattice, index-only, futures basis check)",
+ "all_L2": {
+  "dates": 74,
+  "cues": 229,
+  "mean": -0.1217,
+  "sd": 0.8567,
+  "t": -1.22,
+  "by_year": {
+   "2019": {
+    "dates": 26,
+    "mean": -0.4566
+   },
+   "2020": {
+    "dates": 48,
+    "mean": 0.0597
+   }
+  },
+  "without_two_largest": -0.1769
+ },
+ "afternoon_recross": {
+  "dates": 70,
+  "cues": 101,
+  "mean": -0.0549,
+  "sd": 0.9137,
+  "t": -0.5,
+  "by_year": {
+   "2019": {
+    "dates": 23,
+    "mean": 0.1019
+   },
+   "2020": {
+    "dates": 47,
+    "mean": -0.1317
+   }
+  },
+  "without_two_largest": -0.128
+ },
+ "not_recross": {
+  "dates": 74,
+  "cues": 128,
+  "mean": -0.2159,
+  "sd": 1.1588,
+  "t": -1.6,
+  "by_year": {
+   "2019": {
+    "dates": 26,
+    "mean": -0.7976
+   },
+   "2020": {
+    "dates": 48,
+    "mean": 0.0993
+   }
+  },
+  "without_two_largest": -0.2853
+ },
+ "note": "Sign: a negative mean means the index moved against the crossing, i.e. a fade would gain."
+}

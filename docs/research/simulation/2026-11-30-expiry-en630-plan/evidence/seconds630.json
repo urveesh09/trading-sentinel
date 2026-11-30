@@ -1,0 +1,865 @@
+{
+ "NIFTY": {
+  "dates": 76,
+  "option_1s_contract_buckets": {
+   "2-3": 75,
+   "20+": 1
+  },
+  "index_1s_1300_1459": {
+   "none": 35,
+   "full (>=7,000 of 7,200 s)": 41
+  },
+  "dates_with_10s_options": 47,
+  "rows": [
+   {
+    "day": "2024-10-03",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2024-10-17",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2024-10-31",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2024-11-14",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2024-11-28",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2024-12-12",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2024-12-26",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-01-09",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-01-23",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-02-06",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-02-20",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-03-06",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-03-20",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-04-03",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-04-17",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-04-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-05-15",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-05-29",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-06-12",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-06-26",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-07-10",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-07-24",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-08-07",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-08-21",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-02",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-16",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-14",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-28",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-11-11",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-11-25",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-12-09",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-12-23",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-06",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-13",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-20",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7197
+   },
+   {
+    "day": "2026-01-27",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7199
+   },
+   {
+    "day": "2026-02-03",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7198
+   },
+   {
+    "day": "2026-02-10",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-02-17",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-02-24",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7196
+   },
+   {
+    "day": "2026-03-02",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7199
+   },
+   {
+    "day": "2026-03-10",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7199
+   },
+   {
+    "day": "2026-03-17",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7199
+   },
+   {
+    "day": "2026-03-24",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-03-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-04-07",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-04-13",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-04-21",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7199
+   },
+   {
+    "day": "2026-04-28",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7199
+   },
+   {
+    "day": "2026-05-05",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-05-12",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-05-19",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-05-26",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-06-02",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-06-09",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-06-16",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-06-23",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-06-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-07-07",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-07-14",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-07-21",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-07-28",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-08-04",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-08-11",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-08-18",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-08-25",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-09-01",
+    "option_1s_contracts": 3,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-09-08",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-09-15",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-09-22",
+    "option_1s_contracts": 3,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-09-29",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-10-06",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-10-13",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-10-19",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 7200
+   },
+   {
+    "day": "2026-10-27",
+    "option_1s_contracts": 42,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 7200
+   }
+  ]
+ },
+ "SENSEX": {
+  "dates": 63,
+  "option_1s_contract_buckets": {
+   "2-3": 62,
+   "0": 1
+  },
+  "index_1s_1300_1459": {
+   "none": 55,
+   "partial": 5,
+   "full (>=7,000 of 7,200 s)": 3
+  },
+  "dates_with_10s_options": 51,
+  "rows": [
+   {
+    "day": "2025-07-29",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-08-05",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-08-12",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-08-19",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-08-26",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-04",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-11",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-18",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-09-25",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-01",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-09",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-16",
+    "option_1s_contracts": 0,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-23",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-10-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-11-06",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-11-13",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-11-20",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-11-27",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-12-04",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-12-11",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-12-18",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2025-12-24",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-01",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-08",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-14",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-22",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-01-29",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-02-05",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-02-12",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-02-19",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-02-26",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-03-05",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-03-12",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-03-19",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-03-25",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-04-02",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-04-09",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-04-16",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-04-23",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-04-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-05-07",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-05-14",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-05-21",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-05-27",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-06-04",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-06-11",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-06-18",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-06-25",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-07-02",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-07-09",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-07-16",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-07-23",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-07-30",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-08-06",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-08-13",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 0
+   },
+   {
+    "day": "2026-08-20",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 6337
+   },
+   {
+    "day": "2026-08-27",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 6465
+   },
+   {
+    "day": "2026-09-03",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 6444
+   },
+   {
+    "day": "2026-09-10",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 6481
+   },
+   {
+    "day": "2026-09-17",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 6397
+   },
+   {
+    "day": "2026-09-24",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7184
+   },
+   {
+    "day": "2026-10-01",
+    "option_1s_contracts": 3,
+    "option_10s_contracts": 2,
+    "index_1s_rows": 7183
+   },
+   {
+    "day": "2026-10-08",
+    "option_1s_contracts": 2,
+    "option_10s_contracts": 0,
+    "index_1s_rows": 7180
+   }
+  ]
+ }
+}
