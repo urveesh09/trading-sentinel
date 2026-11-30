@@ -1,0 +1,28 @@
+{
+ "compared": 260,
+ "mismatches": [],
+ "lanes": {
+  "B1_1tick": {
+   "saved_net_paise": 375005,
+   "break_even_by_search": 83.5635593220339
+  },
+  "B1_1tick_strict": {
+   "saved_net_paise": 86692,
+   "break_even_by_search": 34.69067796610169
+  },
+  "B1_3tick": {
+   "saved_net_paise": 338978,
+   "break_even_by_search": 77.45338983050846
+  },
+  "A_1tick": {
+   "saved_net_paise": -191053,
+   "break_even_by_search": null
+  },
+  "A_20tick": {
+   "saved_net_paise": -596807,
+   "break_even_by_search": null
+  }
+ },
+ "wrong_rate_sessions": [],
+ "saved_sale_fee_drift": 0
+}
