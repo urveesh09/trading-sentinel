@@ -1,3 +1,8 @@
+<!-- EN630-STAGE1 -->
+## EN630 stage 1 (exposed, report only): in the money slightly better, weak (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en630/EN630.md): on 118 paired SENSEX CROSS signals the one-strike in-the-money option earned Rs 7,457 more (Rs 63 a signal; t 1.80, bootstrap p .025, +0.98 points per premium). Power of the t condition at half that difference on 38 new dates is about 11% at .025, far below the plan's guess. It cannot pass; EN625 test (i) decides. [Separate rebuild](research/simulation/2026-11-30-expiry-en630/check630-receipt.json): 0 mismatches. Nothing live.
+
 <!-- EN630-FROZEN -->
 ## EN630 stage 1 frozen before any in-the-money result (2026-11-30, Dev only)
 
