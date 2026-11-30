@@ -1,0 +1,11 @@
+{
+ "cues": 20,
+ "either_stale": 3,
+ "last_bar_stale": 0,
+ "previous_bar_stale": 3,
+ "prompt_net_rupees": -2956.94,
+ "recommendation": "NIFTY_ONLY",
+ "mismatches": [],
+ "totals_match": true,
+ "recommendation_matches": true
+}

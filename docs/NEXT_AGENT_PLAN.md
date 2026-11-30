@@ -1,3 +1,11 @@
+<!-- EN647-RESULT -->
+## EN647 result: E03.2 on SENSEX, NIFTY only, but stale futures are not why (2026-11-30, Dev only, local commit, not validated)
+
+Of 20 SENSEX E03.2 cues (13 used dates) 3 (15%) compared a front-future bar that had no trade (under the one-in-five line; 19% of
+afternoon minutes on those dates have none). The SENSEX prompt-lane book is -Rs 2,957 on 15 trades, so the rule's second condition
+holds and the recommendation is NIFTY only (a Dev configuration change for the owner to agree; Production untouched). No price scored.
+Separate rebuild 0 mismatches; 5 tests. Details `docs/research/simulation/2026-11-30-expiry-en643/EN643.md`.
+
 <!-- EN644-RESULT -->
 ## EN644 result: OPTION_ONLY, E03.2's one-minute dip is in the option prints, not in the index (2026-11-30, Dev only, local commit, not validated)
 

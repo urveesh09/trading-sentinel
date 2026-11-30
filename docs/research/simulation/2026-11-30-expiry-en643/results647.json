@@ -1,0 +1,247 @@
+{
+ "afternoon_minutes_stale_on_cue_dates": {
+  "all": 1560,
+  "share": 0.18974358974358974,
+  "stale": 296
+ },
+ "cues": 20,
+ "dates_with_cue": 13,
+ "decision": {
+  "reasons": [
+   "the SENSEX prompt-lane book net is zero or less"
+  ],
+  "recommendation": "NIFTY_ONLY",
+  "stale_share": 0.15
+ },
+ "either_stale": 3,
+ "last_bar_stale": 0,
+ "note": "no price scored; the books are read only for their saved net; stale = no row or zero volume in the raw front future",
+ "per_cue": [
+  {
+   "clock": 51360,
+   "day": "2025-08-26",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2025-08-26",
+   "last_bar_stale": false,
+   "last_volume": 100.0,
+   "previous_bar_stale": false,
+   "previous_volume": 20.0
+  },
+  {
+   "clock": 51600,
+   "day": "2025-08-26",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2025-08-26",
+   "last_bar_stale": false,
+   "last_volume": 200.0,
+   "previous_bar_stale": false,
+   "previous_volume": 660.0
+  },
+  {
+   "clock": 53760,
+   "day": "2025-10-30",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2025-10-30",
+   "last_bar_stale": false,
+   "last_volume": 260.0,
+   "previous_bar_stale": false,
+   "previous_volume": 180.0
+  },
+  {
+   "clock": 49980,
+   "day": "2025-11-13",
+   "direction": -1,
+   "either_stale": true,
+   "future_expiry": "2025-11-27",
+   "last_bar_stale": false,
+   "last_volume": 40.0,
+   "previous_bar_stale": true,
+   "previous_volume": 0.0
+  },
+  {
+   "clock": 50160,
+   "day": "2025-11-13",
+   "direction": -1,
+   "either_stale": true,
+   "future_expiry": "2025-11-27",
+   "last_bar_stale": false,
+   "last_volume": 160.0,
+   "previous_bar_stale": true,
+   "previous_volume": 0.0
+  },
+  {
+   "clock": 50700,
+   "day": "2025-11-13",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2025-11-27",
+   "last_bar_stale": false,
+   "last_volume": 1180.0,
+   "previous_bar_stale": false,
+   "previous_volume": 140.0
+  },
+  {
+   "clock": 46800,
+   "day": "2026-01-22",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2026-01-29",
+   "last_bar_stale": false,
+   "last_volume": 40.0,
+   "previous_bar_stale": false,
+   "previous_volume": 1060.0
+  },
+  {
+   "clock": 52620,
+   "day": "2026-01-22",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-01-29",
+   "last_bar_stale": false,
+   "last_volume": 60.0,
+   "previous_bar_stale": false,
+   "previous_volume": 240.0
+  },
+  {
+   "clock": 50580,
+   "day": "2026-02-19",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2026-02-26",
+   "last_bar_stale": false,
+   "last_volume": 260.0,
+   "previous_bar_stale": false,
+   "previous_volume": 280.0
+  },
+  {
+   "clock": 53160,
+   "day": "2026-03-05",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-03-25",
+   "last_bar_stale": false,
+   "last_volume": 880.0,
+   "previous_bar_stale": false,
+   "previous_volume": 120.0
+  },
+  {
+   "clock": 48540,
+   "day": "2026-03-12",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-03-25",
+   "last_bar_stale": false,
+   "last_volume": 80.0,
+   "previous_bar_stale": false,
+   "previous_volume": 20.0
+  },
+  {
+   "clock": 48840,
+   "day": "2026-03-12",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-03-25",
+   "last_bar_stale": false,
+   "last_volume": 400.0,
+   "previous_bar_stale": false,
+   "previous_volume": 20.0
+  },
+  {
+   "clock": 53460,
+   "day": "2026-03-12",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2026-03-25",
+   "last_bar_stale": false,
+   "last_volume": 520.0,
+   "previous_bar_stale": false,
+   "previous_volume": 260.0
+  },
+  {
+   "clock": 52980,
+   "day": "2026-04-30",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-04-30",
+   "last_bar_stale": false,
+   "last_volume": 540.0,
+   "previous_bar_stale": false,
+   "previous_volume": 460.0
+  },
+  {
+   "clock": 49320,
+   "day": "2026-05-21",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-05-27",
+   "last_bar_stale": false,
+   "last_volume": 260.0,
+   "previous_bar_stale": false,
+   "previous_volume": 20.0
+  },
+  {
+   "clock": 48120,
+   "day": "2026-05-27",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2026-05-27",
+   "last_bar_stale": false,
+   "last_volume": 60.0,
+   "previous_bar_stale": false,
+   "previous_volume": 160.0
+  },
+  {
+   "clock": 51600,
+   "day": "2026-06-25",
+   "direction": -1,
+   "either_stale": false,
+   "future_expiry": "2026-06-25",
+   "last_bar_stale": false,
+   "last_volume": 460.0,
+   "previous_bar_stale": false,
+   "previous_volume": 60.0
+  },
+  {
+   "clock": 48840,
+   "day": "2026-09-17",
+   "direction": -1,
+   "either_stale": true,
+   "future_expiry": "2026-09-24",
+   "last_bar_stale": false,
+   "last_volume": 40.0,
+   "previous_bar_stale": true,
+   "previous_volume": 0.0
+  },
+  {
+   "clock": 47340,
+   "day": "2026-10-01",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-10-29",
+   "last_bar_stale": false,
+   "last_volume": 100.0,
+   "previous_bar_stale": false,
+   "previous_volume": 140.0
+  },
+  {
+   "clock": 51240,
+   "day": "2026-10-01",
+   "direction": 1,
+   "either_stale": false,
+   "future_expiry": "2026-10-29",
+   "last_bar_stale": false,
+   "last_volume": 340.0,
+   "previous_bar_stale": false,
+   "previous_volume": 60.0
+  }
+ ],
+ "previous_bar_stale": 3,
+ "prompt_book": {
+  "net_rupees": -2956.94,
+  "opposite_net_rupees": -1914.03,
+  "trades": 15
+ }
+}
