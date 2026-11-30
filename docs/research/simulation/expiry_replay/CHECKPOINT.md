@@ -1,5 +1,24 @@
 # Shared expiry replay handover
 
+## Extension 2026-11-30: late calendar and cash settlement (EN636)
+
+Opt-in additions, see the README section of the same name: `Calendar.late_expiry`,
+`Settlement`, `BarSession.settlement`, `Tariff.exercise_rate/exercise_fixed`,
+`Tariff.exercise`, `BarRules.cash_settle/one_position`, `settlement_order`,
+`check_settlement` and `test_settlement.py`.
+
+Verified in Dev (Python 3.11.9, NumPy 1.26.4; tester checks, **no validator verdict**;
+the owner asked for no validator on this run):
+
+* `unittest test_engine test_bars test_cp_underlying test_decision_open test_entry_clock
+  test_protection test_settlement`: 76 OK (58 before, 18 new).
+* Quote parity 24 books / 256 orders and raw parity 401 chunks / 158,831 packets pass.
+* Default identity: the HEAD engine and the new one run on 24 real archived EN564 one-second
+  sessions (the 50 with an index stream, every second) with two settings each:
+  48 books, 144 orders, every book JSON identical and both audited.
+* Freezes made before this change bind the old engine file hashes; verify those studies
+  from their own commits.
+
 ## EN584 protected inputs
 
 `protection.py` and `protected-sessions.json` lock the 52 C1 dates and the two

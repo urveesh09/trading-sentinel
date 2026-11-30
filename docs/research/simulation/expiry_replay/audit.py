@@ -122,10 +122,17 @@ def audit_money(tariff, settings, row):
                 require(lots == reserved_lots, "Sale exceeds reserve")
             current = next(orders)
             attempt = attempts[key]
-            fee = tariff.fixed + round(gross * (tariff.buy_rate if buy else tariff.sell_rate))
-            require(sum(charges) == fee == current["fees"] and (buy or charges[-1] == tariff.fixed),
+            settle = not buy and current["side"] == "SETTLE"
+            if settle:
+                # Cash settlement: exercise costs on the intrinsic value, nothing when worthless.
+                fixed = tariff.exercise_fixed if gross > 0 else 0
+                fee = fixed + round(gross * tariff.exercise_rate)
+            else:
+                fixed = tariff.fixed
+                fee = tariff.fixed + round(gross * (tariff.buy_rate if buy else tariff.sell_rate))
+            require(sum(charges) == fee == current["fees"] and (buy or charges[-1] == fixed),
                     "Fee mismatch")
-            require(current["key"] == key and current["side"] == ("BUY" if buy else "SELL")
+            require(current["key"] == key and current["side"] == ("BUY" if buy else "SETTLE" if settle else "SELL")
                     and current["units"] == lots * tariff.lot and current["premium"] == gross,
                     "Order identity mismatch")
             fees += fee
@@ -197,6 +204,10 @@ def audit_bars(tape, settings, rules, row):
             "Decision closes need native-width feature bars")
     prompt = rules.fill_at_decision_open
     require(not prompt or settings.delay == 0, "A decision-open fill models no order delay")
+    settling = rules.cash_settle
+    require(not settling or (tape.spec.settlement is not None
+                             and settings.hold >= cal.flat - cal.entry_open),
+            "Cash settlement needs its value and a hold that reaches the flat clock")
     for attempt in row["trace"]:
         token, clock = attempt["token"], attempt["decision"]
         if records:
@@ -218,6 +229,13 @@ def audit_bars(tape, settings, rules, row):
             buy = side == "BUY"
             if not buy and attempt["result"] != "FUNDED":
                 break
+            if not buy and attempt["exit"]["reason"] == "SETTLE":
+                # Held to the flat clock: intrinsic value at the official value, rebuilt from the
+                # raw contract (strike, right) and the session's settlement, not from the book.
+                require(settling and attempt["exit"]["decided"] == cal.flat
+                        and not attempt["exit"].get("unfilled"), "Settlement without its rule")
+                check_settlement(tape, token, fills.pop((attempt["key"], "SETTLE"), None), cal.flat)
+                continue
             decision = clock if buy else attempt["exit"]["decided"]
             arrival = decision + settings.delay
             last = attempt["ttl"] if buy else cal.last_sale
@@ -241,9 +259,31 @@ def audit_bars(tape, settings, rules, row):
             actual = fills.pop((attempt["key"], side), None)
             if expected is None:
                 require(actual is None, "Bar fill has no eligible open")
+                if not buy and settling:
+                    # An early sale with no later fill leaves the position to settle.
+                    require(attempt["exit"].get("unfilled") is True, "Unfilled sale not marked")
+                    check_settlement(tape, token, fills.pop((attempt["key"], "SETTLE"), None), cal.flat)
             else:
+                require(not attempt["exit"].get("unfilled") if not buy else True, "Sale was possible")
                 require(actual is not None and expected == (actual["packet"], actual["proxy_open"], actual["premium"])
                         and (actual["token"], actual["decision"], actual["arrival"]) == (token, decision, arrival),
                         "Bar proxy fill differs from next eligible open")
     require(not fills, "Unknown bar proxy order")
     return audit_money(fee, settings, row)
+
+
+def check_settlement(tape, token, order, clock):
+    """Rebuild one settlement order from the contract and the official value."""
+    from decimal import Decimal
+
+    fee, meta = tape.spec.tariff, tape.meta[token]
+    strike = int(Decimal(str(meta["strike"])) * 100)
+    official = tape.spec.settlement.price_paise
+    unit = official - strike if meta["type"] == "CE" else strike - official
+    gross = max(0, unit) * fee.lot
+    cost = (fee.exercise_fixed + round(gross * fee.exercise_rate)) if gross > 0 else 0
+    require(order is not None and order["token"] == token and order["premium"] == gross
+            and order["units"] == fee.lot and order["fees"] == cost
+            and (order["decision"], order["arrival"]) == (clock, clock)
+            and order["settlement"] == official and order["strike"] == strike,
+            "Settlement order differs from intrinsic value at the official settlement")

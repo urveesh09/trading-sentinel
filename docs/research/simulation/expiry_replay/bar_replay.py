@@ -19,6 +19,14 @@ class BarRules:
     # at the decision. That first trade can come before a real order arrives, so it
     # needs zero modeled delay. The default waits for a strictly later bar.
     fill_at_decision_open: bool = False
+    # Opt-in cash settlement (expiring contracts): a position still open at the last management
+    # clock settles at BarSession.settlement (intrinsic value, exercise costs) instead of being
+    # sold. The mark-based net stop and target are not applied, because the position is held to
+    # settlement unless a study's own exit callback sells it. A requested early sale that finds
+    # no later fill settles too. Needs hold to reach the flat clock.
+    cash_settle: bool = False
+    # Opt-in: the first filled position ends the session's entries (one position per expiry).
+    one_position: bool = False
 
     def __post_init__(self):
         if type(self.slippage_ticks) is not int or self.slippage_ticks < 1 or type(self.full_bins) is not bool:
@@ -27,6 +35,8 @@ class BarRules:
             raise ValueError("The no-better-than-last-print rule is on or off")
         if type(self.fill_at_decision_open) is not bool:
             raise ValueError("The decision-open fill rule is on or off")
+        if type(self.cash_settle) is not bool or type(self.one_position) is not bool:
+            raise ValueError("Cash settlement and one-position are on or off")
 
 
 def too_early(start, decision, rules):
@@ -103,7 +113,13 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
     source_phase = phase if entry_phase is None else entry_phase
     if cfg.sizing != "one" or cfg.sale_mode != "whole" or cfg.exit_same_receipt_batch:
         raise ValueError("Trade bars support one lot and whole sales without quote controls")
-    if cfg.delay + tape.spec.native_seconds > cal.last_sale - cal.flat:
+    if rules.cash_settle:
+        # No forced sale at the flat clock: unsold positions settle in cash.
+        if tape.spec.settlement is None:
+            raise ValueError("Cash settlement needs the session's official settlement value")
+        if cfg.hold < cal.flat - cal.entry_open:
+            raise ValueError("Cash settlement needs a hold that reaches the flat clock")
+    elif cfg.delay + tape.spec.native_seconds > cal.last_sale - cal.flat:
         raise ValueError("Bar liquidation needs arrival and next-open headroom")
     if rules.fill_at_decision_open and cfg.delay != 0:
         raise ValueError("A decision-open fill models no order delay")
@@ -178,6 +194,9 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
         exit_clock, reason = _exit(tape, cfg, rules, position, period, phase, exit_policy,
                                    filled_exit_policy)
         attempt["exit"] = dict(decided=exit_clock, reason=reason)
+        if reason == "SETTLE":
+            orders.append(settlement_order(tape, bank, key, intent.token, exit_clock))
+            break
         sale_arrival = exit_clock + cfg.delay
         for j, future in tape.openings(intent.token, sale_arrival, cal.last_sale):
             if too_early(future.start, exit_clock, rules):
@@ -196,7 +215,15 @@ def simulate(tape, tape_settings, rules, enter, *, period, phase=0, first=None, 
             ready = reset + cfg.cooldown
             break
         else:
+            if rules.cash_settle:
+                # The requested early sale found no later fill: the position stays and settles.
+                attempt["exit"]["unfilled"] = True
+                refused["EXIT_NONFILL_SETTLED"] += 1
+                orders.append(settlement_order(tape, bank, key, intent.token, cal.flat))
+                break
             refused["UNRESOLVED_EXIT"] += 1
+            break
+        if rules.one_position:
             break
     return account_result(bank, orders, trace, refused, peak)
 
@@ -226,7 +253,8 @@ def _exit(tape, cfg, rules, position, period, phase, exit_policy, filled_exit_po
     for clock in range(start + (phase - start) % period, ceil(end), period):
         view = BarView(tape, clock, rules.feature_seconds, rules.full_bins)
         mark = view.latest(intent.token)
-        if mark is not None and mark.start >= started and mark.observed_end + tape.spec.availability_lag > clock - period:
+        if (not rules.cash_settle and mark is not None and mark.start >= started
+                and mark.observed_end + tape.spec.availability_lag > clock - period):
             gross = price_proxy(mark.close, tape.spec.tick_paise, rules.slippage_ticks, False) * fee.lot
             net = gross - fee.all(gross, False) - position.cost
             if 100 * net <= -cfg.stop_percent * position.premium:
@@ -239,6 +267,8 @@ def _exit(tape, cfg, rules, position, period, phase, exit_policy, filled_exit_po
             view, intent.token, position.units, fee, rules
         ))):
             return clock, reason
+    if rules.cash_settle:
+        return end, "SETTLE"
     return end, "FLAT" if end == flat else f"H{cfg.hold:g}"
 
 
@@ -247,3 +277,26 @@ def order(side, key, token, i, bar, decision, arrival, premium, fees, units, ban
                 decision=decision, arrival=arrival, reason=reason, premium=premium,
                 units=units, fees=fees,
                 cash=bank.cash, risk=bank.amounts()["used"])
+
+
+def settlement_order(tape, bank, key, token, clock):
+    """Cash-settle the one open lot at the session's official value; record it in the ledger.
+
+    Intrinsic value per unit is max(S - K, 0) for a call and max(K - S, 0) for a put, in paise.
+    The exercise cost (dated STT and charges on that value, plus brokerage) applies only when
+    the option is in the money. The order is `SETTLE`, never a market sale.
+    """
+    spec = tape.spec
+    meta, fee = tape.meta[token], spec.tariff
+    strike, official = round(meta["strike"] * 100), spec.settlement.price_paise
+    unit = max(0, official - strike) if meta["type"] == "CE" else max(0, strike - official)
+    gross = unit * fee.lot
+    fixed = fee.exercise_fixed if gross > 0 else 0
+    variable = round(gross * fee.exercise_rate)
+    identity = f"X{key}"
+    bank.record("sell_intent", identity, key, 1)
+    bank.record("sell_fill", identity, 1, gross, variable, fixed)
+    return dict(side="SETTLE", key=key, token=token, packet=None, proxy_open=None,
+                decision=clock, arrival=clock, reason="SETTLE", premium=gross, units=fee.lot,
+                fees=variable + fixed, cash=bank.cash, risk=bank.amounts()["used"],
+                settlement=official, strike=strike)

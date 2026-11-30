@@ -408,7 +408,7 @@ def account_result(bank, orders, trace, refused, peak):
     sweep = max(realized, 0) // 2 if not open_lots else 0
     return dict(opening=bank.opening, cash=bank.cash, realized_net=realized,
                 open_lots=open_lots, risk_peak=peak, trace=trace, orders=orders,
-                gross_premium_flow=sum(x["premium"] * (1 if x["side"] == "SELL" else -1)
+                gross_premium_flow=sum(x["premium"] * (1 if x["side"] in ("SELL", "SETTLE") else -1)
                                        for x in orders),
                 total_fees=sum(x["fees"] for x in orders), final_risk=bank.amounts(),
                 retained_cash=bank.cash - sweep, sweep=sweep, attempts=dict(refused),

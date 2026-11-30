@@ -11,7 +11,7 @@ from types import MappingProxyType
 import json
 import sqlite3
 
-from .evidence import Calendar, File, Tariff
+from .evidence import Calendar, File, Settlement, Tariff
 from .protection import allow_session
 
 INTERVAL = {1: "1second", 10: "10second", 60: "1minute"}
@@ -31,6 +31,8 @@ class BarSession:
     tariff: Tariff
     database: File
     exposure: str = "EXPOSED"
+    # Opt-in: the official settlement value, needed only by a cash-settling study.
+    settlement: Settlement | None = None
 
     def __post_init__(self):
         if date.fromisoformat(self.date).isoformat() != self.date or self.underlying not in ("NIFTY", "SENSEX"):
@@ -48,9 +50,11 @@ class BarSession:
         if row.pop("format") != "breeze-sqlite-v1":
             raise ValueError("Expected a Breeze snapshot")
         file = row["database"]
+        settlement = row.get("settlement")
         return cls(**(row | dict(database=File(path.parent / file["path"], file["sha256"]),
                                  calendar=Calendar(**row["calendar"]),
-                                 tariff=Tariff(**row["tariff"]))))
+                                 tariff=Tariff(**row["tariff"]),
+                                 settlement=Settlement(**settlement) if settlement else None)))
 
     def verify_files(self, *, allow_prospective=False):
         allow_session(self, allow_prospective)

@@ -211,6 +211,36 @@ else nonfill. Sales are unchanged. With that rule, or on a parity tape, every
 attempt records `decision_close`, and `audit_bars` rebuilds both. It works on
 native-width bars only. Without it, native ledgers are unchanged.
 
+## Opt-in late calendar and cash settlement (EN636-EN641)
+
+For an expiring option held to the exchange's settlement value, in the trade-bar lane.
+Everything is opt-in; with the defaults every earlier book is unchanged.
+
+* `Calendar.late_expiry()`: decisions from 15:00 through 15:28:00, management ends at
+  15:29:00, the last fill is a bar that starts by 15:29:59.
+* `BarSession.settlement` (`Settlement(price_paise, source)`): the official settlement
+  index value of that session, in the manifest and so in the freeze hash.
+* `Tariff.exercise_rate` / `exercise_fixed`: dated STT plus charges on the intrinsic
+  value, and the exercise brokerage in paise (at most the per-order fixed charge). An
+  option that expires worthless costs nothing; a barely in-the-money one can cost more
+  than it pays.
+* `BarRules(cash_settle=True)`: a position still open at the flat clock is not sold. It
+  gets a `SETTLE` order at intrinsic value (call `max(S-K, 0)`, put `max(K-S, 0)`, whole
+  lot, paise). The mark-based net stop and target are not applied. A study's own
+  `exit_policy` / `filled_exit_policy` can still sell early at the next later bar open; if
+  that sale finds no later fill the position settles and the attempt records
+  `exit.unfilled` and `EXIT_NONFILL_SETTLED`. Needs `hold` to reach the flat clock.
+* `BarRules(one_position=True)`: the first filled position ends the session's entries.
+* `audit_bars` rebuilds the settlement order from the raw strike, right and settlement
+  value and checks the exercise charge; `audit_money` reconciles it as a sale with those
+  charges. `test_settlement.py` has 18 cases (hand-computed money, put, worthless, tiny
+  intrinsic value, no stop, early sale, unfilled sale, one position, tampering, the
+  15:00-15:30 calendar, the manifest and workflow path, old manifests).
+
+A buy decided at 15:28:00 fills on the 15:29:00 bar open at the earliest; there is no
+decision at 15:29:00. Minute bars are start-stamped, so a decision at clock 15:t:00 sees
+the bars up to the one that started at 15:(t-1) when `availability_lag` is 0.
+
 ## Verification and data status
 
 ```powershell

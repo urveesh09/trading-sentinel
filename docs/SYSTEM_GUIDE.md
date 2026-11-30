@@ -1,3 +1,8 @@
+<!-- EN636-ENGINE -->
+## engine: late calendar and cash settlement, for EN636-EN641 (2026-11-30, Dev only, not validated)
+
+Opt-in extension of the shared [expiry replay](research/simulation/expiry_replay/README.md): an expiring option held past 15:29 can now settle in cash at the official index value (intrinsic value, dated exercise STT, exercise brokerage), with `Calendar.late_expiry()`, `BarSession.settlement`, `BarRules(cash_settle, one_position)` and an independent audit of the settlement order. Defaults unchanged: 76 engine tests (58 before, 18 new), archive parity (24 books, 256 orders) and raw parity (401 chunks, 158,831 packets) pass, and 48 real archived books are byte-identical between the old and new engine. Plan: [EN636-EN641](research/simulation/2026-11-30-expiry-en636-plan/PROPOSAL.md) (not independently reviewed). No family scored; the validator was not run (owner's instruction). Commit local only: not pushed, not deployed, no runtime, setting or migration change.
+
 <!-- EN626-PILOT-NOTE -->
 ## EN626 pilot note: break-even comparison corrected (2026-11-30, Dev only)
 

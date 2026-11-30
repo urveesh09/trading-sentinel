@@ -32,6 +32,17 @@ class Calendar:
         if not 0 < self.first_bar <= self.last_bar < DAY // 60:
             raise ValueError("Invalid completed-bar range")
 
+    @classmethod
+    def late_expiry(cls):
+        """Opt-in 15:00-15:30 calendar for an expiring contract (cash-settlement studies).
+
+        Decisions run through 15:28:00 (`entry_end` is exclusive, so 15:29:00); `flat` is the
+        clock where management ends and the position settles; the last fill is a bar that
+        starts by 15:29:59. Existing calendars and their defaults are not changed.
+        """
+        return cls(first_bar=555, last_bar=914, entry_open=15 * 3600, entry_end=15 * 3600 + 29 * 60,
+                   flat=15 * 3600 + 29 * 60, last_sale=15 * 3600 + 29 * 60 + 59)
+
 
 @dataclass(frozen=True)
 class Tariff:
@@ -40,12 +51,20 @@ class Tariff:
     sell_rate: float
     lot: int
     label: str
+    # Opt-in cash settlement of an exercised long option: a rate on its intrinsic value
+    # (dated STT plus exchange and regulatory charges) and a fixed brokerage in paise. An
+    # option that expires worthless costs nothing. Zero defaults leave every book unchanged.
+    exercise_rate: float = 0.0
+    exercise_fixed: int = 0
 
     def __post_init__(self):
         if type(self.fixed) is not int or self.fixed < 0 or type(self.lot) is not int or self.lot <= 0:
             raise ValueError("Use valid integer paise and lot units")
-        if not all(isfinite(rate) and 0 <= rate <= 1 for rate in (self.buy_rate, self.sell_rate)):
+        if not all(isfinite(rate) and 0 <= rate <= 1
+                   for rate in (self.buy_rate, self.sell_rate, self.exercise_rate)):
             raise ValueError("Invalid variable fee rate")
+        if type(self.exercise_fixed) is not int or not 0 <= self.exercise_fixed <= self.fixed:
+            raise ValueError("Exercise brokerage is whole paise, within the per-order fixed charge")
         if not self.label.strip():
             raise ValueError("State the tariff evidence or proxy")
 
@@ -54,6 +73,22 @@ class Tariff:
 
     def all(self, premium, buy):
         return self.fixed + self.variable(premium, buy)
+
+    def exercise(self, intrinsic):
+        """Total cost of cash settlement for an intrinsic value in paise; zero when worthless."""
+        return self.exercise_fixed + round(intrinsic * self.exercise_rate) if intrinsic > 0 else 0
+
+
+@dataclass(frozen=True)
+class Settlement:
+    """Official cash-settlement index value of an expiring contract, in paise, with its source."""
+
+    price_paise: int
+    source: str
+
+    def __post_init__(self):
+        if type(self.price_paise) is not int or self.price_paise <= 0 or not self.source.strip():
+            raise ValueError("State the settlement value in whole paise and where it comes from")
 
 
 @dataclass(frozen=True)
