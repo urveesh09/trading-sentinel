@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "cross_cues": 121,
+    "cross_cues_equal_on_dates": 63,
+    "cue_rows_equal_to_en615": 121,
+    "exposed_primary_figures": {
+      "chosen_net": 576307,
+      "chosen_net_without_best_two": -28622,
+      "edge_per_pair": 12362.764462809917,
+      "pairs": 121
+    },
+    "hold_table_equals_planner_arithmetic": true,
+    "itm_rows_equal_to_en630_stage1": 119,
+    "lot_tick_fees_calendar_equal_on_dates": 63,
+    "straddles_equal_to_en623": 12600,
+    "summary_and_null_equal_to_en615": true
+  },
+  "dates": 63,
+  "family": "EN625",
+  "loader_mode": "REHEARSAL",
+  "note": "Exposed figures repeated; nothing here is a new score.",
+  "older_rows_read": false,
+  "stage": "REHEARSAL_ON_EXPOSED_DATES",
+  "verdict": "PASS"
+}

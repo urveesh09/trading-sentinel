@@ -1,3 +1,8 @@
+<!-- EN625-FROZEN -->
+## EN625 frozen before the one opening (2026-11-30, Dev only)
+
+[Method](research/simulation/2026-11-30-expiry-en630/METHOD625.md) and [freeze](research/simulation/2026-11-30-expiry-en630/freeze625.json): the 42 older SENSEX expiries, primary at .05 (mark 20, UNMEASURED_DELAY, 40 beside), test (i) at .025, (g)/(h)/(j)/EN633 not opened, EN634 as description. The new loader reproduces EN615's signals and every priced figure on all 63 exposed dates, EN630's buys and 12,600 EN623 straddle returns; the separate rebuild of a full dry-run result has 0 mismatches. No older row has been read.
+
 <!-- EN622-632-NOTES -->
 ## EN622 not opened; EN626 DATA_BLOCKED; EN631 and EN632 not opened (2026-11-30, Dev only)
 

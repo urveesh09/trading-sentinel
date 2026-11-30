@@ -1,0 +1,13 @@
+{
+  "check": "Second EN625 implementation from raw rows",
+  "dates": 63,
+  "mismatches": 0,
+  "planted_one_paisa_detected": true,
+  "figures": 625,
+  "cues": 121,
+  "single_purchases": 3110,
+  "horizon_sales": 2420,
+  "null_purchases": 11154,
+  "null_replicate_sets": 2,
+  "account_books": 63
+}
