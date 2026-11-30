@@ -1,3 +1,8 @@
+<!-- EN628-REGISTERED -->
+## EN628 and EN635 forward rules registered, zero observations (2026-11-30, Dev only)
+
+[Registration](research/simulation/2026-11-30-expiry-en630/REGISTRATION628.md) fixes six forward arms (S-A, S-B, S-C, N-A, N-B and the NIFTY CROSS control) at received quotes for expiries after this commit until 2027-04-30; the owner makes each TR01 export within 35 days. The saved E03.2 signal code rebuilds the saved clocks on all 43 exposed 2026 NIFTY dates. [Plan slice](research/simulation/2026-11-30-expiry-en630/PLAN.md) records the owner's delegation: no download (EN626 blocked, EN631/EN632 not opened), EN622 not opened. No recording tool exists yet. Nothing live, pushed or deployed.
+
 <!-- EN618-SESSION2 -->
 ## EN615-EN629 session 2 done: EN618-EN621 (2026-11-30, Dev only, not validated)
 

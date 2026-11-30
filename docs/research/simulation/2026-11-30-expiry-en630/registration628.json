@@ -1,0 +1,137 @@
+{
+  "arms": [
+    {
+      "arm": "S-A",
+      "contract": "the cue's strike and right",
+      "cue": "CROSS13: cross608.events(tape, settings, spec, ceiling=None), approach_noise 0, premium_confirmation 2, 13:00 anchor, three strikes each way, decisions 13:01-14:59",
+      "eligibility": "may CONTINUE only if EN625's registered primary is PASS (PLAN.md D6); otherwise CONTROL_ONLY",
+      "exit": "standard",
+      "index": "SENSEX",
+      "opposite": "same strike, other right"
+    },
+    {
+      "arm": "S-B",
+      "contract": "one strike in the money: CE at K-100 for an up cue, PE at K+100 for a down cue; ceiling from that contract's signal-minute close",
+      "cue": "S-A's cues",
+      "eligibility": "may CONTINUE only if EN625's primary is PASS and EN630 test (i) is neither REJECTED nor NOT_OPENED; otherwise CONTROL_ONLY",
+      "exit": "standard",
+      "index": "SENSEX",
+      "opposite": "the mirrored in-the-money option: PE at K+100 for an up cue, CE at K-100 for a down cue"
+    },
+    {
+      "arm": "S-C",
+      "contract": "S-A's contract",
+      "cue": "S-A's cues",
+      "eligibility": "may CONTINUE only if EN625's primary is PASS and EN634's older-date 15-minute paired total is above zero; otherwise CONTROL_ONLY (a switch that passes about half the time with no effect; it is not evidence)",
+      "exit": "by time only: sale decided at fill+900 s or 15:12:00, stop at -100% fee-net, no target; sale and last-sale rules as standard",
+      "index": "SENSEX",
+      "opposite": "same strike, other right"
+    },
+    {
+      "arm": "N-A",
+      "contract": "EN584 policy: the nearest out-of-the-money strike within 200 points of the latest completed index close, with a fresh bar with volume, side by cue direction",
+      "cue": "E03.2: forward628.e032_clocks on that day's index and front future minutes, decisions 13:00-14:59",
+      "eligibility": "reference arm; CONTROL_ONLY (E03.2's exposed money verdict failed)",
+      "exit": "standard",
+      "index": "NIFTY",
+      "opposite": "the same rule with the direction reversed"
+    },
+    {
+      "arm": "N-B",
+      "contract": "N-A's contract",
+      "cue": "N-A's cues",
+      "eligibility": "CONTROL_ONLY (C11: picked from a hindsight horizon table)",
+      "exit": "by time only: sale decided at fill+1800 s or 15:12:00, stop at -100% fee-net, no target",
+      "index": "NIFTY",
+      "opposite": "N-A's opposite"
+    },
+    {
+      "arm": "N-C",
+      "contract": "the cue's strike and right",
+      "cue": "CROSS13 with the S-A settings on NIFTY, step 50 (EN618's rule)",
+      "eligibility": "EN628 control; CONTROL_ONLY (EN618 failed)",
+      "exit": "standard",
+      "index": "NIFTY",
+      "opposite": "same strike, other right"
+    }
+  ],
+  "common": {
+    "account": "isolated buys, one lot, dated lot size, engine fee function at dated rates; Rs 10,000 per-buy ceiling; no Rs 1,250 or Rs 2,500 ticket",
+    "buy": {
+      "ceiling": "8% above the contract's signal-minute close (Breeze minute), floored to tick",
+      "decision": "T = the cue's minute close",
+      "extra_ticks": 0,
+      "fill": "first received packet with T+3 <= receipt time < T+60 whose best ask quantity is at least one lot and best ask is at or below the ceiling; price = that ask",
+      "latency_seconds": 3,
+      "unfilled": "counted; adds nothing to any total"
+    },
+    "counted_expiries": "NIFTY and SENSEX expiry sessions dated after the registration commit date (IST), until 2027-04-30",
+    "data": {
+      "minutes": "Breeze one-minute index, front future and same-expiry options, 13:00 index close rounded to the step, plus or minus 10 strikes; no one-second rows",
+      "missing": "a date without TR01 is NO_RECEIVED_QUOTES and is not scored",
+      "quotes": "that day's TR01 recorder export, made by the owner within 35 days"
+    },
+    "judging": {
+      "continue_needs": "isolated chosen net > 0, and > 0 without its two best dates",
+      "error_rate": "a zero-edge arm shows net > 0 at review about one time in four and the kill rarely fires; expected false CONTINUE 0.25 per eligible arm (at most 0.75 with S-A, S-B and S-C all eligible); a real CROSS-sized edge shows net > 0 at 20 dates about two times in three",
+      "exit_arms": "S-C is also reported paired against S-A, and N-B against N-A, on identical buys",
+      "insufficient": "an arm without both 20 expiries and 30 pairs by 2027-04-30 is INSUFFICIENT: reported, cannot CONTINUE, not judged on fewer dates (N-A and N-B are expected to end this way)",
+      "kill": "STOP at once when an arm's cumulative isolated chosen net is at or below -Rs 10,000; checked after each recorded expiry; never used to change a rule",
+      "meaning": "CONTINUE means keep recording; it qualifies nothing and permits nothing live",
+      "review": "first date with at least 20 recorded expiries and at least 30 pairs for the index and arm, or 2027-04-30; nothing else is read before it"
+    },
+    "opposite": "every arm also records the opposite buy under the same rules",
+    "pair": "a cue where both the chosen and the opposite buy filled",
+    "random_control": {
+      "applies_to": [
+        "S-A",
+        "N-A",
+        "N-C"
+      ],
+      "replicates": 20,
+      "rule": "EN615 random-time draw: random minute in the cue's half-hour, same moneyness, random side, fresh bar",
+      "seed": "integer YYYYMMDD of the expiry",
+      "use": "reported only"
+    },
+    "standard_exit": {
+      "last_sale": "15:14:00; no sale by then is UNRESOLVED and counts as losing premium plus buy fee",
+      "sale": "first received packet at or after trigger time + 3 s whose best bid quantity is at least one lot, at that bid",
+      "trigger": "on each received packet after the fill, fee-net value at the best bid (quantity at least one lot): stop at -35% of premium paid, target at +50%; time at fill+480 s; flat request 15:12:00"
+    }
+  },
+  "family": "EN628+EN635",
+  "files": {
+    "docs/research/simulation/2026-11-29-expiry-en584/benchmark-counts.json": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+    "docs/research/simulation/2026-11-29-expiry-en584/benchmark.py": "0245279a02171628602d6d920149eb794053e5f82bd5be32644d8163ae5ff04b",
+    "docs/research/simulation/2026-11-29-expiry-en604/cross608.py": "b94a6c70eefef8b705ab1a77dbb826b83c3f7d99bcacbe6fae3b0da044c44a8f",
+    "docs/research/simulation/2026-11-29-expiry-en604/money606.py": "c4eb79a6ae14dcd70b4836967f2be7de9d6be3dfb12afbaf1c2f40fd4d99b0f4",
+    "docs/research/simulation/2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md": "ac4ebc922e697899b46e4d52b37a5a474e288536b789446cacabc7fa9b8bb6a8",
+    "docs/research/simulation/2026-11-29-expiry-en615-plan/PROPOSAL.md": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+    "docs/research/simulation/2026-11-29-expiry-en615-plan/REVIEW_RESOLUTION.md": "c89099c3b96ea74cf409c6bfbaf135c8cfcfe562775c680f7f29be08dfb5159b",
+    "docs/research/simulation/2026-11-29-expiry-en615/score615.py": "288863e10ef6bc064e6b4cf00f296beb5d4e715b7abc0ae02675cc9c21566bef",
+    "docs/research/simulation/2026-11-29-expiry-en625-plan/CLAUDE_REVIEW_R1.md": "af8bacf40955c91532a2632388892fea9907f541dd6b1e635885468f8c1d08bf",
+    "docs/research/simulation/2026-11-29-expiry-en625-plan/PROPOSAL.md": "733d71284221b4dbae93b401f4ed4c2a0fcd6ec08a10157ac73ee79c23e550e2",
+    "docs/research/simulation/2026-11-29-expiry-en625-plan/REVIEW_RESOLUTION.md": "597001db7a50a908071d7ffa22aa1f0bece379e5c8caf87d55631a51818dd441",
+    "docs/research/simulation/2026-11-29-expiry-sensex-open/promptfill.py": "e5c4fba59b937c924238d4303280295291fd4c255c0dd7febc72cb84d105ea14",
+    "docs/research/simulation/2026-11-30-expiry-en630-plan/CLAUDE_REVIEW_R1.md": "54b1bbb634d859a08986840f23fc6c60a2415e43f4acfe6d8c0fac840b3f8d7d",
+    "docs/research/simulation/2026-11-30-expiry-en630-plan/PROPOSAL.md": "a0b85d2ac2ff706cac7448bc4145d31f80d78fb4d854d6afbfd9f457d2787813",
+    "docs/research/simulation/2026-11-30-expiry-en630-plan/REVIEW_RESOLUTION.md": "b344a981c4ae62266642623a6e7eddcedd0e9a0e634477087a4d1373dda209b0",
+    "docs/research/simulation/2026-11-30-expiry-en630/PLAN.md": "39f6084082401b5a45c3781ee890e9784f30f20559de14d3653f0059d2a6660f",
+    "docs/research/simulation/2026-11-30-expiry-en630/REGISTRATION628.md": "def331bf29f16b517e47970af545c8edfc114f260f74a3bc0a140602f7bc3a7e",
+    "docs/research/simulation/2026-11-30-expiry-en630/common630.py": "113bfd9a6adada321ce153941d13a8dccef734ae917cee8b1dfed49eb35febca",
+    "docs/research/simulation/2026-11-30-expiry-en630/forward628-parity.json": "cde68d6636b94f1c2ff2491b1d5da972f0a29ed27267402786ca5c479e912520",
+    "docs/research/simulation/2026-11-30-expiry-en630/forward628.py": "697c0226d7e421b017122b4e07fe0c1fe1e730e3c948fbe9111433d47dadc1b1",
+    "python-engine/expiry_e02.py": "b0dbd4d7e257b8274166425c5924cc66f8dcd3f19f1e60059be1e573640a9b02"
+  },
+  "later_arms": {
+    "S_D": "not registered: EN632 is NOT_OPENED",
+    "S_E": "not registered: EN631 is NOT_OPENED",
+    "S_F_N_F": "added only by the commit that freezes EN623, counting only later expiries",
+    "rule": "a later arm counts only expiries dated after its own commit"
+  },
+  "signal_ast": {
+    "_count": "b491a50d19350ff4",
+    "signal": "4a73262ac2533db9"
+  },
+  "status": "REGISTERED_ZERO_OBSERVATIONS"
+}
