@@ -1,3 +1,16 @@
+<!-- EN648-REGISTRATION -->
+## EN648 registered (2026-11-30, Dev only, local commit, before the 2026-12-08 deadline, not validated)
+
+Forward record from 2026-12-08 on the owner's sentence R2: for each NIFTY expiry the owner exports the TR01 day folder within
+35 days; `en648.py day <folder> out.json` rebuilds E03.2's cue with its own `signal()` on recorder minute bars (8-minute cadence,
+recorder gaps dropped), picks the contract with E03.2's own `plan()` on the recorder's depth, and measures the best ask at the cue,
++60 s and +120 s, the 5/10/20-tick touches and the index after it, against 5 seeded random minutes per expiry (seed 648); judged
+once at 20 measured cues (FORWARD_DIP: cue ask drop beats the random-minute drop by at least Rs 23.60 a lot, one-sided bootstrap
+p under .05, seed 6481). Tested on an invented recorder day only (23 tests: reader against TR01's `read_chunk`, bars, cadence,
+picker rules, gap, seeded baseline, the judgement able to pass and fail); no real forward date, no Nov 16-17 export, no provider.
+Files in `docs/research/simulation/2026-11-30-expiry-en643/`: `EN648.md`, `en648.py`, `synth648.py`, `test_en648.py`,
+`make_freeze648.py`, `freeze648.json`. Configuration or migration impact: none; Production untouched; nothing pushed or deployed.
+
 <!-- EN647-RESULT -->
 ## EN647 result: E03.2 on SENSEX, NIFTY only, but stale futures are not why (2026-11-30, Dev only, local commit, not validated)
 

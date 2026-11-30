@@ -1,0 +1,43 @@
+{
+ "constants": {
+  "alpha": 0.05,
+  "baseline_seed": 648,
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 6481,
+  "budget": 30000.0,
+  "cadence_seconds": 480,
+  "draws_per_day": 5,
+  "fee_rupees": 23.6,
+  "first_minute": 46800,
+  "flat_seconds": 54840,
+  "gap_after_seconds": 1800,
+  "gap_before_seconds": 720,
+  "judge_cues": 20,
+  "last_minute": 53820,
+  "start_date": "2026-12-08",
+  "touch_ticks": [
+   5,
+   10,
+   20
+  ]
+ },
+ "family": "EN648 (forward record of E03.2's cue from the TR01 recorder)",
+ "git_head_at_freeze": "fbe08aae272dedf4700e70519c8ba0f3107d013b",
+ "hashes": {
+  "common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/AMENDMENT.md": "1c17178267a3001e076fd574c3825eac5fe5a93ab8830290df88223437d3bb86",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/PROPOSAL.md": "f089c74f93de0a03211206b9fe646957d532ed60b62a9fba12f6af464e44559b",
+  "en648.py": "085f0575408fd4acd2de56de06ac56c4f93b3e47c4150a99c9135f47965ae85a",
+  "make_freeze648.py": "8cd311766a2f12ce46989ae346d708ba590a396c557d219d19bf37649e1494ab",
+  "python-engine/expiry_e02.py": "b0dbd4d7e257b8274166425c5924cc66f8dcd3f19f1e60059be1e573640a9b02",
+  "python-engine/expiry_paper.py": "6c6b681082f3782b50fce0185b18173dea68a95ba4a8e3a22581d8ec088db9d9",
+  "python-engine/tick_recorder.py": "d1e16d2a161ebd884a680c1aabda2fa68ef1d734c5a09ecf695c7fddce40d2ae",
+  "synth648.py": "31c890c566ef492d24c94a9981704eac1274525a07021286fccc2893ff1606ef",
+  "test_en648.py": "7231ce7fd728f3d59977ca40a7055b26b0a15b3c3ae200e63746fbe21d3e90c0"
+ },
+ "owner_sentence_R2": "I register EN648: for each NIFTY expiry from 2026-12-08 until EN648 has 20 cues or 2027-12-31, whichever comes first, I will export that day's TR01 recorder data within 35 days, and I authorise reading those exports for EN648 only. No other rows and no changes to Production.",
+ "read_before_freeze": "the recorder and E03.2 source code only; no recorder export, no forward date, not the Nov 16-17 export",
+ "registered": "2026-11-30, before any forward date was read",
+ "rule_note": "EN648.md",
+ "rule_note_sha256_at_freeze": "08dfc10da856d102a06ceb99dc823c9ade70b8d5ad0ba2fb5648e7edef298fcc"
+}
