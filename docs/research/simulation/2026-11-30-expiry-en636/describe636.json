@@ -1,0 +1,24 @@
+{
+ "R-CHEAP": {
+  "mean_premium": 131.42,
+  "mean_buy_fee": 23.66,
+  "mean_settlement_value": 64.19,
+  "mean_exercise_cost": 3.33,
+  "mean_before_fees": -67.23,
+  "mean_net": -94.22,
+  "buy_fee_share_of_outlay_pct": 15.3,
+  "in_the_money_pct": 13.65,
+  "mean_proceeds_per_rupee_staked": 0.229
+ },
+ "R-ATM": {
+  "mean_premium": 551.31,
+  "mean_buy_fee": 23.85,
+  "mean_settlement_value": 509.13,
+  "mean_exercise_cost": 12.7,
+  "mean_before_fees": -42.18,
+  "mean_net": -78.73,
+  "buy_fee_share_of_outlay_pct": 4.1,
+  "in_the_money_pct": 50.06,
+  "mean_proceeds_per_rupee_staked": 0.533
+ }
+}

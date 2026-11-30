@@ -1,3 +1,8 @@
+<!-- EN636-RESULT -->
+## EN636 random batting: NIFTY result, the lottery loses (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en636/EN636.md): 144,000 seeded random last-half-hour tickets per style on 72 NIFTY expiries, one lot, real fees and a one-minute fill delay. Cheap far-out tickets average -Rs 95 on a Rs 155 stake (86% expire worthless, 2.8% pay 2x, 0.6% pay 10x), nearest-strike tickets -Rs 78 on Rs 577; the date-level bootstrap confirms a loss for both (p 0.0000) and no cheap run ended ahead (7% of nearest runs did). Of 1,000,000 players a month with 4 tickets, about 9.5% (cheap) and 24% (nearest) end ahead, 2.5% and 1.6% double their stake, 59% and 6% lose everything: a losing game still makes winners. Fixed brokerage is 15% of a cheap ticket. [Separate rebuild](research/simulation/2026-11-30-expiry-en636/check_tickets636.json) of all 31,950 engine books from raw rows: 0 mismatches. The first scoring run ignored the "must be fillable" rule (0.05% of draws); the fix and the rejected output are recorded ([amendment](research/simulation/2026-11-30-expiry-en636/freeze636-amend1.json)). A control, no profit claim. Local commit only; no validator (owner's instruction).
+
 <!-- EN637-RESULT -->
 ## EN637 gate FAILED on NIFTY; EN638, EN639, EN640 NOT_OPENED (2026-11-30, Dev only, not validated)
 

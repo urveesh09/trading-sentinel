@@ -1,0 +1,21 @@
+{
+ "what": "freeze636 amendment 1: score636.py pool builder made to follow AMENDMENT A2.6 (a ticket must be fillable)",
+ "date": "2026-11-30",
+ "when": "after the first EN636 scoring run, before any EN636 result was committed or reported",
+ "defect": "score636.pools() drew (clock, side) pairs and tickets from every eligible ticket, not only those filled at the standard marks; unfilled draws were later dropped from the statistics (about 0.05% of tickets). A2.6 says a ticket must be fillable.",
+ "fix": "pools() takes the fillable mask (filled at 1x with the hold exit); nothing else changed",
+ "frozen_score636_sha256": "2a913fa6064d712106cac5c86d3d08f021bf15bd07c3760197ab82989ff2cc79",
+ "fixed_score636_sha256": "f0d61a242273544401a168949535562afc4b68a6d35bead35af25096fe360497",
+ "rejected_output": "results636-v1-rejected.json",
+ "rejected_output_sha256": "48c5bb152a5bbd64031e20a3e7204bc77ef587870c80e3cb2f2e01526107b988",
+ "effect": "per-ticket means moved by about 0.5 rupee (R-CHEAP -95.42 to -94.95; R-ATM -78.66 to -78.11); no conclusion changes",
+ "inputs_unchanged": {
+  "tickets636_json_sha256": "64e7defef1bb24152e729edb971fe1c8d083b61ce42c44c1fa5f89f648544407",
+  "note": "tickets636.json is local (ignored by Git); rebuilt from the frozen sessions and engine"
+ },
+ "later_changes_to_check_scripts": {
+  "check636_sha256_at_freeze": "see freeze636.json",
+  "check636_sha256_now": "0bfe4bcd8904623b2cd801d76dee49d9a129d673cdfe2e4f444374de01d3e607",
+  "note": "check636.py gained the gate and expect actions; the ticket check is unchanged"
+ }
+}

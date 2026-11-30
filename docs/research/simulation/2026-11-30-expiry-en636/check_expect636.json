@@ -1,0 +1,37 @@
+{
+ "agrees": true,
+ "arms": {
+  "R-CHEAP 1x/hold": {
+   "exact_mean": -94.217,
+   "simulated_mean": -94.95,
+   "tolerance": 2.398,
+   "exact_pct_worthless": 86.35,
+   "simulated_pct_worthless": 86.42,
+   "agrees": true
+  },
+  "R-CHEAP 1x/two_x": {
+   "exact_mean": -85.601,
+   "simulated_mean": -86.3,
+   "tolerance": 2.155,
+   "exact_pct_worthless": 82.64,
+   "simulated_pct_worthless": 82.74,
+   "agrees": true
+  },
+  "R-ATM 1x/hold": {
+   "exact_mean": -78.733,
+   "simulated_mean": -78.11,
+   "tolerance": 4.768,
+   "exact_pct_worthless": 49.94,
+   "simulated_pct_worthless": 49.87,
+   "agrees": true
+  },
+  "R-ATM 1x/two_x": {
+   "exact_mean": -76.476,
+   "simulated_mean": -76.17,
+   "tolerance": 4.562,
+   "exact_pct_worthless": 48.24,
+   "simulated_pct_worthless": 48.21,
+   "agrees": true
+  }
+ }
+}

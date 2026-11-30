@@ -62,9 +62,13 @@ def arrays(flat):
     return A, meta
 
 
-def pools(meta, flat, arm):
-    """Per date: list of index arrays, one per (clock, side) pair with at least one fillable ticket."""
-    ok = (meta["cheap"] if arm == "R-CHEAP" else meta["atm"])
+def pools(meta, flat, arm, fillable):
+    """Per date: list of index arrays, one per (clock, side) pair with at least one fillable ticket.
+
+    Fillable = filled at the standard marks with the hold exit (AMENDMENT A2.6). The first version of this
+    function (freeze hash 7582a7c8) forgot the fillable condition; see results636-v1-rejected.json.
+    """
+    ok = (meta["cheap"] if arm == "R-CHEAP" else meta["atm"]) & fillable
     out = {}
     for i in np.flatnonzero(ok):
         key = (meta["di"][i], meta["t"][i], meta["right"][i])
@@ -193,7 +197,7 @@ def main(tickets_path, out_path):
     n_dates = len(data["dates"])
     result = dict(n_runs=N_RUNS, seeds=SEEDS, dates=n_dates, tickets_in_table=len(flat), arms={})
     for arm, seed in (("R-CHEAP", SEEDS["R_CHEAP"]), ("R-ATM", SEEDS["R_ATM"])):
-        by_date = pools(meta, flat, arm)
+        by_date = pools(meta, flat, arm, A["1x/hold"]["filled"])
         draws = draw(by_date, n_dates, seed)
         filled_pool = int(sum(len(p) for pairs in by_date.values() for p in pairs))
         block = dict(dates_with_a_ticket=len(by_date), eligible_tickets=filled_pool,

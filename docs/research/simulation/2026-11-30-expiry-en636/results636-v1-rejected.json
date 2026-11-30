@@ -1,0 +1,1315 @@
+{
+ "n_runs": 2000,
+ "seeds": {
+  "R_CHEAP": 636001,
+  "R_ATM": 636002,
+  "players": 636003,
+  "bootstrap": 636004
+ },
+ "dates": 72,
+ "tickets_in_table": 5325,
+ "arms": {
+  "R-CHEAP": {
+   "dates_with_a_ticket": 72,
+   "eligible_tickets": 2661,
+   "pairs_per_date": {
+    "mean": 22.4,
+    "min": 7,
+    "max": 40
+   },
+   "variants": {
+    "1x/hold": {
+     "per_ticket": {
+      "tickets": 143933,
+      "mean_net": -95.42,
+      "median_net": -87.38,
+      "pct_worthless": 86.46,
+      "pct_sold_early": 0.0,
+      "pct_2x": 2.78,
+      "pct_5x": 0.85,
+      "pct_10x": 0.52,
+      "mean_outlay": 154.98,
+      "mean_proceeds": 59.56
+     },
+     "per_run": {
+      "total_5": -9286.0,
+      "total_50": -6974.0,
+      "total_95": -4125.0,
+      "p_total_positive": 0.0,
+      "mean_total": -6867.0
+     },
+     "not_filled_pct": 0.047,
+     "by_year": {
+      "2024": {
+       "tickets": 32000,
+       "mean_net": -56.45,
+       "median_net": -53.61,
+       "pct_worthless": 77.41,
+       "pct_sold_early": 0.0,
+       "pct_2x": 1.18,
+       "pct_5x": 0.25,
+       "pct_10x": 0.0,
+       "mean_outlay": 82.64,
+       "mean_proceeds": 26.19
+      },
+      "2025": {
+       "tickets": 51933,
+       "mean_net": -109.19,
+       "median_net": -102.39,
+       "pct_worthless": 87.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 3.37,
+       "pct_5x": 1.39,
+       "pct_10x": 1.18,
+       "mean_outlay": 173.72,
+       "mean_proceeds": 64.52
+      },
+      "2026": {
+       "tickets": 60000,
+       "mean_net": -104.28,
+       "median_net": -91.88,
+       "pct_worthless": 90.82,
+       "pct_sold_early": 0.0,
+       "pct_2x": 3.11,
+       "pct_5x": 0.7,
+       "pct_10x": 0.23,
+       "mean_outlay": 177.34,
+       "mean_proceeds": 73.06
+      }
+     },
+     "by_clock": {
+      "15:00-15:09": {
+       "tickets": 103812,
+       "mean_net": -100.64,
+       "median_net": -91.13,
+       "pct_worthless": 90.8,
+       "pct_sold_early": 0.0,
+       "pct_2x": 2.97,
+       "pct_5x": 1.03,
+       "pct_10x": 0.66,
+       "mean_outlay": 159.12,
+       "mean_proceeds": 58.48
+      },
+      "15:10-15:19": {
+       "tickets": 34324,
+       "mean_net": -87.27,
+       "median_net": -83.63,
+       "pct_worthless": 82.71,
+       "pct_sold_early": 0.0,
+       "pct_2x": 2.48,
+       "pct_5x": 0.43,
+       "pct_10x": 0.21,
+       "mean_outlay": 132.29,
+       "mean_proceeds": 45.02
+      },
+      "15:20-15:25": {
+       "tickets": 5797,
+       "mean_net": -50.27,
+       "median_net": -61.02,
+       "pct_worthless": 30.88,
+       "pct_sold_early": 0.0,
+       "pct_2x": 1.1,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 215.18,
+       "mean_proceeds": 164.91
+      }
+     },
+     "by_settlement": {
+      "in_the_money": {
+       "tickets": 19491,
+       "mean_net": 126.33,
+       "median_net": -9.96,
+       "pct_worthless": 0.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 20.5,
+       "pct_5x": 6.25,
+       "pct_10x": 3.86,
+       "mean_outlay": 313.48,
+       "mean_proceeds": 439.82
+      },
+      "worthless_or_otm": {
+       "tickets": 124442,
+       "mean_net": -130.15,
+       "median_net": -91.88,
+       "pct_worthless": 100.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.0,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 130.15,
+       "mean_proceeds": 0.0
+      }
+     },
+     "test": {
+      "dates": 72,
+      "mean": -95.243,
+      "ci95": [
+       -113.326,
+       -75.244
+      ],
+      "p_mean_ge_0": 0.0,
+      "loses_at_05": true
+     }
+    },
+    "1x/two_x": {
+     "per_ticket": {
+      "tickets": 143933,
+      "mean_net": -86.45,
+      "median_net": -85.38,
+      "pct_worthless": 82.78,
+      "pct_sold_early": 9.3,
+      "pct_2x": 3.5,
+      "pct_5x": 0.28,
+      "pct_10x": 0.06,
+      "mean_outlay": 154.98,
+      "mean_proceeds": 68.53
+     },
+     "per_run": {
+      "total_5": -8662.0,
+      "total_50": -6254.0,
+      "total_95": -3568.0,
+      "p_total_positive": 0.0,
+      "mean_total": -6222.0
+     },
+     "not_filled_pct": 0.047,
+     "by_year": {
+      "2024": {
+       "tickets": 32000,
+       "mean_net": -54.41,
+       "median_net": -51.11,
+       "pct_worthless": 72.74,
+       "pct_sold_early": 9.45,
+       "pct_2x": 0.88,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 82.64,
+       "mean_proceeds": 28.22
+      },
+      "2025": {
+       "tickets": 51933,
+       "mean_net": -101.88,
+       "median_net": -98.63,
+       "pct_worthless": 84.16,
+       "pct_sold_early": 8.82,
+       "pct_2x": 4.3,
+       "pct_5x": 0.13,
+       "pct_10x": 0.0,
+       "mean_outlay": 173.72,
+       "mean_proceeds": 71.84
+      },
+      "2026": {
+       "tickets": 60000,
+       "mean_net": -90.18,
+       "median_net": -88.63,
+       "pct_worthless": 86.92,
+       "pct_sold_early": 9.63,
+       "pct_2x": 4.22,
+       "pct_5x": 0.56,
+       "pct_10x": 0.15,
+       "mean_outlay": 177.34,
+       "mean_proceeds": 87.16
+      }
+     },
+     "by_clock": {
+      "15:00-15:09": {
+       "tickets": 103812,
+       "mean_net": -89.6,
+       "median_net": -87.38,
+       "pct_worthless": 87.46,
+       "pct_sold_early": 9.44,
+       "pct_2x": 3.77,
+       "pct_5x": 0.39,
+       "pct_10x": 0.09,
+       "mean_outlay": 159.12,
+       "mean_proceeds": 69.52
+      },
+      "15:10-15:19": {
+       "tickets": 34324,
+       "mean_net": -83.35,
+       "median_net": -79.88,
+       "pct_worthless": 77.64,
+       "pct_sold_early": 9.28,
+       "pct_2x": 3.17,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 132.29,
+       "mean_proceeds": 48.94
+      },
+      "15:20-15:25": {
+       "tickets": 5797,
+       "mean_net": -48.4,
+       "median_net": -59.72,
+       "pct_worthless": 29.38,
+       "pct_sold_early": 6.92,
+       "pct_2x": 0.78,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 215.18,
+       "mean_proceeds": 166.78
+      }
+     },
+     "by_settlement": {
+      "in_the_money": {
+       "tickets": 11407,
+       "mean_net": -64.62,
+       "median_net": -59.72,
+       "pct_worthless": 0.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.0,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 297.83,
+       "mean_proceeds": 233.21
+      },
+      "worthless_or_otm": {
+       "tickets": 119141,
+       "mean_net": -129.1,
+       "median_net": -91.13,
+       "pct_worthless": 100.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.0,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 129.1,
+       "mean_proceeds": 0.0
+      },
+      "sold_early": {
+       "tickets": 13385,
+       "mean_net": 274.55,
+       "median_net": 182.97,
+       "pct_worthless": 0.0,
+       "pct_sold_early": 100.0,
+       "pct_2x": 37.68,
+       "pct_5x": 3.01,
+       "pct_10x": 0.69,
+       "mean_outlay": 263.6,
+       "mean_proceeds": 538.15
+      }
+     },
+     "test": {
+      "dates": 72,
+      "mean": -86.419,
+      "ci95": [
+       -101.294,
+       -70.759
+      ],
+      "p_mean_ge_0": 0.0,
+      "loses_at_05": true
+     }
+    },
+    "2x/hold": {
+     "per_ticket": {
+      "tickets": 143933,
+      "mean_net": -113.34,
+      "median_net": -108.14,
+      "pct_worthless": 86.46,
+      "pct_sold_early": 0.0,
+      "pct_2x": 2.43,
+      "pct_5x": 0.81,
+      "pct_10x": 0.29,
+      "mean_outlay": 172.9,
+      "mean_proceeds": 59.56
+     },
+     "per_run": {
+      "total_5": -10561.0,
+      "total_50": -8265.0,
+      "total_95": -5416.0,
+      "p_total_positive": 0.0,
+      "mean_total": -8157.0
+     },
+     "not_filled_pct": 0.047
+    },
+    "2x/two_x": {
+     "per_ticket": {
+      "tickets": 143933,
+      "mean_net": -106.4,
+      "median_net": -106.14,
+      "pct_worthless": 84.15,
+      "pct_sold_early": 7.14,
+      "pct_2x": 3.53,
+      "pct_5x": 0.23,
+      "pct_10x": 0.03,
+      "mean_outlay": 172.9,
+      "mean_proceeds": 66.5
+     },
+     "per_run": {
+      "total_5": -10059.0,
+      "total_50": -7719.0,
+      "total_95": -5062.0,
+      "p_total_positive": 0.0,
+      "mean_total": -7657.0
+     },
+     "not_filled_pct": 0.047
+    },
+    "4x/hold": {
+     "per_ticket": {
+      "tickets": 143933,
+      "mean_net": -149.19,
+      "median_net": -147.41,
+      "pct_worthless": 86.46,
+      "pct_sold_early": 0.0,
+      "pct_2x": 1.96,
+      "pct_5x": 0.81,
+      "pct_10x": 0.0,
+      "mean_outlay": 208.75,
+      "mean_proceeds": 59.56
+     },
+     "per_run": {
+      "total_5": -13141.0,
+      "total_50": -10838.0,
+      "total_95": -7997.0,
+      "p_total_positive": 0.0,
+      "mean_total": -10736.0
+     },
+     "not_filled_pct": 0.047
+    },
+    "4x/two_x": {
+     "per_ticket": {
+      "tickets": 143933,
+      "mean_net": -146.05,
+      "median_net": -147.16,
+      "pct_worthless": 85.68,
+      "pct_sold_early": 4.64,
+      "pct_2x": 2.32,
+      "pct_5x": 0.12,
+      "pct_10x": 0.0,
+      "mean_outlay": 208.75,
+      "mean_proceeds": 62.69
+     },
+     "per_run": {
+      "total_5": -12869.0,
+      "total_50": -10554.0,
+      "total_95": -8016.0,
+      "p_total_positive": 0.0,
+      "mean_total": -10511.0
+     },
+     "not_filled_pct": 0.047
+    }
+   },
+   "players": {
+    "players_per_month": 1000000,
+    "tickets_per_player": 4,
+    "total": {
+     "players": 27000000,
+     "ahead": 2538645,
+     "doubled": 665885,
+     "lost_all": 15967987,
+     "pct_ahead": 9.4,
+     "pct_doubled": 2.466,
+     "pct_lost_everything": 59.14
+    },
+    "months": [
+     {
+      "month": "2024-05",
+      "tickets_in_pool": 2000,
+      "ahead": 0,
+      "doubled": 0,
+      "lost_everything": 901727,
+      "mean_stake": 343.0,
+      "mean_net": -317.0
+     },
+     {
+      "month": "2024-06",
+      "tickets_in_pool": 4000,
+      "ahead": 606,
+      "doubled": 0,
+      "lost_everything": 214729,
+      "mean_stake": 355.0,
+      "mean_net": -298.0
+     },
+     {
+      "month": "2024-07",
+      "tickets_in_pool": 4000,
+      "ahead": 191905,
+      "doubled": 0,
+      "lost_everything": 225186,
+      "mean_stake": 386.0,
+      "mean_net": -137.0
+     },
+     {
+      "month": "2024-08",
+      "tickets_in_pool": 4000,
+      "ahead": 88338,
+      "doubled": 71477,
+      "lost_everything": 911496,
+      "mean_stake": 254.0,
+      "mean_net": -180.0
+     },
+     {
+      "month": "2024-09",
+      "tickets_in_pool": 4000,
+      "ahead": 181049,
+      "doubled": 58,
+      "lost_everything": 271779,
+      "mean_stake": 342.0,
+      "mean_net": -143.0
+     },
+     {
+      "month": "2024-10",
+      "tickets_in_pool": 6000,
+      "ahead": 12,
+      "doubled": 0,
+      "lost_everything": 305324,
+      "mean_stake": 294.0,
+      "mean_net": -258.0
+     },
+     {
+      "month": "2024-11",
+      "tickets_in_pool": 4000,
+      "ahead": 44941,
+      "doubled": 15,
+      "lost_everything": 724448,
+      "mean_stake": 428.0,
+      "mean_net": -227.0
+     },
+     {
+      "month": "2024-12",
+      "tickets_in_pool": 4000,
+      "ahead": 0,
+      "doubled": 0,
+      "lost_everything": 127159,
+      "mean_stake": 268.0,
+      "mean_net": -275.0
+     },
+     {
+      "month": "2025-01",
+      "tickets_in_pool": 4000,
+      "ahead": 10089,
+      "doubled": 0,
+      "lost_everything": 619095,
+      "mean_stake": 505.0,
+      "mean_net": -335.0
+     },
+     {
+      "month": "2025-02",
+      "tickets_in_pool": 4000,
+      "ahead": 18127,
+      "doubled": 214,
+      "lost_everything": 471165,
+      "mean_stake": 628.0,
+      "mean_net": -472.0
+     },
+     {
+      "month": "2025-03",
+      "tickets_in_pool": 4000,
+      "ahead": 10658,
+      "doubled": 11,
+      "lost_everything": 647286,
+      "mean_stake": 768.0,
+      "mean_net": -605.0
+     },
+     {
+      "month": "2025-04",
+      "tickets_in_pool": 5933,
+      "ahead": 392892,
+      "doubled": 275283,
+      "lost_everything": 194324,
+      "mean_stake": 620.0,
+      "mean_net": -25.0
+     },
+     {
+      "month": "2025-05",
+      "tickets_in_pool": 4000,
+      "ahead": 40537,
+      "doubled": 28550,
+      "lost_everything": 959460,
+      "mean_stake": 579.0,
+      "mean_net": -476.0
+     },
+     {
+      "month": "2025-06",
+      "tickets_in_pool": 4000,
+      "ahead": 240118,
+      "doubled": 506,
+      "lost_everything": 457500,
+      "mean_stake": 763.0,
+      "mean_net": -303.0
+     },
+     {
+      "month": "2025-07",
+      "tickets_in_pool": 4000,
+      "ahead": 0,
+      "doubled": 0,
+      "lost_everything": 945254,
+      "mean_stake": 515.0,
+      "mean_net": -480.0
+     },
+     {
+      "month": "2025-08",
+      "tickets_in_pool": 4000,
+      "ahead": 27525,
+      "doubled": 0,
+      "lost_everything": 597993,
+      "mean_stake": 916.0,
+      "mean_net": -719.0
+     },
+     {
+      "month": "2025-09",
+      "tickets_in_pool": 6000,
+      "ahead": 0,
+      "doubled": 0,
+      "lost_everything": 1000000,
+      "mean_stake": 478.0,
+      "mean_net": -478.0
+     },
+     {
+      "month": "2025-10",
+      "tickets_in_pool": 4000,
+      "ahead": 160476,
+      "doubled": 14375,
+      "lost_everything": 344919,
+      "mean_stake": 660.0,
+      "mean_net": -300.0
+     },
+     {
+      "month": "2025-11",
+      "tickets_in_pool": 4000,
+      "ahead": 14,
+      "doubled": 0,
+      "lost_everything": 476293,
+      "mean_stake": 1079.0,
+      "mean_net": -775.0
+     },
+     {
+      "month": "2025-12",
+      "tickets_in_pool": 4000,
+      "ahead": 216888,
+      "doubled": 0,
+      "lost_everything": 725372,
+      "mean_stake": 974.0,
+      "mean_net": -453.0
+     },
+     {
+      "month": "2026-01",
+      "tickets_in_pool": 8000,
+      "ahead": 269635,
+      "doubled": 164153,
+      "lost_everything": 719840,
+      "mean_stake": 521.0,
+      "mean_net": -99.0
+     },
+     {
+      "month": "2026-02",
+      "tickets_in_pool": 8000,
+      "ahead": 263856,
+      "doubled": 36399,
+      "lost_everything": 659908,
+      "mean_stake": 646.0,
+      "mean_net": -254.0
+     },
+     {
+      "month": "2026-03",
+      "tickets_in_pool": 10000,
+      "ahead": 122884,
+      "doubled": 26203,
+      "lost_everything": 773532,
+      "mean_stake": 645.0,
+      "mean_net": -386.0
+     },
+     {
+      "month": "2026-04",
+      "tickets_in_pool": 8000,
+      "ahead": 19045,
+      "doubled": 0,
+      "lost_everything": 658875,
+      "mean_stake": 770.0,
+      "mean_net": -614.0
+     },
+     {
+      "month": "2026-05",
+      "tickets_in_pool": 8000,
+      "ahead": 14080,
+      "doubled": 0,
+      "lost_everything": 980031,
+      "mean_stake": 693.0,
+      "mean_net": -667.0
+     },
+     {
+      "month": "2026-06",
+      "tickets_in_pool": 10000,
+      "ahead": 189125,
+      "doubled": 48641,
+      "lost_everything": 631472,
+      "mean_stake": 869.0,
+      "mean_net": -337.0
+     },
+     {
+      "month": "2026-07",
+      "tickets_in_pool": 8000,
+      "ahead": 35845,
+      "doubled": 0,
+      "lost_everything": 423820,
+      "mean_stake": 797.0,
+      "mean_net": -592.0
+     }
+    ]
+   },
+   "fv_guard": {
+    "at_or_below_fair_value": {
+     "tickets": 14612,
+     "share_pct": 14.58,
+     "mean_net": -110.29,
+     "pct_worthless": 82.66
+    },
+    "above_fair_value": {
+     "tickets": 85609,
+     "share_pct": 85.42,
+     "mean_net": -104.47,
+     "pct_worthless": 89.62
+    }
+   }
+  },
+  "R-ATM": {
+   "dates_with_a_ticket": 72,
+   "eligible_tickets": 3742,
+   "pairs_per_date": {
+    "mean": 52.0,
+    "min": 51,
+    "max": 52
+   },
+   "variants": {
+    "1x/hold": {
+     "per_ticket": {
+      "tickets": 143921,
+      "mean_net": -78.66,
+      "median_net": -72.37,
+      "pct_worthless": 49.88,
+      "pct_sold_early": 0.0,
+      "pct_2x": 4.22,
+      "pct_5x": 0.59,
+      "pct_10x": 0.22,
+      "mean_outlay": 577.42,
+      "mean_proceeds": 498.76
+     },
+     "per_run": {
+      "total_5": -11666.0,
+      "total_50": -5685.0,
+      "total_95": 623.0,
+      "p_total_positive": 0.069,
+      "mean_total": -5660.0
+     },
+     "not_filled_pct": 0.055,
+     "by_year": {
+      "2024": {
+       "tickets": 32000,
+       "mean_net": -55.53,
+       "median_net": -53.12,
+       "pct_worthless": 50.12,
+       "pct_sold_early": 0.0,
+       "pct_2x": 2.74,
+       "pct_5x": 0.35,
+       "pct_10x": 0.0,
+       "mean_outlay": 179.71,
+       "mean_proceeds": 124.18
+      },
+      "2025": {
+       "tickets": 51921,
+       "mean_net": -117.36,
+       "median_net": -103.36,
+       "pct_worthless": 49.6,
+       "pct_sold_early": 0.0,
+       "pct_2x": 4.23,
+       "pct_5x": 1.04,
+       "pct_10x": 0.6,
+       "mean_outlay": 619.79,
+       "mean_proceeds": 502.43
+      },
+      "2026": {
+       "tickets": 60000,
+       "mean_net": -57.5,
+       "median_net": -69.12,
+       "pct_worthless": 49.98,
+       "pct_sold_early": 0.0,
+       "pct_2x": 5.0,
+       "pct_5x": 0.32,
+       "pct_10x": 0.0,
+       "mean_outlay": 752.85,
+       "mean_proceeds": 695.36
+      }
+     },
+     "by_clock": {
+      "15:00-15:09": {
+       "tickets": 55757,
+       "mean_net": -80.8,
+       "median_net": -125.43,
+       "pct_worthless": 49.89,
+       "pct_sold_early": 0.0,
+       "pct_2x": 8.15,
+       "pct_5x": 0.92,
+       "pct_10x": 0.3,
+       "mean_outlay": 640.16,
+       "mean_proceeds": 559.35
+      },
+      "15:10-15:19": {
+       "tickets": 55067,
+       "mean_net": -81.32,
+       "median_net": -68.62,
+       "pct_worthless": 49.85,
+       "pct_sold_early": 0.0,
+       "pct_2x": 2.7,
+       "pct_5x": 0.61,
+       "pct_10x": 0.27,
+       "mean_outlay": 517.48,
+       "mean_proceeds": 436.16
+      },
+      "15:20-15:25": {
+       "tickets": 33097,
+       "mean_net": -70.61,
+       "median_net": -52.86,
+       "pct_worthless": 49.9,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.13,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 571.44,
+       "mean_proceeds": 500.82
+      }
+     },
+     "by_settlement": {
+      "in_the_money": {
+       "tickets": 72140,
+       "mean_net": 18.88,
+       "median_net": -62.27,
+       "pct_worthless": 0.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 8.42,
+       "pct_5x": 1.17,
+       "pct_10x": 0.43,
+       "mean_outlay": 976.16,
+       "mean_proceeds": 995.04
+      },
+      "worthless_or_otm": {
+       "tickets": 71781,
+       "mean_net": -176.68,
+       "median_net": -78.87,
+       "pct_worthless": 100.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.0,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 176.68,
+       "mean_proceeds": 0.0
+      }
+     },
+     "test": {
+      "dates": 72,
+      "mean": -78.598,
+      "ci95": [
+       -107.507,
+       -48.403
+      ],
+      "p_mean_ge_0": 0.0,
+      "loses_at_05": true
+     }
+    },
+    "1x/two_x": {
+     "per_ticket": {
+      "tickets": 143921,
+      "mean_net": -76.47,
+      "median_net": -68.62,
+      "pct_worthless": 48.21,
+      "pct_sold_early": 9.24,
+      "pct_2x": 4.25,
+      "pct_5x": 0.08,
+      "pct_10x": 0.0,
+      "mean_outlay": 577.42,
+      "mean_proceeds": 500.94
+     },
+     "per_run": {
+      "total_5": -11479.0,
+      "total_50": -5530.0,
+      "total_95": 615.0,
+      "p_total_positive": 0.068,
+      "mean_total": -5503.0
+     },
+     "not_filled_pct": 0.055,
+     "by_year": {
+      "2024": {
+       "tickets": 32000,
+       "mean_net": -58.91,
+       "median_net": -51.11,
+       "pct_worthless": 48.33,
+       "pct_sold_early": 8.57,
+       "pct_2x": 0.9,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 179.71,
+       "mean_proceeds": 120.8
+      },
+      "2025": {
+       "tickets": 51921,
+       "mean_net": -116.16,
+       "median_net": -98.63,
+       "pct_worthless": 48.28,
+       "pct_sold_early": 8.63,
+       "pct_2x": 5.0,
+       "pct_5x": 0.08,
+       "pct_10x": 0.0,
+       "mean_outlay": 619.79,
+       "mean_proceeds": 503.63
+      },
+      "2026": {
+       "tickets": 60000,
+       "mean_net": -51.49,
+       "median_net": -65.87,
+       "pct_worthless": 48.08,
+       "pct_sold_early": 10.13,
+       "pct_2x": 5.39,
+       "pct_5x": 0.12,
+       "pct_10x": 0.0,
+       "mean_outlay": 752.85,
+       "mean_proceeds": 701.36
+      }
+     },
+     "by_clock": {
+      "15:00-15:09": {
+       "tickets": 55757,
+       "mean_net": -71.0,
+       "median_net": -117.89,
+       "pct_worthless": 47.65,
+       "pct_sold_early": 16.95,
+       "pct_2x": 8.53,
+       "pct_5x": 0.21,
+       "pct_10x": 0.0,
+       "mean_outlay": 640.16,
+       "mean_proceeds": 569.16
+      },
+      "15:10-15:19": {
+       "tickets": 55067,
+       "mean_net": -85.64,
+       "median_net": -65.87,
+       "pct_worthless": 47.86,
+       "pct_sold_early": 6.38,
+       "pct_2x": 2.42,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 517.48,
+       "mean_proceeds": 431.84
+      },
+      "15:20-15:25": {
+       "tickets": 33097,
+       "mean_net": -70.44,
+       "median_net": -52.86,
+       "pct_worthless": 49.73,
+       "pct_sold_early": 1.0,
+       "pct_2x": 0.08,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 571.44,
+       "mean_proceeds": 501.0
+      }
+     },
+     "by_settlement": {
+      "in_the_money": {
+       "tickets": 61239,
+       "mean_net": -101.12,
+       "median_net": -91.37,
+       "pct_worthless": 0.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.0,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 1051.13,
+       "mean_proceeds": 950.02
+      },
+      "worthless_or_otm": {
+       "tickets": 69383,
+       "mean_net": -177.32,
+       "median_net": -76.12,
+       "pct_worthless": 100.0,
+       "pct_sold_early": 0.0,
+       "pct_2x": 0.0,
+       "pct_5x": 0.0,
+       "pct_10x": 0.0,
+       "mean_outlay": 177.32,
+       "mean_proceeds": 0.0
+      },
+      "sold_early": {
+       "tickets": 13299,
+       "mean_net": 563.18,
+       "median_net": 322.05,
+       "pct_worthless": 0.0,
+       "pct_sold_early": 100.0,
+       "pct_2x": 46.01,
+       "pct_5x": 0.87,
+       "pct_10x": 0.0,
+       "mean_outlay": 483.4,
+       "mean_proceeds": 1046.58
+      }
+     },
+     "test": {
+      "dates": 72,
+      "mean": -76.506,
+      "ci95": [
+       -102.653,
+       -49.158
+      ],
+      "p_mean_ge_0": 0.0,
+      "loses_at_05": true
+     }
+    },
+    "2x/hold": {
+     "per_ticket": {
+      "tickets": 143921,
+      "mean_net": -96.58,
+      "median_net": -91.13,
+      "pct_worthless": 49.88,
+      "pct_sold_early": 0.0,
+      "pct_2x": 3.76,
+      "pct_5x": 0.53,
+      "pct_10x": 0.11,
+      "mean_outlay": 595.34,
+      "mean_proceeds": 498.76
+     },
+     "per_run": {
+      "total_5": -12957.0,
+      "total_50": -6976.0,
+      "total_95": -667.0,
+      "p_total_positive": 0.0355,
+      "mean_total": -6950.0
+     },
+     "not_filled_pct": 0.055
+    },
+    "2x/two_x": {
+     "per_ticket": {
+      "tickets": 143921,
+      "mean_net": -95.13,
+      "median_net": -87.38,
+      "pct_worthless": 48.87,
+      "pct_sold_early": 7.86,
+      "pct_2x": 4.01,
+      "pct_5x": 0.05,
+      "pct_10x": 0.0,
+      "mean_outlay": 595.34,
+      "mean_proceeds": 500.21
+     },
+     "per_run": {
+      "total_5": -12663.0,
+      "total_50": -6793.0,
+      "total_95": -808.0,
+      "p_total_positive": 0.0275,
+      "mean_total": -6846.0
+     },
+     "not_filled_pct": 0.055
+    },
+    "4x/hold": {
+     "per_ticket": {
+      "tickets": 143921,
+      "mean_net": -132.42,
+      "median_net": -128.65,
+      "pct_worthless": 49.88,
+      "pct_sold_early": 0.0,
+      "pct_2x": 3.27,
+      "pct_5x": 0.48,
+      "pct_10x": 0.0,
+      "mean_outlay": 631.18,
+      "mean_proceeds": 498.76
+     },
+     "per_run": {
+      "total_5": -15538.0,
+      "total_50": -9554.0,
+      "total_95": -3248.0,
+      "p_total_positive": 0.0085,
+      "mean_total": -9529.0
+     },
+     "not_filled_pct": 0.055
+    },
+    "4x/two_x": {
+     "per_ticket": {
+      "tickets": 143921,
+      "mean_net": -132.22,
+      "median_net": -127.65,
+      "pct_worthless": 49.5,
+      "pct_sold_early": 5.81,
+      "pct_2x": 3.13,
+      "pct_5x": 0.03,
+      "pct_10x": 0.0,
+      "mean_outlay": 631.18,
+      "mean_proceeds": 498.96
+     },
+     "per_run": {
+      "total_5": -15292.0,
+      "total_50": -9531.0,
+      "total_95": -3552.0,
+      "p_total_positive": 0.0065,
+      "mean_total": -9515.0
+     },
+     "not_filled_pct": 0.055
+    }
+   },
+   "players": {
+    "players_per_month": 1000000,
+    "tickets_per_player": 4,
+    "total": {
+     "players": 27000000,
+     "ahead": 6492923,
+     "doubled": 414619,
+     "lost_all": 1672787,
+     "pct_ahead": 24.05,
+     "pct_doubled": 1.536,
+     "pct_lost_everything": 6.2
+    },
+    "months": [
+     {
+      "month": "2024-05",
+      "tickets_in_pool": 2000,
+      "ahead": 171513,
+      "doubled": 1986,
+      "lost_everything": 63855,
+      "mean_stake": 1194.0,
+      "mean_net": -356.0
+     },
+     {
+      "month": "2024-06",
+      "tickets_in_pool": 4000,
+      "ahead": 128314,
+      "doubled": 0,
+      "lost_everything": 59496,
+      "mean_stake": 883.0,
+      "mean_net": -420.0
+     },
+     {
+      "month": "2024-07",
+      "tickets_in_pool": 4000,
+      "ahead": 153476,
+      "doubled": 0,
+      "lost_everything": 64042,
+      "mean_stake": 814.0,
+      "mean_net": -142.0
+     },
+     {
+      "month": "2024-08",
+      "tickets_in_pool": 4000,
+      "ahead": 396666,
+      "doubled": 57484,
+      "lost_everything": 62190,
+      "mean_stake": 828.0,
+      "mean_net": 29.0
+     },
+     {
+      "month": "2024-09",
+      "tickets_in_pool": 4000,
+      "ahead": 293120,
+      "doubled": 106,
+      "lost_everything": 63959,
+      "mean_stake": 621.0,
+      "mean_net": -79.0
+     },
+     {
+      "month": "2024-10",
+      "tickets_in_pool": 6000,
+      "ahead": 6,
+      "doubled": 0,
+      "lost_everything": 67391,
+      "mean_stake": 416.0,
+      "mean_net": -374.0
+     },
+     {
+      "month": "2024-11",
+      "tickets_in_pool": 4000,
+      "ahead": 342744,
+      "doubled": 8953,
+      "lost_everything": 64460,
+      "mean_stake": 1111.0,
+      "mean_net": -143.0
+     },
+     {
+      "month": "2024-12",
+      "tickets_in_pool": 4000,
+      "ahead": 0,
+      "doubled": 0,
+      "lost_everything": 58536,
+      "mean_stake": 272.0,
+      "mean_net": -282.0
+     },
+     {
+      "month": "2025-01",
+      "tickets_in_pool": 4000,
+      "ahead": 487718,
+      "doubled": 0,
+      "lost_everything": 58531,
+      "mean_stake": 2359.0,
+      "mean_net": 26.0
+     },
+     {
+      "month": "2025-02",
+      "tickets_in_pool": 4000,
+      "ahead": 65002,
+      "doubled": 203,
+      "lost_everything": 59713,
+      "mean_stake": 1832.0,
+      "mean_net": -625.0
+     },
+     {
+      "month": "2025-03",
+      "tickets_in_pool": 4000,
+      "ahead": 216375,
+      "doubled": 2290,
+      "lost_everything": 66556,
+      "mean_stake": 1351.0,
+      "mean_net": -317.0
+     },
+     {
+      "month": "2025-04",
+      "tickets_in_pool": 5921,
+      "ahead": 364830,
+      "doubled": 175764,
+      "lost_everything": 53178,
+      "mean_stake": 1972.0,
+      "mean_net": -164.0
+     },
+     {
+      "month": "2025-05",
+      "tickets_in_pool": 4000,
+      "ahead": 373629,
+      "doubled": 21024,
+      "lost_everything": 62729,
+      "mean_stake": 3541.0,
+      "mean_net": -320.0
+     },
+     {
+      "month": "2025-06",
+      "tickets_in_pool": 4000,
+      "ahead": 98839,
+      "doubled": 173,
+      "lost_everything": 60317,
+      "mean_stake": 2240.0,
+      "mean_net": -912.0
+     },
+     {
+      "month": "2025-07",
+      "tickets_in_pool": 4000,
+      "ahead": 0,
+      "doubled": 0,
+      "lost_everything": 54430,
+      "mean_stake": 2697.0,
+      "mean_net": -1399.0
+     },
+     {
+      "month": "2025-08",
+      "tickets_in_pool": 4000,
+      "ahead": 278978,
+      "doubled": 12813,
+      "lost_everything": 62914,
+      "mean_stake": 2840.0,
+      "mean_net": -330.0
+     },
+     {
+      "month": "2025-09",
+      "tickets_in_pool": 6000,
+      "ahead": 291184,
+      "doubled": 0,
+      "lost_everything": 64289,
+      "mean_stake": 2816.0,
+      "mean_net": -268.0
+     },
+     {
+      "month": "2025-10",
+      "tickets_in_pool": 4000,
+      "ahead": 303531,
+      "doubled": 226,
+      "lost_everything": 65396,
+      "mean_stake": 2441.0,
+      "mean_net": -282.0
+     },
+     {
+      "month": "2025-11",
+      "tickets_in_pool": 4000,
+      "ahead": 38325,
+      "doubled": 0,
+      "lost_everything": 69501,
+      "mean_stake": 2628.0,
+      "mean_net": -858.0
+     },
+     {
+      "month": "2025-12",
+      "tickets_in_pool": 4000,
+      "ahead": 113654,
+      "doubled": 1418,
+      "lost_everything": 54383,
+      "mean_stake": 3107.0,
+      "mean_net": -434.0
+     },
+     {
+      "month": "2026-01",
+      "tickets_in_pool": 8000,
+      "ahead": 451512,
+      "doubled": 77615,
+      "lost_everything": 64734,
+      "mean_stake": 3354.0,
+      "mean_net": 232.0
+     },
+     {
+      "month": "2026-02",
+      "tickets_in_pool": 8000,
+      "ahead": 378997,
+      "doubled": 7523,
+      "lost_everything": 58945,
+      "mean_stake": 3272.0,
+      "mean_net": -168.0
+     },
+     {
+      "month": "2026-03",
+      "tickets_in_pool": 10000,
+      "ahead": 325532,
+      "doubled": 9844,
+      "lost_everything": 61558,
+      "mean_stake": 3521.0,
+      "mean_net": -398.0
+     },
+     {
+      "month": "2026-04",
+      "tickets_in_pool": 8000,
+      "ahead": 213431,
+      "doubled": 1,
+      "lost_everything": 63265,
+      "mean_stake": 3321.0,
+      "mean_net": -475.0
+     },
+     {
+      "month": "2026-05",
+      "tickets_in_pool": 8000,
+      "ahead": 380640,
+      "doubled": 1251,
+      "lost_everything": 60773,
+      "mean_stake": 2947.0,
+      "mean_net": -137.0
+     },
+     {
+      "month": "2026-06",
+      "tickets_in_pool": 10000,
+      "ahead": 327287,
+      "doubled": 15564,
+      "lost_everything": 61648,
+      "mean_stake": 2450.0,
+      "mean_net": -226.0
+     },
+     {
+      "month": "2026-07",
+      "tickets_in_pool": 8000,
+      "ahead": 297620,
+      "doubled": 20381,
+      "lost_everything": 65998,
+      "mean_stake": 2217.0,
+      "mean_net": -398.0
+     }
+    ]
+   },
+   "fv_guard": {
+    "at_or_below_fair_value": {
+     "tickets": 30317,
+     "share_pct": 28.18,
+     "mean_net": -44.81,
+     "pct_worthless": 31.72
+    },
+    "above_fair_value": {
+     "tickets": 77271,
+     "share_pct": 71.82,
+     "mean_net": -100.35,
+     "pct_worthless": 56.98
+    }
+   }
+  }
+ }
+}

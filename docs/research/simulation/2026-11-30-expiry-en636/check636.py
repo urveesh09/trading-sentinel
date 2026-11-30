@@ -6,6 +6,7 @@ tables paisa by paisa.
 
     python -B check636.py tickets <tickets636.json> <out.json>
     python -B check636.py gate <gate637.json> <out.json>             (EN637 fit and gate, independent code)
+    python -B check636.py expect <tickets636.json> <results636.json> <out.json>   (exact expectation of the draws)
 """
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
 from math import erf, exp, pi, sqrt
@@ -281,8 +282,55 @@ def check_gate(gate_path, out_path):
     print("gate rebuild agrees:", result["agrees"], "max difference", max(compare.values()), year)
 
 
+def check_expectation(tickets_path, results_path, out_path):
+    """The seeded draws against their exact expectation, from the ticket table by plain arithmetic.
+
+    A date's expected ticket result = mean over its (clock, side) pairs of the mean over the pair's fillable
+    tickets; the 144,000 draws give every date the same weight, so the overall expectation is the mean over
+    dates. Standard error is bounded with the pooled standard deviation (a conservative bound).
+    """
+    out_path = Path(out_path)
+    if out_path.exists():
+        raise FileExistsError(out_path)
+    data = json.loads(Path(tickets_path).read_text(encoding="utf-8"))
+    results = json.loads(Path(results_path).read_text(encoding="utf-8"))
+    report, ok = {}, True
+    for arm, flag in (("R-CHEAP", "cheap"), ("R-ATM", "atm")):
+        for variant in ("1x/hold", "1x/two_x"):
+            per_date, worthless, values = [], [], []
+            for dd in data["dates"]:
+                pairs = {}
+                for x in dd["tickets"]:
+                    if x[flag] and x["runs"]["1x/hold"]["filled"]:
+                        pairs.setdefault((x["t"], x["right"]), []).append(x["runs"][variant])
+                if not pairs:
+                    continue
+                means, w = [], []
+                for runs in pairs.values():
+                    means.append(sum(r["net"] for r in runs) / len(runs) / 100)
+                    w.append(sum(r["out"] == "SETTLE" and r["out_gross"] == 0 for r in runs) / len(runs))
+                    values.extend(r["net"] / 100 for r in runs)
+                per_date.append(sum(means) / len(means))
+                worthless.append(100 * sum(w) / len(w))
+            exact = sum(per_date) / len(per_date)
+            sd = statistics.pstdev(values)
+            n = results["n_runs"] * len(per_date)
+            sim = results["arms"][arm]["variants"][variant]["per_ticket"]
+            sim_w = sim["pct_worthless"]
+            exact_w = sum(worthless) / len(worthless)
+            row = dict(exact_mean=round(exact, 3), simulated_mean=sim["mean_net"], tolerance=round(4 * sd / sqrt(n) + .01, 3),
+                       exact_pct_worthless=round(exact_w, 2), simulated_pct_worthless=sim_w)
+            row["agrees"] = abs(exact - sim["mean_net"]) <= row["tolerance"] and abs(exact_w - sim_w) <= 0.5
+            ok &= row["agrees"]
+            report[f"{arm} {variant}"] = row
+    out_path.write_text(json.dumps(dict(agrees=bool(ok), arms=report), indent=1) + "\n", encoding="utf-8", newline="\n")
+    print("expectation check agrees:", ok, {k: (v["exact_mean"], v["simulated_mean"]) for k, v in report.items()})
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "gate":
+    if sys.argv[1] == "expect":
+        check_expectation(sys.argv[2], sys.argv[3], sys.argv[4])
+    elif sys.argv[1] == "gate":
         check_gate(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "tickets":
         check_tickets(sys.argv[2], sys.argv[3])
