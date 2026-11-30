@@ -1,0 +1,3851 @@
+{
+  "days": {
+    "2025-07-29": {
+      "added_only": [
+        47940,
+        49200,
+        52020
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47940": "USABLE",
+        "49200": "USABLE",
+        "52020": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47940,
+          "k0": 81000.0,
+          "k0_before": 81000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 243,
+          "spot": 81021.46,
+          "strike": 81000.0,
+          "symbol": "SENSEX-2025-07-29-81000-PE",
+          "u": 80998.05,
+          "u_before": 81009.05
+        },
+        {
+          "clock": 49200,
+          "k0": 81100.0,
+          "k0_before": 81100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 264,
+          "spot": 81115.63,
+          "strike": 81100.0,
+          "symbol": "SENSEX-2025-07-29-81100-PE",
+          "u": 81096.05,
+          "u_before": 81100.75
+        },
+        {
+          "clock": 52020,
+          "k0": 81300.0,
+          "k0_before": 81300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 311,
+          "spot": 81302.25,
+          "strike": 81300.0,
+          "symbol": "SENSEX-2025-07-29-81300-PE",
+          "u": 81295.25,
+          "u_before": 81310.7
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2025-08-05": {
+      "added_only": [
+        48660,
+        51120
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48660": "USABLE",
+        "51120": "USABLE"
+      },
+      "cross13_cues": 0,
+      "cues": [
+        {
+          "clock": 48660,
+          "k0": 80600.0,
+          "k0_before": 80600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 255,
+          "spot": 80607.0,
+          "strike": 80600.0,
+          "symbol": "SENSEX-2025-08-05-80600-PE",
+          "u": 80592.8,
+          "u_before": 80619.45
+        },
+        {
+          "clock": 51120,
+          "k0": 80600.0,
+          "k0_before": 80600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 296,
+          "spot": 80586.35,
+          "strike": 80600.0,
+          "symbol": "SENSEX-2025-08-05-80600-CE",
+          "u": 80607.45,
+          "u_before": 80595.85
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2025-08-12": {
+      "added_only": [
+        46980,
+        50280,
+        52620,
+        53820
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46980": "USABLE",
+        "50280": "USABLE",
+        "52620": "USABLE",
+        "53820": "USABLE"
+      },
+      "cross13_cues": 0,
+      "cues": [
+        {
+          "clock": 46980,
+          "k0": 80600.0,
+          "k0_before": 80600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 227,
+          "spot": 80648.85,
+          "strike": 80700.0,
+          "symbol": "SENSEX-2025-08-12-80700-CE",
+          "u": 80701.1,
+          "u_before": 80656.9
+        },
+        {
+          "clock": 50280,
+          "k0": 80500.0,
+          "k0_before": 80500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 282,
+          "spot": 80545.49,
+          "strike": 80600.0,
+          "symbol": "SENSEX-2025-08-12-80600-CE",
+          "u": 80604.2,
+          "u_before": 80559.59999999999
+        },
+        {
+          "clock": 52620,
+          "k0": 80400.0,
+          "k0_before": 80300.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 321,
+          "spot": 80362.69,
+          "strike": 80400.0,
+          "symbol": "SENSEX-2025-08-12-80400-CE",
+          "u": 80408.75,
+          "u_before": 80386.35
+        },
+        {
+          "clock": 53820,
+          "k0": 80300.0,
+          "k0_before": 80300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 341,
+          "spot": 80273.66,
+          "strike": 80300.0,
+          "symbol": "SENSEX-2025-08-12-80300-CE",
+          "u": 80324.35,
+          "u_before": 80293.3
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 5
+    },
+    "2025-08-19": {
+      "added_only": [
+        49440,
+        51000
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49440": "USABLE",
+        "50820": "USABLE",
+        "51000": "USABLE",
+        "53100": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 49440,
+          "k0": 81600.0,
+          "k0_before": 81600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 268,
+          "spot": 81585.89,
+          "strike": 81600.0,
+          "symbol": "SENSEX-2025-08-19-81600-CE",
+          "u": 81608.45,
+          "u_before": 81599.7
+        },
+        {
+          "clock": 50820,
+          "k0": 81500.0,
+          "k0_before": 81500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 291,
+          "spot": 81501.34,
+          "strike": 81500.0,
+          "symbol": "SENSEX-2025-08-19-81500-PE",
+          "u": 81491.0,
+          "u_before": 81516.95
+        },
+        {
+          "clock": 51000,
+          "k0": 81500.0,
+          "k0_before": 81500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 294,
+          "spot": 81497.33,
+          "strike": 81500.0,
+          "symbol": "SENSEX-2025-08-19-81500-CE",
+          "u": 81509.4,
+          "u_before": 81497.04999999999
+        },
+        {
+          "clock": 53100,
+          "k0": 81600.0,
+          "k0_before": 81600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 329,
+          "spot": 81620.03,
+          "strike": 81600.0,
+          "symbol": "SENSEX-2025-08-19-81600-PE",
+          "u": 81595.54999999999,
+          "u_before": 81626.6
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2025-08-26": {
+      "added_only": [
+        51540
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48540": "USABLE",
+        "51540": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 48540,
+          "k0": 81100.0,
+          "k0_before": 81100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 253,
+          "spot": 81103.19,
+          "strike": 81100.0,
+          "symbol": "SENSEX-2025-08-26-81100-PE",
+          "u": 81099.05,
+          "u_before": 81101.59999999999
+        },
+        {
+          "clock": 51540,
+          "k0": 81000.0,
+          "k0_before": 81000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 303,
+          "spot": 80968.61,
+          "strike": 81000.0,
+          "symbol": "SENSEX-2025-08-26-81000-CE",
+          "u": 81005.35,
+          "u_before": 80992.45
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2025-09-04": {
+      "added_only": [
+        50040,
+        51480,
+        52140
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48240": "USABLE",
+        "50040": "USABLE",
+        "51480": "USABLE",
+        "52140": "USABLE"
+      },
+      "cross13_cues": 4,
+      "cues": [
+        {
+          "clock": 48240,
+          "k0": 81000.0,
+          "k0_before": 81000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 248,
+          "spot": 80972.64,
+          "strike": 81000.0,
+          "symbol": "SENSEX-2025-09-04-81000-CE",
+          "u": 81007.35,
+          "u_before": 80990.04999999999
+        },
+        {
+          "clock": 50040,
+          "k0": 80900.0,
+          "k0_before": 80900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 278,
+          "spot": 80874.33,
+          "strike": 80900.0,
+          "symbol": "SENSEX-2025-09-04-80900-CE",
+          "u": 80903.59999999999,
+          "u_before": 80890.45
+        },
+        {
+          "clock": 51480,
+          "k0": 80800.0,
+          "k0_before": 80800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 302,
+          "spot": 80797.78,
+          "strike": 80800.0,
+          "symbol": "SENSEX-2025-09-04-80800-CE",
+          "u": 80816.55,
+          "u_before": 80770.15
+        },
+        {
+          "clock": 52140,
+          "k0": 80700.0,
+          "k0_before": 80700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 313,
+          "spot": 80683.07,
+          "strike": 80700.0,
+          "symbol": "SENSEX-2025-09-04-80700-CE",
+          "u": 80715.65000000001,
+          "u_before": 80698.95
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2025-09-11": {
+      "added_only": [
+        49560
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49560": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 49560,
+          "k0": 81600.0,
+          "k0_before": 81600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 270,
+          "spot": 81593.53,
+          "strike": 81600.0,
+          "symbol": "SENSEX-2025-09-11-81600-CE",
+          "u": 81608.25,
+          "u_before": 81570.6
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2025-09-18": {
+      "added_only": [
+        48840,
+        52380
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48840": "USABLE",
+        "52380": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 48840,
+          "k0": 82900.0,
+          "k0_before": 82800.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 258,
+          "spot": 82876.25,
+          "strike": 82900.0,
+          "symbol": "SENSEX-2025-09-18-82900-CE",
+          "u": 82916.8,
+          "u_before": 82894.35
+        },
+        {
+          "clock": 52380,
+          "k0": 82800.0,
+          "k0_before": 82800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 317,
+          "spot": 82782.75,
+          "strike": 82800.0,
+          "symbol": "SENSEX-2025-09-18-82800-CE",
+          "u": 82801.8,
+          "u_before": 82798.09999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2025-09-25": {
+      "added_only": [
+        47220,
+        52740
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47220": "USABLE",
+        "50400": "USABLE",
+        "52740": "USABLE"
+      },
+      "cross13_cues": 4,
+      "cues": [
+        {
+          "clock": 47220,
+          "k0": 81600.0,
+          "k0_before": 81500.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 231,
+          "spot": 81565.07,
+          "strike": 81600.0,
+          "symbol": "SENSEX-2025-09-25-81600-CE",
+          "u": 81602.25,
+          "u_before": 81597.34999999999
+        },
+        {
+          "clock": 50400,
+          "k0": 81500.0,
+          "k0_before": 81400.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 284,
+          "spot": 81479.15,
+          "strike": 81500.0,
+          "symbol": "SENSEX-2025-09-25-81500-CE",
+          "u": 81504.09999999999,
+          "u_before": 81498.1
+        },
+        {
+          "clock": 52740,
+          "k0": 81400.0,
+          "k0_before": 81300.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 323,
+          "spot": 81383.79,
+          "strike": 81400.0,
+          "symbol": "SENSEX-2025-09-25-81400-CE",
+          "u": 81418.15000000001,
+          "u_before": 81382.0
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2025-10-01": {
+      "added_only": [
+        47640,
+        50940,
+        52560
+      ],
+      "availability_failures": [
+        52560
+      ],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47640": "USABLE",
+        "50940": "USABLE",
+        "52560": "USABLE"
+      },
+      "cross13_cues": 0,
+      "cues": [
+        {
+          "clock": 47640,
+          "k0": 80800.0,
+          "k0_before": 80800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 238,
+          "spot": 80790.67,
+          "strike": 80800.0,
+          "symbol": "SENSEX-2025-10-01-80800-CE",
+          "u": 80829.95,
+          "u_before": 80741.75
+        },
+        {
+          "clock": 50940,
+          "k0": 80900.0,
+          "k0_before": 80900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 293,
+          "spot": 80866.76,
+          "strike": 80900.0,
+          "symbol": "SENSEX-2025-10-01-80900-CE",
+          "u": 80902.55,
+          "u_before": 80895.59999999999
+        },
+        {
+          "clock": 52560,
+          "k0": 81000.0,
+          "k0_before": 81000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 320,
+          "spot": 80996.36,
+          "strike": 81000.0,
+          "symbol": "SENSEX-2025-10-01-81000-CE",
+          "u": 81009.6,
+          "u_before": 80996.4
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2025-10-09": {
+      "added_only": [
+        50100
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47100": "USABLE",
+        "50100": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47100,
+          "k0": 82000.0,
+          "k0_before": 82000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 229,
+          "spot": 81985.99,
+          "strike": 82000.0,
+          "symbol": "SENSEX-2025-10-09-82000-CE",
+          "u": 82008.9,
+          "u_before": 81985.5
+        },
+        {
+          "clock": 50100,
+          "k0": 82100.0,
+          "k0_before": 82000.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 279,
+          "spot": 82074.76,
+          "strike": 82100.0,
+          "symbol": "SENSEX-2025-10-09-82100-CE",
+          "u": 82111.5,
+          "u_before": 82087.95
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2025-10-16": {
+      "added_only": [
+        47280
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47280": "USABLE",
+        "50880": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 47280,
+          "k0": 83200.0,
+          "k0_before": 83200.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 232,
+          "spot": 83221.83,
+          "strike": 83200.0,
+          "symbol": "SENSEX-2025-10-16-83200-PE",
+          "u": 83189.55,
+          "u_before": 83214.05
+        },
+        {
+          "clock": 50880,
+          "k0": 83400.0,
+          "k0_before": 83400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 292,
+          "spot": 83380.86,
+          "strike": 83400.0,
+          "symbol": "SENSEX-2025-10-16-83400-CE",
+          "u": 83403.25,
+          "u_before": 83353.2
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2025-10-23": {
+      "added_only": [
+        49020,
+        50580,
+        52020,
+        52500,
+        52860
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49020": "USABLE",
+        "50040": "USABLE",
+        "50580": "USABLE",
+        "52020": "USABLE",
+        "52500": "USABLE",
+        "52860": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 49020,
+          "k0": 85000.0,
+          "k0_before": 85000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 261,
+          "spot": 84967.97,
+          "strike": 85000.0,
+          "symbol": "SENSEX-2025-10-23-85000-CE",
+          "u": 85002.5,
+          "u_before": 84998.85
+        },
+        {
+          "clock": 50040,
+          "k0": 85000.0,
+          "k0_before": 85100.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 278,
+          "spot": 85001.11,
+          "strike": 85000.0,
+          "symbol": "SENSEX-2025-10-23-85000-PE",
+          "u": 84999.84999999999,
+          "u_before": 85052.7
+        },
+        {
+          "clock": 50580,
+          "k0": 84900.0,
+          "k0_before": 84900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 287,
+          "spot": 84861.23,
+          "strike": 84900.0,
+          "symbol": "SENSEX-2025-10-23-84900-CE",
+          "u": 84902.85,
+          "u_before": 84879.65
+        },
+        {
+          "clock": 52020,
+          "k0": 84700.0,
+          "k0_before": 84700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 311,
+          "spot": 84705.27,
+          "strike": 84700.0,
+          "symbol": "SENSEX-2025-10-23-84700-PE",
+          "u": 84688.2,
+          "u_before": 84745.05
+        },
+        {
+          "clock": 52500,
+          "k0": 84700.0,
+          "k0_before": 84700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 319,
+          "spot": 84697.88,
+          "strike": 84700.0,
+          "symbol": "SENSEX-2025-10-23-84700-CE",
+          "u": 84702.34999999999,
+          "u_before": 84692.84999999999
+        },
+        {
+          "clock": 52860,
+          "k0": 84700.0,
+          "k0_before": 84700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 325,
+          "spot": 84745.52,
+          "strike": 84800.0,
+          "symbol": "SENSEX-2025-10-23-84800-CE",
+          "u": 84818.9,
+          "u_before": 84766.35
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 6
+    },
+    "2025-10-30": {
+      "added_only": [],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47700": "USABLE",
+        "50340": "USABLE"
+      },
+      "cross13_cues": 4,
+      "cues": [
+        {
+          "clock": 47700,
+          "k0": 84600.0,
+          "k0_before": 84600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 239,
+          "spot": 84566.93,
+          "strike": 84600.0,
+          "symbol": "SENSEX-2025-10-30-84600-CE",
+          "u": 84605.84999999999,
+          "u_before": 84591.75
+        },
+        {
+          "clock": 50340,
+          "k0": 84500.0,
+          "k0_before": 84400.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 283,
+          "spot": 84456.97,
+          "strike": 84500.0,
+          "symbol": "SENSEX-2025-10-30-84500-CE",
+          "u": 84510.40000000001,
+          "u_before": 84445.35
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2025-11-06": {
+      "added_only": [
+        51360,
+        53460
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "51360": "USABLE",
+        "53460": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 51360,
+          "k0": 83400.0,
+          "k0_before": 83500.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 300,
+          "spot": 83444.17,
+          "strike": 83400.0,
+          "symbol": "SENSEX-2025-11-06-83400-PE",
+          "u": 83383.5,
+          "u_before": 83413.25
+        },
+        {
+          "clock": 53460,
+          "k0": 83400.0,
+          "k0_before": 83400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 335,
+          "spot": 83382.01,
+          "strike": 83400.0,
+          "symbol": "SENSEX-2025-11-06-83400-CE",
+          "u": 83407.8,
+          "u_before": 83386.0
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2025-11-13": {
+      "added_only": [
+        48360,
+        53640
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48360": "USABLE",
+        "52500": "USABLE",
+        "53640": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 48360,
+          "k0": 84800.0,
+          "k0_before": 84900.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 250,
+          "spot": 84817.54,
+          "strike": 84800.0,
+          "symbol": "SENSEX-2025-11-13-84800-PE",
+          "u": 84799.25,
+          "u_before": 84855.2
+        },
+        {
+          "clock": 52500,
+          "k0": 84600.0,
+          "k0_before": 84600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 319,
+          "spot": 84605.89,
+          "strike": 84600.0,
+          "symbol": "SENSEX-2025-11-13-84600-PE",
+          "u": 84569.75,
+          "u_before": 84637.2
+        },
+        {
+          "clock": 53640,
+          "k0": 84500.0,
+          "k0_before": 84500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 338,
+          "spot": 84509.9,
+          "strike": 84500.0,
+          "symbol": "SENSEX-2025-11-13-84500-PE",
+          "u": 84483.34999999999,
+          "u_before": 84541.84999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2025-11-20": {
+      "added_only": [
+        52080
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49080": "USABLE",
+        "52080": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 49080,
+          "k0": 85700.0,
+          "k0_before": 85700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 262,
+          "spot": 85672.58,
+          "strike": 85700.0,
+          "symbol": "SENSEX-2025-11-20-85700-CE",
+          "u": 85702.45,
+          "u_before": 85688.84999999999
+        },
+        {
+          "clock": 52080,
+          "k0": 85700.0,
+          "k0_before": 85700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 312,
+          "spot": 85707.22,
+          "strike": 85700.0,
+          "symbol": "SENSEX-2025-11-20-85700-PE",
+          "u": 85691.65,
+          "u_before": 85719.4
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2025-11-27": {
+      "added_only": [
+        48420,
+        48540,
+        51960
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46860": "USABLE",
+        "48120": "USABLE",
+        "48420": "USABLE",
+        "48540": "USABLE",
+        "51960": "USABLE",
+        "52920": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 46860,
+          "k0": 85800.0,
+          "k0_before": 85800.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 225,
+          "spot": 85805.42,
+          "strike": 85800.0,
+          "symbol": "SENSEX-2025-11-27-85800-PE",
+          "u": 85783.79999999999,
+          "u_before": 85814.09999999999
+        },
+        {
+          "clock": 48120,
+          "k0": 85600.0,
+          "k0_before": 85700.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 246,
+          "spot": 85613.29,
+          "strike": 85600.0,
+          "symbol": "SENSEX-2025-11-27-85600-PE",
+          "u": 85590.84999999999,
+          "u_before": 85617.85
+        },
+        {
+          "clock": 48420,
+          "k0": 85500.0,
+          "k0_before": 85500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 251,
+          "spot": 85503.03,
+          "strike": 85500.0,
+          "symbol": "SENSEX-2025-11-27-85500-PE",
+          "u": 85488.95,
+          "u_before": 85510.3
+        },
+        {
+          "clock": 48540,
+          "k0": 85500.0,
+          "k0_before": 85500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 253,
+          "spot": 85495.55,
+          "strike": 85500.0,
+          "symbol": "SENSEX-2025-11-27-85500-CE",
+          "u": 85516.84999999999,
+          "u_before": 85491.59999999999
+        },
+        {
+          "clock": 51960,
+          "k0": 85700.0,
+          "k0_before": 85700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 310,
+          "spot": 85698.12,
+          "strike": 85700.0,
+          "symbol": "SENSEX-2025-11-27-85700-CE",
+          "u": 85735.25,
+          "u_before": 85668.45
+        },
+        {
+          "clock": 52920,
+          "k0": 85700.0,
+          "k0_before": 85700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 326,
+          "spot": 85712.53,
+          "strike": 85700.0,
+          "symbol": "SENSEX-2025-11-27-85700-PE",
+          "u": 85695.9,
+          "u_before": 85719.29999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2025-12-04": {
+      "added_only": [
+        48960
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48420": "USABLE",
+        "48960": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 48420,
+          "k0": 85200.0,
+          "k0_before": 85200.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 251,
+          "spot": 85179.28,
+          "strike": 85200.0,
+          "symbol": "SENSEX-2025-12-04-85200-CE",
+          "u": 85202.05,
+          "u_before": 85197.75
+        },
+        {
+          "clock": 48960,
+          "k0": 85100.0,
+          "k0_before": 85100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 260,
+          "spot": 85106.56,
+          "strike": 85100.0,
+          "symbol": "SENSEX-2025-12-04-85100-PE",
+          "u": 85094.05,
+          "u_before": 85122.54999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2025-12-11": {
+      "added_only": [
+        47760
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47760": "USABLE",
+        "47880": "USABLE",
+        "50340": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 47760,
+          "k0": 84700.0,
+          "k0_before": 84700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 240,
+          "spot": 84697.91,
+          "strike": 84700.0,
+          "symbol": "SENSEX-2025-12-11-84700-CE",
+          "u": 84712.25,
+          "u_before": 84670.54999999999
+        },
+        {
+          "clock": 47880,
+          "k0": 84700.0,
+          "k0_before": 84700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 242,
+          "spot": 84711.67,
+          "strike": 84700.0,
+          "symbol": "SENSEX-2025-12-11-84700-PE",
+          "u": 84687.9,
+          "u_before": 84700.90000000001
+        },
+        {
+          "clock": 50340,
+          "k0": 84800.0,
+          "k0_before": 84800.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 283,
+          "spot": 84816.71,
+          "strike": 84800.0,
+          "symbol": "SENSEX-2025-12-11-84800-PE",
+          "u": 84799.6,
+          "u_before": 84813.15000000001
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2025-12-18": {
+      "added_only": [
+        47040,
+        49740,
+        50280
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47040": "USABLE",
+        "49740": "USABLE",
+        "50280": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47040,
+          "k0": 84700.0,
+          "k0_before": 84700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 228,
+          "spot": 84694.87,
+          "strike": 84700.0,
+          "symbol": "SENSEX-2025-12-18-84700-CE",
+          "u": 84701.1,
+          "u_before": 84688.25
+        },
+        {
+          "clock": 49740,
+          "k0": 84600.0,
+          "k0_before": 84600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 273,
+          "spot": 84581.83,
+          "strike": 84600.0,
+          "symbol": "SENSEX-2025-12-18-84600-CE",
+          "u": 84607.5,
+          "u_before": 84589.8
+        },
+        {
+          "clock": 50280,
+          "k0": 84600.0,
+          "k0_before": 84600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 282,
+          "spot": 84617.67,
+          "strike": 84600.0,
+          "symbol": "SENSEX-2025-12-18-84600-PE",
+          "u": 84582.95000000001,
+          "u_before": 84612.15
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2025-12-24": {
+      "added_only": [
+        48480,
+        52200
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48180": "USABLE",
+        "48480": "USABLE",
+        "51960": "USABLE",
+        "52200": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 48180,
+          "k0": 85500.0,
+          "k0_before": 85500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 247,
+          "spot": 85506.04,
+          "strike": 85500.0,
+          "symbol": "SENSEX-2025-12-24-85500-PE",
+          "u": 85496.95000000001,
+          "u_before": 85500.59999999999
+        },
+        {
+          "clock": 48480,
+          "k0": 85500.0,
+          "k0_before": 85500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 252,
+          "spot": 85495.54,
+          "strike": 85500.0,
+          "symbol": "SENSEX-2025-12-24-85500-CE",
+          "u": 85502.75,
+          "u_before": 85498.6
+        },
+        {
+          "clock": 51960,
+          "k0": 85400.0,
+          "k0_before": 85400.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 310,
+          "spot": 85408.21,
+          "strike": 85400.0,
+          "symbol": "SENSEX-2025-12-24-85400-PE",
+          "u": 85390.09999999999,
+          "u_before": 85413.84999999999
+        },
+        {
+          "clock": 52200,
+          "k0": 85400.0,
+          "k0_before": 85400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 314,
+          "spot": 85395.58,
+          "strike": 85400.0,
+          "symbol": "SENSEX-2025-12-24-85400-CE",
+          "u": 85404.0,
+          "u_before": 85389.34999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2026-01-01": {
+      "added_only": [],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "50880": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 50880,
+          "k0": 85300.0,
+          "k0_before": 85300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 292,
+          "spot": 85318.65,
+          "strike": 85300.0,
+          "symbol": "SENSEX-2026-01-01-85300-PE",
+          "u": 85298.8,
+          "u_before": 85303.45
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 0
+    },
+    "2026-01-08": {
+      "added_only": [],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46980": "USABLE",
+        "52680": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 46980,
+          "k0": 84300.0,
+          "k0_before": 84300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 227,
+          "spot": 84266.56,
+          "strike": 84300.0,
+          "symbol": "SENSEX-2026-01-08-84300-CE",
+          "u": 84303.95,
+          "u_before": 84290.25
+        },
+        {
+          "clock": 52680,
+          "k0": 84400.0,
+          "k0_before": 84400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 322,
+          "spot": 84395.62,
+          "strike": 84400.0,
+          "symbol": "SENSEX-2026-01-08-84400-CE",
+          "u": 84404.35,
+          "u_before": 84394.25
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2026-01-14": {
+      "added_only": [
+        51300
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "51300": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 51300,
+          "k0": 83400.0,
+          "k0_before": 83400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 299,
+          "spot": 83385.11,
+          "strike": 83400.0,
+          "symbol": "SENSEX-2026-01-14-83400-CE",
+          "u": 83405.95000000001,
+          "u_before": 83385.35
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-01-22": {
+      "added_only": [
+        52440,
+        53340
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46980": "USABLE",
+        "48960": "USABLE",
+        "52440": "USABLE",
+        "53340": "USABLE"
+      },
+      "cross13_cues": 5,
+      "cues": [
+        {
+          "clock": 46980,
+          "k0": 82000.0,
+          "k0_before": 82000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 227,
+          "spot": 81990.9,
+          "strike": 82000.0,
+          "symbol": "SENSEX-2026-01-22-82000-CE",
+          "u": 82010.9,
+          "u_before": 81980.8
+        },
+        {
+          "clock": 48960,
+          "k0": 82100.0,
+          "k0_before": 82000.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 260,
+          "spot": 82060.75,
+          "strike": 82100.0,
+          "symbol": "SENSEX-2026-01-22-82100-CE",
+          "u": 82134.55,
+          "u_before": 82095.15
+        },
+        {
+          "clock": 52440,
+          "k0": 82200.0,
+          "k0_before": 82200.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 318,
+          "spot": 82247.63,
+          "strike": 82300.0,
+          "symbol": "SENSEX-2026-01-22-82300-CE",
+          "u": 82305.34999999999,
+          "u_before": 82287.5
+        },
+        {
+          "clock": 53340,
+          "k0": 82400.0,
+          "k0_before": 82400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 333,
+          "spot": 82366.4,
+          "strike": 82400.0,
+          "symbol": "SENSEX-2026-01-22-82400-CE",
+          "u": 82413.6,
+          "u_before": 82394.40000000001
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-01-29": {
+      "added_only": [
+        48600,
+        49980,
+        51600,
+        52860,
+        53400
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47040": "USABLE",
+        "48600": "USABLE",
+        "48960": "USABLE",
+        "49980": "USABLE",
+        "51600": "USABLE",
+        "52860": "USABLE",
+        "53400": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 47040,
+          "k0": 82400.0,
+          "k0_before": 82300.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 228,
+          "spot": 82387.75,
+          "strike": 82400.0,
+          "symbol": "SENSEX-2026-01-29-82400-CE",
+          "u": 82417.75,
+          "u_before": 82390.65
+        },
+        {
+          "clock": 48600,
+          "k0": 82300.0,
+          "k0_before": 82300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 254,
+          "spot": 82324.96,
+          "strike": 82300.0,
+          "symbol": "SENSEX-2026-01-29-82300-PE",
+          "u": 82299.70000000001,
+          "u_before": 82326.25
+        },
+        {
+          "clock": 48960,
+          "k0": 82500.0,
+          "k0_before": 82400.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 260,
+          "spot": 82481.41,
+          "strike": 82500.0,
+          "symbol": "SENSEX-2026-01-29-82500-CE",
+          "u": 82500.3,
+          "u_before": 82475.3
+        },
+        {
+          "clock": 49980,
+          "k0": 82600.0,
+          "k0_before": 82600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 277,
+          "spot": 82589.89,
+          "strike": 82600.0,
+          "symbol": "SENSEX-2026-01-29-82600-CE",
+          "u": 82601.5,
+          "u_before": 82580.95000000001
+        },
+        {
+          "clock": 51600,
+          "k0": 82500.0,
+          "k0_before": 82600.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 304,
+          "spot": 82505.1,
+          "strike": 82500.0,
+          "symbol": "SENSEX-2026-01-29-82500-PE",
+          "u": 82496.0,
+          "u_before": 82545.6
+        },
+        {
+          "clock": 52860,
+          "k0": 82600.0,
+          "k0_before": 82600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 325,
+          "spot": 82610.27,
+          "strike": 82600.0,
+          "symbol": "SENSEX-2026-01-29-82600-PE",
+          "u": 82597.5,
+          "u_before": 82624.25
+        },
+        {
+          "clock": 53400,
+          "k0": 82700.0,
+          "k0_before": 82600.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 334,
+          "spot": 82686.04,
+          "strike": 82700.0,
+          "symbol": "SENSEX-2026-01-29-82700-CE",
+          "u": 82707.0,
+          "u_before": 82655.5
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 7
+    },
+    "2026-02-05": {
+      "added_only": [
+        46920,
+        53700
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46920": "USABLE",
+        "52800": "USABLE",
+        "53700": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 46920,
+          "k0": 83400.0,
+          "k0_before": 83400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 226,
+          "spot": 83368.47,
+          "strike": 83400.0,
+          "symbol": "SENSEX-2026-02-05-83400-CE",
+          "u": 83404.5,
+          "u_before": 83399.8
+        },
+        {
+          "clock": 52800,
+          "k0": 83300.0,
+          "k0_before": 83300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 324,
+          "spot": 83317.54,
+          "strike": 83300.0,
+          "symbol": "SENSEX-2026-02-05-83300-PE",
+          "u": 83287.79999999999,
+          "u_before": 83306.29999999999
+        },
+        {
+          "clock": 53700,
+          "k0": 83300.0,
+          "k0_before": 83300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 339,
+          "spot": 83298.18,
+          "strike": 83300.0,
+          "symbol": "SENSEX-2026-02-05-83300-CE",
+          "u": 83304.8,
+          "u_before": 83285.84999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-02-12": {
+      "added_only": [],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {},
+      "cross13_cues": 1,
+      "cues": [],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2026-02-19": {
+      "added_only": [
+        47400,
+        48660
+      ],
+      "availability_failures": [
+        48660
+      ],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47100": "USABLE",
+        "47400": "USABLE",
+        "48660": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47100,
+          "k0": 83000.0,
+          "k0_before": 83000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 229,
+          "spot": 82966.21,
+          "strike": 83000.0,
+          "symbol": "SENSEX-2026-02-19-83000-CE",
+          "u": 83009.25,
+          "u_before": 82987.70000000001
+        },
+        {
+          "clock": 47400,
+          "k0": 83000.0,
+          "k0_before": 83000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 234,
+          "spot": 83045.17,
+          "strike": 83100.0,
+          "symbol": "SENSEX-2026-02-19-83100-CE",
+          "u": 83104.3,
+          "u_before": 83075.75
+        },
+        {
+          "clock": 48660,
+          "k0": 83000.0,
+          "k0_before": 83000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 255,
+          "spot": 83002.43,
+          "strike": 83000.0,
+          "symbol": "SENSEX-2026-02-19-83000-PE",
+          "u": 82994.7,
+          "u_before": 83056.55
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-02-26": {
+      "added_only": [
+        47220,
+        47880,
+        52920,
+        53100
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47220": "USABLE",
+        "47880": "USABLE",
+        "52920": "USABLE",
+        "53100": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47220,
+          "k0": 82100.0,
+          "k0_before": 82100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 231,
+          "spot": 82104.05,
+          "strike": 82100.0,
+          "symbol": "SENSEX-2026-02-26-82100-PE",
+          "u": 82094.7,
+          "u_before": 82111.45
+        },
+        {
+          "clock": 47880,
+          "k0": 82000.0,
+          "k0_before": 82000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 242,
+          "spot": 82010.89,
+          "strike": 82000.0,
+          "symbol": "SENSEX-2026-02-26-82000-PE",
+          "u": 81976.75,
+          "u_before": 82007.05
+        },
+        {
+          "clock": 52920,
+          "k0": 82300.0,
+          "k0_before": 82300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 326,
+          "spot": 82298.13,
+          "strike": 82300.0,
+          "symbol": "SENSEX-2026-02-26-82300-CE",
+          "u": 82323.79999999999,
+          "u_before": 82297.45
+        },
+        {
+          "clock": 53100,
+          "k0": 82400.0,
+          "k0_before": 82300.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 329,
+          "spot": 82355.93,
+          "strike": 82400.0,
+          "symbol": "SENSEX-2026-02-26-82400-CE",
+          "u": 82401.70000000001,
+          "u_before": 82348.45
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 5
+    },
+    "2026-03-05": {
+      "added_only": [
+        50460,
+        53340
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47040": "USABLE",
+        "49920": "USABLE",
+        "50460": "USABLE",
+        "52860": "USABLE",
+        "53340": "USABLE"
+      },
+      "cross13_cues": 5,
+      "cues": [
+        {
+          "clock": 47040,
+          "k0": 79600.0,
+          "k0_before": 79600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 228,
+          "spot": 79604.26,
+          "strike": 79600.0,
+          "symbol": "SENSEX-2026-03-05-79600-PE",
+          "u": 79554.09999999999,
+          "u_before": 79606.34999999999
+        },
+        {
+          "clock": 49920,
+          "k0": 79400.0,
+          "k0_before": 79500.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 276,
+          "spot": 79416.3,
+          "strike": 79400.0,
+          "symbol": "SENSEX-2026-03-05-79400-PE",
+          "u": 79391.65,
+          "u_before": 79420.55
+        },
+        {
+          "clock": 50460,
+          "k0": 79300.0,
+          "k0_before": 79300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 285,
+          "spot": 79329.1,
+          "strike": 79300.0,
+          "symbol": "SENSEX-2026-03-05-79300-PE",
+          "u": 79293.75,
+          "u_before": 79318.75
+        },
+        {
+          "clock": 52860,
+          "k0": 79800.0,
+          "k0_before": 79700.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 325,
+          "spot": 79794.97,
+          "strike": 79800.0,
+          "symbol": "SENSEX-2026-03-05-79800-CE",
+          "u": 79822.6,
+          "u_before": 79640.5
+        },
+        {
+          "clock": 53340,
+          "k0": 79900.0,
+          "k0_before": 79800.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 333,
+          "spot": 79899.31,
+          "strike": 79900.0,
+          "symbol": "SENSEX-2026-03-05-79900-CE",
+          "u": 79939.29999999999,
+          "u_before": 79850.9
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 7
+    },
+    "2026-03-12": {
+      "added_only": [
+        48000,
+        53160
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48000": "USABLE",
+        "48300": "USABLE",
+        "48540": "USABLE",
+        "53160": "USABLE"
+      },
+      "cross13_cues": 4,
+      "cues": [
+        {
+          "clock": 48000,
+          "k0": 76300.0,
+          "k0_before": 76300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 244,
+          "spot": 76293.79,
+          "strike": 76300.0,
+          "symbol": "SENSEX-2026-03-12-76300-CE",
+          "u": 76306.2,
+          "u_before": 76299.25
+        },
+        {
+          "clock": 48300,
+          "k0": 76400.0,
+          "k0_before": 76400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 249,
+          "spot": 76387.88,
+          "strike": 76400.0,
+          "symbol": "SENSEX-2026-03-12-76400-CE",
+          "u": 76430.2,
+          "u_before": 76396.5
+        },
+        {
+          "clock": 48540,
+          "k0": 76500.0,
+          "k0_before": 76400.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 253,
+          "spot": 76457.69,
+          "strike": 76500.0,
+          "symbol": "SENSEX-2026-03-12-76500-CE",
+          "u": 76506.2,
+          "u_before": 76488.65
+        },
+        {
+          "clock": 53160,
+          "k0": 76200.0,
+          "k0_before": 76200.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 330,
+          "spot": 76180.79,
+          "strike": 76200.0,
+          "symbol": "SENSEX-2026-03-12-76200-CE",
+          "u": 76204.7,
+          "u_before": 76185.75
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 5
+    },
+    "2026-03-19": {
+      "added_only": [
+        47160,
+        51300
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47160": "USABLE",
+        "51300": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47160,
+          "k0": 75000.0,
+          "k0_before": 75000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 230,
+          "spot": 75009.24,
+          "strike": 75000.0,
+          "symbol": "SENSEX-2026-03-19-75000-PE",
+          "u": 74992.85,
+          "u_before": 75007.45
+        },
+        {
+          "clock": 51300,
+          "k0": 74600.0,
+          "k0_before": 74600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 299,
+          "spot": 74594.21,
+          "strike": 74600.0,
+          "symbol": "SENSEX-2026-03-19-74600-CE",
+          "u": 74642.90000000001,
+          "u_before": 74596.2
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-03-25": {
+      "added_only": [
+        50820,
+        51600,
+        52260,
+        53400
+      ],
+      "availability_failures": [
+        53400
+      ],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "50820": "USABLE",
+        "51600": "USABLE",
+        "51780": "USABLE",
+        "52260": "USABLE",
+        "53400": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 50820,
+          "k0": 75600.0,
+          "k0_before": 75600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 291,
+          "spot": 75638.47,
+          "strike": 75600.0,
+          "symbol": "SENSEX-2026-03-25-75600-PE",
+          "u": 75599.1,
+          "u_before": 75727.45
+        },
+        {
+          "clock": 51600,
+          "k0": 75500.0,
+          "k0_before": 75500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 304,
+          "spot": 75509.24,
+          "strike": 75500.0,
+          "symbol": "SENSEX-2026-03-25-75500-PE",
+          "u": 75499.3,
+          "u_before": 75500.2
+        },
+        {
+          "clock": 51780,
+          "k0": 75400.0,
+          "k0_before": 75500.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 307,
+          "spot": 75409.64,
+          "strike": 75400.0,
+          "symbol": "SENSEX-2026-03-25-75400-PE",
+          "u": 75391.9,
+          "u_before": 75453.05
+        },
+        {
+          "clock": 52260,
+          "k0": 75300.0,
+          "k0_before": 75400.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 315,
+          "spot": 75317.88,
+          "strike": 75300.0,
+          "symbol": "SENSEX-2026-03-25-75300-PE",
+          "u": 75282.9,
+          "u_before": 75371.5
+        },
+        {
+          "clock": 53400,
+          "k0": 75400.0,
+          "k0_before": 75400.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 334,
+          "spot": 75398.6,
+          "strike": 75400.0,
+          "symbol": "SENSEX-2026-03-25-75400-CE",
+          "u": 75408.8,
+          "u_before": 75369.85
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-04-02": {
+      "added_only": [
+        47280,
+        49920,
+        50760,
+        51480,
+        52620,
+        52920,
+        53100
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47100": "USABLE",
+        "47280": "USABLE",
+        "49920": "USABLE",
+        "50760": "USABLE",
+        "51480": "USABLE",
+        "52620": "USABLE",
+        "52920": "USABLE",
+        "53100": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 47100,
+          "k0": 72100.0,
+          "k0_before": 72100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 229,
+          "spot": 72104.25,
+          "strike": 72100.0,
+          "symbol": "SENSEX-2026-04-02-72100-PE",
+          "u": 72094.35,
+          "u_before": 72104.4
+        },
+        {
+          "clock": 47280,
+          "k0": 72000.0,
+          "k0_before": 72000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 232,
+          "spot": 72013.91,
+          "strike": 72000.0,
+          "symbol": "SENSEX-2026-04-02-72000-PE",
+          "u": 71988.29999999999,
+          "u_before": 72005.15000000001
+        },
+        {
+          "clock": 49920,
+          "k0": 72600.0,
+          "k0_before": 72700.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 276,
+          "spot": 72603.14,
+          "strike": 72600.0,
+          "symbol": "SENSEX-2026-04-02-72600-PE",
+          "u": 72570.54999999999,
+          "u_before": 72652.5
+        },
+        {
+          "clock": 50760,
+          "k0": 72700.0,
+          "k0_before": 72700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 290,
+          "spot": 72708.91,
+          "strike": 72700.0,
+          "symbol": "SENSEX-2026-04-02-72700-PE",
+          "u": 72694.79999999999,
+          "u_before": 72703.79999999999
+        },
+        {
+          "clock": 51480,
+          "k0": 73000.0,
+          "k0_before": 73100.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 302,
+          "spot": 73004.89,
+          "strike": 73000.0,
+          "symbol": "SENSEX-2026-04-02-73000-PE",
+          "u": 72990.29999999999,
+          "u_before": 73034.29999999999
+        },
+        {
+          "clock": 52620,
+          "k0": 73100.0,
+          "k0_before": 73200.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 321,
+          "spot": 73125.39,
+          "strike": 73100.0,
+          "symbol": "SENSEX-2026-04-02-73100-PE",
+          "u": 73090.90000000001,
+          "u_before": 73188.6
+        },
+        {
+          "clock": 52920,
+          "k0": 72900.0,
+          "k0_before": 73000.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 326,
+          "spot": 72901.92,
+          "strike": 72900.0,
+          "symbol": "SENSEX-2026-04-02-72900-PE",
+          "u": 72875.95,
+          "u_before": 72920.9
+        },
+        {
+          "clock": 53100,
+          "k0": 72800.0,
+          "k0_before": 72900.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 329,
+          "spot": 72842.12,
+          "strike": 72800.0,
+          "symbol": "SENSEX-2026-04-02-72800-PE",
+          "u": 72791.84999999999,
+          "u_before": 72809.25
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 9
+    },
+    "2026-04-09": {
+      "added_only": [
+        47460,
+        51960
+      ],
+      "availability_failures": [
+        51960
+      ],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47460": "USABLE",
+        "48240": "USABLE",
+        "51960": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47460,
+          "k0": 76800.0,
+          "k0_before": 76800.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 235,
+          "spot": 76825.08,
+          "strike": 76800.0,
+          "symbol": "SENSEX-2026-04-09-76800-PE",
+          "u": 76796.75,
+          "u_before": 76827.05
+        },
+        {
+          "clock": 48240,
+          "k0": 76700.0,
+          "k0_before": 76700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 248,
+          "spot": 76716.26,
+          "strike": 76700.0,
+          "symbol": "SENSEX-2026-04-09-76700-PE",
+          "u": 76698.09999999999,
+          "u_before": 76712.45
+        },
+        {
+          "clock": 51960,
+          "k0": 76500.0,
+          "k0_before": 76500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 310,
+          "spot": 76527.48,
+          "strike": 76500.0,
+          "symbol": "SENSEX-2026-04-09-76500-PE",
+          "u": 76496.35,
+          "u_before": 76507.65
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 5
+    },
+    "2026-04-16": {
+      "added_only": [
+        51600,
+        51840,
+        52620
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "51600": "USABLE",
+        "51840": "USABLE",
+        "52260": "USABLE",
+        "52620": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 51600,
+          "k0": 77900.0,
+          "k0_before": 77900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 304,
+          "spot": 77889.74,
+          "strike": 77900.0,
+          "symbol": "SENSEX-2026-04-16-77900-CE",
+          "u": 77903.05,
+          "u_before": 77883.3
+        },
+        {
+          "clock": 51840,
+          "k0": 77900.0,
+          "k0_before": 77900.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 308,
+          "spot": 77920.63,
+          "strike": 77900.0,
+          "symbol": "SENSEX-2026-04-16-77900-PE",
+          "u": 77888.5,
+          "u_before": 77924.45
+        },
+        {
+          "clock": 52260,
+          "k0": 78000.0,
+          "k0_before": 78000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 315,
+          "spot": 77992.52,
+          "strike": 78000.0,
+          "symbol": "SENSEX-2026-04-16-78000-CE",
+          "u": 78034.20000000001,
+          "u_before": 77998.5
+        },
+        {
+          "clock": 52620,
+          "k0": 78100.0,
+          "k0_before": 78100.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 321,
+          "spot": 78076.15,
+          "strike": 78100.0,
+          "symbol": "SENSEX-2026-04-16-78100-CE",
+          "u": 78106.55,
+          "u_before": 78097.45
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 6
+    },
+    "2026-04-23": {
+      "added_only": [
+        46920,
+        48240,
+        53220
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46920": "USABLE",
+        "48240": "USABLE",
+        "49380": "USABLE",
+        "53220": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 46920,
+          "k0": 77800.0,
+          "k0_before": 77800.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 226,
+          "spot": 77815.39,
+          "strike": 77800.0,
+          "symbol": "SENSEX-2026-04-23-77800-PE",
+          "u": 77784.1,
+          "u_before": 77807.45
+        },
+        {
+          "clock": 48240,
+          "k0": 78000.0,
+          "k0_before": 78000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 248,
+          "spot": 77988.28,
+          "strike": 78000.0,
+          "symbol": "SENSEX-2026-04-23-78000-CE",
+          "u": 78022.45,
+          "u_before": 77985.5
+        },
+        {
+          "clock": 49380,
+          "k0": 77800.0,
+          "k0_before": 77800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 267,
+          "spot": 77773.5,
+          "strike": 77800.0,
+          "symbol": "SENSEX-2026-04-23-77800-CE",
+          "u": 77800.25,
+          "u_before": 77771.45
+        },
+        {
+          "clock": 53220,
+          "k0": 77700.0,
+          "k0_before": 77700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 331,
+          "spot": 77676.65,
+          "strike": 77700.0,
+          "symbol": "SENSEX-2026-04-23-77700-CE",
+          "u": 77704.85,
+          "u_before": 77667.35
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 6
+    },
+    "2026-04-30": {
+      "added_only": [
+        49500,
+        51900
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49500": "USABLE",
+        "51900": "USABLE",
+        "52320": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 49500,
+          "k0": 77100.0,
+          "k0_before": 77100.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 269,
+          "spot": 77094.91,
+          "strike": 77100.0,
+          "symbol": "SENSEX-2026-04-30-77100-CE",
+          "u": 77126.95,
+          "u_before": 77064.0
+        },
+        {
+          "clock": 51900,
+          "k0": 77000.0,
+          "k0_before": 77000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 309,
+          "spot": 77008.03,
+          "strike": 77000.0,
+          "symbol": "SENSEX-2026-04-30-77000-PE",
+          "u": 76987.7,
+          "u_before": 77005.75
+        },
+        {
+          "clock": 52320,
+          "k0": 77000.0,
+          "k0_before": 77000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 316,
+          "spot": 76999.62,
+          "strike": 77000.0,
+          "symbol": "SENSEX-2026-04-30-77000-CE",
+          "u": 77031.35,
+          "u_before": 76954.7
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 6
+    },
+    "2026-05-07": {
+      "added_only": [
+        47220,
+        49440
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47220": "USABLE",
+        "49440": "USABLE"
+      },
+      "cross13_cues": 4,
+      "cues": [
+        {
+          "clock": 47220,
+          "k0": 78200.0,
+          "k0_before": 78100.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 231,
+          "spot": 78169.76,
+          "strike": 78200.0,
+          "symbol": "SENSEX-2026-05-07-78200-CE",
+          "u": 78207.45,
+          "u_before": 78161.4
+        },
+        {
+          "clock": 49440,
+          "k0": 78000.0,
+          "k0_before": 78000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 268,
+          "spot": 77998.96,
+          "strike": 78000.0,
+          "symbol": "SENSEX-2026-05-07-78000-CE",
+          "u": 78012.35,
+          "u_before": 77992.8
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-05-14": {
+      "added_only": [
+        47100,
+        48180,
+        53220
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46980": "USABLE",
+        "47100": "USABLE",
+        "48180": "USABLE",
+        "53220": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 46980,
+          "k0": 75500.0,
+          "k0_before": 75500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 227,
+          "spot": 75493.18,
+          "strike": 75500.0,
+          "symbol": "SENSEX-2026-05-14-75500-CE",
+          "u": 75526.7,
+          "u_before": 75477.25
+        },
+        {
+          "clock": 47100,
+          "k0": 75600.0,
+          "k0_before": 75500.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 229,
+          "spot": 75563.7,
+          "strike": 75600.0,
+          "symbol": "SENSEX-2026-05-14-75600-CE",
+          "u": 75607.45,
+          "u_before": 75553.95
+        },
+        {
+          "clock": 48180,
+          "k0": 75500.0,
+          "k0_before": 75500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 247,
+          "spot": 75504.09,
+          "strike": 75500.0,
+          "symbol": "SENSEX-2026-05-14-75500-PE",
+          "u": 75490.8,
+          "u_before": 75510.3
+        },
+        {
+          "clock": 53220,
+          "k0": 75400.0,
+          "k0_before": 75500.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 331,
+          "spot": 75409.57,
+          "strike": 75400.0,
+          "symbol": "SENSEX-2026-05-14-75400-PE",
+          "u": 75399.40000000001,
+          "u_before": 75446.7
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-05-21": {
+      "added_only": [
+        47940,
+        49800
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47940": "USABLE",
+        "48780": "USABLE",
+        "49020": "USABLE",
+        "49800": "USABLE",
+        "53460": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 47940,
+          "k0": 75100.0,
+          "k0_before": 75100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 243,
+          "spot": 75116.26,
+          "strike": 75100.0,
+          "symbol": "SENSEX-2026-05-21-75100-PE",
+          "u": 75091.05,
+          "u_before": 75117.65
+        },
+        {
+          "clock": 48780,
+          "k0": 75100.0,
+          "k0_before": 75100.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 257,
+          "spot": 75092.66,
+          "strike": 75100.0,
+          "symbol": "SENSEX-2026-05-21-75100-CE",
+          "u": 75112.4,
+          "u_before": 75042.59999999999
+        },
+        {
+          "clock": 49020,
+          "k0": 75200.0,
+          "k0_before": 75200.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 261,
+          "spot": 75181.8,
+          "strike": 75200.0,
+          "symbol": "SENSEX-2026-05-21-75200-CE",
+          "u": 75214.25,
+          "u_before": 75169.3
+        },
+        {
+          "clock": 49800,
+          "k0": 75200.0,
+          "k0_before": 75200.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 274,
+          "spot": 75212.62,
+          "strike": 75200.0,
+          "symbol": "SENSEX-2026-05-21-75200-PE",
+          "u": 75193.54999999999,
+          "u_before": 75248.6
+        },
+        {
+          "clock": 53460,
+          "k0": 75300.0,
+          "k0_before": 75300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 335,
+          "spot": 75282.83,
+          "strike": 75300.0,
+          "symbol": "SENSEX-2026-05-21-75300-CE",
+          "u": 75301.3,
+          "u_before": 75262.0
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-05-27": {
+      "added_only": [
+        48060
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47820": "USABLE",
+        "48060": "USABLE",
+        "52800": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 47820,
+          "k0": 75900.0,
+          "k0_before": 75900.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 241,
+          "spot": 75911.64,
+          "strike": 75900.0,
+          "symbol": "SENSEX-2026-05-27-75900-PE",
+          "u": 75897.95,
+          "u_before": 75901.09999999999
+        },
+        {
+          "clock": 48060,
+          "k0": 75900.0,
+          "k0_before": 75900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 245,
+          "spot": 75897.34,
+          "strike": 75900.0,
+          "symbol": "SENSEX-2026-05-27-75900-CE",
+          "u": 75902.25,
+          "u_before": 75880.20000000001
+        },
+        {
+          "clock": 52800,
+          "k0": 75800.0,
+          "k0_before": 75800.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 324,
+          "spot": 75818.4,
+          "strike": 75800.0,
+          "symbol": "SENSEX-2026-05-27-75800-PE",
+          "u": 75786.4,
+          "u_before": 75801.65
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-06-04": {
+      "added_only": [
+        47700,
+        49740,
+        53280
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47160": "USABLE",
+        "47700": "USABLE",
+        "49260": "USABLE",
+        "49740": "USABLE",
+        "53280": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 47160,
+          "k0": 74300.0,
+          "k0_before": 74400.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 230,
+          "spot": 74304.42,
+          "strike": 74300.0,
+          "symbol": "SENSEX-2026-06-04-74300-PE",
+          "u": 74298.4,
+          "u_before": 74354.55
+        },
+        {
+          "clock": 47700,
+          "k0": 74100.0,
+          "k0_before": 74200.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 239,
+          "spot": 74109.26,
+          "strike": 74100.0,
+          "symbol": "SENSEX-2026-06-04-74100-PE",
+          "u": 74082.55,
+          "u_before": 74202.5
+        },
+        {
+          "clock": 49260,
+          "k0": 74200.0,
+          "k0_before": 74200.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 265,
+          "spot": 74200.76,
+          "strike": 74200.0,
+          "symbol": "SENSEX-2026-06-04-74200-PE",
+          "u": 74180.95,
+          "u_before": 74208.05
+        },
+        {
+          "clock": 49740,
+          "k0": 74200.0,
+          "k0_before": 74200.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 273,
+          "spot": 74188.78,
+          "strike": 74200.0,
+          "symbol": "SENSEX-2026-06-04-74200-CE",
+          "u": 74200.9,
+          "u_before": 74156.75
+        },
+        {
+          "clock": 53280,
+          "k0": 74500.0,
+          "k0_before": 74500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 332,
+          "spot": 74488.43,
+          "strike": 74500.0,
+          "symbol": "SENSEX-2026-06-04-74500-CE",
+          "u": 74507.3,
+          "u_before": 74497.34999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-06-11": {
+      "added_only": [
+        50160,
+        50940,
+        53640
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47040": "USABLE",
+        "47580": "USABLE",
+        "48120": "USABLE",
+        "50160": "USABLE",
+        "50940": "USABLE",
+        "53640": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 47040,
+          "k0": 74300.0,
+          "k0_before": 74300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 228,
+          "spot": 74322.15,
+          "strike": 74300.0,
+          "symbol": "SENSEX-2026-06-11-74300-PE",
+          "u": 74292.0,
+          "u_before": 74304.0
+        },
+        {
+          "clock": 47580,
+          "k0": 74200.0,
+          "k0_before": 74200.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 237,
+          "spot": 74200.29,
+          "strike": 74200.0,
+          "symbol": "SENSEX-2026-06-11-74200-PE",
+          "u": 74181.15,
+          "u_before": 74215.8
+        },
+        {
+          "clock": 48120,
+          "k0": 74100.0,
+          "k0_before": 74200.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 246,
+          "spot": 74103.12,
+          "strike": 74100.0,
+          "symbol": "SENSEX-2026-06-11-74100-PE",
+          "u": 74084.5,
+          "u_before": 74120.84999999999
+        },
+        {
+          "clock": 50160,
+          "k0": 74100.0,
+          "k0_before": 74100.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 280,
+          "spot": 74084.4,
+          "strike": 74100.0,
+          "symbol": "SENSEX-2026-06-11-74100-CE",
+          "u": 74104.90000000001,
+          "u_before": 74096.65000000001
+        },
+        {
+          "clock": 50940,
+          "k0": 74000.0,
+          "k0_before": 74100.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 293,
+          "spot": 74024.61,
+          "strike": 74000.0,
+          "symbol": "SENSEX-2026-06-11-74000-PE",
+          "u": 73998.55,
+          "u_before": 74030.20000000001
+        },
+        {
+          "clock": 53640,
+          "k0": 73900.0,
+          "k0_before": 73900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 338,
+          "spot": 73889.3,
+          "strike": 73900.0,
+          "symbol": "SENSEX-2026-06-11-73900-CE",
+          "u": 73902.20000000001,
+          "u_before": 73886.15
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-06-18": {
+      "added_only": [
+        51840
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48720": "USABLE",
+        "50940": "USABLE",
+        "51840": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 48720,
+          "k0": 77300.0,
+          "k0_before": 77300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 256,
+          "spot": 77289.85,
+          "strike": 77300.0,
+          "symbol": "SENSEX-2026-06-18-77300-CE",
+          "u": 77318.95,
+          "u_before": 77289.9
+        },
+        {
+          "clock": 50940,
+          "k0": 77200.0,
+          "k0_before": 77200.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 293,
+          "spot": 77221.34,
+          "strike": 77200.0,
+          "symbol": "SENSEX-2026-06-18-77200-PE",
+          "u": 77197.65,
+          "u_before": 77230.05
+        },
+        {
+          "clock": 51840,
+          "k0": 77200.0,
+          "k0_before": 77200.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 308,
+          "spot": 77198.83,
+          "strike": 77200.0,
+          "symbol": "SENSEX-2026-06-18-77200-CE",
+          "u": 77208.15,
+          "u_before": 77171.84999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2026-06-25": {
+      "added_only": [
+        51360,
+        53640
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46980": "USABLE",
+        "47700": "USABLE",
+        "51360": "USABLE",
+        "53640": "USABLE"
+      },
+      "cross13_cues": 4,
+      "cues": [
+        {
+          "clock": 46980,
+          "k0": 77600.0,
+          "k0_before": 77600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 227,
+          "spot": 77593.77,
+          "strike": 77600.0,
+          "symbol": "SENSEX-2026-06-25-77600-CE",
+          "u": 77626.40000000001,
+          "u_before": 77597.3
+        },
+        {
+          "clock": 47700,
+          "k0": 77500.0,
+          "k0_before": 77500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 239,
+          "spot": 77516.34,
+          "strike": 77500.0,
+          "symbol": "SENSEX-2026-06-25-77500-PE",
+          "u": 77490.0,
+          "u_before": 77523.55
+        },
+        {
+          "clock": 51360,
+          "k0": 77300.0,
+          "k0_before": 77400.0,
+          "k0_changed": true,
+          "right": "PE",
+          "side": -1,
+          "source_index": 300,
+          "spot": 77312.08,
+          "strike": 77300.0,
+          "symbol": "SENSEX-2026-06-25-77300-PE",
+          "u": 77277.20000000001,
+          "u_before": 77335.7
+        },
+        {
+          "clock": 53640,
+          "k0": 77300.0,
+          "k0_before": 77200.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 338,
+          "spot": 77266.02,
+          "strike": 77300.0,
+          "symbol": "SENSEX-2026-06-25-77300-CE",
+          "u": 77301.15000000001,
+          "u_before": 77193.6
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 5
+    },
+    "2026-07-02": {
+      "added_only": [
+        49740,
+        52860
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49740": "USABLE",
+        "52860": "USABLE"
+      },
+      "cross13_cues": 0,
+      "cues": [
+        {
+          "clock": 49740,
+          "k0": 77300.0,
+          "k0_before": 77300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 273,
+          "spot": 77335.69,
+          "strike": 77300.0,
+          "symbol": "SENSEX-2026-07-02-77300-PE",
+          "u": 77291.85,
+          "u_before": 77321.65
+        },
+        {
+          "clock": 52860,
+          "k0": 77500.0,
+          "k0_before": 77500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 325,
+          "spot": 77496.46,
+          "strike": 77500.0,
+          "symbol": "SENSEX-2026-07-02-77500-CE",
+          "u": 77503.09999999999,
+          "u_before": 77488.0
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-07-09": {
+      "added_only": [
+        49260
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46980": "USABLE",
+        "47100": "USABLE",
+        "48960": "USABLE",
+        "49260": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 46980,
+          "k0": 77000.0,
+          "k0_before": 77000.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 227,
+          "spot": 76984.23,
+          "strike": 77000.0,
+          "symbol": "SENSEX-2026-07-09-77000-CE",
+          "u": 77001.1,
+          "u_before": 76979.65
+        },
+        {
+          "clock": 47100,
+          "k0": 77000.0,
+          "k0_before": 77000.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 229,
+          "spot": 77000.64,
+          "strike": 77000.0,
+          "symbol": "SENSEX-2026-07-09-77000-PE",
+          "u": 76995.4,
+          "u_before": 77008.55
+        },
+        {
+          "clock": 48960,
+          "k0": 77100.0,
+          "k0_before": 77100.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 260,
+          "spot": 77084.39,
+          "strike": 77100.0,
+          "symbol": "SENSEX-2026-07-09-77100-CE",
+          "u": 77102.3,
+          "u_before": 77049.85
+        },
+        {
+          "clock": 49260,
+          "k0": 77100.0,
+          "k0_before": 77100.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 265,
+          "spot": 77103.28,
+          "strike": 77100.0,
+          "symbol": "SENSEX-2026-07-09-77100-PE",
+          "u": 77078.05,
+          "u_before": 77105.45
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2026-07-16": {
+      "added_only": [],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "49140": "USABLE",
+        "50880": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 49140,
+          "k0": 77200.0,
+          "k0_before": 77200.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 263,
+          "spot": 77208.41,
+          "strike": 77200.0,
+          "symbol": "SENSEX-2026-07-16-77200-PE",
+          "u": 77184.3,
+          "u_before": 77200.95
+        },
+        {
+          "clock": 50880,
+          "k0": 77300.0,
+          "k0_before": 77300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 292,
+          "spot": 77300.26,
+          "strike": 77300.0,
+          "symbol": "SENSEX-2026-07-16-77300-PE",
+          "u": 77278.5,
+          "u_before": 77305.2
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2026-07-23": {
+      "added_only": [
+        50160
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "50160": "USABLE"
+      },
+      "cross13_cues": 0,
+      "cues": [
+        {
+          "clock": 50160,
+          "k0": 76300.0,
+          "k0_before": 76300.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 280,
+          "spot": 76330.51,
+          "strike": 76300.0,
+          "symbol": "SENSEX-2026-07-23-76300-PE",
+          "u": 76299.3,
+          "u_before": 76304.95
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 0
+    },
+    "2026-07-30": {
+      "added_only": [
+        51660,
+        53280
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47520": "USABLE",
+        "51660": "USABLE",
+        "53280": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47520,
+          "k0": 77700.0,
+          "k0_before": 77700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 236,
+          "spot": 77709.87,
+          "strike": 77700.0,
+          "symbol": "SENSEX-2026-07-30-77700-PE",
+          "u": 77699.05,
+          "u_before": 77735.75
+        },
+        {
+          "clock": 51660,
+          "k0": 77600.0,
+          "k0_before": 77600.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 305,
+          "spot": 77619.05,
+          "strike": 77600.0,
+          "symbol": "SENSEX-2026-07-30-77600-PE",
+          "u": 77597.7,
+          "u_before": 77639.25
+        },
+        {
+          "clock": 53280,
+          "k0": 77700.0,
+          "k0_before": 77700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 332,
+          "spot": 77693.72,
+          "strike": 77700.0,
+          "symbol": "SENSEX-2026-07-30-77700-CE",
+          "u": 77705.54999999999,
+          "u_before": 77696.65000000001
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-08-06": {
+      "added_only": [
+        48060,
+        51240
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "46860": "USABLE",
+        "48060": "USABLE",
+        "51240": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 46860,
+          "k0": 78800.0,
+          "k0_before": 78800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 225,
+          "spot": 78794.52,
+          "strike": 78800.0,
+          "symbol": "SENSEX-2026-08-06-78800-CE",
+          "u": 78804.6,
+          "u_before": 78785.25
+        },
+        {
+          "clock": 48060,
+          "k0": 78800.0,
+          "k0_before": 78800.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 245,
+          "spot": 78827.27,
+          "strike": 78800.0,
+          "symbol": "SENSEX-2026-08-06-78800-PE",
+          "u": 78790.9,
+          "u_before": 78832.75
+        },
+        {
+          "clock": 51240,
+          "k0": 78900.0,
+          "k0_before": 78900.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 298,
+          "spot": 78874.91,
+          "strike": 78900.0,
+          "symbol": "SENSEX-2026-08-06-78900-CE",
+          "u": 78902.35,
+          "u_before": 78879.6
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 3
+    },
+    "2026-08-13": {
+      "added_only": [
+        50160
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47580": "USABLE",
+        "50160": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 47580,
+          "k0": 77800.0,
+          "k0_before": 77900.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 237,
+          "spot": 77847.59,
+          "strike": 77900.0,
+          "symbol": "SENSEX-2026-08-13-77900-CE",
+          "u": 77901.75,
+          "u_before": 77899.90000000001
+        },
+        {
+          "clock": 50160,
+          "k0": 78000.0,
+          "k0_before": 77900.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 280,
+          "spot": 77963.94,
+          "strike": 78000.0,
+          "symbol": "SENSEX-2026-08-13-78000-CE",
+          "u": 78017.8,
+          "u_before": 77994.25
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-08-20": {
+      "added_only": [],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {},
+      "cross13_cues": 0,
+      "cues": [],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2026-08-27": {
+      "added_only": [
+        47280,
+        52140
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47280": "USABLE",
+        "52140": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47280,
+          "k0": 77300.0,
+          "k0_before": 77300.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 232,
+          "spot": 77330.01,
+          "strike": 77400.0,
+          "symbol": "SENSEX-2026-08-27-77400-CE",
+          "u": 77405.2,
+          "u_before": 77389.84999999999
+        },
+        {
+          "clock": 52140,
+          "k0": 77300.0,
+          "k0_before": 77200.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 313,
+          "spot": 77260.18,
+          "strike": 77300.0,
+          "symbol": "SENSEX-2026-08-27-77300-CE",
+          "u": 77307.3,
+          "u_before": 77298.75
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2026-09-03": {
+      "added_only": [
+        47520
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47520": "USABLE",
+        "49740": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 47520,
+          "k0": 76700.0,
+          "k0_before": 76600.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 236,
+          "spot": 76677.29,
+          "strike": 76700.0,
+          "symbol": "SENSEX-2026-09-03-76700-CE",
+          "u": 76714.7,
+          "u_before": 76690.25
+        },
+        {
+          "clock": 49740,
+          "k0": 76600.0,
+          "k0_before": 76600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 273,
+          "spot": 76574.25,
+          "strike": 76600.0,
+          "symbol": "SENSEX-2026-09-03-76600-CE",
+          "u": 76622.05,
+          "u_before": 76595.75
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2026-09-10": {
+      "added_only": [
+        48120
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48120": "USABLE",
+        "50700": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 48120,
+          "k0": 74800.0,
+          "k0_before": 74800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 246,
+          "spot": 74794.68,
+          "strike": 74800.0,
+          "symbol": "SENSEX-2026-09-10-74800-CE",
+          "u": 74801.45,
+          "u_before": 74779.15000000001
+        },
+        {
+          "clock": 50700,
+          "k0": 74700.0,
+          "k0_before": 74700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 289,
+          "spot": 74723.25,
+          "strike": 74700.0,
+          "symbol": "SENSEX-2026-09-10-74700-PE",
+          "u": 74698.5,
+          "u_before": 74709.1
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-09-17": {
+      "added_only": [
+        48180
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "48180": "USABLE",
+        "50940": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 48180,
+          "k0": 74500.0,
+          "k0_before": 74500.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 247,
+          "spot": 74523.31,
+          "strike": 74500.0,
+          "symbol": "SENSEX-2026-09-17-74500-PE",
+          "u": 74497.95,
+          "u_before": 74528.65
+        },
+        {
+          "clock": 50940,
+          "k0": 74400.0,
+          "k0_before": 74400.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 293,
+          "spot": 74412.89,
+          "strike": 74400.0,
+          "symbol": "SENSEX-2026-09-17-74400-PE",
+          "u": 74390.7,
+          "u_before": 74400.8
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    },
+    "2026-09-24": {
+      "added_only": [
+        51900,
+        53760
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "51900": "USABLE",
+        "53760": "USABLE"
+      },
+      "cross13_cues": 3,
+      "cues": [
+        {
+          "clock": 51900,
+          "k0": 73600.0,
+          "k0_before": 73600.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 309,
+          "spot": 73595.18,
+          "strike": 73600.0,
+          "symbol": "SENSEX-2026-09-24-73600-CE",
+          "u": 73611.09999999999,
+          "u_before": 73598.40000000001
+        },
+        {
+          "clock": 53760,
+          "k0": 73800.0,
+          "k0_before": 73800.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 340,
+          "spot": 73794.11,
+          "strike": 73800.0,
+          "symbol": "SENSEX-2026-09-24-73800-CE",
+          "u": 73801.2,
+          "u_before": 73777.79999999999
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 4
+    },
+    "2026-10-01": {
+      "added_only": [
+        47340,
+        50280,
+        50820,
+        52320
+      ],
+      "availability_failures": [],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47340": "USABLE",
+        "50280": "USABLE",
+        "50820": "USABLE",
+        "52320": "USABLE"
+      },
+      "cross13_cues": 2,
+      "cues": [
+        {
+          "clock": 47340,
+          "k0": 71800.0,
+          "k0_before": 71700.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 233,
+          "spot": 71795.39,
+          "strike": 71800.0,
+          "symbol": "SENSEX-2026-10-01-71800-CE",
+          "u": 71825.3,
+          "u_before": 71771.15000000001
+        },
+        {
+          "clock": 50280,
+          "k0": 71500.0,
+          "k0_before": 71500.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 282,
+          "spot": 71478.78,
+          "strike": 71500.0,
+          "symbol": "SENSEX-2026-10-01-71500-CE",
+          "u": 71502.9,
+          "u_before": 71497.95000000001
+        },
+        {
+          "clock": 50820,
+          "k0": 71400.0,
+          "k0_before": 71300.0,
+          "k0_changed": true,
+          "right": "CE",
+          "side": 1,
+          "source_index": 291,
+          "spot": 71362.07,
+          "strike": 71400.0,
+          "symbol": "SENSEX-2026-10-01-71400-CE",
+          "u": 71415.95,
+          "u_before": 71393.25
+        },
+        {
+          "clock": 52320,
+          "k0": 71700.0,
+          "k0_before": 71700.0,
+          "k0_changed": false,
+          "right": "CE",
+          "side": 1,
+          "source_index": 316,
+          "spot": 71685.48,
+          "strike": 71700.0,
+          "symbol": "SENSEX-2026-10-01-71700-CE",
+          "u": 71701.15000000001,
+          "u_before": 71694.45000000001
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 2
+    },
+    "2026-10-08": {
+      "added_only": [
+        47220
+      ],
+      "availability_failures": [
+        47220
+      ],
+      "both_bars_with_u": 119,
+      "contract_status": {
+        "47220": "USABLE"
+      },
+      "cross13_cues": 1,
+      "cues": [
+        {
+          "clock": 47220,
+          "k0": 71700.0,
+          "k0_before": 71700.0,
+          "k0_changed": false,
+          "right": "PE",
+          "side": -1,
+          "source_index": 231,
+          "spot": 71704.37,
+          "strike": 71700.0,
+          "symbol": "SENSEX-2026-10-08-71700-PE",
+          "u": 71695.45,
+          "u_before": 71700.45
+        }
+      ],
+      "decision_minutes": 119,
+      "offset_removed_cues": 1
+    }
+  },
+  "family": "EN627",
+  "money_read": false,
+  "stage": "COUNT_ONLY",
+  "totals": {
+    "added_only": 126,
+    "added_only_dates": 57,
+    "contract_status": {
+      "USABLE": 192
+    },
+    "cross13_cues": 121,
+    "cues": 192,
+    "cues_by_year": {
+      "2025": 65,
+      "2026": 127
+    },
+    "cues_failing_cross_availability": 5,
+    "dates": 63,
+    "dates_with_a_cue": 61,
+    "k0_changed_cues": 43,
+    "offset_removed_cues": 207,
+    "share_of_decisions_with_both_legs_traded": 1.0
+  }
+}

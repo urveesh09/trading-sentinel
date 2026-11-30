@@ -1,3 +1,8 @@
+<!-- EN627-FROZEN -->
+## EN627 U-lead frozen before its score (2026-11-30, Dev only)
+
+[Method](research/simulation/2026-11-30-expiry-en630/METHOD627.md): SENSEX option-implied price crossing a strike before the index, 63 exposed dates: 192 cues on 61 dates (126 with no CROSS13 match). Second implementation 0 mismatches; cut and corrupted rows change nothing at 192 cue seconds; a planted next-bar look-ahead is caught; [freeze](research/simulation/2026-11-30-expiry-en630/freeze627.json). No money read.
+
 <!-- EN623-RESULT -->
 ## EN623 cheap-minute map: FAIL (2026-11-30, Dev only, not validated)
 

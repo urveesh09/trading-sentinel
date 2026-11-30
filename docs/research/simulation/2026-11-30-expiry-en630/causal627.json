@@ -1,0 +1,26 @@
+{
+  "check": "Cut and corrupted rows from the cue second change no cue or pick",
+  "cue_builder_from_raw_rows": {
+    "control_changed": 192,
+    "control_cues": 192,
+    "cue_seconds": 192,
+    "dates": 63,
+    "rebuild_equals_panel": 63,
+    "violations": 0
+  },
+  "money_tape_picks": {
+    "control_changed": 192,
+    "cues_checked": 192,
+    "with_null_contract": 192
+  },
+  "planted_rule_caught": true,
+  "planted_u_at_next_bar": {
+    "control_changed": 318,
+    "control_cues": 318,
+    "cue_seconds": 318,
+    "dates": 63,
+    "rebuild_equals_panel": 0,
+    "violations": 636
+  },
+  "results_read": false
+}
