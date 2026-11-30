@@ -1,0 +1,130 @@
+{
+  "delays": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "family": "EN626-EN631-EN632 pilot",
+  "files": {
+    "docs/research/simulation/2026-11-29-expiry-en604/EN608-counts.json": "ad46a45a8e4e6f98086bbb2b9c28a8273a84a6e53936f5cfb4c92c71e15273e8",
+    "docs/research/simulation/2026-11-29-expiry-en604/study604.py": "9b88503953a65633ce0ab878cf71e575b036397fe9f4af4374893f7fffdf1ff6",
+    "docs/research/simulation/2026-11-29-expiry-en615-plan/CLAUDE_REVIEW_R1.md": "ac4ebc922e697899b46e4d52b37a5a474e288536b789446cacabc7fa9b8bb6a8",
+    "docs/research/simulation/2026-11-29-expiry-en615-plan/PROPOSAL.md": "0ddf6ed44930d84c9150aa7a30eb44bbfffc6a09d1fe51e4f700179fefb074af",
+    "docs/research/simulation/2026-11-29-expiry-en615-plan/REVIEW_RESOLUTION.md": "c89099c3b96ea74cf409c6bfbaf135c8cfcfe562775c680f7f29be08dfb5159b",
+    "docs/research/simulation/2026-11-29-expiry-en615/results615.json": "9c75f6a45bf0cdab404e4ef293d57f4df51a3fbb8ed5e453726ad3e5d3571835",
+    "docs/research/simulation/2026-11-29-expiry-en615/score615.py": "288863e10ef6bc064e6b4cf00f296beb5d4e715b7abc0ae02675cc9c21566bef",
+    "docs/research/simulation/2026-11-29-expiry-en625-plan/CLAUDE_REVIEW_R1.md": "af8bacf40955c91532a2632388892fea9907f541dd6b1e635885468f8c1d08bf",
+    "docs/research/simulation/2026-11-29-expiry-en625-plan/PROPOSAL.md": "733d71284221b4dbae93b401f4ed4c2a0fcd6ec08a10157ac73ee79c23e550e2",
+    "docs/research/simulation/2026-11-29-expiry-en625-plan/REVIEW_RESOLUTION.md": "597001db7a50a908071d7ffa22aa1f0bece379e5c8caf87d55631a51818dd441",
+    "docs/research/simulation/2026-11-29-expiry-sensex-open/promptfill.py": "e5c4fba59b937c924238d4303280295291fd4c255c0dd7febc72cb84d105ea14",
+    "docs/research/simulation/2026-11-29-expiry-sensex-open/recompute_pf.py": "56752d44fef31cae4d0eb806f95194e203cf257565fd693442ae70d3e1573808",
+    "docs/research/simulation/2026-11-30-expiry-en630-plan/CLAUDE_REVIEW_R1.md": "54b1bbb634d859a08986840f23fc6c60a2415e43f4acfe6d8c0fac840b3f8d7d",
+    "docs/research/simulation/2026-11-30-expiry-en630-plan/PROPOSAL.md": "a0b85d2ac2ff706cac7448bc4145d31f80d78fb4d854d6afbfd9f457d2787813",
+    "docs/research/simulation/2026-11-30-expiry-en630-plan/REVIEW_RESOLUTION.md": "b344a981c4ae62266642623a6e7eddcedd0e9a0e634477087a4d1373dda209b0",
+    "docs/research/simulation/2026-11-30-expiry-en630/METHOD626P.md": "45c89e94f5cfa88d7756a5c8342611b765e5463385a9aa0a2ee7921a866b42f2",
+    "docs/research/simulation/2026-11-30-expiry-en630/check626.py": "0ba66a56ee6b6c3e1f57f7d23cc22b6e217507bdbb1cb24806d312639e4002b1",
+    "docs/research/simulation/2026-11-30-expiry-en630/common630.py": "113bfd9a6adada321ce153941d13a8dccef734ae917cee8b1dfed49eb35febca",
+    "docs/research/simulation/2026-11-30-expiry-en630/seconds626.py": "93477d9059413936557b6af154f7bf0fe9ec198dda38988e1d3759828493cbf7",
+    "docs/research/simulation/2026-11-30-expiry-en630/test_626.py": "d4a0c48870b457628f079074a6d0d50387696b980238e75461030bb5b5c69b1a",
+    "docs/research/simulation/expiry_replay/__init__.py": "6dd0f6693f1ac9ee9d3851f523d14ed3e4951d87cfc9fa04aca8cc4f751fada4",
+    "docs/research/simulation/expiry_replay/audit.py": "69c7d11d99348d54db8b48f5706b5affd2936cada110cb30737c8b9dcf2835f7",
+    "docs/research/simulation/expiry_replay/bar_replay.py": "55c931649942f99b3c477ccc6f60d52c4bbf0228a81bbd4583f2543fab66f7b3",
+    "docs/research/simulation/expiry_replay/bar_snapshot.py": "0d5eb4a6640b8bfbb94309a9ab91bf66da40443f6be35d0b95736d679e99c63e",
+    "docs/research/simulation/expiry_replay/bars.py": "16406019041a46c90fc695cda207a7b035c59429fba5ad75686dba5d876b4e4e",
+    "docs/research/simulation/expiry_replay/capital.py": "ac8445f54db60840d9fec33fcb365ff48ac264d9ec018691ef839f90498c19d7",
+    "docs/research/simulation/expiry_replay/cp_underlying.py": "f8ffc83a41a7b19ed62e7bf4866a5e79df6b51ae1750e3ffbe8b19514e3a31da",
+    "docs/research/simulation/expiry_replay/engine.py": "953700696db40915f8a835e0fa7b8a0fc261b03dab97f8dd36ca56e33a5e122d",
+    "docs/research/simulation/expiry_replay/evidence.py": "877c2517a2ad1d9323b3e411223c85299fda9ef95006b15c79b181df25a28811",
+    "docs/research/simulation/expiry_replay/example.py": "344fcb5e4ce73f2382400fa17ee86b3b9af16dd083d4bb8dc7e101c93a9b907a",
+    "docs/research/simulation/expiry_replay/parity.py": "a1a324bd5034297cf4c913c8625bb3b49f0e2518e6b90adea9dada39a7b227c4",
+    "docs/research/simulation/expiry_replay/protection.py": "b8df6a4635700f7032959a154c0d91e03219f596d74faa4cf288825440fd164b",
+    "docs/research/simulation/expiry_replay/raw_parity.py": "375f2255512114e3dcbd21c120bcde041523860138082d799b78fd69b6425540",
+    "docs/research/simulation/expiry_replay/recorder.py": "3ac4ba0c221f2fa56f4d5bdf2eeda80b42500c0de7830c4dd79eb0872e24242e",
+    "docs/research/simulation/expiry_replay/workflow.py": "6c1930ae66b7ee04b2eb30e85bf90748ccfc2f8b805e1aa8d5f74a63e888cbc3"
+  },
+  "numpy": "1.26.4",
+  "python": "3.11.9",
+  "reproduced_en615_exits": 121,
+  "sample": [
+    {
+      "clock": 47160,
+      "day": "2025-11-06",
+      "right": "PE",
+      "side": -1,
+      "strike": 83600.0
+    },
+    {
+      "clock": 46920,
+      "day": "2025-11-27",
+      "right": "PE",
+      "side": -1,
+      "strike": 85800.0
+    },
+    {
+      "clock": 47580,
+      "day": "2025-12-24",
+      "right": "PE",
+      "side": -1,
+      "strike": 85500.0
+    },
+    {
+      "clock": 52620,
+      "day": "2026-01-01",
+      "right": "PE",
+      "side": -1,
+      "strike": 85300.0
+    },
+    {
+      "clock": 48840,
+      "day": "2026-01-29",
+      "right": "CE",
+      "side": 1,
+      "strike": 82400.0
+    },
+    {
+      "clock": 51120,
+      "day": "2026-03-12",
+      "right": "PE",
+      "side": -1,
+      "strike": 76300.0
+    },
+    {
+      "clock": 48300,
+      "day": "2026-04-02",
+      "right": "CE",
+      "side": 1,
+      "strike": 72300.0
+    },
+    {
+      "clock": 48000,
+      "day": "2026-04-23",
+      "right": "CE",
+      "side": 1,
+      "strike": 77900.0
+    },
+    {
+      "clock": 49320,
+      "day": "2026-04-30",
+      "right": "CE",
+      "side": 1,
+      "strike": 77000.0
+    },
+    {
+      "clock": 51240,
+      "day": "2026-06-25",
+      "right": "PE",
+      "side": -1,
+      "strike": 77400.0
+    },
+    {
+      "clock": 50400,
+      "day": "2026-08-06",
+      "right": "CE",
+      "side": 1,
+      "strike": 78800.0
+    }
+  ]
+}

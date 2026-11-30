@@ -1,3 +1,8 @@
+<!-- EN626-PILOT-FROZEN -->
+## EN626/EN631/EN632 pilot on stored one-second rows, frozen (2026-11-30, Dev only)
+
+Owner asked to use the one-second data already stored. [Method](research/simulation/2026-11-30-expiry-en630/METHOD626P.md): only 11 of 121 SENSEX CROSS signals have rows for the signal's contract (from a download of each day's 09:15 strike); a pilot with no verdict, screen or forward arm. The minute exit rule repeats all 121 EN615 sales before any one-second outcome; [freeze](research/simulation/2026-11-30-expiry-en630/freeze626p.json). No download.
+
 <!-- EN635-CLOSE -->
 ## EN622-EN635 final report and checkpoint (2026-11-30, Dev only, not validated)
 
