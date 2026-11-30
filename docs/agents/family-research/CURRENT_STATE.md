@@ -1,3 +1,15 @@
+## Latest tester handoff: EN618-EN621 session 2 (2026-11-30, Dev only, not validated)
+
+[Report](../../research/simulation/2026-11-30-expiry-en618/REPORT.md) and
+[checkpoint](../../research/simulation/2026-11-30-expiry-en618/CHECKPOINT.md).
+EN618: NIFTY CROSS with no price limit fails (-Rs 9,505 at 6 ticks, -Rs 4,972
+at 1 tick; direction edge Rs 18 against a Rs 92 cost). EN619: the any-strike,
+two-way lattice's added trades lose on both indices (NIFTY -Rs 20,560, SENSEX
+-Rs 17,010 at the marks) and add only 1 and 3 afternoons. EN620/EN621 money
+stays closed. SENSEX CROSS is unchanged; EN625 test (g) and EN629 do not open.
+Separate raw-row rebuilds: 0 mismatches. Next: session 3 (EN626 A, EN627,
+EN622). Nothing live, pushed or deployed.
+
 ## Latest tester handoff: EN615-EN617 session 1 (2026-11-29, Dev only, not validated)
 
 [Report](../../research/simulation/2026-11-29-expiry-en615/REPORT.md) and

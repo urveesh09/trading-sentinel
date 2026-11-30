@@ -1,3 +1,8 @@
+<!-- EN618-SESSION2 -->
+## EN615-EN629 session 2 done: EN618-EN621 (2026-11-30, Dev only, not validated)
+
+[Report](research/simulation/2026-11-30-expiry-en618/REPORT.md) and [checkpoint](research/simulation/2026-11-30-expiry-en618/CHECKPOINT.md). No new entry works: EN618 NIFTY CROSS fails (closed; EN629 stays closed), EN619's added trades lose on both indices (EN625 test (g) will not open), [EN620](research/simulation/2026-11-30-expiry-en618/EN620.md) and [EN621](research/simulation/2026-11-30-expiry-en618/EN621.md) are write-ups with money not opened. None of the owner's four EN625-plan sentences was used. Next: session 3, EN626 phase A, EN627 and EN622. Nothing live, pushed or deployed.
+
 <!-- EN619-RESULT -->
 ## EN619 rolling two-way lattice: not a lead on either index (2026-11-30, Dev only, not validated)
 
