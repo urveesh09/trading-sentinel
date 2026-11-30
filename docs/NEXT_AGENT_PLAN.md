@@ -1,3 +1,8 @@
+<!-- EN636-FREEZE -->
+## EN636-EN639 joint freeze, NIFTY run 1 (2026-11-30, Dev only, not validated, nothing scored)
+
+[Freeze record](research/simulation/2026-11-30-expiry-en636/freeze636.json) and the engine's [binding freeze](research/simulation/2026-11-30-expiry-en636/freeze638.json), committed before any evaluation-date figure. EN637 fitted on the 16 kept 2024 dates only: beta -2.46, b 3.80 points, k 0.705. Rules, thresholds (Rs 150, with Rs 75 and Rs 300), seeds, the 72-date roster (fit 16, evaluation 56 of 2025-26) and every input and script hash are fixed; the only evaluation-date reading so far is [cue counts](research/simulation/2026-11-30-expiry-en636/counts638.json) (main arm cues on 42 of 56 evaluation dates; none on the 16 fit dates, because the 2024 lot is 25 against 75 and 65 and the threshold is in rupees a lot). A separate rebuild from raw rows (`check636.py`) agrees with the engine on 159 scratch tickets and 954 runs. Next: EN637 gate, then EN638 only if it passes, then EN636. No validator (owner's instruction). Commit local only; not pushed or deployed.
+
 <!-- EN636-DATA -->
 ## EN636-EN641 run 1: data checks and amendment before any fit (2026-11-30, Dev only, not validated)
 

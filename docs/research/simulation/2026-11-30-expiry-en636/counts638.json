@@ -1,0 +1,5186 @@
+{
+  "NIFTY|2024-05-30|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-05-30|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-05-30|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-05-30|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-05-30|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-05-30|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-06-13|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-06-13|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-06-13|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-06-13|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-06-13|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-06-13|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-06-27|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-06-27|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-06-27|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-06-27|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-06-27|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-06-27|thr75": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-07-11|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-11|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-11|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-11|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-11|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-11|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-25|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-25|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-25|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-25|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-25|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-07-25|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-08-08|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-08-08|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-08-08|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-08-08|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-08-08|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-08-08|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-08-22|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-08-22|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-08-22|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-08-22|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-08-22|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-08-22|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2024-09-05|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-09-05|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-09-05|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-09-05|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-09-05|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-09-05|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-09-19|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-09-19|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-09-19|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-09-19|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-09-19|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-09-19|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2024-10-03|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 39,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 39,
+      "option_series_with_tail": 39
+    }
+  },
+  "NIFTY|2024-10-03|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 39,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 39,
+      "option_series_with_tail": 39
+    }
+  },
+  "NIFTY|2024-10-03|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 39,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 39,
+      "option_series_with_tail": 39
+    }
+  },
+  "NIFTY|2024-10-03|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 39,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 39,
+      "option_series_with_tail": 39
+    }
+  },
+  "NIFTY|2024-10-03|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 39,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 39,
+      "option_series_with_tail": 39
+    }
+  },
+  "NIFTY|2024-10-03|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 39,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 39,
+      "option_series_with_tail": 39
+    }
+  },
+  "NIFTY|2024-10-17|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-10-17|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-10-17|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-10-17|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-10-17|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-10-17|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2024-10-31|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-10-31|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-10-31|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-10-31|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-10-31|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-10-31|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-14|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-14|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-14|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-14|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-14|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-14|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-11-28|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 41,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 41,
+      "option_series_with_tail": 41
+    }
+  },
+  "NIFTY|2024-11-28|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 41,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 41,
+      "option_series_with_tail": 41
+    }
+  },
+  "NIFTY|2024-11-28|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 41,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 41,
+      "option_series_with_tail": 41
+    }
+  },
+  "NIFTY|2024-11-28|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 41,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 41,
+      "option_series_with_tail": 41
+    }
+  },
+  "NIFTY|2024-11-28|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 41,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 41,
+      "option_series_with_tail": 41
+    }
+  },
+  "NIFTY|2024-11-28|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 41,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 41,
+      "option_series_with_tail": 41
+    }
+  },
+  "NIFTY|2024-12-12|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-12-12|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-12-12|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-12-12|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-12-12|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-12-12|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2024-12-26|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-12-26|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-12-26|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-12-26|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-12-26|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2024-12-26|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-01-09|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-01-09|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-01-09|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-01-09|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-01-09|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-01-09|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-01-23|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-01-23|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-01-23|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-01-23|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-01-23|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-01-23|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-06|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-06|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-06|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-06|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-06|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-06|thr75": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-02-20|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-02-20|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-02-20|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-02-20|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-02-20|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-02-20|thr75": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-03-06|main": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-03-06|mark2x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-03-06|mark4x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-03-06|prompt": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-03-06|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-03-06|thr75": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-03-20|main": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-03-20|mark2x": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-03-20|mark4x": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-03-20|prompt": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-03-20|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-03-20|thr75": {
+    "cues": 14,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-04-03|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-03|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-03|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-03|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-03|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-03|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-17|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 47,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 47,
+      "option_series_with_tail": 47
+    }
+  },
+  "NIFTY|2025-04-17|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 47,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 47,
+      "option_series_with_tail": 47
+    }
+  },
+  "NIFTY|2025-04-17|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 47,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 47,
+      "option_series_with_tail": 47
+    }
+  },
+  "NIFTY|2025-04-17|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 47,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 47,
+      "option_series_with_tail": 47
+    }
+  },
+  "NIFTY|2025-04-17|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 47,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 47,
+      "option_series_with_tail": 47
+    }
+  },
+  "NIFTY|2025-04-17|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 47,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 47,
+      "option_series_with_tail": 47
+    }
+  },
+  "NIFTY|2025-04-30|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-30|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-30|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-30|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-30|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-04-30|thr75": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-05-15|main": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 49,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 49,
+      "option_series_with_tail": 49
+    }
+  },
+  "NIFTY|2025-05-15|mark2x": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 49,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 49,
+      "option_series_with_tail": 49
+    }
+  },
+  "NIFTY|2025-05-15|mark4x": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 49,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 49,
+      "option_series_with_tail": 49
+    }
+  },
+  "NIFTY|2025-05-15|prompt": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 49,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 49,
+      "option_series_with_tail": 49
+    }
+  },
+  "NIFTY|2025-05-15|thr300": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 49,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 49,
+      "option_series_with_tail": 49
+    }
+  },
+  "NIFTY|2025-05-15|thr75": {
+    "cues": 14,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 49,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 49,
+      "option_series_with_tail": 49
+    }
+  },
+  "NIFTY|2025-05-29|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-05-29|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-05-29|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-05-29|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-05-29|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-05-29|thr75": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-06-12|main": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-06-12|mark2x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-06-12|mark4x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-06-12|prompt": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-06-12|thr300": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-06-12|thr75": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 37,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 37,
+      "option_series_with_tail": 37
+    }
+  },
+  "NIFTY|2025-06-26|main": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-06-26|mark2x": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-06-26|mark4x": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-06-26|prompt": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-06-26|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-06-26|thr75": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-07-10|main": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-10|mark2x": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-10|mark4x": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-10|prompt": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-10|thr300": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-10|thr75": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-24|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-24|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-24|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-24|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-24|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-07-24|thr75": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-08-07|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-08-07|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-08-07|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-08-07|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-08-07|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-08-07|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 35,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 35,
+      "option_series_with_tail": 35
+    }
+  },
+  "NIFTY|2025-08-21|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-08-21|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-08-21|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-08-21|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-08-21|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-08-21|thr75": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-09-02|main": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-09-02|mark2x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-09-02|mark4x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-09-02|prompt": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-09-02|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-09-02|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-09-16|main": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-09-16|mark2x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-09-16|mark4x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-09-16|prompt": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-09-16|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-09-16|thr75": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-09-30|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-09-30|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-09-30|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-09-30|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-09-30|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-09-30|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-10-14|main": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-10-14|mark2x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-10-14|mark4x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-10-14|prompt": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-10-14|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-10-14|thr75": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-10-28|main": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-10-28|mark2x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-10-28|mark4x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-10-28|prompt": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-10-28|thr300": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-10-28|thr75": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-11-11|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-11-11|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-11-11|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-11-11|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-11-11|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-11-11|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 33,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 33,
+      "option_series_with_tail": 33
+    }
+  },
+  "NIFTY|2025-11-25|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-11-25|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-11-25|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-11-25|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-11-25|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-11-25|thr75": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 29,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 29,
+      "option_series_with_tail": 29
+    }
+  },
+  "NIFTY|2025-12-09|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-12-09|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-12-09|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-12-09|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-12-09|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-12-09|thr75": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 31,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 31,
+      "option_series_with_tail": 31
+    }
+  },
+  "NIFTY|2025-12-23|main": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-12-23|mark2x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-12-23|mark4x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-12-23|prompt": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-12-23|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2025-12-23|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 27,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 27,
+      "option_series_with_tail": 27
+    }
+  },
+  "NIFTY|2026-01-06|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-06|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-06|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-06|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-06|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-06|thr75": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-13|main": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-13|mark2x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-13|mark4x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-13|prompt": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-13|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-13|thr75": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-20|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-20|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-20|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-20|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-20|thr300": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-20|thr75": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-27|main": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-27|mark2x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-27|mark4x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-27|prompt": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-27|thr300": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-01-27|thr75": {
+    "cues": 8,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-03|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-03|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-03|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-03|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-03|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-03|thr75": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-10|main": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-10|mark2x": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-10|mark4x": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-10|prompt": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-10|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-10|thr75": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-17|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-17|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-17|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-17|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-17|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-17|thr75": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-24|main": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-24|mark2x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-24|mark4x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-24|prompt": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-24|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-02-24|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-02|main": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-02|mark2x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-02|mark4x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-02|prompt": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-02|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-02|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-10|main": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-10|mark2x": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-10|mark4x": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-10|prompt": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-10|thr300": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-10|thr75": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-17|main": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-17|mark2x": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-17|mark4x": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-17|prompt": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-17|thr300": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-17|thr75": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-24|main": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-24|mark2x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-24|mark4x": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-24|prompt": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-24|thr300": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-24|thr75": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-30|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-30|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-30|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-30|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-30|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-03-30|thr75": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-07|main": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-07|mark2x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-07|mark4x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-07|prompt": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-07|thr300": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-07|thr75": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-13|main": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-13|mark2x": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-13|mark4x": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-13|prompt": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-13|thr300": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-13|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-21|main": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-21|mark2x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-21|mark4x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-21|prompt": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-21|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-21|thr75": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-28|main": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-28|mark2x": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-28|mark4x": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-28|prompt": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-28|thr300": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-04-28|thr75": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-05|main": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-05|mark2x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-05|mark4x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-05|prompt": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-05|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-05|thr75": {
+    "cues": 4,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-12|main": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-12|mark2x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-12|mark4x": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-12|prompt": {
+    "cues": 1,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-12|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-12|thr75": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-19|main": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-19|mark2x": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-19|mark4x": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-19|prompt": {
+    "cues": 12,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-19|thr300": {
+    "cues": 3,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-19|thr75": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-26|main": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-26|mark2x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-26|mark4x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-26|prompt": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-26|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-05-26|thr75": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-02|main": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-02|mark2x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-02|mark4x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-02|prompt": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-02|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-02|thr75": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-09|main": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-09|mark2x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-09|mark4x": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-09|prompt": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-09|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-09|thr75": {
+    "cues": 10,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-16|main": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-16|mark2x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-16|mark4x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-16|prompt": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-16|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-16|thr75": {
+    "cues": 13,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-23|main": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-23|mark2x": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-23|mark4x": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-23|prompt": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-23|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-23|thr75": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-30|main": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-30|mark2x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-30|mark4x": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-30|prompt": {
+    "cues": 5,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-30|thr300": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-06-30|thr75": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-07|main": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-07|mark2x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-07|mark4x": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-07|prompt": {
+    "cues": 6,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-07|thr300": {
+    "cues": 2,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-07|thr75": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-14|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-14|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-14|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-14|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-14|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-14|thr75": {
+    "cues": 7,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-21|main": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-21|mark2x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-21|mark4x": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-21|prompt": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-21|thr300": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-21|thr75": {
+    "cues": 0,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-28|main": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-28|mark2x": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-28|mark4x": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-28|prompt": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-28|thr300": {
+    "cues": 9,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  },
+  "NIFTY|2026-07-28|thr75": {
+    "cues": 11,
+    "fidelity": "TRADE_BAR_PROXY",
+    "registered_options": 42,
+    "source_coverage": {
+      "future_rows": 0,
+      "index_rows": 29,
+      "native_seconds": 60,
+      "option_series_with_entry_bars": 42,
+      "option_series_with_tail": 42
+    }
+  }
+}

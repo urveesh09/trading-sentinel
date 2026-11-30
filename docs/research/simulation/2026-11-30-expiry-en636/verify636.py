@@ -90,7 +90,7 @@ def main(out):
         kept_with_stale_prints=sorted(d for d, r in ok.items()
                                       if r["as_written"] == "FAIL" and r["amended"] == "PASS"))
     out.write_text(json.dumps(dict(tolerance=TOL, deep_steps=DEEP_STEPS, summary=summary, per_date=rows),
-                              indent=1) + "\n", encoding="utf-8")
+                              indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(summary))
 
 
