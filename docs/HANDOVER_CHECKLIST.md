@@ -1,3 +1,8 @@
+<!-- EN635-CLOSE -->
+## EN622-EN635 final report and checkpoint (2026-11-30, Dev only, not validated)
+
+[Report](research/simulation/2026-11-30-expiry-en630/REPORT.md) and [checkpoint](research/simulation/2026-11-30-expiry-en630/CHECKPOINT.md). No entry is confirmed; EN625's one opening was SUPPORT_BLOCKED and the 42 older SENSEX dates are now used. Next: forward recording only (EN628, recording tool not built). Nothing live, pushed or deployed.
+
 <!-- EN625-RESULT -->
 ## EN625 opened once: SUPPORT_BLOCKED, 21 signals on 42 older SENSEX dates (2026-11-30, Dev only, not validated)
 
