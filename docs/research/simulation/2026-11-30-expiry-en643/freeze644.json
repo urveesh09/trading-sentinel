@@ -1,0 +1,237 @@
+{
+ "authorisation": "none needed: used dates only",
+ "constants": {
+  "draw_first_clock": 46800,
+  "draw_last_clock": 53820,
+  "draws_per_date": 20,
+  "fee_rupees": 23.6,
+  "floor_bp": 0.5,
+  "reach_points": 200,
+  "seed": 644,
+  "share_dip": 0.6,
+  "share_option_only": 0.55
+ },
+ "cues": [
+  [
+   "2024-10-31",
+   49740,
+   1
+  ],
+  [
+   "2024-10-31",
+   50640,
+   -1
+  ],
+  [
+   "2025-02-06",
+   48480,
+   1
+  ],
+  [
+   "2025-02-06",
+   52920,
+   1
+  ],
+  [
+   "2025-03-06",
+   52920,
+   1
+  ],
+  [
+   "2025-04-17",
+   49980,
+   1
+  ],
+  [
+   "2025-04-17",
+   52800,
+   1
+  ],
+  [
+   "2025-06-12",
+   47580,
+   1
+  ],
+  [
+   "2025-06-12",
+   49080,
+   -1
+  ],
+  [
+   "2025-08-07",
+   47820,
+   -1
+  ],
+  [
+   "2025-08-07",
+   50940,
+   1
+  ],
+  [
+   "2025-08-21",
+   52080,
+   -1
+  ],
+  [
+   "2025-09-02",
+   50400,
+   -1
+  ],
+  [
+   "2025-09-02",
+   50580,
+   -1
+  ],
+  [
+   "2025-10-14",
+   48540,
+   1
+  ],
+  [
+   "2025-11-11",
+   48240,
+   1
+  ],
+  [
+   "2025-11-11",
+   48300,
+   1
+  ],
+  [
+   "2025-11-11",
+   50040,
+   1
+  ],
+  [
+   "2025-11-25",
+   52080,
+   -1
+  ],
+  [
+   "2025-12-09",
+   52200,
+   -1
+  ],
+  [
+   "2026-02-17",
+   52320,
+   -1
+  ],
+  [
+   "2026-02-17",
+   52980,
+   1
+  ],
+  [
+   "2026-02-24",
+   51540,
+   1
+  ],
+  [
+   "2026-03-02",
+   50460,
+   -1
+  ],
+  [
+   "2026-03-02",
+   51000,
+   1
+  ],
+  [
+   "2026-03-02",
+   51060,
+   1
+  ],
+  [
+   "2026-04-07",
+   49020,
+   1
+  ],
+  [
+   "2026-04-21",
+   50160,
+   1
+  ],
+  [
+   "2026-04-21",
+   52980,
+   -1
+  ],
+  [
+   "2026-05-26",
+   52860,
+   -1
+  ],
+  [
+   "2026-05-26",
+   53100,
+   -1
+  ],
+  [
+   "2026-08-04",
+   48960,
+   -1
+  ],
+  [
+   "2026-09-01",
+   50160,
+   -1
+  ],
+  [
+   "2026-09-15",
+   51540,
+   -1
+  ],
+  [
+   "2026-09-22",
+   51480,
+   1
+  ],
+  [
+   "2026-09-22",
+   51660,
+   1
+  ],
+  [
+   "2026-09-29",
+   49860,
+   1
+  ]
+ ],
+ "cues_sha256": "894bbe60296c56f7c8ede9bd3883a822d496cfdb6a3e91528d334eb97be0af94",
+ "dates": 76,
+ "decay_only": "median cue opt1 in rupees per lot <= median baseline opt1 in rupees per lot + 23.60",
+ "family": "EN644 (where the one-minute dip comes from)",
+ "git_head_at_freeze": "7b2e2ba02fe8ad6e490429135cf4e3871869dfc4",
+ "hashes": {
+  "check644.py": "4e03b1fb1ffde99798fd2de69bdd4e653045f2ab21d2c0bbac09f32731e43134",
+  "common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/AMENDMENT.md": "1c17178267a3001e076fd574c3825eac5fe5a93ab8830290df88223437d3bb86",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/PROPOSAL.md": "f089c74f93de0a03211206b9fe646957d532ed60b62a9fba12f6af464e44559b",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/packet.json": "32651cd46e6dabe9999e20bd3c85d1a1ab743e82472b1ce41ae88576c5a9ab2c",
+  "en644.py": "9fab6b6142b060a050d8be10a18ac87c274c21aeb11a5083e0f577f3ffe11d0f",
+  "make_freeze643.py": "ec081d0521993c04f00174ec0345edeb5625b365e976b6b84469c47bb344bcf1",
+  "test_en644.py": "95563101b88c2c0b27066beffd91a05479b39d1656a37378999999e3bd762a41"
+ },
+ "inputs": {
+  "books_digest": "30bc4c38105617b4f654f1a90a2135e9f48071b09f7f85431bbeda29ce4f1892",
+  "counts": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+  "coverage": "4d5eb38c1f79f39fa8081e1727f7de170b45d7fde9210da535addb68ee08bd33",
+  "snapshots_digest": "7ddadca4b00a92534d6d786602bff4c694a046c40a4b0459c165f0f9f1e3600e"
+ },
+ "lanes": {
+  "A": "fill_at_decision_open, delay 0 (open of bar T)",
+  "B1": "default lane, delay 0.25 s (open of bar T+60)",
+  "B2": "same contract re-issued at T+60 with a fresh quote, delay 0.25 s (open of bar T+120); AMENDMENT A1"
+ },
+ "read_before_freeze": "timing and counts of rebuilt lanes (A 0 s, B1 60 s, B2 120 s; buys 33 / 25 / 28; A and B1 equal the saved books on all 23 cue dates) and a one-date mechanics probe printing two orders (2025-04-17); no dip, d1, routing, baseline or break-even figure",
+ "routing": {
+  "INDEX_DIP": "share of cues with index d1 < 0 >= 60% and median d1 < 0",
+  "MIXED": "anything else",
+  "OPTION_ONLY": "share < 55%"
+ },
+ "rule_note": "EN643.md",
+ "rule_note_sha256_at_freeze": "53f05dbe35c4c72c4d97d6df023e4fae32309e04d277d13a61bfe2c22fb9a949",
+ "useful_size": "OLS (intercept) of opt1 rupees per lot on retrace points x units over matched cues; points = 23.60 / (slope x median units); bp = points / median cue close x 1e4; floor 0.5 bp; slope not positive -> floor, stated",
+ "written": "2026-11-30, before any EN644 figure was read"
+}

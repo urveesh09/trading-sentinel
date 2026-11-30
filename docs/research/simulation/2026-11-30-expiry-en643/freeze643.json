@@ -1,0 +1,74 @@
+{
+ "en643": {
+  "books_digest": "30bc4c38105617b4f654f1a90a2135e9f48071b09f7f85431bbeda29ce4f1892",
+  "brokerage_rupees": [
+   0,
+   10,
+   15,
+   20
+  ],
+  "dates": 76,
+  "lanes": {
+   "A_1tick": [
+    "pf",
+    "E032|CHOSEN|PROMPT|1"
+   ],
+   "A_20tick": [
+    "pf",
+    "E032|CHOSEN|PROMPT|20"
+   ],
+   "B1_1tick": [
+    "en584",
+    "E03.2_RAW|0.25|1|0|0"
+   ],
+   "B1_1tick_strict": [
+    "en584",
+    "E03.2_RAW|0.25|1|0|1"
+   ],
+   "B1_3tick": [
+    "en584",
+    "E03.2_RAW|0.25|3|0|0"
+   ]
+  },
+  "lots_per_order": [
+   1,
+   2,
+   3
+  ],
+  "primary": [
+   "B1_1tick",
+   "A_1tick"
+  ],
+  "stt_change": "2026-04-01"
+ },
+ "en647": {
+  "book": "E032|CHOSEN|PROMPT|1",
+  "books_digest": "43d0239ba01cf1dcf4fb30f556328ec0a6ccaeb09a0c171df0430c46f2b12f52",
+  "cue_list_sha256": "94fc392d328aa297d2b9157aacb5be6f80312290fb9e11206006f35a1d6c5c90",
+  "cues": 20,
+  "dates": 63,
+  "stale_share_threshold": 0.2
+ },
+ "family": "EN643 (what E03.2 pays) and EN647 (E03.2 on SENSEX)",
+ "git_head_at_freeze": "7b2e2ba02fe8ad6e490429135cf4e3871869dfc4",
+ "hashes": {
+  "check643.py": "6bcc973da6327815105027a517f96a8ea3524e20d8a0e872ed3b68770d77177f",
+  "check647.py": "7049d34d30adde74bf2da9293a493cd8e23e99b0dcfd68929773bca5849ba695",
+  "common643.py": "7e57b295436b279941f55c82893d50c66014956e3ccd3d1b21da3059b59b9737",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/AMENDMENT.md": "1c17178267a3001e076fd574c3825eac5fe5a93ab8830290df88223437d3bb86",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/PROPOSAL.md": "f089c74f93de0a03211206b9fe646957d532ed60b62a9fba12f6af464e44559b",
+  "docs/research/simulation/2026-11-30-expiry-en643-plan/packet.json": "32651cd46e6dabe9999e20bd3c85d1a1ab743e82472b1ce41ae88576c5a9ab2c",
+  "en643.py": "1dc8836920d73713f97d4628291443a5ac46e938acf153048b0ab913308f9d59",
+  "en647.py": "8eb18fdb4885c06ddb018bad1d08768114873ddcaead58e7d679f18ed62be6d9",
+  "make_freeze643.py": "ec081d0521993c04f00174ec0345edeb5625b365e976b6b84469c47bb344bcf1",
+  "test_en643.py": "0aa7d19ca755e2c3ee4dd34fef69f621b5be80b85bbc0151d79c36e74efac18e",
+  "test_en647.py": "88646d4b565e80401fa90cf74efde41a6e91f9b4ceeb561a5303955320f0b2f3"
+ },
+ "inputs": {
+  "counts": "e746b59464d991c3bab0b6ffac62b974d118456d868b57ba003c672ac7735c55",
+  "coverage": "4d5eb38c1f79f39fa8081e1727f7de170b45d7fde9210da535addb68ee08bd33"
+ },
+ "rule_note": "EN643.md",
+ "rule_note_sha256_at_freeze": "53f05dbe35c4c72c4d97d6df023e4fae32309e04d277d13a61bfe2c22fb9a949",
+ "written": "2026-11-30, before any EN643 or EN647 figure was read"
+}

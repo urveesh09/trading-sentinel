@@ -1,3 +1,18 @@
+<!-- EN643-FREEZE -->
+## EN643-EN647 run 1 rules and code frozen (2026-11-30, Dev only, local commit, not validated)
+
+Tester run 1 of the plan `docs/research/simulation/2026-11-30-expiry-en643-plan/` (goal: make the deployed ticket E03.2
+better, even a little). Frozen before any figure: EN643 (what E03.2 pays: re-price the saved NIFTY books at brokerage
+Rs 0/10/15/20 and 1-3 lots per order, check the 0.15% sale STT from 2026-04-01), EN644 (where the one-minute post-cue dip
+comes from: index, future, option and a random-minute decay baseline, on the 76 used NIFTY dates; routing rule and EN645's
+useful size frozen in `freeze644.json`), EN647 (stale futures at SENSEX E03.2 cues; keep or drop SENSEX). Plan fix before
+any score: lane B2 as written (delay 60.25 s) cannot run (the engine needs 120.25 s of sale headroom, only 120 s exist)
+and would delay every sale too, so B2 is the same contract re-issued at T+60 with a fresh quote (`AMENDMENT.md` A1-A6).
+Files in `docs/research/simulation/2026-11-30-expiry-en643/`: `EN643.md` (rules), `en643.py`, `en644.py`, `en647.py`,
+32 synthetic tests, `check643.py`, `check644.py`, `check647.py` (separate rebuilds from raw rows), `freeze643.json`,
+`freeze644.json`. Owner sentences: L1 and R2 authorised; C1X only after EN645 finds a lead. Configuration or migration
+impact: none. Nothing pushed, deployed, downloaded or run live; C1 and 2023 stay closed.
+
 <!-- EN642-RESULT -->
 ## EN642 result: CLOSE, the option market guesses the official closing value better than we do (2026-11-30, Dev only, local commit, not validated)
 
