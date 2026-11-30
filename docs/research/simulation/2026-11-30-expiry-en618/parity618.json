@@ -1,0 +1,40 @@
+{
+  "check": "Cue and money-wiring parity before any new score",
+  "cues": {
+    "NIFTY": {
+      "availability_added": 0,
+      "availability_removed": 5,
+      "control_dates_differing": 40,
+      "cross13": 133,
+      "lattice": 186,
+      "no_availability": 191,
+      "no_availability_dates": 68,
+      "restricted_equal": 76,
+      "sessions": 76
+    },
+    "SENSEX": {
+      "availability_added": 0,
+      "availability_removed": 11,
+      "control_dates_differing": 36,
+      "cross13": 121,
+      "lattice": 227,
+      "no_availability": 238,
+      "no_availability_dates": 60,
+      "restricted_equal": 63,
+      "sessions": 63
+    }
+  },
+  "money_on_saved_sensex_cross_books": {
+    "books": 504,
+    "books_differing_from_another_tick_level": 456,
+    "cue_labels_over_all_books": {
+      "BOUGHT": 861,
+      "COOLDOWN": 39,
+      "POSITION_OPEN": 68
+    },
+    "mismatches": 0,
+    "orders": 1722
+  },
+  "new_outcomes_read": false,
+  "plan_cues_sha256": "81a2690efdedb5745c56831c28913e928c6102497f5df8a1fc458f22c2657a98"
+}

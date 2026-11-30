@@ -1,0 +1,59 @@
+{
+  "changed_by_later_rows": 0,
+  "check": "Cut and corrupted rows from the cue second change no cue, class or pick",
+  "cue_builders_from_raw_rows": {
+    "NIFTY": {
+      "control_changed": {
+        "CROSS13": 133,
+        "LATTICE": 186
+      },
+      "control_cues": {
+        "CROSS13": 133,
+        "LATTICE": 186
+      },
+      "corruptions": 186,
+      "cue_seconds": 186,
+      "cuts": 186,
+      "days": 76,
+      "identical_to_panel": 76
+    },
+    "SENSEX": {
+      "control_changed": {
+        "CROSS13": 121,
+        "LATTICE": 227
+      },
+      "control_cues": {
+        "CROSS13": 121,
+        "LATTICE": 227
+      },
+      "corruptions": 227,
+      "cue_seconds": 227,
+      "cuts": 227,
+      "days": 63,
+      "identical_to_panel": 63
+    }
+  },
+  "money_tape_picks": {
+    "CROSS13|NIFTY": {
+      "control_changed": 133,
+      "cues_checked": 133,
+      "with_null_contract": 133
+    },
+    "CROSS13|SENSEX": {
+      "control_changed": 121,
+      "cues_checked": 121,
+      "with_null_contract": 121
+    },
+    "INCR|NIFTY": {
+      "control_changed": 53,
+      "cues_checked": 53,
+      "with_null_contract": 53
+    },
+    "INCR|SENSEX": {
+      "control_changed": 107,
+      "cues_checked": 107,
+      "with_null_contract": 107
+    }
+  },
+  "results_read": false
+}

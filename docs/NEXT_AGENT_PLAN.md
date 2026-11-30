@@ -1,3 +1,8 @@
+<!-- EN618-PREPARED -->
+## EN618/EN619 prepared: counts, parity, causal and rebuild checks (2026-11-30, Dev only, nothing scored)
+
+[Plan](research/simulation/2026-11-30-expiry-en618/PLAN.md), [EN618 method](research/simulation/2026-11-30-expiry-en618/METHOD618.md), [EN619 method](research/simulation/2026-11-30-expiry-en618/METHOD619.md). Counts only: NIFTY CROSS13 133 cues/67 dates, all with a usable contract; lattice NIFTY 186/68, SENSEX 227/60; added 53 and 107, gates attainable. New money wiring reproduces all 504 saved SENSEX CROSS prompt-fill books; cut and corrupted raw rows change no cue; a second cue implementation matches 827 rows. Next: both freezes, then one score each. No engine, runtime or Production change; nothing live.
+
 <!-- EN615_SESSION1 -->
 ## EN615-EN617 session 1 complete (2026-11-29, Dev only, not validated)
 
