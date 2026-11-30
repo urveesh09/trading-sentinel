@@ -1,0 +1,8 @@
+{
+  "check": "Second EN623 implementation from raw rows",
+  "mismatches": 0,
+  "planted_change_detected": true,
+  "figures": 630,
+  "fit_ratios": 5500,
+  "returns": 27800
+}

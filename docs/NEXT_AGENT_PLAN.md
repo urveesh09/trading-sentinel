@@ -1,3 +1,8 @@
+<!-- EN623-RESULT -->
+## EN623 cheap-minute map: FAIL (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en630/EN623.md): in 2026 cheap minutes were no better than other minutes (NIFTY -1.4% on 24 dates, p .90; SENSEX +2.6% on 28 dates, p .30) and buying them lost 6.0% and 1.9% after costs in 8 minutes. EN633 and test (j) do not open; forward arms S-F and N-F are closed; the cheap-option premise is closed for expiry afternoons. [Separate rebuild](research/simulation/2026-11-30-expiry-en630/check623-receipt.json): 27,800 returns, 0 mismatches. Nothing live.
+
 <!-- EN623-FROZEN -->
 ## EN623 frozen before any return; S-F and N-F forward rules added (2026-11-30, Dev only)
 
