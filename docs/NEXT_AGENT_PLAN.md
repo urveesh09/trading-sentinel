@@ -1,3 +1,8 @@
+<!-- EN637-RESULT -->
+## EN637 gate FAILED on NIFTY; EN638, EN639, EN640 NOT_OPENED (2026-11-30, Dev only, not validated)
+
+[Result](research/simulation/2026-11-30-expiry-en636/EN637.md): the frozen settlement-value model (fitted on 16 kept 2024 dates) is biased low and too narrow on the 56 evaluation dates: mean z 0.25-0.78 across 15:15-15:28 (limit 0.25), sd 1.34 at 15:15 (limit 1.33), 90% coverage 78.6% at 15:28 (floor 82%). The offset between the official value and the half-hour average moved from -2.46 points (2024) to -0.47 (2025) and -0.08 (2026); the typical miss at 15:28 is 3.7 points, about Rs 130 for one lot, the size of the Rs 150 edge EN638 needed. By the frozen rule [EN638 and EN639](research/simulation/2026-11-30-expiry-en636/EN638.md) were not scored and EN640 stays closed for NIFTY; no refit. Settlement differs from the last live bar by a median of 18.5 points, so the gap exists but this model cannot forecast it well enough. [Separate rebuild](research/simulation/2026-11-30-expiry-en636/check_gate637.json): agrees to 2e-16. No profit claim. Local commit only; no validator (owner's instruction).
+
 <!-- EN636-FREEZE -->
 ## EN636-EN639 joint freeze, NIFTY run 1 (2026-11-30, Dev only, not validated, nothing scored)
 

@@ -5,7 +5,7 @@ fills, the cash settlement and the early exits from the written rules, and compa
 tables paisa by paisa.
 
     python -B check636.py tickets <tickets636.json> <out.json>
-    python -B check636.py en638 <results638.json> <out.json>        (after EN638 is scored)
+    python -B check636.py gate <gate637.json> <out.json>             (EN637 fit and gate, independent code)
 """
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
 from math import erf, exp, pi, sqrt
@@ -35,7 +35,7 @@ def rates(day):
 class Day:
     """One expiry day's raw rows: index and option one-minute bars with the tape's validity rule."""
 
-    def __init__(self, db, day):
+    def __init__(self, db, day, with_options=True):
         self.day = day
         self.lot = json.loads(LOTS.read_text(encoding="utf-8"))["days"]["NIFTY"][day]["lot"]
         self.S100 = round(db.execute("SELECT close FROM candles WHERE kind='daily' AND underlying='NIFTY' "
@@ -51,7 +51,7 @@ class Day:
         for strike, right, stamp, o, h, l, c, v in db.execute(
                 "SELECT strike, opt, datetime, open, high, low, close, volume FROM candles WHERE kind='option' "
                 "AND underlying='NIFTY' AND expiry=? AND interval='1minute' AND substr(datetime,1,10)=? "
-                "ORDER BY strike, opt, datetime", (day, day)):
+                "ORDER BY strike, opt, datetime", (day, day)) if with_options else ():
             if not self.valid(o, h, l, c):
                 continue
             s = self.second(stamp)
@@ -208,8 +208,83 @@ def check_tickets(tickets_path, out_path):
     print(result["tickets_checked"], "tickets", result["runs_checked"], "runs", result["mismatches"], "mismatches")
 
 
+def pct(values, q):
+    v = sorted(values)
+    pos = (len(v) - 1) * q / 100
+    lo = int(pos)
+    hi = min(lo + 1, len(v) - 1)
+    return v[lo] + (v[hi] - v[lo]) * (pos - lo)
+
+
+def phi(x):
+    return exp(-x * x / 2) / sqrt(2 * pi)
+
+
+def state(d, t):
+    """A, I and sigma at 15:t:00 from the raw bars that started before 15:t."""
+    base = 15 * 60
+    bar = lambda m: d.index[m * 60]                                   # (open, high, low, close)   # noqa: E731
+    known = [(bar(base + j)[1] + bar(base + j)[2] + bar(base + j)[3]) / 3 for j in range(t)]
+    closes = {m: bar(m)[3] for m in range(14 * 60 - 1, base + t)}
+    steps = [closes[m] - closes[m - 1] for m in range(14 * 60, base + t)]
+    return statistics.fmean(known), closes[base + t - 1], statistics.stdev(steps)
+
+
+def check_gate(gate_path, out_path):
+    out_path = Path(out_path)
+    if out_path.exists():
+        raise FileExistsError(out_path)
+    gate = json.loads(Path(gate_path).read_text(encoding="utf-8"))
+    fit = json.loads((HERE / "fit636.json").read_text(encoding="utf-8"))
+    kept = sorted(json.loads((HERE / "sessions636.json").read_text(encoding="utf-8"))["dates"])
+    with sqlite3.connect(HISTORY.resolve().as_uri() + "?mode=ro", uri=True, timeout=5) as db:
+        days = {d: Day(db, d, with_options=False) for d in kept}
+    fit_days = [d for d in kept if d.startswith("2024")]
+    eval_days = [d for d in kept if d[:4] in ("2025", "2026")]
+    a30 = lambda d: statistics.fmean((days[d].index[(900 + j) * 60][1] + days[d].index[(900 + j) * 60][2]   # noqa: E731
+                                      + days[d].index[(900 + j) * 60][3]) / 3 for j in range(30))
+    official = lambda d: days[d].S100 / 100                                                                   # noqa: E731
+    e = {d: official(d) - a30(d) for d in kept}
+    beta = statistics.fmean(e[d] for d in fit_days)
+    b = sqrt(statistics.fmean(e[d] ** 2 for d in fit_days))
+    floors = {t: pct([state(days[d], t)[2] for d in fit_days], 10) for t in range(1, 29)}
+
+    def mean_sd(d, t, k):
+        A, I, sigma = state(days[d], t)
+        sigma = max(sigma, floors[t])
+        w, n = t / 30, 30 - t
+        var_r = sigma ** 2 * (n + 1) * (2 * n + 1) / (6 * n)
+        return w * (A + beta) + (1 - w) * I, k * sqrt((1 - w) ** 2 * var_r + (w * b) ** 2)
+
+    z1 = [(official(d) - mean_sd(d, t, 1.0)[0]) / mean_sd(d, t, 1.0)[1] for d in fit_days for t in range(15, 29)]
+    k = statistics.stdev(z1)
+    rows, ok = {}, True
+    for t in (15, 20, 25, 28):
+        z = [(official(d) - mean_sd(d, t, k)[0]) / mean_sd(d, t, k)[1] for d in eval_days]
+        row = dict(mean_z=statistics.fmean(z), sd_z=statistics.stdev(z), cover90=sum(abs(x) <= 1.645 for x in z) / len(z))
+        row["pass"] = abs(row["mean_z"]) <= .25 and .75 <= row["sd_z"] <= 1.33 and .82 <= row["cover90"] <= .96
+        ok &= row["pass"]
+        rows[f"15:{t:02d}"] = row
+    compare = dict(beta=beta - fit["model"]["beta"], b=b - fit["model"]["b"], k=k - fit["model"]["k"],
+                   floors=max(abs(floors[t] - fit["model"]["floors"][str(t)]) for t in range(1, 29)))
+    for name, row in rows.items():
+        g = gate["gate"]["clocks"][name]
+        compare[name] = max(abs(row["mean_z"] - g["mean_z"]), abs(row["sd_z"] - g["sd_z"]), abs(row["cover90"] - g["cover90"]))
+    year = {y: dict(n=len([d for d in kept if d.startswith(y)]),
+                    mean_settlement_minus_time_average=round(statistics.fmean(e[d] for d in kept if d.startswith(y)), 3),
+                    rms=round(sqrt(statistics.fmean(e[d] ** 2 for d in kept if d.startswith(y))), 3),
+                    sd=round(statistics.stdev(e[d] for d in kept if d.startswith(y)), 3)) for y in ("2024", "2025", "2026")}
+    result = dict(rebuilt=dict(beta=beta, b=b, k=k, gate_pass=bool(ok), clocks=rows), max_abs_difference=compare,
+                  agrees=bool(max(compare.values()) < 1e-9 and ok == gate["gate"]["pass_"]),
+                  description_settlement_minus_time_average_by_year=year)
+    out_path.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print("gate rebuild agrees:", result["agrees"], "max difference", max(compare.values()), year)
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "tickets":
+    if sys.argv[1] == "gate":
+        check_gate(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "tickets":
         check_tickets(sys.argv[2], sys.argv[3])
     else:
         raise SystemExit("unknown action")

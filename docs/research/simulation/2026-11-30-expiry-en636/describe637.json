@@ -1,0 +1,158 @@
+{
+ "15:15": {
+  "mean_miss_points": 1.38,
+  "rms_miss_points": 8.23,
+  "outside_90pct_band": 9,
+  "above_band": 7,
+  "below_band": 2,
+  "by_year": {
+   "2025": {
+    "n": 26,
+    "mean_z": 0.029,
+    "sd_z": 1.323,
+    "mean_miss_points": 0.01
+   },
+   "2026": {
+    "n": 30,
+    "mean_z": 0.449,
+    "sd_z": 1.35,
+    "mean_miss_points": 2.57
+   }
+  },
+  "worst_dates": [
+   {
+    "date": "2025-04-30",
+    "z": -5.14,
+    "miss_points": -26.06
+   },
+   {
+    "date": "2026-07-28",
+    "z": 4.7,
+    "miss_points": 19.08
+   },
+   {
+    "date": "2026-05-12",
+    "z": 2.53,
+    "miss_points": 17.28
+   }
+  ],
+  "rms_miss_in_rupees_for_one_atm_lot_at_half_delta": 287.0
+ },
+ "15:20": {
+  "mean_miss_points": 1.41,
+  "rms_miss_points": 5.02,
+  "outside_90pct_band": 6,
+  "above_band": 3,
+  "below_band": 3,
+  "by_year": {
+   "2025": {
+    "n": 26,
+    "mean_z": 0.241,
+    "sd_z": 1.185,
+    "mean_miss_points": 0.74
+   },
+   "2026": {
+    "n": 30,
+    "mean_z": 0.562,
+    "sd_z": 1.113,
+    "mean_miss_points": 2.0
+   }
+  },
+  "worst_dates": [
+   {
+    "date": "2026-04-28",
+    "z": 4.48,
+    "miss_points": 17.51
+   },
+   {
+    "date": "2025-04-30",
+    "z": -3.91,
+    "miss_points": -14.28
+   },
+   {
+    "date": "2025-07-10",
+    "z": -2.26,
+    "miss_points": -9.42
+   }
+  ],
+  "rms_miss_in_rupees_for_one_atm_lot_at_half_delta": 175.0
+ },
+ "15:25": {
+  "mean_miss_points": 1.9,
+  "rms_miss_points": 3.78,
+  "outside_90pct_band": 9,
+  "above_band": 7,
+  "below_band": 2,
+  "by_year": {
+   "2025": {
+    "n": 26,
+    "mean_z": 0.494,
+    "sd_z": 0.885,
+    "mean_miss_points": 1.28
+   },
+   "2026": {
+    "n": 30,
+    "mean_z": 0.956,
+    "sd_z": 1.48,
+    "mean_miss_points": 2.45
+   }
+  },
+  "worst_dates": [
+   {
+    "date": "2026-04-28",
+    "z": 6.01,
+    "miss_points": 15.48
+   },
+   {
+    "date": "2026-07-28",
+    "z": 3.29,
+    "miss_points": 7.99
+   },
+   {
+    "date": "2026-04-13",
+    "z": 2.87,
+    "miss_points": 8.48
+   }
+  ],
+  "rms_miss_in_rupees_for_one_atm_lot_at_half_delta": 132.0
+ },
+ "15:28": {
+  "mean_miss_points": 1.97,
+  "rms_miss_points": 3.68,
+  "outside_90pct_band": 12,
+  "above_band": 10,
+  "below_band": 2,
+  "by_year": {
+   "2025": {
+    "n": 26,
+    "mean_z": 0.651,
+    "sd_z": 0.905,
+    "mean_miss_points": 1.65
+   },
+   "2026": {
+    "n": 30,
+    "mean_z": 0.894,
+    "sd_z": 1.462,
+    "mean_miss_points": 2.25
+   }
+  },
+  "worst_dates": [
+   {
+    "date": "2026-04-28",
+    "z": 4.89,
+    "miss_points": 12.38
+   },
+   {
+    "date": "2026-07-28",
+    "z": 3.41,
+    "miss_points": 8.58
+   },
+   {
+    "date": "2026-04-13",
+    "z": 3.33,
+    "miss_points": 8.53
+   }
+  ],
+  "rms_miss_in_rupees_for_one_atm_lot_at_half_delta": 128.0
+ }
+}
