@@ -1,3 +1,8 @@
+<!-- EN636-CHECKPOINT -->
+## EN636-EN641 run 1 (NIFTY) checkpoint (2026-11-30, Dev only, not validated)
+
+[Checkpoint](research/simulation/2026-11-30-expiry-en636-plan/CHECKPOINT.md): engine extension (`422f400f`), plan and data checks (`e07619ad`), joint freeze (`7582a7c8`), EN637 gate failed on NIFTY so EN638/EN639/EN640 not opened (`6612ba28`), EN636 random batting loses (`515cfee8`). Not validated (owner declined the validator for this run); nothing live, pushed or deployed. Open: the EN641 registration commit is due before 2026-12-08 and needs the owner's sentence R1; SENSEX needs D1 (and optionally O1). The 11 early-2024 NIFTY daily closes were last ticks, not official closes.
+
 <!-- EN636-RESULT -->
 ## EN636 random batting: NIFTY result, the lottery loses (2026-11-30, Dev only, not validated)
 
