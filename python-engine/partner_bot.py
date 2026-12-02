@@ -40,7 +40,9 @@ from config import settings
 logger = structlog.get_logger()
 
 TELEGRAM_MAX_LEN = 4096
-STOP_STICKER = Path(__file__).with_name("assets") / "partner-stop.webp"
+ASSETS = Path(__file__).with_name("assets")
+STOP_STICKER = ASSETS / "partner-stop.webp"
+STICKER_TIMEOUT_SEC = 5.0
 STOP_LEAD_IN_TIMEOUT_SEC = 2.0
 STOP_MESSAGE_GAP_SEC = 1.05
 
@@ -83,14 +85,30 @@ def _masked_chat() -> str:
     return f"...{cid[-4:]}" if len(cid) >= 4 else "****"
 
 
+def utf16_len(text: str) -> int:
+    """Telegram measures entity offsets and lengths in UTF-16 code units."""
+    return len(text.encode("utf-16-le")) // 2
+
+
+def sticker_file(name: Optional[str]) -> Optional[Path]:
+    """[PL01] A bundled sticker by its file name in assets/ (nothing outside it); None when there is no such file."""
+    if not name or Path(name).name != name or not name.endswith(".webp"):
+        return None
+    path = ASSETS / name
+    return path if path.is_file() else None
+
+
 async def _post_once(client: httpx.AsyncClient, text: str,
-                     reply_markup: Optional[dict] = None, *, large_heading: bool = False) -> tuple:
-    """Send text, optionally with a rich heading. Returns (result, retry_after_sec_or_None)."""
+                     reply_markup: Optional[dict] = None, *, large_heading: bool = False,
+                     bold: bool = False) -> tuple:
+    """Send text, optionally with a rich heading, or [PL01] all in bold. Returns (result, retry_after_sec_or_None)."""
     body = {
         "chat_id": settings.PARTNER_TELEGRAM_CHAT_ID,
         "text": text,
         "disable_web_page_preview": True,
     }
+    if bold and not large_heading:
+        body["entities"] = [{"type": "bold", "offset": 0, "length": utf16_len(text)}]
     if reply_markup:
         body["reply_markup"] = reply_markup
     api = f"https://api.telegram.org/bot{settings.PARTNER_TELEGRAM_BOT_TOKEN}"
@@ -106,7 +124,7 @@ async def _post_once(client: httpx.AsyncClient, text: str,
         if resp.status_code not in (400, 404):
             return _send_outcome(resp)
         # Explicit rejection means the rich message did not reach the chat.
-        body["entities"] = [{"type": "bold", "offset": 0, "length": len(headline.encode("utf-16-le")) // 2}]
+        body["entities"] = [{"type": "bold", "offset": 0, "length": utf16_len(headline)}]
     resp = await client.post(f"{api}/sendMessage", json=body, timeout=10.0)
     return _send_outcome(resp)
 
@@ -167,9 +185,36 @@ async def _send_stop_lead_in(client: httpx.AsyncClient, headline: str) -> None:
     await asyncio.sleep(STOP_MESSAGE_GAP_SEC)
 
 
+async def _send_sticker_after(client: httpx.AsyncClient, name: str, emoji: Optional[str]) -> None:
+    """[PL01] A level message's sticker, once, after its text was acknowledged. Best effort: a sticker that does
+    not go is logged and never sends the text again."""
+    path = sticker_file(name)
+    if path is None:
+        logger.warning("partner_sticker_missing name=%s", name)
+        return
+    try:
+        data = {"chat_id": str(settings.PARTNER_TELEGRAM_CHAT_ID)}
+        if emoji:
+            data["emoji"] = emoji
+        response = await asyncio.wait_for(
+            client.post(
+                f"https://api.telegram.org/bot{settings.PARTNER_TELEGRAM_BOT_TOKEN}/sendSticker",
+                data=data, files={"sticker": (path.name, path.read_bytes(), "image/webp")},
+            ),
+            timeout=STICKER_TIMEOUT_SEC,
+        )
+        result, _ = _send_outcome(response)
+        if not result.delivered:
+            logger.warning("partner_sticker_failed name=%s state=%s error=%s", name, result.state, result.error)
+    except Exception as exc:
+        logger.warning("partner_sticker_failed name=%s error=%s", name, type(exc).__name__)
+
+
 async def send_partner_result(text: str, *, kind: str = "partner_msg",
                               reply_markup: Optional[dict] = None, large_heading: bool = False,
-                              stop_lead_in: bool = False) -> PartnerSendResult:
+                              stop_lead_in: bool = False, bold: bool = False,
+                              sticker_after: Optional[str] = None,
+                              sticker_emoji: Optional[str] = None) -> PartnerSendResult:
     """Deliver one partner message with a bounded, auditable outcome.
 
     Tier 1: mandatory local log BEFORE any network attempt. Tier 2: one
@@ -195,12 +240,16 @@ async def send_partner_result(text: str, *, kind: str = "partner_msg",
                 result, retry_after = await _post_once(client, text, reply_markup, large_heading=True)
             elif reply_markup:
                 result, retry_after = await _post_once(client, text, reply_markup)
+            elif bold:
+                result, retry_after = await _post_once(client, text, bold=True)
             else:
                 result, retry_after = await _post_once(client, text)
             if retry_after:
                 return PartnerSendResult(
                     False, state="rate_limited", error=f"telegram_429_retry_after_{retry_after}",
                 )
+            if result.delivered and sticker_after:
+                await _send_sticker_after(client, sticker_after, sticker_emoji)
             return result
         except Exception as exc:
             # A timeout can follow remote acceptance. Do not make another POST

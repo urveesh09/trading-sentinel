@@ -282,6 +282,7 @@ import structlog
 
 import background_tasks
 import partner_broker_sync as zerodha
+import partner_pnl_levels as pnl_levels
 import partner_profit_protection as profit_protection
 from config import settings
 
@@ -356,14 +357,16 @@ LIFETIME_SEC = {"PLAN": 180, "ADDED": 180, "NO_STOP": 900, "PARTIAL": 900, "REMO
                 "LOWERED": 120, "REFUSED": 300, "BROKEN": 120, "CLOSE": 1200, "WATCH_ON": 600, "PROMPT": 1800, "RECONNECT": 1800,
                 "EXCESS": 900, "ORPHAN": 900, "PRODUCT": 900, "BLIND": 600, "BACK": 300, "CHECK": 120, "DAY": 600,
                 "SENTINEL": 120, "SENTINEL_EXIT": 900,
-                "GAMEPLAN": 1800, "RULE": 300, "STREAK": 180, "BREAK": 180, "MORE": 120, "GOOD": 300}
+                "GAMEPLAN": 1800, "RULE": 300, "STREAK": 180, "BREAK": 180, "MORE": 120, "GOOD": 300,
+                "LEVEL": 120}
 MAX_ATTEMPTS = 4
 RETRY_GAP = timedelta(seconds=10)
 # [O24d] The outbox sends the most urgent first.
 PRIORITY = {"UNFILLED": 0, "BROKEN": 1, "REMOVED": 1, "LOWERED": 1, "REFUSED": 1, "EXCESS": 1, "ORPHAN": 1, "PRODUCT": 1,
             "BLIND": 1, "CHECK": 1, "NO_STOP": 2, "PARTIAL": 2, "DAY": 2, "ADDED": 3,
             "PLAN": 3, "CLOSE": 4, "BACK": 4, "WATCH_ON": 5, "PROMPT": 5, "RECONNECT": 5, "SENTINEL": 2,
-            "SENTINEL_EXIT": 2, "MORE": 1, "RULE": 2, "STREAK": 2, "BREAK": 2, "GAMEPLAN": 4, "GOOD": 4}
+            "SENTINEL_EXIT": 2, "MORE": 1, "RULE": 2, "STREAK": 2, "BREAK": 2, "GAMEPLAN": 4, "GOOD": 4,
+            "LEVEL": 1}
 SENT, DONE, RETRY, MUTED, WAIT, LATER = "SENT", "DONE", "RETRY", "MUTED", "WAIT", "LATER"
 QUEUED = "queued"
 REFRESHING = "refreshing"                 # [O25M] a CHECK being worked out again: still due until replaced
@@ -2645,6 +2648,12 @@ async def _deliver(db_path: str, entry: _Entry, now: datetime) -> str:
     if (entry.kind == "DAY" and summary == "give-back stop"
             and text.partition("\n")[0] == profit_protection.GIVEBACK_PROFIT_HEADLINE):
         result = await send_partner_result(text, kind=kind, large_heading=True, stop_lead_in=entry.attempts == 0)
+    elif entry.kind == "LEVEL":
+        # [PL01] The level text (bold for a warning), then its sticker once the text is acknowledged.
+        meta = pnl_levels.PARTNER.get(_level_name(entry))
+        result = await send_partner_result(text, kind=kind, bold=bool(meta and meta.bold),
+                                           sticker_after=meta.sticker if meta else None,
+                                           sticker_emoji=meta.emoji if meta else None)
     else:
         result = await send_partner_result(text, kind=kind, reply_markup=keyboard)
     delivered = bool(result.delivered)
@@ -2942,6 +2951,8 @@ class _State:
     headsup_day: Optional[str] = None                 # [N09b] the day the owner's heads-up went
     headsup_task: Optional[asyncio.Task] = None
     headsup_retry_at: Optional[datetime] = None
+    levels: Optional[pnl_levels.Levels] = None        # [PL01] the day's P&L levels (also in partner_watch_state)
+    owner_tasks: set = field(default_factory=set)     # [PL01] the owner's level messages being sent
 
 
 _state = _State()
@@ -3403,6 +3414,8 @@ async def _events(db_path: str, day: str, rows: list, now: datetime, market: Mar
                     {"giveback": so_far["giveback"], "best_at": so_far["best_at"].isoformat()}, so_far["at"], None))
     if stop_item is not None:
         out.append(stop_item)
+    # [PL01] The P&L levels against the day's starting amount (+25/+50 up, back to +50/+25/+10, the start, -25/-50).
+    out.extend(await _level_items(db_path, day, so_far, holdings, now))
     # 4b. [N06] The Sentinel's own main trades as advice: its buys while fresh, its sales after a buy that was told.
     out.extend(await _sentinel_items(db_path, day, now, holdings))
     # 4c. [N09] The coach: the morning plan, the partner's own rule, a losing run, a range break.
@@ -4807,6 +4820,133 @@ def _giveback_item(day: str, so_far: Optional[dict], holdings: list, now: dateti
     return (f"gbstop:{day}:{round(best)}", "DAY", None, {"gbstop": round(best, 2)}, now, None)
 
 
+# --- [PL01 2026-12-02] the P&L levels (partner_pnl_levels) ------------------------------------------------------
+
+LEVEL_LTP_MAX_AGE = timedelta(seconds=60)   # a last traded price read this recently values a warning
+
+
+def _levels_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_PNL_LEVELS_ENABLED", False))
+
+
+def _ltp_mark(holdings: list, now: datetime, booked: float) -> Optional[float]:
+    """[PL01] The day with open trades at their sizable bids, else at their last traded price (a warning is never
+    lost to a thin book). None when an open trade has neither, read in the last LEVEL_LTP_MAX_AGE today."""
+    total = booked
+    for h in holdings:
+        quote = _state.quotes.get(h.tradingsymbol)
+        if not quote:
+            return None
+        price = None
+        if quote_freshness(quote, now) == "FRESH":
+            fill, qty, _, _, sized = exit_fill(quote, h.open_qty)
+            if sized and qty == h.open_qty and fill is not None:
+                price = fill
+        if price is None:
+            looked = _aware(quote.get("looked_at") or quote.get("received_at"))
+            ltp = quote.get("ltp")
+            if (looked is None or not timedelta(0) <= now - looked <= LEVEL_LTP_MAX_AGE
+                    or looked.astimezone(IST).date() != now.astimezone(IST).date() or not ltp):
+                return None
+            price = float(ltp)
+        result = _profit_exit_result(h, price)
+        if result is None:
+            return None
+        total += result
+    return round(total, 2)
+
+
+def _level_values(so_far: Optional[dict], holdings: list, now: datetime) -> tuple:
+    """[PL01] (up, down): the day's P&L with open trades at their displayed bids (None when one has no sizable fresh
+    bid), and the same with the last traded price where a bid is missing. Booked is after charges, as DAY."""
+    booked = so_far["net"] if so_far is not None else 0.0
+    if not holdings:
+        return booked, booked
+    up = _profit_mark(holdings, now, booked)
+    return up, (up if up is not None else _ltp_mark(holdings, now, booked))
+
+
+def _level_name(entry) -> Optional[str]:
+    try:
+        context = json.loads(entry.context or "null")
+    except ValueError:
+        return None
+    return context.get("level") if isinstance(context, dict) else None
+
+
+async def _load_levels(db_path: str, day: str) -> pnl_levels.Levels:
+    if _state.levels is not None and _state.levels.day == day:
+        return _state.levels
+    levels = pnl_levels.Levels(day=day)
+    try:
+        saved = await _get_state(db_path, f"pnl_levels:{day}")
+        if saved:
+            levels = pnl_levels.Levels.from_json(json.loads(saved))
+    except (sqlite3.Error, ValueError, KeyError, TypeError) as exc:
+        logger.warning("partner_watch_levels_unread err=%s", type(exc).__name__)
+    _state.levels = levels
+    return levels
+
+
+async def _level_items(db_path: str, day: str, so_far: Optional[dict], holdings: list, now: datetime) -> list:
+    """[PL01] This tick's level messages: the partner's (into the outbox, kind LEVEL) and the owner's (sent beside
+    the tick). The levels are saved whenever they move, so a restart neither repeats nor forgets one."""
+    if not _levels_on() or not _state.cash:
+        return []
+    levels = await _load_levels(db_path, day)
+    before = json.dumps(levels.to_json(), sort_keys=True)
+    up, down = _level_values(so_far, holdings, now)
+    fired = pnl_levels.step(levels, _state.cash, up, down)
+    if json.dumps(levels.to_json(), sort_keys=True) != before:
+        try:
+            await _set_state(db_path, f"pnl_levels:{day}", json.dumps(levels.to_json()), now)
+        except sqlite3.Error as exc:
+            logger.warning("partner_watch_levels_unsaved err=%s", type(exc).__name__)
+    if not fired:
+        return []
+    logger.info("partner_watch_levels fired=%s up=%s down=%s start=%s", ",".join(sorted(fired)), up, down,
+                _state.cash)
+    out = []
+    partner = pnl_levels.for_partner(fired)
+    if partner is not None:
+        out.append((f"level:{day}:{partner}:{levels.told[partner]}", "LEVEL", None,
+                    {"level": partner, "start": _state.cash, "up": up, "down": down}, now, None))
+    owner = pnl_levels.for_owner(fired)
+    if owner is not None and getattr(settings, "PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED", True):
+        task = background_tasks.spawn(_send_owner_level(owner, f"{day}:{owner}:{levels.told[owner]}"),
+                                      name="partner_watch_owner_level")
+        _state.owner_tasks.add(task)
+        task.add_done_callback(_state.owner_tasks.discard)
+    return out
+
+
+async def _send_owner_level(name: str, key: str) -> None:
+    """[PL01] The owner's message for a level: bold text, then its sticker, straight to the owner's chat; the
+    gateway's relay (plain text) only when the direct send provably did not go."""
+    message = pnl_levels.OWNER[name]
+    try:
+        from operator_alert import notify_operator_message
+        ok = await notify_operator_message(message.text, bold=message.bold, sticker=message.sticker,
+                                           sticker_emoji=message.emoji, event="partner_pnl_level")
+        logger.info("partner_watch_owner_level key=%s sent=%s", key, ok)
+    except Exception as exc:              # never the tick
+        logger.warning("partner_watch_owner_level_failed key=%s err=%s", key, type(exc).__name__)
+
+
+async def _b_level(db_path: str, context: dict, view: View, now: datetime):
+    """[PL01] Sent while it is still the news: a congratulation not after the P&L fell back past the buffer, a
+    warning not after it climbed back past it."""
+    name = context.get("level")
+    message = pnl_levels.PARTNER.get(name)
+    if message is None or not _state.cash:
+        return None
+    so_far = day_so_far(view.trips, _state.cash)
+    up, down = _level_values(so_far, view.holdings, now)
+    if not pnl_levels.still_true(name, _state.cash, up, down):
+        return None
+    return message.text, f"P&L level {name}", None
+
+
 def _profit_plan_loss(holdings: list) -> Optional[float]:
     loss = 0.0
     for holding in holdings:
@@ -5745,6 +5885,7 @@ async def _send_headsup(db_path: str, day: str, now: datetime, text: str) -> Non
 _BUILDERS = {
     "PLAN": _b_plan, "ADDED": _b_added, "UNFILLED": _b_unfilled, "LOWERED": _b_lowered, "REFUSED": _b_refused,
     "CLOSE": _b_close, "EXCESS": _b_excess, "ORPHAN": _b_orphan, "PRODUCT": _b_product, "DAY": _b_day,
+    "LEVEL": lambda *args: _b_level(*args),
     "STREAK": lambda *args: _b_streak(*args),
     "NO_STOP": lambda *args: _b_cover("NO_STOP", *args),
     "BROKEN": lambda *args: _b_broken(*args),
