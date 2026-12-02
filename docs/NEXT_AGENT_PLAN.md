@@ -1,3 +1,36 @@
+<!-- PL01 -->
+## Plan slice PL01: partner P&L levels (2026-12-02; implemented in Dev, not pushed, not deployed)
+
+- **Problem:** the owner wants the partner's day compared all the time with the day's starting amount, with a message at each crossing: +25/+50 congratulations; back to +50/+25/+10; back at the start (owner only); -25/-50. Each comes with a sticker, the owner gets bold messages, and every crossing repeats.
+- **Owner decisions (Dec 2):**
+  - Use the 5-point buffer.
+  - Use the last traded price for warnings when there is no bid.
+  - Keep the give-back stop and the DAY/coach steps (double messages accepted).
+  - Start band: min(5%, Rs 2,000), after +10%.
+  - Tell the owner at -50% too.
+  - Draw our own stickers.
+  - Small grammar fixes to the owner's texts.
+- **Files/contracts:**
+  - New: `partner_pnl_levels.py` (`Levels`, `step`, `for_partner`, `for_owner`, `still_true`, `PARTNER`/`OWNER` texts), `scripts/build_partner_stickers.py`, five assets, `tests/test_partner_pnl_levels.py`.
+  - `partner_watch.py`: `_level_items`, `_level_values`, `_ltp_mark`, `_load_levels`, `_send_owner_level`, `_b_level`, `_level_name`; kind LEVEL in LIFETIME_SEC/PRIORITY/_BUILDERS; the `_deliver` LEVEL branch.
+  - `partner_bot.py`: `bold=`, `sticker_after=`, `sticker_emoji=`, `sticker_file`, `utf16_len`.
+  - `operator_alert.notify_operator_message`.
+  - `config.py`: two flags.
+  - `tests/test_partner_watch.py`: the shared `watch` fixture turns the levels off for older scenarios.
+- **Acceptance checks:**
+  - Rule unit tests: buffer, jumps, the 10% warning on a 15% peak, losses, bid vs last price, deposits, send-time check, JSON, exact texts, sticker format.
+  - Transport tests: bold entity, sticker after the text, no sticker after a failed text, owner fallback only when provably unsent.
+  - Watch tests: +25 then +8% in one sale, a restart, both switches.
+  - Partner suites and the full suite green.
+  - Booked-only replay of Production's recorded days (Oct 27 - Dec 2).
+- **Rollout:** PR hedge-p0 -> evolve/smart-strategies. The owner merges and deploys after market hours via the runbook. Check the first live day's `partner_watch_levels` / `partner_watch_owner_level` log lines and the stickers in both chats.
+- **Rollback:** set `PARTNER_WATCH_PNL_LEVELS_ENABLED=false` (or `_OWNER_ENABLED=false`) and restart, or revert through GitHub.
+- **Remaining:**
+  - Live Telegram rendering of the stickers and bold text has not been observed (tests use mock transports).
+  - Open trades valued at Zerodha's basis (converted or unmatched holdings) give no value, so no level fires while such a holding is open.
+  - The value is not persisted per tick, so live levels can only be audited from logs.
+  - Count of messages a busy day sends: Nov 17 replay = 10 level events.
+
 <!-- EN650-CHECKPOINT -->
 ## EN650-EN651 run 2 checkpoint (2026-11-30/12-01, Dev only, local commits; validation pending)
 

@@ -72,3 +72,58 @@ async def notify_operator(message: str, *, event: str = "operator_alert") -> boo
             undelivered_message=message[:200],
         )
         return False
+
+
+# --- [PL01 2026-12-02] a formatted owner message with a sticker ------------------------------------------------------
+# The gateway's relay sends plain text only. The partner P&L levels need bold text and a sticker in the owner's chat,
+# so they go straight to Telegram with the owner's bot (as penny_hourly_report does); the gateway relay is the
+# fallback only when the direct text send provably did not go (no connection, or Telegram refused it).
+
+async def notify_operator_message(message: str, *, bold: bool = False, sticker: str | None = None,
+                                  sticker_emoji: str | None = None, event: str = "operator_alert") -> bool:
+    """Send ``message`` (all bold when ``bold``) and then the bundled ``sticker`` to the owner's chat. True when
+    Telegram or the gateway took the text. Never raises."""
+    from partner_bot import sticker_file, utf16_len
+    token, chat = settings.TELEGRAM_BOT_TOKEN, settings.TELEGRAM_CHAT_ID
+    if not token or not chat:
+        return await notify_operator(message, event=event)
+    api = f"https://api.telegram.org/bot{token}"
+    body: dict = {"chat_id": str(chat), "text": message, "disable_web_page_preview": True}
+    if bold:
+        body["entities"] = [{"type": "bold", "offset": 0, "length": utf16_len(message)}]
+    try:
+        async with httpx.AsyncClient() as client:
+            try:
+                resp = await client.post(f"{api}/sendMessage", json=body, timeout=NOTIFY_TIMEOUT_SEC)
+            except (httpx.ConnectError, httpx.ConnectTimeout):
+                logger.warning("operator_direct_unsent", event_type=event)
+                return await notify_operator(message, event=event)
+            try:
+                ok = resp.status_code == 200 and bool(resp.json().get("ok"))
+            except Exception:
+                ok = False
+            if not ok:
+                logger.warning("operator_direct_refused", event_type=event, status=resp.status_code)
+                return await notify_operator(message, event=event)
+            logger.info("operator_direct_sent", event_type=event)
+            path = sticker_file(sticker)
+            if sticker and path is None:
+                logger.warning("operator_sticker_missing", event_type=event, sticker=sticker)
+            if path is not None:
+                data = {"chat_id": str(chat)}
+                if sticker_emoji:
+                    data["emoji"] = sticker_emoji
+                try:
+                    sresp = await client.post(f"{api}/sendSticker", data=data,
+                                              files={"sticker": (path.name, path.read_bytes(), "image/webp")},
+                                              timeout=NOTIFY_TIMEOUT_SEC)
+                    if sresp.status_code != 200:
+                        logger.warning("operator_sticker_failed", event_type=event, status=sresp.status_code)
+                except Exception as exc:
+                    logger.warning("operator_sticker_failed", event_type=event, error=type(exc).__name__)
+            return True
+    except Exception as exc:
+        # A timeout after the request left may have arrived: no second send (no duplicate), but loud.
+        logger.error("operator_alert_failed", event_type=event, error=type(exc).__name__,
+                     undelivered_message=message[:200])
+        return False

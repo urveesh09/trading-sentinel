@@ -619,6 +619,8 @@ def watch(kite, monkeypatch):
 
     monkeypatch.setattr(zerodha, "_kite_call", book)
     monkeypatch.setattr(settings, "PARTNER_WATCH_ENABLED", True)
+    # [PL01] The P&L levels have their own tests (test_partner_pnl_levels); these scenarios test other messages.
+    monkeypatch.setattr(settings, "PARTNER_WATCH_PNL_LEVELS_ENABLED", False)
     monkeypatch.setattr(partner_bot, "partner_enabled", lambda: True)
     monkeypatch.setattr(partner_bot, "send_partner_result", send)
     monkeypatch.setattr(pw, "_is_trading_day", trading_day)
