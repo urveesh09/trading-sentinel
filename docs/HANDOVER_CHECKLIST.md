@@ -1,5 +1,5 @@
 <!-- PL01 -->
-## PL01 partner P&L levels (2026-12-02, Dev only; local commit, not pushed, not deployed)
+## PL01 partner P&L levels (2026-12-02, Dev only; commit `eccb5ea1` after merge `4762c5e4`, not pushed, not deployed)
 
 - [x] Problem, files, checks, rollout and rollback: NEXT_AGENT_PLAN "Plan slice PL01". Behaviour: SYSTEM_GUIDE "PL01".
 - [x] Sync first: merged `origin/evolve/smart-strategies` (Prod `55b5e942`) into Dev as `4762c5e4`. This brought PR #141's give-back sticker code (`ac3a27ff`), which Dev lacked. Older uncommitted doc edits in this working copy were set aside and restored unchanged (the NEXT_AGENT_PLAN line-ending conflict was resolved by hand: backup bytes plus PR #141's 8 lines).
