@@ -6,7 +6,9 @@
 - [x] Tests: `tests/test_partner_pnl_levels.py` 22 passed. Partner suites (`tests/test_partner*.py` plus the nov03/nov06/oct13/oct15 audit files) 827 passed. Full suite: 6,802 passed, 4 skipped, exit 0 (13 min 17 s, `winvenv/Scripts/python -m pytest tests ../scripts -q`).
 - [x] Mutation check: with the saved state not reloaded, the restart test fails (so it is not vacuous).
 - [x] Replay (booked trades only, Production's `partner_watch_trips` read-only, 18 days Oct 27 - Dec 2): each day's events match the rule. Examples: Dec 2 = 10% warning 09:35, +25% congratulation 10:52, back to 25% at 11:03, +25% again 12:10, 10% at 12:39, owner START 12:46, -25% at 15:07. Dec 1 = -25% 09:50, -50% 12:08 and 12:30. Live values include open trades, so live days can send more.
-- [ ] Not done: live Telegram rendering (stickers, bold) in both chats; push / PR / deployment (owner's call).
+- [x] Deployed (owner's order, Dec 2 night): release branch `codex/release-20261202-pl01` = Prod `55b5e942` + cherry-pick `7728979f` (PL01 only; Dev's EN651 NOT included). Release-tree full suite 6,785 passed, 4 skipped, exit 0. PR #143 merged as `1e29d928`; built engine/gateway/agent, recreated, nginx restarted, `verify_deployment.py` exit 0 (23:04 IST). In-engine: both flags True, all stickers present. No backup (no schema change).
+- [x] Samples (owner's order): 9 partner messages (7 levels, each marked SAMPLE, with stickers) and 15 owner messages (6 owner levels + 7 partner copies), all acknowledged by Telegram; no sticker failure logged. Rendering to be confirmed by the owner's eye.
+- [ ] Next: first live session (Dec 3), check `partner_watch_levels` / `partner_watch_owner_level` log lines; the valuation blind spot (Zerodha-only holdings, no price for 60 s) is deferred by the owner.
 - Config: two new flags, both default True. No migration.
 - Environment: Windows Dev, `winvenv` Python. No live broker or Telegram call was made.
 
