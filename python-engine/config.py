@@ -1610,6 +1610,12 @@ class Settings(BaseSettings):
     PARTNER_WATCH_GIVEBACK_STOP_ENABLED: bool = True
     PARTNER_WATCH_GIVEBACK_ARM: float = 0.05
     PARTNER_WATCH_GIVEBACK_STOP: float = 0.30
+    # [PL01 2026-12-02] The P&L levels (partner_pnl_levels): against the day's starting amount (Zerodha's opening
+    # balance plus money added today), the partner hears +25%/+50% congratulations and warnings back at +50/+25/+10%
+    # and at -25%/-50%, each with a sticker; the owner hears +25/+50, back to +25, back at the start, -25 and -50.
+    # Each repeats after a 5-point buffer. Messages only. OWNER: False keeps only the partner's.
+    PARTNER_WATCH_PNL_LEVELS_ENABLED: bool = True
+    PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED: bool = True
     # [N09 2026-11-09] The coach (partner_watch, partner_habits): a 09:05 plan with the partner's own record and a
     # rule they choose (reminded once, never enforced), short buy and day messages ("more" sends the full plan),
     # a losing-run message with a five-minute range to wait for and one message when it breaks, and the day's

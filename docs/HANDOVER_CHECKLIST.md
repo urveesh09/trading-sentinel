@@ -1,3 +1,15 @@
+<!-- PL01 -->
+## PL01 partner P&L levels (2026-12-02, Dev only; commit `eccb5ea1` after merge `4762c5e4`, not pushed, not deployed)
+
+- [x] Problem, files, checks, rollout and rollback: NEXT_AGENT_PLAN "Plan slice PL01". Behaviour: SYSTEM_GUIDE "PL01".
+- [x] Sync first: merged `origin/evolve/smart-strategies` (Prod `55b5e942`) into Dev as `4762c5e4`. This brought PR #141's give-back sticker code (`ac3a27ff`), which Dev lacked. Older uncommitted doc edits in this working copy were set aside and restored unchanged (the NEXT_AGENT_PLAN line-ending conflict was resolved by hand: backup bytes plus PR #141's 8 lines).
+- [x] Tests: `tests/test_partner_pnl_levels.py` 22 passed. Partner suites (`tests/test_partner*.py` plus the nov03/nov06/oct13/oct15 audit files) 827 passed. Full suite: 6,802 passed, 4 skipped, exit 0 (13 min 17 s, `winvenv/Scripts/python -m pytest tests ../scripts -q`).
+- [x] Mutation check: with the saved state not reloaded, the restart test fails (so it is not vacuous).
+- [x] Replay (booked trades only, Production's `partner_watch_trips` read-only, 18 days Oct 27 - Dec 2): each day's events match the rule. Examples: Dec 2 = 10% warning 09:35, +25% congratulation 10:52, back to 25% at 11:03, +25% again 12:10, 10% at 12:39, owner START 12:46, -25% at 15:07. Dec 1 = -25% 09:50, -50% 12:08 and 12:30. Live values include open trades, so live days can send more.
+- [ ] Not done: live Telegram rendering (stickers, bold) in both chats; push / PR / deployment (owner's call).
+- Config: two new flags, both default True. No migration.
+- Environment: Windows Dev, `winvenv` Python. No live broker or Telegram call was made.
+
 ## November 17 (late night) - EN06: the paper execution contract (auditor's brief `docs/EXPIRY_RESEARCH_EN06_EN15.md`), and the NIFTY 2023 E03-family exam scored once on the owner's word. Every arm loses: E03.2 −3,645 ordinary on 17 tickets, and puts are no better than calls. E03.2 stays paper only with no size step (Dev; release PR #142)
 
 **NIFTY 2023 exam:**
