@@ -1,8 +1,8 @@
 <!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
-## Plan slice ON 1-4: overnight EDGE cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY (2026-12-08, Dev)
+## Plan slice ON 1-4: overnight EDGE cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY (2026-12-08, DEPLOYED Dec 8 by PR #145, Production `cbe1fea8`)
 
 - **Problem, files, checks, rollout/rollback:** `docs/2026-12-08-overnight-improvements-1-4-plan.md`.
-- **Rollout:** Dev commit, release branch from Production + cherry-pick, PR to `evolve/smart-strategies`, rebuild outside market hours.
+- **Rollout:** Dev commit, release branch from Production + cherry-pick, PR to `evolve/smart-strategies`, rebuild outside market hours. Done Dec 8 evening (PR #145, `cbe1fea8`).
 - **Rollback:** revert the commit; new tables/columns are additive.
 - **Remaining:** forward data from ON_LIMIT, ON_MO_ONLY and the auction evidence; simulation of suggestions 5-10 in the lab; pre-existing: `_is_non_equity_symbol` misses ~330 ETFs, and the auction-forward store's own MATCH window starts at 09:10 (refuses real packets).
 

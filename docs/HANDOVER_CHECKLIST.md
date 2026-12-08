@@ -1,10 +1,10 @@
 <!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
-## ON 1-4 overnight EDGE fixes and shadows (2026-12-08, Dev)
+## ON 1-4 overnight EDGE fixes and shadows (2026-12-08, commit `6aaee358`, DEPLOYED Dec 8 by PR #145, Production `cbe1fea8`)
 
 - [x] Plan slice: NEXT_AGENT_PLAN "ON 1-4" and `docs/2026-12-08-overnight-improvements-1-4-plan.md`. Behaviour: SYSTEM_GUIDE "Overnight EDGE book".
 - [x] Tests: new `tests/test_overnight_limit.py` (8), `tests/test_overnight_auction.py` (6), `tests/test_overnight_mo_only.py` (2); updated universe/overnight tests; job goldens regenerated for the one new job (`edge_overnight_auction_evidence`). Dev full suite 6,555 passed, 4 skipped before the tester fixes; overnight/scheduler/golden subset 878 passed after them.
 - [x] Lab: four Sonnet testers, `test/runs/sugg-01..04/RESULT.md` (git-ignored), all PASS WITH NOTES; their defects fixed (auction match window, limit fill rules, late resume, notice counts, holiday-proof proxy check).
-- [ ] Deployment: pending (release PR from Production + cherry-pick).
+- [x] Deployed (owner's order, Dec 8 evening): release branch `codex/release-20261208-overnight-on14` = Prod `1211caa2` + cherry-pick of `6aaee358` only (Dev's EN651 and other work NOT included); PR #145 merged as `cbe1fea8`. Release-tree suite 6,827 passed, 4 skipped, 0 failed (python-engine 6,540 + scripts/tests 287). Before deploy: a dry run of the 09:13 auction check and 09:17 exit with the release code on a copy of Production's overnight store (migration clean, all 12 held positions sold, earlier P&L unchanged). Built engine/gateway/agent, autoheal stopped, recreated, nginx restarted, autoheal started; `verify_deployment.py` exit 0 (20:50 IST), receipt `sentinel-operations\release-receipts\cbe1fea8….json`. After: no engine error logged, the `_run_edge_overnight_auction_safe` job registered, open rows unchanged (3 paper, 9 shadow, 1 EDGE_PAPER position). No backup (additive tables/columns only). The deploy was delayed ~3 h: an `fwd2.py collect` research process (SN301) had committed 40 GB and starved Docker (health timed out); it was gone by 20:30 IST (not stopped by the agent, whose stop was refused).
 - Config/migration: no settings; new store tables and nullable columns created on first use; new 09:13/09:14 job; the 15:20 job runs until ~15:29:30.
 
 <!-- PS01 -->

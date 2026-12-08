@@ -1,8 +1,8 @@
-# Overnight EDGE improvements 1-4 (Dev only, uncommitted) - plan slice
+# Overnight EDGE improvements 1-4 - plan slice
 
 Owner request 2026-12-08: develop suggestions 1-4 from the overnight review, each tested on the
 simulation lab (`test/`, git-ignored) by a separate tester, then stop for owner review.
-Status: Dev working tree only. Not committed, not pushed, not deployed.
+Status: Dev commit `6aaee358`; deployed Dec 8 evening by PR #145 (Production `cbe1fea8`, verify_deployment exit 0).
 
 ## 1. Daily price cache for the overnight book (bug) - ON-DATA
 - Problem: T22-U (3a9f674f, Oct 22) narrowed the 08:00 penny-universe refresh's history reads to the

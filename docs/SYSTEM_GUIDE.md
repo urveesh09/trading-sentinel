@@ -1,5 +1,5 @@
 <!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
-## Overnight EDGE book: cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY shadows (2026-12-08, Dev)
+## Overnight EDGE book: cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY shadows (2026-12-08, Dev `6aaee358`; DEPLOYED Dec 8 by PR #145, Production `cbe1fea8`)
 
 Owner's order (Dec 8), from the overnight review run in the Dev-only simulation lab (`test/`, git-ignored). Plan: `docs/2026-12-08-overnight-improvements-1-4-plan.md`.
 - **ON-DATA (bug):** T22-U (Oct 22) narrowed the 08:00 penny-universe refresh's history reads to the penny band, and the overnight book's universe and NIFTYBEES regime proxy stopped updating (about 2,560 names frozen at 2026-10-21; universe ~1,000 -> ~630). `penny_universe.overnight_history_symbols` (quoted, not bond/ETF, previous close 4-60, any series, plus NIFTYBEES) is read again as cache-only history; the written penny universe is unchanged. The 15:20 ENTRY receipt carries `regime_proxy_stale` and the notice a WARNING line when NIFTYBEES history stops before the newest cached session (`proxy_history_gap`).
