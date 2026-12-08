@@ -1,5 +1,5 @@
 <!-- PS01 -->
-## PS01: /ps, the partner's status for the owner (2026-12-08)
+## PS01: /ps, the partner's status for the owner (2026-12-08, deployed by PR #144)
 
 The code form of the `sentinel-partner-status` skill. The owner types `/ps` in their own chat; the gateway (`services/telegram.js`, owner chat only, polling mode) calls `GET /command/ps` with the internal secret; `python-engine/partner_status.py` replies from the engine's own login state and a read-only view of `cache.db`.
 - **Says:** today's fully closed trades after estimated charges with won/lost (and the change since the last /ps), open quantities (their P&L and part-sales are not in the figure), whether Zerodha's reconciliation is complete, the login and the watch's last check, and the latest warning sent.
@@ -8,9 +8,9 @@ The code form of the `sentinel-partner-status` skill. The owner types `/ps` in t
 - Read-only; no migration or setting.
 
 <!-- PL02 -->
-## PL02: every fall level and the return to the start now reach both chats (2026-12-08, Dev; not deployed)
+## PL02: every fall level and the return to the start now reach both chats (2026-12-08, deployed Dec 8 by PR #144)
 
-Owner's order (Dec 8), messages only, in `python-engine/partner_pnl_levels.py`. Production still runs PL01 until a release.
+Owner's order (Dec 8), messages only, in `python-engine/partner_pnl_levels.py`. Live since 08:01 IST on Dec 8.
 - **Owner, new:** back to +50% ("ask them to sell and take a 5 minute breather") and back to +10% ("in danger, call and stop them"). Bold, no sticker.
 - **Partner, new:** back at the starting amount ("take a break or stop for the day"), bold, with `assets/partner-sigh.webp`.
 - **Several levels in one read:** both chats get the lowest line crossed. START now ranks below +10% and above the losses. So a one-read fall from +30% to +8% tells the owner the +10% text (no sticker), not the +25% text with radiation as before.

@@ -1,22 +1,24 @@
 <!-- PS01 -->
-## PS01 /ps partner status (2026-12-08, Dev)
+## PS01 /ps partner status (2026-12-08, commit `bb262c94`, deployed Dec 8 by PR #144 with PL02)
 
 - [x] Plan slice: NEXT_AGENT_PLAN "PS01". Behaviour: SYSTEM_GUIDE "PS01".
 - [x] Tests: `tests/test_partner_status.py` 13 passed; gateway `tests/unit/telegram-ps-command.test.js` 10 passed.
 - [x] Gateway suite (Node 24): 18 tests in `db.test.js` and `backlog-reconciliation.test.js` fail identically without this change; all others pass.
 - [x] Against Production's records (read-only): Dec 3 figures equal the skill script's (80 closed, 30/50, -20,190, reconciled). Dec 7 exposed a bug (a no-login day read as "no closed trades"), fixed and tested.
 - [x] Atlas regenerated.
+- [x] Dev full suite 6,823 passed, 4 skipped, 1 failed: a new test of mine that depended on test order; fixed, and the three partner files then passed in that order (175). Deployment: see PL02 below.
+- [ ] Next: the owner's first /ps in Telegram.
 - Config/migration: none.
 
 <!-- PL02 -->
-## PL02 partner/owner level messages (2026-12-08, Dev; commit `8272228a`, pushed to `codex/production-correction-hedge-p0`, not deployed)
+## PL02 partner/owner level messages (2026-12-08, Dev; commit `8272228a`, deployed Dec 8 by PR #144)
 
 - [x] Problem, files, checks, rollout and rollback: NEXT_AGENT_PLAN "Plan slice PL02". Behaviour: SYSTEM_GUIDE "PL02".
 - [x] Tests: `winvenv/Scripts/python -m pytest tests/test_partner_pnl_levels.py -q` 31 passed. With the PL01 rule file put back, 11 of them fail.
 - [x] Full suite (`winvenv/Scripts/python -m pytest tests ../scripts -q`): 6,811 passed, 4 skipped, exit 0 (13 min 27 s).
 - [x] Stickers: the script's five older files came out byte-identical; `partner-sigh.webp` (512 x 512 RGBA) added and looked at.
 - [x] Atlas regenerated (line numbers only).
-- [ ] Not deployed: needs a release PR and a rebuild. Dev also holds work Production does not (e.g. EN651), so release PL02 by cherry-pick as PL01 was.
+- [x] Deployed (owner's order, Dec 8): release branch `codex/release-20261208-pl02-ps01` = Prod `1e29d928` + cherry-picks of `8272228a` and `bb262c94` (not Dev's EN651); PR #144 merged as `1211caa2`. Release-tree suite 6,806 passed, 4 skipped, 1 failed (a Kite rate-limiter timing test on untouched code; its file passed 5 of 5 reruns). Built engine/gateway/agent, recreated, nginx restarted, `verify_deployment.py` exit 0 (08:01 IST, before the open). In Production: `/command/ps` 403 without the secret and 200 with it from the gateway; all 8 levels in both chats; sigh sticker present; no engine error logged. No full data backup was taken (no schema or setting change; none for the Nov 17 or Dec 2 releases either). No Telegram message was sent as a test.
 - [ ] Not observed live: Telegram rendering of the sigh sticker. No broker or Telegram call was made (tests use mock transports). No sample messages were sent.
 - Config/migration: none.
 

@@ -19,7 +19,7 @@
 - **Acceptance checks:** both chats have a message at every level; jump cases; an end-to-end watch walk +55% -> +46% -> +10% -> start; sticker format; partner suites and full suite green.
 - **Rollout:** Dev commit and push to `codex/production-correction-hedge-p0`. Production changes only through a release PR and a rebuild, outside market hours.
 - **Rollback:** revert the PL02 commit. `PARTNER_WATCH_PNL_LEVELS_ENABLED=false` still turns all level messages off.
-- **Remaining:** deployment; live Telegram rendering of the sigh sticker.
+- **Remaining:** deployed Dec 8 (PR #144); live Telegram rendering of the sigh sticker is still unobserved.
 
 <!-- PL01 -->
 ## Plan slice PL01: partner P&L levels (2026-12-02; implemented in Dev, not pushed, not deployed)
