@@ -1,3 +1,13 @@
+<!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
+## Overnight EDGE book: cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY shadows (2026-12-08, Dev)
+
+Owner's order (Dec 8), from the overnight review run in the Dev-only simulation lab (`test/`, git-ignored). Plan: `docs/2026-12-08-overnight-improvements-1-4-plan.md`.
+- **ON-DATA (bug):** T22-U (Oct 22) narrowed the 08:00 penny-universe refresh's history reads to the penny band, and the overnight book's universe and NIFTYBEES regime proxy stopped updating (about 2,560 names frozen at 2026-10-21; universe ~1,000 -> ~630). `penny_universe.overnight_history_symbols` (quoted, not bond/ETF, previous close 4-60, any series, plus NIFTYBEES) is read again as cache-only history; the written penny universe is unchanged. The 15:20 ENTRY receipt carries `regime_proxy_stale` and the notice a WARNING line when NIFTYBEES history stops before the newest cached session (`proxy_history_gap`).
+- **ON-AUCTION (measurement):** a 09:13 job (09:14 retry, one receipt a day) `record_auction_evidence` stores each held name's opening price and matched pre-open volume (`edge_overnight_auction_evidence`; packet rule `penny_auction_forward.quality`, match trades 09:07-09:12). Every auction exit also records `capacity_exit_price/net`: the open (less 5 bps) for up to 10% of the auction volume, the rest walked down the 09:17 bids, with `auction_volume` and `capacity_basis`; the exit notice has an "auction check" line. The booked exit is unchanged.
+- **ON_LIMIT shadow:** the book's picks, sizes and refusals as resting paper buy limits at the 15:20 LTP (`edge_overnight_limit_orders`). The 15:20 job sends the entry notice, then `work_limit_orders` re-quotes every 20 s until 15:29:30: filled at the limit only when a quote taken after placement shows asks at/below the limit covering the order, or two polls in a row show the last trade below it with 2x the order traded between them; otherwise EXPIRED. `catch_up` resumes or expires after a restart. LIMIT receipt and notice.
+- **ON_MO_ONLY shadow:** the book's rules, momentum (MO) kinds only; a skipped pick uses no slot (`OvernightShadow.kinds`).
+- None of this places an order; the book remains paper.
+
 <!-- PS01 -->
 ## PS01: /ps, the partner's status for the owner (2026-12-08, deployed by PR #144)
 

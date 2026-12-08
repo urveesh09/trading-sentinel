@@ -132,6 +132,31 @@ def _quote_screen(inst: dict, quotes) -> tuple:
     return series, prev_close, None
 
 
+def overnight_history_symbols(instruments, quotes) -> list:
+    """[ON-DATA 2026-12-08] Symbols whose daily history the overnight EDGE book
+    reads from ohlcv_cache: quoted, not a bond/ETF, previous close inside
+    ``edge_overnight_paper.UNIVERSE_PRICE_BAND`` (any series, as before
+    T22-U; the book refuses SME and duplicate series itself), plus its regime
+    proxy ``NIFTY_PROXY``."""
+    from edge_overnight_paper import NIFTY_PROXY, UNIVERSE_PRICE_BAND
+    lo, hi = UNIVERSE_PRICE_BAND
+    out = []
+    for inst in instruments:
+        sym = inst.get("tradingsymbol")
+        q = quotes.get(inst.get("instrument_token")) if isinstance(quotes, dict) else None
+        if not sym or not q:
+            continue
+        if sym == NIFTY_PROXY:
+            out.append(sym)
+            continue
+        if _is_non_equity_symbol(sym) or _BOND_PATTERN.match(sym):
+            continue
+        prev_close = (q.get("ohlc") or {}).get("close") or q.get("last_price")
+        if prev_close is not None and lo <= float(prev_close) <= hi:
+            out.append(sym)
+    return list(dict.fromkeys(out))
+
+
 class UniverseError(Exception):
     """Raised when the penny JSON is missing, malformed, or invalid."""
 
@@ -908,12 +933,25 @@ async def refresh_from_kite(kite, out_json_path, corp_json_path, top_n=100):
             inst["tradingsymbol"] for inst, _series, prev_close, reject in screened
             if reject is None and settings.PENNY_PRICE_MIN <= prev_close <= settings.PENNY_PRICE_MAX
         ))
+        # [ON-DATA 2026-12-08] The overnight EDGE book reads its universe and its
+        # regime proxy (NIFTYBEES) from ohlcv_cache, which this refresh filled as
+        # a side effect until T22-U narrowed it: from 2026-10-23 about 2,560
+        # names (every -BE twin, closes 55-60, NIFTYBEES) stopped updating and
+        # the book's universe fell from ~1,000 to ~630. Those histories are read
+        # again here only to keep the cache current; their metrics are dropped,
+        # so the written penny universe is unchanged.
+        penny_scope = set(symbols_for_metrics)
+        overnight_only = [sym for sym in overnight_history_symbols(instruments, quotes)
+                          if sym not in penny_scope]
         logger.info(
-            "penny_universe_history_scope fetch=%d instruments=%d (quoted EQ inside %.2f-%.2f)",
+            "penny_universe_history_scope fetch=%d instruments=%d (quoted EQ inside %.2f-%.2f) "
+            "overnight_cache_only=%d",
             len(symbols_for_metrics), len(instruments), settings.PENNY_PRICE_MIN, settings.PENNY_PRICE_MAX,
+            len(overnight_only),
         )
         try:
-            history_metrics = await compute_metrics_from_history(kite, symbols_for_metrics)
+            history_metrics = await compute_metrics_from_history(kite, symbols_for_metrics + overnight_only)
+            history_metrics = {sym: m for sym, m in history_metrics.items() if sym in penny_scope}
         except Exception as e:
             logger.warning(
                 "penny_metrics_history_failed error=%s -- continuing with corp-only data",

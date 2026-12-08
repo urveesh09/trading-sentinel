@@ -17,6 +17,8 @@ __pycache__/
 .DS_Store
 *venv/
 logs/
+# Local simulation test lab (owner request 2026-12-08): Dev-only, never promoted to Production.
+/test/
 
 # Penny research raw candles and scratch state.
 docs/research/penny/**/_local/
