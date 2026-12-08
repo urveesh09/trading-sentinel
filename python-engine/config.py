@@ -1611,8 +1611,9 @@ class Settings(BaseSettings):
     PARTNER_WATCH_GIVEBACK_ARM: float = 0.05
     PARTNER_WATCH_GIVEBACK_STOP: float = 0.30
     # [PL01 2026-12-02] The P&L levels (partner_pnl_levels): against the day's starting amount (Zerodha's opening
-    # balance plus money added today), the partner hears +25%/+50% congratulations and warnings back at +50/+25/+10%
-    # and at -25%/-50%, each with a sticker; the owner hears +25/+50, back to +25, back at the start, -25 and -50.
+    # balance plus money added today), the partner hears +25%/+50% congratulations, warnings back at +50/+25/+10%,
+    # back at the start and at -25%/-50%, each with a sticker; the owner hears every one of those levels too
+    # ([PL02 2026-12-08] added +50/+10 for the owner and the start for the partner).
     # Each repeats after a 5-point buffer. Messages only. OWNER: False keeps only the partner's.
     PARTNER_WATCH_PNL_LEVELS_ENABLED: bool = True
     PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED: bool = True

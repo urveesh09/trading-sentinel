@@ -1,3 +1,25 @@
+<!-- PS01 -->
+## PS01 /ps partner status (2026-12-08, Dev)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "PS01". Behaviour: SYSTEM_GUIDE "PS01".
+- [x] Tests: `tests/test_partner_status.py` 13 passed; gateway `tests/unit/telegram-ps-command.test.js` 10 passed.
+- [x] Gateway suite (Node 24): 18 tests in `db.test.js` and `backlog-reconciliation.test.js` fail identically without this change; all others pass.
+- [x] Against Production's records (read-only): Dec 3 figures equal the skill script's (80 closed, 30/50, -20,190, reconciled). Dec 7 exposed a bug (a no-login day read as "no closed trades"), fixed and tested.
+- [x] Atlas regenerated.
+- Config/migration: none.
+
+<!-- PL02 -->
+## PL02 partner/owner level messages (2026-12-08, Dev; not deployed)
+
+- [x] Problem, files, checks, rollout and rollback: NEXT_AGENT_PLAN "Plan slice PL02". Behaviour: SYSTEM_GUIDE "PL02".
+- [x] Tests: `winvenv/Scripts/python -m pytest tests/test_partner_pnl_levels.py -q` 31 passed. With the PL01 rule file put back, 11 of them fail.
+- [x] Full suite (`winvenv/Scripts/python -m pytest tests ../scripts -q`): 6,811 passed, 4 skipped, exit 0 (13 min 27 s).
+- [x] Stickers: the script's five older files came out byte-identical; `partner-sigh.webp` (512 x 512 RGBA) added and looked at.
+- [x] Atlas regenerated (line numbers only).
+- [ ] Not deployed: needs a release PR and a rebuild. Dev also holds work Production does not (e.g. EN651), so release PL02 by cherry-pick as PL01 was.
+- [ ] Not observed live: Telegram rendering of the sigh sticker. No broker or Telegram call was made (tests use mock transports). No sample messages were sent.
+- Config/migration: none.
+
 <!-- PL01 -->
 ## PL01 partner P&L levels (2026-12-02, Dev only; commit `eccb5ea1` after merge `4762c5e4`, not pushed, not deployed)
 

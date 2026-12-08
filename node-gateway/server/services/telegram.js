@@ -144,6 +144,13 @@ if (config.TELEGRAM_MODE === 'webhook') {
         args = text.slice(word.length).trim();
         cmd = word.slice(1);
         httpMethod = args ? 'POST' : 'GET';
+      } else if (/^\/ps(@\w+)?(\s|$)/i.test(text)) {
+        // [PS01 2026-12-08] The partner's status, owner chat only
+        // (isValidChat above). Read-only; any argument is ignored.
+        prefix = '';
+        cmd = 'ps';
+        args = '';
+        httpMethod = 'GET';
       } else if (text === '/divisions' || text === '/bankroll') {
         // [DIVISION-BREAKDOWN 2026-07-15] Per-division P&L attribution.
         prefix = '';
@@ -172,7 +179,11 @@ if (config.TELEGRAM_MODE === 'webhook') {
           const resp = await axios.post(url, { args }, { timeout: 10_000 });
           reply = resp.data && resp.data.reply ? resp.data.reply : '(no reply from python-engine)';
         } else {
-          const resp = await axios.get(url, { timeout: 10_000 });
+          // [PS01] The partner's data is behind the engine's internal secret.
+          const options = cmd === 'ps'
+            ? { timeout: 10_000, headers: { 'X-Internal-Secret': config.INTERNAL_API_SECRET } }
+            : { timeout: 10_000 };
+          const resp = await axios.get(url, options);
           reply = resp.data && resp.data.reply ? resp.data.reply : '(no reply from python-engine)';
         }
       } catch (err) {

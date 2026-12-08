@@ -3,6 +3,7 @@
 [PL01 2026-12-02] The owner asked for a sticker with each P&L-level message: confetti (+25%/+50%), radiation
 (back to +25%, down 25% for the darker DANGER version), fire (back to +10%) and a nuclear blast (down 50%). Drawn
 here in the flat style of partner-stop.webp, so they are original artwork with no third-party licence.
+[PL02 2026-12-08] A sigh (back at the starting amount).
 
 Telegram static stickers: WEBP, 512 x 512, transparent. Each is drawn at 4x and reduced for smooth edges.
 
@@ -227,12 +228,41 @@ def blast() -> Image.Image:
     return _finish(img, outline=12)
 
 
+# --- sigh (😔) ---------------------------------------------------------------------------------------------------
+
+def sigh() -> Image.Image:
+    """[PL02] "Back at the starting amount": a downcast face breathing out, and SIGH."""
+    img = _canvas()
+    d = ImageDraw.Draw(img)
+    ink = (66, 45, 20, 255)
+    d.ellipse([_p(50, 24), _p(430, 404)], fill=(217, 158, 11, 255))
+    d.ellipse([_p(60, 30), _p(420, 386)], fill=(250, 204, 21, 255))
+    # brows raised in the middle
+    d.line([_p(118, 154), _p(196, 126)], fill=ink, width=14 * K)
+    d.line([_p(284, 126), _p(362, 154)], fill=ink, width=14 * K)
+    # closed eyes, lids curved downwards
+    for x in (160, 320):
+        d.arc([_p(x - 40, 150), _p(x + 40, 210)], 20, 160, fill=ink, width=14 * K)
+    # a small round mouth letting the breath out
+    d.ellipse([_p(212, 268), _p(268, 326)], fill=ink)
+    d.ellipse([_p(228, 292), _p(256, 316)], fill=(185, 78, 60, 255))
+    # the breath: a pale cloud drifting down and to the right
+    puffs = [(312, 322, 24), (352, 334, 34), (402, 328, 40), (446, 340, 30), (396, 358, 32)]
+    for x, y, r in puffs:
+        d.ellipse([_p(x - r - 6, y - r - 6), _p(x + r + 6, y + r + 6)], fill=(71, 105, 150, 255))
+    for x, y, r in puffs:
+        d.ellipse([_p(x - r, y - r), _p(x + r, y + r)], fill=(219, 234, 254, 255))
+    _banner(img, 442, "SIGH", (71, 85, 105, 255), px=58, w=240)
+    return _finish(img, outline=12)
+
+
 STICKERS = {
     "partner-confetti.webp": confetti,
     "partner-radiation.webp": radiation,
     "partner-danger.webp": danger,
     "partner-fire.webp": fire,
     "partner-blast.webp": blast,
+    "partner-sigh.webp": sigh,
 }
 
 
