@@ -136,6 +136,7 @@ def cmd_help() -> str:
         "/regime - penny + nifty regime side-by-side\n"
         "/status - one-screen all-systems view (bankroll, today's P&L)\n"
         "/performance - Nifty performance summary\n"
+        "/ps - the partner's status now (trades, open, login, last warning)\n"
         "/nifty stats, /nifty swing, /nifty momentum, /nifty circuit, /nifty help\n"
         "\n"
         "All slash commands are read-only. They do NOT execute trades,\n"
