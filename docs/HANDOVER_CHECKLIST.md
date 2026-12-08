@@ -1,3 +1,15 @@
+<!-- PL02 -->
+## PL02 partner/owner level messages (2026-12-08, Dev; not deployed)
+
+- [x] Problem, files, checks, rollout and rollback: NEXT_AGENT_PLAN "Plan slice PL02". Behaviour: SYSTEM_GUIDE "PL02".
+- [x] Tests: `winvenv/Scripts/python -m pytest tests/test_partner_pnl_levels.py -q` 31 passed. With the PL01 rule file put back, 11 of them fail.
+- [x] Full suite (`winvenv/Scripts/python -m pytest tests ../scripts -q`): 6,811 passed, 4 skipped, exit 0 (13 min 27 s).
+- [x] Stickers: the script's five older files came out byte-identical; `partner-sigh.webp` (512 x 512 RGBA) added and looked at.
+- [x] Atlas regenerated (line numbers only).
+- [ ] Not deployed: needs a release PR and a rebuild. Dev also holds work Production does not (e.g. EN651), so release PL02 by cherry-pick as PL01 was.
+- [ ] Not observed live: Telegram rendering of the sigh sticker. No broker or Telegram call was made (tests use mock transports). No sample messages were sent.
+- Config/migration: none.
+
 <!-- PL01 -->
 ## PL01 partner P&L levels (2026-12-02, Dev only; commit `eccb5ea1` after merge `4762c5e4`, not pushed, not deployed)
 

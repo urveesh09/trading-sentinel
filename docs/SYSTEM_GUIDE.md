@@ -1,5 +1,14 @@
+<!-- PL02 -->
+## PL02: every fall level and the return to the start now reach both chats (2026-12-08, Dev; not deployed)
+
+Owner's order (Dec 8), messages only, in `python-engine/partner_pnl_levels.py`. Production still runs PL01 until a release.
+- **Owner, new:** back to +50% ("ask them to sell and take a 5 minute breather") and back to +10% ("in danger, call and stop them"). Bold, no sticker.
+- **Partner, new:** back at the starting amount ("take a break or stop for the day"), bold, with `assets/partner-sigh.webp`.
+- **Several levels in one read:** both chats get the lowest line crossed. START now ranks below +10% and above the losses. So a one-read fall from +30% to +8% tells the owner the +10% text (no sticker), not the +25% text with radiation as before.
+- Thresholds, the 5-point buffer, the saved state, settings and the other P&L warnings are unchanged. No migration.
+
 <!-- PL01 -->
-## PL01: partner P&L levels against the day's starting amount (2026-12-02, Dev only: committed locally, not pushed, not deployed)
+## PL01: partner P&L levels against the day's starting amount (2026-12-02, deployed Dec 2 by PR #143; amended by PL02)
 
 Owner's order (Dec 2), messages only. `python-engine/partner_pnl_levels.py` holds the rule and the texts. `partner_watch._level_items` runs it on every 5-second watch tick after the DAY and give-back items.
 - **Starting amount:** `_state.cash`, which is Zerodha's opening balance plus money added today (`partner_insights.cash_of`). It is re-read every 5 minutes.
@@ -9,17 +18,18 @@ Owner's order (Dec 2), messages only. `python-engine/partner_pnl_levels.py` hold
   - Falling to +50% or less: bold "sell it all, 5 minute breather" plus STOP.
   - Falling to +25% or less: bold "sell everything and conserve profit" plus radiation.
   - Falling to +10% or less: bold "in danger" plus fire. This also fires on days that peaked under 25%.
+  - Back at the start (PL02): bold "take a break or stop" plus the sigh sticker.
   - Down 25%: bold "take a break" plus the DANGER sticker.
   - Down 50%: bold "stop for the day" plus a nuclear blast.
   - Text first, then the sticker once the text is acknowledged (`partner_bot.send_partner_result(bold=, sticker_after=)`).
   - Rebuilt at send time (`_b_level`). It is dropped if the P&L has moved back past the 5-point buffer.
-- **Owner (bold, no money figures):** +25 / +50 (congratulate), back to +25 (call and stop them, plus radiation), back at the start (after the day was at least +10%; within min(5% of start, Rs 2,000) or below), -25 and -50. Sent by `operator_alert.notify_operator_message` straight to the owner's chat with the owner bot (sticker after the text). The gateway relay sends plain text only when the direct send provably did not go.
+- **Owner (bold, no money figures):** +25 / +50 (congratulate), back to +50 and +10 (PL02), back to +25 (call and stop them, plus radiation), back at the start (after the day was at least +10%; within min(5% of start, Rs 2,000) or below), -25 and -50. Sent by `operator_alert.notify_operator_message` straight to the owner's chat with the owner bot (sticker after the text). The gateway relay sends plain text only when the direct send provably did not go.
 - **Repeats:** every crossing is told again after a 5-point buffer. A level told on a rise needs the P&L 5 points under it first; one told on a fall needs 5 points over it. If several levels are crossed in one read, all are marked; the partner hears the most severe, and the owner the most severe of the owner's.
 - **Deposits:** money added mid-day re-bases the levels silently.
 - **Restarts:** the state is saved in `partner_watch_state` as `pnl_levels:<day>`, so a restart neither repeats nor forgets a level.
 - **Existing messages are unchanged.** By owner decision, the give-back stop and the DAY/coach steps still go, so one fall can send more than one message.
 - **Settings:** `PARTNER_WATCH_PNL_LEVELS_ENABLED` (True) and `PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED` (True). No migration; one new state key per day.
-- **Stickers:** `python-engine/assets/partner-{confetti,radiation,danger,fire,blast}.webp`, drawn by `scripts/build_partner_stickers.py` (original artwork, 512 x 512 static WEBP). STOP reuses `partner-stop.webp`.
+- **Stickers:** `python-engine/assets/partner-{confetti,radiation,danger,fire,blast,sigh}.webp`, drawn by `scripts/build_partner_stickers.py` (original artwork, 512 x 512 static WEBP). STOP reuses `partner-stop.webp`.
 - **Sync:** Dev also merged `evolve/smart-strategies` (Prod `55b5e942`), bringing PR #141's give-back sticker code (`ac3a27ff`) that Dev lacked.
 
 ## November 17 (late night) - EN06: the paper execution contract (auditor's brief `docs/EXPIRY_RESEARCH_EN06_EN15.md`), and the NIFTY 2023 E03-family exam scored once on the owner's word. Every arm loses: E03.2 −3,645 ordinary on 17 tickets, and puts are no better than calls. E03.2 stays paper only with no size step (Dev; release PR #142)

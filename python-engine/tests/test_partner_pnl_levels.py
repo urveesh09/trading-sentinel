@@ -1,6 +1,6 @@
 """[PL01 2026-12-02] The partner's P&L levels against the day's starting amount: congratulations at +25%/+50%,
-warnings back at +50/+25/+10%, the owner told back at the start, and warnings at -25%/-50%, each with a sticker,
-each repeating after a 5-point buffer. Messages only."""
+warnings back at +50/+25/+10% and back at the start, and warnings at -25%/-50%, the partner's each with a sticker,
+the owner told every level, each repeating after a 5-point buffer. Messages only."""
 import asyncio
 import json
 from datetime import timedelta
@@ -49,7 +49,29 @@ def test_a_jump_marks_every_level_and_tells_the_most_severe():
     assert lv.for_partner(crash) == "LOSS25" and lv.for_owner(crash) == "LOSS25"
 
 
-def test_the_way_down_from_over_50_tells_each_level_then_the_owner_at_the_start():
+def test_every_level_has_a_message_for_both_and_a_place_in_the_order():
+    names = {*lv.UP_LEVELS, *lv.DOWN_LEVELS, *lv.LOSS_LEVELS, "START"}
+    assert set(lv.PARTNER) == set(lv.OWNER) == set(lv.PARTNER_ORDER) == set(lv.OWNER_ORDER) == names
+    assert all(m.sticker for m in lv.PARTNER.values())
+
+
+@pytest.mark.parametrize("path, heard", [
+    ((0.60, 0.40), "DOWN50"),
+    ((0.30, 0.08), "DOWN10"),                                           # 25% and 10% in one read
+    ((0.60, 0.08), "DOWN10"),                                           # 50%, 25% and 10%
+    ((0.12, 0.03), "START"),                                            # 10% and the start
+    ((0.60, 0.00), "START"),                                            # every fall level down to the start
+    ((0.60, -0.10), "START"),                                           # past the start, short of -25%
+    ((0.12, -0.30), "LOSS25"),
+])
+def test_a_fall_through_several_levels_tells_both_the_lowest_line(path, heard):
+    levels = lv.Levels("d")
+    _walk(levels, path[:1])
+    fired = lv.step(levels, START, path[1] * START, path[1] * START)
+    assert lv.for_partner(fired) == heard and lv.for_owner(fired) == heard
+
+
+def test_the_way_down_from_over_50_tells_each_level_then_the_start():
     levels = lv.Levels("d")
     fired = _walk(levels, [0.55, 0.50, 0.30, 0.25, 0.12, 0.10, 0.04, 0.01])
     assert fired == [["UP25", "UP50"], ["DOWN50"], [], ["DOWN25"], [], ["DOWN10"], ["START"], []]
@@ -98,6 +120,8 @@ def test_still_true_at_send_time():
     assert not lv.still_true("DOWN25", START, 3100.0, 3100.0)
     assert lv.still_true("LOSS50", START, -4600.0, -4600.0)
     assert not lv.still_true("LOSS50", START, -4400.0, -4400.0)
+    assert lv.still_true("START", START, 900.0, 900.0)                  # 9%: within the buffer over the Rs 500 band
+    assert not lv.still_true("START", START, 1100.0, 1100.0)
     assert not lv.still_true("UP25", None, 3000.0, 3000.0)
 
 
@@ -119,7 +143,16 @@ def test_the_owner_approved_words():
     assert lv.PARTNER["LOSS50"].text.startswith("Please stop for the day and save money for tomorrow.")
     assert lv.OWNER["UP25"].text == "Partner has crossed 25% in profit. Please congratulate him."
     assert lv.OWNER["DOWN25"].text == "The profit of the partner is falling below 25%. Please call and stop them."
-    assert not lv.PARTNER["UP25"].bold and all(lv.PARTNER[n].bold for n in ("DOWN50", "DOWN25", "DOWN10", "LOSS50"))
+    assert lv.OWNER["DOWN50"].text == ("The profit of the partner has fallen back to 50%. Please ask them to sell and "
+                                       "take a 5 minute breather.")
+    assert lv.OWNER["DOWN10"].text == ("The profit of the partner has fallen back to 10%. They are in danger. "
+                                       "Please call and stop them.")
+    assert lv.PARTNER["START"].text == ("You are back at your starting amount. Please take a break or stop for the "
+                                        "day.")
+    assert lv.PARTNER["START"].sticker == "partner-sigh.webp"
+    assert lv.OWNER["DOWN50"].sticker is None and lv.OWNER["DOWN10"].sticker is None
+    assert not lv.PARTNER["UP25"].bold
+    assert all(lv.PARTNER[n].bold for n in ("DOWN50", "DOWN25", "DOWN10", "START", "LOSS25", "LOSS50"))
     assert all(m.bold for m in lv.OWNER.values())
     assert not any("₹" in m.text for m in lv.OWNER.values())         # the owner hears no money figures (N09b)
 
@@ -127,7 +160,7 @@ def test_the_owner_approved_words():
 def test_every_sticker_is_a_telegram_static_sticker():
     names = {m.sticker for m in (*lv.PARTNER.values(), *lv.OWNER.values()) if m.sticker}
     assert names == {"partner-confetti.webp", "partner-stop.webp", "partner-radiation.webp", "partner-fire.webp",
-                     "partner-danger.webp", "partner-blast.webp"}
+                     "partner-danger.webp", "partner-blast.webp", "partner-sigh.webp"}
     for name in names:
         path = partner_bot.sticker_file(name)
         assert path is not None and path.stat().st_size < 512 * 1024
@@ -270,13 +303,41 @@ async def test_watch_congratulates_at_25_then_warns_back_at_10_and_tells_the_own
     await pw.watch_tick(D(10, 15, 5), market=market)
     await _settle()
     levels = [p for p in partner if p["kind"] == "watch_level"]
-    # +27% to ~+8% in one sale: back at 25% and at 10%; the partner hears the 10% one, the owner the 25% one.
+    # +27% to ~+8% in one sale: back at 25% and at 10%; both hear the 10% one.
     assert [p["text"] for p in levels][1:] == [lv.PARTNER["DOWN10"].text]
     assert levels[1]["bold"] is True and levels[1]["sticker_after"] == "partner-fire.webp"
-    assert [o["text"] for o in owner][1:] == [lv.OWNER["DOWN25"].text]
-    assert owner[1]["sticker"] == "partner-radiation.webp"
+    assert [o["text"] for o in owner][1:] == [lv.OWNER["DOWN10"].text]
+    assert owner[1]["sticker"] is None and owner[1]["bold"] is True
     keys = [row[0] for row in await _messages(settings.DB_PATH) if row[1] == "LEVEL"]
     assert keys == ["level:2026-10-23:UP25:1", "level:2026-10-23:DOWN10:1"]
+
+
+@pytest.mark.asyncio
+async def test_watch_tells_both_back_at_50_then_10_then_the_start(levels_on, kite):
+    """Starting amount Rs 7,536.70: +50% is Rs 3,768, +10% is Rs 754, the start band Rs 377."""
+    partner, owner = levels_on
+    await _login()
+    market = _market(D(10, 0))
+    await pw.watch_tick(D(9, 59, 55), market=market)
+    kite["orders"] = []
+    # (buy order, sell price at a Rs 80 buy of 65): ~+55%, ~+46%, ~+9%, ~0%
+    for number, price in enumerate((145.0, 70.0, 39.0, 70.0)):
+        minute = 5 * number
+        kite["orders"] = kite["orders"] + [
+            _o(f"{201 + 2 * number}", "BUY", D(10, minute), average_price=80.0),
+            _o(f"{202 + 2 * number}", "SELL", D(10, minute + 2), average_price=price)]
+        await pw.watch_tick(D(10, minute + 2, 5), market=market)
+        await _settle()
+    levels = [p for p in partner if p["kind"] == "watch_level"]
+    heard = ("UP50", "DOWN50", "DOWN10", "START")
+    assert [p["text"] for p in levels] == [lv.PARTNER[n].text for n in heard]
+    assert [p["sticker_after"] for p in levels] == ["partner-confetti.webp", "partner-stop.webp",
+                                                    "partner-fire.webp", "partner-sigh.webp"]
+    assert levels[-1]["bold"] is True and levels[-1]["sticker_emoji"] == "😔"
+    assert [o["text"] for o in owner] == [lv.OWNER[n].text for n in heard]
+    assert all(o["bold"] is True and o["sticker"] is None for o in owner)
+    keys = [row[0] for row in await _messages(settings.DB_PATH) if row[1] == "LEVEL"]
+    assert keys == [f"level:2026-10-23:{n}:1" for n in heard]
 
 
 @pytest.mark.asyncio

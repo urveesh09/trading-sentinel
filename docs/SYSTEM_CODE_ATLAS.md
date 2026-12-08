@@ -1802,9 +1802,9 @@ Declared tables: `partner_messages`
 
 ## `python-engine/partner_pnl_levels.py`
 
-[PL01 2026-12-02] The partner's P&L levels: messages as the day's P&L crosses set shares of the starting amount. The owner's order (Dec 2): the partner's P&L is compared all day with the day's starting amount (Zerodha's opening balance plus money added today, ``partner_insights.cash_of``), and each crossing below is told, every time it happens (not once a day): level direction partner owner UP25 rises past +25% congratulations + confetti sticker bold: congratulate them UP50 rises past +50% congratulations + confetti sticker bold: congratulate them DOWN50 falls to +50% or less bold: sell it all, 5-minute breather + STOP - DOWN25 falls to +25% or less bold: sell everything, conserve + radiatio
+[PL01 2026-12-02] The partner's P&L levels: messages as the day's P&L crosses set shares of the starting amount. The owner's order (Dec 2): the partner's P&L is compared all day with the day's starting amount (Zerodha's opening balance plus money added today, ``partner_insights.cash_of``), and each crossing below is told, every time it happens (not once a day): level direction partner owner UP25 rises past +25% congratulations + confetti sticker bold: congratulate them UP50 rises past +50% congratulations + confetti sticker bold: congratulate them DOWN50 falls to +50% or less bold: sell it all, 5-minute breather + STOP bold: ask them to sell and pause DOWN25 falls to +25% or less bold: sell
 
-Top-level declarations: `Message` (line 55), `_congrats` (line 62), `start_band` (line 93), `Levels` (line 99), `_ok` (line 130), `step` (line 134), `for_partner` (line 191), `for_owner` (line 197), `still_true` (line 202)
+Top-level declarations: `Message` (line 57), `_congrats` (line 64), `start_band` (line 101), `Levels` (line 107), `_ok` (line 138), `step` (line 142), `for_partner` (line 199), `for_owner` (line 205), `still_true` (line 210)
 
 Related tests: `python-engine/tests/test_partner_pnl_levels.py`
 
