@@ -1,5 +1,5 @@
 <!-- PL02 -->
-## PL02 partner/owner level messages (2026-12-08, Dev; not deployed)
+## PL02 partner/owner level messages (2026-12-08, Dev; commit `8272228a`, pushed to `codex/production-correction-hedge-p0`, not deployed)
 
 - [x] Problem, files, checks, rollout and rollback: NEXT_AGENT_PLAN "Plan slice PL02". Behaviour: SYSTEM_GUIDE "PL02".
 - [x] Tests: `winvenv/Scripts/python -m pytest tests/test_partner_pnl_levels.py -q` 31 passed. With the PL01 rule file put back, 11 of them fail.
