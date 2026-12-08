@@ -1,3 +1,15 @@
+<!-- PL02 -->
+## Plan slice PL02: both chats hear every fall level and the return to the start (2026-12-08, Dev)
+
+- **Problem:** the owner heard nothing when the partner's profit fell back to +50% or +10%, and the partner heard nothing on returning to the starting amount.
+- **Owner order (Dec 8):** send the owner a message at back-to-+50% and back-to-+10%; send the partner a message with a sigh sticker at the return to the start. Commit and push.
+- **Files/contracts:** `partner_pnl_levels.py` (`OWNER["DOWN50"]`, `OWNER["DOWN10"]`, `PARTNER["START"]`, `PARTNER_ORDER`/`OWNER_ORDER`), `scripts/build_partner_stickers.py` (`sigh`), new asset `assets/partner-sigh.webp`, the `config.py` comment, `tests/test_partner_pnl_levels.py`. `partner_watch.py`, thresholds, buffer, state format and settings are unchanged.
+- **Order when several levels are crossed in one read:** the lowest line crossed wins, for both chats (START now ranks below +10%, above the losses).
+- **Acceptance checks:** both chats have a message at every level; jump cases; an end-to-end watch walk +55% -> +46% -> +10% -> start; sticker format; partner suites and full suite green.
+- **Rollout:** Dev commit and push to `codex/production-correction-hedge-p0`. Production changes only through a release PR and a rebuild, outside market hours.
+- **Rollback:** revert the PL02 commit. `PARTNER_WATCH_PNL_LEVELS_ENABLED=false` still turns all level messages off.
+- **Remaining:** deployment; live Telegram rendering of the sigh sticker.
+
 <!-- PL01 -->
 ## Plan slice PL01: partner P&L levels (2026-12-02; implemented in Dev, not pushed, not deployed)
 

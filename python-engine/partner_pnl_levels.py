@@ -7,12 +7,14 @@ happens (not once a day):
     level      direction              partner                                        owner
     UP25       rises past +25%        congratulations + confetti sticker             bold: congratulate them
     UP50       rises past +50%        congratulations + confetti sticker             bold: congratulate them
-    DOWN50     falls to +50% or less  bold: sell it all, 5-minute breather + STOP    -
+    DOWN50     falls to +50% or less  bold: sell it all, 5-minute breather + STOP    bold: ask them to sell and pause
     DOWN25     falls to +25% or less  bold: sell everything, conserve + radiation    bold: call and stop them + radiation
-    DOWN10     falls to +10% or less  bold: in danger, sell everything + fire        -
-    START      back near the start    -                                              bold: take a break or stop
+    DOWN10     falls to +10% or less  bold: in danger, sell everything + fire        bold: in danger, call and stop them
+    START      back near the start    bold: take a break or stop + sigh sticker      bold: take a break or stop
     LOSS25     down 25%               bold: take a break + DANGER sticker            bold: warning
     LOSS50     down 50%               bold: stop for the day + nuclear blast         bold: call and stop them
+
+[PL02 2026-12-08] The owner added the owner's DOWN50 and DOWN10 messages and the partner's START message.
 
 Rules (owner-approved Dec 2):
   - The P&L is booked trades (after charges) plus open trades at what they would sell for now.
@@ -22,10 +24,10 @@ Rules (owner-approved Dec 2):
   - A buffer of BUFFER (5 points of the starting amount) before the same message can go again: a level told on a
     rise is told again only after the P&L has fallen BUFFER under it, and one told on a fall only after the P&L
     has climbed BUFFER over it. Without it, a P&L hovering at 24.9%/25.1% would message every 5 s.
-  - START: once the day has been at least START_ARM (+10%), the owner is told when the P&L comes back to within
+  - START: once the day has been at least START_ARM (+10%), both are told when the P&L comes back to within
     min(5% of the start, Rs 2,000) of the start (or below it).
-  - Several levels crossed in one tick (a jump) are all marked as told; the partner gets the most severe one and
-    the owner the most severe of the owner's.
+  - Several levels crossed in one tick (a jump) are all marked as told; the partner and the owner each get one,
+    the most severe: the lowest line crossed on a fall, so the news matches where the P&L is.
   - Money added during the day raises the starting amount and lowers the share without any trade: the levels
     are then re-based silently (nothing is told for the drop the deposit made).
 
@@ -47,8 +49,8 @@ DOWN_LEVELS = {"DOWN50": 0.50, "DOWN25": 0.25, "DOWN10": 0.10}
 LOSS_LEVELS = {"LOSS25": -0.25, "LOSS50": -0.50}
 
 # Most severe last: the partner hears the last fired in this order, the owner the last of the owner's.
-PARTNER_ORDER = ("UP25", "UP50", "DOWN50", "DOWN25", "DOWN10", "LOSS25", "LOSS50")
-OWNER_ORDER = ("UP25", "UP50", "START", "DOWN25", "LOSS25", "LOSS50")
+PARTNER_ORDER = ("UP25", "UP50", "DOWN50", "DOWN25", "DOWN10", "START", "LOSS25", "LOSS50")
+OWNER_ORDER = PARTNER_ORDER
 
 
 @dataclass(frozen=True)
@@ -72,6 +74,8 @@ PARTNER = {
                       "partner-radiation.webp", "☢️", bold=True),
     "DOWN10": Message("You are at 10% profit. You are in danger. Please sell everything and conserve profit.",
                       "partner-fire.webp", "🔥", bold=True),
+    "START": Message("You are back at your starting amount. Please take a break or stop for the day.",
+                     "partner-sigh.webp", "😔", bold=True),
     "LOSS25": Message("You are down 25%. Please take a break.", "partner-danger.webp", "☢️", bold=True),
     "LOSS50": Message("Please stop for the day and save money for tomorrow. No need to recover. "
                       "The day seems to be going for a toss. Let's stop.", "partner-blast.webp", "💥", bold=True),
@@ -80,8 +84,12 @@ PARTNER = {
 OWNER = {
     "UP25": Message("Partner has crossed 25% in profit. Please congratulate him.", bold=True),
     "UP50": Message("Partner has crossed 50% in profit. Please congratulate him.", bold=True),
+    "DOWN50": Message("The profit of the partner has fallen back to 50%. Please ask them to sell and take a "
+                      "5 minute breather.", bold=True),
     "DOWN25": Message("The profit of the partner is falling below 25%. Please call and stop them.",
                       "partner-radiation.webp", "☢️", bold=True),
+    "DOWN10": Message("The profit of the partner has fallen back to 10%. They are in danger. Please call and "
+                      "stop them.", bold=True),
     "START": Message("Partner has reached the starting amount again. They should take a break or stop for the day.",
                      bold=True),
     "LOSS25": Message("Warning: the partner is down 25% of the starting amount. Please call them.", bold=True),
