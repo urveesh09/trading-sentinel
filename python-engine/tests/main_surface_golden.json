@@ -7,6 +7,12 @@
       "trigger": "interval[0:02:00]"
     },
     {
+      "func": "_run_edge_overnight_auction_safe",
+      "id": "edge_overnight_auction_evidence",
+      "kwargs": [],
+      "trigger": "cron[day_of_week='mon-fri', hour='9', minute='13,14']"
+    },
+    {
       "func": "_run_edge_overnight_catchup_safe",
       "id": "edge_overnight_catchup",
       "kwargs": [],

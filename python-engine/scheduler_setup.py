@@ -929,8 +929,17 @@ def register_penny_scheduler_jobs(scheduler):
         try:
             if phase == "entry":
                 await eop.run_overnight_entry(_main.kite)
+                # [ON-LIMIT 2026-12-08] Send the entry notice now, then work the
+                # ON_LIMIT shadow's resting paper limits until 15:29:30.
+                try:
+                    await eop.flush_notices(_send_paper_notice)
+                except Exception as exc:
+                    logger.error("edge_overnight_notice_flush_failed err=%s", type(exc).__name__)
+                await eop.work_limit_orders(_main.kite)
             elif phase == "exit":
                 await eop.run_overnight_exit(_main.kite)
+            elif phase == "auction":
+                await eop.record_auction_evidence(_main.kite)
             else:
                 await eop.catch_up(_main.kite)
         except Exception as exc:
@@ -969,6 +978,23 @@ def register_penny_scheduler_jobs(scheduler):
         max_instances=1,
         coalesce=True,
         misfire_grace_time=1800,
+    )
+
+    # [ON-AUCTION 2026-12-08] Read the opening auction (price, matched volume)
+    # of every held name in the 09:12-09:15 buffer, before the 09:17 exit.
+    async def _run_edge_overnight_auction_safe():
+        today = datetime.now(IST).date()
+        if not await _main.is_trading_day(today, settings.DB_PATH):
+            return
+        await _run_edge_overnight_phase_safe("auction")
+
+    scheduler.add_job(
+        _run_edge_overnight_auction_safe, "cron",
+        day_of_week="mon-fri", hour=9, minute="13,14",   # 09:14 retries a missed 09:13 (one receipt a day)
+        id="edge_overnight_auction_evidence",
+        max_instances=1,
+        coalesce=True,
+        misfire_grace_time=90,
     )
 
     # [EDGE-OVERNIGHT-CATCHUP 2026-10-05] Audit C6: in-memory cron jobs do not

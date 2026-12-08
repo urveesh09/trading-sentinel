@@ -20,6 +20,11 @@
     "trigger": "'cron'"
   },
   {
+    "func": "_run_edge_overnight_auction_safe",
+    "id": "'edge_overnight_auction_evidence'",
+    "trigger": "'cron'"
+  },
+  {
     "func": "_run_edge_overnight_catchup_safe",
     "id": "'edge_overnight_catchup'",
     "trigger": "'cron'"

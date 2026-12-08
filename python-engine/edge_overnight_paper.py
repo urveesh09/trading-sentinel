@@ -102,6 +102,9 @@ class OvernightShadow:
     # empty may take a plain overnight filler (``filler_picks``; "F3").
     hi_first: bool = False
     filler: Optional[str] = None
+    # [ON-MO 2026-12-08] Optional: only picks whose kind starts with one of
+    # these prefixes are admitted (a refused pick does not use a slot).
+    kinds: Optional[tuple] = None
 
 
 # [O21-ON 2026-10-21] Declared before any scoring, from the book's own cost
@@ -131,6 +134,24 @@ OVERNIGHT_SHADOWS = (
                     "two equal halves, overnight-history screen, entry at the official close (post-close "
                     "session) instead of the 15:20 ask, exit at the opening auction",
                     night_min=0.001, entry_basis="official_close"),
+    # [ON-LIMIT 2026-12-08] Declared before scoring (docs: test/ lab, owner
+    # suggestion 2). Over the book's first 100 trades the walk above the 15:20
+    # LTP cost Rs 3,299 against a net of -Rs 814. Same picks, sizes and
+    # refusals as the book, but a resting buy limit at the 15:20 LTP worked
+    # until LIMIT_DEADLINE; booked only when a later quote proves it filled
+    # (``limit_fill``), at the limit price. Unfilled orders expire unbooked.
+    OvernightShadow("ON_LIMIT", None, False, None,
+                    "the book's picks and sizes, bought with a buy limit at the 15:20 LTP instead of walking the "
+                    "asks; filled only if the asks come down to it or trades print below it by 15:29:30",
+                    entry_basis="limit_ltp"),
+    # [ON-MO 2026-12-08] Declared before scoring (owner suggestion 4): the book
+    # without mean-reversion picks. Live Oct 5-Dec 7: MO +0.18% a trade (59),
+    # MR -0.53% (41); lab 2025-09..2026-12: MO only 0.38% vs 0.19% a trade
+    # (not significant: ~31% chance it is not better).
+    OvernightShadow("ON_MO_ONLY", None, False, None,
+                    "the book's picks and rules, momentum (MO) picks only; a mean-reversion pick is skipped and "
+                    "the next ranked pick may take its slot",
+                    kinds=("MO",)),
     # [OV3 2026-11-04] docs/research/penny/2026-11-04-overnight-v3/PLAN.md:
     # ON_V2 plus 20-day-high picks first and F3 fillers for empty slots. In
     # replays it made 10-18% more than ON_V2 in all five periods whenever at
@@ -145,6 +166,11 @@ OVERNIGHT_SHADOWS = (
 )
 OVERNIGHT_V2_DECLARED = "2026-11-04"
 OVERNIGHT_V3_DECLARED = "2026-11-04"
+OVERNIGHT_LIMIT_DECLARED = "2026-12-08"
+LIMIT_DEADLINE = time(15, 29, 30)    # the close auction window starts at 15:30
+LIMIT_POLL_SECONDS = 20.0
+LIMIT_MAX_POLLS = 40                 # 15:20 -> 15:29:30 is ~29 polls; bounds a frozen clock
+LIMIT_THROUGH_VOLUME_MULTIPLE = 2.0  # a print below the limit counts once 2x our size traded after placement
 NIGHT_LOOKBACK = 60          # nights, the last one ending at today's open
 NIGHT_PRIOR = 20             # shrinkage: mean x n / (n + NIGHT_PRIOR)
 NIGHT_CLIP = 0.05            # each night's return is clipped to +/-5%
@@ -177,9 +203,39 @@ def prior_session(today_iso: str, db_path: str) -> str:
     return day.isoformat()
 
 
+def capacity_exit(evidence: Optional[dict], quote: Optional[dict], shares: int) -> tuple[Optional[float], str]:
+    """[ON-AUCTION] (average exit price, basis) for selling ``shares`` at the open
+    within AUCTION_EXIT_SHARE of the matched auction volume, the rest walked down
+    the exit quote's bids; (None, why) when the evidence or the bids fall short."""
+    if not evidence:
+        return None, "no_auction_evidence"
+    if evidence.get("reason"):
+        return None, f"auction_evidence_{evidence['reason']}"
+    open_price, volume = evidence.get("open_price"), evidence.get("auction_volume")
+    if not _finite_positive(open_price) or not _finite_positive(volume):
+        return None, "auction_evidence_incomplete"
+    at_open = min(int(shares), int(AUCTION_EXIT_SHARE * float(volume)))
+    value, left = at_open * float(open_price) * (1 - EXIT_SLIPPAGE_BPS / 10000.0), int(shares) - at_open
+    if left:
+        depth = (quote or {}).get("depth")
+        bids = sorted(((float(level["price"]), int(level["quantity"])) for level in
+                       ((depth.get("buy") if isinstance(depth, dict) else None) or [])
+                       if isinstance(level, dict) and _finite_positive(level.get("price"))
+                       and _finite_positive(level.get("quantity"))), reverse=True)
+        for price, qty in bids:
+            take = min(qty, left)
+            value, left = value + take * price, left - take
+            if not left:
+                break
+        if left:
+            return None, "bid_depth_short"
+    basis = "auction" if at_open == shares else "bids" if at_open == 0 else "auction+bids"
+    return round(value / shares, 4), basis
+
+
 def _price_exit(quote: dict, *, today: str, auction: bool, trade_date: str, ticker: str,
                 entry_price: float, shares: int, delayed: bool, entry_session_prior: bool,
-                retry: bool = False) -> tuple[Optional[dict], Optional[dict]]:
+                retry: bool = False, evidence: Optional[dict] = None) -> tuple[Optional[dict], Optional[dict]]:
     """(closed item, None) or (None, waiting item with the exact refusal predicate)."""
     from penny_risk import calc_penny_costs
     quote = quote or {}
@@ -209,6 +265,16 @@ def _price_exit(quote: dict, *, today: str, auction: bool, trade_date: str, tick
         bid_costs = float(calc_penny_costs(entry_price, bid, shares, is_intraday=False))
         item["exit_bid"] = bid
         item["exit_bid_net"] = round((bid - entry_price) * shares - bid_costs, 4)
+    # [ON-AUCTION] Measurement only: the booked exit is unchanged.
+    if auction:
+        cap_price, cap_basis = capacity_exit(evidence, quote, shares)
+        item["capacity_basis"] = cap_basis
+        if evidence and not evidence.get("reason") and _finite_positive(evidence.get("auction_volume")):
+            item["auction_volume"] = float(evidence["auction_volume"])
+        if cap_price is not None:
+            cap_costs = float(calc_penny_costs(entry_price, cap_price, shares, is_intraday=False))
+            item["capacity_exit_price"] = cap_price
+            item["capacity_exit_net"] = round((cap_price - entry_price) * shares - cap_costs, 4)
     # [OVERNIGHT-ATTRIBUTION 2026-10-06, date-checked 2026-10-07 T3] A quote's
     # ohlc.close is the PREVIOUS session's close. It is the entry day's close
     # only when the entry day is the session right before today; a missed
@@ -228,6 +294,16 @@ def _price_exit(quote: dict, *, today: str, auction: bool, trade_date: str, tick
         if not auction:
             item["after_open_rs"] = round((float(basis) - float(open_price)) * shares, 4)
     return item, None
+# [ON-AUCTION 2026-12-08] Owner suggestion 3: prove the morning sell. NSE
+# pre-open: orders 09:00-09:08, matching by 09:12, continuous trading 09:15.
+# A quote in the 09:12-09:15 buffer carries the opening price and the matched
+# (auction) volume. A paper sell is credited the opening price only for up to
+# AUCTION_EXIT_SHARE of that volume; the rest is walked down the 09:17 bids.
+AUCTION_EVIDENCE_WINDOW = (time(9, 12), time(9, 15))
+# Order entry closes at random between 09:07 and 09:08, then the match:
+# Production's recorded match trades are stamped 09:08:50-09:09:50.
+AUCTION_MATCH_TRADES = (time(9, 7), time(9, 12, 1))
+AUCTION_EXIT_SHARE = 0.10
 ENTRY_CATCHUP_START = time(15, 21)  # after the 15:20 job's own run
 ENTRY_LATEST = time(15, 29)
 CATCHUP_EVERY_MINUTES = 5           # scheduler_setup edge_overnight_catchup cadence
@@ -255,6 +331,18 @@ _SCHEMA = (
     # [OV2 2026-11-04] Read-only post-close liquidity probe: the day's ranked
     # picks quoted at CLOSE (15:32) and POST (16:03). The volume difference is
     # what traded in the 15:40-16:00 post-close session, at the official close.
+    # [ON-AUCTION 2026-12-08] The opening auction of every held name, read in the 09:12-09:15 buffer.
+    """CREATE TABLE IF NOT EXISTS edge_overnight_auction_evidence (
+        run_date TEXT NOT NULL, ticker TEXT NOT NULL, open_price REAL, auction_volume REAL,
+        last_trade_time TEXT, quote_ts TEXT, reason TEXT, created_at TEXT NOT NULL,
+        PRIMARY KEY (run_date, ticker))""",
+    # [ON-LIMIT 2026-12-08] Resting paper buy limits (one per variant and pick).
+    """CREATE TABLE IF NOT EXISTS edge_overnight_limit_orders (
+        variant TEXT NOT NULL, trade_date TEXT NOT NULL, ticker TEXT NOT NULL, kind TEXT NOT NULL,
+        limit_price REAL NOT NULL, shares INTEGER NOT NULL, placed_ts TEXT NOT NULL, placed_volume REAL,
+        walked_price REAL, ref_bid REAL, ref_ask REAL, status TEXT NOT NULL, filled_ts TEXT, fill_basis TEXT,
+        polls INTEGER NOT NULL DEFAULT 0, last_ltp REAL, last_ask REAL, last_volume REAL,
+        PRIMARY KEY (variant, trade_date, ticker))""",
     """CREATE TABLE IF NOT EXISTS edge_overnight_postclose_probe (
         run_date TEXT NOT NULL, phase TEXT NOT NULL, ticker TEXT NOT NULL, volume REAL, last_price REAL,
         last_trade_time TEXT, quote_ts TEXT, created_at TEXT NOT NULL, PRIMARY KEY (run_date, phase, ticker))""",
@@ -281,6 +369,11 @@ def _store(path: str):
             for column in ("entry_bid", "entry_ask", "exit_bid", "exit_bid_net"):
                 if column not in have:
                     conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} REAL")
+            # [ON-AUCTION] The auction's matched volume and the exit at auction capacity.
+            for column, kind in (("auction_volume", "REAL"), ("capacity_exit_price", "REAL"),
+                                 ("capacity_exit_net", "REAL"), ("capacity_basis", "TEXT")):
+                if column not in have:
+                    conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {kind}")
         # [OV2 2026-11-04] The price a shadow's P&L used, its basis, and the
         # night mean that admitted it (NULL for shadows without a screen).
         have = {row[1] for row in conn.execute("PRAGMA table_info(edge_overnight_shadow_trades)")}
@@ -489,6 +582,15 @@ def _shadow_entries(picks, fresh: dict, shadow_states: dict, *, today: str, deci
                                      "night_mean": None if mean is None else round(mean, 6)})
                 else:
                     eligible.append(pick)
+        if shadow.kinds:
+            kept = []
+            for pick in eligible:
+                if str(pick.signal_subtype).startswith(shadow.kinds):
+                    kept.append(pick)
+                else:
+                    screened.append({"ticker": pick.ticker, "reason": "kind_not_admitted",
+                                     "kind": pick.signal_subtype})
+            eligible = kept
         quotes, night_of = fresh, dict(nights or {})
         if shadow.hi_first:
             # [OV3] Stable: the scan's order is kept inside each group.
@@ -507,6 +609,15 @@ def _shadow_entries(picks, fresh: dict, shadow_states: dict, *, today: str, deci
         if shadow.night_min is not None:
             for o in opened:
                 o["night_mean"] = round(night_of[o["ticker"]], 6)
+        if shadow.entry_basis == "limit_ltp":
+            # [ON-LIMIT] Admission is the book's (cash checked at the walked
+            # price, which is never below the limit); nothing opens until a
+            # later quote proves the limit filled.
+            pending = [{**o, "limit_price": round(float(o["entry_ltp"]), 4), "walked_price": o["entry_price"],
+                        "placed_volume": (quotes.get(o["ticker"]) or {}).get("volume")} for o in opened]
+            out[shadow.name] = {"opened": [], "pending": pending, "skipped": screened + skipped,
+                                "cash_after": round(state["cash"], 4)}
+            continue
         out[shadow.name] = {"opened": opened, "skipped": screened + skipped, "cash_after": round(cash, 4)}
     return out
 
@@ -531,7 +642,7 @@ def _official_close_basis(quote: Optional[dict], first_session: bool) -> Optiona
 
 
 def _price_shadows(rows: list, quotes: dict, *, today: str, auction: bool, session_before: Optional[str],
-                   retry: bool) -> list[dict]:
+                   retry: bool, evidence: Optional[dict] = None) -> list[dict]:
     """Shadow exits priced exactly as the book's (``_price_exit``) on the same quotes.
 
     [OV2] A shadow with ``entry_basis="official_close"`` books its P&L from the
@@ -543,13 +654,13 @@ def _price_shadows(rows: list, quotes: dict, *, today: str, auction: bool, sessi
     closed = []
     for variant, trade_date, ticker, entry_price, shares in rows:
         first = trade_date == session_before
-        price, basis = entry_price, "fill"
+        price, basis = entry_price, ("limit_ltp" if basis_of.get(variant) == "limit_ltp" else "fill")
         if basis_of.get(variant) == "official_close":
             close = _official_close_basis(quotes.get(ticker), first)
             price, basis = (close, "official_close") if close is not None else (entry_price, "fill_fallback")
         item, _wait = _price_exit(quotes.get(ticker), today=today, auction=auction, trade_date=trade_date,
                                   ticker=ticker, entry_price=price, shares=shares, delayed=not first,
-                                  entry_session_prior=first, retry=retry)
+                                  entry_session_prior=first, retry=retry, evidence=(evidence or {}).get(ticker))
         if item is not None:
             closed.append({**item, "variant": variant, "pnl_entry_price": price, "entry_basis": basis})
     return closed
@@ -560,11 +671,12 @@ def _close_shadow_items(conn: sqlite3.Connection, today: str, closed: list[dict]
         conn.execute(
             "UPDATE edge_overnight_shadow_trades SET status='CLOSED', exit_date=?, exit_open=?, exit_price=?, "
             "costs=?, net_pnl=?, exit_reason=?, entry_day_close=?, exit_bid=?, exit_bid_net=?, "
-            "pnl_entry_price=?, entry_basis=? "
-            "WHERE variant=? AND trade_date=? AND ticker=? AND status='OPEN'",
+            "pnl_entry_price=?, entry_basis=?, auction_volume=?, capacity_exit_price=?, capacity_exit_net=?, "
+            "capacity_basis=? WHERE variant=? AND trade_date=? AND ticker=? AND status='OPEN'",
             (today, c["exit_open"], c["exit_price"], c["costs"], c["net_pnl"], c["reason"],
              c.get("entry_day_close"), c.get("exit_bid"), c.get("exit_bid_net"),
-             c.get("pnl_entry_price"), c.get("entry_basis"),
+             c.get("pnl_entry_price"), c.get("entry_basis"), c.get("auction_volume"), c.get("capacity_exit_price"),
+             c.get("capacity_exit_net"), c.get("capacity_basis"),
              c["variant"], c["trade_date"], c["ticker"]))
 
 
@@ -682,6 +794,12 @@ async def catch_up(kite, db_path: Optional[str] = None, now: Optional[datetime] 
                                             clock=(lambda: datetime.now(IST)) if wall_clock else None)
         if not summary.get("repeat"):
             ran.append("ENTRY")
+    if wall_clock and ENTRY_CATCHUP_START <= clock:
+        # [ON-LIMIT] Resume resting limits a restart left without a worker;
+        # after LIMIT_DEADLINE the worker expires them and records the receipt.
+        worked = await work_limit_orders(kite, db_path)
+        if worked.get("phase") == "LIMIT":
+            ran.append("LIMIT")
     if ran:
         logger.warning("edge_overnight_catch_up date=%s phases=%s at=%s", today, ",".join(ran),
                        now.strftime("%H:%M:%S"))
@@ -701,6 +819,25 @@ def universe_from_cache(cache_path: str) -> list[str]:
               ON c.ticker = m.ticker AND c.date = m.d
             WHERE c.close BETWEEN ? AND ?""", (latest, lo, hi)).fetchall()
     return sorted({r[0] for r in rows} - {NIFTY_PROXY})
+
+
+def proxy_history_gap(cache_path: str, today: str) -> Optional[dict]:
+    """[ON-DATA 2026-12-08] ``None`` when the regime proxy's cached history
+    reaches the session before ``today``, else what is missing.
+
+    The scan's market regime reads NIFTY_PROXY history from ohlcv_cache. From
+    2026-10-23 to 2026-12-08 that history stopped at 2026-10-21 and nothing
+    said so; the book now names the gap in its receipt and notice.
+    """
+    # The newest session any cached name has before today is the expected
+    # date: a holiday missing from the holiday table then raises no false alarm.
+    with _read_only(cache_path) as conn:
+        last = conn.execute("SELECT MAX(date) FROM ohlcv_cache WHERE ticker=? AND date < ?",
+                            (NIFTY_PROXY, today)).fetchone()[0]
+        expected = conn.execute("SELECT MAX(date) FROM ohlcv_cache WHERE date < ?", (today,)).fetchone()[0]
+    if expected is None or (last is not None and last >= expected):
+        return None
+    return {"proxy": NIFTY_PROXY, "last_cached": last, "expected": expected}
 
 
 def provisional_bar(quote: dict, today: str) -> Optional[tuple]:
@@ -1027,6 +1164,14 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
                          if shadows_enabled() else {})
 
     tickers = universe_from_cache(db_path)
+    try:
+        regime_gap = proxy_history_gap(db_path, today)
+    except Exception as exc:                          # noqa: BLE001 - a freshness check never blocks the book
+        logger.warning("edge_overnight_proxy_check_failed error=%s", type(exc).__name__)
+        regime_gap = None
+    if regime_gap is not None:
+        logger.warning("edge_overnight_proxy_history_stale proxy=%s last=%s expected=%s",
+                       regime_gap["proxy"], regime_gap["last_cached"], regime_gap["expected"])
     quotes = await _quotes(kite, [*tickers, NIFTY_PROXY])
     bars_today = {t: bar for t, q in quotes.items() if (bar := provisional_bar(q, today)) is not None}
     if tickers and len(bars_today) < ENTRY_MIN_QUOTE_COVERAGE * len(tickers):
@@ -1105,13 +1250,19 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
                "candidates": len(scan["candidates"]), "opened": opened, "skipped": skipped,
                "equity": state["equity"], "cash_after": round(cash, 4), "fill_contract": ENTRY_FILL_CONTRACT,
                "started_at": now.isoformat(), "decided_at": decided.isoformat()}
+    if regime_gap is not None:
+        summary["regime_proxy_stale"] = regime_gap
     if wanted:
         summary["v3_inputs"] = {"features": len(features or {}), "fillers": [f.ticker for f in fillers],
                                 "fillers_quoted": len(filler_fresh)}
     if shadows:
         summary["shadows"] = {name: {"opened": [{"ticker": o["ticker"], "shares": o["shares"],
                                                  "entry_price": o["entry_price"]} for o in result["opened"]],
-                                     "skipped": len(result["skipped"]), "cash_after": result["cash_after"]}
+                                     "skipped": len(result["skipped"]), "cash_after": result["cash_after"],
+                                     **({"pending_limits": [{"ticker": o["ticker"], "shares": o["shares"],
+                                                             "limit_price": o["limit_price"]}
+                                                            for o in result["pending"]]}
+                                        if "pending" in result else {})}
                               for name, result in shadows.items()}
     with _store(store) as conn:
         if _already_ran(conn, today, "ENTRY") is not None:      # a concurrent run won
@@ -1129,10 +1280,156 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
                 [(name, today, o["ticker"], o["kind"], o["entry_ltp"], o["entry_price"], o["shares"],
                   decided.isoformat(), o.get("best_bid"), o.get("best_ask"), o.get("night_mean"))
                  for o in result["opened"]])
+            conn.executemany(
+                "INSERT OR IGNORE INTO edge_overnight_limit_orders (variant, trade_date, ticker, kind, limit_price, "
+                "shares, placed_ts, placed_volume, walked_price, ref_bid, ref_ask, status) "
+                "VALUES (?,?,?,?,?,?,?,?,?,?,?, 'PENDING')",
+                [(name, today, o["ticker"], o["kind"], o["limit_price"], o["shares"], decided.isoformat(),
+                  o.get("placed_volume"), o["walked_price"], o.get("best_bid"), o.get("best_ask"))
+                 for o in result.get("pending", [])])
         _record_run(conn, today, "ENTRY", summary, decided, format_entry_telegram(summary))
     logger.info("edge_overnight_entry date=%s quoted=%d candidates=%d opened=%d",
                 today, len(bars_today), len(scan["candidates"]), len(opened))
     return summary
+
+
+def limit_fill(order: dict, quote: Optional[dict], now: datetime) -> Optional[str]:
+    """[ON-LIMIT] Why a resting buy limit has provably filled on this quote, else ``None``.
+
+    Only a snapshot taken after the order was placed counts.
+    ``ask_at_limit``: the displayed asks at or below the limit cover the whole
+    order (it could be taken at the limit). ``traded_through``: the previous
+    poll (``prev_ltp``/``prev_volume``) and this one both show a last trade
+    below the limit, after placement, and at least
+    LIMIT_THROUGH_VOLUME_MULTIPLE x the order traded between them, i.e. while
+    the price stood below our bid (which would have been ahead of those
+    prints, behind an unknown queue). Whole order or nothing; the fill price
+    is the limit either way.
+    """
+    if not quote or snapshot_refusal(quote, now) is not None:
+        return None
+    placed = datetime.fromisoformat(order["placed_ts"])
+    snap = _stamp_age(quote, "timestamp", now)
+    if snap is None or now - snap < placed:
+        return None
+    limit, shares = float(order["limit_price"]), int(order["shares"])
+    asks = visible_asks(quote) or []
+    if sum(qty for price, qty in asks if price <= limit) >= shares:
+        return "ask_at_limit"
+    ltp, volume = quote.get("last_price"), _quote_volume(quote)
+    prev_ltp, prev_volume = order.get("prev_ltp"), order.get("prev_volume")
+    traded = _stamp_age(quote, "last_trade_time", now)
+    after_placement = traded is not None and (now - traded) > placed      # the last trade came after placement
+    if (_finite_positive(ltp) and float(ltp) < limit and after_placement
+            and _finite_positive(prev_ltp) and float(prev_ltp) < limit
+            and _finite_positive(volume) and _finite_positive(prev_volume)
+            and float(volume) - float(prev_volume) >= LIMIT_THROUGH_VOLUME_MULTIPLE * shares):
+        return "traded_through"
+    return None
+
+
+def _quote_volume(quote: dict):
+    return quote.get("volume") or quote.get("volume_traded")
+
+
+_LIMIT_WORKERS: set = set()
+
+
+async def work_limit_orders(kite, db_path: Optional[str] = None, clock: Optional[Callable[[], datetime]] = None,
+                            sleep: Optional[Callable[[float], Awaitable[None]]] = None) -> dict:
+    """[ON-LIMIT] Work today's resting paper limits until they fill or LIMIT_DEADLINE.
+
+    Called after the 15:20 entry and by the catch-up (restart safe: orders
+    live in the store). One worker per store in this process. A filled order
+    opens its shadow position at the limit price; at the deadline the rest
+    expire, and a LIMIT receipt and notice record the outcome.
+    """
+    db_path = db_path or settings.DB_PATH
+    clock = clock or (lambda: datetime.now(IST))
+    sleep = sleep or asyncio.sleep
+    store = overnight_db_path(db_path)
+    today = clock().date().isoformat()
+    if store in _LIMIT_WORKERS:
+        return {"busy": True}
+    with _store(store) as conn:
+        # An order left PENDING on an earlier day (process down all afternoon) never fills.
+        conn.execute("UPDATE edge_overnight_limit_orders SET status='EXPIRED' "
+                     "WHERE trade_date < ? AND status='PENDING'", (today,))
+        if _already_ran(conn, today, "LIMIT") is not None:
+            return {"repeat": True}
+        if not conn.execute("SELECT 1 FROM edge_overnight_limit_orders WHERE trade_date=? AND status='PENDING'",
+                            (today,)).fetchone():
+            return {"pending": 0}
+    _LIMIT_WORKERS.add(store)
+    try:
+        for poll in range(LIMIT_MAX_POLLS + 1):
+            now = clock()
+            with _store(store) as conn:
+                rows = conn.execute(
+                    "SELECT variant, ticker, kind, limit_price, shares, placed_ts, placed_volume, ref_bid, ref_ask, "
+                    "last_ltp, last_volume "
+                    "FROM edge_overnight_limit_orders WHERE trade_date=? AND status='PENDING'", (today,)).fetchall()
+            if not rows:
+                break
+            if now.date().isoformat() != today or now.time() > LIMIT_DEADLINE or poll == LIMIT_MAX_POLLS:
+                with _store(store) as conn:
+                    conn.execute("UPDATE edge_overnight_limit_orders SET status='EXPIRED' "
+                                 "WHERE trade_date=? AND status='PENDING'", (today,))
+                break
+            try:
+                quotes = await _quotes(kite, sorted({r[1] for r in rows}))
+            except Exception as exc:                  # noqa: BLE001 - an unanswered poll fills nothing
+                logger.warning("edge_overnight_limit_poll_failed error=%s", type(exc).__name__)
+                quotes = {}
+            now = clock()
+            with _store(store) as conn:
+                for variant, ticker, kind, limit, shares, placed_ts, placed_volume, bid, ask, prev_ltp, prev_vol in rows:
+                    quote = quotes.get(ticker) or {}
+                    order = {"limit_price": limit, "shares": shares, "placed_ts": placed_ts,
+                             "placed_volume": placed_volume, "prev_ltp": prev_ltp, "prev_volume": prev_vol}
+                    basis = limit_fill(order, quote, now) if now.time() <= LIMIT_DEADLINE else None
+                    asks = visible_asks(quote) or []
+                    conn.execute(
+                        "UPDATE edge_overnight_limit_orders SET polls = polls + 1, last_ltp=?, last_ask=?, "
+                        "last_volume=? WHERE variant=? AND trade_date=? AND ticker=? AND status='PENDING'",
+                        (quote.get("last_price"), asks[0][0] if asks else None, _quote_volume(quote),
+                         variant, today, ticker))
+                    if basis is None:
+                        continue
+                    conn.execute("UPDATE edge_overnight_limit_orders SET status='FILLED', filled_ts=?, fill_basis=? "
+                                 "WHERE variant=? AND trade_date=? AND ticker=? AND status='PENDING'",
+                                 (now.isoformat(), basis, variant, today, ticker))
+                    conn.execute(
+                        "INSERT OR IGNORE INTO edge_overnight_shadow_trades (variant, trade_date, ticker, kind, "
+                        "entry_ltp, entry_price, shares, entry_ts, status, entry_bid, entry_ask, entry_basis) "
+                        "VALUES (?,?,?,?,?,?,?,?, 'OPEN',?,?, 'limit_ltp')",
+                        (variant, today, ticker, kind, limit, limit, shares, now.isoformat(), bid, ask))
+            await sleep(LIMIT_POLL_SECONDS)
+        with _store(store) as conn:
+            orders = conn.execute(
+                "SELECT variant, ticker, shares, limit_price, walked_price, status, fill_basis, polls "
+                "FROM edge_overnight_limit_orders WHERE trade_date=?", (today,)).fetchall()
+            if any(o[5] == "PENDING" for o in orders) or _already_ran(conn, today, "LIMIT") is not None:
+                return {"pending": sum(o[5] == "PENDING" for o in orders)}
+            summary = {"date": today, "phase": "LIMIT", "orders": [
+                {"variant": v, "ticker": t, "shares": n, "limit_price": lp, "walked_price": wp, "status": st,
+                 "fill_basis": fb, "polls": pl} for v, t, n, lp, wp, st, fb, pl in orders]}
+            _record_run(conn, today, "LIMIT", summary, clock(), format_limit_telegram(summary))
+        return summary
+    finally:
+        _LIMIT_WORKERS.discard(store)
+
+
+def format_limit_telegram(summary: dict) -> str:
+    orders = summary["orders"]
+    filled = [o for o in orders if o["status"] == "FILLED"]
+    saved = sum((o["walked_price"] - o["limit_price"]) * o["shares"] for o in filled if o["walked_price"])
+    lines = [f"ON_LIMIT (paper) {summary['date']}: {len(filled)} of {len(orders)} buy limits at the 15:20 price "
+             f"filled (Rs {saved:,.2f} below the book's fill prices)"]
+    for o in orders:
+        lines.append(f"  {o['ticker']} {o['shares']} @ {o['limit_price']:.2f} "
+                     + (f"filled ({o['fill_basis']})" if o["status"] == "FILLED" else o["status"].lower()))
+    return "\n".join(lines)
 
 
 def _entry_data_unavailable(store: str, today: str, tickers: list, bars_today: dict,
@@ -1167,6 +1464,58 @@ def _entry_data_unavailable(store: str, today: str, tickers: list, bars_today: d
     return summary
 
 
+def _auction_evidence(conn: sqlite3.Connection, today: str) -> dict:
+    return {ticker: {"open_price": price, "auction_volume": volume, "reason": reason}
+            for ticker, price, volume, reason in conn.execute(
+                "SELECT ticker, open_price, auction_volume, reason FROM edge_overnight_auction_evidence "
+                "WHERE run_date=?", (today,))}
+
+
+async def record_auction_evidence(kite, db_path: Optional[str] = None, now: Optional[datetime] = None) -> dict:
+    """[ON-AUCTION] 09:13 IST: the opening price and matched volume of every held name.
+
+    Read-only quotes in the 09:12-09:15 buffer, judged by the auction-forward
+    evidence rule (``penny_auction_forward.quality``: today's settled packet
+    whose last trade is from the 09:10-09:12 match). A refused packet is kept
+    with its reason, so the 09:17 exit says why no capacity is known.
+    """
+    from penny_auction_forward import quality
+    db_path = db_path or settings.DB_PATH
+    now = now or datetime.now(IST)
+    today = now.date().isoformat()
+    lo, hi = AUCTION_EVIDENCE_WINDOW
+    if not lo <= now.time() < hi:
+        return {"skipped": "outside_window"}
+    store = overnight_db_path(db_path)
+    with _store(store) as conn:
+        previous = _already_ran(conn, today, "AUCTION")
+        if previous is not None:
+            return {**previous, "repeat": True}
+        names = sorted({r[0] for r in conn.execute(
+            "SELECT ticker FROM edge_overnight_paper_trades WHERE status='OPEN' AND trade_date < ?", (today,))}
+                       | {r[2] for r in _shadow_open(conn, today)})
+    quotes = await _quotes(kite, names) if names else {}
+    rows = []
+    for ticker in names:
+        q = quotes.get(ticker) or {}
+        why = ("no_quote" if not q else quality(q, now, trade_window=AUCTION_MATCH_TRADES,
+                                                settled_since=time(9, 0)))
+        ohlc = q.get("ohlc") or {}
+        rows.append((today, ticker, ohlc.get("open") if _finite_positive(ohlc.get("open")) else None,
+                     q.get("volume") if _finite_positive(q.get("volume")) else None,
+                     str(q.get("last_trade_time") or "") or None, str(q.get("timestamp") or "") or None,
+                     why, now.isoformat()))
+    summary = {"date": today, "phase": "AUCTION", "names": len(names),
+               "usable": sum(r[6] is None for r in rows)}
+    with _store(store) as conn:
+        if _already_ran(conn, today, "AUCTION") is not None:
+            return {**_already_ran(conn, today, "AUCTION"), "repeat": True}
+        conn.executemany("INSERT OR IGNORE INTO edge_overnight_auction_evidence VALUES (?,?,?,?,?,?,?,?)", rows)
+        _record_run(conn, today, "AUCTION", summary, now)
+    logger.info("edge_overnight_auction_evidence date=%s names=%d usable=%d", today, len(names), summary["usable"])
+    return summary
+
+
 async def run_overnight_exit(kite, db_path: Optional[str] = None, now: Optional[datetime] = None) -> dict:
     """09:17 IST: sell every earlier-session paper position at today's opening auction."""
     db_path = db_path or settings.DB_PATH
@@ -1181,6 +1530,7 @@ async def run_overnight_exit(kite, db_path: Optional[str] = None, now: Optional[
             "SELECT trade_date, ticker, entry_price, shares, exit_attempts FROM edge_overnight_paper_trades "
             "WHERE status='OPEN' AND trade_date < ?", (today,)).fetchall()
         shadow_held = _shadow_open(conn, today)
+        evidence = _auction_evidence(conn, today)
     names = sorted({row[1] for row in held} | {row[2] for row in shadow_held})
     quotes = await _quotes(kite, names) if names else {}
     session_before = prior_session(today, db_path) if names else None
@@ -1191,13 +1541,14 @@ async def run_overnight_exit(kite, db_path: Optional[str] = None, now: Optional[
         first_session = trade_date == session_before
         item, wait = _price_exit(quotes.get(ticker), today=today, auction=auction, trade_date=trade_date,
                                  ticker=ticker, entry_price=entry_price, shares=shares,
-                                 delayed=bool(attempts) or not first_session, entry_session_prior=first_session)
+                                 delayed=bool(attempts) or not first_session, entry_session_prior=first_session,
+                                 evidence=evidence.get(ticker))
         if item is None:
             waiting.append(wait)
         else:
             closed.append(item)
     shadow_closed = _price_shadows(shadow_held, quotes, today=today, auction=auction,
-                                   session_before=session_before, retry=False)
+                                   session_before=session_before, retry=False, evidence=evidence)
 
     with _store(store) as conn:
         if _already_ran(conn, today, "EXIT") is not None:
@@ -1237,13 +1588,14 @@ async def retry_waiting_exits(kite, db_path: Optional[str] = None, now: Optional
             "SELECT trade_date, ticker, entry_price, shares, exit_attempts FROM edge_overnight_paper_trades "
             "WHERE status='OPEN' AND trade_date < ?", (today,)).fetchall()
         shadow_held = _shadow_open(conn, today)
+        evidence = _auction_evidence(conn, today)
     if not held and not shadow_held:
         return {"closed": [], "waiting": []}
     quotes = await _quotes(kite, sorted({row[1] for row in held} | {row[2] for row in shadow_held}))
     session_before = prior_session(today, db_path)
     auction = now.time() <= AUCTION_EXIT_LATEST
     shadow_closed = _price_shadows(shadow_held, quotes, today=today, auction=auction,
-                                   session_before=session_before, retry=True)
+                                   session_before=session_before, retry=True, evidence=evidence)
     if shadow_closed:
         with _store(store) as conn:
             _close_shadow_items(conn, today, shadow_closed)
@@ -1254,7 +1606,8 @@ async def retry_waiting_exits(kite, db_path: Optional[str] = None, now: Optional
         # sessions' refusals or a missed session make this a delayed exit.
         item, wait = _price_exit(quotes.get(ticker), today=today, auction=auction, trade_date=trade_date,
                                  ticker=ticker, entry_price=entry_price, shares=shares,
-                                 delayed=not first_session, entry_session_prior=first_session, retry=True)
+                                 delayed=not first_session, entry_session_prior=first_session, retry=True,
+                                 evidence=evidence.get(ticker))
         if item is None:
             waiting.append(wait)
         else:
@@ -1466,10 +1819,13 @@ def _close_items(conn: sqlite3.Connection, today: str, closed: list[dict]) -> No
     for c in closed:
         conn.execute(
             "UPDATE edge_overnight_paper_trades SET status='CLOSED', exit_date=?, exit_open=?, exit_price=?, "
-            "costs=?, net_pnl=?, exit_reason=?, entry_day_close=?, exit_bid=?, exit_bid_net=? "
+            "costs=?, net_pnl=?, exit_reason=?, entry_day_close=?, exit_bid=?, exit_bid_net=?, auction_volume=?, "
+            "capacity_exit_price=?, capacity_exit_net=?, capacity_basis=? "
             "WHERE trade_date=? AND ticker=? AND status='OPEN'",
             (today, c["exit_open"], c["exit_price"], c["costs"], c["net_pnl"], c["reason"],
-             c.get("entry_day_close"), c.get("exit_bid"), c.get("exit_bid_net"), c["trade_date"], c["ticker"]))
+             c.get("entry_day_close"), c.get("exit_bid"), c.get("exit_bid_net"), c.get("auction_volume"),
+             c.get("capacity_exit_price"), c.get("capacity_exit_net"), c.get("capacity_basis"),
+             c["trade_date"], c["ticker"]))
 
 
 def _exit_summary(conn: sqlite3.Connection, today: str, phase: str, closed: list, waiting: list) -> dict:
@@ -1484,6 +1840,10 @@ def format_entry_telegram(summary: dict) -> str:
              f"of {summary['candidates']} candidates, equity Rs {summary['equity']:,.0f}"]
     for o in summary["opened"]:
         lines.append(f"  {o['ticker']} [{o['kind']}] {o['shares']} @ {o['entry_price']:.2f}")
+    gap = summary.get("regime_proxy_stale")
+    if gap:
+        lines.append(f"  WARNING: {gap['proxy']} daily history ends {gap['last_cached'] or 'nowhere'} "
+                     f"(expected {gap['expected']}): the market regime is read on stale prices")
     return "\n".join(lines)
 
 
@@ -1503,6 +1863,19 @@ def format_exit_telegram(summary: dict) -> str:
                 line += f", open->sale Rs {c['after_open_rs']:+,.2f}"
             line += ")"
         lines.append(line)
+    sized = [c for c in summary["closed"] if c.get("auction_volume") is not None]
+    if sized:
+        proven = [c for c in sized if c.get("capacity_exit_net") is not None]
+        inside = sum(c.get("capacity_basis") == "auction" for c in sized)
+        line = f"  auction check: {inside} of {len(sized)} sold inside 10% of the auction volume"
+        if proven:
+            line += (f"; at that capacity Rs {sum(c['capacity_exit_net'] for c in proven):+,.2f} "
+                     f"vs booked Rs {sum(c['net_pnl'] for c in proven):+,.2f} on {len(proven)}")
+        if len(proven) < len(sized):
+            line += f"; {len(sized) - len(proven)} not priceable (bid depth short)"
+        lines.append(line)
+    elif any(c.get("capacity_basis") for c in summary["closed"]):
+        lines.append("  auction check: no usable 09:12-09:15 auction evidence today")
     if summary["waiting"]:
         lines.append("  still held, retried until 15:20: "
                      + ", ".join(f"{w['ticker']} ({w['reason']})" for w in summary["waiting"]))
