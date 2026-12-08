@@ -1,3 +1,13 @@
+<!-- PS01 -->
+## PS01 /ps partner status (2026-12-08, Dev)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "PS01". Behaviour: SYSTEM_GUIDE "PS01".
+- [x] Tests: `tests/test_partner_status.py` 13 passed; gateway `tests/unit/telegram-ps-command.test.js` 10 passed.
+- [x] Gateway suite (Node 24): 18 tests in `db.test.js` and `backlog-reconciliation.test.js` fail identically without this change; all others pass.
+- [x] Against Production's records (read-only): Dec 3 figures equal the skill script's (80 closed, 30/50, -20,190, reconciled). Dec 7 exposed a bug (a no-login day read as "no closed trades"), fixed and tested.
+- [x] Atlas regenerated.
+- Config/migration: none.
+
 <!-- PL02 -->
 ## PL02 partner/owner level messages (2026-12-08, Dev; commit `8272228a`, pushed to `codex/production-correction-hedge-p0`, not deployed)
 

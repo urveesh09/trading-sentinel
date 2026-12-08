@@ -1914,6 +1914,16 @@ Top-level declarations: `apply_partner_source_snapshot` (line 12)
 
 Engine dependencies: `partner_fixture_adapter`
 
+## `python-engine/partner_status.py`
+
+[PS01 2026-12-08] /ps: the partner's status for the owner, on demand. The code form of the ``sentinel-partner-status`` skill: the same sources (this process's broker login, and a read-only SQLite view of the watch's and the broker sync's tables) and the same reading rules, in fixed words: - the closed result is the watch's fully closed round trips after estimated charges, not the account's whole P&L: open trades and their part-sales are left out; - no data is said as no data, never as a zero day: a day on which no watch check read the partner's book (no login) has an unknown result, not an empty one; - what is open is bought minus sold; - the day is final only once Zerodha's reconciliation f
+
+Top-level declarations: `read_day` (line 45), `_at` (line 82), `_named` (line 86), `_more` (line 93), `_checks` (line 97), `_closed_line` (line 109), `_open_line` (line 137), `_reconciled_line` (line 152), `_watch_line` (line 169), `_alert_line` (line 199), `render` (line 209), `_trading_day` (line 227), `status_reply` (line 238)
+
+Engine dependencies: `market_calendar`
+
+Related tests: `python-engine/tests/test_partner_status.py`
+
 ## `python-engine/partner_thesis.py`
 
 Pure public-price thesis rules shared by advisory and research.
@@ -2020,7 +2030,7 @@ Top-level declarations: `connect` (line 15), `main` (line 24)
 
 [PENNY-COMMANDS 2026-06-25] Telegram command handlers for the penny subsystem. INTERACTIVE TELEGRAM (T3-B): Reads messages sent to the bot (via /penny <subcommand>), executes the corresponding handler, and returns a string reply that the node-gateway echoes back via Telegram. Commands: /penny stats -> bankroll, today's P&L, open positions, current regime /penny regime -> current regime + classification confidence reasons /penny skip <TICKER> -> add ticker to runtime disable list /penny unskip <TICKER> -> remove ticker from runtime disable list /penny skips -> list currently-disabled tickers (overrides only) /penny help -> list available commands DESIGN PRINCIPLES (operator-mandated 2026-06-2
 
-Top-level declarations: `_resolve_path` (line 65), `_read_overrides` (line 82), `_write_overrides` (line 103), `get_overridden_disabled_tickers` (line 115), `cmd_help` (line 123), `cmd_stats` (line 147), `cmd_regime` (line 211), `cmd_heatmap` (line 240), `cmd_health` (line 271), `cmd_regime_all` (line 287), `cmd_status` (line 297), `cmd_performance` (line 306), `cmd_skip` (line 315), `cmd_unskip` (line 335), `cmd_skips` (line 350), `dispatch` (line 364)
+Top-level declarations: `_resolve_path` (line 65), `_read_overrides` (line 82), `_write_overrides` (line 103), `get_overridden_disabled_tickers` (line 115), `cmd_help` (line 123), `cmd_stats` (line 148), `cmd_regime` (line 212), `cmd_heatmap` (line 241), `cmd_health` (line 272), `cmd_regime_all` (line 288), `cmd_status` (line 298), `cmd_performance` (line 307), `cmd_skip` (line 316), `cmd_unskip` (line 336), `cmd_skips` (line 351), `dispatch` (line 365)
 
 Engine dependencies: `config`, `operator_status`, `penny_health`, `penny_heatmap`
 
@@ -2706,7 +2716,7 @@ Engine dependencies: `backtest_lab`, `config`, `engine_auth`
 
 [ROADMAP-4.1 stage 3, 2026-07-13] Telegram command dispatch and analytics endpoints. Extracted verbatim from main.py. Registered on the app via `app.include_router(router)`, so the route table -- paths, methods, endpoint names, response models -- is byte-identical; the 24-route characterization golden proves it. EVERY business name is reached through `_main` at CALL time, not imported. That is not stylistic. Two independent reasons, both load-bearing: 1. Eight of main's globals are REBOUND at runtime via `global` statements (current_signals, market_regime, momentum_signals_today, last_run, rejected_signals, current_momentum_signals, last_momentum_date, _last_regime_state). `from main import
 
-Top-level declarations: `penny_command_get` (line 46), `penny_command_post` (line 55), `nifty_command_get` (line 71), `top_level_command_get` (line 86), `_halt_status_text` (line 127), `top_level_command_post` (line 155), `get_funnel` (line 227), `get_strategy_funnel` (line 233), `get_strategy_promotion` (line 241), `get_outcomes` (line 251), `get_proactive_activity` (line 257), `get_proactive_comparison` (line 271), `get_proactive_research_comparison` (line 278), `get_proactive_diagnostics` (line 285), `get_proactive_session_diagnostics` (line 292), `get_scheduler_timing` (line 305), `get_operational_coverage` (line 315), `get_reconciliation_evidence` (line 322), `get_suggestions` (line 333), `get_edge_statistics` (line 349), `post_reconciliation_import_statement` (line 370), `get_reconciliation_discrepancies` (line 460)
+Top-level declarations: `penny_command_get` (line 46), `penny_command_post` (line 55), `nifty_command_get` (line 71), `top_level_command_get` (line 86), `_halt_status_text` (line 134), `top_level_command_post` (line 162), `get_funnel` (line 234), `get_strategy_funnel` (line 240), `get_strategy_promotion` (line 248), `get_outcomes` (line 258), `get_proactive_activity` (line 264), `get_proactive_comparison` (line 278), `get_proactive_research_comparison` (line 285), `get_proactive_diagnostics` (line 292), `get_proactive_session_diagnostics` (line 299), `get_scheduler_timing` (line 312), `get_operational_coverage` (line 322), `get_reconciliation_evidence` (line 329), `get_suggestions` (line 340), `get_edge_statistics` (line 356), `post_reconciliation_import_statement` (line 377), `get_reconciliation_discrepancies` (line 467)
 
 Engine dependencies: `analytics`, `broker_internal_reconciliation`, `broker_reconciliation`, `config`, `discrepancies`, `nifty_commands`, `operational_coverage`, `penny_commands`, `performance`, `proactive_diagnostics`, `proactive_intelligence`, `reconciliation_evidence`, `scheduler_telemetry`
 

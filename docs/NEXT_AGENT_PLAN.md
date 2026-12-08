@@ -1,3 +1,14 @@
+<!-- PS01 -->
+## Plan slice PS01: /ps, the partner's status in the owner's Telegram (2026-12-08, Dev)
+
+- **Problem:** the owner gets the partner's status only by asking an agent to run the `sentinel-partner-status` skill.
+- **Owner order (Dec 8):** give the same answer from code when the owner types /ps, then commit, push and deploy it with PL02.
+- **Files/contracts:** new `python-engine/partner_status.py`; `GET /command/ps` in `routes_commands.py` (internal secret required); `/ps` in the gateway's `services/telegram.js` (owner chat only); a help line in `penny_commands.py`. Read-only: no migration, no setting, no broker call, nothing sent to the partner.
+- **Acceptance checks:** the skill's reading rules as tests (unknown is not zero, provisional until reconciled, freshness only while the watch is due, database unchanged, secret required, other chats ignored); on Production's recorded Dec 3 the figures equal the skill script's.
+- **Rollout:** release branch from `evolve/smart-strategies` with PL02 and PS01 only (not Dev's EN651); rebuild and verify per the deployment runbook, before the 09:00 partner prompt.
+- **Rollback:** revert the release PR and rebuild. No data to undo.
+- **Remaining:** the owner's first /ps in Telegram.
+
 <!-- PL02 -->
 ## Plan slice PL02: both chats hear every fall level and the return to the start (2026-12-08, Dev)
 

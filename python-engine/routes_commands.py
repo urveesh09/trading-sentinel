@@ -83,13 +83,20 @@ async def nifty_command_get(cmd: str):
 # Top-level /health and /regime (no /penny prefix). Same read-only
 # posture as /nifty. The dispatcher routes by command name.
 @router.get("/command/{cmd}")
-async def top_level_command_get(cmd: str):
+async def top_level_command_get(cmd: str, request: Request):
     """Top-level read-only commands: /health, /regime.
 
     These are cross-subsystem views (penny + nifty side by side)
     and don't fit under /penny or /nifty specifically. The gateway
     routes /health and /regime (no prefix) here.
     """
+    # [PS01 2026-12-08] /ps -> the partner's status for the owner. The partner's data, so the internal secret is
+    # needed, as on the /partner/ routes.
+    if cmd.lower() == "ps":
+        _main._check_internal_secret(request, "partner_status_command")
+        import partner_status
+        return {"reply": await partner_status.status_reply(settings.DB_PATH)}
+
     # [DIVISION-BREAKDOWN 2026-07-15] /divisions and /bankroll render the full
     # per-division P&L attribution. Handled here (not via the sync penny
     # dispatch) because division_breakdown is async.

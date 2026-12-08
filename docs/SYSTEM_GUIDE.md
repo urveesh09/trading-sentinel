@@ -1,3 +1,12 @@
+<!-- PS01 -->
+## PS01: /ps, the partner's status for the owner (2026-12-08)
+
+The code form of the `sentinel-partner-status` skill. The owner types `/ps` in their own chat; the gateway (`services/telegram.js`, owner chat only, polling mode) calls `GET /command/ps` with the internal secret; `python-engine/partner_status.py` replies from the engine's own login state and a read-only view of `cache.db`.
+- **Says:** today's fully closed trades after estimated charges with won/lost (and the change since the last /ps), open quantities (their P&L and part-sales are not in the figure), whether Zerodha's reconciliation is complete, the login and the watch's last check, and the latest warning sent.
+- **Unknown stays unknown:** a day with no watch check that read the book is "result unknown", not an empty day. A failed read is named.
+- **Differences from the skill:** fixed wording, today only (no date argument), no judgment or commentary.
+- Read-only; no migration or setting.
+
 <!-- PL02 -->
 ## PL02: every fall level and the return to the start now reach both chats (2026-12-08, Dev; not deployed)
 
