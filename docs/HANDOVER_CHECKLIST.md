@@ -1,3 +1,12 @@
+<!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
+## ON 1-4 overnight EDGE fixes and shadows (2026-12-08, Dev)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "ON 1-4" and `docs/2026-12-08-overnight-improvements-1-4-plan.md`. Behaviour: SYSTEM_GUIDE "Overnight EDGE book".
+- [x] Tests: new `tests/test_overnight_limit.py` (8), `tests/test_overnight_auction.py` (6), `tests/test_overnight_mo_only.py` (2); updated universe/overnight tests; job goldens regenerated for the one new job (`edge_overnight_auction_evidence`). Dev full suite 6,555 passed, 4 skipped before the tester fixes; overnight/scheduler/golden subset 878 passed after them.
+- [x] Lab: four Sonnet testers, `test/runs/sugg-01..04/RESULT.md` (git-ignored), all PASS WITH NOTES; their defects fixed (auction match window, limit fill rules, late resume, notice counts, holiday-proof proxy check).
+- [ ] Deployment: pending (release PR from Production + cherry-pick).
+- Config/migration: no settings; new store tables and nullable columns created on first use; new 09:13/09:14 job; the 15:20 job runs until ~15:29:30.
+
 <!-- PS01 -->
 ## PS01 /ps partner status (2026-12-08, Dev)
 

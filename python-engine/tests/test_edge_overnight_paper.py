@@ -676,3 +676,27 @@ async def test_an_acknowledged_part_is_not_resent_when_a_later_part_fails_f2(tmp
     await eop.flush_notices(flaky, cache, now=_at(TODAY, 15, 31))
     assert sum(m.startswith("[part 1/") for m in seen) == 1          # acknowledged first part sent once
     assert sum(m.startswith("[part 2/") for m in seen) == 2          # the failed part retried
+
+
+def test_proxy_history_gap_names_a_stale_regime_proxy(tmp_path):
+    """[ON-DATA 2026-12-08] NIFTYBEES history stopped at 2026-10-21 for six
+    weeks without a word; the 15:20 receipt and notice now say so."""
+    cache = _cache(tmp_path)
+    assert eop.proxy_history_gap(cache, TODAY.isoformat()) is None
+    with sqlite3.connect(cache) as conn:
+        conn.execute("DELETE FROM ohlcv_cache WHERE ticker='NIFTYBEES' AND date >= ?", (HISTORY[-3],))
+    gap = eop.proxy_history_gap(cache, TODAY.isoformat())
+    assert gap == {"proxy": "NIFTYBEES", "last_cached": HISTORY[-4], "expected": HISTORY[-1]}
+    text = eop.format_entry_telegram({"date": TODAY.isoformat(), "opened": [], "candidates": 0,
+                                      "equity": 25000.0, "regime_proxy_stale": gap})
+    assert f"NIFTYBEES daily history ends {HISTORY[-4]}" in text and "stale" in text
+
+
+def test_entry_receipt_carries_the_stale_proxy_warning(tmp_path, monkeypatch, entry_quotes):
+    import asyncio
+    monkeypatch.setattr(settings, "DB_PATH", str(tmp_path / "x.db"), raising=False)
+    cache = _cache(tmp_path)
+    with sqlite3.connect(cache) as conn:
+        conn.execute("DELETE FROM ohlcv_cache WHERE ticker='NIFTYBEES' AND date >= ?", (HISTORY[-2],))
+    summary = asyncio.run(eop.run_overnight_entry(_Kite(entry_quotes), cache, _at(TODAY, 15, 20)))
+    assert summary["regime_proxy_stale"]["last_cached"] == HISTORY[-3]

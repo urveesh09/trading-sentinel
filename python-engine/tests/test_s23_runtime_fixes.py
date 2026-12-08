@@ -202,7 +202,8 @@ async def test_overnight_trades_record_the_spread_and_the_exit_bid(overnight):
                                     abs=1e-3)
     with sqlite3.connect(store) as conn:
         shadow_bids = conn.execute("SELECT COUNT(*) FROM edge_overnight_shadow_trades "
-                                   "WHERE exit_bid IS NOT NULL AND entry_bid IS NOT NULL").fetchone()[0]
+                                   "WHERE exit_bid IS NOT NULL AND entry_bid IS NOT NULL "
+                                   "AND variant IN ('ON_TWO_LARGER', 'ON_TIGHT_SPREAD')").fetchone()[0]
     assert shadow_bids == 3                                   # both shadows record the same fields
     realism = eop.overnight_shadow_comparison(cache)["book"]["realism"]
     assert realism["exit_at_bid"]["closes"] == 2 and realism["entry_at_close"]["closes"] == 2

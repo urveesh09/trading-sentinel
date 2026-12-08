@@ -674,6 +674,40 @@ def test_history_is_read_only_for_symbols_that_can_enter_the_universe(tmp_path):
                                            top_n=10))
 
     fetched = [call.args[0] for call in fake_kite.get_historical.await_args_list]
-    assert sorted(fetched) == ["EDGEHI", "EDGELO", "PENNYA"]          # band edges included
+    # Penny scope (band edges included) plus [ON-DATA] the overnight book's
+    # cache-only names: its 4-60 band in any series, and its regime proxy.
+    assert sorted(fetched) == ["EDGEHI", "EDGELO", "NIFTYBEES", "PENNYA", "TINY-SM", "TTRADE"]
     assert sorted(t["symbol"] for t in ranked) == ["EDGEHI", "EDGELO", "PENNYA"]
     assert all(t["median_traded_value_20d"] > 0 for t in ranked)       # history still filled them
+
+
+def test_overnight_history_scope_keeps_the_overnight_cache_current():
+    """[ON-DATA 2026-12-08] After T22-U about 2,560 cached names (every -BE
+    twin, closes 55-60, NIFTYBEES) stopped updating, shrinking the overnight
+    book's universe and freezing its regime proxy at 2026-10-21."""
+    from penny_universe import overnight_history_symbols
+
+    rows = [("AAA", 1, 12.0), ("AAA-BE", 2, 12.0), ("HIGH", 3, 58.0), ("TOOHIGH", 4, 61.0),
+            ("CHEAP", 5, 3.5), ("NIFTYBEES", 6, 280.0), ("GOLDBEES", 7, 30.0), ("662RJ30-SG", 8, 25.0),
+            ("SOMEINAV", 9, 20.0), ("NOQ", 10, None)]
+    instruments = [{"tradingsymbol": s, "instrument_token": t} for s, t, _ in rows]
+    quotes = {t: {"last_price": c, "ohlc": {"close": c}} for _, t, c in rows if c is not None}
+    assert overnight_history_symbols(instruments, quotes) == ["AAA", "AAA-BE", "HIGH", "NIFTYBEES"]
+
+
+def test_overnight_only_histories_do_not_change_the_penny_universe(tmp_path):
+    """Histories read only for the overnight cache never become penny metrics."""
+    from penny_universe import refresh_from_kite
+
+    rows = [("PENNYA", 1, "EQ", 12.0), ("PENNYB-BE", 2, "BE", 12.0), ("MID", 3, "EQ", 58.0)]
+    fake_kite = MagicMock()
+    fake_kite.get_instruments_nse_eq = AsyncMock(return_value=[
+        {"tradingsymbol": s, "instrument_token": t, "series": series, "tick_size": 0.01} for s, t, series, _ in rows])
+    fake_kite.get_quote = AsyncMock(return_value={t: {"last_price": c, "ohlc": {"close": c}} for _, t, _, c in rows})
+    fake_kite.get_corporate_actions = AsyncMock(return_value=[])
+    fake_kite.get_historical = AsyncMock(return_value=_make_history_df(n=60, base_price=12.0))
+    ranked = asyncio.run(refresh_from_kite(fake_kite, str(tmp_path / "u.json"), str(tmp_path / "corp.json"),
+                                           top_n=10))
+    fetched = sorted(call.args[0] for call in fake_kite.get_historical.await_args_list)
+    assert fetched == ["MID", "PENNYA", "PENNYB-BE"]
+    assert [t["symbol"] for t in ranked] == ["PENNYA"]
