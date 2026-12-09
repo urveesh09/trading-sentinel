@@ -52,20 +52,32 @@ if (config.TELEGRAM_MODE === 'webhook') {
       });
       poll_err_count = 0;
       poll_err_window_start = Date.now();
-      try {
-        // bot.stopPolling is async; we fire-and-forget because the
-        // node-telegram-bot-api library does not always re-establish
-        // a healthy long-poll after a single error storm. We let the
-        // existing reconnect path handle it; we just log that we
-        // noticed the wedge so the operator has a signal in the logs.
-        if (typeof bot.stopPolling === 'function') {
-          bot.stopPolling().catch(() => {});
-        }
-      } catch (_) {
-        // ignore -- the bot will recover on its own internal retry.
-      }
+      restartPolling();
     }
   });
+
+  // [TG-POLL-RESTART 2026-12-09] The watchdog used to call stopPolling()
+  // and never start again, so after a network blip at boot (Dec 9, 05:49)
+  // the bot stayed deaf to every command (/ps went unanswered) while
+  // still sending. Now: stop, wait, start again. Errors are only logged;
+  // if the network is still down the watchdog fires again and retries.
+  let restarting = false;
+  async function restartPolling() {
+    if (restarting) return;
+    restarting = true;
+    try {
+      // Plain stop (no cancel): it aborts the library's loop cleanly, so
+      // startPolling below runs a single loop, never two.
+      try { await bot.stopPolling(); } catch (_) { /* already stopped */ }
+      await new Promise((r) => setTimeout(r, 5_000));
+      await bot.startPolling();
+      logger.info({ event_type: 'telegram_polling_resumed' }, 'Telegram polling restarted');
+    } catch (err) {
+      logger.error({ event_type: 'telegram_polling_restart_failed', err: err.message });
+    } finally {
+      restarting = false;
+    }
+  }
 
   // [TIER3-INTERACTIVE-COMMANDS 2026-06-25] Text-message handler.
   // Parses /penny <subcommand> [args] and forwards to the python-engine
