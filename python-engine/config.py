@@ -1621,6 +1621,14 @@ class Settings(BaseSettings):
     # Each repeats after a 5-point buffer. Messages only. OWNER: False keeps only the partner's.
     PARTNER_WATCH_PNL_LEVELS_ENABLED: bool = True
     PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED: bool = True
+    # [HL01 2026-12-11] Market lines (partner_market_lines): a check adds NIFTY's calibrated 30-minute range, how often
+    # normal moves reach the plan stop's distance, and that up or down has no reliable lean; sell-type warnings
+    # (P&L levels, DAY, range breaks) add each open trade's exit line (Sentinel's own exit rule on the future: the
+    # plan's index stop, trailing 2 ATR under the best once the target is reached). EXIT_LINE_ALERT: one message
+    # when a 5-min close crosses an armed trail. SCORECARD: the owner's evening scorecard. Messages only.
+    PARTNER_WATCH_MARKET_LINES_ENABLED: bool = True
+    PARTNER_WATCH_EXIT_LINE_ALERT_ENABLED: bool = True
+    PARTNER_WATCH_MARKET_LINES_SCORECARD_ENABLED: bool = True
     # [N09 2026-11-09] The coach (partner_watch, partner_habits): a 09:05 plan with the partner's own record and a
     # rule they choose (reminded once, never enforced), short buy and day messages ("more" sends the full plan),
     # a losing-run message with a five-minute range to wait for and one message when it breaks, and the day's

@@ -1,3 +1,16 @@
+<!-- HL01 -->
+## HL01 market lines in the check and sell warnings (2026-12-11, Dev; not deployed)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "HL01". Behaviour: SYSTEM_GUIDE "HL01".
+- [x] Study (read-only Breeze history, scripts in the session scratchpad `calib_runtime.py`, `calib2.py`): NIFTY bands ±1.36/±2.49 ATR fitted 2019-22, held out 2023-26 68.3-72.0% / 90.4-92.1%; SENSEX fails (52-61%), so NIFTY only.
+- [x] Tests: new `tests/test_partner_market_lines.py` 31 passed (incl. an end-to-end crossing told once and a warning carrying the line); partner watch, levels, score and stream suites 176 passed unchanged.
+- [x] Dev full suite (python-engine): 6,588 passed, 4 skipped, 0 failed, `pytest_exit=0` (12 min 25 s).
+- [x] Dec 11 replay on Production's records (read-only, piped into the container): lines, warnings and the scorecard run on real plans and trips.
+- [x] Atlas regenerated.
+- [ ] Deployment: owner's word; release PR from Production plus this commit only.
+- [ ] Next: weeks of the evening scorecard before judging the exit line; SENSEX calibration with more data.
+- Config/migration: three settings (`PARTNER_WATCH_MARKET_LINES_ENABLED`, `PARTNER_WATCH_EXIT_LINE_ALERT_ENABLED`, `PARTNER_WATCH_MARKET_LINES_SCORECARD_ENABLED`, all True); no migration (`partner_watch_state` rows `futbars:<day>:<index>`).
+
 <!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
 ## ON 1-4 overnight EDGE fixes and shadows (2026-12-08, commit `6aaee358`, DEPLOYED Dec 8 by PR #145, Production `cbe1fea8`)
 

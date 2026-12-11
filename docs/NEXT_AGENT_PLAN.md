@@ -1,3 +1,14 @@
+<!-- HL01 -->
+## Plan slice HL01: market lines in the check and the sell warnings (2026-12-11, Dev)
+
+- **Problem:** the check gives no calculated view of where the market can go; the P&L-based sell warnings fired on pullbacks that then went on up (Dec 11: 12:50, 13:49, 13:55); the partner has no market-based exit like Sentinel's.
+- **Owner order (Dec 11):** use calculations and indicators to say "up to such a range" (never 100%); fix the false sells; show how Sentinel knew when to leave. Answer "+" to: range/stop-noise/no-lean lines, the exit line on open trades and warnings, and a daily scorecard, built in Dev.
+- **Files/contracts:** new `partner_market_lines.py` (frozen calibration, texts, exit-line rule, scorecard); `partner_watch.py` (`check_text` `market_lines`, `_check_market_lines`, `_lines_note` in `_b_level`/`_b_day`/`_send_owner_level`/`_break_job`, `_check_lines`/`_line_job`, kind HOLD with `_b_hold`, LIFETIME 300 s, PRIORITY 2); `partner_orchestrator.partner_eod_wrap` calls `evening_scorecard`; three settings in `config.py`. No migration.
+- **Acceptance checks:** `tests/test_partner_market_lines.py` (31: frozen bands and odds, every text, armed/unarmed/put lines, crossing, scorecard sums and DB reads, an end-to-end crossing told once, a warning carrying the line); the partner watch, levels, score and stream suites unchanged (176 passed); Dev full suite; Dec 11 replay on Production records (read-only).
+- **Rollout:** Dev commit and push to `codex/production-correction-hedge-p0`; Production only through a release PR and a rebuild outside market hours, on the owner's word.
+- **Rollback:** the three settings False (each part separately), or revert the commit. Stored `futbars` rows are inert.
+- **Remaining:** forward record (the scorecard) for weeks before judging; the time stop is not in the line; SENSEX needs its own calibration with more data; the PC's internet outages (Dec 11 10:37-11:45) blind every message, an owner action.
+
 <!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
 ## Plan slice ON 1-4: overnight EDGE cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY (2026-12-08, DEPLOYED Dec 8 by PR #145, Production `cbe1fea8`)
 

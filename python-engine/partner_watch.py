@@ -358,7 +358,7 @@ LIFETIME_SEC = {"PLAN": 180, "ADDED": 180, "NO_STOP": 900, "PARTIAL": 900, "REMO
                 "EXCESS": 900, "ORPHAN": 900, "PRODUCT": 900, "BLIND": 600, "BACK": 300, "CHECK": 120, "DAY": 600,
                 "SENTINEL": 120, "SENTINEL_EXIT": 900,
                 "GAMEPLAN": 1800, "RULE": 300, "STREAK": 180, "BREAK": 180, "MORE": 120, "GOOD": 300,
-                "LEVEL": 120}
+                "LEVEL": 120, "HOLD": 300}
 MAX_ATTEMPTS = 4
 RETRY_GAP = timedelta(seconds=10)
 # [O24d] The outbox sends the most urgent first.
@@ -366,7 +366,7 @@ PRIORITY = {"UNFILLED": 0, "BROKEN": 1, "REMOVED": 1, "LOWERED": 1, "REFUSED": 1
             "BLIND": 1, "CHECK": 1, "NO_STOP": 2, "PARTIAL": 2, "DAY": 2, "ADDED": 3,
             "PLAN": 3, "CLOSE": 4, "BACK": 4, "WATCH_ON": 5, "PROMPT": 5, "RECONNECT": 5, "SENTINEL": 2,
             "SENTINEL_EXIT": 2, "MORE": 1, "RULE": 2, "STREAK": 2, "BREAK": 2, "GAMEPLAN": 4, "GOOD": 4,
-            "LEVEL": 1}
+            "LEVEL": 1, "HOLD": 2}
 SENT, DONE, RETRY, MUTED, WAIT, LATER = "SENT", "DONE", "RETRY", "MUTED", "WAIT", "LATER"
 QUEUED = "queued"
 REFRESHING = "refreshing"                 # [O25M] a CHECK being worked out again: still due until replaced
@@ -2948,6 +2948,9 @@ class _State:
     break_checked: Optional[datetime] = None          # the five-minute boundary last looked at
     break_task: Optional[asyncio.Task] = None
     coach_bars: dict = field(default_factory=dict)    # future symbol -> (five-minute boundary, candles)
+    line_bars: dict = field(default_factory=dict)     # [HL01] future symbol -> (five-minute boundary, today's candles)
+    line_checked: Optional[datetime] = None           # [HL01] the five-minute boundary the exit lines were judged at
+    line_task: Optional[asyncio.Task] = None
     headsup_day: Optional[str] = None                 # [N09b] the day the owner's heads-up went
     headsup_task: Optional[asyncio.Task] = None
     headsup_retry_at: Optional[datetime] = None
@@ -2965,6 +2968,7 @@ def reset() -> None:
     book read, rebuilt."""
     global _state
     for task in [*_state.plan_tasks.values(), _state.looks_task, _state.gameplan_task, _state.break_task,
+                 _state.line_task,
                  _state.headsup_task]:
         if task is not None and not task.done():
             try:
@@ -3416,6 +3420,8 @@ async def _events(db_path: str, day: str, rows: list, now: datetime, market: Mar
         out.append(stop_item)
     # [PL01] The P&L levels against the day's starting amount (+25/+50 up, back to +50/+25/+10, the start, -25/-50).
     out.extend(await _level_items(db_path, day, so_far, holdings, now))
+    # [HL01] The open trades' armed exit lines, judged beside the tick once a five-minute bar has ended.
+    _check_lines(db_path, day, now)
     # 4b. [N06] The Sentinel's own main trades as advice: its buys while fresh, its sales after a buy that was told.
     out.extend(await _sentinel_items(db_path, day, now, holdings))
     # 4c. [N09] The coach: the morning plan, the partner's own rule, a losing run, a range break.
@@ -4913,20 +4919,26 @@ async def _level_items(db_path: str, day: str, so_far: Optional[dict], holdings:
                     {"level": partner, "start": _state.cash, "up": up, "down": down}, now, None))
     owner = pnl_levels.for_owner(fired)
     if owner is not None and getattr(settings, "PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED", True):
-        task = background_tasks.spawn(_send_owner_level(owner, f"{day}:{owner}:{levels.told[owner]}"),
+        task = background_tasks.spawn(_send_owner_level(owner, f"{day}:{owner}:{levels.told[owner]}", db_path),
                                       name="partner_watch_owner_level")
         _state.owner_tasks.add(task)
         task.add_done_callback(_state.owner_tasks.discard)
     return out
 
 
-async def _send_owner_level(name: str, key: str) -> None:
+async def _send_owner_level(name: str, key: str, db_path: Optional[str] = None) -> None:
     """[PL01] The owner's message for a level: bold text, then its sticker, straight to the owner's chat; the
-    gateway's relay (plain text) only when the direct send provably did not go."""
+    gateway's relay (plain text) only when the direct send provably did not go. [HL01] A sell-type level carries the
+    partner's open trades' exit lines, as the partner's own message does."""
+    import partner_market_lines as pml
     message = pnl_levels.OWNER[name]
     try:
         from operator_alert import notify_operator_message
-        ok = await notify_operator_message(message.text, bold=message.bold, sticker=message.sticker,
+        text = message.text
+        if db_path and name in pml.SELL_LEVELS and _state.view is not None:
+            note = await _lines_note(db_path, _state.view, datetime.now(IST))
+            text = f"{text}\n{note}" if note else text
+        ok = await notify_operator_message(text, bold=message.bold, sticker=message.sticker,
                                            sticker_emoji=message.emoji, event="partner_pnl_level")
         logger.info("partner_watch_owner_level key=%s sent=%s", key, ok)
     except Exception as exc:              # never the tick
@@ -4935,7 +4947,8 @@ async def _send_owner_level(name: str, key: str) -> None:
 
 async def _b_level(db_path: str, context: dict, view: View, now: datetime):
     """[PL01] Sent while it is still the news: a congratulation not after the P&L fell back past the buffer, a
-    warning not after it climbed back past it."""
+    warning not after it climbed back past it. [HL01] A sell-type level carries the open trades' exit lines."""
+    import partner_market_lines as pml
     name = context.get("level")
     message = pnl_levels.PARTNER.get(name)
     if message is None or not _state.cash:
@@ -4944,7 +4957,11 @@ async def _b_level(db_path: str, context: dict, view: View, now: datetime):
     up, down = _level_values(so_far, view.holdings, now)
     if not pnl_levels.still_true(name, _state.cash, up, down):
         return None
-    return message.text, f"P&L level {name}", None
+    text = message.text
+    if name in pml.SELL_LEVELS:
+        note = await _lines_note(db_path, view, now)
+        text = f"{text}\n{note}" if note else text
+    return text, f"P&L level {name}", None
 
 
 def _profit_plan_loss(holdings: list) -> Optional[float]:
@@ -5066,6 +5083,15 @@ async def _profit_day_text(day: dict, floor: float, view: View, now: datetime, p
 
 
 async def _b_day(db_path: str, context: dict, view: View, now: datetime):
+    """[HL01] The DAY message (``_b_day_text``) with the open trades' exit lines after it."""
+    built = await _b_day_text(db_path, context, view, now)
+    if built is None or not view.holdings:
+        return built
+    note = await _lines_note(db_path, view, now)
+    return (f"{built[0]}\n{note}", *built[1:]) if note else built
+
+
+async def _b_day_text(db_path: str, context: dict, view: View, now: datetime):
     """[O26] From the latest read: not sent when the day is no longer at that step (back above it, or past the
     next one, whose own message tells it)."""
     so_far = day_so_far(view.trips, _state.cash)
@@ -5809,6 +5835,9 @@ async def _break_job(db_path: str, day: str, now: datetime) -> None:
             if hit is None:
                 continue
             text = break_text(arm, hit)
+            if _state.view is not None and _state.view.day == day:
+                note = await _lines_note(db_path, _state.view, now)
+                text = f"{text}\n{note}" if note else text
             await _enqueue(db_path, f"break:{day}:{underlying}:{arm['armed_at']}", day, "BREAK", None, now,
                            context={"text": text, "summary": text.split(":", 1)[0][:120]},
                            event_at=IST.localize(hit["end"]))
@@ -5816,6 +5845,148 @@ async def _break_job(db_path: str, day: str, now: datetime) -> None:
             _kick()
     except Exception as exc:              # a break not looked at now is looked at on the next bar
         logger.warning("partner_watch_break_failed err=%s", type(exc).__name__)
+
+
+# --- [HL01 2026-12-11] exit lines: Sentinel's own exit rule on the partner's open trades (partner_market_lines) ------
+
+LINE_MAX = 2                            # open trades given a line in one message (the largest first)
+LINE_TIMEOUT = 2.5                      # the whole note's market reads
+HOLD_FRESH = timedelta(minutes=10)      # a crossing found later than this after its bar is not told
+
+
+def _lines_alert_on() -> bool:
+    return _market_lines_on() and bool(getattr(settings, "PARTNER_WATCH_EXIT_LINE_ALERT_ENABLED", False))
+
+
+async def _line_candles(future, now: datetime):
+    """Today's five-minute candles of the future, read once a five-minute bar (None when they do not come)."""
+    boundary = _profit_boundary(now)
+    saved = _state.line_bars.get(future.tradingsymbol)
+    if saved is not None and saved[0] == boundary:
+        return saved[1]
+    market = _state.market
+    if market is None:
+        return None
+    start = now.astimezone(IST).replace(hour=9, minute=15, second=0, microsecond=0)
+    try:
+        bars = await asyncio.wait_for(market.candles(future, "5minute", start, now), COACH_MARKET_TIMEOUT)
+    except Exception as exc:
+        logger.info("partner_watch_line_bars_unavailable err=%s", type(exc).__name__)
+        return None
+    _state.line_bars[future.tradingsymbol] = (boundary, bars)
+    return bars
+
+
+def _line_rows(frame, first_at: datetime, now: datetime, *, closed_only: bool) -> list:
+    """(start, high, low, close) of the bars after the one holding the buy; ``closed_only``: ended by ``now``."""
+    import partner_market_lines as pml
+    if frame is None or len(frame) == 0:
+        return []
+    local = now.astimezone(IST).replace(tzinfo=None)
+    frame = frame[~frame.index.duplicated(keep="last")].sort_index()
+    rows = [(ts.to_pydatetime(), float(r["high"]), float(r["low"]), float(r["close"])) for ts, r in frame.iterrows()
+            if not closed_only or ts + timedelta(minutes=5) <= local]
+    return pml.bars_after(rows, first_at)
+
+
+async def _holding_line(db_path: str, holding, day: str, now: datetime, *, closed_only: bool = False) -> Optional[dict]:
+    """One open trade's exit line now: {"line", "fut", "label", "plan", "rows"}; None when it has none (no plan
+    with the future's levels, not an option, the future's candles not read)."""
+    import partner_market_lines as pml
+    side = holding.tradingsymbol[-2:]
+    trip = holding.trip
+    if side not in ("CE", "PE") or trip is None or trip.carried:
+        return None
+    plan, _set_at = await _plan_for(db_path, holding, day)
+    if plan is None or not plan.atr or not plan.fut or plan.stop_index is None:
+        return None
+    contract = contract_of(holding.exchange, holding.tradingsymbol)
+    future = contract.front_future(now.date()) if contract is not None else None
+    if future is None:
+        return None
+    frame = await _line_candles(future, now)
+    rows = _line_rows(frame, trip.first_at, now, closed_only=closed_only)
+    line = pml.exit_line(side=side, fut0=plan.fut, atr=plan.atr, stop_index=plan.stop_index,
+                         target_index=plan.target_index, bars=rows)
+    if line is None:
+        return None
+    quote = _state.quotes.get(future.tradingsymbol)
+    fut = quote.get("ltp") if quote_freshness(quote, now) == "FRESH" else None
+    if not fut and frame is not None and len(frame):
+        fut = float(frame["close"].iloc[-1])       # no current quote: the latest bar's close
+    return {"line": line, "fut": float(fut) if fut else None,
+            "label": _future_of(holding.tradingsymbol).replace(" future", " fut"), "plan": plan, "rows": rows}
+
+
+async def _lines_note(db_path: str, view: Optional[View], now: datetime) -> str:
+    """[HL01] The open trades' exit lines for a warning ("" when off, nothing is open, or within LINE_TIMEOUT no
+    line could be worked out). Never raises."""
+    if not _market_lines_on() or view is None or not view.holdings:
+        return ""
+    import partner_market_lines as pml
+    held = sorted(view.holdings, key=lambda h: -((h.average or (h.trip.entry if h.trip else 0) or 0) * h.qty))
+
+    async def work() -> list:
+        out = []
+        for holding in held[:LINE_MAX]:
+            found = await _holding_line(db_path, holding, view.day, now)
+            if found is not None:
+                out.append(pml.line_text(_name(holding), found["label"], found["line"], found["fut"],
+                                         found["plan"].target_index))
+        return out
+
+    try:
+        return "\n".join(await asyncio.wait_for(work(), LINE_TIMEOUT))
+    except Exception as exc:              # the warning goes without them
+        logger.info("partner_watch_lines_unavailable err=%s", type(exc).__name__)
+        return ""
+
+
+def _check_lines(db_path: str, day: str, now: datetime) -> None:
+    """[HL01] Once a five-minute bar has ended, the open trades' trailing exit lines are judged beside the tick."""
+    if not _lines_alert_on() or (_state.line_task is not None and not _state.line_task.done()):
+        return
+    boundary = _profit_boundary(now)
+    if _state.line_checked == boundary or now - boundary < BREAK_SETTLE:
+        return
+    _state.line_checked = boundary
+    _state.line_task = background_tasks.spawn(_line_job(db_path, day, now), name="partner_watch_lines")
+
+
+async def _line_job(db_path: str, day: str, now: datetime) -> None:
+    """A trade whose future closed a five-minute bar past its armed trail (the target reached first): one HOLD
+    message, told while the bar is recent. The plan stop itself is told by BROKEN, on the option's price."""
+    import partner_market_lines as pml
+    try:
+        view = _state.view
+        if view is None or view.day != day:
+            return
+        items = []
+        for holding in view.holdings:
+            found = await _holding_line(db_path, holding, day, now, closed_only=True)
+            if found is None or not found["line"]["armed"]:
+                continue
+            plan = found["plan"]
+            cross = pml.first_cross(side=holding.tradingsymbol[-2:], fut0=plan.fut, atr=plan.atr,
+                                    stop_index=plan.stop_index, target_index=plan.target_index, bars=found["rows"])
+            if cross is None or now.astimezone(IST).replace(tzinfo=None) - cross["end"] > HOLD_FRESH:
+                continue
+            episode = _episode(day, holding)
+            items.append((f"hold:{episode}", "HOLD", holding,
+                          {"episode": episode, "text": pml.cross_text(_name(holding), found["label"], cross),
+                           "level": cross["level"], "close": cross["close"], "best": cross["best"]},
+                          IST.localize(cross["end"]), episode))
+        if items and await _enqueue_many(db_path, day, items, now):
+            _kick()
+    except Exception as exc:              # judged again on the next bar
+        logger.warning("partner_watch_lines_failed err=%s", type(exc).__name__)
+
+
+async def _b_hold(db_path: str, context: dict, view: View, now: datetime):
+    """[HL01] Sent only while the trade is still open."""
+    if view.holding(context.get("episode")) is None:
+        return None
+    return context.get("text"), "exit line crossed", None
 
 
 # --- [N09b] the owner's heads-up ---------------------------------------------------------------------------------
@@ -5886,6 +6057,7 @@ _BUILDERS = {
     "PLAN": _b_plan, "ADDED": _b_added, "UNFILLED": _b_unfilled, "LOWERED": _b_lowered, "REFUSED": _b_refused,
     "CLOSE": _b_close, "EXCESS": _b_excess, "ORPHAN": _b_orphan, "PRODUCT": _b_product, "DAY": _b_day,
     "LEVEL": lambda *args: _b_level(*args),
+    "HOLD": lambda *args: _b_hold(*args),
     "STREAK": lambda *args: _b_streak(*args),
     "NO_STOP": lambda *args: _b_cover("NO_STOP", *args),
     "BROKEN": lambda *args: _b_broken(*args),
@@ -6003,7 +6175,8 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
                price_note: Optional[str] = None, future_live: bool = True,
                refreshed_at: Optional[datetime] = None, size_note: str = "", size_tail: str = "",
                after_tail: str = "", spike_warn: bool = True, sentinel_line: str = "",
-               card: Optional[dict] = None, card_relation_: Optional[str] = None) -> str:
+               card: Optional[dict] = None, card_relation_: Optional[str] = None,
+               market_lines: Optional[list] = None) -> str:
     """[O24h] The reply to a check: the plan for this option bought now, at
     the price the partner gave or the ask just read, then only the facts
     that stand out. Never "buy" or "don't buy".
@@ -6015,7 +6188,9 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
     after-loss warning lines (the partner's record, the Sentinel's rule); ``spike_warn`` False: the chased-spike warning is left out (its frozen score does not
     support it, partner_watch_score: the run stays among the facts); ``sentinel_line``: what the Sentinel holds.
     [N08-C4] ``card``/``card_relation_``: the card on this option and how a buy now stands to it; a CARD plan gives
-    the card's stop and target (the PLAN after the buy says the same), any other relation says it is not the card's."""
+    the card's stop and target (the PLAN after the buy says the same), any other relation says it is not the card's.
+    [HL01] ``market_lines``: the index's calibrated 30-minute range, how often normal moves reach the stop's
+    distance, and that the direction has no reliable lean (``partner_market_lines``), after the facts."""
     from partner_insights import SPIKE_RUN_PCT, USUAL_SIZE_MULT
     state = quote_freshness(quote)
     if quote is not None and state != "FRESH":     # never "the ask now" from a quote whose clocks do not hold
@@ -6078,6 +6253,7 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
         facts.append(f"bid-ask gap {_px(ask - bid)} ({_amt((ask - bid) * qty)} on {qty})")
     if facts:
         lines.append("• " + "; ".join(facts) + ".")
+    lines.extend(line for line in (market_lines or []) if line)
     if not future_live:
         lines.append(f"• The {future}'s live price could not be checked now: "
                      + ("its levels are from its last closed 5-minute bar." if plan.fut is not None else
@@ -6228,6 +6404,7 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
             sentinel_line = await asyncio.to_thread(ps.open_line, db_path, day, name)
         except Exception as exc:      # the check goes without it
             logger.warning("partner_sentinel_open_failed err=%s", type(exc).__name__)
+    market_lines, market = _check_market_lines(name, plan, card_stop=plan.stop_basis == "CARD", now=now)
     text = check_text(_option(raw.tradingsymbol), expiry, plan, quote if live else None, lots=lots, qty=qty,
                       given=parsed["price"], future=_future_of(raw.tradingsymbol), opt_type=parsed["opt_type"],
                       after_loss=after_loss,
@@ -6235,7 +6412,7 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
                       expires_today=expiry == now.date(), price_note=note or None,
                       future_live=inputs.get("future") == "FRESH", refreshed_at=now if refreshed else None,
                       size_note=size_note, size_tail=size_tail, after_tail=after_tail, spike_warn=spike_warn,
-                      sentinel_line=sentinel_line, card=card, card_relation_=relation)
+                      sentinel_line=sentinel_line, card=card, card_relation_=relation, market_lines=market_lines)
     if db_path and _profit_on() and view is not None:
         await _load_profit_choice(db_path, view.day)
         note = await _profit_risk_note(view, now, trip, candidate=plan,
@@ -6245,7 +6422,30 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
     evidence = {"contract": {"underlying": name, "exchange": spec.segment, "tradingsymbol": raw.tradingsymbol,
                              "expiry": expiry.isoformat() if expiry else None},
                 "read_at": now.isoformat(), "valid_until": (now + QUOTE_FRESH).isoformat()}
+    if market is not None:
+        evidence["market"] = market
     return text, evidence
+
+
+def _market_lines_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_MARKET_LINES_ENABLED", False))
+
+
+def _check_market_lines(underlying: str, plan: Plan, *, card_stop: bool, now: datetime) -> tuple:
+    """[HL01] The check's market lines and the numbers they rest on (kept with the check for the scorecard):
+    ([], None) when off. The range and stop-odds lines are for calibrated indices only; the no-lean line always."""
+    if not _market_lines_on():
+        return [], None
+    import partner_market_lines as pml
+    lines = [pml.range_line(underlying, plan.fut, plan.atr, price=plan.entry, delta=plan.delta)]
+    distance = pml.stop_distance(fut=plan.fut, atr=plan.atr, stop_index=plan.stop_index,
+                                 basis=plan.stop_basis, entry=plan.entry, stop=plan.stop, delta=plan.delta)
+    lines.append(pml.stop_odds_line(underlying, distance, card=card_stop))
+    lines.append(pml.NO_LEAN)
+    market = ({"underlying": underlying, "fut": plan.fut, "atr": round(plan.atr, 2), "at": now.isoformat(),
+               "stop_atr": round(distance, 2) if distance is not None else None}
+              if plan.fut and plan.atr and underlying in pml.CALIBRATED else None)
+    return [line for line in lines if line], market
 
 
 async def check_message(parsed: dict, now: datetime, market: Market, db_path: Optional[str] = None) -> str:

@@ -2326,6 +2326,12 @@ async def partner_eod_wrap(now: Optional[datetime] = None) -> None:
         logger.info("partner_review_message status=%s", review.get("status"))
     except Exception as exc:
         logger.warning("partner_review_message_failed err=%s", type(exc).__name__)
+    # [HL01] The market lines' scorecard: the day's front-future bars kept, then the owner's lines.
+    try:
+        from partner_market_lines import evening_scorecard
+        logger.info("partner_market_lines_eod status=%s", await evening_scorecard(settings.DB_PATH, day_iso, now))
+    except Exception as exc:
+        logger.warning("partner_market_lines_eod_failed err=%s", type(exc).__name__)
 
     # Retention: OI snapshots + old dedup rows. Disk at 86% -- this is
     # part of the job, not housekeeping that can silently stop running.
