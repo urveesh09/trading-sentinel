@@ -1,5 +1,5 @@
 <!-- EQ02 -->
-## EQ02 the check's moment lines and a looser bare check (2026-12-14, Dev; not deployed)
+## EQ02 the check's moment lines and a looser bare check (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 - [x] Plan slice: NEXT_AGENT_PLAN "EQ02". Behaviour: SYSTEM_GUIDE "EQ02".
 - [x] Production evidence (read-only): bare checks already answered (Dec 11 ×7, Dec 14 ×2).
@@ -7,23 +7,23 @@
 - [x] Tests: `tests/test_partner_entry_signs.py` 41 passed; partner suites 869 passed (the shared `watch` fixture turns the moment lines off).
 - [x] Dev full suite (python-engine): 6,629 passed, 4 skipped, 0 failed, `pytest_exit=0` (12 min).
 - [x] Atlas regenerated.
-- [ ] Deployment: owner's word (HL01 + EQ01 + EQ02).
+- [x] Deployment (owner: "you can deploy it in production"): release branch `codex/release-20261214-hl01-eq` = evolve `fb29d7af` + cherry-picks of HL01, EQ01, EQ02 only (Dev's research and EN651 left out); release-tree full suite 6,612 passed, 0 failed; PR #147 merged `1eb906ad`; built engine, gateway, agent one at a time, recreated, nginx restarted, `verify_deployment.py` exit 0 (17:51 IST); in-engine: the four settings True, bare check parses. No backup (code only, no migration).
 - Config/migration: `PARTNER_WATCH_CHECK_MOMENT_ENABLED` True; no migration.
 
 <!-- EQ01 -->
-## EQ01 entry signs, pause after a loss, limit hint (2026-12-14, Dev; not deployed)
+## EQ01 entry signs, pause after a loss, limit hint (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 - [x] Plan slice: NEXT_AGENT_PLAN "EQ01". Behaviour: SYSTEM_GUIDE "EQ01".
 - [x] Study (read-only Production export and Breeze history; scripts in the session scratchpad `pfactors.py`, `entry_research.py`, `entry_analyse.py`): partner's 782 scored trades split by the four signs, held in both halves; 7-year NIFTY factors <= 1-2 points.
 - [x] Tests: new `tests/test_partner_entry_signs.py` 25 passed; partner suites 853 passed (the shared `watch` fixture turns EQ01 off, as PL01; two exact `inputs` comparisons narrowed to the keys they test).
 - [x] Dev full suite (python-engine): 6,613 passed, 4 skipped, 0 failed, `pytest_exit=0` (12 min 34 s).
 - [x] Atlas regenerated.
-- [ ] Deployment: owner's word; release PR (HL01 + EQ01).
+- [x] Deployment: with EQ02, PR #147, Production `1eb906ad`.
 - [ ] Next: the evening split forward for weeks before judging the signs; check whether pauses precede fewer quick re-buys.
 - Config/migration: three settings (`PARTNER_WATCH_ENTRY_SIGNS_ENABLED`, `PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED`, `PARTNER_WATCH_LIMIT_HINT_ENABLED`, all True); no migration (`partner_watch_state` rows `entrysigns:<day>:<position_key>`).
 
 <!-- HL01 -->
-## HL01 market lines in the check and sell warnings (2026-12-11, Dev; not deployed)
+## HL01 market lines in the check and sell warnings (2026-12-11, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 - [x] Plan slice: NEXT_AGENT_PLAN "HL01". Behaviour: SYSTEM_GUIDE "HL01".
 - [x] Study (read-only Breeze history, scripts in the session scratchpad `calib_runtime.py`, `calib2.py`): NIFTY bands ±1.36/±2.49 ATR fitted 2019-22, held out 2023-26 68.3-72.0% / 90.4-92.1%; SENSEX fails (52-61%), so NIFTY only.
@@ -31,7 +31,7 @@
 - [x] Dev full suite (python-engine): 6,588 passed, 4 skipped, 0 failed, `pytest_exit=0` (12 min 25 s).
 - [x] Dec 11 replay on Production's records (read-only, piped into the container): lines, warnings and the scorecard run on real plans and trips.
 - [x] Atlas regenerated.
-- [ ] Deployment: owner's word; release PR from Production plus this commit only.
+- [x] Deployment: with EQ01 and EQ02, PR #147, Production `1eb906ad`.
 - [ ] Next: weeks of the evening scorecard before judging the exit line; SENSEX calibration with more data.
 - Config/migration: three settings (`PARTNER_WATCH_MARKET_LINES_ENABLED`, `PARTNER_WATCH_EXIT_LINE_ALERT_ENABLED`, `PARTNER_WATCH_MARKET_LINES_SCORECARD_ENABLED`, all True); no migration (`partner_watch_state` rows `futbars:<day>:<index>`).
 
