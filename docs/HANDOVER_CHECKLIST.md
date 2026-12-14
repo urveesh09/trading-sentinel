@@ -1,3 +1,15 @@
+<!-- EQ01 -->
+## EQ01 entry signs, pause after a loss, limit hint (2026-12-14, Dev; not deployed)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "EQ01". Behaviour: SYSTEM_GUIDE "EQ01".
+- [x] Study (read-only Production export and Breeze history; scripts in the session scratchpad `pfactors.py`, `entry_research.py`, `entry_analyse.py`): partner's 782 scored trades split by the four signs, held in both halves; 7-year NIFTY factors <= 1-2 points.
+- [x] Tests: new `tests/test_partner_entry_signs.py` 25 passed; partner suites 853 passed (the shared `watch` fixture turns EQ01 off, as PL01; two exact `inputs` comparisons narrowed to the keys they test).
+- [x] Dev full suite (python-engine): 6,613 passed, 4 skipped, 0 failed, `pytest_exit=0` (12 min 34 s).
+- [x] Atlas regenerated.
+- [ ] Deployment: owner's word; release PR (HL01 + EQ01).
+- [ ] Next: the evening split forward for weeks before judging the signs; check whether pauses precede fewer quick re-buys.
+- Config/migration: three settings (`PARTNER_WATCH_ENTRY_SIGNS_ENABLED`, `PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED`, `PARTNER_WATCH_LIMIT_HINT_ENABLED`, all True); no migration (`partner_watch_state` rows `entrysigns:<day>:<position_key>`).
+
 <!-- HL01 -->
 ## HL01 market lines in the check and sell warnings (2026-12-11, Dev; not deployed)
 

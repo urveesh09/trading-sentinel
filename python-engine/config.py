@@ -1629,6 +1629,14 @@ class Settings(BaseSettings):
     PARTNER_WATCH_MARKET_LINES_ENABLED: bool = True
     PARTNER_WATCH_EXIT_LINE_ALERT_ENABLED: bool = True
     PARTNER_WATCH_MARKET_LINES_SCORECARD_ENABLED: bool = True
+    # [EQ01 2026-12-14] Entry signs (partner_entry_signs): the check before a buy and the message after it name what
+    # was true of the moment (within 3 min of a losing sale, a switch of side within 5 min, chasing a 5-min run,
+    # against the day) with the partner's own record; the evening split to the partner and the owner. PAUSE: a short
+    # message after each losing sale with their record on buying again within 3 min. LIMIT_HINT: the check suggests
+    # a buy limit between the bid and the ask. Messages only; nothing is blocked.
+    PARTNER_WATCH_ENTRY_SIGNS_ENABLED: bool = True
+    PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED: bool = True
+    PARTNER_WATCH_LIMIT_HINT_ENABLED: bool = True
     # [N09 2026-11-09] The coach (partner_watch, partner_habits): a 09:05 plan with the partner's own record and a
     # rule they choose (reminded once, never enforced), short buy and day messages ("more" sends the full plan),
     # a losing-run message with a five-minute range to wait for and one message when it breaks, and the day's

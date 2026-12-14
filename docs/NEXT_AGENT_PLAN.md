@@ -1,3 +1,14 @@
+<!-- EQ01 -->
+## Plan slice EQ01: entry signs, the pause after a loss, the limit hint (2026-12-14, Dev)
+
+- **Problem:** the partner's entries lose (873 trades Oct 27-Dec 14, -Rs 2,62,733, 32% won); the chart cannot time entries (7-year NIFTY study: <= 1-2 points vs ~3 points cost), but their own record splits sharply by the moment's state (any of four signs -Rs 565 avg over 606 trades; none +Rs 685 over 176).
+- **Owner order (Dec 14):** "go ahead and implement it" for the proposed entry check: a 3-minute pause message after every losing sale; chasing, switch and against-the-day signs in each check and buy message; a limit price between bid and ask; the range line (already HL01). Messages only (owner: "we can stop them to buy for three minutes"; the broker account cannot be blocked from here, and memory rule: no blocks, never "buy"/"don't buy").
+- **Files/contracts:** new `partner_entry_signs.py` (frozen study, normal move, index and book signs, texts, store/tally/evening); `partner_watch.py` (kind PAUSE with `_pause_items`/`_b_pause`, LIFETIME 120 s, PRIORITY 1; `_entry_signs`/`_signs_minutes`/`_with_signs`; `_plan_job` keeps signs; `_b_plan`; `_b_streak` pause line; `_check_reply` and `check_text(entry_lines=...)`; `_market_plan` inputs add `fut_bars`, `fut_price`; `_State.signs_bars`, `signs_normal`); `partner_orchestrator.partner_eod_wrap` calls `evening_tally`; three settings in `config.py`. No migration.
+- **Acceptance checks:** `tests/test_partner_entry_signs.py` (25: normal move, chasing/against/closed-bar/fresh-price rules, after-loss and switch windows, every text, limit rounding, tally, kept-once store and read-back, evening sends, PAUSE rules, end-to-end pause once, a buy message with its signs kept, a check with signs and limit, flags off = unchanged); partner suites (853 passed); Dev full suite.
+- **Rollout:** Dev commit and push to `codex/production-correction-hedge-p0`; Production only through a release PR and a rebuild outside market hours, on the owner's word (HL01 is also waiting).
+- **Rollback:** the three settings False (each part separately), or revert the commit. Kept `entrysigns` rows are inert.
+- **Remaining:** weeks of the evening split before judging (the study is in-sample); whether the partner reads the pause; the check is rarely used (2 checks vs 43 buys on Dec 14), so the buy message carries most of it.
+
 <!-- HL01 -->
 ## Plan slice HL01: market lines in the check and the sell warnings (2026-12-11, Dev)
 

@@ -358,7 +358,7 @@ LIFETIME_SEC = {"PLAN": 180, "ADDED": 180, "NO_STOP": 900, "PARTIAL": 900, "REMO
                 "EXCESS": 900, "ORPHAN": 900, "PRODUCT": 900, "BLIND": 600, "BACK": 300, "CHECK": 120, "DAY": 600,
                 "SENTINEL": 120, "SENTINEL_EXIT": 900,
                 "GAMEPLAN": 1800, "RULE": 300, "STREAK": 180, "BREAK": 180, "MORE": 120, "GOOD": 300,
-                "LEVEL": 120, "HOLD": 300}
+                "LEVEL": 120, "HOLD": 300, "PAUSE": 120}
 MAX_ATTEMPTS = 4
 RETRY_GAP = timedelta(seconds=10)
 # [O24d] The outbox sends the most urgent first.
@@ -366,7 +366,7 @@ PRIORITY = {"UNFILLED": 0, "BROKEN": 1, "REMOVED": 1, "LOWERED": 1, "REFUSED": 1
             "BLIND": 1, "CHECK": 1, "NO_STOP": 2, "PARTIAL": 2, "DAY": 2, "ADDED": 3,
             "PLAN": 3, "CLOSE": 4, "BACK": 4, "WATCH_ON": 5, "PROMPT": 5, "RECONNECT": 5, "SENTINEL": 2,
             "SENTINEL_EXIT": 2, "MORE": 1, "RULE": 2, "STREAK": 2, "BREAK": 2, "GAMEPLAN": 4, "GOOD": 4,
-            "LEVEL": 1, "HOLD": 2}
+            "LEVEL": 1, "HOLD": 2, "PAUSE": 1}
 SENT, DONE, RETRY, MUTED, WAIT, LATER = "SENT", "DONE", "RETRY", "MUTED", "WAIT", "LATER"
 QUEUED = "queued"
 REFRESHING = "refreshing"                 # [O25M] a CHECK being worked out again: still due until replaced
@@ -2951,6 +2951,8 @@ class _State:
     line_bars: dict = field(default_factory=dict)     # [HL01] future symbol -> (five-minute boundary, today's candles)
     line_checked: Optional[datetime] = None           # [HL01] the five-minute boundary the exit lines were judged at
     line_task: Optional[asyncio.Task] = None
+    signs_bars: dict = field(default_factory=dict)    # [EQ01] future symbol -> (minute, today's 1-minute candles)
+    signs_normal: dict = field(default_factory=dict)  # [EQ01] (future symbol, day) -> the normal 5-minute move
     headsup_day: Optional[str] = None                 # [N09b] the day the owner's heads-up went
     headsup_task: Optional[asyncio.Task] = None
     headsup_retry_at: Optional[datetime] = None
@@ -3420,6 +3422,8 @@ async def _events(db_path: str, day: str, rows: list, now: datetime, market: Mar
         out.append(stop_item)
     # [PL01] The P&L levels against the day's starting amount (+25/+50 up, back to +50/+25/+10, the start, -25/-50).
     out.extend(await _level_items(db_path, day, so_far, holdings, now))
+    # [EQ01] A pause after each losing sale, with the partner's record on buying again at once.
+    out.extend(_pause_items(day, trips, now))
     # [HL01] The open trades' armed exit lines, judged beside the tick once a five-minute bar has ended.
     _check_lines(db_path, day, now)
     # 4b. [N06] The Sentinel's own main trades as advice: its buys while fresh, its sales after a buy that was told.
@@ -4293,6 +4297,8 @@ async def _market_plan(trip: Trip, now: datetime, market: Market, size: Optional
                                  years_to_expiry(expiry, now.astimezone(IST)))
     if inputs is not None:
         inputs.update(option=option_state, future=fut_state)
+        # [EQ01] What the entry signs reuse: the future's 5-minute bars and its current price.
+        inputs.update(fut_bars=fut_bars, fut_price=fut_price)
         if _profit_on():
             inputs["profit_direction"] = _profit_direction(fut_bars, fut_quote, now)
     lot = int(getattr(contract, "lot_size", 0) or 0)
@@ -4326,8 +4332,10 @@ async def _plan_job(db_path: str, day: str, trip: Trip, trips: list, now: dateti
     to the outbox. [O24d] Its text is built when it is sent, from the book
     read then: nothing for a trade closed meanwhile, and the risk of what is
     held then."""
+    inputs: dict = {}
     try:
-        plan, _quote, lot = await asyncio.wait_for(_market_plan(trip, now, market, size), PLAN_DEADLINE_SEC)
+        plan, _quote, lot = await asyncio.wait_for(_market_plan(trip, now, market, size, inputs=inputs),
+                                                   PLAN_DEADLINE_SEC)
     except asyncio.TimeoutError:
         logger.warning("partner_watch_plan_slow key=%s", trip.key)
         plan, lot = _plan_of(trip, None, now, size=size), 0
@@ -4359,6 +4367,17 @@ async def _plan_job(db_path: str, day: str, trip: Trip, trips: list, now: dateti
         context = {"episode": episode, "lots": lots, "bought": bought, "bought_px": round(trip.entry, 2),
                    "after_loss": after, "day_line": line, "usual": usual, "card": card, "card_relation": relation,
                    "lot": lot or None}
+        # [EQ01] What was true of the moment of the buy, kept once (the evening split counts it).
+        signs = await _entry_signs(trip, trips, now, market, inputs=inputs)
+        if owner is not _state:
+            return 0
+        if signs is not None:
+            context["signs"] = signs
+            try:
+                import partner_entry_signs as pes
+                await pes.store(db_path, day, trip.key, signs, now)
+            except Exception as exc:      # the message goes without the record
+                logger.warning("partner_entry_signs_store_failed err=%s", type(exc).__name__)
         item = (f"plan:{episode}", "PLAN", trip, context, trip.first_at, episode)
     # [O24e] Version 1 and its PLAN message in one transaction: a failed write leaves neither, and the plan
     # (still missing) is started again on the next tick.
@@ -4500,6 +4519,7 @@ async def _b_plan(db_path: str, context: dict, view: View, now: datetime):
                                bought=(context["bought"], context["bought_px"]), cover=cover,
                                after_loss=context.get("after_loss"), usual=context.get("usual"), quote=quote, now=now,
                                set_at=set_at, card=context.get("card"), card_relation_=context.get("card_relation"))
+    text = _with_signs(text, context, holding.tradingsymbol)
     note = await _profit_risk_note(view, now, holding)
     return (f"{note}\n{text}" if note else text), plan_summary(plan, quote, cover, now), None
 
@@ -5744,6 +5764,9 @@ async def _b_streak(db_path: str, context: dict, view: View, now: datetime):
     when = (f"({', '.join(_hhmm(t.closed_at) for t in run)})" if len(run) <= 3
             else f"since {_hhmm(run[0].closed_at)}")
     lines = [f"⏸ {len(run)} losses in a row {when}."]
+    if _pause_on() and _pause_due(run[-1], view.trips, now):
+        import partner_entry_signs as pes   # [EQ01] the pause after this sale, in the same message
+        lines.append(pes.pause_line(run[-1].closed_at))
     found = await _coach_range(run[-1], now)
     if found is not None:
         lines.append(f"{found['label']} {found['low']:,.0f}–{found['high']:,.0f} over the last {5 * found['bars']} "
@@ -5989,6 +6012,126 @@ async def _b_hold(db_path: str, context: dict, view: View, now: datetime):
     return context.get("text"), "exit line crossed", None
 
 
+# --- [EQ01] entry signs: the moment of a buy, with the partner's own record (partner_entry_signs) ----------------
+SIGNS_TIMEOUT = 2.0                      # each market read the signs make
+PAUSE_DETECT = timedelta(seconds=60)     # a losing sale is told only while this fresh
+
+
+def _signs_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_ENTRY_SIGNS_ENABLED", False))
+
+
+def _pause_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED", False))
+
+
+def _limit_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_LIMIT_HINT_ENABLED", False))
+
+
+def _underlying_of(symbol: str) -> str:
+    parsed = zerodha.parse_option_symbol(symbol)
+    return parsed["underlying"] if parsed else "The index"
+
+
+async def _signs_minutes(future, now: datetime, market: Market):
+    """Today's 1-minute candles of ``future``, read at most once a minute."""
+    minute = now.astimezone(IST).replace(second=0, microsecond=0)
+    cached = _state.signs_bars.get(future.tradingsymbol)
+    if cached is not None and cached[0] == minute:
+        return cached[1]
+    start = minute.replace(hour=9, minute=15)
+    frame = await asyncio.wait_for(market.candles(future, "minute", start, now), SIGNS_TIMEOUT)
+    _state.signs_bars[future.tradingsymbol] = (minute, frame)
+    return frame
+
+
+async def _entry_signs(trip: Trip, trips: list, now: datetime, market: Market, *,
+                       inputs: Optional[dict] = None) -> Optional[dict]:
+    """The signs of a buy at ``trip.first_at`` (a check: now): the book's always; the index's when its front future's
+    candles come in time (``partner_entry_signs.combine``: ``index`` None otherwise). None when off."""
+    if not _signs_on():
+        return None
+    import partner_entry_signs as pes
+    book = pes.trip_signs(trip.first_at, trip.tradingsymbol, trips, key=trip.key)
+    index = None
+    side = pes.side_of(trip.tradingsymbol)
+    contract = contract_of(trip.exchange, trip.tradingsymbol)
+    future = contract.front_future(now.date()) if contract is not None else None
+    if future is not None and side:
+        try:
+            day = now.astimezone(IST).date()
+            normal = _state.signs_normal.get((future.tradingsymbol, day))
+            if normal is None:
+                five = (inputs or {}).get("fut_bars")
+                if five is None:
+                    start = (now - timedelta(days=7)).astimezone(IST).replace(hour=9, minute=15, second=0,
+                                                                              microsecond=0)
+                    five = await asyncio.wait_for(market.candles(future, "5minute", start, now), SIGNS_TIMEOUT)
+                normal = pes.normal_move(five, day)
+                if normal:
+                    _state.signs_normal[(future.tradingsymbol, day)] = normal
+            minutes = await _signs_minutes(future, now, market)
+            fresh = now - trip.first_at <= timedelta(seconds=30)
+            index = pes.index_signs(minutes, side=side, at=trip.first_at, normal=normal,
+                                    price=(inputs or {}).get("fut_price") if fresh else None)
+        except Exception as exc:          # the book's signs still go
+            logger.warning("partner_entry_signs_index_failed err=%s", type(exc).__name__)
+    return pes.combine(index, book)
+
+
+def _with_signs(text: str, context: dict, symbol: str) -> str:
+    """A buy's message with its signs (a sign another line already says is left out by name)."""
+    found = context.get("signs")
+    if not found or not _signs_on():
+        return text
+    import partner_entry_signs as pes
+    lines = pes.signs_lines(found, _underlying_of(symbol), pes.side_of(symbol),
+                            skip=("AFTER_LOSS",) if context.get("after_loss") else ())
+    return "\n".join([text, *lines]) if lines else text
+
+
+def _pause_items(day: str, trips: list, now: datetime) -> list:
+    """A PAUSE for each losing sale seen within PAUSE_DETECT of it (its key the trade: told once)."""
+    if not _pause_on():
+        return []
+    items = []
+    for trip in trips:
+        if trip.carried or trip.closed_at is None or now - trip.closed_at > PAUSE_DETECT:
+            continue
+        result = trip.realised()
+        if result is None or result >= 0:
+            continue
+        items.append((f"pause:{day}:{trip.key}", "PAUSE", None, {"trip": trip.key}, trip.closed_at, None))
+    return items
+
+
+def _pause_due(trip: Trip, trips: list, now: datetime) -> bool:
+    """A pause still means something: inside its minutes and no buy since the sale."""
+    import partner_entry_signs as pes
+    return (now - trip.closed_at < timedelta(minutes=pes.PAUSE_MIN)
+            and not any(not t.carried and t.first_at > trip.closed_at for t in trips))
+
+
+async def _b_pause(db_path: str, context: dict, view: View, now: datetime):
+    """[EQ01] After a losing sale: its loss and the partner's record on buying again within PAUSE_MIN. Not sent once
+    they bought again (that buy's message has its signs) or once the minutes are over; when a losing-run message
+    is due for the same sale, that message carries the pause line instead."""
+    trip = next((t for t in view.trips if t.key == context.get("trip")), None)
+    if trip is None or trip.closed_at is None:
+        return None
+    result = trip.realised()
+    if result is None or result >= 0 or not _pause_due(trip, view.trips, now):
+        return None
+    if _coach_on():
+        run = losing_run(view.trips)
+        k = streak_size(run)
+        if k and run[k - 1].key == trip.key:
+            return None
+    import partner_entry_signs as pes
+    return pes.pause_text(_option(trip.tradingsymbol), -result, trip.closed_at), "pause after a loss", None
+
+
 # --- [N09b] the owner's heads-up ---------------------------------------------------------------------------------
 # Nov 9: the owner heard of the partner's morning only when the partner called, hours in. After the owner's call the
 # buying slowed from about 11 an hour to 5, the sizes fell to 4-7% of the cash and the pre-buy check was used for the
@@ -6058,6 +6201,7 @@ _BUILDERS = {
     "CLOSE": _b_close, "EXCESS": _b_excess, "ORPHAN": _b_orphan, "PRODUCT": _b_product, "DAY": _b_day,
     "LEVEL": lambda *args: _b_level(*args),
     "HOLD": lambda *args: _b_hold(*args),
+    "PAUSE": lambda *args: _b_pause(*args),
     "STREAK": lambda *args: _b_streak(*args),
     "NO_STOP": lambda *args: _b_cover("NO_STOP", *args),
     "BROKEN": lambda *args: _b_broken(*args),
@@ -6176,7 +6320,7 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
                refreshed_at: Optional[datetime] = None, size_note: str = "", size_tail: str = "",
                after_tail: str = "", spike_warn: bool = True, sentinel_line: str = "",
                card: Optional[dict] = None, card_relation_: Optional[str] = None,
-               market_lines: Optional[list] = None) -> str:
+               market_lines: Optional[list] = None, entry_lines: Optional[list] = None) -> str:
     """[O24h] The reply to a check: the plan for this option bought now, at
     the price the partner gave or the ask just read, then only the facts
     that stand out. Never "buy" or "don't buy".
@@ -6190,7 +6334,9 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
     [N08-C4] ``card``/``card_relation_``: the card on this option and how a buy now stands to it; a CARD plan gives
     the card's stop and target (the PLAN after the buy says the same), any other relation says it is not the card's.
     [HL01] ``market_lines``: the index's calibrated 30-minute range, how often normal moves reach the stop's
-    distance, and that the direction has no reliable lean (``partner_market_lines``), after the facts."""
+    distance, and that the direction has no reliable lean (``partner_market_lines``), after the facts.
+    [EQ01] ``entry_lines``: the moment's entry signs with the partner's record and a limit price between the bid
+    and the ask (``partner_entry_signs``), after the after-loss warning."""
     from partner_insights import SPIKE_RUN_PCT, USUAL_SIZE_MULT
     state = quote_freshness(quote)
     if quote is not None and state != "FRESH":     # never "the ask now" from a quote whose clocks do not hold
@@ -6267,6 +6413,7 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
         if after_loss.get("bigger"):
             line += f" This would be {after_loss['bigger']}."
         lines.append(line + after_tail)
+    lines.extend(line for line in (entry_lines or []) if line)
     paid = plan.entry * qty
     if usual and plan.cash and paid / plan.cash > USUAL_SIZE_MULT * usual:
         lines.append(f"⚠️ {_amt(paid)} is {paid / plan.cash:.0%} of your cash: much bigger than your usual "
@@ -6404,6 +6551,16 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
             sentinel_line = await asyncio.to_thread(ps.open_line, db_path, day, name)
         except Exception as exc:      # the check goes without it
             logger.warning("partner_sentinel_open_failed err=%s", type(exc).__name__)
+    # [EQ01] The moment's entry signs with the partner's record, and a limit price between the bid and the ask.
+    entry_lines: list = []
+    signs = await _entry_signs(trip, trips, now, market, inputs=inputs) if db_path else None
+    if signs is not None:
+        import partner_entry_signs as pes
+        entry_lines += pes.signs_lines(signs, name, pes.side_of(raw.tradingsymbol),
+                                       skip=("AFTER_LOSS",) if after_loss else ())
+    if _limit_on() and live:
+        import partner_entry_signs as pes
+        entry_lines.append(pes.limit_line((quote or {}).get("bid"), (quote or {}).get("ask"), qty))
     market_lines, market = _check_market_lines(name, plan, card_stop=plan.stop_basis == "CARD", now=now)
     text = check_text(_option(raw.tradingsymbol), expiry, plan, quote if live else None, lots=lots, qty=qty,
                       given=parsed["price"], future=_future_of(raw.tradingsymbol), opt_type=parsed["opt_type"],
@@ -6412,7 +6569,8 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
                       expires_today=expiry == now.date(), price_note=note or None,
                       future_live=inputs.get("future") == "FRESH", refreshed_at=now if refreshed else None,
                       size_note=size_note, size_tail=size_tail, after_tail=after_tail, spike_warn=spike_warn,
-                      sentinel_line=sentinel_line, card=card, card_relation_=relation, market_lines=market_lines)
+                      sentinel_line=sentinel_line, card=card, card_relation_=relation, market_lines=market_lines,
+                      entry_lines=entry_lines)
     if db_path and _profit_on() and view is not None:
         await _load_profit_choice(db_path, view.day)
         note = await _profit_risk_note(view, now, trip, candidate=plan,
@@ -6424,6 +6582,8 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
                 "read_at": now.isoformat(), "valid_until": (now + QUOTE_FRESH).isoformat()}
     if market is not None:
         evidence["market"] = market
+    if signs is not None:
+        evidence["signs"] = signs.get("signs") or []
     return text, evidence
 
 
