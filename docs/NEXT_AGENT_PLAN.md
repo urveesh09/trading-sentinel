@@ -1,5 +1,15 @@
+<!-- SV01 -->
+## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, Dev)
+
+- **Problem:** the partner will check more often; the owner wants each check to say, at that moment, which of the main book's and Gold's conditions are met for the partner's side and which are not, with the stop and target the strategy would use, regardless of time.
+- **Files/contracts:** new `partner_strategy_view.py` (`remember`/`latest`, `range_break`, `efficiency`, `pullback`, `evaluate`, `books`, `view_lines`, `early_line`, `summary`); `fno_orchestrator.py` (one guarded `remember` after `n11_signal` for the main underlying); `partner_watch.py` (`_strategy_view_on`, `_strategy_lines`, `check_text(strategy_lines=...)`, evidence `strategy_view`); `config.py` `PARTNER_WATCH_STRATEGY_VIEW_ENABLED`. No migration; nothing stored but the check's evidence.
+- **Acceptance checks:** `tests/test_partner_strategy_view.py` (15: all-met equals engine-fires on every bar of three synthetic frames, a fired pullback carries the engine's stop/target/clock and the other side says so, quiet-trend and expiry and hours and staleness, early line, lines and Gold terms, record/Gold reads, the check's block placement, off/without scan); Production-bar agreement 0 mismatches (scratchpad); Dev full suite.
+- **Rollout:** Dev commit and push; Production on the owner's word.
+- **Rollback:** the setting False, or revert. The engine's scan never reads the view.
+- **Remaining:** an evening on-side / against-side score of the partner's buys (evidence is kept); the check is long (the block adds up to ~7 lines): trim after the partner's feedback; the 10-point option stop replay (owner to decide).
+
 <!-- EQ02 -->
-## Plan slice EQ02: the check's moment lines, a looser bare check (2026-12-14, Dev)
+## Plan slice EQ02: the check's moment lines, a looser bare check (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 - **Problem:** the owner finds the "check" word a hassle and wants the check to show the moment (VWAP, momentum), not only the range.
 - **Owner order (Dec 14):** bare "25750 ce 1lot" / "26900 pe 1 lot" should be enough; "enhance the check ... moment or vwap or whatever the partner can find important".
@@ -10,7 +20,7 @@
 - **Remaining:** the check message is now long (up to ~14 lines with HL01 and EQ01); trim after the partner's feedback.
 
 <!-- EQ01 -->
-## Plan slice EQ01: entry signs, the pause after a loss, the limit hint (2026-12-14, Dev)
+## Plan slice EQ01: entry signs, the pause after a loss, the limit hint (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 - **Problem:** the partner's entries lose (873 trades Oct 27-Dec 14, -Rs 2,62,733, 32% won); the chart cannot time entries (7-year NIFTY study: <= 1-2 points vs ~3 points cost), but their own record splits sharply by the moment's state (any of four signs -Rs 565 avg over 606 trades; none +Rs 685 over 176).
 - **Owner order (Dec 14):** "go ahead and implement it" for the proposed entry check: a 3-minute pause message after every losing sale; chasing, switch and against-the-day signs in each check and buy message; a limit price between bid and ask; the range line (already HL01). Messages only (owner: "we can stop them to buy for three minutes"; the broker account cannot be blocked from here, and memory rule: no blocks, never "buy"/"don't buy").
@@ -21,7 +31,7 @@
 - **Remaining:** weeks of the evening split before judging (the study is in-sample); whether the partner reads the pause; the check is rarely used (2 checks vs 43 buys on Dec 14), so the buy message carries most of it.
 
 <!-- HL01 -->
-## Plan slice HL01: market lines in the check and the sell warnings (2026-12-11, Dev)
+## Plan slice HL01: market lines in the check and the sell warnings (2026-12-11, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 - **Problem:** the check gives no calculated view of where the market can go; the P&L-based sell warnings fired on pullbacks that then went on up (Dec 11: 12:50, 13:49, 13:55); the partner has no market-based exit like Sentinel's.
 - **Owner order (Dec 11):** use calculations and indicators to say "up to such a range" (never 100%); fix the false sells; show how Sentinel knew when to leave. Answer "+" to: range/stop-noise/no-lean lines, the exit line on open trades and warnings, and a daily scorecard, built in Dev.

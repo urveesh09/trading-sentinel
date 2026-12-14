@@ -1636,6 +1636,10 @@ class Settings(BaseSettings):
     # [EQ02 2026-12-14] The check's moment lines: where the index is (VWAP, open, the day's range, the last 5 and
     # 15 min) and how much of the premium is time value gone by expiry. Facts only.
     PARTNER_WATCH_CHECK_MOMENT_ENABLED: bool = True
+    # [SV01 2026-12-14] The check's "Sentinel's rules" block (partner_strategy_view): the main book's four entry rules
+    # worked out for the partner's side on the F&O scan's latest data, each condition met or not, what the main book and
+    # Gold hold, and how Gold would take a signal. Messages only.
+    PARTNER_WATCH_STRATEGY_VIEW_ENABLED: bool = True
     # [N09 2026-11-09] The coach (partner_watch, partner_habits): a 09:05 plan with the partner's own record and a
     # rule they choose (reminded once, never enforced), short buy and day messages ("more" sends the full plan),
     # a losing-run message with a five-minute range to wait for and one message when it breaks, and the day's

@@ -1862,6 +1862,15 @@ async def _single_leg_entries(
                 _adx, adx_side = await fno_book.adx_today(db_path, kite, evaluation_now_ist)
                 sig = fno_book.n11_signal(fno_book.with_participation(bars, rvol_bars), regime, evaluation_now_ist,
                                           shipped=sig, adx_side=adx_side, underlying=name)
+                if n13_main_underlying(name):
+                    # [SV01] The partner's check reads what this scan just read (kept by reference, never a decision input)
+                    try:
+                        import partner_strategy_view
+                        partner_strategy_view.remember(name, frame=fno_book.with_participation(bars, rvol_bars), regime=regime,
+                                                       adx=_adx, adx_side=adx_side, at=evaluation_now_ist,
+                                                       expiry_day=book.is_expiry_day(evaluation_now_ist.date()))
+                    except Exception as exc:
+                        logger.warning("partner_strategy_view_remember_failed err=%s", type(exc).__name__)
             elif fno_book.mode() == fno_book.ADX_BOOK:
                 # [O29h] All four only on a trending market: yesterday's NIFTY daily ADX(14), for every underlying.
                 _adx, adx_side = await fno_book.adx_today(db_path, kite, evaluation_now_ist)

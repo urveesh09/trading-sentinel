@@ -1,5 +1,16 @@
+<!-- SV01 -->
+## SV01: the check's "Sentinel's rules" block (2026-12-14, Dev; not deployed)
+
+Owner's order (Dec 14): at the moment of a check, work out the main F&O book's and Gold's rules for the partner's side and say which conditions are met and which are not, whatever the time; short, informative, never "buy". Messages only.
+- **Data:** the F&O scan keeps its own 5-minute futures frame, regime and daily ADX reading for NIFTY (`partner_strategy_view.remember`, called inside `fno_orchestrator._single_leg_entries` after `n11_signal`, guarded, by reference). A check reads that, never a second fetch. Stale (over 10 min inside buying hours) is said in the block.
+- **Rules (`evaluate`):** on a trend day (ADX HIGH) all four N11 rules, on a quiet-trend day (LOW) only the pullback for puts before 14:00, unknown: none. Each rule's conditions repeat the engine's predicates: 30-min break (`evaluate_fno_mom`: close past range edge + 0.25 ATR, first close past it, EMA 21/50, volume 1.2x), 20-min break (`_variant_signal` FNO_OR_20, no EMA), efficiency break (`fno_book.efficiency_break`: close past the 4-bar extreme + 0.2 ATR, first close, volume 1.2x, body 55%, efficiency 0.35; the N11 retest is read from `fno_book._RETEST`, never stepped), pullback (`_trend_pullback_signal`: from 11:30, 1.5 ATR from the open, 75% of closes on its side of VWAP, back near VWAP, turn bar). The engine's own functions run beside them: "fires" only when the engine fires for that side, with its own stop, target and time limit (and the stretch check). Day conditions: ADX, NIFTY expiry (`FNO_EXPIRY_DAY_ENTRIES` False: nothing bought), buying hours 09:45-14:45, crisis regime, the paper record's 3 trades a day and 2 open.
+- **Agreement:** on Production's NIFTY Dec future 5-minute bars, Nov 25-Dec 14 (14 days, every 5-minute mark, both sides, 4 rules): 0 mismatches, 79 fires all named (Dec 14 11:50 and 12:01 pullback puts with the engine's stops 25,998 / 25,977 and targets 25,805 / 25,792). Tests hold it on synthetic frames.
+- **Books:** the main book's open paper-record trades (stop, target, same or other side) and Gold's open position (stop), else Gold's terms: lots by wallet, strikes deeper in the money, its day-loss room (`books`, read-only).
+- **Placement:** right after the check's first line; the older "🤖 Sentinel now" line is left out when the block is shown. Before 09:45 (no scan yet) one line says when the rules start, or that NIFTY expiry buys nothing. SENSEX checks: no block. Evidence `strategy_view` kept with the check.
+- **Setting:** `PARTNER_WATCH_STRATEGY_VIEW_ENABLED` True. No migration.
+
 <!-- EQ02 -->
-## EQ02: the check's moment lines and a looser bare check (2026-12-14, Dev; not deployed)
+## EQ02: the check's moment lines and a looser bare check (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 Owner's order (Dec 14): "25750 ce 1lot" should be enough, and the check should give useful information about the moment, not only the range (VWAP, momentum, whatever matters). Messages only; facts, no lean.
 - **Bare check:** already worked since N06c (Production answered "26050 CE 1 lot" and "25950 PE" on Dec 14). `parse_check` now also drops end punctuation ("25750 ce 1 lot.") and reads "lot 2" (number after the word); trade reports and other chat ("b 22300 pe 75", "sold 25750 ce") stay non-checks.
@@ -9,7 +20,7 @@ Owner's order (Dec 14): "25750 ce 1lot" should be enough, and the check should g
 - **Setting:** `PARTNER_WATCH_CHECK_MOMENT_ENABLED` True. No migration.
 
 <!-- EQ01 -->
-## EQ01: entry signs in the partner's check and buy messages, a pause after each losing sale (2026-12-14, Dev; not deployed)
+## EQ01: entry signs in the partner's check and buy messages, a pause after each losing sale (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 Owner's order (Dec 14): improve the partner's entries ("the worst case should be they get very little profit, but the losses ... not acceptable"); "we can stop them to buy for three minutes". Module `python-engine/partner_entry_signs.py`, wired in `partner_watch.py` and `partner_orchestrator.partner_eod_wrap`. Messages only: the partner's broker account is read-only here, nothing is blocked.
 - **Study (read-only, Dec 14; numbers frozen in the module):** 7 years of NIFTY minutes (Breeze, 2019-03..2026-11, 239,104 entry points): no chart factor (VWAP side, trend, run, pullback, opening range) moves the next 5-30 min by more than ~1-2 points on average (direction 48-52%), under the ~3 points a partner trade costs. The partner's own 782 scored trades (Production, Oct 27-Dec 14): buys within 3 min of a losing sale -Rs 656 avg (468) vs +Rs 271 (314); chasing (the front future ran >= 1 normal 5-min move their way in the last 5 min) -Rs 658 (200) vs -Rs 155; against the day (>= 1.5 normal moves on the wrong side of the 09:15 minute's close) -Rs 773 (124) vs -Rs 191; switch of side within 5 min -Rs 552 (105) vs -Rs 242; any of the four -Rs 565 (606) vs none +Rs 685 (176). The split held in both halves and on 15 of 22 days. In-sample: the forward record is the check.
@@ -21,7 +32,7 @@ Owner's order (Dec 14): improve the partner's entries ("the worst case should be
 - **Settings:** `PARTNER_WATCH_ENTRY_SIGNS_ENABLED` (signs in check and buy messages, evening split), `PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED` (PAUSE and the STREAK line), `PARTNER_WATCH_LIMIT_HINT_ENABLED` (check limit line), all True. No migration: state rows only.
 
 <!-- HL01 -->
-## HL01: market lines in the partner's check and sell warnings (2026-12-11, Dev; not deployed)
+## HL01: market lines in the partner's check and sell warnings (2026-12-11, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
 Owner's order (Dec 11): make the check say, from calculations, "up to such a range" without claiming certainty; stop the sell messages from fighting a hold that kept rising; tell the partner when to leave the way Sentinel does. Module `python-engine/partner_market_lines.py`, wired in `partner_watch.py` and `partner_orchestrator.partner_eod_wrap`. Messages only.
 - **Study (read-only, frozen in the module):** NIFTY front future, Breeze 1-minute history Mar 2019 - Nov 2026, the watch's own 5-min Wilder ATR 14, decisions every 5 min 09:45-14:30 (108,961). The 30-min move stays within ±1.36 ATR 68% of the time and ±2.49 ATR 90% (fit 2019-22; held out 2023-26: 68.3-72.0% and 90.4-92.1% each year). Touch odds within 60 min (2023-26): 0.5 ATR 79%, 1 ATR 59%, 1.5 ATR 42%, 2 ATR 29%, 3 ATR 14%, 4 ATR 7%. Direction: +1 ATR before -1 ATR 49-52% under every trend, momentum and opening-range condition. SENSEX's thin future does not hold the band (52-61%) and its own fit drifts by year, so the range and odds lines are NIFTY only.

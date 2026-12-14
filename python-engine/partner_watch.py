@@ -6033,6 +6033,35 @@ def _moment_on() -> bool:
     return bool(getattr(settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", False))
 
 
+def _strategy_view_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_STRATEGY_VIEW_ENABLED", False))
+
+
+async def _strategy_lines(db_path: Optional[str], underlying: str, opt_type: str, now: datetime, plan: Plan) -> tuple:
+    """[SV01] (lines, summary) of the check's "Sentinel's rules" block: ([], None) when off, for an index the main book
+    does not trade, before the F&O scan has read today's market, or on any trouble (the check goes without it)."""
+    if not _strategy_view_on():
+        return [], None
+    try:
+        import partner_strategy_view as psv
+        snap = psv.latest(underlying, now)
+        if snap is None:
+            if underlying == "NIFTY" and now.hour * 60 + now.minute < int(settings.FNO_ENTRY_START_MIN):
+                from fno_underlyings import get_instruments_for
+                book = get_instruments_for(underlying)
+                expiry_day = bool(book.ready(now.date()) and book.is_expiry_day(now.date()))
+                return [psv.early_line(now, expiry_day, underlying)], None
+            return [], None
+        view = await asyncio.wait_for(asyncio.to_thread(psv.evaluate, snap, opt_type, now, underlying), timeout=2.0)
+        held = (await asyncio.wait_for(asyncio.to_thread(psv.books, db_path, now.date().isoformat()), timeout=2.0)
+                if db_path else None)
+        lines = psv.view_lines(view, held, now=now, fut=plan.fut, entry=plan.entry, delta=plan.delta, underlying=underlying)
+        return lines, psv.summary(view)
+    except Exception as exc:
+        logger.warning("partner_strategy_view_failed err=%s", type(exc).__name__)
+        return [], None
+
+
 def _underlying_of(symbol: str) -> str:
     parsed = zerodha.parse_option_symbol(symbol)
     return parsed["underlying"] if parsed else "The index"
@@ -6336,7 +6365,7 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
                after_tail: str = "", spike_warn: bool = True, sentinel_line: str = "",
                card: Optional[dict] = None, card_relation_: Optional[str] = None,
                market_lines: Optional[list] = None, entry_lines: Optional[list] = None,
-               moment_lines: Optional[list] = None) -> str:
+               moment_lines: Optional[list] = None, strategy_lines: Optional[list] = None) -> str:
     """[O24h] The reply to a check: the plan for this option bought now, at
     the price the partner gave or the ask just read, then only the facts
     that stand out. Never "buy" or "don't buy".
@@ -6353,7 +6382,9 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
     distance, and that the direction has no reliable lean (``partner_market_lines``), after the facts.
     [EQ01] ``entry_lines``: the moment's entry signs with the partner's record and a limit price between the bid
     and the ask (``partner_entry_signs``), after the after-loss warning.
-    [EQ02] ``moment_lines``: where the index is now and the premium's time value, after the market lines."""
+    [EQ02] ``moment_lines``: where the index is now and the premium's time value, after the market lines.
+    [SV01] ``strategy_lines``: the main book's rules for this side now, what it and Gold hold, right after the first
+    line; with them, ``sentinel_line`` is left out (the block says what the main book holds)."""
     from partner_insights import SPIKE_RUN_PCT, USUAL_SIZE_MULT
     state = quote_freshness(quote)
     if quote is not None and state != "FRESH":     # never "the ask now" from a quote whose clocks do not hold
@@ -6369,6 +6400,9 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
     else:
         price = f"at {_px(plan.entry)} ({price_note or 'no current price to compare'})"
     lines = [f"🔎 Check: {name}{when} · {lots} lot{'s' if lots != 1 else ''} ({qty}) {price}."]
+    lines.extend(line for line in (strategy_lines or []) if line)
+    if strategy_lines:
+        sentinel_line = ""
     on_card = card is not None and plan.stop_basis == "CARD"
     if on_card:
         limit = card.get("buy_limit")
@@ -6591,6 +6625,8 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
         import partner_entry_signs as pes
         entry_lines.append(pes.limit_line((quote or {}).get("bid"), (quote or {}).get("ask"), qty))
     market_lines, market = _check_market_lines(name, plan, card_stop=plan.stop_basis == "CARD", now=now)
+    # [SV01] The main book's four rules for this side, on the F&O scan's latest data; what it and Gold hold.
+    strategy_lines, strategy = await _strategy_lines(db_path, name, parsed["opt_type"], now, plan)
     text = check_text(_option(raw.tradingsymbol), expiry, plan, quote if live else None, lots=lots, qty=qty,
                       given=parsed["price"], future=_future_of(raw.tradingsymbol), opt_type=parsed["opt_type"],
                       after_loss=after_loss,
@@ -6599,7 +6635,7 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
                       future_live=inputs.get("future") == "FRESH", refreshed_at=now if refreshed else None,
                       size_note=size_note, size_tail=size_tail, after_tail=after_tail, spike_warn=spike_warn,
                       sentinel_line=sentinel_line, card=card, card_relation_=relation, market_lines=market_lines,
-                      entry_lines=entry_lines, moment_lines=moment_lines)
+                      entry_lines=entry_lines, moment_lines=moment_lines, strategy_lines=strategy_lines)
     if db_path and _profit_on() and view is not None:
         await _load_profit_choice(db_path, view.day)
         note = await _profit_risk_note(view, now, trip, candidate=plan,
@@ -6613,6 +6649,8 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
         evidence["market"] = market
     if signs is not None:
         evidence["signs"] = signs.get("signs") or []
+    if strategy is not None:
+        evidence["strategy_view"] = strategy
     return text, evidence
 
 
