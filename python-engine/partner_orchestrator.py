@@ -2332,6 +2332,12 @@ async def partner_eod_wrap(now: Optional[datetime] = None) -> None:
         logger.info("partner_market_lines_eod status=%s", await evening_scorecard(settings.DB_PATH, day_iso, now))
     except Exception as exc:
         logger.warning("partner_market_lines_eod_failed err=%s", type(exc).__name__)
+    # [EQ01] The day's buys split by their entry signs, and the forward record since the signs were first kept.
+    try:
+        from partner_entry_signs import evening_tally
+        logger.info("partner_entry_signs_eod status=%s", await evening_tally(settings.DB_PATH, day_iso, now))
+    except Exception as exc:
+        logger.warning("partner_entry_signs_eod_failed err=%s", type(exc).__name__)
 
     # Retention: OI snapshots + old dedup rows. Disk at 86% -- this is
     # part of the job, not housekeeping that can silently stop running.
