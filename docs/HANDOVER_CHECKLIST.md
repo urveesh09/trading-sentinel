@@ -1,3 +1,15 @@
+<!-- EQ02 -->
+## EQ02 the check's moment lines and a looser bare check (2026-12-14, Dev; not deployed)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "EQ02". Behaviour: SYSTEM_GUIDE "EQ02".
+- [x] Production evidence (read-only): bare checks already answered (Dec 11 ×7, Dec 14 ×2).
+- [x] Study (read-only Production futures minute bars with volume; scratchpad `eq02_moment.py`): VWAP / falling-run / morning / expiry splits mostly overlap the EQ01 signs; facts only on the new lines.
+- [x] Tests: `tests/test_partner_entry_signs.py` 41 passed; partner suites 869 passed (the shared `watch` fixture turns the moment lines off).
+- [x] Dev full suite (python-engine): 6,629 passed, 4 skipped, 0 failed, `pytest_exit=0` (12 min).
+- [x] Atlas regenerated.
+- [ ] Deployment: owner's word (HL01 + EQ01 + EQ02).
+- Config/migration: `PARTNER_WATCH_CHECK_MOMENT_ENABLED` True; no migration.
+
 <!-- EQ01 -->
 ## EQ01 entry signs, pause after a loss, limit hint (2026-12-14, Dev; not deployed)
 

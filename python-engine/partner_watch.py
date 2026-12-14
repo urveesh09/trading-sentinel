@@ -6029,6 +6029,10 @@ def _limit_on() -> bool:
     return bool(getattr(settings, "PARTNER_WATCH_LIMIT_HINT_ENABLED", False))
 
 
+def _moment_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", False))
+
+
 def _underlying_of(symbol: str) -> str:
     parsed = zerodha.parse_option_symbol(symbol)
     return parsed["underlying"] if parsed else "The index"
@@ -6047,10 +6051,10 @@ async def _signs_minutes(future, now: datetime, market: Market):
 
 
 async def _entry_signs(trip: Trip, trips: list, now: datetime, market: Market, *,
-                       inputs: Optional[dict] = None) -> Optional[dict]:
+                       inputs: Optional[dict] = None, force: bool = False) -> Optional[dict]:
     """The signs of a buy at ``trip.first_at`` (a check: now): the book's always; the index's when its front future's
     candles come in time (``partner_entry_signs.combine``: ``index`` None otherwise). None when off."""
-    if not _signs_on():
+    if not _signs_on() and not force:
         return None
     import partner_entry_signs as pes
     book = pes.trip_signs(trip.first_at, trip.tradingsymbol, trips, key=trip.key)
@@ -6254,6 +6258,9 @@ def parse_check(text: str) -> Optional[dict]:
     check only when every word reads and it names a strike and CE or PE; anything else ("b 22300 pe 75", "ok",
     "75.5") is not one, so other chat and trade reports go on as before."""
     words = re.sub(r"(?<=\d),(?=\d)", "", str(text or "")).strip().lower().replace(",", " ").split()
+    # [EQ02] "25750 ce 1 lot." / "26900 pe, lot 1!": end punctuation is not a word of its own.
+    words = [w.rstrip(".!?;:") if not re.fullmatch(r"[.!?;:]+", w) else "" for w in words]
+    words = [w for w in words if w]
     if not words:
         return None
     bare = words[0].lstrip("/").split("@", 1)[0] not in CHECK_WORDS
@@ -6264,7 +6271,13 @@ def parse_check(text: str) -> Optional[dict]:
         names = {"NIFTY", "SENSEX"}
     out = {"underlying": None, "strike": None, "opt_type": None, "price": None, "lots": None, "unclear": False}
     numbers: list = []
+    lots_next = False                      # [EQ02] "lot 2": the number after the word
     for word in (words if bare else words[1:]):
+        if lots_next:
+            lots_next = False
+            if re.fullmatch(r"\d{1,2}", word):
+                out["lots"] = int(word)
+                continue
         if word.upper() in names:
             out["underlying"] = word.upper()
         elif re.fullmatch(r"\d{4,6}(ce|pe)", word):
@@ -6273,8 +6286,10 @@ def parse_check(text: str) -> Optional[dict]:
             out["opt_type"] = "CE" if word in ("ce", "call") else "PE"
         elif re.fullmatch(r"x\d{1,2}|\d{1,2}(l|lot|lots)", word):
             out["lots"] = int(re.sub(r"\D", "", word))
-        elif word in ("lot", "lots") and numbers:
+        elif word in ("lot", "lots") and numbers and numbers[-1] == int(numbers[-1]) and numbers[-1] < 100:
             out["lots"] = int(numbers.pop())
+        elif word in ("lot", "lots") and out["lots"] is None:
+            lots_next = True
         elif word in ("at", "@", "for", "rs", "₹", "price", "option"):
             continue
         elif re.fullmatch(r"₹?\d+(\.\d+)?", word):
@@ -6320,7 +6335,8 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
                refreshed_at: Optional[datetime] = None, size_note: str = "", size_tail: str = "",
                after_tail: str = "", spike_warn: bool = True, sentinel_line: str = "",
                card: Optional[dict] = None, card_relation_: Optional[str] = None,
-               market_lines: Optional[list] = None, entry_lines: Optional[list] = None) -> str:
+               market_lines: Optional[list] = None, entry_lines: Optional[list] = None,
+               moment_lines: Optional[list] = None) -> str:
     """[O24h] The reply to a check: the plan for this option bought now, at
     the price the partner gave or the ask just read, then only the facts
     that stand out. Never "buy" or "don't buy".
@@ -6336,7 +6352,8 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
     [HL01] ``market_lines``: the index's calibrated 30-minute range, how often normal moves reach the stop's
     distance, and that the direction has no reliable lean (``partner_market_lines``), after the facts.
     [EQ01] ``entry_lines``: the moment's entry signs with the partner's record and a limit price between the bid
-    and the ask (``partner_entry_signs``), after the after-loss warning."""
+    and the ask (``partner_entry_signs``), after the after-loss warning.
+    [EQ02] ``moment_lines``: where the index is now and the premium's time value, after the market lines."""
     from partner_insights import SPIKE_RUN_PCT, USUAL_SIZE_MULT
     state = quote_freshness(quote)
     if quote is not None and state != "FRESH":     # never "the ask now" from a quote whose clocks do not hold
@@ -6400,6 +6417,7 @@ def check_text(name: str, expiry: Optional[date], plan: Plan, quote: Optional[di
     if facts:
         lines.append("• " + "; ".join(facts) + ".")
     lines.extend(line for line in (market_lines or []) if line)
+    lines.extend(line for line in (moment_lines or []) if line)
     if not future_live:
         lines.append(f"• The {future}'s live price could not be checked now: "
                      + ("its levels are from its last closed 5-minute bar." if plan.fut is not None else
@@ -6554,6 +6572,17 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
     # [EQ01] The moment's entry signs with the partner's record, and a limit price between the bid and the ask.
     entry_lines: list = []
     signs = await _entry_signs(trip, trips, now, market, inputs=inputs) if db_path else None
+    # [EQ02] The moment: where the index is now and the premium's time value.
+    moment_lines: list = []
+    if _moment_on():
+        import partner_entry_signs as pes
+        index = signs.get("index") if signs is not None else None
+        if signs is None:                 # the signs off (or no database): the index is read for this line alone
+            found = await _entry_signs(trip, trips, now, market, inputs=inputs, force=True)
+            index = (found or {}).get("index")
+        moment_lines = [pes.moment_line(index, name, pes.side_of(raw.tradingsymbol)),
+                        pes.time_value_line(plan.entry, parsed["strike"], parsed["opt_type"], plan.fut, expiry,
+                                            now.date(), name)]
     if signs is not None:
         import partner_entry_signs as pes
         entry_lines += pes.signs_lines(signs, name, pes.side_of(raw.tradingsymbol),
@@ -6570,7 +6599,7 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
                       future_live=inputs.get("future") == "FRESH", refreshed_at=now if refreshed else None,
                       size_note=size_note, size_tail=size_tail, after_tail=after_tail, spike_warn=spike_warn,
                       sentinel_line=sentinel_line, card=card, card_relation_=relation, market_lines=market_lines,
-                      entry_lines=entry_lines)
+                      entry_lines=entry_lines, moment_lines=moment_lines)
     if db_path and _profit_on() and view is not None:
         await _load_profit_choice(db_path, view.day)
         note = await _profit_risk_note(view, now, trip, candidate=plan,

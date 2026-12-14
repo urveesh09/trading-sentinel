@@ -386,3 +386,85 @@ async def test_signs_off_leaves_the_check_as_before(watch, kite, monkeypatch):
     await pw.answer_check(pw.settings.DB_PATH, "check 22300 pe", D(11, 0, 2), key="check:1", market=market)
     text = watch[-1]["text"]
     assert "Entry sign" not in text and "💡" not in text
+
+
+# --- [EQ02] the check's moment lines and a looser bare check --------------------------------------------------------
+
+def test_index_signs_carry_the_raw_facts_for_the_moment_line():
+    closes = [26000.0] * 45 + [26000.0 + 2 * i for i in range(1, 16)]       # +30 over the last 15 minutes
+    found = pes.index_signs(_minutes(closes), side=1, at=_at(10, 15, 20), normal=14.0)
+    assert (found["open"], found["high"], found["low"]) == (26000.0, 26031.0, 25999.0)
+    assert (found["move5"], found["move15"]) == (10.0, 30.0)
+
+
+def test_moment_line_says_where_the_index_is_without_a_lean():
+    index = {"price": 25940.0, "vwap": 25912.0, "open": 25895.0, "high": 25960.0, "low": 25850.0,
+             "move5": 6.0, "move15": 22.0, "normal": 13.1}
+    assert pes.moment_line(index, "NIFTY", 1) == (
+        "📍 NIFTY fut 25,940 · 28 over today's VWAP 25,912 (on your side) · 45 over the open · "
+        "day 25,850–25,960 (upper part) · last 5 min +6, 15 min +22.")
+    put = pes.moment_line(index | {"price": 25958.0, "move15": None}, "NIFTY", -1)
+    assert "(against you)" in put and "(at the day's high)" in put and "15 min" not in put
+    assert pes.moment_line(None, "NIFTY", 1) == "" and pes.moment_line({"open": None}, "NIFTY", 1) == ""
+    for word in ("buy", "will", "likely", "expect"):
+        assert word not in pes.moment_line(index, "NIFTY", 1).lower()
+
+
+def test_time_value_line_out_of_and_in_the_money():
+    from datetime import date
+    today = date(2026, 12, 14)
+    assert pes.time_value_line(125.6, 25950.0, "PE", 26063.0, date(2026, 12, 15), today, "NIFTY") == (
+        "⏱ All ₹125.6 is time value: it goes to ₹0 by expiry (on 15 Dec) unless NIFTY ends under 25,950, "
+        "about 113 pts away now.")
+    assert pes.time_value_line(138.9, 25750.0, "CE", 25800.0, today, today, "NIFTY") == (
+        "⏱ ₹138.9 is about ₹50 in the money and ₹88.9 time value; the time value goes to ₹0 by expiry "
+        "(today at the close).")
+    assert pes.time_value_line(52.0, 25750.0, "CE", 25800.0, today, today, "NIFTY") == ""   # almost all intrinsic
+    assert pes.time_value_line(None, 25750.0, "CE", 25800.0, today, today, "NIFTY") == ""
+
+
+@pytest.mark.parametrize("text, strike, kind, lots", [
+    ("25750 ce 1lot", 25750.0, "CE", 1), ("26900 pe 1 lot", 26900.0, "PE", 1), ("25750 ce 1 lot.", 25750.0, "CE", 1),
+    ("26900 pe, lot 2!", 26900.0, "PE", 2), ("25750CE", 25750.0, "CE", None), ("nifty 25750 call 2 lots", 25750.0,
+                                                                                  "CE", 2)])
+def test_a_bare_option_with_lots_is_a_check(text, strike, kind, lots):
+    parsed = pw.parse_check(text)
+    assert parsed is not None and not parsed["unclear"]
+    assert (parsed["strike"], parsed["opt_type"], parsed["lots"]) == (strike, kind, lots)
+
+
+@pytest.mark.parametrize("text", ["b 22300 pe 75", "ok", "75.5", "sold 25750 ce", "25750 ce bought at 120"])
+def test_other_chat_and_trade_reports_are_not_checks(text):
+    assert pw.parse_check(text) is None
+
+
+@pytest.mark.asyncio
+async def test_a_check_carries_the_moment_and_the_time_value(watch, kite, monkeypatch):
+    import fno_underlyings
+    _on(monkeypatch)
+    monkeypatch.setattr(pw.settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", True)
+    monkeypatch.setattr(fno_underlyings, "get_instruments_for", lambda name: FakeBook())
+    await _login()
+    base = _market(D(11, 0))
+    market = _MinuteMarket(base, _fut_minutes([22500.0] * 105))
+    market.quotes[FUT] = {"bid": None, "ask": None, "ltp": 22500.0}
+    await pw.watch_tick(D(11, 0, 0), market=market)
+    await pw.answer_check(pw.settings.DB_PATH, "22300 pe 1 lot", D(11, 0, 2), key="check:1", market=market)
+    lines = watch[-1]["text"].splitlines()
+    moment = next(line for line in lines if line.startswith("📍 "))
+    assert moment.startswith("📍 NIFTY fut 22,500 · at today's VWAP 22,500 · at the open · day 22,499–22,501")
+    assert any(line.startswith("⏱ All ₹75.1 is time value: it goes to ₹0 by expiry (on 27 Oct) unless NIFTY ends "
+                               "under 22,300") for line in lines)
+    assert lines.index(moment) < len(lines) - 1 and lines[-1] == pw.CHECK_NOTE
+
+
+@pytest.mark.asyncio
+async def test_the_moment_lines_off_leave_the_check_without_them(watch, kite, monkeypatch):
+    import fno_underlyings
+    monkeypatch.setattr(pw.settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", False)
+    monkeypatch.setattr(fno_underlyings, "get_instruments_for", lambda name: FakeBook())
+    await _login()
+    market = _market(D(11, 0))
+    await pw.watch_tick(D(11, 0, 0), market=market)
+    await pw.answer_check(pw.settings.DB_PATH, "22300 pe", D(11, 0, 2), key="check:1", market=market)
+    assert "📍" not in watch[-1]["text"] and "⏱" not in watch[-1]["text"]

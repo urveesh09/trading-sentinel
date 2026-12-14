@@ -1,3 +1,13 @@
+<!-- EQ02 -->
+## EQ02: the check's moment lines and a looser bare check (2026-12-14, Dev; not deployed)
+
+Owner's order (Dec 14): "25750 ce 1lot" should be enough, and the check should give useful information about the moment, not only the range (VWAP, momentum, whatever matters). Messages only; facts, no lean.
+- **Bare check:** already worked since N06c (Production answered "26050 CE 1 lot" and "25950 PE" on Dec 14). `parse_check` now also drops end punctuation ("25750 ce 1 lot.") and reads "lot 2" (number after the word); trade reports and other chat ("b 22300 pe 75", "sold 25750 ce") stay non-checks.
+- **📍 moment line** (`partner_entry_signs.moment_line`, after HL01's market lines): the front future now, its distance over/under today's VWAP (on the buy's side or against it), over/under the first minute's price ("the open"), the day's range so far with where it sits (at the high / upper part / middle / lower part / at the low), and the last 5 and 15 minutes in index points. From the 1-minute bars the entry signs read (`index_signs` now also returns open, vwap, high, low, move5, move15); read for this line alone when the signs are off.
+- **⏱ time-value line** (`time_value_line`): from the plan's price and future: an out-of-the-money option is all time value, ₹0 at expiry unless the index ends past the strike (points away now); in the money: intrinsic and time value split. Left out when time value is under 5% of the price.
+- **Why no record on these lines:** a Dec 14 study of the partner's 799 trades (Production futures minute bars with volume) found VWAP (>1 normal move on the wrong side −Rs 800 avg, 131), a falling 15-min run against (−Rs 780, 116), mornings (before 11:00 ≈ −Rs 700) and expiry days (−Rs 639, 314) split their results, but 123 of 131 and 96 of 116 of those trades already carry an EQ01 sign, and among sign-free trades mornings (+Rs 316) and expiry days (+Rs 555) were positive. The losses are how they buy, not when; so these lines inform and do not warn.
+- **Setting:** `PARTNER_WATCH_CHECK_MOMENT_ENABLED` True. No migration.
+
 <!-- EQ01 -->
 ## EQ01: entry signs in the partner's check and buy messages, a pause after each losing sale (2026-12-14, Dev; not deployed)
 
