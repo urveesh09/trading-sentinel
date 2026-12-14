@@ -1,3 +1,14 @@
+<!-- SV01 -->
+## SV01: the check's "Sentinel's rules" block (2026-12-14, Dev; not deployed)
+
+Owner's order (Dec 14): at the moment of a check, work out the main F&O book's and Gold's rules for the partner's side and say which conditions are met and which are not, whatever the time; short, informative, never "buy". Messages only.
+- **Data:** the F&O scan keeps its own 5-minute futures frame, regime and daily ADX reading for NIFTY (`partner_strategy_view.remember`, called inside `fno_orchestrator._single_leg_entries` after `n11_signal`, guarded, by reference). A check reads that, never a second fetch. Stale (over 10 min inside buying hours) is said in the block.
+- **Rules (`evaluate`):** on a trend day (ADX HIGH) all four N11 rules, on a quiet-trend day (LOW) only the pullback for puts before 14:00, unknown: none. Each rule's conditions repeat the engine's predicates: 30-min break (`evaluate_fno_mom`: close past range edge + 0.25 ATR, first close past it, EMA 21/50, volume 1.2x), 20-min break (`_variant_signal` FNO_OR_20, no EMA), efficiency break (`fno_book.efficiency_break`: close past the 4-bar extreme + 0.2 ATR, first close, volume 1.2x, body 55%, efficiency 0.35; the N11 retest is read from `fno_book._RETEST`, never stepped), pullback (`_trend_pullback_signal`: from 11:30, 1.5 ATR from the open, 75% of closes on its side of VWAP, back near VWAP, turn bar). The engine's own functions run beside them: "fires" only when the engine fires for that side, with its own stop, target and time limit (and the stretch check). Day conditions: ADX, NIFTY expiry (`FNO_EXPIRY_DAY_ENTRIES` False: nothing bought), buying hours 09:45-14:45, crisis regime, the paper record's 3 trades a day and 2 open.
+- **Agreement:** on Production's NIFTY Dec future 5-minute bars, Nov 25-Dec 14 (14 days, every 5-minute mark, both sides, 4 rules): 0 mismatches, 79 fires all named (Dec 14 11:50 and 12:01 pullback puts with the engine's stops 25,998 / 25,977 and targets 25,805 / 25,792). Tests hold it on synthetic frames.
+- **Books:** the main book's open paper-record trades (stop, target, same or other side) and Gold's open position (stop), else Gold's terms: lots by wallet, strikes deeper in the money, its day-loss room (`books`, read-only).
+- **Placement:** right after the check's first line; the older "🤖 Sentinel now" line is left out when the block is shown. Before 09:45 (no scan yet) one line says when the rules start, or that NIFTY expiry buys nothing. SENSEX checks: no block. Evidence `strategy_view` kept with the check.
+- **Setting:** `PARTNER_WATCH_STRATEGY_VIEW_ENABLED` True. No migration.
+
 <!-- EQ02 -->
 ## EQ02: the check's moment lines and a looser bare check (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 

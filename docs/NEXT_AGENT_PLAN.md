@@ -1,3 +1,13 @@
+<!-- SV01 -->
+## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, Dev)
+
+- **Problem:** the partner will check more often; the owner wants each check to say, at that moment, which of the main book's and Gold's conditions are met for the partner's side and which are not, with the stop and target the strategy would use, regardless of time.
+- **Files/contracts:** new `partner_strategy_view.py` (`remember`/`latest`, `range_break`, `efficiency`, `pullback`, `evaluate`, `books`, `view_lines`, `early_line`, `summary`); `fno_orchestrator.py` (one guarded `remember` after `n11_signal` for the main underlying); `partner_watch.py` (`_strategy_view_on`, `_strategy_lines`, `check_text(strategy_lines=...)`, evidence `strategy_view`); `config.py` `PARTNER_WATCH_STRATEGY_VIEW_ENABLED`. No migration; nothing stored but the check's evidence.
+- **Acceptance checks:** `tests/test_partner_strategy_view.py` (15: all-met equals engine-fires on every bar of three synthetic frames, a fired pullback carries the engine's stop/target/clock and the other side says so, quiet-trend and expiry and hours and staleness, early line, lines and Gold terms, record/Gold reads, the check's block placement, off/without scan); Production-bar agreement 0 mismatches (scratchpad); Dev full suite.
+- **Rollout:** Dev commit and push; Production on the owner's word.
+- **Rollback:** the setting False, or revert. The engine's scan never reads the view.
+- **Remaining:** an evening on-side / against-side score of the partner's buys (evidence is kept); the check is long (the block adds up to ~7 lines): trim after the partner's feedback; the 10-point option stop replay (owner to decide).
+
 <!-- EQ02 -->
 ## Plan slice EQ02: the check's moment lines, a looser bare check (2026-12-14, DEPLOYED Dec 14 by PR #147, Production `1eb906ad`)
 
