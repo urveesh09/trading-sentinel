@@ -133,6 +133,7 @@ def index_signs(minute_bars, *, side: int, at: datetime, normal: Optional[float]
     if not before:
         return None
     ref = before[-1][3]
+    before15 = [b for b in bars if b[0] + timedelta(minutes=1) <= t - timedelta(minutes=15)]
     first = bars[0][3]                                   # the first minute's close, as the study's "open"
     run = (now_px - ref) * side
     from_open = (now_px - first) * side
@@ -140,7 +141,11 @@ def index_signs(minute_bars, *, side: int, at: datetime, normal: Optional[float]
     vwap = (sum((b[1] + b[2] + b[3]) / 3 * b[4] for b in bars) / volume) if volume > 0 else None
     return {"normal": round(normal, 2), "price": round(now_px, 2), "run": round(run, 1),
             "from_open": round(from_open, 1), "vwap_gap": round((now_px - vwap) * side, 1) if vwap else None,
-            "chasing": run >= CHASE_MOVES * normal, "against_day": from_open <= -AGAINST_MOVES * normal}
+            "chasing": run >= CHASE_MOVES * normal, "against_day": from_open <= -AGAINST_MOVES * normal,
+            # [EQ02] The raw facts for the check's moment line (index points, not by side).
+            "open": round(first, 2), "vwap": round(vwap, 2) if vwap else None,
+            "high": round(max(max(b[1] for b in bars), now_px), 2), "low": round(min(min(b[2] for b in bars), now_px), 2),
+            "move5": round(now_px - ref, 1), "move15": round(now_px - before15[-1][3], 1) if before15 else None}
 
 
 # ---- the book: after a loss, a switch of side ------------------------------------------------------------------
@@ -222,6 +227,61 @@ def signs_lines(found: Optional[dict], underlying: str, side: int, *, skip: tupl
     n, avg, n_clean, avg_clean = STUDY["ANY"]
     return [f"✅ No entry sign now (chasing, against the day, after a loss, a switch of side). Your buys with none: "
             f"{_rs(avg_clean)} on average ({n_clean} trades, {STUDY_SPAN})."]
+
+
+def _pts(value: float) -> str:
+    return f"{'+' if value > 0 else '−' if value < 0 else '±'}{abs(value):,.0f}"
+
+
+def moment_line(index: Optional[dict], underlying: str, side: int) -> str:
+    """[EQ02] Where the index stands at this moment, facts only: against today's VWAP (on the buy's side or
+    against it), the open and the day's range, and the last 5 and 15 minutes (index points). The
+    partner's Dec 14 record split by VWAP, the range or the clock adds nothing beyond the entry signs (their
+    losses there are the signs' trades), so this line carries no record and no lean. "" without the index."""
+    if not index or index.get("open") is None:
+        return ""
+    p = index["price"]
+    parts = [f"{underlying} fut {p:,.0f}"]
+    if index.get("vwap"):
+        gap = p - index["vwap"]
+        if abs(gap) < 1:
+            parts.append(f"at today's VWAP {index['vwap']:,.0f}")
+        else:
+            where = "on your side" if gap * side > 0 else "against you"
+            parts.append(f"{abs(gap):,.0f} {'over' if gap > 0 else 'under'} today's VWAP {index['vwap']:,.0f} "
+                         f"({where})")
+    gap = p - index["open"]
+    parts.append("at the open" if abs(gap) < 1 else f"{abs(gap):,.0f} {'over' if gap > 0 else 'under'} the open")
+    hi, lo = index["high"], index["low"]
+    if hi > lo:
+        pos = (p - lo) / (hi - lo)
+        at = ("at the day's high" if pos >= 0.9 else "at the day's low" if pos <= 0.1
+              else "upper part" if pos >= 0.6 else "lower part" if pos <= 0.4 else "middle")
+        parts.append(f"day {lo:,.0f}–{hi:,.0f} ({at})")
+    moves = f"last 5 min {_pts(index['move5'])}"
+    if index.get("move15") is not None:
+        moves += f", 15 min {_pts(index['move15'])}"
+    parts.append(moves)
+    return "📍 " + " · ".join(parts) + "."
+
+
+def time_value_line(premium: Optional[float], strike: float, opt_type: str, fut: Optional[float], expiry,
+                    today, underlying: str) -> str:
+    """[EQ02] How much of the premium is time value, which is gone at expiry: all of it unless the index ends past
+    the strike. From the front future (about the index; the option settles on the index). "" without a price."""
+    if not premium or premium <= 0 or not fut or expiry is None:
+        return ""
+    inside = max(0.0, fut - strike) if opt_type == "CE" else max(0.0, strike - fut)
+    value = premium - inside
+    if value <= 0.05 * premium:
+        return ""
+    when = "today at the close" if expiry == today else f"on {expiry:%d %b}"
+    if inside <= 0:
+        way = "over" if opt_type == "CE" else "under"
+        return (f"⏱ All {_px(premium)} is time value: it goes to ₹0 by expiry ({when}) unless {underlying} ends "
+                f"{way} {strike:,.0f}, about {abs(fut - strike):,.0f} pts away now.")
+    return (f"⏱ {_px(premium)} is about {_px(round(inside, 2))} in the money and {_px(round(value, 2))} time value; "
+            f"the time value goes to ₹0 by expiry ({when}).")
 
 
 def limit_line(bid: Optional[float], ask: Optional[float], qty: int) -> str:

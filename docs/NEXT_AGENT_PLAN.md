@@ -1,3 +1,14 @@
+<!-- EQ02 -->
+## Plan slice EQ02: the check's moment lines, a looser bare check (2026-12-14, Dev)
+
+- **Problem:** the owner finds the "check" word a hassle and wants the check to show the moment (VWAP, momentum), not only the range.
+- **Owner order (Dec 14):** bare "25750 ce 1lot" / "26900 pe 1 lot" should be enough; "enhance the check ... moment or vwap or whatever the partner can find important".
+- **Files/contracts:** `partner_entry_signs.py` (`index_signs` raw facts; `moment_line`, `time_value_line`); `partner_watch.py` (`_moment_on`; `_entry_signs(force=)`; `_check_reply` moment lines; `check_text(moment_lines=...)` after the market lines; `parse_check` punctuation and "lot N"); `config.py` `PARTNER_WATCH_CHECK_MOMENT_ENABLED`. No migration.
+- **Acceptance checks:** `tests/test_partner_entry_signs.py` +16 (raw facts, moment text both sides, no lean words, time value out/in the money and the 5% floor, bare checks with lots and punctuation, non-checks, a check with both lines, flag off); partner suites (869 passed); Dev full suite; a composed check printed and read.
+- **Rollout:** Dev commit and push; Production with HL01 and EQ01 on the owner's word.
+- **Rollback:** the setting False, or revert. Nothing stored.
+- **Remaining:** the check message is now long (up to ~14 lines with HL01 and EQ01); trim after the partner's feedback.
+
 <!-- EQ01 -->
 ## Plan slice EQ01: entry signs, the pause after a loss, the limit hint (2026-12-14, Dev)
 

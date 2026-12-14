@@ -625,6 +625,7 @@ def watch(kite, monkeypatch):
     monkeypatch.setattr(settings, "PARTNER_WATCH_ENTRY_SIGNS_ENABLED", False)
     monkeypatch.setattr(settings, "PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED", False)
     monkeypatch.setattr(settings, "PARTNER_WATCH_LIMIT_HINT_ENABLED", False)
+    monkeypatch.setattr(settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", False)
     monkeypatch.setattr(partner_bot, "partner_enabled", lambda: True)
     monkeypatch.setattr(partner_bot, "send_partner_result", send)
     monkeypatch.setattr(pw, "_is_trading_day", trading_day)
