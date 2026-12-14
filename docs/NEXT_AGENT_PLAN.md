@@ -1,5 +1,5 @@
 <!-- SV01 -->
-## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, Dev)
+## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 
 - **Problem:** the partner will check more often; the owner wants each check to say, at that moment, which of the main book's and Gold's conditions are met for the partner's side and which are not, with the stop and target the strategy would use, regardless of time.
 - **Files/contracts:** new `partner_strategy_view.py` (`remember`/`latest`, `range_break`, `efficiency`, `pullback`, `evaluate`, `books`, `view_lines`, `early_line`, `summary`); `fno_orchestrator.py` (one guarded `remember` after `n11_signal` for the main underlying); `partner_watch.py` (`_strategy_view_on`, `_strategy_lines`, `check_text(strategy_lines=...)`, evidence `strategy_view`); `config.py` `PARTNER_WATCH_STRATEGY_VIEW_ENABLED`. No migration; nothing stored but the check's evidence.
