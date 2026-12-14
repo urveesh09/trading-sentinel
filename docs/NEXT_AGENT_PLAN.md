@@ -1,3 +1,36 @@
+<!-- EQ02 -->
+## Plan slice EQ02: the check's moment lines, a looser bare check (2026-12-14, Dev)
+
+- **Problem:** the owner finds the "check" word a hassle and wants the check to show the moment (VWAP, momentum), not only the range.
+- **Owner order (Dec 14):** bare "25750 ce 1lot" / "26900 pe 1 lot" should be enough; "enhance the check ... moment or vwap or whatever the partner can find important".
+- **Files/contracts:** `partner_entry_signs.py` (`index_signs` raw facts; `moment_line`, `time_value_line`); `partner_watch.py` (`_moment_on`; `_entry_signs(force=)`; `_check_reply` moment lines; `check_text(moment_lines=...)` after the market lines; `parse_check` punctuation and "lot N"); `config.py` `PARTNER_WATCH_CHECK_MOMENT_ENABLED`. No migration.
+- **Acceptance checks:** `tests/test_partner_entry_signs.py` +16 (raw facts, moment text both sides, no lean words, time value out/in the money and the 5% floor, bare checks with lots and punctuation, non-checks, a check with both lines, flag off); partner suites (869 passed); Dev full suite; a composed check printed and read.
+- **Rollout:** Dev commit and push; Production with HL01 and EQ01 on the owner's word.
+- **Rollback:** the setting False, or revert. Nothing stored.
+- **Remaining:** the check message is now long (up to ~14 lines with HL01 and EQ01); trim after the partner's feedback.
+
+<!-- EQ01 -->
+## Plan slice EQ01: entry signs, the pause after a loss, the limit hint (2026-12-14, Dev)
+
+- **Problem:** the partner's entries lose (873 trades Oct 27-Dec 14, -Rs 2,62,733, 32% won); the chart cannot time entries (7-year NIFTY study: <= 1-2 points vs ~3 points cost), but their own record splits sharply by the moment's state (any of four signs -Rs 565 avg over 606 trades; none +Rs 685 over 176).
+- **Owner order (Dec 14):** "go ahead and implement it" for the proposed entry check: a 3-minute pause message after every losing sale; chasing, switch and against-the-day signs in each check and buy message; a limit price between bid and ask; the range line (already HL01). Messages only (owner: "we can stop them to buy for three minutes"; the broker account cannot be blocked from here, and memory rule: no blocks, never "buy"/"don't buy").
+- **Files/contracts:** new `partner_entry_signs.py` (frozen study, normal move, index and book signs, texts, store/tally/evening); `partner_watch.py` (kind PAUSE with `_pause_items`/`_b_pause`, LIFETIME 120 s, PRIORITY 1; `_entry_signs`/`_signs_minutes`/`_with_signs`; `_plan_job` keeps signs; `_b_plan`; `_b_streak` pause line; `_check_reply` and `check_text(entry_lines=...)`; `_market_plan` inputs add `fut_bars`, `fut_price`; `_State.signs_bars`, `signs_normal`); `partner_orchestrator.partner_eod_wrap` calls `evening_tally`; three settings in `config.py`. No migration.
+- **Acceptance checks:** `tests/test_partner_entry_signs.py` (25: normal move, chasing/against/closed-bar/fresh-price rules, after-loss and switch windows, every text, limit rounding, tally, kept-once store and read-back, evening sends, PAUSE rules, end-to-end pause once, a buy message with its signs kept, a check with signs and limit, flags off = unchanged); partner suites (853 passed); Dev full suite.
+- **Rollout:** Dev commit and push to `codex/production-correction-hedge-p0`; Production only through a release PR and a rebuild outside market hours, on the owner's word (HL01 is also waiting).
+- **Rollback:** the three settings False (each part separately), or revert the commit. Kept `entrysigns` rows are inert.
+- **Remaining:** weeks of the evening split before judging (the study is in-sample); whether the partner reads the pause; the check is rarely used (2 checks vs 43 buys on Dec 14), so the buy message carries most of it.
+
+<!-- HL01 -->
+## Plan slice HL01: market lines in the check and the sell warnings (2026-12-11, Dev)
+
+- **Problem:** the check gives no calculated view of where the market can go; the P&L-based sell warnings fired on pullbacks that then went on up (Dec 11: 12:50, 13:49, 13:55); the partner has no market-based exit like Sentinel's.
+- **Owner order (Dec 11):** use calculations and indicators to say "up to such a range" (never 100%); fix the false sells; show how Sentinel knew when to leave. Answer "+" to: range/stop-noise/no-lean lines, the exit line on open trades and warnings, and a daily scorecard, built in Dev.
+- **Files/contracts:** new `partner_market_lines.py` (frozen calibration, texts, exit-line rule, scorecard); `partner_watch.py` (`check_text` `market_lines`, `_check_market_lines`, `_lines_note` in `_b_level`/`_b_day`/`_send_owner_level`/`_break_job`, `_check_lines`/`_line_job`, kind HOLD with `_b_hold`, LIFETIME 300 s, PRIORITY 2); `partner_orchestrator.partner_eod_wrap` calls `evening_scorecard`; three settings in `config.py`. No migration.
+- **Acceptance checks:** `tests/test_partner_market_lines.py` (31: frozen bands and odds, every text, armed/unarmed/put lines, crossing, scorecard sums and DB reads, an end-to-end crossing told once, a warning carrying the line); the partner watch, levels, score and stream suites unchanged (176 passed); Dev full suite; Dec 11 replay on Production records (read-only).
+- **Rollout:** Dev commit and push to `codex/production-correction-hedge-p0`; Production only through a release PR and a rebuild outside market hours, on the owner's word.
+- **Rollback:** the three settings False (each part separately), or revert the commit. Stored `futbars` rows are inert.
+- **Remaining:** forward record (the scorecard) for weeks before judging; the time stop is not in the line; SENSEX needs its own calibration with more data; the PC's internet outages (Dec 11 10:37-11:45) blind every message, an owner action.
+
 <!-- ON-DATA ON-LIMIT ON-AUCTION ON-MO -->
 ## Plan slice ON 1-4: overnight EDGE cache fix, auction-capacity exits, ON_LIMIT and ON_MO_ONLY (2026-12-08, Dev)
 

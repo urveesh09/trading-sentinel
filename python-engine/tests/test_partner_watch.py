@@ -621,6 +621,11 @@ def watch(kite, monkeypatch):
     monkeypatch.setattr(settings, "PARTNER_WATCH_ENABLED", True)
     # [PL01] The P&L levels have their own tests (test_partner_pnl_levels); these scenarios test other messages.
     monkeypatch.setattr(settings, "PARTNER_WATCH_PNL_LEVELS_ENABLED", False)
+    # [EQ01] The entry signs and the pause have their own tests (test_partner_entry_signs).
+    monkeypatch.setattr(settings, "PARTNER_WATCH_ENTRY_SIGNS_ENABLED", False)
+    monkeypatch.setattr(settings, "PARTNER_WATCH_PAUSE_AFTER_LOSS_ENABLED", False)
+    monkeypatch.setattr(settings, "PARTNER_WATCH_LIMIT_HINT_ENABLED", False)
+    monkeypatch.setattr(settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", False)
     monkeypatch.setattr(partner_bot, "partner_enabled", lambda: True)
     monkeypatch.setattr(partner_bot, "send_partner_result", send)
     monkeypatch.setattr(pw, "_is_trading_day", trading_day)
@@ -2628,7 +2633,7 @@ async def test_a_typed_price_never_makes_an_old_quote_current(watch, monkeypatch
     unread = FakeMarket(option=old.option, futures=old.futures, quotes={FUT: old.quotes[FUT]})
     seen: dict = {}
     plan = (await pw._market_plan(trip, at, old, size=(130, 75.5), inputs=seen))[0]
-    assert seen == {"option": "STALE", "future": "FRESH"}
+    assert {k: seen[k] for k in ("option", "future")} == {"option": "STALE", "future": "FRESH"}
     assert plan == (await pw._market_plan(trip, at, unread, size=(130, 75.5)))[0]      # as if never read
     await pw.answer_check(db, "check 22300 pe", at, key="check:old2", market=old)
     assert watch[-1]["text"].startswith("🔎 NIFTY 22300 PE (27 Oct): its last price update was 10:50:02, too old to "
@@ -2642,7 +2647,7 @@ async def test_a_typed_price_never_makes_an_old_quote_current(watch, monkeypatch
             "bar.") in watch[-1]["text"].splitlines()
     seen = {}
     plan = (await pw._market_plan(trip, at, future_old, size=(65, None), inputs=seen))[0]
-    assert seen == {"option": "FRESH", "future": "STALE"} and plan.fut != 22534.7
+    assert {k: seen[k] for k in ("option", "future")} == {"option": "FRESH", "future": "STALE"} and plan.fut != 22534.7
 
 
 @pytest.mark.asyncio
