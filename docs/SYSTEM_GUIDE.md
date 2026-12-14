@@ -1,5 +1,5 @@
 <!-- SV01 -->
-## SV01: the check's "Sentinel's rules" block (2026-12-14, Dev; not deployed)
+## SV01: the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 
 Owner's order (Dec 14): at the moment of a check, work out the main F&O book's and Gold's rules for the partner's side and say which conditions are met and which are not, whatever the time; short, informative, never "buy". Messages only.
 - **Data:** the F&O scan keeps its own 5-minute futures frame, regime and daily ADX reading for NIFTY (`partner_strategy_view.remember`, called inside `fno_orchestrator._single_leg_entries` after `n11_signal`, guarded, by reference). A check reads that, never a second fetch. Stale (over 10 min inside buying hours) is said in the block.
