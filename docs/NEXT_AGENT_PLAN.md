@@ -1,3 +1,10 @@
+<!-- PX01-DEPLOY -->
+## PX01 deployed to Production (2026-12-15 19:32 IST, PR #149, b4fa9303)
+
+- The owner said to put the simple profit lock in Production. Release branch `codex/release-20261215-px01` = evolve `bfb2ba11` + the SV01 docs, PX01 and PX02 commits. Release-tree suite: 6,635 passed, 4 skipped.
+- PR #149 merged as `b4fa9303`. Production was fast-forwarded and engine, gateway and agent were rebuilt with SENTINEL_RELEASE_SHA, then recreated; nginx restarted; `verify_deployment.py` exit 0 (receipt `release-receipts/b4fa9303.json`). In the engine: `PARTNER_WATCH_PROFIT_LOCK_ENABLED` True, ARM 0.08, GIVE 0.30. No errors in the logs. No backup (no stored-data change).
+- First live session: 2026-12-16. Judge it forward from the LOCK messages' context.
+
 <!-- PX02 -->
 ## Plan slice PX02: a smarter sell than PX01 (2026-12-15, research; closed, no code)
 
