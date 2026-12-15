@@ -1,5 +1,27 @@
+<!-- PX02 -->
+## PX02: "smarter" sell research, no change to PX01 (2026-12-15, research only)
+
+The owner asked for a smarter sell that does not sell early. No variant tested did better than PX01 (8% / 30%) on the partner's trades; PX01 stays as built. The variants were: a noise-aware line, a trend-aware giveback, momentum confirmation, break-even only, a LightGBM "sell now vs hold" model, sell-half, and an arm/give grid. Selling later lost money on most days. Record, numbers and scripts: `docs/research/partner/2026-12-15-profit-lock/README.md`.
+
+<!-- PX01 -->
+## PX01: the profit lock, one SELL message per trade after a rise and a giveback (2026-12-15, Dev; not deployed)
+
+Owner's order (Dec 15): the partner's entries were often fine and their exits were not. Trades rose, were held, and fell back to the stop. Sentinel should say "sell" once a trade has had its run. Messages only.
+- **Rule (`partner_profit_lock`):** the best bid since the buy is kept for each open trade. Once it has been at least 8% above the partner's average buy price (`ARM`), one SELL message is sent when the bid falls back to the peak minus 30% of the rise (`GIVE`). It is sent once per trade (outbox key `lock:<episode>`).
+- **Watch (`partner_watch._check_locks` / `_lock_job` / `_b_lock`, kind `LOCK`):** every tick (PARTNER_WATCH_POLL_SEC, 5 s), beside the tick and never blocking it, one quote read for the open trades. Carried positions are skipped. After a restart the peak is seeded from `partner_watch_looks` (`_lock_seed`). The message is sent only while the trade is open; lifetime 60 s, priority 1. Its context keeps entry, peak, bid, quantity, line and net.
+- **Evidence (Dec 15, scratchpad `sx_bt.py`):**
+  - Data: the partner's own 555 trades over 13 days (Nov 16-Dec 15), each option's bid every second from the tick recorder.
+  - Method: the rule looks every 5 s; the partner sells 15 s later at the bid, with charges. Their own exit is kept when it came first.
+  - Frozen on Nov 16-Dec 3 (330 trades) before the holdout. Holdout Dec 9-14 (149 trades): +Rs 18,608 as traded, 3 of 4 days better (looking every 20 s: 4 of 4).
+  - All 13 days: +Rs 40,618 as traded (+Rs 21,506 at one lot), 9 of 13 days better. Dec 15: -Rs 19,583 becomes about -Rs 8,800.
+  - Cost: strong trend days. Nov 30 lost Rs 50,356 (a 12-lot winner cut early).
+  - Robustness: positive with a 30 s or 60 s partner reaction.
+  - Alternatives that failed (same harness): index-ATR trails, a 50% giveback, exhaustion, plan target, and a VWAP-cross hold rule that failed Dec 15.
+  - Parity: the module replayed on Dec 15 at 5 s gives the same SELL seconds as the backtest, 76 of 76 trades.
+- **Setting:** `PARTNER_WATCH_PROFIT_LOCK_ENABLED` True. No migration.
+
 <!-- SV01 -->
-## SV01: the check's "Sentinel's rules" block (2026-12-14, Dev; not deployed)
+## SV01: the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 
 Owner's order (Dec 14): at the moment of a check, work out the main F&O book's and Gold's rules for the partner's side and say which conditions are met and which are not, whatever the time; short, informative, never "buy". Messages only.
 - **Data:** the F&O scan keeps its own 5-minute futures frame, regime and daily ADX reading for NIFTY (`partner_strategy_view.remember`, called inside `fno_orchestrator._single_leg_entries` after `n11_signal`, guarded, by reference). A check reads that, never a second fetch. Stale (over 10 min inside buying hours) is said in the block.

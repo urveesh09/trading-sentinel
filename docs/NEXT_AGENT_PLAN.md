@@ -1,5 +1,22 @@
+<!-- PX02 -->
+## Plan slice PX02: a smarter sell than PX01 (2026-12-15, research; closed, no code)
+
+- **Problem:** PX01 cuts a big winner on a strong trend day (Nov 30: −Rs 50,356). The owner wants calculated selling that is not early.
+- **Done:** tested on the partner's 534 trades over 13 days (per-second bids, 15 s reaction) and on 7,604 synthetic chain trades over 20 days (Nov tuning, Dec test). Variants: noise-aware, trend-aware, momentum, break-even, learned (LightGBM, leave-days-out CV), sell-half, and an arm/give grid. All variants that sell later lost to PX01: −Rs 12k to −51k as traded, worse on most days. A tighter give (20%) scored higher but was not adopted (chosen on seen data). The learned model lost on the test days.
+- **Remaining:** judge PX01 forward (LOCK context) for about 20 sessions. Any new exit idea needs days after Dec 15 (all recorder days through Dec 15 are seen for exits).
+
+<!-- PX01 -->
+## Plan slice PX01: the profit lock (2026-12-15, Dev)
+
+- **Problem:** trades that rose were held until they fell to their stop (Dec 15: 6 trades rose 8%+ and closed at a loss; over 13 days, 72 did). The owner wants Sentinel to tell the partner to sell when a trade has had its run.
+- **Files/contracts:** new `partner_profit_lock.py` (`Lock`, `update`, `armed`, `sell_line`, `due`, `text`); `partner_watch.py` (`_lock_on`, `_check_locks`, `_lock_seed`, `_lock_job`, `_b_lock`, kind `LOCK` in LIFETIME_SEC/PRIORITY/_BUILDERS, `_State.locks`/`lock_task`); `config.py` `PARTNER_WATCH_PROFIT_LOCK_ENABLED`. No migration.
+- **Acceptance checks:** `tests/test_partner_profit_lock.py` (8: peak, arming at 8%, the 30% line once, never armed, text, end to end once in the watch, off, peak back after a restart); parity replay of Dec 15 (76/76); the frozen holdout (scratchpad `sx/FROZEN.md`); Dev full suite.
+- **Rollout:** Dev commit and push; Production on the owner's word. Judge it forward: count the LOCK messages followed or not, and the result against the partner's own exit (evidence in the message context).
+- **Rollback:** setting False, or revert.
+- **Remaining:** a forward record (~20 sessions); whether to quiet it on a strong trend day (not tuned now: 4 holdout days); the 5 s quote read adds one quote call per tick while a trade is open.
+
 <!-- SV01 -->
-## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, Dev)
+## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 
 - **Problem:** the partner will check more often; the owner wants each check to say, at that moment, which of the main book's and Gold's conditions are met for the partner's side and which are not, with the stop and target the strategy would use, regardless of time.
 - **Files/contracts:** new `partner_strategy_view.py` (`remember`/`latest`, `range_break`, `efficiency`, `pullback`, `evaluate`, `books`, `view_lines`, `early_line`, `summary`); `fno_orchestrator.py` (one guarded `remember` after `n11_signal` for the main underlying); `partner_watch.py` (`_strategy_view_on`, `_strategy_lines`, `check_text(strategy_lines=...)`, evidence `strategy_view`); `config.py` `PARTNER_WATCH_STRATEGY_VIEW_ENABLED`. No migration; nothing stored but the check's evidence.

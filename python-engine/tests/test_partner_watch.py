@@ -628,6 +628,8 @@ def watch(kite, monkeypatch):
     monkeypatch.setattr(settings, "PARTNER_WATCH_CHECK_MOMENT_ENABLED", False)
     # [SV01] The check's "Sentinel's rules" block has its own tests (test_partner_strategy_view).
     monkeypatch.setattr(settings, "PARTNER_WATCH_STRATEGY_VIEW_ENABLED", False)
+    # [PX01] The profit lock has its own tests (test_partner_profit_lock).
+    monkeypatch.setattr(settings, "PARTNER_WATCH_PROFIT_LOCK_ENABLED", False)
     monkeypatch.setattr(partner_bot, "partner_enabled", lambda: True)
     monkeypatch.setattr(partner_bot, "send_partner_result", send)
     monkeypatch.setattr(pw, "_is_trading_day", trading_day)

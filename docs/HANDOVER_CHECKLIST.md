@@ -1,12 +1,30 @@
+<!-- PX02 -->
+## PX02 smarter-sell research (2026-12-15, research only; no runtime change)
+
+- [x] Scripts and findings: `docs/research/partner/2026-12-15-profit-lock/` (README, FROZEN.md, extract/bench/model scripts). Production tick data read in place, read-only, `nice 19`.
+- [x] Result: no variant beats PX01. PX01 unchanged (Dev 56d310fd, not deployed).
+- Config/migration: none.
+
+<!-- PX01 -->
+## PX01 the profit lock (2026-12-15, Dev; not deployed)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "PX01". Behaviour: SYSTEM_GUIDE "PX01".
+- [x] Production evidence (read-only): partner_watch_trips and plan versions for 13 recorder days; tick recorder per-second bids read in place (no export); frozen rules in scratchpad `sx/FROZEN.md` before the holdout.
+- [x] Tests: `tests/test_partner_profit_lock.py` 8 passed (the shared `watch` fixture turns the lock off).
+- [x] Dev full suite (python-engine): 6,652 passed, 4 skipped, 0 failed (13 min 01 s).
+- [x] Atlas regenerated.
+- [ ] Deployment: owner's word.
+- Config/migration: `PARTNER_WATCH_PROFIT_LOCK_ENABLED` True; no migration.
+
 <!-- SV01 -->
-## SV01 the check's "Sentinel's rules" block (2026-12-14, Dev; not deployed)
+## SV01 the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 
 - [x] Plan slice: NEXT_AGENT_PLAN "SV01". Behaviour: SYSTEM_GUIDE "SV01".
 - [x] Production evidence (read-only): the scan's reject log (`fno_signals`) and live settings (`FNO_EXPIRY_DAY_ENTRIES` False, ADX min 30, stretch 0.5, 3 trades, 2 open); NIFTY Dec future 5-minute bars Nov 25-Dec 14: view vs engine 0 mismatches, 79 fires.
 - [x] Tests: `tests/test_partner_strategy_view.py` 15 passed (the shared `watch` fixture turns the block off).
 - [x] Dev full suite (python-engine): 6,644 passed, 4 skipped, 0 failed (13 min 05 s).
 - [x] Atlas regenerated.
-- [ ] Deployment: owner's word.
+- [x] Deployment: owner's word (Dec 14). Release branch `codex/release-20261214-sv01` = evolve `1eb906ad` + cherry-picks of 1b8a76b0 and 9839f91b (clean); release-tree full suite 6,627 passed, 4 skipped, 0 failed; PR #148 merged as `bfb2ba11`; Production fast-forwarded, engine/gateway/agent rebuilt and recreated, nginx restarted, `verify_deployment.py` exit 0 (21:01 IST); in-engine: setting True, module loads, no errors. No backup (code only).
 - Config/migration: `PARTNER_WATCH_STRATEGY_VIEW_ENABLED` True; no migration.
 
 <!-- EQ02 -->
