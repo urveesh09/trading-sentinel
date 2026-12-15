@@ -1,3 +1,11 @@
+<!-- CQ01 -->
+## CQ01 short check (2026-12-15, Dev only; not deployed)
+
+- [x] `partner_check_short.py` + wiring; flag `PARTNER_WATCH_CHECK_SHORT_ENABLED` (default True); "more" gives the full check.
+- [x] Study and scripts: `docs/research/partner/2026-12-15-check-confidence/` (read-only Breeze history).
+- [x] Tests: `tests/test_partner_check_short.py` 14 passed; check-related files 278 passed; full suite 6,666 passed, 4 skipped.
+- Config/migration: one new flag; no tables (confidence kept in the CHECK message context).
+
 <!-- PX01-DEPLOY -->
 ## PX01 deployed to Production (2026-12-15 19:32 IST, PR #149, b4fa9303)
 

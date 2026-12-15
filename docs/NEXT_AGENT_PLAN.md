@@ -1,3 +1,12 @@
+<!-- CQ01 -->
+## Plan slice CQ01: the short check with a measured confidence (2026-12-15, Dev)
+
+- **Problem:** the owner wants the check short: confidence, target, stop, range, and why when not confident. It must stay fast (Production checks take 1.4–2 s from message to reply; Telegram is most of it).
+- **Files:** `partner_check_short.py` (new: frozen NIFTY table, confidence, reasons, text, record); `partner_watch.py` (`_check_reply` short reply + `full`/`confidence` evidence, `_short_on`, `_last_full_check`, "more" also when the short check is on); `partner_market_lines.py` (`score_confidence`, scorecard line); `config.py` flag; `tests/conftest.py` default off; `tests/test_partner_check_short.py` (14).
+- **Acceptance:** the table matches the study at its points; calibration fit 2019–22 vs held-out 2023–26 mean 1.6 / max 4.0 in 100; labels vs break-even; reasons ordered and capped at 3; short reply of 8 lines or fewer ending with "more"; "more" returns the full check; score target/stop/neither. Check-related suites: 278 passed.
+- **Rollout:** deploy only on the owner's word. Rollback: `PARTNER_WATCH_CHECK_SHORT_ENABLED=false` gives the full check as before.
+- **Remaining:** forward calibration from the evening scorecard (30+ checks). Next steps offered to the owner: a scheduled-event calendar, a sudden-move alarm from prices, and later a background news reader (silent until proven).
+
 <!-- PX01-DEPLOY -->
 ## PX01 deployed to Production (2026-12-15 19:32 IST, PR #149, b4fa9303)
 

@@ -5510,8 +5510,32 @@ async def _answer_rule(db_path: str, text: str, now: datetime, key: str, asked_a
     return "rule"
 
 
+async def _last_full_check(db_path: str, day: str) -> Optional[dict]:
+    """[CQ01] The latest sent short check's full text today: {"name", "at" (HH:MM:SS of its prices), "text"}."""
+    try:
+        async with aiosqlite.connect(db_path) as db:
+            rows = await (await db.execute(
+                "SELECT context FROM partner_watch_messages WHERE session_date=? AND kind='CHECK' AND sent=1 "
+                "ORDER BY COALESCE(sent_at, created_at) DESC LIMIT 5", (day,))).fetchall()
+    except sqlite3.Error:
+        return None
+    for (raw,) in rows:
+        try:
+            ctx = json.loads(raw or "null")
+        except ValueError:
+            continue
+        if isinstance(ctx, dict) and ctx.get("full"):
+            symbol = (ctx.get("contract") or {}).get("tradingsymbol")
+            at = _dt(ctx.get("read_at"))
+            return {"name": _option(symbol) if symbol else "the option", "text": ctx["full"],
+                    "at": _hms(at) if at else ""}
+        return None                       # the latest check was a full one already
+    return None
+
+
 async def _answer_more(db_path: str, now: datetime, key: str, asked_at: Optional[datetime]) -> str:
-    """"more": the full plan of the latest buy, as it was worked out for its PLAN (its prices are that time's)."""
+    """"more": the full plan of the latest buy, as it was worked out for its PLAN (its prices are that time's).
+    [CQ01] Or the full check, when the latest short check came after that plan."""
     now = now.astimezone(IST)
     day = now.date().isoformat()
     await init_partner_watch_db(db_path)
@@ -5521,7 +5545,12 @@ async def _answer_more(db_path: str, now: datetime, key: str, asked_at: Optional
         saved = json.loads(raw) if raw else None
     except (sqlite3.Error, ValueError):
         saved = None
-    if not isinstance(saved, dict) or not saved.get("text"):
+    check = await _last_full_check(db_path, day)
+    if check is not None and (not isinstance(saved, dict) or not saved.get("text")
+                              or check["at"] >= str(saved.get("at") or "")):
+        # [CQ01] The latest short check came after the latest buy's plan: its full check.
+        reply = f"🔎 The full check of {check['name']}, as worked out at {check['at']}:\n{check['text']}"
+    elif not isinstance(saved, dict) or not saved.get("text"):
         reply = "📋 No buy today yet: the full plan comes with the first one."
     else:
         reply = f"📋 The full plan for your {saved['name']} buy, as worked out at {saved['at']}:\n{saved['text']}"
@@ -6713,12 +6742,32 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
                       size_note=size_note, size_tail=size_tail, after_tail=after_tail, spike_warn=spike_warn,
                       sentinel_line=sentinel_line, card=card, card_relation_=relation, market_lines=market_lines,
                       entry_lines=entry_lines, moment_lines=moment_lines, strategy_lines=strategy_lines)
+    first = text.split("\n", 1)[0]
+    risk_note = ""
     if db_path and _profit_on() and view is not None:
         await _load_profit_choice(db_path, view.day)
-        note = await _profit_risk_note(view, now, trip, candidate=plan,
-                                       direction=inputs.get("profit_direction", "UNKNOWN"))
-        if note:
-            text = f"{note}\n{text}"
+        risk_note = await _profit_risk_note(view, now, trip, candidate=plan,
+                                            direction=inputs.get("profit_direction", "UNKNOWN")) or ""
+        if risk_note:
+            text = f"{risk_note}\n{text}"
+    short = None
+    if _short_on():
+        # [CQ01] The short check: target, stop, range, the measured confidence and why; the full one on "more".
+        try:
+            import partner_check_short as pcs
+            conf = pcs.confidence(name, plan, qty=qty, exchange=spec.segment, now=now, opt_type=parsed["opt_type"])
+            found = pcs.reasons(plan, conf, qty=qty, exchange=spec.segment, quote=quote if live else None,
+                                strike=parsed["strike"], opt_type=parsed["opt_type"],
+                                expires_today=expiry == now.date(), after_loss=after_loss, usual=usual)
+            warn = "\n".join(x for x in (risk_note, f"🔁 Prices read again at {_hms(now)}: my first answer could "
+                                                    f"not reach you while its prices were current." if refreshed
+                                         else "") if x)
+            short = (pcs.short_text(first, plan, conf, why=pcs.why_line(conf, found),
+                                    range_=pcs.range_text(name, plan),
+                                    rules=pcs.rules_line(strategy_lines, strategy, parsed["opt_type"]), warn=warn),
+                     pcs.record(conf))
+        except Exception as exc:          # the full check goes instead
+            logger.warning("partner_watch_check_short_failed err=%s", type(exc).__name__)
     evidence = {"contract": {"underlying": name, "exchange": spec.segment, "tradingsymbol": raw.tradingsymbol,
                              "expiry": expiry.isoformat() if expiry else None},
                 "read_at": now.isoformat(), "valid_until": (now + QUOTE_FRESH).isoformat()}
@@ -6728,7 +6777,16 @@ async def _check_reply(parsed: dict, now: datetime, market: Market, db_path: Opt
         evidence["signs"] = signs.get("signs") or []
     if strategy is not None:
         evidence["strategy_view"] = strategy
+    if short is not None:
+        evidence["full"] = text
+        if short[1] is not None:
+            evidence["confidence"] = short[1]
+        return short[0], evidence
     return text, evidence
+
+
+def _short_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_CHECK_SHORT_ENABLED", False))
 
 
 def _market_lines_on() -> bool:
@@ -6838,7 +6896,7 @@ async def answer_check(db_path: str, text: str, now: datetime, *, key: str, aske
         return await _answer_profit_choice(db_path, text, now, key, asked_at)
     if _coach_on() and re.match(r"^rule(?:\s|$)", text.strip(), re.I):
         return await _answer_rule(db_path, text, now, key, asked_at)
-    if _coach_on() and text.strip().lower() in MORE_WORDS:
+    if (_coach_on() or _short_on()) and text.strip().lower() in MORE_WORDS:      # [CQ01] the full check too
         return await _answer_more(db_path, now, key, asked_at)
     parsed = parse_check(text)
     if parsed is None:

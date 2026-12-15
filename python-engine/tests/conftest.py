@@ -102,6 +102,9 @@ def patch_settings(monkeypatch, tmp_path):
     # they were. Tests of the coach switch it on themselves (tests/test_partner_coach_n09.py).
     monkeypatch.setattr(settings, "PARTNER_WATCH_COACH_ENABLED", False)
     monkeypatch.setattr(settings, "PARTNER_WATCH_OWNER_HEADSUP_ENABLED", False)    # [N09b] its tests switch it on
+    # [CQ01] The short check replaces the full one; the older check tests pin the full text. Its tests switch it
+    # on (tests/test_partner_check_short.py).
+    monkeypatch.setattr(settings, "PARTNER_WATCH_CHECK_SHORT_ENABLED", False)
     for name in ("TELEGRAM_BOT_TOKEN", "PARTNER_TELEGRAM_BOT_TOKEN"):        # [O26c] never the real bots
         monkeypatch.setattr(settings, name, f"test-{name.lower()}")
     for name in ("TELEGRAM_CHAT_ID", "PARTNER_TELEGRAM_CHAT_ID"):
