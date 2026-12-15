@@ -358,7 +358,7 @@ LIFETIME_SEC = {"PLAN": 180, "ADDED": 180, "NO_STOP": 900, "PARTIAL": 900, "REMO
                 "EXCESS": 900, "ORPHAN": 900, "PRODUCT": 900, "BLIND": 600, "BACK": 300, "CHECK": 120, "DAY": 600,
                 "SENTINEL": 120, "SENTINEL_EXIT": 900,
                 "GAMEPLAN": 1800, "RULE": 300, "STREAK": 180, "BREAK": 180, "MORE": 120, "GOOD": 300,
-                "LEVEL": 120, "HOLD": 300, "PAUSE": 120}
+                "LEVEL": 120, "HOLD": 300, "PAUSE": 120, "LOCK": 60}
 MAX_ATTEMPTS = 4
 RETRY_GAP = timedelta(seconds=10)
 # [O24d] The outbox sends the most urgent first.
@@ -366,7 +366,7 @@ PRIORITY = {"UNFILLED": 0, "BROKEN": 1, "REMOVED": 1, "LOWERED": 1, "REFUSED": 1
             "BLIND": 1, "CHECK": 1, "NO_STOP": 2, "PARTIAL": 2, "DAY": 2, "ADDED": 3,
             "PLAN": 3, "CLOSE": 4, "BACK": 4, "WATCH_ON": 5, "PROMPT": 5, "RECONNECT": 5, "SENTINEL": 2,
             "SENTINEL_EXIT": 2, "MORE": 1, "RULE": 2, "STREAK": 2, "BREAK": 2, "GAMEPLAN": 4, "GOOD": 4,
-            "LEVEL": 1, "HOLD": 2, "PAUSE": 1}
+            "LEVEL": 1, "HOLD": 2, "PAUSE": 1, "LOCK": 1}
 SENT, DONE, RETRY, MUTED, WAIT, LATER = "SENT", "DONE", "RETRY", "MUTED", "WAIT", "LATER"
 QUEUED = "queued"
 REFRESHING = "refreshing"                 # [O25M] a CHECK being worked out again: still due until replaced
@@ -2958,6 +2958,8 @@ class _State:
     headsup_retry_at: Optional[datetime] = None
     levels: Optional[pnl_levels.Levels] = None        # [PL01] the day's P&L levels (also in partner_watch_state)
     owner_tasks: set = field(default_factory=set)     # [PL01] the owner's level messages being sent
+    locks: dict = field(default_factory=dict)         # [PX01] episode -> partner_profit_lock.Lock (best bid since the buy)
+    lock_task: Optional[asyncio.Task] = None
 
 
 _state = _State()
@@ -2970,7 +2972,7 @@ def reset() -> None:
     book read, rebuilt."""
     global _state
     for task in [*_state.plan_tasks.values(), _state.looks_task, _state.gameplan_task, _state.break_task,
-                 _state.line_task,
+                 _state.line_task, _state.lock_task,
                  _state.headsup_task]:
         if task is not None and not task.done():
             try:
@@ -3424,6 +3426,8 @@ async def _events(db_path: str, day: str, rows: list, now: datetime, market: Mar
     out.extend(await _level_items(db_path, day, so_far, holdings, now))
     # [EQ01] A pause after each losing sale, with the partner's record on buying again at once.
     out.extend(_pause_items(day, trips, now))
+    # [PX01] The profit lock: one SELL once an open trade has risen and given part of it back (beside the tick).
+    _check_locks(db_path, day, holdings, now)
     # [HL01] The open trades' armed exit lines, judged beside the tick once a five-minute bar has ended.
     _check_lines(db_path, day, now)
     # 4b. [N06] The Sentinel's own main trades as advice: its buys while fresh, its sales after a buy that was told.
@@ -6012,6 +6016,78 @@ async def _b_hold(db_path: str, context: dict, view: View, now: datetime):
     return context.get("text"), "exit line crossed", None
 
 
+# --- [PX01] the profit lock: one SELL once an open trade has risen and given part of it back ------------------------
+def _lock_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_PROFIT_LOCK_ENABLED", False))
+
+
+def _check_locks(db_path: str, day: str, holdings: list, now: datetime) -> None:
+    """Every tick (PARTNER_WATCH_POLL_SEC) while a trade is open: its bid read beside the tick (never blocking it)."""
+    if not _lock_on() or _state.market is None or (_state.lock_task is not None and not _state.lock_task.done()):
+        return
+    held = [h for h in holdings if h.open_qty and h.entry and not h.carried and h.position_key]
+    if not held:
+        _state.locks.clear()
+        return
+    _state.lock_task = background_tasks.spawn(_lock_job(db_path, day, held, now), name="partner_watch_lock")
+
+
+async def _lock_seed(db_path: str, holding) -> Optional[float]:
+    """After a restart: the best bid the looks kept for this trade since its buy (None: nothing kept)."""
+    first = holding.first_at
+    async with aiosqlite.connect(db_path) as db:
+        row = await (await db.execute(
+            "SELECT MAX(bid) FROM partner_watch_looks WHERE position_key=? AND at>=?",
+            (holding.position_key, first.isoformat() if first else ""))).fetchone()
+    return float(row[0]) if row and row[0] else None
+
+
+async def _lock_job(db_path: str, day: str, holdings: list, now: datetime) -> None:
+    import partner_profit_lock as ppl
+    try:
+        live = {_episode(day, h) for h in holdings}
+        for episode in [k for k in _state.locks if k not in live]:
+            del _state.locks[episode]
+        contracts = [c for c in (contract_of(h.exchange, h.tradingsymbol) for h in holdings) if c is not None]
+        if not contracts:
+            return
+        quotes = await _quotes(_state.market, contracts, now)
+        items = []
+        for holding in holdings:
+            episode = _episode(day, holding)
+            bid = (quotes.get(holding.tradingsymbol) or {}).get("bid")
+            lock = _state.locks.get(episode)
+            if lock is None:
+                lock = ppl.update(ppl.update(None, await _lock_seed(db_path, holding)), bid)
+                if lock is None:
+                    continue
+                _state.locks[episode] = lock
+            else:
+                ppl.update(lock, bid)
+            if not ppl.due(lock, holding.entry, bid):
+                continue
+            lock.told = True                  # once per trade; the outbox key keeps it once across a restart
+            from partner_coach import round_trip_costs
+            qty = holding.open_qty
+            net = (bid - holding.entry) * qty - round_trip_costs(holding.entry, bid, qty, holding.exchange)
+            items.append((f"lock:{episode}", "LOCK", holding,
+                          {"episode": episode, "entry": holding.entry, "peak": lock.peak, "bid": bid, "qty": qty,
+                           "net": round(net, 2), "line": round(ppl.sell_line(holding.entry, lock.peak), 2),
+                           "text": ppl.text(_name(holding), qty, holding.entry, lock.peak, bid, net)},
+                          now, episode))
+        if items and await _enqueue_many(db_path, day, items, now):
+            _kick()
+    except Exception as exc:                  # looked at again on the next tick
+        logger.warning("partner_watch_lock_failed err=%s", type(exc).__name__)
+
+
+async def _b_lock(db_path: str, context: dict, view: View, now: datetime):
+    """[PX01] Sent only while the trade is still open."""
+    if view.holding(context.get("episode")) is None:
+        return None
+    return context.get("text"), "profit lock", None
+
+
 # --- [EQ01] entry signs: the moment of a buy, with the partner's own record (partner_entry_signs) ----------------
 SIGNS_TIMEOUT = 2.0                      # each market read the signs make
 PAUSE_DETECT = timedelta(seconds=60)     # a losing sale is told only while this fresh
@@ -6235,6 +6311,7 @@ _BUILDERS = {
     "LEVEL": lambda *args: _b_level(*args),
     "HOLD": lambda *args: _b_hold(*args),
     "PAUSE": lambda *args: _b_pause(*args),
+    "LOCK": lambda *args: _b_lock(*args),
     "STREAK": lambda *args: _b_streak(*args),
     "NO_STOP": lambda *args: _b_cover("NO_STOP", *args),
     "BROKEN": lambda *args: _b_broken(*args),

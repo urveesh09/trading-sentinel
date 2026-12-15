@@ -1640,6 +1640,9 @@ class Settings(BaseSettings):
     # [EQ02 2026-12-14] The check's moment lines: where the index is (VWAP, open, the day's range, the last 5 and
     # 15 min) and how much of the premium is time value gone by expiry. Facts only.
     PARTNER_WATCH_CHECK_MOMENT_ENABLED: bool = True
+    # [PX01 2026-12-15] The profit lock (partner_profit_lock): one SELL message once an option the partner holds has
+    # risen 8% from the buy and given back 30% of the rise (its bid read every tick). Messages only.
+    PARTNER_WATCH_PROFIT_LOCK_ENABLED: bool = True
     # [SV01 2026-12-14] The check's "Sentinel's rules" block (partner_strategy_view): the main book's four entry rules
     # worked out for the partner's side on the F&O scan's latest data, each condition met or not, what the main book and
     # Gold hold, and how Gold would take a signal. Messages only.
