@@ -260,6 +260,28 @@ def score_position(plan: dict, trip: dict, bars: list) -> Optional[dict]:
             "gain": round(sign * (line_fut - yours), 1), "atr": atr}
 
 
+def score_confidence(rec: dict, bars: list) -> Optional[dict]:
+    """[CQ01] A check's confidence against what came first on the future's 5-minute bars after it, within its
+    window: TARGET, STOP (both in one bar: the stop, as in the study) or NEITHER. None before its window is over."""
+    at = _naive(rec.get("at"))
+    if at is None or not bars or rec.get("side") not in ("CE", "PE"):
+        return None
+    end = at + timedelta(minutes=int(rec.get("window") or LINE_WINDOW_MIN))
+    if end > bars[-1][0] + timedelta(minutes=5):
+        return None
+    call = rec["side"] == "CE"
+    hit = "NEITHER"
+    for start, high, low, _close in bars_after(bars, at):
+        if start >= end:
+            break
+        stop = low <= rec["stop_level"] if call else high >= rec["stop_level"]
+        target = high >= rec["target_level"] if call else low <= rec["target_level"]
+        if stop or target:
+            hit = "STOP" if stop else "TARGET"
+            break
+    return {"q": rec.get("q"), "be": rec.get("be"), "label": rec.get("label"), "hit": hit}
+
+
 SELL_LEVELS = ("DOWN50", "DOWN25", "DOWN10", "START", "LOSS25", "LOSS50")   # partner_pnl_levels' sell-type
 
 
@@ -302,6 +324,14 @@ def render_scorecard(days: dict) -> list:
                      f"no option prices or costs; one day decides nothing).")
     else:
         lines.append("• Exit line vs the partner's exits: none scored yet.")
+    confs = [c for d in days.values() for c in d.get("confidence", []) if c]
+    if confs:
+        reached = [c for c in confs if c["hit"] != "NEITHER"]
+        said = sum(c["q"] or 0 for c in reached) / len(reached) if reached else 0.0
+        first = sum(1 for c in reached if c["hit"] == "TARGET")
+        lines.append(f"• Check confidence: {len(confs)} checks, a level reached within the hour on {len(reached)}; "
+                     f"they said the target first {said:.0%} on average, it came first on {first} of {len(reached)}"
+                     + (f" ({first / len(reached):.0%})" if reached else "") + " (judge it over 30+ checks).")
     if warnings:
         went_on = sum(1 for w in warnings if w["favour"] > 0)
         lines.append(f"• Sell warnings while trades were open: {len(warnings)}; an hour later the index had moved "
@@ -359,7 +389,7 @@ def score_days(db_path: str, first_day: str, last_day: str) -> dict:
             _p, day, underlying = key.split(":", 2)
             bars[(day, underlying)] = bars_from_json(value)
         for day in sorted({d for d, _u in bars}):
-            got = {"ranges": [], "positions": [], "warnings": []}
+            got = {"ranges": [], "positions": [], "warnings": [], "confidence": []}
             for kind, context, sent_at, created_at in db.execute(
                     "SELECT kind, context, sent_at, created_at FROM partner_watch_messages WHERE session_date=? "
                     "AND sent=1 AND kind IN ('CHECK','LEVEL','DAY','BREAK') ORDER BY created_at", (day,)):
@@ -371,6 +401,9 @@ def score_days(db_path: str, first_day: str, last_day: str) -> dict:
                     rec = ctx.get("market") if isinstance(ctx, dict) else None
                     if isinstance(rec, dict) and rec.get("fut") and rec.get("atr"):
                         got["ranges"].append(score_range(rec, bars.get((day, rec.get("underlying")), [])))
+                    conf = ctx.get("confidence") if isinstance(ctx, dict) else None
+                    if isinstance(conf, dict) and conf.get("stop_level") and conf.get("target_level"):
+                        got["confidence"].append(score_confidence(conf, bars.get((day, conf.get("underlying")), [])))
                     continue
                 if kind == "LEVEL" and ctx.get("level") not in SELL_LEVELS:
                     continue
@@ -470,7 +503,7 @@ async def evening_scorecard(db_path: str, day: str, now: datetime) -> str:
     import asyncio
     days = await asyncio.to_thread(score_days, db_path, day, day)
     today = days.get(day) or {}
-    if not any(x for key in ("ranges", "positions", "warnings") for x in today.get(key, [])):
+    if not any(x for key in ("ranges", "positions", "warnings", "confidence") for x in today.get(key, [])):
         return "nothing_scored"
     lines = await asyncio.to_thread(scorecard_lines, db_path, day)
     if not lines:

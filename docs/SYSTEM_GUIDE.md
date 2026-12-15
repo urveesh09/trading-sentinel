@@ -1,3 +1,26 @@
+<!-- CQ01 -->
+## CQ01: the short check (2026-12-15, Dev only, not deployed)
+
+With `PARTNER_WATCH_CHECK_SHORT_ENABLED` (default True), a check replies in about 6 lines (`partner_check_short.py`, wired in `partner_watch._check_reply`):
+1. The option and price.
+2. 🎯 target · 🛑 stop (loss with charges, share of cash).
+3. 📐 the option's 30-minute range (HL01 band through delta).
+4. 📊 a measured confidence.
+5. ❓ why.
+6. 🤖 one Sentinel's-rules line (SV01).
+7. "Send more for the full check".
+
+About the confidence:
+- It is the share of NIFTY 2019–26 points where the future reached the target before the stop at these distances (frozen `ODDS` table: stop × target in ATR × minutes left). It is labelled GOOD/FAIR/LOW against this option's break-even share with charges (±3 in 100).
+- SENSEX: "not measured".
+- Reasons are measured items only: a loss within 10 min, cash share, a stop inside noise, expiry time value, costs ≥ 15% of the gain, delta under 0.25, minutes left.
+
+How the rest works:
+- The full check is kept in the message context (`full`); "more" (now also without the coach) returns it when the latest sent check came after the latest buy's plan (`_last_full_check`).
+- Each check keeps `confidence` in its context. The owner's evening scorecard adds "Check confidence" (`partner_market_lines.score_confidence`: target/stop/neither on stored 5-min future bars).
+- Any error falls back to the full check. Tests default the flag off (`tests/conftest.py`); its own tests are in `tests/test_partner_check_short.py`.
+- Study: `docs/research/partner/2026-12-15-check-confidence/`.
+
 <!-- PX01-DEPLOY -->
 ## PX01 deployed to Production (2026-12-15 19:32 IST, PR #149, b4fa9303)
 

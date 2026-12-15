@@ -1643,6 +1643,9 @@ class Settings(BaseSettings):
     # [PX01 2026-12-15] The profit lock (partner_profit_lock): one SELL message once an option the partner holds has
     # risen 8% from the buy and given back 30% of the rise (its bid read every tick). Messages only.
     PARTNER_WATCH_PROFIT_LOCK_ENABLED: bool = True
+    # [CQ01] The check replies short: target, stop, the 30-min range, a measured confidence (NIFTY 2019-26 target-
+    # first shares at these distances, against break-even with costs) and why; "more" gives the full check.
+    PARTNER_WATCH_CHECK_SHORT_ENABLED: bool = True
     # [SV01 2026-12-14] The check's "Sentinel's rules" block (partner_strategy_view): the main book's four entry rules
     # worked out for the partner's side on the F&O scan's latest data, each condition met or not, what the main book and
     # Gold hold, and how Gold would take a signal. Messages only.
