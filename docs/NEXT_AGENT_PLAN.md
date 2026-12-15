@@ -1,3 +1,10 @@
+<!-- PX02 -->
+## Plan slice PX02: a smarter sell than PX01 (2026-12-15, research; closed, no code)
+
+- **Problem:** PX01 cuts a big winner on a strong trend day (Nov 30: −Rs 50,356). The owner wants calculated selling that is not early.
+- **Done:** tested on the partner's 534 trades over 13 days (per-second bids, 15 s reaction) and on 7,604 synthetic chain trades over 20 days (Nov tuning, Dec test). Variants: noise-aware, trend-aware, momentum, break-even, learned (LightGBM, leave-days-out CV), sell-half, and an arm/give grid. All variants that sell later lost to PX01: −Rs 12k to −51k as traded, worse on most days. A tighter give (20%) scored higher but was not adopted (chosen on seen data). The learned model lost on the test days.
+- **Remaining:** judge PX01 forward (LOCK context) for about 20 sessions. Any new exit idea needs days after Dec 15 (all recorder days through Dec 15 are seen for exits).
+
 <!-- PX01 -->
 ## Plan slice PX01: the profit lock (2026-12-15, Dev)
 

@@ -1,3 +1,10 @@
+<!-- PX02 -->
+## PX02 smarter-sell research (2026-12-15, research only; no runtime change)
+
+- [x] Scripts and findings: `docs/research/partner/2026-12-15-profit-lock/` (README, FROZEN.md, extract/bench/model scripts). Production tick data read in place, read-only, `nice 19`.
+- [x] Result: no variant beats PX01. PX01 unchanged (Dev 56d310fd, not deployed).
+- Config/migration: none.
+
 <!-- PX01 -->
 ## PX01 the profit lock (2026-12-15, Dev; not deployed)
 
