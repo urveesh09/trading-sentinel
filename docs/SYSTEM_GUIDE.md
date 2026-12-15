@@ -1,3 +1,10 @@
+<!-- CQ01-DEPLOY -->
+## CQ01 deployed to Production (2026-12-15 21:07 IST, PR #150, 08ef0c29)
+
+- The owner said to deploy the short check the same way as the profit lock. Release branch `codex/release-20261215-cq01` = evolve `b4fa9303` + the PX01 deploy docs and CQ01 commits. Release-tree suite: 6,649 passed, 4 skipped.
+- PR #150 merged as `08ef0c29`. Production was fast-forwarded and engine, gateway and agent were rebuilt with SENTINEL_RELEASE_SHA, then recreated; nginx restarted; `verify_deployment.py` exit 0 (receipt `release-receipts/08ef0c29.json`). In the engine: `PARTNER_WATCH_CHECK_SHORT_ENABLED` True, `odds(1.0, 1.75, 60)` = (0.299, 0.569). No errors in the logs. No backup (no stored-data change).
+- First live session: 2026-12-16. Judge the confidence from the evening scorecard's "Check confidence" line over 30+ checks.
+
 <!-- CQ01 -->
 ## CQ01: the short check (2026-12-15, Dev only, not deployed)
 
