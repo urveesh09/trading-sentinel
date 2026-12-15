@@ -1,3 +1,14 @@
+<!-- PX01 -->
+## PX01 the profit lock (2026-12-15, Dev; not deployed)
+
+- [x] Plan slice: NEXT_AGENT_PLAN "PX01". Behaviour: SYSTEM_GUIDE "PX01".
+- [x] Production evidence (read-only): partner_watch_trips and plan versions for 13 recorder days; tick recorder per-second bids read in place (no export); frozen rules in scratchpad `sx/FROZEN.md` before the holdout.
+- [x] Tests: `tests/test_partner_profit_lock.py` 8 passed (the shared `watch` fixture turns the lock off).
+- [x] Dev full suite (python-engine): 6,652 passed, 4 skipped, 0 failed (13 min 01 s).
+- [x] Atlas regenerated.
+- [ ] Deployment: owner's word.
+- Config/migration: `PARTNER_WATCH_PROFIT_LOCK_ENABLED` True; no migration.
+
 <!-- SV01 -->
 ## SV01 the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 

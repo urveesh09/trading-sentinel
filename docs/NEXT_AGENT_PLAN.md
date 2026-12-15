@@ -1,3 +1,13 @@
+<!-- PX01 -->
+## Plan slice PX01: the profit lock (2026-12-15, Dev)
+
+- **Problem:** trades that rose were held until they fell to their stop (Dec 15: 6 trades rose 8%+ and closed at a loss; over 13 days, 72 did). The owner wants Sentinel to tell the partner to sell when a trade has had its run.
+- **Files/contracts:** new `partner_profit_lock.py` (`Lock`, `update`, `armed`, `sell_line`, `due`, `text`); `partner_watch.py` (`_lock_on`, `_check_locks`, `_lock_seed`, `_lock_job`, `_b_lock`, kind `LOCK` in LIFETIME_SEC/PRIORITY/_BUILDERS, `_State.locks`/`lock_task`); `config.py` `PARTNER_WATCH_PROFIT_LOCK_ENABLED`. No migration.
+- **Acceptance checks:** `tests/test_partner_profit_lock.py` (8: peak, arming at 8%, the 30% line once, never armed, text, end to end once in the watch, off, peak back after a restart); parity replay of Dec 15 (76/76); the frozen holdout (scratchpad `sx/FROZEN.md`); Dev full suite.
+- **Rollout:** Dev commit and push; Production on the owner's word. Judge it forward: count the LOCK messages followed or not, and the result against the partner's own exit (evidence in the message context).
+- **Rollback:** setting False, or revert.
+- **Remaining:** a forward record (~20 sessions); whether to quiet it on a strong trend day (not tuned now: 4 holdout days); the 5 s quote read adds one quote call per tick while a trade is open.
+
 <!-- SV01 -->
 ## Plan slice SV01: the check's "Sentinel's rules" block (2026-12-14, DEPLOYED Dec 14 by PR #148, Production `bfb2ba11`)
 
