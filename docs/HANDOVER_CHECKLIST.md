@@ -1,3 +1,18 @@
+<!-- CQ01 -->
+## CQ01 short check (2026-12-15, Dev only; not deployed)
+
+- [x] `partner_check_short.py` + wiring; flag `PARTNER_WATCH_CHECK_SHORT_ENABLED` (default True); "more" gives the full check.
+- [x] Study and scripts: `docs/research/partner/2026-12-15-check-confidence/` (read-only Breeze history).
+- [x] Tests: `tests/test_partner_check_short.py` 14 passed; check-related files 278 passed; full suite 6,666 passed, 4 skipped.
+- Config/migration: one new flag; no tables (confidence kept in the CHECK message context).
+
+<!-- PX01-DEPLOY -->
+## PX01 deployed to Production (2026-12-15 19:32 IST, PR #149, b4fa9303)
+
+- The owner said to put the simple profit lock in Production. Release branch `codex/release-20261215-px01` = evolve `bfb2ba11` + the SV01 docs, PX01 and PX02 commits. Release-tree suite: 6,635 passed, 4 skipped.
+- PR #149 merged as `b4fa9303`. Production was fast-forwarded and engine, gateway and agent were rebuilt with SENTINEL_RELEASE_SHA, then recreated; nginx restarted; `verify_deployment.py` exit 0 (receipt `release-receipts/b4fa9303.json`). In the engine: `PARTNER_WATCH_PROFIT_LOCK_ENABLED` True, ARM 0.08, GIVE 0.30. No errors in the logs. No backup (no stored-data change).
+- First live session: 2026-12-16. Judge it forward from the LOCK messages' context.
+
 <!-- PX02 -->
 ## PX02 smarter-sell research (2026-12-15, research only; no runtime change)
 

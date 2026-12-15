@@ -1,3 +1,33 @@
+<!-- CQ01 -->
+## CQ01: the short check (2026-12-15, Dev only, not deployed)
+
+With `PARTNER_WATCH_CHECK_SHORT_ENABLED` (default True), a check replies in about 6 lines (`partner_check_short.py`, wired in `partner_watch._check_reply`):
+1. The option and price.
+2. 🎯 target · 🛑 stop (loss with charges, share of cash).
+3. 📐 the option's 30-minute range (HL01 band through delta).
+4. 📊 a measured confidence.
+5. ❓ why.
+6. 🤖 one Sentinel's-rules line (SV01).
+7. "Send more for the full check".
+
+About the confidence:
+- It is the share of NIFTY 2019–26 points where the future reached the target before the stop at these distances (frozen `ODDS` table: stop × target in ATR × minutes left). It is labelled GOOD/FAIR/LOW against this option's break-even share with charges (±3 in 100).
+- SENSEX: "not measured".
+- Reasons are measured items only: a loss within 10 min, cash share, a stop inside noise, expiry time value, costs ≥ 15% of the gain, delta under 0.25, minutes left.
+
+How the rest works:
+- The full check is kept in the message context (`full`); "more" (now also without the coach) returns it when the latest sent check came after the latest buy's plan (`_last_full_check`).
+- Each check keeps `confidence` in its context. The owner's evening scorecard adds "Check confidence" (`partner_market_lines.score_confidence`: target/stop/neither on stored 5-min future bars).
+- Any error falls back to the full check. Tests default the flag off (`tests/conftest.py`); its own tests are in `tests/test_partner_check_short.py`.
+- Study: `docs/research/partner/2026-12-15-check-confidence/`.
+
+<!-- PX01-DEPLOY -->
+## PX01 deployed to Production (2026-12-15 19:32 IST, PR #149, b4fa9303)
+
+- The owner said to put the simple profit lock in Production. Release branch `codex/release-20261215-px01` = evolve `bfb2ba11` + the SV01 docs, PX01 and PX02 commits. Release-tree suite: 6,635 passed, 4 skipped.
+- PR #149 merged as `b4fa9303`. Production was fast-forwarded and engine, gateway and agent were rebuilt with SENTINEL_RELEASE_SHA, then recreated; nginx restarted; `verify_deployment.py` exit 0 (receipt `release-receipts/b4fa9303.json`). In the engine: `PARTNER_WATCH_PROFIT_LOCK_ENABLED` True, ARM 0.08, GIVE 0.30. No errors in the logs. No backup (no stored-data change).
+- First live session: 2026-12-16. Judge it forward from the LOCK messages' context.
+
 <!-- PX02 -->
 ## PX02: "smarter" sell research, no change to PX01 (2026-12-15, research only)
 
