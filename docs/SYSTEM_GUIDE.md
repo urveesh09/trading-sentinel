@@ -1,3 +1,8 @@
+<!-- PX02 -->
+## PX02: "smarter" sell research, no change to PX01 (2026-12-15, research only)
+
+The owner asked for a smarter sell that does not sell early. No variant tested did better than PX01 (8% / 30%) on the partner's trades; PX01 stays as built. The variants were: a noise-aware line, a trend-aware giveback, momentum confirmation, break-even only, a LightGBM "sell now vs hold" model, sell-half, and an arm/give grid. Selling later lost money on most days. Record, numbers and scripts: `docs/research/partner/2026-12-15-profit-lock/README.md`.
+
 <!-- PX01 -->
 ## PX01: the profit lock, one SELL message per trade after a rise and a giveback (2026-12-15, Dev; not deployed)
 
