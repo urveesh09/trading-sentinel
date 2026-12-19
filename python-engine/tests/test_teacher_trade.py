@@ -353,7 +353,7 @@ def test_rules_from_env():
     assert (r.pre_trail_arm, r.pre_trail) == (Amount(D(50), True), Amount(D(4)))
     assert r.entry_wait == timedelta(minutes=30) and r.square_off.hour == 15 and r.max_open == 2
     assert r.target_lock == D("2.5") and r.early_stop.hour == 14
-    assert TradeRules.from_env({}.get) == TradeRules(strategy="gsafe_smarter")   # the owner's choice, 20 Dec
+    assert TradeRules.from_env({}.get) == TradeRules(strategy="gsafe_smarter")   # the owner's choice, 19 Dec
     assert TradeRules.from_env({"TE_STRATEGY": "classic"}.get) == TradeRules()
     assert TradeRules.from_env({"TE_PRE_TRAIL_ARM": "off"}.get).pre_trail_arm is None
 
@@ -399,7 +399,7 @@ def test_rules_module_stays_pure():
         assert banned not in src
 
 
-# ---------------------------------------------------------------- gsafe_smarter (owner's choice, 20 Dec 2026)
+# ---------------------------------------------------------------- gsafe_smarter (owner's choice, 19 Dec 2026)
 SMART = TradeRules(strategy="gsafe_smarter")
 SL = lv(95, 95, [110, 130], 80)          # band 95-100, chase cap min(95 + 15/2, 108) = 102.5
 
@@ -478,7 +478,7 @@ def test_smarter_snapshot_keeps_chase_cost_and_peak():
     for k in ("band_high", "cost", "chased"):
         old.pop(k)
     again = TT(SL, SMART, T0)
-    again.restore(old)                                               # saved before 20 Dec: defaults
+    again.restore(old)                                               # saved before 19 Dec: defaults
     assert (again.band_high, again.cost, again.chased) == (D(100), D(0), False)
 
 

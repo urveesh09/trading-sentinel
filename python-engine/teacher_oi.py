@@ -1,4 +1,4 @@
-"""Teacher Execution: open interest around a called option (gsafe_smarter, 20 Dec 2026).
+"""Teacher Execution: open interest around a called option (gsafe_smarter, 19 Dec 2026).
 
 The research signal (docs/teacher-execution/RESEARCH.md, Rounds 5-6), unchanged:
   * every 5 s (IST clock grid) the open interest of each watched option is sampled from its latest

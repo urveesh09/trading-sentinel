@@ -1,4 +1,4 @@
-# Teacher Execution: resume here (written 18 Dec 2026, updated 20 Dec: strategy G-safe-Smarter)
+# Teacher Execution: resume here (written 18 Dec 2026, updated 19 Dec: strategy G-safe-Smarter)
 
 [Teacher Execution research and decisions](RESEARCH.md) covers the six-day replay, experimental stops and next tests. Update it after each research round.
 
@@ -27,11 +27,13 @@ Read this first, then [STATUS.md](STATUS.md) for the history and [NEXT_PHASE.md]
 - `5fcd9a2a` (19 Dec): the eleventh-audit fixes (the by-id check before a sell compares every quantity, so a sell by hand made larger blocks it; the last check before any sell order also checks the call's own holding from the same read and re-reads the list at the end; ownership and outside-sale prices worked out per execution from Zerodha's trade book, and nothing sold or bought while it is incomplete; a harder random suite with others acting between the trader's reads); see STATUS "Eleventh audit fixes"
 - 19 Dec: the twelfth-audit fixes (a buy waits until the last read before it shows every other trade's finished orders booked, on every option, and the loss limit is checked again; orders and the trade book checked both ways, with an unexplained execution blocking every ownership-dependent action; brokerage once per order; random days judged by an independent model of the fake's executions, the harder ones on two options with a ₹300 limit); see STATUS "Twelfth audit fixes"
 
-- 20 Dec: **strategy G-safe-Smarter** (`TE_STRATEGY`, default `gsafe_smarter`; `classic` rolls back). See "The strategy" below and STATUS "G-safe-Smarter"
+- 19 Dec: **strategy G-safe-Smarter** (`TE_STRATEGY`, default `gsafe_smarter`; `classic` rolls back). See "The strategy" below and STATUS "G-safe-Smarter"
 
 **Tests.** 381 teacher tests pass: `winvenv\Scripts\python.exe -m pytest tests/test_teacher_trade.py tests/test_teacher_service.py tests/test_teacher_execution.py tests/test_teacher_trader.py`.
 
 **Committing shared files.** `docs/SYSTEM_GUIDE.md`, `NEXT_AGENT_PLAN.md`, `HANDOVER_CHECKLIST.md` and `.gitignore` also hold other agents' uncommitted edits. Never `git add` them whole: stage only the Teacher parts with `git hash-object -w --stdin` + `git update-index --cacheinfo`.
+
+**Production since 19 Dec 22:08 IST.** The Teacher stack was released to Production through GitHub (PR #151, merge `915e819a`; PR #152, `044b85f0`, keeps `*.session` and `data/teacher_*` out of engine images). Both Windows tasks now run from `C:\Users\Urveesh\Desktop\Production_Trading-sentinel\python-engine` with its own `winvenv` (Python 3.11.9, httpx 0.27.0, websockets 12.0, Telethon 1.46.0). The Teacher keys (`TEACHER_*`, `TE_MODE`, `TE_PAPER_WALLET`, `TE_STRATEGY`) were added at the owner's request to Production's `python-engine\.env` (backup `.env.bak-20261220`). The data files (session, `teacher_execution.db`, `teacher_trader.db`, logs, instrument lists) were copied there with both tasks stopped. Dev's copy of the session was moved to `C:\Users\Urveesh\sentinel-operations\backups\teacher-session-20261220\`, so a Dev reader cannot share the login. **Change Dev, release through GitHub, then pull in Production and run `scripts\teacher_trader_task.ps1 remove` + `install` from the Production folder.** Paths below that say `python-engine\...` now mean Production's.
 
 **Live on this PC.**
 
@@ -43,7 +45,7 @@ Read this first, then [STATUS.md](STATUS.md) for the history and [NEXT_PHASE.md]
 
 **No money: skip.** When the free money (paper wallet, or Zerodha's free cash) cannot pay for the lot at the buy moment, the call is skipped and the group is told ("💸 Skipped …").
 
-## The strategy (owner's decision 20 Dec): G-safe-Smarter
+## The strategy (owner's decision 19 Dec): G-safe-Smarter
 
 Chosen after research Rounds 4-6 ([RESEARCH.md](RESEARCH.md)); it replaces the band, profit lock, target lock and trail rows of the table below (`TE_STRATEGY=classic` brings them back, no code change). Everything else in the table still applies: teacher SL with the +5/+10 bump as the hard stop, max 2 open, 15:00/15:15, the 14:30 expiry-day rule, the Rs 5,000 day loss limit, teacher exits, "no money: skip".
 
@@ -98,7 +100,7 @@ Chosen after research Rounds 4-6 ([RESEARCH.md](RESEARCH.md)); it replaces the b
    - before 09:15, run `teacher_trader.py check`
    - watch `teacher_trader.log` and the group
    - compare each paper trade with the channel and the option's real prices
-5. **Switching to real** is the owner's decision after reviewing the paper days: set `TE_MODE=real`, then run `teacher_trader_task.ps1 remove` and `install`. Before the first real day, run `check` (it must say "static-IP order route: set" and show the free cash).
+5. **Switching to real** is the owner's decision after reviewing the paper days: set `TE_MODE=real` in **Production's** `python-engine\.env`, then run Production's `scripts\teacher_trader_task.ps1 remove` and `install`. Before the first real day, run `check` (it must say "static-IP order route: set" and show the free cash).
 6. Later:
    - Decide on the near-target trail after a paper shadow.
    - Decide whether approvals should survive restarts.

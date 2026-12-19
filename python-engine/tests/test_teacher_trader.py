@@ -4005,7 +4005,7 @@ def test_real_one_order_filled_in_parts_pays_brokerage_once(tmp_path):
     assert live.net == _paper_net(98, 20)
 
 
-# ---------------------------------------------------------------- gsafe_smarter in the trader (20 Dec 2026)
+# ---------------------------------------------------------------- gsafe_smarter in the trader (19 Dec 2026)
 from teacher_oi import INDEX_TOKEN, OiBoard  # noqa: E402
 
 SMARTER = TradeRules(strategy="gsafe_smarter")
