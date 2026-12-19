@@ -279,7 +279,7 @@ teacher_userclient.py history --chat-id -1002614416699 --days 60 --out <file out
 
 The work is on the branch named in the commit that added this file. It is not merged and not deployed. Production is untouched.
 
-## G-safe-Smarter (20 Dec 2026)
+## G-safe-Smarter (19 Dec 2026)
 
 The owner chose the strategy G-safe-Smarter from research Rounds 4-6 (RESEARCH.md) and asked for it to replace the classic rules in both paper and real mode.
 

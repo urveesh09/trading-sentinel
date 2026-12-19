@@ -29,7 +29,7 @@ Owner rules
   * The teacher's own exit / cancel for a call (teacher_exit): the runner asks the
     owner and acts on the answer, or after the timeout; this object only executes.
 
-Strategy (TE_STRATEGY, 20 Dec 2026): "gsafe_smarter" (the default when the trader reads .env)
+Strategy (TE_STRATEGY, 19 Dec 2026): "gsafe_smarter" (the default when the trader reads .env)
 replaces the band, lock, target and trail rules above with the owner's chosen research rules
 (docs/teacher-execution/RESEARCH.md, Round 6):
   * Entry (CH): a price above the band is not ignored. If the ask is at most halfway from the top
@@ -192,7 +192,7 @@ class TradeRules:
     @classmethod
     def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
         """Read TE_* settings; anything unset keeps its default, except TE_STRATEGY, which is
-        gsafe_smarter when unset (the owner's choice of 20 Dec 2026; "classic" rolls back)."""
+        gsafe_smarter when unset (the owner's choice of 19 Dec 2026; "classic" rolls back)."""
         kw = {"strategy": GSAFE_SMARTER}
 
         def take(name, key, conv):
