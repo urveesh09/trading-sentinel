@@ -1,3 +1,9 @@
+## Pinnacle-G | 20 December 2026
+
+Implement the saved sized variant in teacher_trade, teacher_oi and teacher_trader with the same decision before either broker. Keep existing exits, limits and mode selection. Support a task-specific strategy pin and a matching check. Verify all Teacher tests, boundary conditions, simulated orders in both modes and the archived 60-run comparison. Release through GitHub and fast-forward Production, then restart only the trader with the paper setting. Roll back the task to gsafe_smarter. No schema migration.
+
+Dev verification at base f95ffb65 included 402 passing Teacher tests, including simulated Kite orders. The 60 archived comparisons matched every reference trade and 782 fill checks passed. The replay supplied aggregate OI and completed index prices. It cannot establish live execution or first-message accuracy. No real order was submitted during verification. After merge confirm the scheduled pin and one paper trader, then check a fresh Kite login and live feed on the first market day.
+
 <!-- CQ01 -->
 ## Plan slice CQ01: the short check with a measured confidence (2026-12-15, Dev)
 

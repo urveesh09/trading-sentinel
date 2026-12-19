@@ -33,3 +33,23 @@ def test_log_rotation(tmp_path):
     log.write_bytes(b"x" * (ts.LOG_MAX_BYTES + 1))
     ts.rotate(log)
     assert not log.exists() and (tmp_path / "r.log.1").exists()
+
+
+def test_task_strategy_only_overrides_child_strategy(monkeypatch, tmp_path):
+    import os
+    import pytest
+    monkeypatch.setitem(ts.LOGS, "trader", tmp_path / "task.log")
+    monkeypatch.setenv("TE_STRATEGY", "gsafe_smarter")
+    monkeypatch.setenv("TE_MODE", "paper")
+    class Done(Exception):
+        pass
+    def call(cmd, **kw):
+        assert kw["env"]["TE_STRATEGY"] == "pinnacle_g"
+        assert kw["env"]["TE_MODE"] == "paper"
+        raise Done
+    monkeypatch.setattr(ts.subprocess, "call", call)
+    with pytest.raises(Done):
+        ts.serve(None, False, "trader", "pinnacle_g")
+    assert os.environ["TE_STRATEGY"] == "gsafe_smarter"
+    with pytest.raises(SystemExit):
+        ts.main(["--program", "trader", "--strategy", "unknown"])

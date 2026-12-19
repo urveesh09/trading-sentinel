@@ -79,10 +79,12 @@ def trader_command() -> list:
     return [str(child_python()), "-u", str(ENGINE_DIR / "teacher_trader.py"), "run"]
 
 
-def serve(chat_id: int, store_text: bool, program: str = "reader") -> None:
+def serve(chat_id: int, store_text: bool, program: str = "reader", strategy: str | None = None) -> None:
     log, name = LOGS[program], NAMES[program]
     log.parent.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    if program == "trader" and strategy:
+        env["TE_STRATEGY"] = strategy  # scope the task override to the trader child
     flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     delay, last_notice = 0.0, 0.0
     while True:
@@ -110,12 +112,17 @@ def main(argv=None) -> int:
     ap.add_argument("--program", choices=["reader", "trader"], default="reader")
     ap.add_argument("--chat-id", type=int)
     ap.add_argument("--store-text", action="store_true")
+    ap.add_argument("--strategy", help="Pin only the trader strategy. TE_MODE still comes from settings.")
     args = ap.parse_args(argv)
+    if args.strategy is not None:
+        from teacher_trade import STRATEGIES
+        if args.program != "trader" or args.strategy not in STRATEGIES:
+            ap.error("--strategy requires --program trader and a supported strategy")
     if args.program == "reader" and args.chat_id is None:
         ap.error("--chat-id is required for the reader")
     lock = "teacher_service" if args.program == "reader" else "teacher_trader_service"
     with single_instance(ENGINE_DIR / "data" / lock):                  # one supervisor each
-        serve(args.chat_id, args.store_text, args.program)
+        serve(args.chat_id, args.store_text, args.program, args.strategy)
     return 0
 
 

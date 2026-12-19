@@ -43,6 +43,8 @@ replaces the band, lock, target and trail rules above with the owner's chosen re
   * Size and the day's give-back rule are applied by the trader (second lot on favourable OI,
     none right after a loss; after the day gives back half of a gain of TE_GIVEBACK_ARM or more,
     each new call is bought only if OI favours it). The book keeps the facts they need.
+"pinnacle_g" adds the index entry filter, two exceptions and the selective one-lot
+cap to gsafe_smarter. See teacher_oi.py for the exact decision.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -63,7 +65,8 @@ from typing import Callable, Optional
 
 IST = timezone(timedelta(hours=5, minutes=30))
 CLASSIC, GSAFE_SMARTER = "classic", "gsafe_smarter"
-STRATEGIES = (CLASSIC, GSAFE_SMARTER)
+PINNACLE_G = "pinnacle_g"
+STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G)
 MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
 
 WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED = (
@@ -177,6 +180,8 @@ class TradeRules:
             raise ValueError("TE_SQUARE_OFF must be after TE_ENTRY_CUTOFF")
         if self.tick <= 0:
             raise ValueError("tick must be positive")
+        if self.strategy == PINNACLE_G and self.lots != 1:
+            raise ValueError("pinnacle_g requires TE_LOTS=1 (the second lot is conditional)")
         if self.strategy not in STRATEGIES:
             raise ValueError(f"TE_STRATEGY must be one of {', '.join(STRATEGIES)}, got {self.strategy!r}")
         if self.giveback_arm <= 0 or not 0 < self.giveback_keep < 1:
@@ -187,7 +192,7 @@ class TradeRules:
 
     @property
     def smarter(self) -> bool:
-        return self.strategy == GSAFE_SMARTER
+        return self.strategy in (GSAFE_SMARTER, PINNACLE_G)
 
     @classmethod
     def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
