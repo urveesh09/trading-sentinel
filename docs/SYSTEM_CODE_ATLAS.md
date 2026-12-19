@@ -2988,6 +2988,96 @@ Top-level declarations: `SwingReplayConfig` (line 53), `_chandelier_multiple` (l
 
 Engine dependencies: `config`, `daily_portfolio`, `research_daily_decision_replay`
 
+## `python-engine/teacher_bot.py`
+
+Teacher Execution group bot (TEACHER_BOT_TOKEN): notices and Exit / Keep buttons. It posts only to the one group in TEACHER_CHAT_ID (the owner, the partner and the bot) and only accepts button presses from that group. It is a separate bot from Sentinel's, because Production's gateway already polls the Sentinel bot and two pollers on one bot token break each other. python teacher_bot.py find-chat # after adding the bot to the group and sending a message python teacher_bot.py test # posts one test message to TEACHER_CHAT_ID Errors are reported by class name only: a request URL carries the bot token.
+
+Top-level declarations: `TeacherBot` (line 27), `settings` (line 89), `_find_chat` (line 95), `_test` (line 113), `main` (line 123)
+
+## `python-engine/teacher_broker.py`
+
+Teacher Execution brokers: paper (a Rs 15,000 wallet, live prices) and real (the owner's Kite). Both take the same calls from the trader: funds(contract) money free for a new buy (real: that read must show the option free too) holds_other(contract) real: the account already holds this option, or a buy order for it is still working (never mix, never a second buy) buy(...) a limit buy; returns what filled (0 = nothing) protect / move_protect the stop: real places a stop-loss order at Zerodha as a safety net (it also triggers if this PC stops); paper keeps none stop_order_fill(...) real: has Zerodha's stop order sold the position? stop_check(...) real: is the stop order working, sold, or gone (
+
+Top-level declarations: `side_charges` (line 76), `order_tag` (line 88), `tag_prefix` (line 96), `BrokerError` (line 100), `OrderUnclear` (line 104), `AlreadyHeld` (line 108), `OrderBlocked` (line 112), `MemoryPending` (line 117), `Fill` (line 177), `StopState` (line 219), `CallView` (line 235), `held_by_orders` (line 251), `_pending` (line 274), `_fill_order` (line 284), `_key` (line 292), `needs_fills` (line 296), `unexplained` (line 317), `attach_fills` (line 345), `unknown_owners` (line 374), `traded` (line 380), `ownership` (line 385), `order_ids` (line 449), `PaperBroker` (line 455), `RealSettings` (line 524), `KiteBroker` (line 536)
+
+Engine dependencies: `teacher_kite`, `teacher_trade`
+
+## `python-engine/teacher_kite.py`
+
+Teacher Execution: Kite access for the trader (owner's account). Read-only towards Production: the API key, the static-IP order proxy and the read relay come from Production's .env files, and today's access token from the Production engine container's /data/kite_token.json. Nothing is ever written there. * KiteRest - margins, positions, orders, order history, place / modify / cancel, instrument lists. Orders leave through the static-IP proxy only. * Instruments - the exact option (NFO for NIFTY, BFO for SENSEX): symbol, token, lot size, tick size and real expiry. * TickFeed - the trader's own Kite WebSocket (full mode: last price, best bid and ask) for only the options being traded. Secrets
+
+Top-level declarations: `KiteError` (line 52), `read_env_file` (line 62), `KiteConfig` (line 79), `load_token` (line 90), `load_config` (line 108), `latest_state` (line 124), `KiteRest` (line 134), `_finite` (line 244), `own_uncommitted_cash` (line 253), `broker_quantity` (line 298), `Contract` (line 316), `Instruments` (line 331), `split_frame` (line 414), `_u32` (line 432), `decode_quote` (line 436), `TickFeed` (line 455)
+
+Engine dependencies: `teacher_trade`
+
+## `python-engine/teacher_observer.py`
+
+Teacher Execution, phase 2: observe-only call ledger. Takes channel events (new post, edit, delete), interprets each with teacher_parser, links follow-ups to calls and records everything in a durable SQLite ledger. Its only output is an interpretation per event and, for a complete and admissible entry, one OBSERVE_ENTRY row per call revision. It has no broker access and places no orders; nothing here imports broker code. Guarantees (tested in tests/test_teacher_execution.py): - the same delivery processed twice changes nothing the second time; - commentary, updates, exits and noise never create an entry action; - an edit, a re-entry, a stale or out-of-window post, an ambiguous reference or a
+
+Top-level declarations: `TeacherPolicy` (line 101), `ChannelEvent` (line 126), `Outcome` (line 151), `_sha` (line 161), `_uniq` (line 165), `TeacherObserver` (line 169), `event_from_json` (line 451), `replay` (line 463), `main` (line 492)
+
+Engine dependencies: `teacher_parser`
+
+Declared tables: `te_actions`, `te_anomalies`, `te_calls`, `te_events`, `te_interpretations`, `te_message_links`, `te_state`
+
+## `python-engine/teacher_oi.py`
+
+Teacher Execution: open interest around a called option (gsafe_smarter, 19 Dec 2026). The research signal (docs/teacher-execution/RESEARCH.md, Rounds 5-6), unchanged: * every 5 s (IST clock grid) the open interest of each watched option is sampled from its latest tick, if that tick is at most 30 s old; * for a call on strike K, CE = the sum over K-2..K+2 strikes of the CE open interest, PE the same for puts (all ten must be sampled, both sums non-zero); * the put/call ratio PE/CE now against 180 s before: rising favours a CE (+1), falling favours a PE (+1); the opposite is -1; anything missing is 0 (unknown). Pure: ticks and clock times in, a direction out. The trader feeds it from the Kite
+
+Top-level declarations: `_sec` (line 29), `EntryDecision` (line 34), `IndexHistory` (line 40), `OiBoard` (line 97)
+
+Engine dependencies: `teacher_trade`
+
+## `python-engine/teacher_parser.py`
+
+Teacher Execution, phase 2: read one channel post into explicit fields. Pure and deterministic: text and trading day in, ParsedMessage out. No I/O, no clock, no broker and no AI. Design rule: a post becomes a complete entry only when every field is explicit and consistent and every word in it is accounted for. Anything else carries a reason and is held, never guessed. See docs/teacher-execution/README.md for the contract this implements.
+
+Top-level declarations: `ContractRef` (line 97), `ParsedMessage` (line 108), `_s` (line 151), `normalize` (line 155), `_num` (line 179), `_Scan` (line 186), `parse_message` (line 313), `_mentions` (line 353), `_entry` (line 362), `_resolve_expiry` (line 500)
+
+## `python-engine/teacher_service.py`
+
+Always-on runner for the teacher reader or trader (started by Windows Task Scheduler). --program reader (default): runs `teacher_userclient.py run` (watch-only), log data/teacher_reader.log. --program trader: runs `teacher_trader.py run` (paper or real by TE_MODE), log data/teacher_trader.log. The child runs with no window and is started again whenever it stops: after 1 minute, doubling up to 30 minutes while it keeps failing quickly (so a broken login never turns into a burst of connections). Install with scripts/teacher_reader_task.ps1 / scripts/teacher_trader_task.ps1.
+
+Top-level declarations: `next_delay` (line 33), `child_python` (line 39), `rotate` (line 46), `note` (line 51), `notify_owner` (line 56), `reader_command` (line 73), `trader_command` (line 78), `serve` (line 82), `main` (line 110)
+
+Engine dependencies: `teacher_trade`, `teacher_userclient`
+
+Related tests: `python-engine/tests/test_teacher_service.py`
+
+## `python-engine/teacher_telegram.py`
+
+Teacher Execution: Telegram Bot API listener (observe only). Feeds posts from ONE chat into teacher_observer and, when asked, replies to each post with how it was read. It never places an order and imports no broker code. It uses its own bot token (TEACHER_BOT_TOKEN), separate from the partner bot, so the two getUpdates consumers never steal each other's updates. The token is read from the environment or python-engine/.env and is never printed. A bot sees a group's messages only when it is an admin there (or privacy mode is off), and a channel's posts only when it is a channel admin. That suits a test chat the owner controls. Reading the teacher's channel without a bot admitted there needs a
+
+Top-level declarations: `log` (line 44), `read_setting` (line 48), `TelegramError` (line 64), `update_to_event` (line 71), `_price` (line 99), `describe` (line 103), `Listener` (line 127), `discover` (line 200), `main` (line 219)
+
+Engine dependencies: `teacher_parser`
+
+## `python-engine/teacher_trade.py`
+
+Teacher Execution trade rules: the owner's buy, stop and exit rules (18 Dec 2026). Pure and deterministic: quotes in, actions out. No broker, no I/O, no clock. Paper trading (phase 3) and real orders (phase 4) both drive this one object, so the rules are written and tested once. Prices are Decimal points of premium. Owner rules * One entry and one exit per call: no averaging, no partial exit, no re-entry, and no second trade on an option that is already being traded. * Size: TE_LOTS lots (default 1). * Buy only between the called price and TE_ENTRY_ABOVE (5) above it, never lower. Above that the call is ignored at once (a wrong message, or the move is gone); below it, wait for the price to r
+
+Top-level declarations: `_d` (line 79), `to_tick` (line 89), `Amount` (line 96), `_onoff` (line 117), `_hhmm` (line 126), `TradeRules` (line 132), `CallLevels` (line 246), `Quote` (line 271), `Action` (line 286), `depth_price` (line 292), `sized` (line 309), `_price` (line 318), `TeacherTrade` (line 325), `TeacherBook` (line 586)
+
+Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests/test_teacher_trader.py`
+
+## `python-engine/teacher_trader.py`
+
+Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
+
+Top-level declarations: `now_ist` (line 81), `_print_line` (line 85), `TraderSettings` (line 94), `contract_to_json` (line 163), `contract_from_json` (line 169), `levels_to_json` (line 175), `levels_from_json` (line 180), `Store` (line 185), `StorePending` (line 253), `Ledger` (line 330), `Live` (line 371), `Approval` (line 433), `classify` (line 442), `money` (line 457), `Trader` (line 464), `Runtime` (line 1918), `status_text` (line 2024), `check` (line 2031), `main` (line 2073)
+
+Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_oi`, `teacher_parser`, `teacher_trade`, `teacher_userclient`
+
+Related tests: `python-engine/tests/test_teacher_trader.py`
+
+Declared tables: `tt_journal`, `tt_kv`, `tt_pending`, `tt_seen`, `tt_trades`, `tt_working`
+
+## `python-engine/teacher_userclient.py`
+
+Teacher Execution: read one Telegram chat through the partner's own account. A user-account client (Telethon, MTProto) logged in as the partner sees every message the partner sees, including restricted channels, without anyone adding a bot. This module only READS that one chat: it never sends, forwards, reacts or marks anything in it, and it places no orders. Each post goes to teacher_observer; the reading is printed and, by default, sent to the owner's existing Sentinel bot chat (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, sendMessage only, so Sentinel's own update polling is untouched). Settings (environment or python-engine/.env; never printed): TEACHER_TG_API_ID, TEACHER_TG_API_HASH from my.t
+
+Top-level declarations: `_aware` (line 45), `message_to_event` (line 49), `Watcher` (line 70), `owner_notifier` (line 96), `single_instance` (line 115), `_client` (line 137), `cmd_login` (line 147), `cmd_chats` (line 155), `cmd_run` (line 170), `replay_history` (line 213), `format_history` (line 228), `cmd_history` (line 248), `main` (line 271), `_dispatch` (line 297)
+
 ## `python-engine/tick_recorder.py`
 
 [TR01 2026-11-13] Live tick recorder: every price change of the NIFTY and SENSEX option chains, with 5-level depth, from the owner's Kite websocket, kept on disk for research. Why: the minute archive (research_quote_collector) holds one REST snapshot a minute of ~11 strikes. A human scalper sees every change of the whole near-the-money chain; research can only learn from what was kept. The owner, Nov 13: "the system records those things, anything and everything that you want". What it records (one websocket connection, Kite's "full" mode: price, volumes, OI, 5 bids and 5 asks): - the indices NIFTY 50, SENSEX and INDIA VIX; - each index's front and next-month future; - options on the nearest

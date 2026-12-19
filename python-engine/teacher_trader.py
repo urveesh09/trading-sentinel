@@ -58,8 +58,8 @@ from teacher_kite import Contract, Instruments, KiteError, KiteRest, TickFeed, l
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           TradeRules, _d, depth_price, sized, to_tick)
-from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, OiBoard
+                           PINNACLE_G, TradeRules, _d, depth_price, sized, to_tick)
+from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
 ENGINE_DIR = Path(__file__).resolve().parent
 DATA = ENGINE_DIR / "data"
@@ -483,6 +483,7 @@ class Trader:
         self.unclear_asks: Dict[str, str] = {}    # open question id -> tag of the unclear order (the newest only)
         self.asked_at: Dict[str, float] = {}      # tag -> when the owner was last asked (delivered)
         self.report_next = 0.0                    # the day's report: earliest next try (if not delivered)
+        self.index_history = IndexHistory()
         self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
         self.chains: Dict[str, tuple] = {}        # underlying -> (day, expiry, {(strike, CE/PE): Contract})
         self.watched: set = set()                 # tokens watched for open interest (never unsubscribed)
@@ -945,6 +946,9 @@ class Trader:
         if self.rules.smarter:
             self.oi.sample(q.at)              # grid points before this tick first, then the tick
             self.oi.note(token, q.oi, q.at)
+            if self.rules.strategy == PINNACLE_G and token in INDEX_TOKEN.values():
+                self.index_history.note(token, q.at, q.ltp)
+                return
         if self.broker is None:
             return
         for live in list(self.live.values()):
@@ -1542,14 +1546,28 @@ class Trader:
         qty, limit = live.planned_qty, a.price
         two, why_two = False, ""
         if self.rules.smarter and live.bought_qty == 0:
-            oi = self.oi_signal(live, q.at if q is not None else self.clock())
+            at = q.at if q is not None else self.clock()
+            oi = self.oi_signal(live, at)
+            decision = None
+            if self.rules.strategy == PINNACLE_G:
+                c = live.contract
+                early = oi == 0 and self.oi.early_support(self._legs(live), c.option_type, at)
+                decision = self.index_history.entry(c.underlying, c.option_type, at, oi, early)
+                self.log(f"Pinnacle-G {c.tradingsymbol} OI={oi} {decision.reason}", live.call_id)
+                if decision.skip:
+                    await self._give_up(live, "index_ran_without_oi")
+                    return
+                if decision.single and oi <= 0:
+                    why_two = f"1 lot: {decision.reason}"
             if self.book is not None and self.book.gave_back and oi <= 0:
                 await self._give_up(live, "today_gave_back_half_its_best_and_OI_does_not_favour_this_call")
                 return
             base = self.rules.lots * live.contract.lot_size
             qty = live.planned_qty = base
             if self.rules.second_lot and oi > 0:
-                if self.book is not None and self.book.last_loss:
+                if decision is not None and decision.single:
+                    why_two = f"1 lot: {decision.reason}"
+                elif self.book is not None and self.book.last_loss:
                     why_two = "1 lot: the last trade lost"
                 elif q is None or sized(q, 2 * base).ask is None or sized(q, 2 * base).ask > limit:
                     why_two = "1 lot: too little offered for 2 lots"

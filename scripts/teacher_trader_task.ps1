@@ -3,34 +3,89 @@
 #   powershell -File scripts\teacher_trader_task.ps1 status
 #   powershell -File scripts\teacher_trader_task.ps1 remove    # stops it and removes the task
 # Paper or real is decided by TE_MODE in python-engine\.env (paper when unset); after changing
-# it, run "remove" then "install" so the trader restarts with the new mode.
+# it, run "restart" to keep the task strategy. Use "check" to check that same strategy.
+# install -Strategy pinnacle_g pins the strategy independently of TE_MODE.
 # Runs as the logged-in user, with no window and no stored password. The log is
 # python-engine\data\teacher_trader.log. Keep the PC awake during market hours.
-param([ValidateSet("install", "remove", "status")][string]$Do = "status")
+param(
+    [ValidateSet("install", "remove", "status", "restart", "check")][string]$Do = "status",
+    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g")][string]$Strategy
+)
 $ErrorActionPreference = "Stop"
 $Name = "Teacher Trader"
 $Engine = Join-Path (Split-Path $PSScriptRoot -Parent) "python-engine"
 $Pyw = Join-Path $Engine "winvenv\Scripts\pythonw.exe"
 
-function Stop-Trader {
+# Use the actual registered task for the checkout guard, even if a caller shadows the cmdlet.
+$Existing = ScheduledTasks\Get-ScheduledTask -TaskName $Name -ErrorAction SilentlyContinue
+if ($Strategy) { $Strategy = $Strategy.ToLowerInvariant() }
+if ($Strategy -and $Do -ne "install") { throw "-Strategy is for install only" }
+if ($Existing -and $Do -ne "status") {
+    $action = @($Existing.Actions)[0]
+    if ($action.WorkingDirectory -ne $Engine) { throw "Teacher Trader belongs to a different checkout" }
+    if (-not $Strategy -and $action.Arguments -match '--strategy\s+(\w+)') {
+        $Strategy = $Matches[1]
+    }
+}
+
+function Get-TraderProcess {
     # Ending the task stops the supervisor; the trader child is stopped here.
     Get-CimInstance Win32_Process -Filter "Name like 'python%'" |
-        Where-Object { $_.CommandLine -match 'teacher_trader\.py" run|teacher_trader\.py run|--program trader' } |
-        ForEach-Object { Stop-Process -Id $_.ProcessId -Force -Confirm:$false }
+        Where-Object {
+            $_.CommandLine -like "*$Engine\teacher_trader.py* run*" -or
+            $_.CommandLine -like "*$Engine\teacher_service.py* --program trader*"
+        }
+}
+
+function Stop-Trader {
+    for ($i = 0; $i -lt 10; $i++) {
+        $workers = @(Get-TraderProcess)
+        if (-not $workers.Count) { return }
+        $workers | ForEach-Object {
+            Stop-Process -Id $_.ProcessId -Force -Confirm:$false -ErrorAction SilentlyContinue
+        }
+        Start-Sleep -Milliseconds 250
+    }
+    if (Get-TraderProcess) { throw "Teacher Trader is still running" }
 }
 
 switch ($Do) {
+    "check" {
+        $saved = $env:TE_STRATEGY
+        try {
+            if ($Strategy) { $env:TE_STRATEGY = $Strategy }
+            & (Join-Path $Engine "winvenv\Scripts\python.exe") (Join-Path $Engine "teacher_trader.py") check
+            $result = $LASTEXITCODE
+        } finally { $env:TE_STRATEGY = $saved }
+        exit $result
+    }
+    "restart" {
+        if (-not $Existing) { throw "Teacher Trader is not installed" }
+        Stop-ScheduledTask -TaskName $Name
+        Stop-Trader
+        Start-ScheduledTask -TaskName $Name
+    }
     "install" {
         if (-not (Test-Path $Pyw)) { throw "missing $Pyw" }
+        $pin = if ($Strategy) { " --strategy $Strategy" } else { "" }
         $action = New-ScheduledTaskAction -Execute $Pyw -WorkingDirectory $Engine `
-            -Argument "`"$Engine\teacher_service.py`" --program trader"
+            -Argument "`"$Engine\teacher_service.py`" --program trader$pin"
+        if ($Existing) {
+            $current = ScheduledTasks\Get-ScheduledTask -TaskName $Name -ErrorAction Stop
+            if ($current.Actions.WorkingDirectory -ne $Engine) { throw "Teacher Trader checkout changed" }
+            Set-ScheduledTask -TaskName $Name -Action $action | Out-Null
+            Stop-ScheduledTask -TaskName $Name
+            Stop-Trader
+            Start-ScheduledTask -TaskName $Name
+            "updated and started: $Name$pin"
+            break
+        }
         $trigger = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
         $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
             -ExecutionTimeLimit ([TimeSpan]::Zero) -RestartCount 999 -RestartInterval (New-TimeSpan -Minutes 1) `
             -MultipleInstances IgnoreNew -StartWhenAvailable
         Register-ScheduledTask -TaskName $Name -Action $action -Trigger $trigger -Settings $settings `
-            -Description "Trades the teacher's admitted calls by the owner's rules (TE_MODE paper or real)." `
-            -Force | Out-Null
+            -Description "Trades the teacher's admitted calls by the owner's rules (TE_MODE paper or real)." | Out-Null
         Start-ScheduledTask -TaskName $Name
         "installed and started: $Name"
     }
@@ -45,7 +100,7 @@ switch ($Do) {
     "status" {
         $t = Get-ScheduledTask -TaskName $Name -ErrorAction SilentlyContinue
         if (-not $t) { "not installed"; break }
-        "$Name : $($t.State)"
+        "$Name : $($t.State) $($t.Actions.Arguments)"
         Get-CimInstance Win32_Process -Filter "Name like 'python%'" |
             Where-Object { $_.CommandLine -match 'teacher_trader\.py|--program trader' } |
             ForEach-Object { "  pid $($_.ProcessId): $(($_.CommandLine -split 'python-engine\\')[-1])" }

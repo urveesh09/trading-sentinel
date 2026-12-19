@@ -1,3 +1,14 @@
+## Teacher Execution | Pinnacle-G | 20 December 2026
+
+Pinnacle-G (`pinnacle_g`) implements the saved three improvements on top of G-safe-Smarter. Paper and real use the same entry and sizing logic before the broker. Mode remains independently selected by `TE_MODE`. No database migration. The production release target is paper.
+
+- At the proposed purchase, compare the last completed index second to the exact second one minute earlier. For calls a rise is favorable, for puts a fall. Skip when the move is favorable and the three-minute OI signal is adverse or neutral. If either exact second is absent, this filter passes.
+- Two exceptions allow a single lot subject to existing checks. One-minute OI may support entry when the three-minute history is absent. Flat three-minute OI does not count as missing. Alternatively the signed three-minute index move can still be adverse. The existing day give-back gate still requires favorable three-minute OI.
+- Even with favorable OI, cap at one lot when the signed three-minute index move is nonnegative and strictly below one quarter of the total distance traveled. Use 13 samples 15 seconds apart with at most three seconds of backward fill. Missing path data or zero distance adds no cap. Intraday history starts empty after a restart.
+- The adjusted teacher stop, adverse OI exit, trailing floor, expiry and close rules, slot limit, cash check and day loss lock remain unchanged. A second lot also requires sufficient depth and cash and no immediately preceding booked loss.
+
+Run from the Production checkout after GitHub promotion. `scripts\teacher_trader_task.ps1 install -Strategy pinnacle_g` pins the scheduled child strategy independently of the local environment file. Use `scripts\teacher_trader_task.ps1 check` for matching read-only readiness and `scripts\teacher_trader_task.ps1 status` for the action and log. A standalone Python command uses its own environment. Use `scripts\teacher_trader_task.ps1 restart` after an authorized mode change to retain the pin. Removing the task discards the pin. For strategy rollback use `scripts\teacher_trader_task.ps1 install -Strategy gsafe_smarter`. Changing strategy never switches trading mode.
+
 <!-- CQ01 -->
 ## CQ01: the short check (2026-12-15, Dev only, not deployed)
 

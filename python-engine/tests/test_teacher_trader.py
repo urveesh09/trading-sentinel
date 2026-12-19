@@ -4209,3 +4209,120 @@ def test_decode_quote_reads_open_interest_and_five_levels():
     token, q = tk.decode_quote(bytes(p), T0)
     assert token == TOKEN << 8 | 2 and q.oi == 123456 and q.bid == D("96.5") and q.ask == D(97)
     assert q.bids[4] == (325, D("96.3")) and q.asks[1] == (150, D("97.05")) and len(q.asks) == 5
+
+# Pinnacle-G uses identical entry decisions for the paper and Kite brokers.
+from teacher_oi import IndexHistory  # noqa: E402
+
+PINNACLE = TradeRules(strategy="pinnacle_g")
+
+
+def test_pinnacle_settings():
+    assert TradeRules.from_env({"TE_STRATEGY": "pinnacle_g"}.get) == PINNACLE
+    assert PINNACLE.smarter and SMARTER.smarter and not TradeRules().smarter
+    with pytest.raises(ValueError, match="TE_LOTS"):
+        TradeRules.from_env({"TE_STRATEGY": "pinnacle_g", "TE_LOTS": "2"}.get)
+
+
+@pytest.mark.parametrize("side,sign", [("CE", 1), ("PE", -1)])
+def test_pinnacle_exact_minute_and_reversal(side, sign):
+    h = IndexHistory()
+    def note(age, delta):
+        h.note(INDEX_TOKEN["NIFTY"], T0 - timedelta(seconds=age), D(25000 + sign * delta))
+    def entry(oi=-1, early=False):
+        return h.entry("NIFTY", side, T0, oi, early)
+    note(1, 5)
+    note(62, 0)
+    assert not entry().skip  # no exact 60-second pair
+    note(61, 0)
+    note(0, -10)  # never use the unfinished second
+    assert entry().skip
+    assert not entry(0, True).skip and entry(0, True).single
+    note(185, 10)
+    assert entry().skip
+    note(184, 10)
+    assert not entry().skip and entry().single  # reversal, oldest permitted point
+    note(181, 5)
+    assert entry().skip  # flat is not adverse
+    assert not h.entry("SENSEX", side, T0, -1, False).skip
+    assert not h.entry("NIFTY", side, T0 + timedelta(days=1), -1, False).skip
+
+
+@pytest.mark.parametrize("side,sign", [("CE", 1), ("PE", -1)])
+def test_pinnacle_strict_quarter_and_missing_data(side, sign):
+    h = IndexHistory()
+    def note(step, delta):
+        h.note(INDEX_TOKEN["SENSEX"], T0 - timedelta(seconds=181 - 15 * step), D(80000 + sign * delta))
+    def capped():
+        return h.entry("SENSEX", side, T0, 1, False).single
+    for j in range(13):
+        if j != 5:
+            note(j, 0)
+    assert not capped()
+    note(5, 3)
+    assert capped()  # travelled, ended flat
+    note(12, 2)
+    assert not capped()  # 2 / (3 + 3 + 2)
+    note(12, 1)
+    assert capped()
+    note(12, -1)
+    assert not capped()
+    note(5, 0)
+    note(12, 0)
+    assert not capped()
+
+
+def test_pinnacle_early_oi_requires_missing_history_and_all_legs():
+    board = OiBoard()
+    legs = {"CE": list(range(5)), "PE": list(range(5, 10))}
+    for age, put in [(180, 200), (60, 100), (0, 200)]:
+        stamp = T0 - timedelta(seconds=age)
+        for token in range(10):
+            board.note(token, 100 if token < 5 else put, stamp - timedelta(seconds=1))
+        board.sample(stamp)
+    assert board.direction(legs, "CE", T0) == 0
+    assert not board.early_support(legs, "CE", T0)  # flat three-minute signal
+    board.grid[0].pop(36000 - 180)
+    assert board.early_support(legs, "CE", T0)
+    assert not board.early_support(legs, "PE", T0)
+    board.grid[0].pop(36000 - 60)
+    assert not board.early_support(legs, "CE", T0)
+
+
+@pytest.mark.parametrize("mode", ["paper", "real"])
+@pytest.mark.parametrize("scenario,expected", [
+    ("skip", 0), ("early", 65), ("giveback", 0), ("reversal", 65),
+    ("choppy", 65), ("strong", 130), ("last_loss", 65),
+])
+def test_pinnacle_entry_through_both_brokers(tmp_path, mode, scenario, expected):
+    fake = FakeKite()
+    w = World(tmp_path, rules=PINNACLE, mode=mode, broker=_kb(fake) if mode == "real" else None)
+    w.post(1, CALL)
+    async def go():
+        await w.poll()
+        t = w.trader
+        t.book.last_loss = scenario == "last_loss"
+        t.book.gave_back = scenario == "giveback"
+        t.oi_signal = lambda *_: (1 if scenario in ("strong", "choppy", "last_loss")
+                                  else 0 if scenario in ("early", "giveback") else -1)
+        t.oi.early_support = lambda *_: True
+        for j in range(13):
+            v = 25000 + j
+            if scenario == "choppy" and j == 5:
+                v += 100
+            if scenario == "reversal" and j == 0:
+                v += 30
+            await t.on_quote(INDEX_TOKEN["NIFTY"], Quote(
+                w.now - timedelta(seconds=180 - 15 * j), D(v), None, None))
+        await depth_tick(w, 98, bids=[(130, 97)], asks=[(130, 98)])
+        live = w.live()
+        assert live.bought_qty == expected
+        if not expected:
+            assert live.trade.state == CANCELLED and not fake.placed
+            return
+        assert live.trade.stop == D(80)
+        if mode == "real":
+            assert fake.position == expected and fake.orders_[live.stop_order]["quantity"] == expected
+        w.now = T0.replace(hour=15, minute=15)
+        await depth_tick(w, 98, bids=[(130, 97)], asks=[(130, 98)], secs=0)
+        assert live.trade.state == CLOSED and live.sold_qty == expected and fake.position == 0
+    run(go())
