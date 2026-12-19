@@ -8,3 +8,8 @@ htmlcov/
 *.db
 *.db-*
 *.log
+# Teacher Execution runtime files: the partner-account Telegram session grants full account
+# access and must never enter an image; the rest is local state.
+*.session
+*.session-journal
+data/teacher_*
