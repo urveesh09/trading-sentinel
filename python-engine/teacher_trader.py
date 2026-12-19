@@ -1,0 +1,2077 @@
+"""Teacher Execution trader: trades the teacher's admitted calls by the owner's rules.
+
+  TE_MODE=paper   (default) live Kite prices, fills simulated at the ask / bid, a wallet that
+                  starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet
+                  is worked out from the saved trades (start + every trade's money in and out),
+                  so a restart at any point can never pay or charge a fill twice.
+  TE_MODE=real    real orders on the owner's Zerodha account (product MIS, limit orders only,
+                  a stop-loss order at Zerodha as a safety net). The money for a buy is the own
+                  free cash Zerodha shows that day (Sentinel's "no extra margin" rule).
+
+It reads the calls the watch-only reader admitted (data/teacher_execution.db, read only),
+runs one teacher_trade.TeacherTrade per call under one TeacherBook per day, gets prices from
+its own Kite WebSocket, and posts every step to the Teacher group (TEACHER_BOT_TOKEN /
+TEACHER_CHAT_ID), with Exit / Keep buttons for the teacher's exit messages:
+
+  * tagged (a Telegram reply) to a call we hold: ask; no answer in TE_APPROVAL_SEC (30 s): exit
+  * tagged to a call still waiting to buy: cancel it at once (no money in it)
+  * not tagged: ask; never exit on a timeout
+
+Real mode: every 5 s Zerodha's order list and position are the truth. Finished orders not yet
+counted are counted (late buys, also after the trade closed, stops that sold while the trader was
+down, sells whose reply was lost), a buy order still working for a call that is not buying is
+cancelled, and each option's stop orders are made to cover what Zerodha holds less what working
+sells will sell. The position and the order list are cross-checked: the stop order covers only
+what both agree on, is never cut on the word of one alone, and after any cancel both are read
+again before a new stop order is placed. A buy whose order never shows in Zerodha's list ends
+the call (never a second buy while the first may still fill). A trade still held at the report
+time (no live price to sell it) is booked at the last price seen, as an estimate; an earlier
+day's unbooked trade is booked at start (real: only once Zerodha shows nothing held).
+
+Other settings: TE_TRADING=off (no new trades; open ones are still managed), TE_CHANNEL_ID,
+and the TE_* trade rules of teacher_trade.TradeRules.
+
+  python teacher_trader.py run            # normally started by teacher_service.py --program trader
+  python teacher_trader.py status         # today's trades and the paper wallet
+  python teacher_trader.py check          # read-only: Kite login, order route, free cash, option list
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import json
+import re
+import secrets
+import sqlite3
+import sys
+import time as _time
+from dataclasses import dataclass, field
+from datetime import date, datetime, time, timedelta
+from decimal import Decimal
+from pathlib import Path
+from typing import Callable, Dict, Optional
+
+import teacher_telegram as tt
+from teacher_broker import (PAISA, AlreadyHeld, BrokerError, Fill, KiteBroker, PaperBroker, RealSettings,
+                            order_ids, order_tag, side_charges, tag_prefix)
+from teacher_kite import Contract, Instruments, KiteError, KiteRest, TickFeed, load_config
+from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
+from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
+                           SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
+                           TradeRules, _d, depth_price, sized, to_tick)
+from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, OiBoard
+
+ENGINE_DIR = Path(__file__).resolve().parent
+DATA = ENGINE_DIR / "data"
+LEDGER_DB = DATA / "teacher_execution.db"
+TRADER_DB = DATA / "teacher_trader.db"
+ZERO_HERO = -1002614416699
+
+CANCEL_WORDS = re.compile(r"\b(ignore|avoid|cancel|skip|don'?t buy|dont buy|do not buy|no entry)\b")
+EXIT_WORDS = re.compile(r"\b(exit|book|square off|sl hit)\b")
+NOTIFY_STOP_REASONS = ("stop", "stop_raised", "profit_lock")      # target_N is also announced
+UNTAGGED_ASK_SEC = 900                    # an untagged question stays open 15 min, then "kept"
+FRESH_QUOTE_SEC = 30                      # an older price is never used to sell (paper or real)
+UNCLEAR_BUY_SEC = 60                      # an unclear buy order is looked for this long, then the call ends
+UNCLEAR_ASK_SEC = 90                      # an order unclear this long: ask the owner to look in Zerodha
+MISMATCH_ALERT_SEC = 15                   # position and order list disagreeing this long: tell the owner
+OLD_ZERO_READS = 2                        # real: consistent "nothing held" reads (a minute apart) to book an old day
+
+
+def now_ist() -> datetime:
+    return datetime.now(IST)
+
+
+def _print_line(msg: str) -> None:
+    try:
+        print(f"{now_ist():%H:%M:%S} {msg}", flush=True)
+    except (OSError, ValueError):               # a log line must never stop the trader
+        pass
+
+
+# =============================================================================== settings
+@dataclass(frozen=True)
+class TraderSettings:
+    mode: str = "paper"
+    paper_wallet: Decimal = Decimal(15000)
+    trading: bool = True
+    approval_sec: int = 30
+    channel_id: int = ZERO_HERO
+    max_call_age_sec: int = 60            # a call first seen later than this is not traded
+    max_followup_age_sec: int = 300
+    buy_attempts: int = 3                 # marketable limit buys per call before giving up
+    repeat_calls: bool = True             # a new call on an option already called today (none live)
+    product: str = "MIS"                  # real orders: MIS (Zerodha squares off at the close) or NRML
+    session_from: time = time(8, 55)
+    session_until: time = time(15, 45)
+    report_at: time = time(15, 35)
+    owner_ids: frozenset = frozenset()    # Telegram user ids allowed to press the group's buttons
+
+    def __post_init__(self):
+        if self.mode not in ("paper", "real"):
+            raise ValueError(f"TE_MODE must be paper or real, got {self.mode!r}")
+        if self.product not in ("MIS", "NRML"):
+            raise ValueError(f"TE_PRODUCT must be MIS or NRML, got {self.product!r}")
+        if self.paper_wallet <= 0 or self.approval_sec < 5:
+            raise ValueError("TE_PAPER_WALLET must be positive and TE_APPROVAL_SEC at least 5")
+
+    @classmethod
+    def from_env(cls, get: Callable[[str], Optional[str]] = tt.read_setting) -> "TraderSettings":
+        kw = {}
+        if get("TE_MODE"):
+            kw["mode"] = get("TE_MODE").strip().lower()
+        if get("TE_PAPER_WALLET"):
+            kw["paper_wallet"] = _d(get("TE_PAPER_WALLET"))
+        if get("TE_TRADING"):
+            kw["trading"] = get("TE_TRADING").strip().lower() not in ("off", "0", "false", "no")
+        if get("TE_APPROVAL_SEC"):
+            kw["approval_sec"] = int(get("TE_APPROVAL_SEC"))
+        if get("TE_CHANNEL_ID"):
+            kw["channel_id"] = int(get("TE_CHANNEL_ID"))
+        if get("TE_PRODUCT"):
+            kw["product"] = get("TE_PRODUCT").strip().upper()
+        if get("TE_REPEAT_CALLS"):
+            kw["repeat_calls"] = get("TE_REPEAT_CALLS").strip().lower() not in ("off", "0", "false", "no")
+        if get("TEACHER_OWNER_IDS"):
+            kw["owner_ids"] = frozenset(int(x) for x in get("TEACHER_OWNER_IDS").replace(" ", "").split(",") if x)
+        return cls(**kw)
+
+
+# =============================================================================== stores
+TRADER_SCHEMA = """
+CREATE TABLE IF NOT EXISTS tt_trades(
+  call_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
+  contract TEXT NOT NULL, levels TEXT NOT NULL, received_at TEXT NOT NULL, planned_qty INTEGER NOT NULL,
+  snap TEXT NOT NULL, stop_order TEXT, counted TEXT NOT NULL,
+  buy_attempts INTEGER NOT NULL, sell_rounds INTEGER NOT NULL, stop_moves INTEGER NOT NULL,
+  bought_qty INTEGER NOT NULL, buy_value TEXT NOT NULL, buy_orders INTEGER NOT NULL,
+  sold_qty INTEGER NOT NULL, sell_value TEXT NOT NULL, sell_orders INTEGER NOT NULL,
+  net TEXT, retry_exit TEXT, needs_recovery INTEGER NOT NULL, updated TEXT NOT NULL,
+  PRIMARY KEY(call_id, mode));
+CREATE TABLE IF NOT EXISTS tt_kv(key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS tt_journal(id INTEGER PRIMARY KEY, at TEXT NOT NULL, mode TEXT NOT NULL,
+  call_id TEXT, text TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS tt_pending(tag TEXT PRIMARY KEY, mode TEXT NOT NULL, kind TEXT NOT NULL,
+  qty INTEGER NOT NULL, sym TEXT NOT NULL, order_id TEXT, since TEXT NOT NULL, resolved TEXT, how TEXT);
+CREATE TABLE IF NOT EXISTS tt_seen(order_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
+  sym TEXT NOT NULL, side TEXT NOT NULL, filled INTEGER NOT NULL, PRIMARY KEY(order_id, mode));
+CREATE TABLE IF NOT EXISTS tt_working(order_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
+  sym TEXT NOT NULL, side TEXT NOT NULL, PRIMARY KEY(order_id, mode));
+"""
+
+
+def contract_to_json(c: Contract) -> str:
+    return json.dumps({"underlying": c.underlying, "strike": c.strike, "option_type": c.option_type,
+                       "expiry": c.expiry.isoformat(), "exchange": c.exchange, "tradingsymbol": c.tradingsymbol,
+                       "token": c.token, "lot_size": c.lot_size, "tick": str(c.tick)})
+
+
+def contract_from_json(text: str) -> Contract:
+    d = json.loads(text)
+    return Contract(d["underlying"], int(d["strike"]), d["option_type"], date.fromisoformat(d["expiry"]),
+                    d["exchange"], d["tradingsymbol"], int(d["token"]), int(d["lot_size"]), Decimal(d["tick"]))
+
+
+def levels_to_json(lv: CallLevels) -> str:
+    return json.dumps({"entry_low": str(lv.entry_low), "entry_high": str(lv.entry_high),
+                       "targets": [str(t) for t in lv.targets], "stop": str(lv.stop)})
+
+
+def levels_from_json(text: str) -> CallLevels:
+    d = json.loads(text)
+    return CallLevels(_d(d["entry_low"]), _d(d["entry_high"]), tuple(_d(t) for t in d["targets"]), _d(d["stop"]))
+
+
+class Store:
+    def __init__(self, path):
+        self.db = sqlite3.connect(str(path), isolation_level=None)
+        self.db.row_factory = sqlite3.Row
+        if str(path) != ":memory:":
+            self.db.execute("PRAGMA journal_mode=WAL")
+        self.db.executescript(TRADER_SCHEMA)
+
+    def get(self, key: str) -> Optional[str]:
+        row = self.db.execute("SELECT value FROM tt_kv WHERE key=?", (key,)).fetchone()
+        return row["value"] if row else None
+
+    def put(self, key: str, value) -> None:
+        self.db.execute("INSERT OR REPLACE INTO tt_kv(key,value) VALUES(?,?)", (key, str(value)))
+
+    def journal(self, mode: str, call_id: Optional[str], text: str) -> None:
+        self.db.execute("INSERT INTO tt_journal(at,mode,call_id,text) VALUES(?,?,?,?)",
+                        (now_ist().isoformat(timespec="seconds"), mode, call_id, text))
+
+    def save(self, mode: str, live: "Live") -> None:
+        """Save the trade; in the same database write, its orders still unsettled (see
+        teacher_broker.MemoryPending) that it now holds - its stop order, or orders it has
+        counted - are settled: a crash can never leave an order both settled and unowned."""
+        t = live.trade
+        ids = sorted({str(i) for i in live.counted} | ({str(live.stop_order)} if live.stop_order else set()))
+        self.db.execute("BEGIN IMMEDIATE")
+        try:
+            self.db.execute(
+                "INSERT OR REPLACE INTO tt_trades VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                (live.call_id, mode, live.day.isoformat(), contract_to_json(live.contract),
+                 levels_to_json(live.levels), live.received_at.isoformat(), live.planned_qty,
+                 json.dumps(t.snapshot()), live.stop_order, json.dumps(sorted(live.counted)), live.buy_attempts,
+                 live.sell_rounds, live.stop_moves, live.bought_qty, str(live.buy_value), live.buy_orders,
+                 live.sold_qty, str(live.sell_value), live.sell_orders, None if live.net is None else str(live.net),
+                 live.retry_exit, int(live.needs_recovery), now_ist().isoformat(timespec="seconds")))
+            if ids:
+                self.db.execute(f"UPDATE tt_pending SET resolved=?, how=? WHERE mode=? AND resolved IS NULL AND "
+                                f"order_id IN ({','.join('?' * len(ids))})",
+                                (now_ist().isoformat(timespec="seconds"), f"taken over by {live.call_id}", mode,
+                                 *ids))
+            self.db.execute("COMMIT")
+        except BaseException:
+            self.db.execute("ROLLBACK")
+            raise
+
+    def trades(self, mode: str, day: date) -> list:
+        return self.db.execute("SELECT * FROM tt_trades WHERE mode=? AND day=? ORDER BY received_at",
+                               (mode, day.isoformat())).fetchall()
+
+    def money_flow(self, mode: str) -> Decimal:
+        """Money in and out of every saved trade of this mode: sells less buys, after costs.
+        The paper wallet is its start plus this, so it changes exactly when a trade is saved."""
+        total = Decimal(0)
+        for r in self.db.execute("SELECT contract, buy_value, buy_orders, sell_value, sell_orders FROM tt_trades"
+                                 " WHERE mode=?", (mode,)):
+            ex = json.loads(r["contract"])["exchange"]
+            bv, sv = _d(r["buy_value"]), _d(r["sell_value"])
+            total += (sv - side_charges(ex, "SELL", sv, r["sell_orders"])
+                      - bv - side_charges(ex, "BUY", bv, r["buy_orders"]))
+        return total
+
+    def unfinished_before(self, mode: str, day: date) -> list:
+        """Earlier days' trades never booked (no net) and not ended: held, or still waiting."""
+        rows = self.db.execute("SELECT * FROM tt_trades WHERE mode=? AND day<? AND net IS NULL ORDER BY received_at",
+                               (mode, day.isoformat())).fetchall()
+        return [r for r in rows if json.loads(r["snap"]).get("state") in (WAITING, BUYING, OPEN, SELLING)]
+
+
+class StorePending:
+    """Real orders not settled yet, kept in SQLite (they survive a restart). The rules are
+    teacher_broker.MemoryPending's; an order taken over by its trade is settled in Store.save."""
+
+    def __init__(self, store: "Store", mode: str, clock: Callable[[], datetime]):
+        self.db, self.mode, self.clock = store.db, mode, clock
+        self._wc: Optional[tuple] = None          # (day, tt_working rows of that day)
+
+    def next_seq(self) -> int:
+        """The next order number, saved before it is used (never handed out twice)."""
+        key = f"order_seq_{self.mode}"
+        self.db.execute("BEGIN IMMEDIATE")
+        try:
+            row = self.db.execute("SELECT value FROM tt_kv WHERE key=?", (key,)).fetchone()
+            n = (int(row["value"]) if row else 0) + 1
+            self.db.execute("INSERT OR REPLACE INTO tt_kv(key,value) VALUES(?,?)", (key, str(n)))
+            self.db.execute("COMMIT")
+        except BaseException:
+            self.db.execute("ROLLBACK")
+            raise
+        return n
+
+    def note_fill(self, order_id: str, sym: str, side: str, filled: int) -> None:
+        self.db.execute("INSERT INTO tt_seen(order_id,mode,day,sym,side,filled) VALUES(?,?,?,?,?,?) "
+                        "ON CONFLICT(order_id,mode) DO UPDATE SET filled=MAX(filled, excluded.filled)",
+                        (str(order_id), self.mode, self.clock().date().isoformat(), sym, side, int(filled)))
+
+    def fills(self) -> dict:
+        rows = self.db.execute("SELECT * FROM tt_seen WHERE mode=? AND day=?",
+                               (self.mode, self.clock().date().isoformat())).fetchall()
+        return {r["order_id"]: (r["sym"], r["side"], int(r["filled"])) for r in rows}
+
+    def note_working(self, order_id: str, sym: str, side: str) -> None:
+        if self._working().get(str(order_id)) != (sym, side):     # (written only when it changes)
+            self.db.execute("INSERT OR REPLACE INTO tt_working(order_id,mode,day,sym,side) VALUES(?,?,?,?,?)",
+                            (str(order_id), self.mode, self.clock().date().isoformat(), sym, side))
+            self._wc[1][str(order_id)] = (sym, side)
+
+    def forget_working(self, order_id: str) -> None:
+        if str(order_id) in self._working():
+            self.db.execute("DELETE FROM tt_working WHERE order_id=? AND mode=?", (str(order_id), self.mode))
+            self._wc[1].pop(str(order_id), None)
+
+    def workings(self) -> dict:
+        return dict(self._working())
+
+    def _working(self) -> dict:
+        """Today's rows of tt_working (read once a day, then kept in step with every write)."""
+        day = self.clock().date().isoformat()
+        if self._wc is None or self._wc[0] != day:
+            rows = self.db.execute("SELECT * FROM tt_working WHERE mode=? AND day=?", (self.mode, day)).fetchall()
+            self._wc = (day, {r["order_id"]: (r["sym"], r["side"]) for r in rows})
+        return self._wc[1]
+
+    def add(self, tag: str, kind: str, qty: int, sym: str, order_id: Optional[str] = None) -> None:
+        self.db.execute("INSERT OR REPLACE INTO tt_pending(tag,mode,kind,qty,sym,order_id,since,resolved,how)"
+                        " VALUES(?,?,?,?,?,?,?,NULL,NULL)",
+                        (tag, self.mode, kind, int(qty), sym, order_id, self.clock().isoformat(timespec="seconds")))
+
+    def known(self, tag: str, order_id: str) -> None:
+        self.db.execute("UPDATE tt_pending SET order_id=? WHERE tag=? AND resolved IS NULL", (str(order_id), tag))
+
+    def resolve(self, tag: str, how: str = "reply") -> None:
+        self.db.execute("UPDATE tt_pending SET resolved=?, how=? WHERE tag=? AND resolved IS NULL",
+                        (self.clock().isoformat(timespec="seconds"), how, tag))
+
+    def resolve_ids(self, ids, how: str) -> None:
+        for row in self.open():
+            if row["order_id"] and row["order_id"] in {str(i) for i in ids if i}:
+                self.resolve(row["tag"], how)
+
+    def open(self, sym: Optional[str] = None) -> list:
+        rows = self.db.execute("SELECT * FROM tt_pending WHERE mode=? AND resolved IS NULL ORDER BY since",
+                               (self.mode,)).fetchall()
+        return [dict(r) for r in rows if sym is None or r["sym"] == sym]
+
+
+class Ledger:
+    """The reader's ledger, opened read only."""
+
+    def __init__(self, path, channel_id: int):
+        self.path, self.channel_id = Path(path), channel_id
+
+    def _conn(self) -> sqlite3.Connection:
+        conn = sqlite3.connect(f"file:{self.path.as_posix()}?mode=ro", uri=True, timeout=5)
+        conn.row_factory = sqlite3.Row
+        return conn
+
+    def max_event(self) -> int:
+        with self._conn() as c:
+            return int(c.execute("SELECT COALESCE(MAX(event_id),0) FROM te_events").fetchone()[0])
+
+    def events_after(self, event_id: int, limit: int = 200) -> list:
+        with self._conn() as c:
+            return c.execute(
+                "SELECT e.event_id, e.message_id, e.kind AS ekind, e.reply_to, e.receipt_time, e.text,"
+                " i.kind, i.decision, i.reasons, i.call_id,"
+                " EXISTS(SELECT 1 FROM te_actions a WHERE a.event_id=e.event_id AND a.action='OBSERVE_ENTRY')"
+                " AS admitted"
+                " FROM te_events e JOIN te_interpretations i ON i.event_id=e.event_id"
+                " WHERE e.event_id>? AND e.channel_id=? ORDER BY e.event_id LIMIT ?",
+                (event_id, self.channel_id, limit)).fetchall()
+
+    def call(self, call_id: str):
+        with self._conn() as c:
+            return c.execute("SELECT * FROM te_calls WHERE call_id=?", (call_id,)).fetchone()
+
+    def link(self, message_id: Optional[int]) -> Optional[str]:
+        if message_id is None:
+            return None
+        with self._conn() as c:
+            row = c.execute("SELECT call_id FROM te_message_links WHERE channel_id=? AND message_id=?",
+                            (self.channel_id, message_id)).fetchone()
+        return row["call_id"] if row else None
+
+
+# =============================================================================== live trade
+@dataclass
+class Live:
+    call_id: str
+    day: date
+    contract: Contract
+    levels: CallLevels
+    trade: TeacherTrade
+    received_at: datetime
+    planned_qty: int
+    stop_order: Optional[str] = None
+    counted: set = field(default_factory=set)
+    buy_attempts: int = 0
+    sell_rounds: int = 0
+    stop_moves: int = 0
+    bought_qty: int = 0
+    buy_value: Decimal = Decimal(0)
+    buy_orders: int = 0
+    sold_qty: int = 0
+    sell_value: Decimal = Decimal(0)
+    sell_orders: int = 0
+    net: Optional[Decimal] = None
+    retry_exit: Optional[str] = None
+    needs_recovery: bool = False
+    last_unfilled: float = 0.0
+    next_retry: float = 0.0
+    next_protect: float = 0.0                 # real: earliest time to place a missing stop order again
+    unclear_until: float = 0.0                # real: an unclear buy is looked for in Zerodha's list until then
+    unclear_tag: Optional[str] = None         # ... the tag of that order
+    version: int = 0                          # +1 at every order action: a Zerodha read from before is stale
+    last_px: Optional[Decimal] = None         # the last sell-side price seen (bid, else last traded)
+    last_px_at: Optional[datetime] = None
+    px_saved_at: Optional[datetime] = None
+    lock: asyncio.Lock = field(default_factory=asyncio.Lock)
+
+    @property
+    def held(self) -> int:
+        return self.bought_qty - self.sold_qty
+
+    def _new_orders(self, fill: Fill) -> int:
+        """Executed orders in this fill not already counted for the trade (an order filled in
+        parts, its parts counted at different times, pays brokerage once)."""
+        return max(0, fill.orders - len(order_ids(fill.filled_ids) & order_ids(self.counted)))
+
+    def absorb_buy(self, fill: Fill) -> None:
+        self.buy_orders += self._new_orders(fill)
+        self.counted.update(fill.ids)
+        self.bought_qty += fill.qty
+        self.buy_value += fill.value
+
+    def absorb_sell(self, fill: Fill) -> None:
+        self.sell_orders += self._new_orders(fill)
+        self.counted.update(fill.ids)
+        self.sold_qty += fill.qty
+        self.sell_value += fill.value
+
+    def label(self) -> str:
+        lv = self.levels
+        entry = f"{lv.entry_low}" if lv.entry_low == lv.entry_high else f"{lv.entry_low}-{lv.entry_high}"
+        return (f"{self.contract.underlying} {self.contract.strike} {self.contract.option_type} "
+                f"{self.contract.expiry:%d %b} @{entry}")
+
+
+@dataclass
+class Approval:
+    aid: str                                  # random per question: old buttons never match a new one
+    call_id: str
+    deadline: datetime
+    auto: bool
+    text: str
+    message_id: Optional[int] = None
+
+
+def classify(kind: Optional[str], text: Optional[str]) -> Optional[str]:
+    """A teacher follow-up as "exit", "cancel" or None (nothing to do)."""
+    if kind == EXIT:
+        return "exit"
+    if kind == CANCEL:
+        return "cancel"
+    if kind == UNCLEAR and text:
+        norm = " ".join(normalize(text).lower().split())      # "Don't buy" -> "dont buy"
+        if EXIT_WORDS.search(norm):
+            return "exit"
+        if CANCEL_WORDS.search(norm):
+            return "cancel"
+    return None
+
+
+def money(x) -> str:
+    x = Decimal(x).quantize(PAISA)
+    sign = "-" if x < 0 else ""
+    return f"{sign}₹{abs(x):,.2f}"
+
+
+# =============================================================================== trader
+class Trader:
+    def __init__(self, settings: TraderSettings, rules: TradeRules, store: Store, ledger: Ledger, *,
+                 bot=None, broker=None, instruments=None, feed=None, clock=now_ist, log=None):
+        self.s, self.rules, self.store, self.ledger = settings, rules, store, ledger
+        self.bot, self.broker, self.instruments, self.feed = bot, broker, instruments, feed
+        self.clock = clock
+        self.log_fn = log or _print_line
+        self.mode = settings.mode
+        self.live: Dict[str, Live] = {}
+        self.approvals: Dict[str, Approval] = {}
+        self.day: Optional[date] = None
+        self.book: Optional[TeacherBook] = None
+        self.last_stop_check = 0.0
+        self.alerts_sent: Dict[str, float] = {}
+        self.notices: list = []                   # (text, call_id) to post at the next clock tick
+        self.old_checked: Optional[date] = None   # the day earlier days' unbooked trades were settled
+        self.old_next = 0.0                       # real: when to look at Zerodha for them again
+        self.mismatch: Dict[str, float] = {}      # option -> since when position and order list disagree
+        self.old_zero: Dict[str, int] = {}        # real: old-day call -> consistent "nothing held" reads so far
+        self.unclear_asks: Dict[str, str] = {}    # open question id -> tag of the unclear order (the newest only)
+        self.asked_at: Dict[str, float] = {}      # tag -> when the owner was last asked (delivered)
+        self.report_next = 0.0                    # the day's report: earliest next try (if not delivered)
+        self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
+        self.chains: Dict[str, tuple] = {}        # underlying -> (day, expiry, {(strike, CE/PE): Contract})
+        self.watched: set = set()                 # tokens watched for open interest (never unsubscribed)
+        self.chain_next = 0.0
+        self._chain_feed = None
+        if self.mode == "paper" and self.store.get("paper_base") is None:
+            old = self.store.get("paper_wallet")        # the wallet as kept before 19 Dec (one-off move)
+            start = _d(old) if old is not None else settings.paper_wallet
+            self.store.put("paper_base", (start - self.store.money_flow("paper")).quantize(PAISA))
+        if self.store.get("last_event") is None:
+            self.store.put("last_event", ledger.max_event())      # never trade calls from before the first start
+
+    @property
+    def broker(self):
+        return self._broker
+
+    @broker.setter
+    def broker(self, broker) -> None:
+        """A real broker keeps its unclear orders in this trader's database (they survive a restart)."""
+        self._broker = broker
+        if broker is not None and hasattr(broker, "pending"):
+            broker.pending = StorePending(self.store, self.s.mode, lambda: self.clock())
+
+    # ------------------------------------------------------------------ helpers
+    def log(self, msg: str, call_id: Optional[str] = None) -> None:
+        self.log_fn(msg)
+        self.store.journal(self.mode, call_id, msg)
+
+    async def say(self, text: str, call_id: Optional[str] = None, buttons=None) -> Optional[int]:
+        tag = "🧪 PAPER" if self.mode == "paper" else "💰 REAL"
+        self.log(text, call_id)
+        if self.bot is None:
+            return None
+        return await self.bot.send(f"{tag} · {text}", buttons)
+
+    async def alert_once(self, key: str, text: str, every_sec: float = 600) -> None:
+        last = self.alerts_sent.get(key)
+        if last is not None and _time.monotonic() - last < every_sec:
+            self.log(text)
+            return
+        self.alerts_sent[key] = _time.monotonic()
+        await self.say(f"⚠️ {text}")
+
+    def wallet(self) -> Decimal:
+        """Paper: the start plus every saved trade's money in and out (never kept separately)."""
+        base = self.store.get("paper_base")
+        return (_d(base if base is not None else self.s.paper_wallet)
+                + self.store.money_flow("paper")).quantize(PAISA)
+
+    def quote_of(self, live: Live) -> Optional[Quote]:
+        return None if self.feed is None else self.feed.latest.get(live.contract.token)
+
+    def fresh_quote(self, live: Live) -> Optional[Quote]:
+        """The latest quote if it is at most FRESH_QUOTE_SEC old; None otherwise."""
+        q = self.quote_of(live)
+        if q is None or (self.clock() - q.at).total_seconds() > FRESH_QUOTE_SEC:
+            return None
+        return q
+
+    def _remember_price(self, live: Live, q: Quote) -> None:
+        """Keep the last sell-side price (saved every 10 s): what a trade left open at the close
+        is booked at, also after a restart."""
+        px = q.bid or q.ltp
+        if px is None or q.at is None:
+            return
+        live.last_px, live.last_px_at = px, q.at
+        if live.px_saved_at is None or (q.at - live.px_saved_at).total_seconds() >= 10:
+            live.px_saved_at = q.at
+            self.store.put(f"px_{self.mode}_{live.call_id}", f"{px}|{q.at.isoformat()}")
+
+    def ensure_day(self, today: date) -> None:
+        if self.day == today:
+            return
+        self.day, self.book = today, TeacherBook(self.rules)
+        self.chains = {}                      # today's option lists and open interest start again
+        self.live = {k: v for k, v in self.live.items() if v.trade.state in ACTIVE and v.day == today}
+        rows = sorted(self.store.trades(self.mode, today),        # closed ones in the order they closed
+                      key=lambda r: (r["net"] is None, json.loads(r["snap"]).get("exit_at") or ""))
+        for row in rows:
+            if row["call_id"] in self.live:
+                continue
+            self._restore(row)
+        if self.store.get(f"halted_{self.mode}") == today.isoformat():
+            self.book.halt()                  # the loss limit was reached earlier today
+        for key, _ in self.book.cancel_waiting():   # e.g. a restart before their cancel was saved
+            live = self.live.get(key)
+            if live is not None:
+                self.store.save(self.mode, live)
+                self.notices.append((f"❌ {live.label()} cancelled: day loss limit (checked after a restart).",
+                                     key))
+
+    def _restore(self, row) -> None:
+        live = self._live_from_row(row)
+        self.book.restore(live.call_id, live.contract.tradingsymbol, live.trade,
+                          live.net if live.trade.state == CLOSED else None)
+        self.live[live.call_id] = live
+        self.log(f"restored {live.label()} ({live.trade.state})", live.call_id)
+
+    def _live_from_row(self, row) -> Live:
+        """A saved trade rebuilt as it was (an order that was out is asked about again)."""
+        contract, levels = contract_from_json(row["contract"]), levels_from_json(row["levels"])
+        trade = TeacherTrade(levels, self.rules, datetime.fromisoformat(row["received_at"]), expiry=contract.expiry)
+        trade.restore(json.loads(row["snap"]))
+        net = None if row["net"] is None else _d(row["net"])
+        live = Live(row["call_id"], date.fromisoformat(row["day"]), contract, levels, trade,
+                    datetime.fromisoformat(row["received_at"]), int(row["planned_qty"]),
+                    stop_order=row["stop_order"], counted=set(json.loads(row["counted"])),
+                    buy_attempts=row["buy_attempts"], sell_rounds=row["sell_rounds"], stop_moves=row["stop_moves"],
+                    bought_qty=row["bought_qty"], buy_value=_d(row["buy_value"]), buy_orders=row["buy_orders"],
+                    sold_qty=row["sold_qty"], sell_value=_d(row["sell_value"]), sell_orders=row["sell_orders"],
+                    net=net, retry_exit=row["retry_exit"], needs_recovery=bool(row["needs_recovery"]))
+        if trade.state == BUYING:
+            live.needs_recovery = True        # an order may be out: ask the broker before anything else
+            live.unclear_tag = order_tag(live.call_id, "B", live.buy_attempts)
+            live.unclear_until = _time.monotonic() + UNCLEAR_BUY_SEC
+        elif trade.state == SELLING:
+            trade.sell_failed()
+            live.retry_exit = live.retry_exit or trade.end_reason or "restart"
+        saved = self.store.get(f"px_{self.mode}_{live.call_id}")
+        if saved:
+            px, _, at = saved.partition("|")
+            live.last_px, live.last_px_at = _d(px), datetime.fromisoformat(at)
+        return live
+
+    async def subscribe(self, live: Live) -> None:
+        if self.feed is not None:
+            await self.feed.subscribe(live.contract.token)
+
+    async def unsubscribe_if_unused(self, live: Live) -> None:
+        if self.feed is None or live.contract.token in self.watched:
+            return
+        if not any(o.contract.token == live.contract.token and o.trade.state in ACTIVE for o in self.live.values()):
+            await self.feed.unsubscribe(live.contract.token)
+
+    # ------------------------------------------------------------------ open interest (gsafe_smarter)
+    async def _chain(self, underlying: str) -> Optional[tuple]:
+        got = self.chains.get(underlying)
+        if got is not None and got[0] == self.day:
+            return got
+        if self.instruments is None or not hasattr(self.instruments, "chain") or self.day is None:
+            return None
+        expiry, options = await self.instruments.chain(underlying, self.day)
+        self.chains[underlying] = got = (self.day, expiry, options)
+        return got
+
+    async def _watch(self, token: int) -> None:
+        if token not in self.watched and self.feed is not None:
+            self.watched.add(token)
+            await self.feed.subscribe(token)
+
+    async def watch_chain(self) -> None:
+        """Every 30 s: the two index prices and the options within WATCH_STRIKES strikes of the money
+        (nearest expiry) stay subscribed in full mode, so their open interest builds up all day."""
+        if not self.rules.smarter or self.feed is None or _time.monotonic() < self.chain_next:
+            return
+        self.chain_next = _time.monotonic() + 30
+        if self.feed is not self._chain_feed:     # a new session's feed starts empty
+            self._chain_feed, self.watched = self.feed, set()
+        for underlying, index_token in INDEX_TOKEN.items():
+            await self._watch(index_token)
+            try:
+                got = await self._chain(underlying)
+            except (LookupError, KiteError, ValueError) as exc:
+                self.log(f"option chain of {underlying} unavailable: {exc}")
+                continue
+            q = self.feed.latest.get(index_token)
+            if got is None or q is None or q.ltp is None:
+                continue
+            step = STRIKE_STEP[underlying]
+            atm = int((q.ltp / step).to_integral_value()) * step
+            for k in range(atm - WATCH_STRIKES * step, atm + WATCH_STRIKES * step + 1, step):
+                for kind in ("CE", "PE"):
+                    c = got[2].get((k, kind))
+                    if c is not None:
+                        await self._watch(c.token)
+        for live in list(self.live.values()):
+            if live.trade.state in ACTIVE:
+                await self.watch_legs(live)
+
+    def _legs(self, live: Live) -> Optional[dict]:
+        c = live.contract
+        got = self.chains.get(c.underlying)
+        if got is None or got[0] != self.day or got[1] != c.expiry or c.underlying not in STRIKE_STEP:
+            return None
+        step, out = STRIKE_STEP[c.underlying], {"CE": [], "PE": []}
+        for j in range(-2, 3):
+            for kind in ("CE", "PE"):
+                leg = got[2].get((c.strike + j * step, kind))
+                if leg is None:
+                    return None
+                out[kind].append(leg.token)
+        return out
+
+    async def watch_legs(self, live: Live) -> None:
+        """The ten options around a call are watched as soon as it arrives (their history starts then
+        if the chain watch did not already cover them)."""
+        if not self.rules.smarter:
+            return
+        try:
+            await self._chain(live.contract.underlying)
+        except (LookupError, KiteError, ValueError):
+            return
+        for kind in ("CE", "PE"):
+            for token in (self._legs(live) or {}).get(kind, ()):
+                await self._watch(token)
+
+    def oi_signal(self, live: Live, at: datetime) -> int:
+        return self.oi.direction(self._legs(live), live.contract.option_type, at) if self.rules.smarter else 0
+
+    def _cost(self, live: Live, price: Decimal) -> Decimal:
+        """Round-trip costs per unit (buy at price, sell 5 higher), up to the tick: gsafe_smarter's floor."""
+        qty = max(1, live.bought_qty)
+        ex = live.contract.exchange
+        total = side_charges(ex, "BUY", price * qty) + side_charges(ex, "SELL", (price + 5) * qty)
+        return to_tick(total / qty, live.contract.tick, up=True)
+
+    def _sell_quote(self, live: Live) -> Optional[Quote]:
+        """Paper, gsafe_smarter: a sale of more than the top bid holds is priced over the bid levels
+        it takes (the lowest shown level for any rest)."""
+        q = self.fresh_quote(live)
+        if q is None or self.mode != "paper" or not self.rules.smarter or not q.bids:
+            return q
+        px = depth_price(q.bids, live.held)
+        if px is None:
+            shown = [p for n, p in q.bids if n and p and n > 0 and p > 0]
+            px = min(shown) if shown else None
+        return Quote(q.at, q.ltp, px, q.ask, q.oi, q.bids, q.asks)
+
+    # ------------------------------------------------------------------ ledger
+    async def poll_ledger(self) -> None:
+        last = int(self.store.get("last_event") or 0)
+        for ev in self.ledger.events_after(last):
+            try:
+                await self.on_event(ev)
+            except Exception as exc:          # noqa: BLE001 - one bad event must not stop the trader
+                self.log(f"event {ev['event_id']} failed: {type(exc).__name__}: {exc}")
+            self.store.put("last_event", ev["event_id"])
+
+    async def on_event(self, ev) -> None:
+        now = self.clock()
+        self.ensure_day(now.date())
+        received = datetime.fromisoformat(ev["receipt_time"])
+        age = (now - received).total_seconds()
+        reasons = json.loads(ev["reasons"] or "[]")
+        if ev["ekind"] == "new" and ev["kind"] in ENTRY_KINDS:
+            repeat = (self.s.repeat_calls and ev["decision"] == "HOLD"
+                      and reasons == ["duplicate_contract_open"])
+            if (ev["decision"] == "ENTRY_CANDIDATE" and ev["admitted"]) or repeat:
+                await self.new_call(ev["call_id"], received, age, repeat)
+            return
+        call_id = ev["call_id"]
+        live = self.live.get(call_id) if call_id else None
+        if ev["ekind"] == "edit":
+            if live is not None and live.trade.state in ACTIVE and "edited_after_receipt" in reasons:
+                await self.say(f"✏️ The teacher edited the call {live.label()}. Our levels stay as first "
+                               f"posted.", call_id)
+            return
+        if ev["ekind"] == "delete":
+            if live is not None and live.trade.state in ACTIVE:
+                await self.say(f"🗑 The teacher deleted the call {live.label()}. The trade carries on by the "
+                               f"rules.", call_id)
+            return
+        if age > self.s.max_followup_age_sec:
+            return
+        intent = classify(ev["kind"], ev["text"])
+        text = (ev["text"] or ev["kind"] or "")[:120]
+        tagged_to = self.ledger.link(ev["reply_to"]) if ev["reply_to"] is not None else None
+        if tagged_to is not None and tagged_to in self.live:
+            target = self.live[tagged_to]
+            if target.trade.state not in ACTIVE:
+                return
+            if intent is None:
+                if ev["kind"] == STOP_CHANGE:
+                    await self.say(f"ℹ️ Teacher on {target.label()}: “{text}”. Our own stop keeps working.",
+                                   target.call_id)
+                return
+            await self.teacher_instruction(target, intent, text, tagged=True)
+            return
+        if intent is None:
+            return
+        named = self.live.get(call_id) if call_id else None      # the post names one of our options
+        targets = [named] if named is not None else list(self.live.values())
+        for target in [lv for lv in targets if lv.trade.state in ACTIVE]:
+            await self.teacher_instruction(target, intent, text, tagged=False)
+
+    async def new_call(self, call_id: str, received: datetime, age: float, repeat: bool) -> None:
+        row = self.ledger.call(call_id)
+        if row is None or call_id in self.live:   # (seen again after a restart: already ours)
+            return
+        what = f"{row['underlying']} {row['strike']} {row['option_type']}"
+        if int(row["revision"]) != 1:
+            await self.say(f"⏭ Call {what} not traded: the teacher edited it before we could buy.", call_id)
+            return
+        if age > self.s.max_call_age_sec:
+            self.log(f"call {what} seen {int(age)} s late: not traded", call_id)
+            return
+        if not self.s.trading:
+            await self.say(f"⏸ New call {what}: not traded (TE_TRADING is off).", call_id)
+            return
+        try:
+            levels = CallLevels(_d(row["entry_low"]), _d(row["entry_high"]),
+                                tuple(_d(t) for t in json.loads(row["targets"])), _d(row["stop"]))
+            if self.instruments is None:
+                raise LookupError("no Kite login yet")
+            contract = await self.instruments.resolve(
+                row["underlying"], int(row["strike"]), row["option_type"],
+                date.fromisoformat(row["expiry"]) if row["expiry"] else None, self.day)
+        except (LookupError, ValueError, KiteError, TypeError) as exc:
+            await self.say(f"⏭ Call {what} not traded: {exc}", call_id)
+            return
+        trade, why = self.book.admit(call_id, contract.tradingsymbol, levels, received, expiry=contract.expiry)
+        if trade is None:
+            await self.say(f"⏭ Call {contract.label()} not traded: {why.replace('_', ' ')}.", call_id)
+            return
+        live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
+        self.live[call_id] = live
+        if trade.state != WAITING:            # no room to buy at all
+            self.store.save(self.mode, live)
+            await self.say(f"⏭ Call {live.label()} not traded: {trade.end_reason.replace('_', ' ')}.", call_id)
+            return
+        self.store.save(self.mode, live)
+        await self.subscribe(live)
+        await self.watch_legs(live)
+        size = (f"{self.rules.lots} lot ({live.planned_qty}), {2 * self.rules.lots} if OI favours it,"
+                if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
+        cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
+        await self.say(f"📥 {'Repeat call' if repeat else 'Call'} {live.label()} T {', '.join(map(str, levels.targets))}"
+                       f" SL {levels.stop}: buying {size} between {trade.band_low} and {trade.band_high}{cap}.",
+                       call_id)
+
+    # ------------------------------------------------------------------ teacher follow-ups
+    async def teacher_instruction(self, live: Live, intent: str, text: str, *, tagged: bool) -> None:
+        if tagged and live.trade.state == WAITING:
+            async with live.lock:
+                if live.trade.state == WAITING:
+                    await self.execute(live, live.trade.teacher_exit(f"teacher_{intent}"), None)
+                    return
+        state = live.trade.state               # bought meanwhile: ask, as for a held trade
+        if state not in ACTIVE:
+            return
+        if any(a.call_id == live.call_id for a in self.approvals.values()):
+            return                            # one question per trade at a time
+        auto = tagged and state in (OPEN, BUYING, SELLING)
+        secs = self.s.approval_sec if auto else UNTAGGED_ASK_SEC
+        aid = secrets.token_hex(6)
+        while aid in self.approvals:
+            aid = secrets.token_hex(6)
+        ap = Approval(aid, live.call_id, self.clock() + timedelta(seconds=secs), auto, text)
+        self.approvals[aid] = ap
+        held = "held" if state != WAITING else "waiting to buy"
+        tail = (f"No answer in {secs} s: I exit." if auto else
+                "It was not a reply to this call, so I will not exit without your answer.")
+        ap.message_id = await self.say(f"❓ Teacher: “{text}”. Exit {live.label()} ({held})? {tail}",
+                                       live.call_id, buttons=[("Exit now", f"x:{aid}"), ("Keep", f"k:{aid}")])
+
+    async def ask_about_unclear(self, now: datetime) -> None:
+        """An order Zerodha has not shown for UNCLEAR_ASK_SEC: the owner is asked to look in
+        Zerodha (asked again every 10 min while it stays so; a question Telegram did not deliver
+        is tried again after 30 s). Each new question closes the earlier ones about that order.
+        Nothing more is bought or sold on that option until it shows in Zerodha's list or the
+        owner says it is not there."""
+        for row in self.broker.pending.open():
+            tag = row["tag"]
+            if row["order_id"]:
+                continue                      # Zerodha shows it: nothing to ask
+            age = (now - datetime.fromisoformat(row["since"])).total_seconds()
+            last = self.asked_at.get(tag)
+            if age < UNCLEAR_ASK_SEC or (last is not None and _time.monotonic() - last < 600):
+                continue
+            for old in [a for a, t in self.unclear_asks.items() if t == tag]:
+                self.unclear_asks.pop(old)    # an older question can never answer this one
+            aid = secrets.token_hex(6)
+            live = next((lv for lv in self.live.values() if tag.startswith(tag_prefix(lv.call_id))), None)
+            what = {"B": "buy", "S": "stop", "X": "sell"}.get(row["kind"], "order")
+            mid = await self.say(f"❓ A {what} order for {row['qty']} of {live.label() if live else row['sym']} went "
+                                 f"to Zerodha {int(age)} s ago but its outcome is unknown (reply lost, not in "
+                                 f"Zerodha's order list). Until it shows, nothing more is bought or sold on this "
+                                 f"option, not even at the square-off. Look in Zerodha's order book for tag {tag}: "
+                                 f"if it is not there, press 'Not at Zerodha'. (Older questions about it are closed.)",
+                                 live.call_id if live else None,
+                                 buttons=[("Not at Zerodha", f"u:{aid}"), ("It is there", f"w:{aid}")])
+            if self.bot is not None and mid is None:
+                self.asked_at[tag] = _time.monotonic() - 600 + 30     # not delivered: again in 30 s
+                self.log(f"the question about order {tag} was not delivered: asking again in 30 s")
+                continue
+            self.asked_at[tag] = _time.monotonic()
+            self.unclear_asks[aid] = tag
+
+    def allowed(self, uid: Optional[int], *, override: bool = False) -> bool:
+        """Whether this Telegram account may press the group's buttons. TEACHER_OWNER_IDS names
+        the accounts; without it every member may press Exit / Keep, but no one may give the
+        "Not at Zerodha" answer (it lets orders go out again on the option)."""
+        if not self.s.owner_ids:
+            return not override
+        return uid is not None and int(uid) in self.s.owner_ids
+
+    async def on_press(self, data: str, who: str, uid: Optional[int] = None) -> str:
+        kind, _, raw = data.partition(":")
+        if not self.allowed(uid, override=kind == "u"):
+            self.log(f"button {kind} pressed by {who} (Telegram id {uid}): not allowed")
+            return (f"Not allowed for this Telegram account (id {uid}). Only the accounts in TEACHER_OWNER_IDS "
+                    f"may answer this.")
+        self.log(f"button {kind} pressed by {who} (Telegram id {uid})")
+        if kind in ("u", "w"):
+            tag = self.unclear_asks.get(raw)
+            if tag is None or self.broker is None or not hasattr(self.broker, "pending"):
+                return "This question is closed (answered, or replaced by a newer one)."
+            for old in [a for a, t in self.unclear_asks.items() if t == tag]:
+                self.unclear_asks.pop(old)    # one answer per question round
+            if kind == "u":
+                row = next((r for r in self.broker.pending.open() if r["tag"] == tag), None)
+                if row is None or row["order_id"]:
+                    return "Zerodha shows this order meanwhile: nothing changed."
+                self.broker.pending.resolve(tag, f"owner: not at Zerodha ({who}, id {uid})")
+                self.log(f"{who}: order {tag} is not at Zerodha; orders on the option go on")
+                return "Noted: not at Zerodha."
+            self.asked_at[tag] = _time.monotonic()
+            self.log(f"{who}: order {tag} is at Zerodha; waiting for Zerodha's order list to show it")
+            return "Waiting for Zerodha's order list."
+        ap = self.approvals.get(raw) if kind in ("x", "k") else None
+        if ap is None:
+            return "This question is closed."         # answered, timed out, or from before a restart
+        self.approvals.pop(raw, None)
+        live = self.live.get(ap.call_id)
+        if kind == "x":
+            self.remember_exit(ap.call_id, "owner_exit")      # saved before anything is said or done
+            await self._edit(ap, f"✅ {who} chose Exit: {live.label() if live else ap.call_id}")
+            await self.exit_trade(ap.call_id, "owner_exit")
+            return "Exiting."
+        await self._edit(ap, f"👍 {who} chose Keep: {live.label() if live else ap.call_id}")
+        self.log(f"{who} kept the trade", ap.call_id)
+        return "Kept."
+
+    async def _edit(self, ap: Approval, text: str) -> None:
+        self.log(text, ap.call_id)
+        if self.bot is not None and ap.message_id:
+            await self.bot.edit(ap.message_id, text)
+
+    def remember_exit(self, call_id: str, reason: str) -> None:
+        """An exit decision is saved before anything is done about it (a crash, or an order out,
+        cannot lose it: the clock retries it until the trade is closed)."""
+        live = self.live.get(call_id)
+        if live is not None and live.trade.state in ACTIVE and not live.retry_exit:
+            live.retry_exit, live.next_retry = reason, 0.0
+            self.store.save(self.mode, live)
+
+    async def exit_trade(self, call_id: str, reason: str) -> None:
+        live = self.live.get(call_id)
+        if live is None:
+            return
+        self.remember_exit(call_id, reason)
+        async with live.lock:
+            if live.trade.state in (BUYING, SELLING):
+                live.retry_exit = reason      # an order is out: exit as soon as it settles
+                return
+            await self.execute(live, live.trade.teacher_exit(reason), None)
+
+    # ------------------------------------------------------------------ prices and clock
+    async def on_quote(self, token: int, q: Quote) -> None:
+        if self.rules.smarter:
+            self.oi.sample(q.at)              # grid points before this tick first, then the tick
+            self.oi.note(token, q.oi, q.at)
+        if self.broker is None:
+            return
+        for live in list(self.live.values()):
+            if live.contract.token == token and live.trade.state in ACTIVE:
+                self._remember_price(live, q)
+            if live.contract.token != token or live.trade.state not in (WAITING, OPEN):
+                continue
+            if live.lock.locked() or live.needs_recovery or live.retry_exit:
+                continue
+            async with live.lock:
+                if self.rules.smarter:       # prices for the whole position (depth), and the OI reading
+                    seen = sized(q, live.held if live.trade.state == OPEN and live.held > 0 else live.planned_qty)
+                    await self.execute(live, live.trade.on_quote(seen, self.oi_signal(live, q.at)), seen)
+                else:
+                    await self.execute(live, live.trade.on_quote(q), q)
+
+    async def clock_tick(self) -> None:
+        now = self.clock()
+        self.ensure_day(now.date())
+        if self.rules.smarter:
+            self.oi.sample(now)
+            try:
+                await self.watch_chain()
+            except Exception as exc:          # noqa: BLE001 - the watch must never stop the clock
+                self.log(f"option chain watch failed: {type(exc).__name__}: {exc}")
+        while self.notices:
+            text, call_id = self.notices.pop(0)
+            await self.say(text, call_id)
+        for live in list(self.live.values()) if self.broker is not None else []:
+            if live.trade.state not in ACTIVE or live.lock.locked():
+                continue
+            async with live.lock:
+                if live.needs_recovery:
+                    if _time.monotonic() >= live.next_retry:
+                        await self.recover(live)
+                elif live.retry_exit and live.trade.state in (WAITING, OPEN):
+                    if _time.monotonic() >= live.next_retry:
+                        live.next_retry = _time.monotonic() + 5
+                        await self.execute(live, live.trade.teacher_exit(live.retry_exit), None)
+                elif live.trade.state in (WAITING, OPEN):
+                    await self.execute(live, live.trade.on_quote(Quote(now, None, None, None)), None)
+        if self.mode == "real" and self.broker is not None and _time.monotonic() - self.last_stop_check >= 5:
+            self.last_stop_check = _time.monotonic()
+            await self.check_broker_stops()
+        for ap in [a for a in self.approvals.values() if a.deadline <= now]:
+            self.approvals.pop(ap.aid, None)
+            if ap.auto:
+                self.remember_exit(ap.call_id, "teacher_exit_timeout")
+                await self._edit(ap, f"⏱ No answer in {self.s.approval_sec} s: exiting.")
+                await self.exit_trade(ap.call_id, "teacher_exit_timeout")
+            else:
+                await self._edit(ap, "⏱ No answer: the trade is kept.")
+        if (now.time() >= self.s.report_at and self.store.get(f"report_{self.mode}") != now.date().isoformat()
+                and _time.monotonic() >= self.report_next):
+            self.report_next = _time.monotonic() + 60     # not delivered: tried again in a minute
+            await self.close_leftovers()          # the day is marked reported only after both are done
+            if await self.report(now.date()):
+                self.store.put(f"report_{self.mode}", now.date().isoformat())
+            else:
+                self.log("the day's report was not delivered to the Teacher group: trying again in a minute")
+        if self.mode == "real" and self.broker is not None:
+            await self.ask_about_unclear(now)
+        if self.old_checked != self.day and _time.monotonic() >= self.old_next:
+            if await self.settle_old_days():
+                self.old_checked = self.day
+            else:
+                self.old_next = _time.monotonic() + 60
+
+    # ------------------------------------------------------------------ Zerodha is the truth (real)
+    async def check_broker_stops(self) -> None:
+        """Real mode, every 5 s, from one read of Zerodha's orders and position:
+          1. finished orders of a call not yet counted are counted (a stop order that sold, also
+             while the trader was down; a sell or buy whose reply was lost; a buy that filled late)
+          2. a buy order still working for a call that is not buying is cancelled
+          3. the stop orders of each option must cover what Zerodha holds, less what working sell
+             orders will sell. The position and the order list are cross-checked: cover is placed
+             only for what both agree on and cut only past what either shows (never a stop order
+             on a position that is gone: it would sell short; never protection cut on one
+             inconsistent read). After a cancel, Zerodha is read again before placing.
+        A read taken while any of the option's trades acted on an order is not used."""
+        lives = [lv for lv in self.live.values() if lv.day == self.day]
+        if not lives:
+            return
+        before = {lv.call_id: lv.version for lv in lives}
+        try:
+            snap = await self.broker.snapshot(check=True)   # (checked against the trade book)
+        except Exception as exc:              # noqa: BLE001 - read again in 5 s
+            self.log(f"Zerodha check skipped: {exc}")
+            return
+        groups: Dict[str, list] = {}
+        for lv in lives:
+            groups.setdefault(lv.contract.tradingsymbol, []).append(lv)
+        for group in groups.values():
+            if any(lv.lock.locked() or lv.version != before[lv.call_id] for lv in group):
+                continue                      # an order moved since the read: next time
+            for lv in group:
+                await lv.lock.acquire()
+            try:
+                await self._reconcile(group, snap)
+            finally:
+                for lv in group:
+                    lv.lock.release()
+
+    async def _reconcile(self, group: list, snap) -> None:
+        """Bring one option's trades and stop orders in line with Zerodha. After anything is
+        cancelled, Zerodha is read again before deciding more (a stop order may have sold
+        meanwhile: a new one is sized from the fresh read, never from the old one)."""
+        ctx: dict = {}
+        for round_no in range(4):
+            if round_no:
+                try:
+                    snap = await self.broker.snapshot(check=True)
+                except Exception as exc:          # noqa: BLE001 - read again in 5 s
+                    self.log(f"Zerodha check stopped: {exc}")
+                    return
+            if await self._reconcile_once(group, snap, ctx):
+                return
+        self.log(f"Zerodha check of {group[0].contract.tradingsymbol}: still changing, again in 5 s")
+
+    def _note_mismatch(self, sym: str, pos: int, book: int) -> bool:
+        """True once the position and the order list have disagreed for MISMATCH_ALERT_SEC."""
+        if pos == book:
+            self.mismatch.pop(sym, None)
+            return False
+        since = self.mismatch.setdefault(sym, _time.monotonic())
+        return _time.monotonic() - since >= MISMATCH_ALERT_SEC
+
+    async def _reconcile_once(self, group: list, snap, ctx: dict) -> bool:
+        """One pass on one read. True when settled; False when something was cancelled (read again)."""
+        sym = group[0].contract.tradingsymbol
+        gone = self.broker.missing(snap[0], set().union(*(lv.counted for lv in group))) | self.broker.stale(snap[0], sym)
+        if not gone and self.broker.unsure(snap, group[0].contract):
+            gone = {"(executions the order list does not show yet)"}
+        if gone:                              # the list lags: it leaves out orders already counted
+            self.log(f"Zerodha's order list of {sym} leaves out {len(gone)} known order(s): not used")
+            if self._note_mismatch(sym, -1, 0):
+                await self.alert_once(f"mismatch:{sym}", f"Zerodha's order list has been leaving out orders of "
+                                      f"{sym} for over {MISMATCH_ALERT_SEC} s. The stop order stays as it is until "
+                                      f"it is whole again. Check Zerodha.")
+            return True
+        for lv in group:
+            await self._absorb(lv, self.broker.call_view(snap, lv.contract, lv.call_id, lv.counted))
+        views = {lv.call_id: self.broker.call_view(snap, lv.contract, lv.call_id, lv.counted) for lv in group}
+        stray = [lv for lv in group if lv.trade.state != BUYING and views[lv.call_id].working_buy > 0]
+        if stray:                             # a buy order that may still fill for a call not buying
+            for lv in stray:
+                lv.version += 1
+                try:
+                    await self.broker.cancel_buys(lv.call_id, lv.counted)
+                    self.log(f"a working buy order of {lv.label()} cancelled (the call is {lv.trade.state})",
+                             lv.call_id)
+                except Exception as exc:      # noqa: BLE001
+                    self.log(f"working buy order not cancelled: {exc}", lv.call_id)
+            return False
+        blocked = bool(self.broker.unclear(sym))   # an order Zerodha has not shown: no new orders, no resizing
+        v0 = views[group[0].call_id]
+        pos, book = v0.held, v0.book
+        if pos is None or book is None:
+            return True
+        selling = sum(v.working_sell for v in views.values())
+        sure = max(0, min(pos, book) - selling)        # what both the position and the order list hold
+        maybe = max(0, max(pos, book) - selling)       # what either of them holds
+        owners = [lv for lv in group if lv.trade.state == BUYING or (lv.trade.state == OPEN and lv.held > 0)]
+        stops = [(lv, oid, qty) for lv in group for oid, qty in views[lv.call_id].stops]
+        owner = owners[0] if len(owners) == 1 else None
+        listed = {str((o or {}).get("order_id")) for o in snap[0]}
+        extra = [(owner, owner.stop_order, "S")] if owner is not None and owner.stop_order else []
+        for row in self.broker.unsettled(sym):    # orders Zerodha confirmed that no trade has taken over yet
+            lv = next((x for x in group if row["tag"].startswith(tag_prefix(x.call_id))), None)
+            if row["order_id"] and row["order_id"] not in listed:
+                extra.append((lv, row["order_id"], row["kind"]))
+            elif row["order_id"] and (row["kind"] != "S" or lv is None):
+                blocked = True                # a buy or sell order still settling: no resizing around it
+        for lv, oid, kind in extra:           # not in the list read (placed after it, or a lagging list): ask
+            if oid in listed or oid in {o for _, o, _ in stops}:
+                continue
+            try:
+                st = await self.broker.stop_check(oid, lv.counted if lv is not None else set())
+            except Exception:                 # noqa: BLE001
+                return True
+            if st.status != "WORKING":
+                continue
+            if kind == "S" and lv is not None:
+                stops.append((lv, oid, st.pending))
+            else:
+                blocked = True
+        cover = sum(qty for _, _, qty in stops)
+        if self._note_mismatch(sym, pos, book):
+            await self.alert_once(f"mismatch:{sym}", f"Zerodha's position in {sym} shows {pos}, its order list "
+                                  f"adds up to {book}, for over a minute. The stop order stays as it is ({cover}) "
+                                  f"until they agree. Check Zerodha.")
+        if maybe == 0:
+            if stops:                         # both say nothing is held: a stop order now would sell short
+                await self._cancel_stops(stops, f"Zerodha holds {pos} of {sym}: nothing to protect")
+                return False
+            return True
+        if owner is None:
+            if len(owners) > 1:
+                await self.alert_once(f"owners:{sym}", f"Two trades on {sym} at once: check Zerodha "
+                                      f"(it holds {pos}).")
+            elif sure > 0:
+                await self.alert_once(f"orphan:{sym}", f"Zerodha holds {pos} of {sym} that no open trade owns. "
+                                      f"Check Zerodha and sell it there if it is not yours to keep.")
+            return True
+        own = owner.held if owner.trade.state == OPEN else owner.planned_qty
+        if min(pos, book) - selling > own:    # more in the account than this trade's own orders bought
+            await self.alert_once(f"extra:{sym}", f"Zerodha holds {min(pos, book)} of {sym}; this trade's own orders "
+                                  f"hold {own}. The other {min(pos, book) - selling - own} is not the trader's: it is "
+                                  f"neither protected nor sold by it, and not in its results. Check Zerodha.")
+        sure, maybe = min(sure, own), min(maybe, own)   # only what its own orders bought is managed
+        other = [st for st in stops if st[0] is not owner]
+        if blocked:                           # (cancelling and placing again could leave no stop at all)
+            return True
+        if other:
+            await self._cancel_stops(other, "a closed call's stop order")
+            return False
+        mine = [(oid, qty) for _, oid, qty in stops]
+        if sure <= cover <= maybe:            # enough, and not more than may be held: leave it
+            if cover and owner.stop_order not in {oid for oid, _ in mine}:
+                owner.stop_order = mine[-1][0]
+                if owner.trade.state == OPEN and owner.trade.stop:      # at the trade's stop of now
+                    owner.stop_moves += 1
+                    owner.version += 1
+                    try:
+                        owner.stop_order = await self.broker.move_protect(
+                            owner.contract, cover, owner.stop_order, owner.trade.stop, owner.call_id,
+                            owner.stop_moves) or owner.stop_order
+                    except Exception as exc:  # noqa: BLE001
+                        self.log(f"adopted stop order not moved: {exc}", owner.call_id)
+                self.store.save(self.mode, owner)
+                problem = await self._verify_stop(owner, owner.trade.stop if owner.trade.state == OPEN else None)
+                await self.say(f"🛡 {owner.label()}: found its stop order at Zerodha ({cover})"
+                               + (f".\n⚠️ {problem}" if problem else ", confirmed by Zerodha; keeping it."),
+                               owner.call_id)
+                return True
+            await self._check_triggers(owner, mine, views[owner.call_id].triggers)
+            return True
+        if _time.monotonic() < owner.next_protect:
+            return True
+        keep = [(oid, qty) for oid, qty in mine if oid == owner.stop_order]
+        if len(mine) > 1 and keep and sure <= keep[0][1] <= maybe:   # its own stop order alone is right
+            await self._cancel_stops([(owner, oid, qty) for oid, qty in mine if oid != owner.stop_order],
+                                     f"a second stop order: Zerodha holds {pos}")
+            return False
+        if mine:                              # too much or too little: cancel, read again, then place
+            ctx.setdefault("was", cover)
+            await self._cancel_stops([(owner, oid, qty) for oid, qty in mine],
+                                     f"resizing: Zerodha holds {pos}, cover {cover}")
+            return False
+        await self._place_cover(owner, sure, pos, views[owner.call_id].stop_why, ctx.get("was"))
+        return True
+
+    async def _check_triggers(self, owner: Live, mine: list, triggers: dict) -> None:
+        """Zerodha's stop orders must sit at the trade's stop (a refused move leaves them lower)."""
+        stop = owner.trade.stop
+        if owner.trade.state != OPEN or not stop or _time.monotonic() < owner.next_protect:
+            return
+        for oid, qty in mine:
+            if oid not in triggers or triggers[oid] == stop:
+                continue
+            was = triggers[oid]
+            owner.stop_moves += 1
+            owner.version += 1
+            try:
+                new = await self.broker.move_protect(owner.contract, qty, oid, stop, owner.call_id, owner.stop_moves)
+            except Exception as exc:          # noqa: BLE001
+                self.log(f"stop order not moved: {type(exc).__name__}: {exc}", owner.call_id)
+                new = None
+            st = None
+            if new:
+                try:
+                    st = await self.broker.confirm_stop(new, owner.counted)
+                except Exception:             # noqa: BLE001
+                    st = None
+            if owner.stop_order == oid:
+                owner.stop_order = new
+            self.store.save(self.mode, owner)
+            if st is not None and st.status == "WORKING" and st.confirmed and st.trigger == stop:
+                self.log(f"Zerodha's stop order moved from {was} to the trade's stop {stop}", owner.call_id)
+                continue
+            owner.next_protect = _time.monotonic() + 30
+            if st is not None and st.status == "WORKING":     # still working, at its trigger of now
+                await self.alert_once(f"trigger:{owner.call_id}", f"Zerodha's stop order for {owner.label()} is at "
+                                      f"{st.trigger}{'' if st.confirmed else ' (not confirmed yet)'}, the trade's "
+                                      f"stop is {stop}, and it could not be moved. Trying every 30 s; the trader's "
+                                      f"own stop works while this PC is on. Check Zerodha.")
+                continue
+            if owner.stop_order == new and (st is None or st.status in ("CANCELLED", "REJECTED", "UNKNOWN")):
+                if st is not None and st.status != "UNKNOWN":
+                    owner.stop_order = None   # gone: the 5 s check places one again after 30 s
+                self.store.save(self.mode, owner)
+            unread = st is None or st.status == "UNKNOWN"
+            what = "could not be read" if unread else f"was {st.status.lower()}" + (f" ({st.why})" if st.why else "")
+            head = (f"Zerodha's stop order for {owner.label()} is not confirmed" if unread else
+                    f"NO stop order at Zerodha for {owner.label()}")
+            await self.alert_once(f"trigger:{owner.call_id}", f"{head}: the stop at {was} could not be moved to "
+                                  f"{stop}, so it was cancelled, and its replacement {what}. The trader's own stop "
+                                  f"at {stop} works while this PC is on; trying again every 30 s. Check Zerodha.")
+
+    async def _place_cover(self, owner: Live, qty: int, pos: int, why: str, was: Optional[int]) -> None:
+        trigger = owner.trade.stop or owner.levels.stop
+        owner.stop_moves += 1
+        owner.version += 1
+        try:
+            oid = await self.broker.protect(owner.contract, qty, trigger, owner.call_id, owner.stop_moves)
+        except Exception as exc:              # noqa: BLE001
+            self.log(f"stop order not placed: {type(exc).__name__}: {exc}", owner.call_id)
+            oid = None
+        owner.stop_order = oid
+        self.store.save(self.mode, owner)     # (its stop order is taken over in the same write)
+        last = f" (the last one was {why})" if why and not was else ""
+        problem = await self._verify_stop(owner, trigger) if oid else ""
+        if oid and not problem:
+            owner.next_protect = 0.0
+            what = f"resized from {was} to {qty}" if was else f"placed again for {qty}"
+            await self.say(f"🛡 {owner.label()}: stop order at Zerodha {what} at {trigger}, confirmed by Zerodha "
+                           f"(Zerodha holds {pos}){last}.", owner.call_id)
+        elif owner.stop_order:                # placed, but not confirmed (yet): say exactly that
+            await self.alert_once(f"stop:{owner.call_id}", f"{owner.label()}: a stop order for {qty} at {trigger} "
+                                  f"was sent. {problem} Check Zerodha.")
+        elif problem:                         # sent, then cancelled or rejected by Zerodha
+            await self.alert_once(f"stop:{owner.call_id}", f"{owner.label()}: {problem} Check Zerodha.")
+        else:
+            owner.next_protect = _time.monotonic() + 30
+            await self.alert_once(f"stop:{owner.call_id}", f"NO stop order at Zerodha for {owner.label()}"
+                                  f"{f' (Zerodha {why})' if why else ''}. The trader's own stop at {trigger} works "
+                                  f"while this PC is on; trying again every 30 s. Check Zerodha.")
+
+    async def _cancel_stops(self, stops: list, why: str) -> bool:
+        """Cancel these stop orders; what one sold meanwhile is booked. False if one is unclear."""
+        ok = True
+        for lv, oid, _ in stops:
+            lv.version += 1
+            try:
+                got = await self.broker.cancel_stops([oid])
+            except Exception as exc:          # noqa: BLE001 - read again next time
+                self.log(f"stop order {oid} not cancelled: {exc}", lv.call_id)
+                ok = False
+                continue
+            self.log(f"stop order {oid} cancelled ({why})", lv.call_id)
+            if lv.stop_order == oid:
+                lv.stop_order = None
+            if got.qty and lv.trade.state == OPEN:
+                await self._book_found(lv, Fill(), got)
+            elif not got.qty:                 # (a fill for a trade not open is counted by _absorb later)
+                lv.counted.update(got.ids)
+            self.store.save(self.mode, lv)
+        return ok
+
+    async def _absorb(self, live: Live, view) -> None:
+        """Count a call's finished orders that the trader had not counted yet, and sells made
+        outside the trader that took its holding (booked at their own price: see ownership)."""
+        b, s, out = view.bought, view.sold, view.outside
+        state = live.trade.state
+        if state in (BUYING, SELLING):
+            return                            # its own buy / sell code is counting them
+        if out.qty and state == CLOSED:       # (already booked; the result was marked unknown then)
+            live.counted.update(out.ids)
+            self.store.save(self.mode, live)
+            out = Fill()
+        if out.qty:
+            s = s.join(out)
+            await self.say(f"✋ Zerodha shows {out.qty} of {live.label()} sold outside the trader (by hand or "
+                           f"another system) at {out.price:.2f}: booked at that price.", live.call_id)
+        if not (b.qty or s.qty):
+            new = set(b.ids + s.ids) - live.counted
+            if new:                           # finished with nothing filled (rejected, cancelled)
+                live.counted.update(new)
+                self.store.save(self.mode, live)
+            return
+        if state == CLOSED and not b.qty:     # sold more after the close: nothing of ours to manage
+            live.counted.update(b.ids + s.ids)
+            self.store.save(self.mode, live)
+            await self.alert_once(f"late:{live.call_id}", f"Zerodha shows a sell of {live.label()} that finished "
+                                  f"after the trade closed ({s.qty} sold). Check Zerodha for a short position.")
+            return
+        if state in (WAITING, CANCELLED, CLOSED):
+            closed = state == CLOSED
+            if closed:                        # it holds again: its result is taken back until it closes again
+                if live.call_id in self.book.recorded:
+                    self.book.reopen(live.call_id, live.net)
+                live.net, live.stop_order = None, None
+            live.absorb_buy(b)
+            live.absorb_sell(s)
+            live.version += 1
+            price = b.value / b.qty if b.qty else live.buy_value / max(1, live.bought_qty)
+            if live.held <= 0 and not closed:
+                self.store.save(self.mode, live)
+                return
+            more = live.trade.late_fill(price, self.clock(), cost=self._cost(live, price))
+            if live.held <= 0:                # bought and sold again unseen: book it once more
+                live.trade.teacher_exit("late_fill")
+                await self.after_sell(live, "found at Zerodha")
+                return
+            unwanted = closed or state == CANCELLED or self.book.stopped_for_the_day
+            if unwanted:
+                live.retry_exit, live.next_retry = "late_fill", 0.0
+            self.store.save(self.mode, live)
+            await self.subscribe(live)
+            when = "after the trade closed" if closed else "late"
+            await self._opened(live, more, f"⚠️ Zerodha filled an earlier buy of {live.label()} {when}: "
+                                           f"{live.held} held, bought at {price:.2f}. "
+                               + ("The call had ended, so it is sold now." if unwanted
+                                  else "Traded by the rules from here."))
+            return
+        await self._book_found(live, b, s, "sold_outside" if out.qty else None)    # OPEN
+
+    async def _book_found(self, live: Live, bought: Fill, sold: Fill, why: Optional[str] = None) -> None:
+        """An open trade's orders that finished without the trader seeing it."""
+        live.absorb_buy(bought)
+        live.absorb_sell(sold)
+        live.version += 1
+        if live.held <= 0:
+            live.trade.teacher_exit(why or live.retry_exit or live.trade.stop_reason or "stop")   # OPEN -> SELLING
+            await self.after_sell(live, "found at Zerodha")
+            return
+        self.store.save(self.mode, live)
+        if bought.qty:
+            await self.say(f"➕ Zerodha filled {bought.qty} more of the buy of {live.label()}: holding {live.held}.",
+                           live.call_id)
+        if sold.qty:
+            await self.say(f"➖ Zerodha sold {sold.qty} of {live.label()}: holding {live.held}.", live.call_id)
+
+    # ------------------------------------------------------------------ the close and earlier days
+    def _last_price(self, live: Live):
+        """The last sell-side price of the trade's own day (the feed's, else the saved one)."""
+        q = self.quote_of(live)
+        if q is not None and (q.bid or q.ltp) is not None and q.at.date() == live.day:
+            return q.bid or q.ltp, q.at
+        return live.last_px, live.last_px_at
+
+    async def close_leftovers(self) -> None:
+        """At the report time: a paper trade still held (no live price came to sell it) is booked
+        at the last price seen, marked as an estimate. Real: Zerodha squares MIS off itself; one
+        still open here is reported."""
+        for live in list(self.live.values()):
+            if live.day != self.day or live.trade.state not in (OPEN, SELLING) or live.lock.locked():
+                continue
+            async with live.lock:
+                if self.mode == "paper" and self.broker is not None:
+                    await self._book_at_last_price(live, record=True)
+                else:
+                    await self.alert_once(f"open:{live.call_id}", f"{live.label()} is still open after the "
+                                          f"close by the trader's books. Check Zerodha.")
+
+    async def settle_old_days(self) -> bool:
+        """Once a day (and at start): earlier days' trades never booked. Waiting ones end; held
+        ones are booked at the last price seen (an estimate). Real: only once Zerodha shows the
+        option is not held any more (MIS is squared off by Zerodha), with its position and order
+        list agreeing, on OLD_ZERO_READS reads a minute apart (one empty answer is not enough);
+        while it is held, or cannot be read, the trade stays on the books, the owner is told,
+        and it is looked at again every minute. True when nothing is left to look at again."""
+        done = True
+        for row in self.store.unfinished_before(self.mode, self.day):
+            live = self._live_from_row(row)
+            state = live.trade.state
+            if state == WAITING:
+                live.trade.stop_waiting("day_ended")
+                self.store.save(self.mode, live)
+                self.log(f"{live.label()} from {live.day} ended unbought", live.call_id)
+            elif state == BUYING:
+                await self.alert_once(f"oldbuy:{live.call_id}", f"{live.label()} from {live.day:%d %b}: a buy was "
+                                      f"never confirmed. Check Zerodha's orders of that day.")
+            elif live.held > 0 and self.mode == "paper":
+                await self._book_at_last_price(live, record=False)
+            elif live.held > 0:
+                if self.broker is None:       # no Kite session yet (before the morning login)
+                    done = False
+                    continue
+                held = await self.broker.held_sure(live.contract)    # position and order list agree
+                if held == 0:
+                    seen = self.old_zero[live.call_id] = self.old_zero.get(live.call_id, 0) + 1
+                    if seen >= OLD_ZERO_READS:        # nothing held, on separate reads a minute apart
+                        self.old_zero.pop(live.call_id, None)
+                        await self._book_at_last_price(live, record=False)
+                    else:
+                        done = False
+                    continue
+                self.old_zero.pop(live.call_id, None)
+                done = False
+                await self.alert_once(f"old:{live.call_id}", (
+                    f"{live.label()} bought {live.day:%d %b}: Zerodha still holds {held} of it. It stays on the "
+                    f"books until Zerodha shows it sold: sell it in Zerodha." if held is not None else
+                    f"{live.label()} bought {live.day:%d %b} is not booked yet: Zerodha's position and order "
+                    f"list cannot be read or disagree now. Checking again every minute."), every_sec=1800)
+        return done
+
+    async def _book_at_last_price(self, live: Live, *, record: bool) -> None:
+        px, at = self._last_price(live)
+        if px is not None:
+            how = f"the last price seen, {px} at {at:%d %b %H:%M}"
+        else:
+            px, how = live.trade.entry or Decimal(0), "the buy price (no price was seen after the buy)"
+        if live.trade.state == SELLING:
+            live.trade.sell_failed()
+        live.trade.teacher_exit("close_estimate")             # OPEN -> SELLING
+        live.version += 1
+        note = f" No live price before the close: booked at {how}, an estimate."
+        if self.mode == "paper":
+            q = Quote(self.clock(), px, px, None)
+            fill = await self.broker.sell(live.contract, live.held, lambda: q, live.call_id, live.counted,
+                                          live.sell_rounds)
+            live.sell_rounds += 1
+            live.absorb_sell(fill)
+            await self.after_sell(live, "close_estimate", record=record, note=note)
+        else:
+            await self.after_sell(live, "close_estimate", record=record, est=px,
+                                  note=note + " Check the real price in Zerodha's contract note.")
+
+    async def recover(self, live: Live) -> None:
+        """A buy whose outcome is unknown (an unclear reply, an error or a restart while it was out).
+        Its order is looked for in Zerodha's list for UNCLEAR_BUY_SEC; if it never shows, the call
+        ends (it may still fill: the 5 s check then counts it and sells it), so a second buy can
+        never join a first one that is still out."""
+        live.version += 1
+        expect = live.unclear_tag if _time.monotonic() < live.unclear_until else None
+        try:
+            fill = await self.broker.recover_buy(live.contract, live.call_id, live.counted, live.held, expect)
+        except Exception as exc:              # noqa: BLE001
+            live.next_retry = _time.monotonic() + 3
+            await self.alert_once(f"recover:{live.call_id}", f"Cannot check the buy of {live.label()} ({exc}). "
+                                  f"Retrying; please check Zerodha.")
+            return
+        live.needs_recovery = False
+        unseen = live.unclear_tag is not None and live.unclear_tag not in fill.tags
+        live.unclear_tag = None
+        live.absorb_buy(fill)
+        for n in fill.notes:
+            self.log(n, live.call_id)
+        if live.trade.state != BUYING:
+            self.store.save(self.mode, live)
+            return
+        if live.bought_qty > 0:
+            price = live.buy_value / live.bought_qty
+            more = live.trade.bought(price, self.clock(), cost=self._cost(live, price))
+            self.store.save(self.mode, live)
+            await self._opened(live, more, f"✅ Bought {live.label()}: {live.bought_qty} at {price:.2f} "
+                                           f"(found at Zerodha after an unclear reply or a restart).")
+        elif unseen:                          # never seen: it may still fill, so never buy again
+            live.trade.buy_unfilled()
+            acts = live.trade.stop_waiting("buy_order_unclear")
+            self.store.save(self.mode, live)
+            await self.alert_once(f"unseen:{live.call_id}", f"The buy order of {live.label()} never showed in "
+                                  f"Zerodha's order list. The call is not bought again; if Zerodha fills that "
+                                  f"order later, it is protected and sold at once. Check Zerodha's orders.")
+            await self.execute(live, acts, None)
+        else:
+            live.trade.buy_unfilled()
+            self.store.save(self.mode, live)
+            if self.book.stopped_for_the_day:
+                await self.execute(live, live.trade.stop_waiting("day_loss_limit"), None)
+
+    async def _opened(self, live: Live, more: list, text: str) -> None:
+        """Just bought: place the protective stop first, then post one message for both."""
+        stops = [a for a in more if a.kind in (SET_STOP, MOVE_STOP)]
+        for i, a in enumerate(stops):
+            await self._stop(live, a, lead=text if i == 0 else None)
+        if not stops:
+            await self.say(text, live.call_id)
+        await self.execute(live, [a for a in more if a.kind not in (SET_STOP, MOVE_STOP)], None)
+
+    # ------------------------------------------------------------------ actions
+    async def execute(self, live: Live, actions: list, q: Optional[Quote]) -> None:
+        if actions:
+            live.version += 1
+        for a in list(actions):
+            if a.kind == BUY:
+                await self._buy(live, a, q)
+            elif a.kind in (SET_STOP, MOVE_STOP):
+                await self._stop(live, a)
+            elif a.kind == SELL:
+                await self._sell(live, a)
+            elif a.kind == A_CANCEL:
+                self.store.save(self.mode, live)
+                await self.unsubscribe_if_unused(live)
+                await self.say(f"❌ {live.label()} cancelled: {a.reason.replace('_', ' ')}.", live.call_id)
+
+    async def _give_up(self, live: Live, reason: str) -> None:
+        live.trade.buy_unfilled()
+        await self.execute(live, live.trade.stop_waiting(reason), None)
+
+    async def _buy(self, live: Live, a, q: Optional[Quote]) -> None:
+        if self.book is not None and self.book.stopped_for_the_day:
+            await self._give_up(live, "day_loss_limit")    # never a buy once the day's loss limit is hit
+            return
+        if self.entries_halted():
+            await self._give_up(live, "day_result_unknown")   # a sale's real price is not known today
+            return
+        if live.buy_attempts >= self.s.buy_attempts:
+            await self._give_up(live, "buy_not_filled")
+            return
+        if _time.monotonic() - live.last_unfilled < 3:
+            live.trade.buy_unfilled()          # let the price settle before another order
+            return
+        qty, limit = live.planned_qty, a.price
+        two, why_two = False, ""
+        if self.rules.smarter and live.bought_qty == 0:
+            oi = self.oi_signal(live, q.at if q is not None else self.clock())
+            if self.book is not None and self.book.gave_back and oi <= 0:
+                await self._give_up(live, "today_gave_back_half_its_best_and_OI_does_not_favour_this_call")
+                return
+            base = self.rules.lots * live.contract.lot_size
+            qty = live.planned_qty = base
+            if self.rules.second_lot and oi > 0:
+                if self.book is not None and self.book.last_loss:
+                    why_two = "1 lot: the last trade lost"
+                elif q is None or sized(q, 2 * base).ask is None or sized(q, 2 * base).ask > limit:
+                    why_two = "1 lot: too little offered for 2 lots"
+                else:
+                    two = True
+        if self.broker.unsettled(live.contract.tradingsymbol):   # an earlier order may still fill or sell
+            await self._give_up(live, "an_earlier_order_of_this_option_is_unclear")
+            return
+        try:
+            funds = await self.broker.funds(live.contract)     # (this read must show the option free too)
+            if await self.broker.holds_other(live.contract):   # the last reads before the order
+                await self._give_up(live, "account_already_holds_this_option")
+                return
+        except AlreadyHeld:
+            await self._give_up(live, "account_already_holds_this_option")
+            return
+        except Exception as exc:              # noqa: BLE001 - nothing was sent
+            live.trade.buy_unfilled()
+            live.last_unfilled = _time.monotonic()
+            self.log(f"funds check failed: {type(exc).__name__}: {exc}", live.call_id)
+            return
+        wait = self._unbooked(live)           # the day's result must be whole before a buy
+        if wait:
+            live.trade.buy_unfilled()
+            live.last_unfilled = _time.monotonic()
+            self.last_stop_check = 0.0        # book it at the next 5 s check (now)
+            self.log(f"buy waits: {wait}", live.call_id)
+            return
+        if two:                               # 2 lots only if the money covers them at the limit
+            need2 = limit * 2 * qty + side_charges(live.contract.exchange, "BUY", limit * 2 * qty) + 50
+            if funds is not None and funds >= need2:
+                qty = live.planned_qty = 2 * qty
+                why_two = "2 lots: OI favours it"
+            else:
+                why_two = "1 lot: not enough money for 2"
+        need = limit * qty + side_charges(live.contract.exchange, "BUY", limit * qty) + 50
+        if funds is None or funds < need:
+            await self.say(f"💸 Skipped {live.label()}: not enough money (needs about {money(need)}, free "
+                           f"{'unknown' if funds is None else money(funds)}).", live.call_id)
+            live.trade.buy_unfilled()
+            live.trade.stop_waiting("not_enough_money")   # skipped quietly: the line above says why
+            self.store.save(self.mode, live)
+            await self.unsubscribe_if_unused(live)
+            return
+        live.buy_attempts += 1
+        self.store.save(self.mode, live)       # the attempt number is saved before the order leaves
+        try:
+            fill = await self.broker.buy(live.contract, qty, limit,
+                                         sized(q, qty) if (q is not None and self.rules.smarter) else q,
+                                         live.call_id, live.buy_attempts)
+        except Exception as exc:              # noqa: BLE001 - outcome unknown: ask Zerodha before anything else
+            live.needs_recovery = True        # look for it in Zerodha's order list for up to a minute
+            live.unclear_tag = order_tag(live.call_id, "B", live.buy_attempts)
+            live.unclear_until = _time.monotonic() + UNCLEAR_BUY_SEC
+            self.store.save(self.mode, live)
+            await self.alert_once(f"buy:{live.call_id}", f"Buy of {live.label()} ended unclear ({exc}). "
+                                  f"Checking Zerodha.")
+            return
+        live.absorb_buy(fill)
+        for n in fill.notes:
+            self.log(n, live.call_id)
+        if live.bought_qty > 0:
+            price = live.buy_value / live.bought_qty
+            more = live.trade.bought(price, self.clock(), cost=self._cost(live, price))
+            self.store.save(self.mode, live)
+            extra = f" (wallet {money(self.wallet())})" if self.mode == "paper" else ""
+            if why_two:
+                extra += f" ({why_two})"
+            if live.trade.chased:
+                extra += " (above the called range, within halfway to T1)"
+            await self._opened(live, more, f"✅ Bought {live.label()}: {live.bought_qty} at {price:.2f}{extra}.")
+        else:
+            live.trade.buy_unfilled()
+            live.last_unfilled = _time.monotonic()
+            self.store.save(self.mode, live)
+
+    async def _verify_stop(self, live: Live, price: Optional[Decimal]) -> str:
+        """Every stop order the trader reports on is read back from Zerodha first (waiting a few
+        seconds while Zerodha is still validating it). Returns "" when Zerodha confirms it
+        working at `price` (any price when None); otherwise the warning for the group. A
+        cancelled or rejected one is dropped from the trade, and the 5 s check places one again
+        after 30 s."""
+        own = (f"the trader's own stop at {price} works while this PC is on" if price else
+               "the trader's own stop works while this PC is on")
+        if not live.stop_order:
+            then = ("an earlier order's reply was lost: none is placed until it shows"
+                    if self.broker.unclear(live.contract.tradingsymbol) else "the 5 s check places one")
+            return f"NO stop order at Zerodha: {own}; {then}."
+        try:
+            st = await self.broker.confirm_stop(live.stop_order, live.counted)
+        except Exception:                     # noqa: BLE001
+            st = None
+        if st is None or st.status == "UNKNOWN":
+            return f"Zerodha's stop order could not be confirmed: {own}; the 5 s check reads it again."
+        if st.status in ("CANCELLED", "REJECTED"):
+            why = st.status.lower() + (f": {st.why}" if st.why else "")
+            live.stop_order, live.next_protect = None, _time.monotonic() + 30
+            self.store.save(self.mode, live)
+            return f"NO stop order at Zerodha (Zerodha {why}): {own}; placing one again in 30 s."
+        if st.status == "COMPLETE":
+            return "Zerodha's stop order has sold: booking it."
+        if st.status == "WORKING" and not st.confirmed:
+            return (f"Zerodha has not confirmed the stop order yet ({st.raw}): {own}; the 5 s check reads it "
+                    f"again.")
+        if st.status == "WORKING" and price is not None and st.trigger is not None and st.trigger != price:
+            return (f"Zerodha's stop order is still at {st.trigger}: the 5 s check keeps trying to move it "
+                    f"(the trader's own stop is {price} while this PC is on).")
+        return ""
+
+    async def _stop(self, live: Live, a, lead: Optional[str] = None) -> None:
+        """Set or move the stop (real: Zerodha's stop order too). lead: a message to post with it."""
+        live.stop_moves += 1
+        try:
+            live.stop_order = await self.broker.move_protect(live.contract, live.held, live.stop_order, a.price,
+                                                             live.call_id, live.stop_moves)
+        except Exception as exc:              # noqa: BLE001 - the trader's own stop still works
+            self.log(f"stop order not set at Zerodha: {type(exc).__name__}: {exc}", live.call_id)
+        self.store.save(self.mode, live)       # (its stop order is taken over in the same write)
+        lag = ""
+        if self.mode == "real":               # say only what Zerodha confirms
+            problem = await self._verify_stop(live, a.price)
+            lag = f"\n⚠️ {problem}" if problem else ""
+        if lead or a.kind == SET_STOP or a.reason in NOTIFY_STOP_REASONS or a.reason.startswith("target_"):
+            what = {"stop": "stop", "stop_raised": "stop (raised)", "profit_lock": "profit lock: stop"}.get(
+                a.reason, a.reason.replace("_", " ") + ": stop")
+            await self.say((f"{lead}\n🛡 {what[0].upper() + what[1:]} {a.price}." if lead else
+                            f"🛡 {live.label()}: {what} {a.price}.") + lag, live.call_id)
+        elif lag:
+            await self.alert_once(f"stop:{live.call_id}", f"{live.label()}: stop {a.price}.{lag}")
+        else:
+            self.log(f"{a.reason}: stop {a.price}", live.call_id)
+
+    async def _sell(self, live: Live, a) -> None:
+        if not live.retry_exit:               # the exit is saved before any order is touched
+            live.retry_exit = a.reason
+        self.store.save(self.mode, live)
+        try:
+            fill = await self.broker.sell(live.contract, live.held, lambda: self._sell_quote(live), live.call_id,
+                                          live.counted, live.sell_rounds, restop=live.trade.stop,
+                                          stops=[live.stop_order] if live.stop_order else [], known=live.counted)
+        except Exception as exc:              # noqa: BLE001 - still held: retried every 5 s
+            live.sell_rounds += 1
+            live.trade.sell_failed()
+            live.retry_exit, live.next_retry = a.reason, _time.monotonic() + 5
+            self.store.save(self.mode, live)
+            await self.alert_once(f"sell:{live.call_id}", f"Sell of {live.label()} failed ({exc}). Retrying every "
+                                  f"5 s; check Zerodha.", every_sec=120)
+            return
+        live.sell_rounds += 1
+        live.absorb_sell(fill)
+        for n in fill.notes:
+            self.log(n, live.call_id)
+        if fill.stop_cancelled:
+            live.stop_order = fill.stop_order          # the old stop order is gone: this is the new one (or None)
+        if fill.left > 0:
+            live.trade.sell_failed()
+            live.retry_exit, live.next_retry = a.reason, _time.monotonic() + 5
+            self.store.save(self.mode, live)
+            why = ("no live price" if any("no live price" in n for n in fill.notes) else
+                   "Zerodha's position and order list disagree" if any("disagree" in n for n in fill.notes)
+                   else "an earlier order's reply was lost" if any("reply was lost" in n for n in fill.notes)
+                   else "not sold")
+            guard, kind = (await self._stop_guard(live)) if self.mode == "real" else ("", "")
+            await self.alert_once(f"sell:{live.call_id}:{kind}", f"{live.label()}: {fill.left} still held ({why}). "
+                                  f"Retrying every 5 s; check Zerodha.{guard}", every_sec=120)
+            return
+        await self.after_sell(live, a.reason)
+
+    async def _stop_guard(self, live: Live) -> tuple:
+        """What Zerodha says about the stop order right now: (text for the group, kind)."""
+        if not live.stop_order:
+            return " No stop order at Zerodha now: the 5 s check places one for whatever Zerodha still holds.", "none"
+        try:
+            st = await self.broker.confirm_stop(live.stop_order, live.counted)
+        except Exception:                     # noqa: BLE001
+            st = None
+        if st is None or st.status == "UNKNOWN":
+            return " Could not confirm Zerodha's stop order: check it.", "unknown"
+        if st.status == "WORKING" and not st.confirmed:
+            return f" Zerodha has not confirmed the stop order yet ({st.raw}): check it.", "unconfirmed"
+        if st.status == "WORKING":
+            return " Zerodha's stop order is in place.", "working"
+        if st.status == "COMPLETE":
+            return " Zerodha's stop order has sold: booking it.", "sold"
+        then = (": none is placed until the unclear order shows" if self.broker.unclear(live.contract.tradingsymbol)
+                else ": placing one")
+        return (f" NO working stop order at Zerodha (it was {st.status.lower()}"
+                + (f": {st.why}" if st.why else "") + f"){then}."), "gone"
+
+    async def after_sell(self, live: Live, reason: str, *, record: bool = True, note: str = "",
+                         est: Optional[Decimal] = None) -> None:
+        """Book the closed trade (state SELLING; everything sold, or nothing left at Zerodha).
+        record=False: a trade of an earlier day (today's book and loss limit are not touched).
+        est: the price for what was not sold through the trader (default: last price, else stop)."""
+        live.version += 1
+        if live.held > 0 and record and self.mode == "real":
+            await self._take_outside(live)    # sold outside the trader: booked at its real price
+        missing = live.held
+        unknown = False
+        if missing > 0:                        # Zerodha holds less than we bought: sold elsewhere
+            unknown = record and self.mode == "real"
+            if est is None:
+                q = self.quote_of(live)
+                est = (q.ltp if q is not None and q.ltp else live.trade.stop) or Decimal(0)
+            live.sold_qty += missing
+            live.sell_value += est * missing
+            if not note:
+                note = f" {missing} were not at Zerodha any more: priced at {est} (estimate)."
+        if unknown:                            # the day's real loss is not known: no new entries today
+            self.store.put(f"unpriced_{self.mode}", live.day.isoformat())
+            note += (f" 🛑 Its real sale price is not known, so the day's loss limit cannot be trusted: no new "
+                     f"trades for the rest of today. Check Zerodha's contract note.")
+        extra = live.sold_qty - live.bought_qty
+        if extra > 0:                          # its orders sold more than they bought: not ours to book
+            avg = live.sell_value / live.sold_qty
+            live.sell_value -= avg * extra
+            live.sold_qty = live.bought_qty
+            note += (f" ⚠️ Zerodha's orders for this trade sold {extra} more than it bought: only its own "
+                     f"{live.bought_qty} are booked. Check Zerodha for a short or another holding sold.")
+        exit_price = (live.sell_value / live.sold_qty) if live.sold_qty else Decimal(0)
+        live.trade.sold(exit_price, self.clock())
+        live.retry_exit = None
+        ex = live.contract.exchange
+        charges = (side_charges(ex, "BUY", live.buy_value, live.buy_orders)
+                   + side_charges(ex, "SELL", live.sell_value, live.sell_orders))
+        live.net = (live.sell_value - live.buy_value - charges).quantize(PAISA)
+        if not record:
+            self.store.save(self.mode, live)
+            await self.unsubscribe_if_unused(live)
+            extra = f" Wallet {money(self.wallet())}." if self.mode == "paper" else ""
+            await self.say(f"📕 {live.day:%d %b}: {'🟢' if live.net >= 0 else '🔴'} Sold {live.label()}: {live.sold_qty} "
+                           f"at {exit_price:.2f} ({live.trade.end_reason.replace('_', ' ')}). Net {money(live.net)} "
+                           f"after {money(charges)} costs.{extra}{note}", live.call_id)
+            return
+        was_halted = self.book.stopped_for_the_day
+        cancels = self.book.record_result(live.call_id, live.net)
+        if self.book.stopped_for_the_day:
+            self.store.put(f"halted_{self.mode}", live.day.isoformat())
+        self.store.save(self.mode, live)
+        for key, _ in cancels:                 # saved before any message, so a restart cannot revive them
+            other = self.live.get(key)
+            if other is not None:
+                self.store.save(self.mode, other)
+        await self.unsubscribe_if_unused(live)
+        extra = f" Wallet {money(self.wallet())}." if self.mode == "paper" else ""
+        await self.say(f"{'🟢' if live.net >= 0 else '🔴'} Sold {live.label()}: {live.sold_qty} at {exit_price:.2f} "
+                       f"({live.trade.end_reason.replace('_', ' ')}). Net {money(live.net)} after "
+                       f"{money(charges)} costs. Day {money(self.book.day_net)}.{extra}{note}", live.call_id)
+        if self.book.stopped_for_the_day and not was_halted:
+            await self.say(f"🛑 Day loss limit {money(self.rules.max_day_loss)} reached: no new trades for the "
+                           f"rest of today, even if open trades win some back.")
+        for key, acts in cancels:
+            other = self.live.get(key)
+            if other is not None:
+                await self.execute(other, acts, None)
+
+    async def _take_outside(self, live: Live) -> None:
+        """Real: sells made outside the trader that took this trade's holding (by hand or
+        another system), found in one whole, consistent read of Zerodha, are counted at their
+        own prices, one execution at a time. Nothing on a read that cannot be trusted (the price
+        then stays unknown); a trade book that does not show every execution yet is read again
+        (up to three reads a second apart)."""
+        sym = live.contract.tradingsymbol
+        for n in range(3):
+            if n:
+                await getattr(self.broker, "sleep", asyncio.sleep)(1.0)
+            try:
+                snap = await self.broker.snapshot()
+            except Exception as exc:          # noqa: BLE001
+                self.log(f"Zerodha unreadable while booking: {exc}", live.call_id)
+                continue
+            if self.broker.missing(snap[0], live.counted) or self.broker.stale(snap[0], sym):
+                continue
+            view = self.broker.call_view(snap, live.contract, live.call_id, live.counted)
+            if view.own is not None:
+                break
+        else:
+            return
+        out = view.outside
+        if out.qty:
+            live.absorb_sell(out)
+            self.log(f"{out.qty} sold outside the trader at {out.price:.2f} (orders {', '.join(out.ids)})",
+                     live.call_id)
+
+    def _unbooked(self, live: Live) -> str:
+        """Why a buy must wait for the day's result to be booked first ("" when it need not).
+        Another trade's exit is under way; or (real) the last read before this buy (holds_other)
+        shows another of today's trades with an order that finished (or partly sold) and is not
+        booked yet (a stop order that sold, a sale by hand, a late buy), or ownership it cannot
+        work out. The day's loss limit is then checked again on the booked result before any buy
+        (this read was the last one: nothing between it and the order)."""
+        others = [lv for lv in self.live.values() if lv is not live and lv.day == self.day]
+        if any(lv.trade.state == SELLING for lv in others):
+            return "another trade's exit is under way"
+        if self.mode != "real":
+            return ""
+        snap = getattr(self.broker, "last_read", None)
+        if snap is None:
+            return "no last read of Zerodha"
+        for lv in others:
+            view = self.broker.call_view(snap, lv.contract, lv.call_id, lv.counted)
+            if view.bought.qty or view.sold.qty or view.outside.qty:
+                return f"{lv.label()} has orders that finished and are not booked yet"
+            if view.own is None and any(str((o or {}).get("tradingsymbol")) == lv.contract.tradingsymbol
+                                        for o in snap[0]):
+                return f"who holds {lv.contract.tradingsymbol} is not known yet"
+            prefix = tag_prefix(lv.call_id)
+            for o in snap[0]:
+                try:
+                    part = int((o or {}).get("filled_quantity") or 0) > 0 and not self.broker._done(o)
+                except (TypeError, ValueError):
+                    part = True
+                if part and str(o.get("tag") or "").startswith(prefix):
+                    return f"{lv.label()} has an order that filled in part"
+        return ""
+
+    def entries_halted(self) -> bool:
+        """A trade of today whose real sale price is not known: no new entries (see after_sell)."""
+        return self.store.get(f"unpriced_{self.mode}") == self.day.isoformat()
+
+    # ------------------------------------------------------------------ report
+    def report_text(self, day: date) -> str:
+        rows = self.store.trades(self.mode, day)
+        lines, total, done = [], Decimal(0), 0
+        for r in rows:
+            snap = json.loads(r["snap"])
+            c = contract_from_json(r["contract"])
+            what = f"{c.underlying} {c.strike} {c.option_type}"
+            if r["net"] is not None:
+                done += 1
+                total += _d(r["net"])
+                lines.append(f"• {what}: {snap.get('entry')} → {snap.get('exit')} "
+                             f"({(snap.get('end_reason') or '').replace('_', ' ')}) {money(r['net'])}")
+            else:
+                lines.append(f"• {what}: {(snap.get('end_reason') or snap.get('state') or '').replace('_', ' ')}")
+        head = f"📊 {day:%d %b}: {done} trade{'s' if done != 1 else ''}, net {money(total)}"
+        if self.mode == "paper":
+            head += f", wallet {money(self.wallet())}"
+        return head + ("\n" + "\n".join(lines) if lines else "\nNo calls traded.")
+
+    async def report(self, day: date) -> bool:
+        """Send the day's report; True once Telegram confirmed it (or there is no group to send to)."""
+        mid = await self.say(self.report_text(day))
+        return self.bot is None or mid is not None
+
+
+# =============================================================================== running
+class Runtime:
+    """Wires the trader to Kite, the bot and the clock, and keeps them going all day."""
+
+    def __init__(self, settings: TraderSettings, rules: TradeRules):
+        self.s, self.rules = settings, rules
+        self.store = Store(TRADER_DB)
+        self.ledger = Ledger(LEDGER_DB, settings.channel_id)
+        self.bot, self.bot_task = None, None
+        self.trader = Trader(settings, rules, self.store, self.ledger, bot=None)
+        if settings.mode == "paper":
+            self.trader.broker = PaperBroker(self.trader.wallet)
+        self.rest: Optional[KiteRest] = None
+        self.session_day: Optional[date] = None
+        self.feed_task: Optional[asyncio.Task] = None
+        self.stop = asyncio.Event()
+
+    def ensure_bot(self) -> None:
+        """Join the Teacher group as soon as TEACHER_CHAT_ID is set (no restart needed)."""
+        if self.bot is not None:
+            return
+        token, chat = tt.read_setting("TEACHER_BOT_TOKEN"), tt.read_setting("TEACHER_CHAT_ID")
+        if not (token and chat):
+            return
+        from teacher_bot import TeacherBot
+        self.bot = self.trader.bot = TeacherBot(token, int(chat), log=self.trader.log)
+        self.bot_task = asyncio.create_task(self.bot.poll(self.trader.on_press, self.stop))
+        self.trader.log("Teacher group connected")
+
+    async def ensure_session(self, now: datetime) -> None:
+        self.ensure_bot()
+        in_hours = now.weekday() < 5 and self.s.session_from <= now.time() <= self.s.session_until
+        if not in_hours:
+            await self.close_session()
+            return
+        if self.session_day == now.date() and self.rest is not None:
+            return
+        await self.close_session()
+        try:
+            cfg = await asyncio.to_thread(load_config, now.date())
+            if self.s.mode == "real" and not cfg.order_proxy:
+                raise KiteError("no static-IP order route in Production's .env: real orders refused")
+        except KiteError as exc:
+            if now.time() >= time(9, 15):     # before that the morning login may simply not be done yet
+                await self.trader.alert_once("session", f"Trader has no Kite session today: {exc}. Calls are "
+                                             f"not traded until it has one (retrying every minute).",
+                                             every_sec=6 * 3600)
+            else:
+                self.trader.log(f"no Kite session yet: {exc}")
+            return
+        self.rest = KiteRest(cfg, require_proxy=self.s.mode == "real")
+        self.session_day = now.date()
+        self.trader.instruments = Instruments(lambda: self.rest, DATA)
+        if self.s.mode == "real":
+            self.trader.broker = KiteBroker(self.rest, RealSettings(product=self.s.product), log=self.trader.log)
+        self.trader.feed = TickFeed(cfg.api_key, lambda: cfg.access_token, self.trader.on_quote, log=self.trader.log)
+        for live in self.trader.live.values():
+            if live.trade.state in ACTIVE:
+                await self.trader.feed.subscribe(live.contract.token)
+        self.feed_task = asyncio.create_task(self.trader.feed.run(self.stop))
+        self.trader.log(f"Kite session ready for {now.date()} ({self.s.mode})")
+
+    async def close_session(self) -> None:
+        if self.feed_task is not None:
+            self.feed_task.cancel()
+            try:
+                await self.feed_task
+            except (asyncio.CancelledError, Exception):    # noqa: BLE001
+                pass
+            self.feed_task = None
+        if self.rest is not None:
+            await self.rest.close()
+            self.rest = None
+        if self.s.mode == "real":
+            self.trader.broker = None             # the closed session cannot place or read orders
+        self.session_day = None
+
+    async def loop(self, every: float, fn, name: str) -> None:
+        while not self.stop.is_set():
+            try:
+                await fn()
+            except Exception as exc:          # noqa: BLE001 - keep every loop alive; the log says why
+                self.trader.log(f"{name} error: {type(exc).__name__}: {exc}")
+            try:
+                await asyncio.wait_for(self.stop.wait(), timeout=every)
+            except asyncio.TimeoutError:
+                pass
+
+    async def run(self) -> None:
+        t = self.trader
+        self.ensure_bot()
+        t.ensure_day(now_ist().date())
+        wallet = f" Paper wallet {money(t.wallet())}." if self.s.mode == "paper" else ""
+        await t.say(("Trader started in PAPER mode: live prices, no real orders." if self.s.mode == "paper" else
+                     "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
+                    + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
+                    + (f" (2 when OI favours it)" if self.rules.smarter and self.rules.second_lot else "")
+                    + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}.")
+        tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
+                 asyncio.create_task(self.loop(0.5, t.poll_ledger, "ledger")),
+                 asyncio.create_task(self.loop(1.0, t.clock_tick, "clock"))]
+        try:
+            await asyncio.gather(*tasks)
+        finally:
+            await self.close_session()
+
+
+def status_text(settings: TraderSettings) -> str:
+    store = Store(TRADER_DB)
+    trader = Trader.__new__(Trader)
+    trader.store, trader.mode, trader.s = store, settings.mode, settings
+    return f"mode {settings.mode}\n" + Trader.report_text(trader, now_ist().date())
+
+
+async def check(settings: TraderSettings) -> int:
+    """Read-only readiness check; places nothing."""
+    from teacher_kite import own_uncommitted_cash
+    print(f"mode: {settings.mode} (TE_MODE), product {settings.product}, trading "
+          f"{'on' if settings.trading else 'OFF'}")
+    rules = TradeRules.from_env(tt.read_setting)
+    print(f"strategy: {rules.strategy} (TE_STRATEGY), {rules.lots} lot"
+          + (f", second lot on favourable OI, give-back check from {money(rules.giveback_arm)}"
+             if rules.smarter and rules.second_lot else ""))
+    try:
+        cfg = load_config(now_ist().date())
+    except KiteError as exc:
+        print(f"Kite: NOT READY - {exc}")
+        return 1
+    print("Kite login today: yes")
+    print(f"static-IP order route: {'set' if cfg.order_proxy else 'MISSING - real orders are refused'}")
+    rest = KiteRest(cfg, require_proxy=False)
+    problems = 0 if cfg.order_proxy or settings.mode == "paper" else 1
+    try:
+        cash = own_uncommitted_cash(await rest.margins(), await rest.positions(), await rest.orders())
+        print(f"own free cash at Zerodha: {'unreadable' if cash is None else money(cash)}")
+        problems += cash is None
+        for ex in ("NFO", "BFO"):
+            text = await rest.instruments(ex)
+            print(f"{ex} instrument list: {max(0, text.count(chr(10)) - 1)} rows")
+    except KiteError as exc:
+        print(f"Kite read failed: {exc}")
+        problems += 1
+    finally:
+        await rest.close()
+    token, chat = tt.read_setting("TEACHER_BOT_TOKEN"), tt.read_setting("TEACHER_CHAT_ID")
+    print(f"Teacher group: {'set' if token and chat else 'NOT SET (notices only in the log)'}")
+    if settings.owner_ids:
+        print(f"button accounts (TEACHER_OWNER_IDS): {len(settings.owner_ids)} set")
+    else:
+        print("button accounts (TEACHER_OWNER_IDS): NOT SET - anyone in the group may press Exit / Keep and no one "
+              "may answer 'Not at Zerodha'" + (" (needed for real mode)" if settings.mode == "real" else ""))
+        problems += settings.mode == "real"
+    print("ready" if not problems else f"{problems} problem(s)")
+    return 1 if problems else 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="Teacher Execution trader (paper or real)")
+    ap.add_argument("command", choices=["run", "status", "check"])
+    args = ap.parse_args(argv)
+    for stream in (sys.stdout, sys.stderr):         # ₹ and emoji on any Windows console
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
+    settings, rules = TraderSettings.from_env(), TradeRules.from_env(tt.read_setting)
+    if args.command == "status":
+        print(status_text(settings))
+        return 0
+    if args.command == "check":
+        return asyncio.run(check(settings))
+    from teacher_userclient import single_instance
+    with single_instance(DATA / "teacher_trader"):
+        asyncio.run(Runtime(settings, rules).run())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

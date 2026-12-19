@@ -22,3 +22,10 @@ logs/
 
 # Penny research raw candles and scratch state.
 docs/research/penny/**/_local/
+
+# Teacher Execution (Telegram reader and trader): the partner-account session grants full
+# account access and must never be committed; logs may hold channel metadata.
+*.session
+*.session-journal
+python-engine/data/teacher_*
+!python-engine/data/teacher_*.md

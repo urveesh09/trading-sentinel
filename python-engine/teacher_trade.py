@@ -1,0 +1,668 @@
+"""Teacher Execution trade rules: the owner's buy, stop and exit rules (18 Dec 2026).
+
+Pure and deterministic: quotes in, actions out. No broker, no I/O, no clock.
+Paper trading (phase 3) and real orders (phase 4) both drive this one object,
+so the rules are written and tested once. Prices are Decimal points of premium.
+
+Owner rules
+  * One entry and one exit per call: no averaging, no partial exit, no re-entry,
+    and no second trade on an option that is already being traded.
+  * Size: TE_LOTS lots (default 1).
+  * Buy only between the called price and TE_ENTRY_ABOVE (5) above it, never lower.
+    Above that the call is ignored at once (a wrong message, or the move is gone);
+    below it, wait for the price to rise into the band.
+  * Stop: the teacher's SL, raised by 5 when entry - SL is more than 20, and by 10
+    when it is 30 or more ("entry" is our own buy price).
+  * Profit lock: once the price has gained TE_LOCK_ARM (3 points), the stop moves to
+    entry + TE_LOCK_KEEP (1 point), so the trade cannot become a loss. Each is
+    points ("3") or a share of the way from entry to the first target ("66%").
+  * Each target reached moves the stop up to that target - TE_TARGET_LOCK (3).
+    After the first target the stop also trails the peak by TE_TRAIL (5 points):
+    when the price peaks and falls back, it sells. The stop never moves down.
+  * No new buy after TE_ENTRY_CUTOFF (15:00); sell anything open at TE_SQUARE_OFF
+    (15:15).
+  * On the option's own expiry day, from TE_EARLY_STOP (14:30): no new buys; an
+    open trade in profit or at par is sold, one in loss is held under its stop and
+    sold as soon as it is back to par.
+  * Daily loss limit TE_MAX_DAY_LOSS (Rs 5,000 net): once reached, no new trades
+    that day and waiting entries are cancelled; open trades keep their stops.
+  * The teacher's own exit / cancel for a call (teacher_exit): the runner asks the
+    owner and acts on the answer, or after the timeout; this object only executes.
+
+Strategy (TE_STRATEGY, 20 Dec 2026): "gsafe_smarter" (the default when the trader reads .env)
+replaces the band, lock, target and trail rules above with the owner's chosen research rules
+(docs/teacher-execution/RESEARCH.md, Round 6):
+  * Entry (CH): a price above the band is not ignored. If the ask is at most halfway from the top
+    of the called range to T1 (and at least TE_MIN_ROOM below T1), buy up to there; higher, keep
+    waiting (the usual entry window, stop and cutoffs still apply).
+  * Exit (C): D = T1 - our fill. Once the best bid has gained 80% of D, the stop trails the best
+    bid's peak by 10% of D, never below the floor fill + max(2, costs per unit + one tick). If the
+    bid has fallen a full D below the fill while the open interest of the five strikes around this
+    one turns against the trade (3-minute put/call ratio), sell (oi_exit). The adjusted teacher
+    stop stays the hard stop; no stop ever moves down.
+  * Size and the day's give-back rule are applied by the trader (second lot on favourable OI,
+    none right after a loss; after the day gives back half of a gain of TE_GIVEBACK_ARM or more,
+    each new call is bought only if OI favours it). The book keeps the facts they need.
+"classic" keeps the rules above unchanged.
+
+Recommendations built in (each a setting)
+  * Never buy within TE_MIN_ROOM (2) of the stop or of the first target.
+  * Give up the entry if the price falls to the teacher's SL first, or after
+    TE_ENTRY_WAIT_MIN minutes.
+  * Optional, off by default (TE_PRE_TRAIL_ARM): before the first target, once the
+    price is that far towards it, trail the peak by TE_PRE_TRAIL (3) so a near-miss
+    keeps most of its gain. To be compared side by side on paper.
+"""
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass
+from datetime import date, datetime, time, timedelta, timezone
+from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal, InvalidOperation
+from typing import Callable, Optional
+
+IST = timezone(timedelta(hours=5, minutes=30))
+CLASSIC, GSAFE_SMARTER = "classic", "gsafe_smarter"
+STRATEGIES = (CLASSIC, GSAFE_SMARTER)
+MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
+
+WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED = (
+    "WAITING", "BUYING", "OPEN", "SELLING", "CLOSED", "CANCELLED")
+ACTIVE = frozenset({WAITING, BUYING, OPEN, SELLING})
+
+BUY, SET_STOP, MOVE_STOP, SELL, CANCEL = "BUY", "SET_STOP", "MOVE_STOP", "SELL", "CANCEL"
+
+
+def _d(value) -> Decimal:
+    try:
+        out = value if isinstance(value, Decimal) else Decimal(str(value).strip())
+    except (InvalidOperation, ValueError) as exc:
+        raise ValueError(f"not a number: {value!r}") from exc
+    if not out.is_finite():
+        raise ValueError(f"not a number: {value!r}")
+    return out
+
+
+def to_tick(price: Decimal, tick: Decimal, *, up: bool = False) -> Decimal:
+    """Round onto the exchange tick: down by default (stops, buy limits), up for floors."""
+    steps = (price / tick).to_integral_value(ROUND_CEILING if up else ROUND_FLOOR)
+    return (steps * tick).quantize(tick)
+
+
+@dataclass(frozen=True)
+class Amount:
+    """Points ("10") or a percentage of the entry-to-first-target distance ("66%")."""
+    value: Decimal
+    percent: bool = False
+
+    @classmethod
+    def parse(cls, text) -> "Amount":
+        raw = str(text).strip()
+        percent = raw.endswith("%")
+        value = _d(raw[:-1] if percent else raw)
+        if value < 0 or (percent and value > 100):
+            raise ValueError(f"amount out of range: {raw!r}")
+        return cls(value, percent)
+
+    def of(self, distance: Decimal) -> Decimal:
+        return distance * self.value / 100 if self.percent else self.value
+
+    def __str__(self) -> str:
+        return f"{self.value}%" if self.percent else f"{self.value} pts"
+
+
+def _onoff(text) -> bool:
+    raw = str(text).strip().lower()
+    if raw in ("1", "on", "yes", "true"):
+        return True
+    if raw in ("0", "off", "no", "false"):
+        return False
+    raise ValueError(f"expected on or off, got {text!r}")
+
+
+def _hhmm(text: str) -> time:
+    hh, mm = str(text).strip().split(":")
+    return time(int(hh), int(mm))
+
+
+@dataclass(frozen=True)
+class TradeRules:
+    strategy: str = CLASSIC                    # TradeRules.from_env defaults to GSAFE_SMARTER
+    second_lot: bool = True                    # gsafe_smarter: a second lot when OI favours the call
+    giveback_arm: Decimal = Decimal(1500)      # gsafe_smarter: the day's best booked result that arms ...
+    giveback_keep: Decimal = Decimal("0.5")    # ... the OI check once the day falls to this share of it
+    protect_at: Decimal = Decimal("0.8")       # gsafe_smarter: share of D gained that starts the trail
+    protect_trail: Decimal = Decimal("0.10")   # ... trail distance, share of D
+    floor_min: Decimal = Decimal(2)            # ... the trail never goes below fill + max(this, costs + tick)
+    oi_exit_at: Decimal = Decimal(1)           # ... the OI exit needs the bid this many D below the fill
+    lots: int = 1
+    entry_above: Decimal = Decimal(5)
+    min_room: Decimal = Decimal(2)
+    stop_gap_small: Decimal = Decimal(20)     # entry - SL more than this: SL + stop_bump_small
+    stop_bump_small: Decimal = Decimal(5)
+    stop_gap_large: Decimal = Decimal(30)     # entry - SL this or more: SL + stop_bump_large
+    stop_bump_large: Decimal = Decimal(10)
+    target_lock: Decimal = Decimal(3)
+    lock_arm: Amount = Amount(Decimal(3))
+    lock_keep: Amount = Amount(Decimal(1))
+    trail: Amount = Amount(Decimal(5))         # after the first target; "%" = share of the peak price
+    pre_trail_arm: Optional[Amount] = None     # off; e.g. "50%" of the way to the first target
+    pre_trail: Amount = Amount(Decimal(3))
+    entry_wait: timedelta = timedelta(minutes=60)
+    entry_cutoff: time = time(15, 0)
+    square_off: time = time(15, 15)
+    early_stop: time = time(14, 30)            # on the option's own expiry day
+    max_open: int = 2
+    max_day_loss: Decimal = Decimal(5000)      # rupees, net of costs
+    tick: Decimal = Decimal("0.05")
+
+    def __post_init__(self):
+        if not 1 <= self.lots <= MAX_LOTS:
+            raise ValueError(f"TE_LOTS must be 1..{MAX_LOTS}, got {self.lots}")
+        if self.max_open < 1:
+            raise ValueError("TE_MAX_OPEN must be at least 1")
+        if min(self.entry_above, self.min_room, self.target_lock) < 0:
+            raise ValueError("entry tolerance, room and target lock must not be negative")
+        if self.trail.value <= 0 or self.pre_trail.value <= 0:
+            raise ValueError("TE_TRAIL and TE_PRE_TRAIL must be positive")
+        if self.early_stop >= self.square_off:
+            raise ValueError("TE_EARLY_STOP must be before TE_SQUARE_OFF")
+        if self.max_day_loss <= 0:
+            raise ValueError("TE_MAX_DAY_LOSS must be positive")
+        if self.stop_gap_large < self.stop_gap_small or self.stop_bump_large < self.stop_bump_small:
+            raise ValueError("the large stop gap and bump must not be below the small ones")
+        if self.lock_arm.percent == self.lock_keep.percent and self.lock_keep.value >= self.lock_arm.value:
+            raise ValueError("TE_LOCK_KEEP must be below TE_LOCK_ARM")
+        if self.square_off <= self.entry_cutoff:
+            raise ValueError("TE_SQUARE_OFF must be after TE_ENTRY_CUTOFF")
+        if self.tick <= 0:
+            raise ValueError("tick must be positive")
+        if self.strategy not in STRATEGIES:
+            raise ValueError(f"TE_STRATEGY must be one of {', '.join(STRATEGIES)}, got {self.strategy!r}")
+        if self.giveback_arm <= 0 or not 0 < self.giveback_keep < 1:
+            raise ValueError("TE_GIVEBACK_ARM must be positive and the kept share between 0 and 1")
+        if not 0 < self.protect_at <= 1 or not 0 < self.protect_trail < 1 or self.oi_exit_at <= 0 \
+                or self.floor_min <= 0:
+            raise ValueError("bad gsafe_smarter exit settings")
+
+    @property
+    def smarter(self) -> bool:
+        return self.strategy == GSAFE_SMARTER
+
+    @classmethod
+    def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
+        """Read TE_* settings; anything unset keeps its default, except TE_STRATEGY, which is
+        gsafe_smarter when unset (the owner's choice of 20 Dec 2026; "classic" rolls back)."""
+        kw = {"strategy": GSAFE_SMARTER}
+
+        def take(name, key, conv):
+            raw = get(name)
+            if raw is not None and str(raw).strip() != "":
+                kw[key] = conv(raw)
+
+        take("TE_STRATEGY", "strategy", lambda v: str(v).strip().lower())
+        take("TE_SECOND_LOT", "second_lot", _onoff)
+        take("TE_GIVEBACK_ARM", "giveback_arm", _d)
+        take("TE_LOTS", "lots", lambda v: int(str(v).strip()))
+        take("TE_MAX_OPEN", "max_open", lambda v: int(str(v).strip()))
+        for name, key in (("TE_ENTRY_ABOVE", "entry_above"),
+                          ("TE_MIN_ROOM", "min_room"), ("TE_TARGET_LOCK", "target_lock"),
+                          ("TE_STOP_GAP_SMALL", "stop_gap_small"), ("TE_STOP_BUMP_SMALL", "stop_bump_small"),
+                          ("TE_STOP_GAP_LARGE", "stop_gap_large"), ("TE_STOP_BUMP_LARGE", "stop_bump_large")):
+            take(name, key, _d)
+        take("TE_LOCK_ARM", "lock_arm", Amount.parse)
+        take("TE_LOCK_KEEP", "lock_keep", Amount.parse)
+        take("TE_TRAIL", "trail", Amount.parse)
+        take("TE_PRE_TRAIL", "pre_trail", Amount.parse)
+        take("TE_PRE_TRAIL_ARM", "pre_trail_arm",
+             lambda v: None if str(v).strip().lower() in ("off", "none", "0") else Amount.parse(v))
+        take("TE_MAX_DAY_LOSS", "max_day_loss", _d)
+        take("TE_ENTRY_WAIT_MIN", "entry_wait", lambda v: timedelta(minutes=float(v)))
+        take("TE_ENTRY_CUTOFF", "entry_cutoff", _hhmm)
+        take("TE_SQUARE_OFF", "square_off", _hhmm)
+        take("TE_EARLY_STOP", "early_stop", _hhmm)
+        return cls(**kw)
+
+    def is_early_stop(self, at: datetime, expiry: date) -> bool:
+        """From TE_EARLY_STOP on the day the traded option itself expires."""
+        local = at.astimezone(IST)
+        return local.date() == expiry and local.time() >= self.early_stop
+
+    def initial_stop(self, entry: Decimal, teacher_stop: Decimal) -> Decimal:
+        gap = entry - teacher_stop
+        if gap >= self.stop_gap_large:
+            return teacher_stop + self.stop_bump_large
+        if gap > self.stop_gap_small:
+            return teacher_stop + self.stop_bump_small
+        return teacher_stop
+
+
+@dataclass(frozen=True)
+class CallLevels:
+    entry_low: Decimal
+    entry_high: Decimal
+    targets: tuple
+    stop: Decimal
+
+    def __post_init__(self):
+        if not self.targets:
+            raise ValueError("a call needs at least one target")
+        if not 0 < self.stop < self.entry_low <= self.entry_high < self.targets[0]:
+            raise ValueError("levels must run stop < entry low <= entry high < first target")
+        if any(b <= a for a, b in zip(self.targets, self.targets[1:])):
+            raise ValueError("targets must increase")
+
+    @classmethod
+    def from_parsed(cls, parsed) -> "CallLevels":
+        """From a teacher_parser.ParsedMessage the observer admitted (it may lack only the
+        expiry tag, which the nearest-expiry rule fills in)."""
+        if parsed.entry_low is None or parsed.entry_high is None or parsed.stop is None or not parsed.targets:
+            raise ValueError("only a call with entry, targets and stop can be traded")
+        return cls(_d(parsed.entry_low), _d(parsed.entry_high), tuple(_d(t) for t in parsed.targets),
+                   _d(parsed.stop))
+
+
+@dataclass(frozen=True)
+class Quote:
+    at: datetime                       # aware
+    ltp: Optional[Decimal]
+    bid: Optional[Decimal] = None
+    ask: Optional[Decimal] = None
+    oi: Optional[int] = None           # open interest (full-mode option packets)
+    bids: tuple = ()                   # up to 5 (quantity, price) levels, best first
+    asks: tuple = ()
+
+    def __post_init__(self):
+        if self.at.tzinfo is None:
+            raise ValueError("quote time must be timezone-aware")
+
+
+@dataclass(frozen=True)
+class Action:
+    kind: str                          # BUY / SET_STOP / MOVE_STOP / SELL / CANCEL
+    price: Optional[Decimal]           # BUY: limit; *_STOP: stop level; SELL / CANCEL: None
+    reason: str
+
+
+def depth_price(levels, qty: int) -> Optional[Decimal]:
+    """The average price of taking qty from these (quantity, price) levels, best first; None when
+    they hold less. Kept to 6 decimals, so qty x price rounds to the levels' value to the paisa."""
+    if qty <= 0:
+        return None
+    left, value = qty, Decimal(0)
+    for q, p in levels:
+        if not q or not p or q <= 0 or p <= 0:
+            continue
+        take = min(int(q), left)
+        value += take * _d(p)
+        left -= take
+        if not left:
+            return (value / qty).quantize(Decimal("0.000001"))
+    return None
+
+
+def sized(q: "Quote", qty: int) -> "Quote":
+    """The quote as seen by an order of qty: bid and ask become the depth averages for qty (None
+    when the depth is too thin). A quote without depth (older feeds, tests) is kept as it is."""
+    if not q.bids and not q.asks:
+        return q
+    return Quote(q.at, q.ltp, depth_price(q.bids, qty) if q.bids else q.bid,
+                 depth_price(q.asks, qty) if q.asks else q.ask, q.oi, q.bids, q.asks)
+
+
+def _price(value) -> Optional[Decimal]:
+    if value is None:
+        return None
+    p = _d(value)
+    return p if p > 0 else None
+
+
+class TeacherTrade:
+    """One call, at most one entry and one exit."""
+
+    def __init__(self, levels: CallLevels, rules: TradeRules, received_at: datetime, *, expiry: date):
+        """expiry: the traded option's own expiry date, from the instrument list."""
+        if received_at.tzinfo is None:
+            raise ValueError("received_at must be timezone-aware")
+        if not isinstance(expiry, date) or isinstance(expiry, datetime):
+            raise ValueError("expiry must be a date")
+        self.levels, self.rules, self.received_at, self.expiry = levels, rules, received_at, expiry
+        self.state = WAITING
+        self.pre_trail_armed = False
+        self.entry: Optional[Decimal] = None
+        self.entry_at: Optional[datetime] = None
+        self.stop: Optional[Decimal] = None
+        self.stop_reason: Optional[str] = None
+        self.targets_hit = 0
+        self.lock_armed = False
+        self.peak: Optional[Decimal] = None
+        self.exit: Optional[Decimal] = None
+        self.exit_at: Optional[datetime] = None
+        self.end_reason: Optional[str] = None
+        self.history: list = []
+        self.chased = False             # gsafe_smarter: bought above the band, up to the halfway cap
+        self.cost = Decimal(0)          # gsafe_smarter: round-trip costs per unit, set at the fill
+        r, lv = rules, levels
+        self.band_low = to_tick(max(lv.entry_low, lv.stop + r.min_room), r.tick, up=True)
+        self.band_high = to_tick(min(lv.entry_high + r.entry_above, lv.targets[0] - r.min_room), r.tick)
+        if self.band_low > self.band_high:
+            self._cancel("no_room_to_buy")
+
+    # -------------------------------------------------------------- driving
+    def on_quote(self, q: Quote, oi: int = 0) -> list:
+        """oi: +1 when the open interest around this option favours it, -1 against, 0 unknown
+        (only gsafe_smarter uses it)."""
+        if self.state == WAITING:
+            return self._waiting(q)
+        if self.state == OPEN:
+            return self._open_smarter(q, oi) if self.rules.smarter else self._open(q)
+        return []                       # BUYING / SELLING wait for the fill; ended trades ignore quotes
+
+    def bought(self, price, at: datetime, cost=None) -> list:
+        """The buy filled (paper: at the ask). Places the first stop. cost: round-trip costs per
+        unit (gsafe_smarter's floor)."""
+        self._expect(BUYING)
+        price = _d(price)
+        if price > self.band_high:
+            raise ValueError(f"filled {price} above the buy limit {self.band_high}")
+        self.state, self.entry, self.entry_at = OPEN, price, at
+        self._start(price, cost)
+        self.stop = to_tick(self.rules.initial_stop(price, self.levels.stop), self.rules.tick)
+        self.stop_reason = "stop" if self.stop == self.levels.stop else "stop_raised"
+        return self._emit(Action(SET_STOP, self.stop, self.stop_reason))
+
+    def _start(self, price: Decimal, cost) -> None:
+        self.cost = Decimal(0) if cost is None else max(Decimal(0), _d(cost))
+        if self.rules.smarter:
+            self.peak = price           # the best bid seen since the fill (starts at the fill)
+
+    def late_fill(self, price, at: datetime, cost=None) -> list:
+        """A buy order filled after the trade had stopped waiting for it, or after it had
+        closed (Zerodha reported it late). The position is real, so the trade is open from
+        here, with its first stop; no band check (the order's own limit bounded the price)."""
+        if self.state not in (WAITING, BUYING, CANCELLED, CLOSED):
+            raise ValueError(f"a late fill needs a trade that holds nothing, not {self.state}")
+        price = _d(price)
+        self.state, self.entry, self.entry_at, self.end_reason = OPEN, price, at, None
+        self.exit = self.exit_at = None
+        self._start(price, cost)
+        self.stop = to_tick(self.rules.initial_stop(price, self.levels.stop), self.rules.tick)
+        self.stop_reason = "stop" if self.stop == self.levels.stop else "stop_raised"
+        return self._emit(Action(SET_STOP, self.stop, self.stop_reason))
+
+    def buy_unfilled(self) -> list:
+        """The buy order ended with nothing filled: no entry happened, keep waiting."""
+        self._expect(BUYING)
+        self.state = WAITING
+        return []
+
+    def sold(self, price, at: datetime) -> list:
+        self._expect(SELLING)
+        self.state, self.exit, self.exit_at = CLOSED, _d(price), at
+        return []
+
+    def sell_failed(self) -> list:
+        """The exit did not complete: the position is still open."""
+        self._expect(SELLING)
+        self.state = OPEN
+        return []
+
+    def teacher_exit(self, reason: str = "teacher_exit") -> list:
+        """The teacher's exit / cancel for this call, after the owner's approval (or the
+        approval timeout). Before the buy it cancels; while held it sells; otherwise nothing."""
+        if self.state == WAITING:
+            return self._cancel(reason)
+        if self.state == OPEN:
+            return self._sell(reason)
+        return []                       # an order is out, or the trade has ended
+
+    def stop_waiting(self, reason: str) -> list:
+        """Cancel a not-yet-bought entry (daily loss limit reached)."""
+        return self._cancel(reason) if self.state == WAITING else []
+
+    @property
+    def points(self) -> Optional[Decimal]:
+        return None if self.exit is None or self.entry is None else self.exit - self.entry
+
+    # ------------------------------------------------------------- restarts
+    _SNAP_DEC = ("entry", "stop", "peak", "exit")
+    _SNAP_TIME = ("entry_at", "exit_at")
+    _SNAP_PLAIN = ("state", "stop_reason", "targets_hit", "lock_armed", "pre_trail_armed", "end_reason")
+    _SNAP_EXTRA = ("band_high", "cost")         # gsafe_smarter (missing in snapshots saved before it)
+
+    def snapshot(self) -> dict:
+        """The trade's moving parts as JSON-safe values, to rebuild it after a restart."""
+        out = {k: getattr(self, k) for k in self._SNAP_PLAIN}
+        out.update({k: None if getattr(self, k) is None else str(getattr(self, k)) for k in self._SNAP_DEC})
+        out.update({k: None if getattr(self, k) is None else getattr(self, k).isoformat() for k in self._SNAP_TIME})
+        out.update({k: str(getattr(self, k)) for k in self._SNAP_EXTRA})
+        out["chased"] = self.chased
+        return out
+
+    def restore(self, snap: dict) -> None:
+        """Put back what snapshot() saved (the levels, rules and expiry come from the call)."""
+        if snap.get("state") not in (WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED):
+            raise ValueError(f"bad saved state {snap.get('state')!r}")
+        for k in self._SNAP_PLAIN:
+            setattr(self, k, snap.get(k))
+        self.targets_hit = int(self.targets_hit or 0)
+        self.lock_armed, self.pre_trail_armed = bool(self.lock_armed), bool(self.pre_trail_armed)
+        for k in self._SNAP_DEC:
+            setattr(self, k, None if snap.get(k) is None else _d(snap[k]))
+        for k in self._SNAP_TIME:
+            setattr(self, k, None if snap.get(k) is None else datetime.fromisoformat(snap[k]))
+        for k in self._SNAP_EXTRA:
+            if snap.get(k) is not None:
+                setattr(self, k, _d(snap[k]))
+        self.chased = bool(snap.get("chased", False))
+        if self.state in (OPEN, SELLING) and (self.entry is None or self.stop is None):
+            raise ValueError("a held trade needs its entry and stop")
+
+    # -------------------------------------------------------------- internals
+    def _waiting(self, q: Quote) -> list:
+        ltp, ask = _price(q.ltp), _price(q.ask)
+        if ltp is not None and ltp <= self.levels.stop:
+            return self._cancel("stop_hit_before_entry")
+        if q.at - self.received_at > self.rules.entry_wait:
+            return self._cancel("entry_wait_over")
+        if q.at.astimezone(IST).time() >= self.rules.entry_cutoff:
+            return self._cancel("entry_cutoff")
+        if self.rules.is_early_stop(q.at, self.expiry):
+            return self._cancel("expiry_day_stop")
+        if ask is None:
+            return []
+        if ask > self.band_high:
+            if not self.rules.smarter:      # a wrong message, or the move is already gone
+                return self._cancel("price_above_band")
+            lv, r = self.levels, self.rules
+            cap = to_tick(min(lv.entry_high + (lv.targets[0] - lv.entry_high) / 2, lv.targets[0] - r.min_room),
+                          r.tick)
+            if ask > cap:
+                return []                   # too far above: keep waiting for it to come back
+            self.band_high, self.chased = cap, True
+        if ask >= self.band_low:
+            self.state = BUYING
+            return self._emit(Action(BUY, self.band_high, f"ask {ask} inside {self.band_low}-{self.band_high}"))
+        return []                           # below the called price: wait for it to rise
+
+    def _open(self, q: Quote) -> list:
+        if q.at.astimezone(IST).time() >= self.rules.square_off:
+            return self._sell("square_off")
+        ltp = _price(q.ltp)
+        if ltp is None:
+            return []
+        if ltp <= self.stop:
+            return self._sell(self.stop_reason)
+        if self.rules.is_early_stop(q.at, self.expiry) and ltp >= self.entry:
+            return self._sell("expiry_day_stop")   # in profit or back to par: sell and stop
+        r, targets = self.rules, self.levels.targets
+        self.peak = ltp if self.peak is None else max(self.peak, ltp)
+        new, why = self.stop, None
+        while self.targets_hit < len(targets) and ltp >= targets[self.targets_hit]:
+            self.targets_hit += 1
+            cand = to_tick(targets[self.targets_hit - 1] - r.target_lock, r.tick)
+            if cand > new:
+                new, why = cand, f"target_{self.targets_hit}"
+        distance = targets[0] - self.entry
+        if not self.lock_armed and ltp >= self.entry + r.lock_arm.of(distance):
+            self.lock_armed = True
+            cand = to_tick(self.entry + r.lock_keep.of(distance), r.tick)
+            if cand > new:
+                new, why = cand, "profit_lock"
+        if self.targets_hit:
+            cand = to_tick(self.peak - r.trail.of(self.peak), r.tick)
+            if cand > new:
+                new, why = cand, "peak_trail"
+        elif r.pre_trail_arm is not None:
+            if not self.pre_trail_armed and ltp >= self.entry + r.pre_trail_arm.of(distance):
+                self.pre_trail_armed = True
+            if self.pre_trail_armed:
+                cand = to_tick(self.peak - r.pre_trail.of(self.peak), r.tick)
+                if cand > new:
+                    new, why = cand, "pre_target_trail"
+        if new > self.stop:
+            self.stop, self.stop_reason = new, why
+            return self._emit(Action(MOVE_STOP, new, why))
+        return []
+
+    def _open_smarter(self, q: Quote, oi: int) -> list:
+        """gsafe_smarter's exit (research rule C, Round 6)."""
+        r = self.rules
+        if q.at.astimezone(IST).time() >= r.square_off:
+            return self._sell("square_off")
+        ltp = _price(q.ltp)
+        if ltp is None:
+            return []
+        if ltp <= self.stop:
+            return self._sell(self.stop_reason)
+        if r.is_early_stop(q.at, self.expiry) and ltp >= self.entry:
+            return self._sell("expiry_day_stop")
+        bid = _price(q.bid)
+        if bid is None:
+            return []
+        e, targets = self.entry, self.levels.targets
+        gap = targets[0] - e                                   # D
+        self.peak = bid if self.peak is None else max(self.peak, bid)
+        while self.targets_hit < len(targets) and self.peak >= targets[self.targets_hit]:
+            self.targets_hit += 1                              # for the reports only
+        if bid <= e - gap * r.oi_exit_at and oi < 0:
+            return self._sell("oi_exit")
+        floor = e + max(r.floor_min, self.cost + r.tick)
+        new, why = self.stop, self.stop_reason
+        if self.peak - e >= gap * r.protect_at and self.peak > floor:
+            cand = max(floor, self.peak - gap * r.protect_trail)
+            if cand > new:
+                new, why = cand, "protected"
+        new = to_tick(new, r.tick)
+        if new > self.stop:
+            if min(ltp, bid) <= new:
+                return self._sell("crossed_on_raise")
+            self.stop, self.stop_reason = new, why
+            return self._emit(Action(MOVE_STOP, new, why))
+        return []
+
+    def _sell(self, reason: str) -> list:
+        self.state, self.end_reason = SELLING, reason
+        return self._emit(Action(SELL, None, reason))
+
+    def _cancel(self, reason: str) -> list:
+        self.state, self.end_reason = CANCELLED, reason
+        return self._emit(Action(CANCEL, None, reason))
+
+    def _emit(self, action: Action) -> list:
+        self.history.append(action)
+        return [action]
+
+    def _expect(self, state: str) -> None:
+        if self.state != state:
+            raise RuntimeError(f"trade is {self.state}, expected {state}")
+
+
+class TeacherBook:
+    """One trading day's calls: one trade per message, one per option, at most max_open
+    live, and no new trade once the day's net loss reaches max_day_loss. That stop holds for
+    the rest of the day, even if a later trade wins some of it back."""
+
+    def __init__(self, rules: TradeRules):
+        self.rules = rules
+        self.trades: dict = {}          # call key -> (contract, TeacherTrade)
+        self.day_net = Decimal(0)       # rupees, net of costs, of closed trades
+        self.recorded: set = set()
+        self.halted = False             # latched once the loss limit is reached
+        self.last_loss = False          # the latest booked result was a loss (no second lot then)
+        self.peak_net = Decimal(0)      # the day's best booked result so far
+        self.gave_back = False          # latched: the day fell to giveback_keep of a peak >= giveback_arm
+
+    @property
+    def stopped_for_the_day(self) -> bool:
+        return self.halted
+
+    def halt(self) -> None:
+        """Stop new trades for the rest of the day (the loss limit was reached earlier)."""
+        self.halted = True
+
+    def _add_result(self, net_rupees) -> None:
+        net = _d(net_rupees)
+        self.day_net += net
+        if self.day_net <= -self.rules.max_day_loss:
+            self.halted = True
+        self.last_loss = net < 0
+        self.peak_net = max(self.peak_net, self.day_net)
+        if self.peak_net >= self.rules.giveback_arm and self.day_net <= self.peak_net * self.rules.giveback_keep:
+            self.gave_back = True
+
+    def admit(self, key, contract, levels: CallLevels, received_at: datetime, *, expiry: date):
+        """Returns (trade, None) or (None, reason)."""
+        if key in self.trades:
+            return None, "already_traded"
+        if self.stopped_for_the_day:
+            return None, "day_loss_limit"
+        live = [(c, t) for c, t in self.trades.values() if t.state in ACTIVE]
+        if any(c == contract for c, _ in live):
+            return None, "already_in_this_option"
+        if len(live) >= self.rules.max_open:
+            return None, "max_open_trades"
+        trade = TeacherTrade(levels, self.rules, received_at, expiry=expiry)
+        self.trades[key] = (contract, trade)
+        return trade, None
+
+    def restore(self, key, contract, trade: "TeacherTrade", net_rupees=None) -> None:
+        """Put back one of today's trades after a restart (with its result if it has one).
+        Restore closed trades in the order they closed, so the loss limit latches as it did."""
+        if key in self.trades:
+            raise ValueError("trade already in the book")
+        self.trades[key] = (contract, trade)
+        if net_rupees is not None:
+            self.recorded.add(key)
+            self._add_result(net_rupees)
+
+    def reopen(self, key, net_rupees) -> None:
+        """A closed trade holds again (a buy order filled after it closed): its result is taken
+        back until it closes again. A loss lock already reached stays."""
+        if key not in self.recorded:
+            raise ValueError("no recorded result to take back")
+        self.recorded.discard(key)
+        self.day_net -= _d(net_rupees)
+
+    def record_result(self, key, net_rupees) -> list:
+        """A closed trade's net result (after costs), once. When the loss limit is
+        reached, waiting entries are cancelled; returns [(key, actions)] for those."""
+        if key not in self.trades or self.trades[key][1].state != CLOSED:
+            raise ValueError("only a closed trade of this book has a result")
+        if key in self.recorded:
+            raise ValueError("result already recorded")
+        self.recorded.add(key)
+        self._add_result(net_rupees)
+        return self.cancel_waiting()
+
+    def cancel_waiting(self) -> list:
+        """Once stopped for the day, cancel every entry still waiting to buy (also the ones
+        put back after a restart); returns [(key, actions)] for those."""
+        if not self.stopped_for_the_day:
+            return []
+        out = []
+        for k, (_, trade) in self.trades.items():
+            acts = trade.stop_waiting("day_loss_limit")
+            if acts:
+                out.append((k, acts))
+        return out
