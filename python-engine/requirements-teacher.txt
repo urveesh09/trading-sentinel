@@ -1,0 +1,3 @@
+# Teacher Execution partner-account reader only (teacher_userclient.py).
+# Kept out of requirements.txt so the engine image does not change.
+telethon==1.46.0

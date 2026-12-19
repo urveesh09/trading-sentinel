@@ -1,0 +1,111 @@
+# Teacher Execution: resume here (written 18 Dec 2026, updated 20 Dec: strategy G-safe-Smarter)
+
+[Teacher Execution research and decisions](RESEARCH.md) covers the six-day replay, experimental stops and next tests. Update it after each research round.
+
+Read this first, then [STATUS.md](STATUS.md) for the history and [NEXT_PHASE.md](NEXT_PHASE.md) for the plan. Some of the rules in NEXT_PHASE.md are older than this note: **this note wins wherever the two differ.**
+
+## Where things stand
+
+**Git.** Dev branch `claude/teacher-execution-watch`. The commits are local only (the owner wants to push later):
+
+- `2eea45af`: reader and parser
+- `80afc4cc`: trade engine and always-on task
+- `08727ba1`: second rule revision
+- `24acb8eb`: final rule revision, this note, docs and ignore rules
+- `27b2fe88`: **the trader** (paper and real), group bot, Kite access, the trader task
+- `e29cbfc7`: Teacher group connected; no money means skip
+- `dfc00713`: the four audit fixes (stop kept through a price gap, loss limit latched, per-question buttons, no stale prices); see STATUS "Audit fixes"
+- `b54f4273`: the five second-audit fixes (unclear buys recovered, every held trade checked for a working stop order, stop before the buy message, a broken-off sell re-protects, day-loss cancels saved first); see STATUS "Second audit fixes"
+- `b908b584`: the four third-audit fixes (5 s reconciliation against Zerodha's orders and position; paper trades left open booked at the close or next start); see STATUS "Third audit fixes"
+- `d24ae767`: the seven fourth-audit fixes (fresh read before a new stop is placed after any cancel; an unclear buy ends the call; a buy that fills after the trade closed is reopened and sold; stop cancelled by id on a sell; position vs order list cross-check; real overnight trades booked only once Zerodha shows them gone; paper wallet derived from saved trades) and the crash-at-every-point tests; see STATUS "Fourth audit fixes"
+- `dc792e66` (19 Dec): the fifth-audit fixes (a stop order with a lost reply is never doubled; sells and old-day bookings act only on consistent, complete Zerodha reads; an unclear buy reserves the option; the 15:35 report is marked done only after settling) and the random combined-fault days; see STATUS "Fifth audit fixes"
+- `c68f5f67` (19 Dec): the sixth-audit fixes (orders of unknown outcome kept in SQLite `tt_pending` until seen or the owner answers, never by a timer; nothing new on that option meanwhile; refused stop moves replaced and stop trigger prices checked every 5 s; report marked sent only after Telegram confirms); see STATUS "Sixth audit fixes"
+- `bb427a13` (19 Dec): the seventh-audit fixes (one rule in front of every sell order: it plus the working sell orders must fit what Zerodha holds; an order is settled only when finished or saved with its trade, in one write; an old recovery button cannot override a newer answer, and only `TEACHER_OWNER_IDS` accounts may answer "Not at Zerodha"; a stop is announced only as Zerodha confirms it; an undelivered question is asked again in 30 s; the fake Zerodha checks the rule after every operation); see STATUS "Seventh audit fixes"
+- `d58c95f0` (19 Dec): the eighth-audit fixes (executions seen once kept in `tt_seen`, so a stale Zerodha answer is never acted on; stop and sell tags numbered from a saved counter and never repeated; an exit decision saved before anything else; every stop report read back from Zerodha first, `_verify_stop`; the always-on test rule now covers the random days too, which include stale answers); see STATUS "Eighth audit fixes"
+- `e432bd90` (19 Dec): the ninth-audit fixes (entry needs two clean Zerodha reads showing the option free; the trader protects, sells and books only what its own orders bought; a trade never books more sold than bought; a failed trigger fix says NO stop; buy recovery copes with an outside purchase; random days include outside buys); see STATUS "Ninth audit fixes". `TEACHER_OWNER_IDS` is set by the owner (2 ids)
+- `bd7b5903` (19 Dec): the tenth-audit fixes (working orders remembered in `tt_working` and read by id when a list leaves them out; sales by hand or by another system booked at their real price by walking the order list in fill order, and a trade's holding once sold outside never taken back; a holding gone with no sale to explain it stops new entries for the day; the funds read must also show the option free; stale data judged per option for exits); see STATUS "Tenth audit fixes"
+- `5fcd9a2a` (19 Dec): the eleventh-audit fixes (the by-id check before a sell compares every quantity, so a sell by hand made larger blocks it; the last check before any sell order also checks the call's own holding from the same read and re-reads the list at the end; ownership and outside-sale prices worked out per execution from Zerodha's trade book, and nothing sold or bought while it is incomplete; a harder random suite with others acting between the trader's reads); see STATUS "Eleventh audit fixes"
+- 19 Dec: the twelfth-audit fixes (a buy waits until the last read before it shows every other trade's finished orders booked, on every option, and the loss limit is checked again; orders and the trade book checked both ways, with an unexplained execution blocking every ownership-dependent action; brokerage once per order; random days judged by an independent model of the fake's executions, the harder ones on two options with a ₹300 limit); see STATUS "Twelfth audit fixes"
+
+- 20 Dec: **strategy G-safe-Smarter** (`TE_STRATEGY`, default `gsafe_smarter`; `classic` rolls back). See "The strategy" below and STATUS "G-safe-Smarter"
+
+**Tests.** 381 teacher tests pass: `winvenv\Scripts\python.exe -m pytest tests/test_teacher_trade.py tests/test_teacher_service.py tests/test_teacher_execution.py tests/test_teacher_trader.py`.
+
+**Committing shared files.** `docs/SYSTEM_GUIDE.md`, `NEXT_AGENT_PLAN.md`, `HANDOVER_CHECKLIST.md` and `.gitignore` also hold other agents' uncommitted edits. Never `git add` them whole: stage only the Teacher parts with `git hash-object -w --stdin` + `git update-index --cacheinfo`.
+
+**Live on this PC.**
+
+- **"Teacher Reader (watch-only)"** reads 𝐙𝐞𝐫𝐨 𝐇𝐞𝐫𝐨 𝐏𝐫𝐞𝐦𝐢𝐮𝐦 (`-1002614416699`) as the partner, storing edit texts. Log: `python-engine\data\teacher_reader.log`. Its notices go to the Teacher group (restarted 19 Dec 10:13).
+- **"Teacher Trader"** (since 19 Dec 09:12 IST) runs `teacher_trader.py` in **paper** mode (`TE_MODE=paper`, `TE_PAPER_WALLET=15000` in `.env`). Log: `python-engine\data\teacher_trader.log`. Check it with `scripts\teacher_trader_task.ps1 status` and `teacher_trader.py check` (read only).
+- **Not yet proven live.** Mon 21 Dec is the first market day with live prices. Real mode has only been tested against a simulated Zerodha order book.
+
+**The Telegram group (owner's request 19 Dec).** Group **TeacherExecutionGroup** (`TEACHER_CHAT_ID` in `.env`): the owner, the partner and **@TeacherExecution_bot**. The owner wants **all** Teacher communication there instead of the Sentinel chat: every buy, sell, skip and approval. Since 19 Dec 10:13 IST the trader, the reader and the supervisors post there (both tasks were restarted). The bot token was sent in chat, so the owner may revoke it in BotFather and put a new one in `.env`. Creating the group from the partner's account was declined, to protect that account.
+
+**No money: skip.** When the free money (paper wallet, or Zerodha's free cash) cannot pay for the lot at the buy moment, the call is skipped and the group is told ("💸 Skipped …").
+
+## The strategy (owner's decision 20 Dec): G-safe-Smarter
+
+Chosen after research Rounds 4-6 ([RESEARCH.md](RESEARCH.md)); it replaces the band, profit lock, target lock and trail rows of the table below (`TE_STRATEGY=classic` brings them back, no code change). Everything else in the table still applies: teacher SL with the +5/+10 bump as the hard stop, max 2 open, 15:00/15:15, the 14:30 expiry-day rule, the Rs 5,000 day loss limit, teacher exits, "no money: skip".
+
+- **Entry (CH).** Called range to +5 as before. Above it the call is no longer ignored: buy if the ask is at most halfway from the top of the range to T1 (and 2 below T1); higher, keep waiting.
+- **Size.** 1 lot; 2 lots when the open interest of the 5 strikes around the called one (CE and PE) favours the call over the last 3 minutes, unless the last booked trade today lost, the 5-level depth cannot fill 2 lots within the limit, or the money does not cover 2 lots at the limit (then 1 lot).
+- **Exit (C).** D = T1 - fill. From 80% of D gained (best bid), the stop trails the best bid by 10% of D, never below fill + max(2, costs per unit + tick). If the bid is a full D below the fill and the OI turns against the trade: sell (`oi_exit`). Stops never move down.
+- **Give-back check.** Once the day's booked result has reached Rs 1,500 and then fallen to half of its best, each later call is bought only if OI favours it (otherwise cancelled with that reason). Latched for the day.
+- **Data.** The trader watches both indices and 12 strikes either side of the money (nearest expiry) in Kite full mode from the session start, so the 3-minute OI history exists before a call; a call's 10 neighbours are added when it arrives. After a restart the OI history starts again (no OI signal for 3 minutes: 1 lot, no OI exit, and after the give-back point calls are skipped).
+- **Proof.** The Dev trader itself (no research patches) replayed on the 20 recorded days gives the research result to the paisa on 59 of 60 day-timings (+19,780.40 / +16,958.33 / +13,179.53); the 60th differs because the trader falls back to 1 lot where the research harness skipped a call for money (+300). Research only, in-sample: not a promise of profit.
+
+## Owner's trade rules, final as of 18 Dec (all in `teacher_trade.py`)
+
+| Rule | Detail | Setting |
+|---|---|---|
+| Account | The owner's own Kite account, for paper and real trading | — |
+| Size | 1 lot | `TE_LOTS` |
+| One trade per message | One entry and one exit, never averaging or re-entering. At most 2 trades live at once. No second trade on the same option | `TE_MAX_OPEN` = 2 |
+| Entry band | Called price to +5, never lower. **Price above the band: ignore the message at once.** Below it: wait for the price to rise into the band (this also covers the teacher's "wait for trigger / wait for 230" replies) | `TE_ENTRY_ABOVE` = 5 |
+| Stop | Teacher SL. +5 if our buy − SL > 20, +10 if ≥ 30 | `TE_STOP_*` |
+| Profit lock | At +3, the stop moves to entry + 1 | `TE_LOCK_ARM` = 3, `TE_LOCK_KEEP` = 1 |
+| Targets | Each target reached moves the stop to target − 3. After the first target the stop also trails the peak by **5 points**. The stop never moves down | `TE_TARGET_LOCK`, `TE_TRAIL` |
+| Day end | No new buys after 15:00. Sell everything at 15:15 | `TE_ENTRY_CUTOFF`, `TE_SQUARE_OFF` |
+| Expiry day (the option's **own expiry date**, not the weekday; follows holiday moves) | From 14:30: no new buys. In profit or at par: sell. In loss: keep the stop and sell the moment it is back to par | `TE_EARLY_STOP` = 14:30, `expiry=` per trade |
+| Daily loss limit | Rs 5,000 net. When reached: no new trades, waiting entries are cancelled, open trades keep their stops | `TE_MAX_DAY_LOSS` = 5000, `TeacherBook.record_result` |
+| Teacher exit or cancel | See the approval flow below. The engine hook is `TeacherTrade.teacher_exit()`: it cancels while waiting and sells while held | — |
+| Near the first target (my proposal, **off by default**) | Once the price is halfway to T1, trail 3 below the peak, so a near-miss keeps most of its gain. Run it side by side on paper against the default before deciding | `TE_PRE_TRAIL_ARM` (off), `TE_PRE_TRAIL` = 3 |
+
+## Teacher exit messages: what the data says and the agreed flow
+
+**What 60 days of history show.**
+
+- Only **4** exit-style posts: "Exit ce", "Exit positions", "Safe traders book your profit". **None was tagged** (a reply) to a call.
+- About 12 tagged replies were entry conditions, posted seconds after the call: "Ignore", "Wait for trigger don't buy now", "Buy if cross 290 otherwise avoid", "Wait for 230". These are cancels and conditions, not exits.
+
+**Agreed flow (built 19 Dec in `teacher_trader.py`).**
+
+- **Tagged to a call we hold** (Telegram's reply id is exact):
+  1. Ask the owner (Exit / Keep).
+  2. **No answer in 30 s: exit.**
+  3. If the trade is still waiting to buy, cancel it straight away. No approval is needed, because no money is in it.
+- **Not tagged, or the link is unclear:** ask the owner, but **do not exit on timeout**. A wrong exit across parallel calls is the owner's main fear.
+- A tagged "Ignore", "avoid" or "don't buy" on a call that is still waiting: cancel it.
+
+**Approval bot configured.** The Teacher group uses its own bot. Two owner accounts were configured on 19 Dec. Production already polls the Sentinel bot. Keep the bot tokens and polling processes separate.
+
+## Next steps, in order
+
+1. ~~Commit the rules.~~ Done 19 Dec (`24acb8eb`).
+2. ~~Approval bot and group.~~ Done 19 Dec: TeacherExecutionGroup is connected.
+3. ~~Phase 3 paper runner and the real trader.~~ Built 19 Dec (`teacher_trader.py`, `teacher_broker.py`, `teacher_kite.py`, `teacher_bot.py`). See STATUS "The trader".
+4. **Mon 21 Dec, first live day (paper):**
+   - before 09:15, run `teacher_trader.py check`
+   - watch `teacher_trader.log` and the group
+   - compare each paper trade with the channel and the option's real prices
+5. **Switching to real** is the owner's decision after reviewing the paper days: set `TE_MODE=real`, then run `teacher_trader_task.ps1 remove` and `install`. Before the first real day, run `check` (it must say "static-IP order route: set" and show the free cash).
+6. Later:
+   - Decide on the near-target trail after a paper shadow.
+   - Decide whether approvals should survive restarts.
+   - Check the stored edit texts to see what the teacher's edits change.
+
+## Things to remember
+
+- No AI on Telegram data (Telegram terms 1.5), and keep the account safe: one reader, this PC, read-only.
+- Production is never edited. Push the branch only when the owner says.
+- Analysis scripts and the 60-day report are in the session scratchpad (`zero_hero_60d.txt`) and may be gone. Rerun `teacher_userclient.py history --days 60 --out <outside repo>` if needed. The reader task holds the login lock, so stop it first with `teacher_reader_task.ps1 remove`, then `install` again.
