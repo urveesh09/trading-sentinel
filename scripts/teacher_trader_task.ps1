@@ -4,12 +4,12 @@
 #   powershell -File scripts\teacher_trader_task.ps1 remove    # stops it and removes the task
 # Paper or real is decided by TE_MODE in python-engine\.env (paper when unset); after changing
 # it, run "restart" to keep the task strategy. Use "check" to check that same strategy.
-# install -Strategy pinnacle_g pins the strategy independently of TE_MODE.
+# install -Strategy pinnacle_g_stretch3 pins the strategy independently of TE_MODE.
 # Runs as the logged-in user, with no window and no stored password. The log is
 # python-engine\data\teacher_trader.log. Keep the PC awake during market hours.
 param(
     [ValidateSet("install", "remove", "status", "restart", "check")][string]$Do = "status",
-    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g")][string]$Strategy
+    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g", "pinnacle_g_stretch3")][string]$Strategy
 )
 $ErrorActionPreference = "Stop"
 $Name = "Teacher Trader"

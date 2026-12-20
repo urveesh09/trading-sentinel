@@ -4393,3 +4393,98 @@ def test_group_receipt_not_retried_during_send(tmp_path):
     run(w.tick(96.8, bid=96.5, ask=97))
     run(w.trader.retry_fills())
     assert sum("✅ Bought" in t for t in w.texts()) == 1
+
+
+STRETCH = TradeRules(strategy="pinnacle_g_stretch3")
+
+
+def test_stretch_profile():
+    env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000"}
+    assert tr.TraderSettings.from_env(env.get).paper_wallet == 25000
+    assert TradeRules.from_env(env.get) == STRETCH
+    assert (STRETCH.max_open, STRETCH.max_day_loss, STRETCH.giveback_arm) == (2, 5000, 1500)
+    assert STRETCH.max_entry_lots == 3 and PINNACLE.max_entry_lots == 2
+    with pytest.raises(ValueError, match="TE_LOTS"):
+        TradeRules(strategy=STRETCH.strategy, lots=3)
+
+
+async def stretch_call(w, asks, last_loss=False, oi=1):
+    w.post(1, CALL)
+    await w.poll()
+    t = w.trader
+    t.book.last_loss = last_loss
+    t.oi_signal = lambda *_: oi
+    for j in range(13):
+        await t.on_quote(INDEX_TOKEN["NIFTY"], Quote(
+            w.now - timedelta(seconds=180 - 15 * j), D(25000 + j), None, None))
+    await depth_tick(w, 98, bids=[(195, 97)], asks=asks)
+    return w.live()
+
+
+@pytest.mark.parametrize("mode", ["paper", "real"])
+@pytest.mark.parametrize("case,expected", [
+    ("full", 195), ("thin", 130), ("dear", 130), ("two_cash", 130), ("one_cash", 65),
+    ("no_cash", 0), ("loss", 65), ("neutral", 0), ("disabled", 65), ("original", 130),
+])
+def test_stretch_size_stop_and_exit(tmp_path, mode, case, expected):
+    cash = {"two_cash": 15000, "one_cash": 9000, "no_cash": 5000}.get(case, 25000)
+    fake = FakeKite(cash=cash)
+    rules = PINNACLE if case == "original" else TradeRules(strategy=STRETCH.strategy, second_lot=case != "disabled")
+    w = World(tmp_path, rules=rules, mode=mode, wallet=D(cash if mode == "paper" else 1000),
+              broker=_kb(fake) if mode == "real" else None)
+
+    async def go():
+        asks = {"thin": [(194, 98)], "dear": [(130, 98), (65, 101)]}.get(case, [(130, 98), (65, 99)])
+        live = await stretch_call(w, asks, case == "loss", 0 if case == "neutral" else 1)
+        assert live.bought_qty == expected
+        if not expected:
+            assert not fake.placed
+            return
+        assert live.planned_qty == expected and live.buy_orders == 1
+        if mode == "real":
+            assert w.store.get("paper_base") is None
+            assert fake.position == fake.orders_[live.stop_order]["quantity"] == expected
+        else:
+            assert w.make().wallet() == w.trader.wallet()
+        w.now = T0.replace(hour=15, minute=15)
+        await depth_tick(w, 97, bids=[(195, 97)], asks=[(195, 98)], secs=0)
+        assert live.sold_qty == expected and live.trade.state == CLOSED and fake.position == 0
+        for word in ("Bought", "Sold"):
+            assert any(word in text and f"· {expected} at " in text for text in w.texts())
+    run(go())
+
+
+@pytest.mark.parametrize("difference,expected", [("0", 195), ("-0.01", 130)])
+def test_stretch_cash_boundary(tmp_path, difference, expected):
+    total = D(100 * 195)
+    cash = total + tb.side_charges("NFO", "BUY", total) + 50 + D(difference)
+    w = World(tmp_path, rules=STRETCH, wallet=cash)
+    assert run(stretch_call(w, [(195, 98)])).bought_qty == expected
+
+
+@pytest.mark.parametrize("bid,miss_close", [(106, False), (106, True), (96, False)])
+def test_stretch_unused_seed_then_surplus_and_loss_carry(tmp_path, bid, miss_close):
+    w = World(tmp_path, rules=STRETCH, wallet=D(25000))
+    w.store.put("paper_base", "15000.00")
+    w.store.put("paper_wallet", "15000")
+    w.trader = w.make()
+    assert w.trader.wallet() == 25000
+
+    async def go():
+        live = await stretch_call(w, [(195, 98)])
+        w.now = T0.replace(hour=15, minute=15)
+        await depth_tick(w, bid, bids=[(195, bid)], asks=[(195, bid + 1)], secs=0)
+        assert live.sold_qty == 195
+        assert w.trader.wallet() == 25000 + live.net
+        if not miss_close:
+            await w.clock(20 * 60)
+            assert w.trader.wallet() == 25000 + min(0, live.net)
+        w.now += timedelta(days=1)
+        for _ in range(2):
+            w.trader = w.make()
+            w.trader.ensure_day(w.now.date())
+            assert w.trader.wallet() == 25000 + min(0, live.net)
+            assert D(w.store.get("paper_aside") or 0) == max(0, live.net)
+        w.store.put("paper_base", "15000")
+        assert w.make().wallet() == 15000 + min(0, live.net)  # used ledger stays intact
+    run(go())
