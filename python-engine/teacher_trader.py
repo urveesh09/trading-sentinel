@@ -58,7 +58,7 @@ from teacher_kite import Contract, Instruments, KiteError, KiteRest, TickFeed, l
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           PINNACLE_G, TradeRules, _d, depth_price, sized, to_tick)
+                           PINNACLE_G_STRETCH3, TradeRules, _d, depth_price, sized, to_tick)
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
 ENGINE_DIR = Path(__file__).resolve().parent
@@ -120,7 +120,9 @@ class TraderSettings:
         kw = {}
         if get("TE_MODE"):
             kw["mode"] = get("TE_MODE").strip().lower()
-        if get("TE_PAPER_WALLET"):
+        if (get("TE_STRATEGY") or "").strip().lower() == PINNACLE_G_STRETCH3:
+            kw["paper_wallet"] = Decimal(25000)  # profile seed, never a deposit into an active ledger
+        elif get("TE_PAPER_WALLET"):
             kw["paper_wallet"] = _d(get("TE_PAPER_WALLET"))
         if get("TE_TRADING"):
             kw["trading"] = get("TE_TRADING").strip().lower() not in ("off", "0", "false", "no")
@@ -514,6 +516,10 @@ class Trader:
             old = self.store.get("paper_wallet")        # the wallet as kept before 19 Dec (one-off move)
             start = _d(old) if old is not None else settings.paper_wallet
             self.store.put("paper_base", (start - self.store.money_flow("paper")).quantize(PAISA))
+        if (self.mode == "paper" and rules.strategy == PINNACLE_G_STRETCH3
+                and _d(self.store.get("paper_base")) == 15000 and settings.paper_wallet == 25000
+                and not self.store.db.execute("SELECT 1 FROM tt_trades WHERE mode='paper' LIMIT 1").fetchone()):
+            self.store.put("paper_base", settings.paper_wallet)  # unused legacy seed only
         if self.store.get("last_event") is None:
             self.store.put("last_event", ledger.max_event())      # never trade calls from before the first start
 
@@ -584,7 +590,28 @@ class Trader:
         """Paper: the start plus every saved trade's money in and out (never kept separately)."""
         base = self.store.get("paper_base")
         return (_d(base if base is not None else self.s.paper_wallet)
-                + self.store.money_flow("paper")).quantize(PAISA)
+                + self.store.money_flow("paper") - _d(self.store.get("paper_aside") or 0)).quantize(PAISA)
+
+    def _set_aside(self, through: date) -> None:
+        """Paper only. Rebuild the cumulative surplus from settled daily closes.
+        Each new high in cumulative net sets aside only the increase. Never refill a loss.
+        Replaying a close after a crash or a missed report gives the same balance."""
+        if self.mode != "paper" or self.rules.strategy != PINNACLE_G_STRETCH3:
+            return
+        daily = {}
+        for r in self.store.db.execute(
+                "SELECT day,net FROM tt_trades WHERE mode='paper' AND day<=? AND bought_qty>0 ORDER BY day",
+                (through.isoformat(),)):
+            if r["net"] is None:
+                return  # wait for close_leftovers or old-day settlement
+            daily[r["day"]] = daily.get(r["day"], Decimal(0)) + _d(r["net"])
+        peak = _d(self.store.get("paper_aside") or 0)
+        total = _d(self.store.get("paper_base")) - self.s.paper_wallet
+        for net in daily.values():
+            total += net
+            peak = max(peak, total)
+        if peak > _d(self.store.get("paper_aside") or 0):
+            self.store.put("paper_aside", peak.quantize(PAISA))
 
     def quote_of(self, live: Live) -> Optional[Quote]:
         return None if self.feed is None else self.feed.latest.get(live.contract.token)
@@ -610,6 +637,7 @@ class Trader:
     def ensure_day(self, today: date) -> None:
         if self.day == today:
             return
+        self._set_aside(today - timedelta(days=1))
         self.day, self.book = today, TeacherBook(self.rules)
         self.chains = {}                      # today's option lists and open interest start again
         self.live = {k: v for k, v in self.live.items() if v.trade.state in ACTIVE and v.day == today}
@@ -860,8 +888,10 @@ class Trader:
         self.store.save(self.mode, live)
         await self.subscribe(live)
         await self.watch_legs(live)
-        size = (f"{self.rules.lots} lot ({live.planned_qty}), {2 * self.rules.lots} if OI favours it,"
+        size = (f"{self.rules.lots} lot ({live.planned_qty}), {self.rules.max_entry_lots} if OI favours it,"
                 if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
+        if self.rules.strategy == PINNACLE_G_STRETCH3 and self.rules.second_lot:
+            size = f"1 lot ({live.planned_qty}), up to 3 with OI, depth and cash,"
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {'Repeat call' if repeat else 'Call'} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}: buying {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -999,7 +1029,7 @@ class Trader:
         if self.rules.smarter:
             self.oi.sample(q.at)              # grid points before this tick first, then the tick
             self.oi.note(token, q.oi, q.at)
-            if self.rules.strategy == PINNACLE_G and token in INDEX_TOKEN.values():
+            if self.rules.pinnacle and token in INDEX_TOKEN.values():
                 self.index_history.note(token, q.at, q.ltp)
                 return
         if self.broker is None:
@@ -1058,6 +1088,7 @@ class Trader:
                 and _time.monotonic() >= self.report_next):
             self.report_next = _time.monotonic() + 60     # not delivered: tried again in a minute
             await self.close_leftovers()          # the day is marked reported only after both are done
+            self._set_aside(now.date())
             if await self.report(now.date()):
                 self.store.put(f"report_{self.mode}", now.date().isoformat())
             else:
@@ -1066,6 +1097,7 @@ class Trader:
             await self.ask_about_unclear(now)
         if self.old_checked != self.day and _time.monotonic() >= self.old_next:
             if await self.settle_old_days():
+                self._set_aside(self.day - timedelta(days=1))
                 self.old_checked = self.day
             else:
                 self.old_next = _time.monotonic() + 60
@@ -1605,7 +1637,7 @@ class Trader:
             at = q.at if q is not None else self.clock()
             oi = self.oi_signal(live, at)
             decision = None
-            if self.rules.strategy == PINNACLE_G:
+            if self.rules.pinnacle:
                 c = live.contract
                 early = oi == 0 and self.oi.early_support(self._legs(live), c.option_type, at)
                 decision = self.index_history.entry(c.underlying, c.option_type, at, oi, early)
@@ -1652,11 +1684,21 @@ class Trader:
             self.last_stop_check = 0.0        # book it at the next 5 s check (now)
             self.log(f"buy waits: {wait}", live.call_id)
             return
-        if two:                               # 2 lots only if the money covers them at the limit
+        if two:                               # extra lots share the Pinnacle entry gate
             need2 = limit * 2 * qty + side_charges(live.contract.exchange, "BUY", limit * 2 * qty) + 50
             if funds is not None and funds >= need2:
-                qty = live.planned_qty = 2 * qty
-                why_two = "2 lots: OI favours it"
+                count = 2
+                if self.rules.strategy == PINNACLE_G_STRETCH3:
+                    # Three requires actual depth within the limit. A cheap top level
+                    # can hide an unfillable third lot in the average ask.
+                    value = limit * 3 * qty
+                    need3 = value + side_charges(live.contract.exchange, "BUY", value) + 50
+                    offered = sum(n for n, p in q.asks if n > 0 and 0 < p <= limit)
+                    ask3 = sized(q, 3 * qty).ask
+                    if funds >= need3 and offered >= 3 * qty and ask3 is not None and ask3 <= limit:
+                        count = 3
+                qty = live.planned_qty = count * qty
+                why_two = f"{count} lots: OI favours it"
             else:
                 why_two = "1 lot: not enough money for 2"
         need = limit * qty + side_charges(live.contract.exchange, "BUY", limit * qty) + 50
@@ -1965,6 +2007,8 @@ class Trader:
         head = f"📊 {day:%d %b}: {done} trade{'s' if done != 1 else ''}, net {money(total)}"
         if self.mode == "paper":
             head += f", wallet {money(self.wallet())}"
+            if aside := self.store.get("paper_aside"):
+                head += f", paper surplus set aside to date {money(aside)}"
         return head + ("\n" + "\n".join(lines) if lines else "\nNo calls traded.")
 
     async def report(self, day: date) -> bool:
@@ -2069,7 +2113,7 @@ class Runtime:
         await t.say(("Trader started in PAPER mode: live prices, no real orders." if self.s.mode == "paper" else
                      "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
                     + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
-                    + (f" (2 when OI favours it)" if self.rules.smarter and self.rules.second_lot else "")
+                    + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
                     + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}.")
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
                  asyncio.create_task(self.loop(30, t.retry_fills, "trade receipts")),
@@ -2095,8 +2139,11 @@ async def check(settings: TraderSettings) -> int:
           f"{'on' if settings.trading else 'OFF'}")
     rules = TradeRules.from_env(tt.read_setting)
     print(f"strategy: {rules.strategy} (TE_STRATEGY), {rules.lots} lot"
-          + (f", second lot on favourable OI, give-back check from {money(rules.giveback_arm)}"
+          + (f", up to {rules.max_entry_lots} with OI, depth and cash, give-back check from {money(rules.giveback_arm)}"
              if rules.smarter and rules.second_lot else ""))
+    print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}")
+    if settings.mode == "paper":
+        print(f"paper starting balance: {money(settings.paper_wallet)}")
     try:
         cfg = load_config(now_ist().date())
     except KiteError as exc:

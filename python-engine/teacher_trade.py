@@ -66,7 +66,8 @@ from typing import Callable, Optional
 IST = timezone(timedelta(hours=5, minutes=30))
 CLASSIC, GSAFE_SMARTER = "classic", "gsafe_smarter"
 PINNACLE_G = "pinnacle_g"
-STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G)
+PINNACLE_G_STRETCH3 = "pinnacle_g_stretch3"
+STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, PINNACLE_G_STRETCH3)
 MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
 
 WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED = (
@@ -180,8 +181,8 @@ class TradeRules:
             raise ValueError("TE_SQUARE_OFF must be after TE_ENTRY_CUTOFF")
         if self.tick <= 0:
             raise ValueError("tick must be positive")
-        if self.strategy == PINNACLE_G and self.lots != 1:
-            raise ValueError("pinnacle_g requires TE_LOTS=1 (the second lot is conditional)")
+        if self.pinnacle and self.lots != 1:
+            raise ValueError(f"{self.strategy} requires TE_LOTS=1 (additional lots are conditional)")
         if self.strategy not in STRATEGIES:
             raise ValueError(f"TE_STRATEGY must be one of {', '.join(STRATEGIES)}, got {self.strategy!r}")
         if self.giveback_arm <= 0 or not 0 < self.giveback_keep < 1:
@@ -192,7 +193,17 @@ class TradeRules:
 
     @property
     def smarter(self) -> bool:
-        return self.strategy in (GSAFE_SMARTER, PINNACLE_G)
+        return self.strategy == GSAFE_SMARTER or self.pinnacle
+
+    @property
+    def pinnacle(self) -> bool:
+        return self.strategy in (PINNACLE_G, PINNACLE_G_STRETCH3)
+
+    @property
+    def max_entry_lots(self) -> int:
+        if not self.smarter or not self.second_lot:
+            return self.lots
+        return 3 if self.strategy == PINNACLE_G_STRETCH3 else 2 * self.lots
 
     @classmethod
     def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
