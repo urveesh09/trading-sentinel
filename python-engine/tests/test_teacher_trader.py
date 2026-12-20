@@ -4003,6 +4003,11 @@ def test_real_one_order_filled_in_parts_pays_brokerage_once(tmp_path):
     live = w.live()
     assert live.trade.state == CLOSED and live.sold_qty == 65 and live.sell_orders == 1
     assert live.net == _paper_net(98, 20)
+    partial, = [t for t in w.texts() if "Partial sale" in t]
+    assert "30 at 20.00" in partial and "35 still held" in partial
+    assert "Gross P&L on this sale -₹2,340.00 before costs" in partial
+    final, = [t for t in w.texts() if "🔴 Sold" in t]
+    assert "65 at 20.00" in final and f"Net loss {tr.money(live.net)}" in final
 
 
 # ---------------------------------------------------------------- gsafe_smarter in the trader (19 Dec 2026)
@@ -4318,6 +4323,7 @@ def test_pinnacle_entry_through_both_brokers(tmp_path, mode, scenario, expected)
         assert live.bought_qty == expected
         if not expected:
             assert live.trade.state == CANCELLED and not fake.placed
+            assert not any("✅ Bought" in t or "Sold " in t for t in w.texts())
             return
         assert live.trade.stop == D(80)
         if mode == "real":
@@ -4325,4 +4331,65 @@ def test_pinnacle_entry_through_both_brokers(tmp_path, mode, scenario, expected)
         w.now = T0.replace(hour=15, minute=15)
         await depth_tick(w, 98, bids=[(130, 97)], asks=[(130, 98)], secs=0)
         assert live.trade.state == CLOSED and live.sold_qty == expected and fake.position == 0
+        buy, = [t for t in w.texts() if "✅ Bought" in t]
+        sale, = [t for t in w.texts() if "Sold " in t]
+        for text in (buy, sale):
+            assert text.startswith("🧪 PAPER" if mode == "paper" else "💰 REAL")
+            assert f"NIFTY 26000 CE 22 Dec · {expected} at " in text and " IST" in text
+        assert "T1 ₹110.00 · T2 ₹130.00" in buy and "strategy SL) ₹80.00" in buy
+        assert f"Avg buy {tr.money(live.trade.entry)}" in sale and "costs" in sale
+        assert f"Day net {tr.money(live.net)}" in sale and ("Wallet " in sale) == (mode == "paper")
+        assert ("Net loss" if live.net < 0 else "Net profit") in sale
+        assert not w.store.db.execute("SELECT 1 FROM tt_fill_notices").fetchone()
     run(go())
+
+
+def test_group_receipts_survive_telegram_outage_and_restart_without_rebooking(tmp_path):
+    class DownBot(FakeBot):
+        async def send(self, text, buttons=None):
+            return None
+
+    w = World(tmp_path, rules=PINNACLE)
+    w.bot = DownBot()
+    w.trader = w.make()
+    w.post(1, CALL.replace("SL 80", "SL 65"))
+    run(w.poll())
+    run(w.tick(96.8, bid=96.5, ask=97))
+    run(w.tick(112, bid=112, ask=113))
+    run(w.tick(109, bid=109, ask=110))
+    net = _paper_net(97, 109)
+    assert w.live().net == net and net > 0
+    run(w.trader.retry_fills())
+    assert not w.texts()
+    w.store.db.close()
+    w.store = tr.Store(tmp_path / "tt.db")
+    w.bot = FakeBot()
+    w.trader = w.make()
+    w.now += timedelta(minutes=10)
+    run(w.trader.retry_fills())
+    run(w.trader.retry_fills())
+    buy, sale = w.texts()
+    assert all(t.startswith("🧪 PAPER · Delayed log") and "Logged " in t for t in (buy, sale))
+    assert "Bought" in buy and "Teacher SL ₹65.00" in buy and "strategy SL) ₹75.00" in buy
+    assert "T1 ₹110.00" in buy and "T2 ₹130.00" in buy
+    assert "Sold" in sale and f"Net profit {tr.money(net)}" in sale
+    assert w.trader.wallet() == D(15000) + net
+    assert not any(b for _, b in w.bot.sent)
+
+
+def test_group_receipt_not_retried_during_send(tmp_path):
+    w = World(tmp_path)
+
+    class SlowBot(FakeBot):
+        async def send(self, text, buttons=None):
+            if "✅ Bought" in text and "Delayed" not in text:
+                await w.trader.retry_fills()
+            return await super().send(text, buttons)
+
+    w.bot = SlowBot()
+    w.trader = w.make()
+    w.post(1, CALL)
+    run(w.poll())
+    run(w.tick(96.8, bid=96.5, ask=97))
+    run(w.trader.retry_fills())
+    assert sum("✅ Bought" in t for t in w.texts()) == 1

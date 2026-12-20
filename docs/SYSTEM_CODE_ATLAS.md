@@ -3064,13 +3064,13 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 81), `_print_line` (line 85), `TraderSettings` (line 94), `contract_to_json` (line 163), `contract_from_json` (line 169), `levels_to_json` (line 175), `levels_from_json` (line 180), `Store` (line 185), `StorePending` (line 253), `Ledger` (line 330), `Live` (line 371), `Approval` (line 433), `classify` (line 442), `money` (line 457), `Trader` (line 464), `Runtime` (line 1918), `status_text` (line 2024), `check` (line 2031), `main` (line 2073)
+Top-level declarations: `now_ist` (line 81), `_print_line` (line 85), `TraderSettings` (line 94), `contract_to_json` (line 164), `contract_from_json` (line 170), `levels_to_json` (line 176), `levels_from_json` (line 181), `Store` (line 186), `StorePending` (line 254), `Ledger` (line 331), `Live` (line 372), `Approval` (line 453), `classify` (line 462), `money` (line 477), `Trader` (line 484), `Runtime` (line 1977), `status_text` (line 2084), `check` (line 2091), `main` (line 2133)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_oi`, `teacher_parser`, `teacher_trade`, `teacher_userclient`
 
 Related tests: `python-engine/tests/test_teacher_trader.py`
 
-Declared tables: `tt_journal`, `tt_kv`, `tt_pending`, `tt_seen`, `tt_trades`, `tt_working`
+Declared tables: `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_seen`, `tt_trades`, `tt_working`
 
 ## `python-engine/teacher_userclient.py`
 
