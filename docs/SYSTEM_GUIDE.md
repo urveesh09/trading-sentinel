@@ -1,3 +1,9 @@
+## Teacher Execution group trade log | 20 December 2026
+
+The scheduled trader sends paper and real receipts to the configured Teacher Execution group. An opening receipt follows the protective stop attempt and shows the contract, filled units and price, all teacher targets and strategy stop. A differing teacher stop is listed separately. Existing broker verification warnings stay on the receipt. Partial sales show gross P&L for that portion and units remaining. A final sale summarizes the whole trade at average prices with exit reason, net result after modeled charges, day net and paper wallet where applicable. Estimates stay labeled. Earlier-day settlements do not change today's result.
+
+The trader creates tt_fill_notices automatically in its local SQLite database. Each receipt is queued before sending. A background loop checks the active mode every 30 seconds for unconfirmed receipts, including after restart. Delayed messages keep their original IST log time. A lost Telegram acknowledgment can produce a duplicate. A crash between saving a trade and queuing its receipt can still leave a gap. Retry sends text only. No order, button, strategy, risk setting or environment change is involved. The trade database remains authoritative.
+
 ## Teacher Execution | Pinnacle-G | 20 December 2026
 
 Pinnacle-G (`pinnacle_g`) implements the saved three improvements on top of G-safe-Smarter. Paper and real use the same entry and sizing logic before the broker. Mode remains independently selected by `TE_MODE`. No database migration. The production release target is paper.

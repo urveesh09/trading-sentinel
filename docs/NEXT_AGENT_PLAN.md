@@ -1,3 +1,9 @@
+## Teacher Execution group trade log | 20 December 2026
+
+The call alert lists targets but the buy receipt omits them. Partial fills lack prices and a failed Telegram send can leave gaps. Update python-engine/teacher_trader.py and tests/test_teacher_trader.py for self-contained buy, partial fill and final net result messages in both modes. Keep stop placement before the opening receipt and the existing trading decisions, order recovery and loss controls. Persist pending receipts in an additive SQLite table and retry unconfirmed sends independently of trading. Check normal and rejected stops, gains, losses, partial fills, retry after restart, the Teacher suite and atlas. Promote through GitHub, fast-forward Production and restart only the pinned paper trader. Revert through GitHub if needed. The older version ignores the new table. Verify group delivery on the next actual fills.
+
+Dev verification from python-engine ran the virtual environment Python with -B -m pytest -q on tests/test_teacher*.py and -p no:cacheprovider. All 404 tests passed, including both broker modes, stop warnings, a split manual sale, failed delivery across a restart and an in-flight send. Regenerated the atlas with python scripts/build_system_code_atlas.py. The broker and message tests use doubles. Read-only Telegram checks confirmed the destination and bot membership. No real orders or synthetic group trades were sent.
+
 ## Pinnacle-G | 20 December 2026
 
 Implement the saved sized variant in teacher_trade, teacher_oi and teacher_trader with the same decision before either broker. Keep existing exits, limits and mode selection. Support a task-specific strategy pin and a matching check. Verify all Teacher tests, boundary conditions, simulated orders in both modes and the archived 60-run comparison. Release through GitHub and fast-forward Production, then restart only the trader with the paper setting. Roll back the task to gsafe_smarter. No schema migration.

@@ -151,6 +151,7 @@ CREATE TABLE IF NOT EXISTS tt_trades(
 CREATE TABLE IF NOT EXISTS tt_kv(key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS tt_journal(id INTEGER PRIMARY KEY, at TEXT NOT NULL, mode TEXT NOT NULL,
   call_id TEXT, text TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS tt_fill_notices(id INTEGER PRIMARY KEY, mode TEXT NOT NULL, text TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS tt_pending(tag TEXT PRIMARY KEY, mode TEXT NOT NULL, kind TEXT NOT NULL,
   qty INTEGER NOT NULL, sym TEXT NOT NULL, order_id TEXT, since TEXT NOT NULL, resolved TEXT, how TEXT);
 CREATE TABLE IF NOT EXISTS tt_seen(order_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
@@ -422,11 +423,30 @@ class Live:
         self.sold_qty += fill.qty
         self.sell_value += fill.value
 
+    def instrument(self) -> str:
+        c = self.contract
+        return f"{c.underlying} {c.strike} {c.option_type} {c.expiry:%d %b}"
+
+    def target_text(self) -> str:
+        return "Targets " + " · ".join(f"T{i} {money(px)}" for i, px in enumerate(self.levels.targets, 1))
+
+    def partial_sale(self, fill: Fill) -> str:
+        entry = self.buy_value / self.bought_qty
+        return (f"➖ Partial sale of {self.instrument()} · {fill.qty} at {fill.price:.2f}\n"
+                f"Gross P&L on this sale {money(fill.value - entry * fill.qty)} before costs. "
+                f"{self.held} still held.")
+
+    def sale_text(self, exit_price: Decimal, charges: Decimal, estimated: bool) -> str:
+        result = "profit" if self.net > 0 else "loss" if self.net < 0 else "break-even"
+        return (f"{'🟢' if self.net >= 0 else '🔴'} Sold {self.instrument()} · {self.sold_qty} at {exit_price:.2f}"
+                f"{' (estimate)' if estimated else ''}\n"
+                f"Avg buy {money(self.buy_value / self.bought_qty)} · Exit {self.trade.end_reason.replace('_', ' ')}\n"
+                f"Net {result} {money(self.net)} after {money(charges)} costs.")
+
     def label(self) -> str:
         lv = self.levels
         entry = f"{lv.entry_low}" if lv.entry_low == lv.entry_high else f"{lv.entry_low}-{lv.entry_high}"
-        return (f"{self.contract.underlying} {self.contract.strike} {self.contract.option_type} "
-                f"{self.contract.expiry:%d %b} @{entry}")
+        return f"{self.instrument()} @{entry}"
 
 
 @dataclass
@@ -483,6 +503,7 @@ class Trader:
         self.unclear_asks: Dict[str, str] = {}    # open question id -> tag of the unclear order (the newest only)
         self.asked_at: Dict[str, float] = {}      # tag -> when the owner was last asked (delivered)
         self.report_next = 0.0                    # the day's report: earliest next try (if not delivered)
+        self.sending_fills: set[int] = set()
         self.index_history = IndexHistory()
         self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
         self.chains: Dict[str, tuple] = {}        # underlying -> (day, expiry, {(strike, CE/PE): Contract})
@@ -512,12 +533,44 @@ class Trader:
         self.log_fn(msg)
         self.store.journal(self.mode, call_id, msg)
 
+    def mode_tag(self) -> str:
+        return "🧪 PAPER" if self.mode == "paper" else "💰 REAL"
+
     async def say(self, text: str, call_id: Optional[str] = None, buttons=None) -> Optional[int]:
-        tag = "🧪 PAPER" if self.mode == "paper" else "💰 REAL"
         self.log(text, call_id)
         if self.bot is None:
             return None
-        return await self.bot.send(f"{tag} · {text}", buttons)
+        return await self.bot.send(f"{self.mode_tag()} · {text}", buttons)
+
+    async def fill_notice(self, live: Live, text: str) -> None:
+        """Keep the original booking time and message until Telegram confirms delivery."""
+        text = f"{text}\nLogged {self.clock():%d %b %H:%M:%S} IST"
+        ident = self.store.db.execute("INSERT INTO tt_fill_notices(mode,text) VALUES(?,?)",
+                                      (self.mode, text)).lastrowid
+        self.log(text, live.call_id)
+        await self._send_fill(ident, text)
+
+    async def _send_fill(self, ident: int, text: str) -> bool:
+        if self.bot is None or ident in self.sending_fills:
+            return False
+        self.sending_fills.add(ident)
+        try:
+            if await self.bot.send(f"{self.mode_tag()} · {text}") is None:
+                return False
+            self.store.db.execute("DELETE FROM tt_fill_notices WHERE id=?", (ident,))
+            return True
+        finally:
+            self.sending_fills.discard(ident)
+
+    async def retry_fills(self) -> None:
+        """Only replay Telegram text, never a trading action or a button."""
+        if self.sending_fills:
+            return
+        pending = self.store.db.execute("SELECT id,text FROM tt_fill_notices WHERE mode=? ORDER BY id",
+                                        (self.mode,)).fetchall()
+        for row in pending:
+            if not await self._send_fill(row["id"], "Delayed log · " + row["text"]):
+                break
 
     async def alert_once(self, key: str, text: str, every_sec: float = 600) -> None:
         last = self.alerts_sent.get(key)
@@ -1349,7 +1402,7 @@ class Trader:
             self.store.save(self.mode, live)
             await self.subscribe(live)
             when = "after the trade closed" if closed else "late"
-            await self._opened(live, more, f"⚠️ Zerodha filled an earlier buy of {live.label()} {when}: "
+            await self._opened(live, more, f"⚠️ Zerodha filled an earlier buy of {live.instrument()} {when}: "
                                            f"{live.held} held, bought at {price:.2f}. "
                                + ("The call had ended, so it is sold now." if unwanted
                                   else "Traded by the rules from here."))
@@ -1367,10 +1420,10 @@ class Trader:
             return
         self.store.save(self.mode, live)
         if bought.qty:
-            await self.say(f"➕ Zerodha filled {bought.qty} more of the buy of {live.label()}: holding {live.held}.",
-                           live.call_id)
+            await self.fill_notice(live, f"➕ Bought {live.instrument()} · {bought.qty} more at {bought.price:.2f}. "
+                                   f"Holding {live.held}.\n{live.target_text()}\nStrategy SL {money(live.trade.stop)}")
         if sold.qty:
-            await self.say(f"➖ Zerodha sold {sold.qty} of {live.label()}: holding {live.held}.", live.call_id)
+            await self.fill_notice(live, live.partial_sale(sold))
 
     # ------------------------------------------------------------------ the close and earlier days
     def _last_price(self, live: Live):
@@ -1485,7 +1538,7 @@ class Trader:
             price = live.buy_value / live.bought_qty
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price))
             self.store.save(self.mode, live)
-            await self._opened(live, more, f"✅ Bought {live.label()}: {live.bought_qty} at {price:.2f} "
+            await self._opened(live, more, f"✅ Bought {live.instrument()} · {live.bought_qty} at {price:.2f} "
                                            f"(found at Zerodha after an unclear reply or a restart).")
         elif unseen:                          # never seen: it may still fill, so never buy again
             live.trade.buy_unfilled()
@@ -1503,11 +1556,14 @@ class Trader:
 
     async def _opened(self, live: Live, more: list, text: str) -> None:
         """Just bought: place the protective stop first, then post one message for both."""
+        text += f"\n{live.target_text()}"
+        if live.trade.stop != live.levels.stop:
+            text += f"\nTeacher SL {money(live.levels.stop)}"
         stops = [a for a in more if a.kind in (SET_STOP, MOVE_STOP)]
         for i, a in enumerate(stops):
             await self._stop(live, a, lead=text if i == 0 else None)
         if not stops:
-            await self.say(text, live.call_id)
+            await self.fill_notice(live, text)
         await self.execute(live, [a for a in more if a.kind not in (SET_STOP, MOVE_STOP)], None)
 
     # ------------------------------------------------------------------ actions
@@ -1638,7 +1694,7 @@ class Trader:
                 extra += f" ({why_two})"
             if live.trade.chased:
                 extra += " (above the called range, within halfway to T1)"
-            await self._opened(live, more, f"✅ Bought {live.label()}: {live.bought_qty} at {price:.2f}{extra}.")
+            await self._opened(live, more, f"✅ Bought {live.instrument()} · {live.bought_qty} at {price:.2f}{extra}.")
         else:
             live.trade.buy_unfilled()
             live.last_unfilled = _time.monotonic()
@@ -1693,8 +1749,10 @@ class Trader:
         if lead or a.kind == SET_STOP or a.reason in NOTIFY_STOP_REASONS or a.reason.startswith("target_"):
             what = {"stop": "stop", "stop_raised": "stop (raised)", "profit_lock": "profit lock: stop"}.get(
                 a.reason, a.reason.replace("_", " ") + ": stop")
-            await self.say((f"{lead}\n🛡 {what[0].upper() + what[1:]} {a.price}." if lead else
-                            f"🛡 {live.label()}: {what} {a.price}.") + lag, live.call_id)
+            if lead:
+                await self.fill_notice(live, f"{lead}\n🛡 Stop loss (strategy SL) {money(a.price)}{lag}")
+            else:
+                await self.say(f"🛡 {live.label()}: {what} {a.price}." + lag, live.call_id)
         elif lag:
             await self.alert_once(f"stop:{live.call_id}", f"{live.label()}: stop {a.price}.{lag}")
         else:
@@ -1731,6 +1789,9 @@ class Trader:
                    else "an earlier order's reply was lost" if any("reply was lost" in n for n in fill.notes)
                    else "not sold")
             guard, kind = (await self._stop_guard(live)) if self.mode == "real" else ("", "")
+            if fill.qty:
+                await self.fill_notice(live, live.partial_sale(fill) + f" Retrying every 5 s. Check Zerodha.{guard}")
+                return
             await self.alert_once(f"sell:{live.call_id}:{kind}", f"{live.label()}: {fill.left} still held ({why}). "
                                   f"Retrying every 5 s; check Zerodha.{guard}", every_sec=120)
             return
@@ -1798,9 +1859,8 @@ class Trader:
             self.store.save(self.mode, live)
             await self.unsubscribe_if_unused(live)
             extra = f" Wallet {money(self.wallet())}." if self.mode == "paper" else ""
-            await self.say(f"📕 {live.day:%d %b}: {'🟢' if live.net >= 0 else '🔴'} Sold {live.label()}: {live.sold_qty} "
-                           f"at {exit_price:.2f} ({live.trade.end_reason.replace('_', ' ')}). Net {money(live.net)} "
-                           f"after {money(charges)} costs.{extra}{note}", live.call_id)
+            receipt = live.sale_text(exit_price, charges, missing > 0)
+            await self.fill_notice(live, f"📕 {live.day:%d %b} · {receipt}{extra}{note}")
             return
         was_halted = self.book.stopped_for_the_day
         cancels = self.book.record_result(live.call_id, live.net)
@@ -1813,9 +1873,8 @@ class Trader:
                 self.store.save(self.mode, other)
         await self.unsubscribe_if_unused(live)
         extra = f" Wallet {money(self.wallet())}." if self.mode == "paper" else ""
-        await self.say(f"{'🟢' if live.net >= 0 else '🔴'} Sold {live.label()}: {live.sold_qty} at {exit_price:.2f} "
-                       f"({live.trade.end_reason.replace('_', ' ')}). Net {money(live.net)} after "
-                       f"{money(charges)} costs. Day {money(self.book.day_net)}.{extra}{note}", live.call_id)
+        receipt = live.sale_text(exit_price, charges, missing > 0)
+        await self.fill_notice(live, f"{receipt}\nDay net {money(self.book.day_net)}.{extra}{note}")
         if self.book.stopped_for_the_day and not was_halted:
             await self.say(f"🛑 Day loss limit {money(self.rules.max_day_loss)} reached: no new trades for the "
                            f"rest of today, even if open trades win some back.")
@@ -2013,6 +2072,7 @@ class Runtime:
                     + (f" (2 when OI favours it)" if self.rules.smarter and self.rules.second_lot else "")
                     + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}.")
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
+                 asyncio.create_task(self.loop(30, t.retry_fills, "trade receipts")),
                  asyncio.create_task(self.loop(0.5, t.poll_ledger, "ledger")),
                  asyncio.create_task(self.loop(1.0, t.clock_tick, "clock"))]
         try:
