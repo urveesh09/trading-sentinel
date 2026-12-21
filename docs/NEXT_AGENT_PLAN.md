@@ -1,3 +1,9 @@
+## Teacher Execution entry and exit notices | 21 December 2026
+
+A cancelled watch is easily mistaken for a failed broker order. Update teacher_trader notices and tests to distinguish watching, strategy skips, order attempts, unresolved fills and exits. Show the applicable cutoff, cash reserve and shortfall, profit protection and broker access status. Preserve entry, stop, execution and accounting logic. Check the Teacher suite, ledger and delayed delivery regressions. No schema, task or environment changes. Promote through GitHub only, restart just the trader while flat in paper, verify readiness and process ownership. Revert through GitHub while flat if needed. Real exchange approval and market verification remain outstanding.
+
+Verified in Dev from e60e8ce9. Ran pytest -q -p no:cacheprovider for all tests/test_teacher*.py with 461 passing, including six new notice checks. Read-only report rendering preserved the booked total. Regenerated the atlas with python scripts/build_system_code_atlas.py. No test orders. At commit time promotion, paper restart and the next market session remain pending.
+
 ## Teacher Execution delivery and readiness | 21 December 2026
 
 Reduce publication-to-decision delay and keep outgoing notices off the price feed. Review teacher_userclient, teacher_trader, teacher_kite and focused tests. Keep the same single reader login, age, sizing, eligibility, ownership and exit rules. Check fresh unedited arrivals and duplicate races, rate limits and fallback, ordered durable fills, delayed Telegram and real account readiness independently of paper. Test actual runtime wiring offline. Deploy only through a reviewed GitHub merge, restart in paper and verify both tasks. Revert through GitHub and restart in paper on failure. No credential or schema changes. Broker approval and the next live session remain external checks.
