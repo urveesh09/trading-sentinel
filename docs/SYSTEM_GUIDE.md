@@ -1,3 +1,11 @@
+## Teacher Execution delivery and readiness | 21 December 2026
+
+The single reader uses push and checks the latest post on the same session every six seconds on weekdays from 09:15 to 15:15 IST. The additional read accepts only the next consecutive, fresh, unedited post in the configured channel after startup. Gaps, edits and older posts stay with normal processing. Telegram rate limits can extend the interval. Both paths share the observer ledger. The trader polls its SQLite change counter every 50 ms with a one-second fallback scan. Review reader source, age_ms and commit_ms alongside trader pickup_ms and real prebuy timing. Poll intervals do not guarantee delivery time.
+
+Informational notices run in bounded background queues and may be lost on overflow or restart. Buy and sell receipts stay in SQLite until acknowledged and retry in order. A lost acknowledgement can cause a duplicate notice. Interactive questions and daily reports still wait for Telegram. The reader describes a signal, the trader watches a price and only a fill confirms a purchase.
+
+Run scripts/teacher_trader_task.ps1 check with the registered strategy. Paper readiness and live readiness are separate. The read-only check compares broker profiles on both routes, checks product and order permissions, exchange access, available cash, group and button configuration. A real session starts with new entries blocked and retries incomplete checks every minute. It can admit an enabled exchange while the other remains unavailable. Funds and ownership checks still run before each buy. An access failure never switches off existing position management. Broker connectivity and actual execution remain external dependencies. No schema, strategy, login, environment or task definition change.
+
 ## Teacher Execution | Pinnacle-G Stretch 3 | 20 December 2026
 
 Add an opt-in third lot at entry only in teacher_trade and teacher_trader. Preserve the existing Pinnacle-G gate, exits and two-slot limit. Require three lots offered within the limit and cash for the full limit value, charges and INR 50. Fall back to two or one, or skip. Pin pinnacle_g_stretch3 through scripts/teacher_trader_task.ps1. Keep TE_LOTS=1, TE_MAX_OPEN=2, TE_MAX_DAY_LOSS=5000 and TE_GIVEBACK_ARM=1500. TE_MODE stays paper.

@@ -3006,7 +3006,7 @@ Engine dependencies: `teacher_kite`, `teacher_trade`
 
 Teacher Execution: Kite access for the trader (owner's account). Read-only towards Production: the API key, the static-IP order proxy and the read relay come from Production's .env files, and today's access token from the Production engine container's /data/kite_token.json. Nothing is ever written there. * KiteRest - margins, positions, orders, order history, place / modify / cancel, instrument lists. Orders leave through the static-IP proxy only. * Instruments - the exact option (NFO for NIFTY, BFO for SENSEX): symbol, token, lot size, tick size and real expiry. * TickFeed - the trader's own Kite WebSocket (full mode: last price, best bid and ask) for only the options being traded. Secrets
 
-Top-level declarations: `KiteError` (line 52), `read_env_file` (line 62), `KiteConfig` (line 79), `load_token` (line 90), `load_config` (line 108), `latest_state` (line 124), `KiteRest` (line 134), `_finite` (line 244), `own_uncommitted_cash` (line 253), `broker_quantity` (line 298), `Contract` (line 316), `Instruments` (line 331), `split_frame` (line 414), `_u32` (line 432), `decode_quote` (line 436), `TickFeed` (line 455)
+Top-level declarations: `KiteError` (line 52), `read_env_file` (line 62), `KiteConfig` (line 79), `load_token` (line 90), `load_config` (line 108), `latest_state` (line 124), `KiteRest` (line 134), `_finite` (line 250), `own_uncommitted_cash` (line 259), `broker_quantity` (line 304), `Contract` (line 322), `Instruments` (line 337), `split_frame` (line 420), `_u32` (line 438), `decode_quote` (line 442), `TickFeed` (line 461)
 
 Engine dependencies: `teacher_trade`
 
@@ -3064,7 +3064,7 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 81), `_print_line` (line 85), `TraderSettings` (line 94), `contract_to_json` (line 166), `contract_from_json` (line 172), `levels_to_json` (line 178), `levels_from_json` (line 183), `Store` (line 188), `StorePending` (line 256), `Ledger` (line 333), `Live` (line 374), `Approval` (line 455), `classify` (line 464), `money` (line 479), `Trader` (line 486), `Runtime` (line 2021), `status_text` (line 2128), `check` (line 2135), `main` (line 2180)
+Top-level declarations: `now_ist` (line 81), `_print_line` (line 85), `TraderSettings` (line 94), `contract_to_json` (line 166), `contract_from_json` (line 172), `levels_to_json` (line 178), `levels_from_json` (line 183), `Store` (line 188), `StorePending` (line 256), `Ledger` (line 333), `Live` (line 374), `Approval` (line 455), `classify` (line 464), `money` (line 479), `Trader` (line 486), `Delivery` (line 2053), `inspect_account` (line 2128), `Runtime` (line 2157), `status_text` (line 2320), `check` (line 2327), `main` (line 2378)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_oi`, `teacher_parser`, `teacher_trade`, `teacher_userclient`
 
@@ -3076,7 +3076,7 @@ Declared tables: `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_see
 
 Teacher Execution: read one Telegram chat through the partner's own account. A user-account client (Telethon, MTProto) logged in as the partner sees every message the partner sees, including restricted channels, without anyone adding a bot. This module only READS that one chat: it never sends, forwards, reacts or marks anything in it, and it places no orders. Each post goes to teacher_observer; the reading is printed and, by default, sent to the owner's existing Sentinel bot chat (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, sendMessage only, so Sentinel's own update polling is untouched). Settings (environment or python-engine/.env; never printed): TEACHER_TG_API_ID, TEACHER_TG_API_HASH from my.t
 
-Top-level declarations: `_aware` (line 45), `message_to_event` (line 49), `Watcher` (line 70), `owner_notifier` (line 96), `single_instance` (line 115), `_client` (line 137), `cmd_login` (line 147), `cmd_chats` (line 155), `cmd_run` (line 170), `replay_history` (line 213), `format_history` (line 228), `cmd_history` (line 248), `main` (line 271), `_dispatch` (line 297)
+Top-level declarations: `_aware` (line 47), `message_to_event` (line 51), `Watcher` (line 72), `check_latest` (line 112), `recent_posts` (line 136), `ReaderNotices` (line 154), `owner_notifier` (line 177), `single_instance` (line 196), `_client` (line 218), `cmd_login` (line 228), `cmd_chats` (line 236), `cmd_run` (line 251), `replay_history` (line 305), `format_history` (line 320), `cmd_history` (line 340), `main` (line 363), `_dispatch` (line 389)
 
 ## `python-engine/tick_recorder.py`
 

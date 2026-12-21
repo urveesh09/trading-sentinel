@@ -38,7 +38,9 @@ ENGINE_DIR = Path(__file__).resolve().parent
 DEFAULT_SESSION = ENGINE_DIR / "data" / "teacher_partner"        # Telethon adds ".session"
 DEFAULT_DB = ENGINE_DIR / "data" / "teacher_execution.db"
 BACKFILL = 30            # recent messages re-read on every start (gap recovery)
-NOTIFY_PREFIX = "🧪 Teacher watch (observe only)\n"
+NOTIFY_PREFIX = "📨 Teacher reader (signal only)\n"
+HISTORY_INTERVAL = 6.0
+IST = timezone(timedelta(hours=5, minutes=30))
 
 
 # ------------------------------------------------------------- translation
@@ -73,16 +75,30 @@ class Watcher:
     def __init__(self, observer: to.TeacherObserver, notify=None) -> None:
         self.observer = observer
         self.notify = notify            # async callable(text) or None
+        self.latest_id = 0
 
-    async def handle(self, event: to.ChannelEvent | None, quiet: bool = False) -> to.Outcome | None:
+    async def handle(self, event: to.ChannelEvent | None, quiet: bool = False, source: str = "push") -> to.Outcome | None:
         if event is None:
             return None
+        started = asyncio.get_running_loop().time()
         outcome = self.observer.process(event)
         if outcome.status == to.IGNORED_SOURCE:
             return outcome
+        self.latest_id = max(self.latest_id, event.message_id)
+        age = (event.receipt_time - event.source_time).total_seconds()
+        elapsed = (asyncio.get_running_loop().time() - started) * 1000
         tt.log(f"msg {event.message_id} {event.kind}: {outcome.status} {outcome.decision} "
-               f"{outcome.kind or '-'} {','.join(outcome.reasons) or '-'}")
+               f"{outcome.kind or '-'} {','.join(outcome.reasons) or '-'} "
+               f"via={source} age_ms={age*1000:.0f} commit_ms={elapsed:.1f}")
         text = tt.describe(outcome)
+        if text and outcome.decision == to.ENTRY_CANDIDATE:
+            text = "Signal received. Waiting for trader checks.\n" + text.partition("\n")[2]
+        elif outcome.decision == to.HOLD and outcome.reasons == ("duplicate_contract_open",):
+            text = ("Repeat signal received. The trader checks for an active position.\n"
+                    + text.partition("\n")[2].partition("\nWhy:")[0])
+        elif outcome.decision == to.HOLD and "stale_signal" in outcome.reasons:
+            text = (f"Skipped. Signal arrived {age:.1f}s after publication "
+                    f"(limit {self.observer.policy.max_signal_age_sec:g}s).")
         # Only buys and holds reach the owner's chat; the channel posts ~130
         # price ticks a day ("95😞") that would bury them.
         if text and self.notify and not quiet and outcome.decision != to.NO_ACTION:
@@ -91,6 +107,71 @@ class Watcher:
             except Exception as exc:     # a failed notice must never stop reading
                 tt.log(f"notify failed: {type(exc).__name__}")
         return outcome
+
+
+async def check_latest(client, entity, chat_id: int, watcher: Watcher, since: datetime,
+                       now=lambda: datetime.now(timezone.utc)) -> None:
+    """One read on the existing connection. Only accelerate an unambiguous new post.
+
+    No synthetic edits, reordering of missing predecessors, or replay of startup history.
+    Push and this read share the same observer transaction and message key.
+    """
+    before = watcher.latest_id
+    if not before:
+        return
+    rows = await client.get_messages(entity, limit=1, min_id=before)
+    if not rows:
+        return
+    msg = rows[0]
+    received = now()
+    if (msg.id != watcher.latest_id + 1 or msg.edit_date is not None
+            or _aware(msg.date) < since or getattr(msg, "chat_id", None) != chat_id):
+        return
+    event = message_to_event(chat_id, msg, "new", received)
+    if event is None or (received - event.source_time).total_seconds() > watcher.observer.policy.max_signal_age_sec:
+        return
+    await watcher.handle(event, source="history")
+
+
+async def recent_posts(client, entity, chat_id, watcher, since):
+    """Push remains primary. No parallel requests or rapid retries on Telegram limits."""
+    delay = HISTORY_INTERVAL
+    while True:
+        await asyncio.sleep(delay)
+        local = datetime.now(IST)
+        if local.weekday() >= 5 or not (9*60+15 <= local.hour*60+local.minute < 15*60+15):
+            delay = HISTORY_INTERVAL
+            continue
+        try:
+            await check_latest(client, entity, chat_id, watcher, since)
+            delay = HISTORY_INTERVAL
+        except Exception as exc:
+            # Telethon itself waits out most FloodWait errors. Never retry a longer wait early.
+            delay = max(min(delay * 2, 300), getattr(exc, "seconds", 0) or 0)
+            tt.log(f"recent posts check failed ({type(exc).__name__}), retry in {delay:g}s, push still on")
+
+
+class ReaderNotices:
+    """Keep informational Telegram sends off both incoming message paths."""
+    def __init__(self, send):
+        self.send = send
+        self.queue = asyncio.Queue(maxsize=32)
+
+    async def enqueue(self, text):
+        try:
+            self.queue.put_nowait(text)
+        except asyncio.QueueFull:
+            tt.log("Reader notice backlog full. Decision recorded locally.")
+
+    async def run(self):
+        while True:
+            text = await self.queue.get()
+            try:
+                await self.send(text)
+            except Exception as exc:
+                tt.log(f"Reader notice failed ({type(exc).__name__})")
+            finally:
+                self.queue.task_done()
 
 
 def owner_notifier():
@@ -173,9 +254,12 @@ async def cmd_run(session: Path, observer: to.TeacherObserver, chat_id: int, not
     await client.connect()
     if not await client.is_user_authorized():
         raise SystemExit("not logged in: run `python teacher_userclient.py login` first")
-    watcher = Watcher(observer, notify)
+    notices = ReaderNotices(notify) if notify else None
+    watcher = Watcher(observer, notices.enqueue if notices else None)
     entity = await client.get_entity(chat_id)
     name = getattr(entity, "title", None) or chat_id
+
+    since = datetime.now(timezone.utc)
 
     # Gap recovery: re-read the latest messages. Duplicates are no-ops; anything
     # older than the signal-age limit is held as stale, never admitted.
@@ -185,7 +269,7 @@ async def cmd_run(session: Path, observer: to.TeacherObserver, chat_id: int, not
         # An edited message is re-read as its latest edit: its text is no longer
         # the original post's, so replaying it as "new" would be a false conflict.
         kind = "edit" if msg.edit_date is not None else "new"
-        await watcher.handle(message_to_event(chat_id, msg, kind, now), quiet=True)
+        await watcher.handle(message_to_event(chat_id, msg, kind, now), quiet=True, source="startup")
 
     @client.on(events.NewMessage(chats=[chat_id]))
     async def on_new(ev):
@@ -204,9 +288,17 @@ async def cmd_run(session: Path, observer: to.TeacherObserver, chat_id: int, not
             await watcher.handle(to.ChannelEvent(chat_id, int(mid), "delete", now, now))
 
     tt.log(f"reading '{name}' ({chat_id}) as the partner; read only, no orders")
-    if notify:
-        await notify(f"{NOTIFY_PREFIX}Started on '{name}'. Read only, no orders.")
-    await client.run_until_disconnected()
+    tt.log(f"Push active. Latest post check every {HISTORY_INTERVAL:g}s during market hours.")
+    tasks = [asyncio.create_task(recent_posts(client, entity, chat_id, watcher, since))]
+    if notices:
+        tasks.append(asyncio.create_task(notices.run()))
+        await notices.enqueue(f"{NOTIFY_PREFIX}Started on '{name}'. Read only, no orders.")
+    try:
+        await client.run_until_disconnected()
+    finally:
+        for task in tasks:
+            task.cancel()
+        await asyncio.gather(*tasks, return_exceptions=True)
 
 
 # ---------------------------------------------------------------- history

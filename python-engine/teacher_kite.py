@@ -189,6 +189,12 @@ class KiteRest:
         return self.orders_http
 
     # reads
+    async def profile(self, *, via_proxy=False) -> dict:
+        client = self.orders_http if via_proxy else self.read
+        if client is None:
+            raise KiteError("no proxy client", certainty="NOT_SENT")
+        return await self._call(client, "GET", "/user/profile")
+
     async def margins(self) -> dict:
         return await self._call(self.read, "GET", "/user/margins")
 
