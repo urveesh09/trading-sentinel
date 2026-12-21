@@ -1,3 +1,9 @@
+## Teacher Execution delivery and readiness | 21 December 2026
+
+Reduce publication-to-decision delay and keep outgoing notices off the price feed. Review teacher_userclient, teacher_trader, teacher_kite and focused tests. Keep the same single reader login, age, sizing, eligibility, ownership and exit rules. Check fresh unedited arrivals and duplicate races, rate limits and fallback, ordered durable fills, delayed Telegram and real account readiness independently of paper. Test actual runtime wiring offline. Deploy only through a reviewed GitHub merge, restart in paper and verify both tasks. Revert through GitHub and restart in paper on failure. No credential or schema changes. Broker approval and the next live session remain external checks.
+
+Dev release verification on base cb4400f4. All 455 tests passed with pytest -q -p no:cacheprovider tests/test_teacher*.py, including 25 delivery and access cases. A delayed fake Telegram send left the next option in the same frame free to run. Rebuilt the atlas with python scripts/build_system_code_atlas.py. No exchange order was tested. GitHub promotion, post-restart paper checks and new-session latency evidence remain pending at this commit.
+
 ## Teacher Execution | Pinnacle-G Stretch 3 | 20 December 2026
 
 Add an opt-in third lot at entry only in teacher_trade and teacher_trader. Preserve the existing Pinnacle-G gate, exits and two-slot limit. Require three lots offered within the limit and cash for the full limit value, charges and INR 50. Fall back to two or one, or skip. Pin pinnacle_g_stretch3 through scripts/teacher_trader_task.ps1. Keep TE_LOTS=1, TE_MAX_OPEN=2, TE_MAX_DAY_LOSS=5000 and TE_GIVEBACK_ARM=1500. TE_MODE stays paper.

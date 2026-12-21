@@ -506,6 +506,8 @@ class Trader:
         self.asked_at: Dict[str, float] = {}      # tag -> when the owner was last asked (delivered)
         self.report_next = 0.0                    # the day's report: earliest next try (if not delivered)
         self.sending_fills: set[int] = set()
+        self.delivery = None  # Runtime owns the worker. Inline delivery in standalone replays.
+        self.entry_segments = None  # Runtime starts real mode with no verified segments.
         self.index_history = IndexHistory()
         self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
         self.chains: Dict[str, tuple] = {}        # underlying -> (day, expiry, {(strike, CE/PE): Contract})
@@ -542,9 +544,13 @@ class Trader:
     def mode_tag(self) -> str:
         return "🧪 PAPER" if self.mode == "paper" else "💰 REAL"
 
-    async def say(self, text: str, call_id: Optional[str] = None, buttons=None) -> Optional[int]:
+    async def say(self, text: str, call_id: Optional[str] = None, buttons=None, *,
+                  confirmed: bool = False) -> Optional[int]:
         self.log(text, call_id)
         if self.bot is None:
+            return None
+        if self.delivery is not None and not buttons and not confirmed:
+            self.delivery.enqueue(text)
             return None
         return await self.bot.send(f"{self.mode_tag()} · {text}", buttons)
 
@@ -554,7 +560,10 @@ class Trader:
         ident = self.store.db.execute("INSERT INTO tt_fill_notices(mode,text) VALUES(?,?)",
                                       (self.mode, text)).lastrowid
         self.log(text, live.call_id)
-        await self._send_fill(ident, text)
+        if self.delivery is None:
+            await self._send_fill(ident, text)
+        else:
+            self.delivery.enqueue(None, ident)
 
     async def _send_fill(self, ident: int, text: str) -> bool:
         if self.bot is None or ident in self.sending_fills:
@@ -810,6 +819,7 @@ class Trader:
         age = (now - received).total_seconds()
         reasons = json.loads(ev["reasons"] or "[]")
         if ev["ekind"] == "new" and ev["kind"] in ENTRY_KINDS:
+            self.log(f"entry msg={ev['message_id']} pickup_ms={age*1000:.0f}", ev["call_id"])
             repeat = (self.s.repeat_calls and ev["decision"] == "HOLD"
                       and reasons == ["duplicate_contract_open"])
             if (ev["decision"] == "ENTRY_CANDIDATE" and ev["admitted"]) or repeat:
@@ -875,6 +885,10 @@ class Trader:
         except (LookupError, ValueError, KiteError, TypeError) as exc:
             await self.say(f"⏭ Call {what} not traded: {exc}", call_id)
             return
+        if self.entry_segments is not None and contract.exchange not in self.entry_segments:
+            await self.say(f"⏭ Call {contract.label()} skipped. Live entry checks have not passed "
+                           f"for {contract.exchange}.", call_id)
+            return
         trade, why = self.book.admit(call_id, contract.tradingsymbol, levels, received, expiry=contract.expiry)
         if trade is None:
             await self.say(f"⏭ Call {contract.label()} not traded: {why.replace('_', ' ')}.", call_id)
@@ -894,7 +908,7 @@ class Trader:
             size = f"1 lot ({live.planned_qty}), up to 3 with OI, depth and cash,"
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {'Repeat call' if repeat else 'Call'} {live.label()} T {', '.join(map(str, levels.targets))}"
-                       f" SL {levels.stop}: buying {size} between {trade.band_low} and {trade.band_high}{cap}.",
+                       f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
                        call_id)
 
     # ------------------------------------------------------------------ teacher follow-ups
@@ -1619,6 +1633,9 @@ class Trader:
         await self.execute(live, live.trade.stop_waiting(reason), None)
 
     async def _buy(self, live: Live, a, q: Optional[Quote]) -> None:
+        if self.entry_segments is not None and live.contract.exchange not in self.entry_segments:
+            await self._give_up(live, f"{live.contract.exchange}_live_entry_check_failed")
+            return
         if self.book is not None and self.book.stopped_for_the_day:
             await self._give_up(live, "day_loss_limit")    # never a buy once the day's loss limit is hit
             return
@@ -1665,6 +1682,7 @@ class Trader:
             await self._give_up(live, "an_earlier_order_of_this_option_is_unclear")
             return
         try:
+            started = _time.monotonic()
             funds = await self.broker.funds(live.contract)     # (this read must show the option free too)
             if await self.broker.holds_other(live.contract):   # the last reads before the order
                 await self._give_up(live, "account_already_holds_this_option")
@@ -1677,6 +1695,9 @@ class Trader:
             live.last_unfilled = _time.monotonic()
             self.log(f"funds check failed: {type(exc).__name__}: {exc}", live.call_id)
             return
+        if self.mode == "real":
+            self.log(f"prebuy msg={live.call_id.split(':')[-1]} "
+                     f"checks_ms={(_time.monotonic()-started)*1000:.0f}", live.call_id)
         wait = self._unbooked(live)           # the day's result must be whole before a buy
         if wait:
             live.trade.buy_unfilled()
@@ -1710,6 +1731,14 @@ class Trader:
             self.store.save(self.mode, live)
             await self.unsubscribe_if_unused(live)
             return
+        if self.entry_segments is not None:
+            if live.contract.exchange not in self.entry_segments:
+                await self._give_up(live, f"{live.contract.exchange}_live_entry_check_failed")
+                return
+            if q is None or (self.clock() - q.at).total_seconds() > FRESH_QUOTE_SEC:
+                live.trade.buy_unfilled()
+                self.log("buy waits for a fresh quote after broker checks", live.call_id)
+                return
         live.buy_attempts += 1
         self.store.save(self.mode, live)       # the attempt number is saved before the order leaves
         try:
@@ -1724,6 +1753,9 @@ class Trader:
             await self.alert_once(f"buy:{live.call_id}", f"Buy of {live.label()} ended unclear ({exc}). "
                                   f"Checking Zerodha.")
             return
+        if self.mode == "real":
+            self.log(f"buy result msg={live.call_id.split(':')[-1]} "
+                     f"total_ms={(_time.monotonic()-started)*1000:.0f} filled={fill.qty}", live.call_id)
         live.absorb_buy(fill)
         for n in fill.notes:
             self.log(n, live.call_id)
@@ -2013,11 +2045,115 @@ class Trader:
 
     async def report(self, day: date) -> bool:
         """Send the day's report; True once Telegram confirmed it (or there is no group to send to)."""
-        mid = await self.say(self.report_text(day))
+        mid = await self.say(self.report_text(day), confirmed=True)
         return self.bot is None or mid is not None
 
 
 # =============================================================================== running
+class Delivery:
+    """One bounded FIFO for routine notices and receipt wakeups. SQLite owns the fills.
+
+    Never acknowledge a button or daily report via the queue. Those paths need the
+    Telegram message id. Urgent warnings use a separate lane so a backed-up queue
+    cannot hide a missing stop. No order or trade action enters either queue.
+    """
+    def __init__(self, trader: Trader, capacity=64):
+        self.trader = trader
+        self.normal = asyncio.Queue(maxsize=capacity)
+        self.urgent = asyncio.Queue(maxsize=capacity)
+
+    def enqueue(self, text: Optional[str], ident: Optional[int] = None):
+        urgent = bool(text and text.startswith(("⚠", "🛑")))
+        queue = self.urgent if urgent else self.normal
+        if queue.full():
+            # Receipt ids are hints only. The idle scan also recovers missed hints.
+            self.trader.log("Telegram backlog full. A fill stays on disk, other notices stay in the log.")
+            return
+        queue.put_nowait((text, ident, _time.monotonic()))
+
+    async def _deliver(self, queue, urgent):
+        t = self.trader
+        # At startup and on an idle timeout recover receipts from the previous process.
+        deadline = _time.monotonic()
+        while True:
+            try:
+                if not urgent and _time.monotonic() >= deadline:
+                    deadline = _time.monotonic() + 30
+                    await t.retry_fills()
+                    continue
+                if urgent:
+                    item = await queue.get()
+                else:
+                    item = await asyncio.wait_for(queue.get(), max(.01, deadline - _time.monotonic()))
+            except asyncio.TimeoutError:
+                continue
+            except Exception as exc:
+                t.log(f"receipt retry failed ({type(exc).__name__})")
+                continue
+            text, ident, queued = item
+            try:
+                if ident is None:
+                    if t.bot is not None:
+                        await t.bot.send(f"{t.mode_tag()} · {text}")
+                else:
+                    row = t.store.db.execute(
+                        "SELECT id,text FROM tt_fill_notices WHERE mode=? ORDER BY id LIMIT 1",
+                        (t.mode,)).fetchone()
+                    # A failed earlier receipt must be acknowledged first. The retry
+                    # scan will send the entire backlog in order, including this one.
+                    if row and row["id"] == ident:
+                        await t._send_fill(ident, row["text"])
+            except Exception as exc:
+                t.log(f"Telegram delivery failed ({type(exc).__name__})")
+            finally:
+                queue.task_done()
+                elapsed = _time.monotonic() - queued
+                if elapsed >= 1:
+                    t.log(f"Telegram delivery slow elapsed_ms={elapsed*1000:.0f} pending={queue.qsize()}")
+
+    async def run(self):
+        workers = [asyncio.create_task(self._deliver(q, q is self.urgent))
+                   for q in (self.normal, self.urgent)]
+        try:
+            await asyncio.gather(*workers)
+        finally:
+            for task in workers:
+                task.cancel()
+            await asyncio.gather(*workers, return_exceptions=True)
+
+
+OPTIONS = frozenset({"NFO", "BFO"})
+
+
+async def inspect_account(rest: KiteRest, product: str):
+    """Read-only. Instrument downloads are not proof of permission to trade."""
+    from teacher_kite import own_uncommitted_cash
+    issues = []
+    allowed = frozenset()
+    try:
+        profile = await rest.profile()
+        proxy = await rest.profile(via_proxy=True)
+        if not profile.get("user_id") or profile["user_id"] != proxy.get("user_id"):
+            issues.append("Kite account mismatch across routes")
+        elif any(product not in p["products"] or not {"LIMIT", "SL"}.issubset(p["order_types"])
+                 for p in (profile, proxy)):
+            issues.append(f"{product}, LIMIT and SL permissions required")
+        else:
+            allowed = OPTIONS.intersection(profile["exchanges"], proxy["exchanges"])
+            if OPTIONS - allowed:
+                issues.append("Trading segment unavailable: " + ", ".join(sorted(OPTIONS - allowed)))
+    except Exception as exc:
+        issues.append(f"Could not verify Kite profile on both routes ({type(exc).__name__})")
+    try:
+        cash = own_uncommitted_cash(await rest.margins(), await rest.positions(), await rest.orders())
+    except Exception:
+        cash = None
+    if cash is None or cash <= 0:
+        allowed = frozenset()
+        issues.append("No verified positive free cash")
+    return allowed, cash, issues
+
+
 class Runtime:
     """Wires the trader to Kite, the bot and the clock, and keeps them going all day."""
 
@@ -2027,6 +2163,9 @@ class Runtime:
         self.ledger = Ledger(LEDGER_DB, settings.channel_id)
         self.bot, self.bot_task = None, None
         self.trader = Trader(settings, rules, self.store, self.ledger, bot=None)
+        self.trader.delivery = Delivery(self.trader)
+        if settings.mode == "real":
+            self.trader.entry_segments = frozenset()
         if settings.mode == "paper":
             self.trader.broker = PaperBroker(self.trader.wallet)
         self.rest: Optional[KiteRest] = None
@@ -2046,6 +2185,24 @@ class Runtime:
         self.bot_task = asyncio.create_task(self.bot.poll(self.trader.on_press, self.stop))
         self.trader.log("Teacher group connected")
 
+    async def refresh_access(self):
+        """Do not disable the broker or recovery of existing trades when new buys are blocked."""
+        if self.s.mode != "real" or self.rest is None:
+            return
+        allowed, _, issues = await inspect_account(self.rest, self.s.product)
+        if not self.s.owner_ids or self.bot is None:
+            allowed = frozenset()
+            issues.append("Missing group or button owners")
+        previous = self.trader.entry_segments
+        self.trader.entry_segments = allowed
+        if issues:
+            summary = "; ".join(issues)
+            await self.trader.alert_once("access:" + summary,
+                f"Live buy checks: {summary}. Allowed: {', '.join(sorted(allowed)) or 'none'}. "
+                "Retrying in a minute. Exits and protection remain active.")
+        if allowed - previous:
+            await self.trader.say("Live buy checks passed for " + ", ".join(sorted(allowed)))
+
     async def ensure_session(self, now: datetime) -> None:
         self.ensure_bot()
         in_hours = now.weekday() < 5 and self.s.session_from <= now.time() <= self.s.session_until
@@ -2053,6 +2210,8 @@ class Runtime:
             await self.close_session()
             return
         if self.session_day == now.date() and self.rest is not None:
+            if self.s.mode == "real" and self.trader.entry_segments != OPTIONS:
+                await self.refresh_access()
             return
         await self.close_session()
         try:
@@ -2078,6 +2237,7 @@ class Runtime:
                 await self.trader.feed.subscribe(live.contract.token)
         self.feed_task = asyncio.create_task(self.trader.feed.run(self.stop))
         self.trader.log(f"Kite session ready for {now.date()} ({self.s.mode})")
+        await self.refresh_access()
 
     async def close_session(self) -> None:
         if self.feed_task is not None:
@@ -2091,6 +2251,7 @@ class Runtime:
             await self.rest.close()
             self.rest = None
         if self.s.mode == "real":
+            self.trader.entry_segments = frozenset()
             self.trader.broker = None             # the closed session cannot place or read orders
         self.session_day = None
 
@@ -2105,6 +2266,34 @@ class Runtime:
             except asyncio.TimeoutError:
                 pass
 
+    async def ledger_loop(self):
+        """Watch a single read-only SQLite connection. No write lock or long transaction."""
+        conn = None
+        previous = None
+        check_at = 0.
+        try:
+            while not self.stop.is_set():
+                try:
+                    if conn is None:
+                        conn = self.ledger._conn()
+                        conn.execute("PRAGMA busy_timeout=25")
+                    version = conn.execute("PRAGMA data_version").fetchone()[0]
+                    if version != previous or _time.monotonic() >= check_at:
+                        await self.trader.poll_ledger()
+                        previous = version
+                        check_at = _time.monotonic() + 1
+                except Exception as exc:
+                    if conn is not None:
+                        conn.close()
+                        conn = None
+                    previous = None
+                    self.trader.log(f"ledger read failed ({type(exc).__name__})")
+                    await asyncio.sleep(1)
+                await asyncio.sleep(.05)
+        finally:
+            if conn is not None:
+                conn.close()
+
     async def run(self) -> None:
         t = self.trader
         self.ensure_bot()
@@ -2116,12 +2305,15 @@ class Runtime:
                     + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
                     + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}.")
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
-                 asyncio.create_task(self.loop(30, t.retry_fills, "trade receipts")),
-                 asyncio.create_task(self.loop(0.5, t.poll_ledger, "ledger")),
+                 asyncio.create_task(t.delivery.run()),
+                 asyncio.create_task(self.ledger_loop()),
                  asyncio.create_task(self.loop(1.0, t.clock_tick, "clock"))]
         try:
             await asyncio.gather(*tasks)
         finally:
+            for task in tasks:
+                task.cancel()
+            await asyncio.gather(*tasks, return_exceptions=True)
             await self.close_session()
 
 
@@ -2134,7 +2326,6 @@ def status_text(settings: TraderSettings) -> str:
 
 async def check(settings: TraderSettings) -> int:
     """Read-only readiness check; places nothing."""
-    from teacher_kite import own_uncommitted_cash
     print(f"mode: {settings.mode} (TE_MODE), product {settings.product}, trading "
           f"{'on' if settings.trading else 'OFF'}")
     rules = TradeRules.from_env(tt.read_setting)
@@ -2152,14 +2343,18 @@ async def check(settings: TraderSettings) -> int:
     print("Kite login today: yes")
     print(f"static-IP order route: {'set' if cfg.order_proxy else 'MISSING - real orders are refused'}")
     rest = KiteRest(cfg, require_proxy=False)
-    problems = 0 if cfg.order_proxy or settings.mode == "paper" else 1
+    problems = int(not settings.trading)
     try:
-        cash = own_uncommitted_cash(await rest.margins(), await rest.positions(), await rest.orders())
-        print(f"own free cash at Zerodha: {'unreadable' if cash is None else money(cash)}")
-        problems += cash is None
-        for ex in ("NFO", "BFO"):
+        allowed, cash, issues = await inspect_account(rest, settings.product)
+        print(f"own free cash at Zerodha: {'unreadable or negative' if cash is None else money(cash)}")
+        print("Live entries passing account checks: " + (", ".join(sorted(allowed)) or "none"))
+        for issue in issues:
+            print(f"Live warning: {issue}")
+        for ex in sorted(OPTIONS):
             text = await rest.instruments(ex)
-            print(f"{ex} instrument list: {max(0, text.count(chr(10)) - 1)} rows")
+            rows = max(0, len(text.splitlines()) - 1)
+            print(f"{ex} instrument list: {rows} rows")
+            problems += int(rows == 0)
     except KiteError as exc:
         print(f"Kite read failed: {exc}")
         problems += 1
@@ -2172,8 +2367,11 @@ async def check(settings: TraderSettings) -> int:
     else:
         print("button accounts (TEACHER_OWNER_IDS): NOT SET - anyone in the group may press Exit / Keep and no one "
               "may answer 'Not at Zerodha'" + (" (needed for real mode)" if settings.mode == "real" else ""))
-        problems += settings.mode == "real"
-    print("ready" if not problems else f"{problems} problem(s)")
+    live_ready = bool(not issues and cfg.order_proxy and settings.owner_ids and token and chat and not problems)
+    print("Live checks: " + ("passed (read only)" if live_ready else "NOT READY for both indices"))
+    if settings.mode == "real":
+        problems += int(not live_ready)
+    print(f"{settings.mode} ready" if not problems else f"{settings.mode} NOT READY")
     return 1 if problems else 0
 
 
