@@ -1,3 +1,9 @@
+## Teacher Execution entry and exit notices | 21 December 2026
+
+Watch cancellations say whether a buy was attempted, an attempt has no confirmed fill, or the outcome remains uncertain. The attempt counter is saved before submission and cannot establish an exchange rejection. Cash notices distinguish unknown funds from a shortfall and include the limit, fees and INR 50 reserve. The trader suppresses watch announcements after cutoff. Clock and quote processing still apply the same entry rules. Reader-age and trader-pickup limits apply at separate stages.
+
+With an initial strategy stop below entry, the buy receipt shows the gross loss at that price for the quantity held. It excludes costs and slippage. A strategy stop is not a guaranteed fill price. The daily lock blocks further trades after booked losses reach the threshold. Trailing exit receipts show the stop level separately from the actual sell price. The close report shows quantities and rounded display prices for booked trades and labels unattempted cancelled watches. It only covers trader records. Reader-only rejections remain in the observer ledger. No trading, schema, environment, broker call or task changes.
+
 ## Teacher Execution delivery and readiness | 21 December 2026
 
 The single reader uses push and checks the latest post on the same session every six seconds on weekdays from 09:15 to 15:15 IST. The additional read accepts only the next consecutive, fresh, unedited post in the configured channel after startup. Gaps, edits and older posts stay with normal processing. Telegram rate limits can extend the interval. Both paths share the observer ledger. The trader polls its SQLite change counter every 50 ms with a one-second fallback scan. Review reader source, age_ms and commit_ms alongside trader pickup_ms and real prebuy timing. Poll intervals do not guarantee delivery time.

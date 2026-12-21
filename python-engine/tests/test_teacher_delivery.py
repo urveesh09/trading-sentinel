@@ -281,3 +281,77 @@ def test_history_honours_long_flood_wait(monkeypatch):
     with pytest.raises(asyncio.CancelledError):
         run(reader.recent_posts(None, None, CH, None, T0))
     assert delays == [reader.HISTORY_INTERVAL, 900]
+
+
+@pytest.mark.parametrize("expiry,hour,minute,cutoff", [(False, 15, 1, "15:00"), (True, 14, 31, "14:30")])
+def test_cutoff_explains_no_attempt_without_announcing_a_watch(tmp_path, expiry, hour, minute, cutoff):
+    w = World(tmp_path)
+    w.now = T0.replace(hour=hour, minute=minute) + timedelta(days=int(expiry))
+    w.post(1, CALL)
+    async def scenario():
+        await w.poll()
+        await w.clock(1)
+        assert w.live().buy_attempts == 0
+        assert not any("Watching for entry" in text for text in w.texts())
+        assert cutoff in w.texts()[-1] and "No buy attempted" in w.texts()[-1]
+        assert "Skipped" in w.trader.report_text(w.now.date())
+    run(scenario())
+
+
+def test_watch_cancel_status_distinguishes_attempts_and_uncertainty(tmp_path):
+    w = World(tmp_path)
+    w.post(1, CALL)
+    run(w.poll())
+    live = w.live()
+    text = live.watch_ended("index_ran_without_oi")
+    assert "open interest did not confirm" in text and "No buy attempted" in text
+    live.buy_attempts = 2
+    assert "No fill confirmed" in live.watch_ended("buy_not_filled")
+    live.trade.end_reason = "buy_order_unclear"
+    assert "uncertain" in live.watch_ended("buy_order_unclear")
+    assert "No buy attempted" not in live.watch_ended("buy_order_unclear")
+
+
+def test_cash_shortfall_includes_limit_fees_and_reserve(tmp_path):
+    from decimal import Decimal
+    w = World(tmp_path, wallet=Decimal("5572.49"))
+    w.post(1, CALL.replace("@95 TARGET 110/130 SL 80", "@80 TARGET 90/105 SL 64"))
+    async def scenario():
+        await w.poll()
+        await w.tick(81, 80, 81)
+        assert w.live().buy_attempts == 0
+        assert all(item in w.texts()[-1] for item in
+                   ("₹5,601.09", "₹5,572.49", "₹28.60", "₹50 reserve", "₹85.00", "No buy attempted"))
+    run(scenario())
+
+
+def test_trailing_exit_reports_stop_and_fill_separately(tmp_path):
+    w = World(tmp_path, rules=TradeRules(strategy="pinnacle_g_stretch3"))
+    w.post(1, CALL)
+    async def scenario():
+        await w.poll()
+        await w.tick(96, 95, 96)
+        assert "Loss at SL ₹1,040.00 before costs" in w.texts()[-1]
+        await w.tick(109, 109, 110)
+        stop = w.live().trade.stop
+        await w.tick(106, 105, 107)
+        assert w.live().trade.end_reason == "protected"
+        assert f"trailing stop triggered (SL {tr.money(stop)})" in w.texts()[-1]
+        assert "65 at 105.00" in w.texts()[-1]
+        assert "× 65: ₹96.00 → ₹105.00 (trailing stop)" in w.trader.report_text(w.now.date())
+    run(scenario())
+
+
+def test_delayed_pickup_and_active_repeat_get_explicit_outcomes(tmp_path):
+    w = World(tmp_path)
+    async def scenario():
+        w.post(1, CALL)
+        await w.poll()
+        w.post(2, CALL)
+        await w.poll()
+        assert "still active" in w.texts()[-1]
+        w.post(3, CALL2)
+        w.now += timedelta(seconds=91)
+        await w.poll()
+        assert "91.0s after receipt" in w.texts()[-1] and len(w.trader.live) == 1
+    run(scenario())

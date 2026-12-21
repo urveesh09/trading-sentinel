@@ -438,11 +438,41 @@ class Live:
                 f"Gross P&L on this sale {money(fill.value - entry * fill.qty)} before costs. "
                 f"{self.held} still held.")
 
+    def entry_status(self) -> str:
+        # An attempt counter is persisted before submission. It cannot prove rejection.
+        if self.needs_recovery or self.trade.end_reason == "buy_order_unclear":
+            return "Buy status uncertain. Check Zerodha orders."
+        if self.buy_attempts:
+            return f"Buy attempts recorded: {self.buy_attempts}. No fill confirmed."
+        return "No buy attempted for this call."
+
+    def watch_ended(self, reason: str) -> str:
+        rules = self.trade.rules
+        detail = {
+            "index_ran_without_oi": "the index moved in our direction but open interest did not confirm it",
+            "entry_cutoff": f"new entries close at {rules.entry_cutoff:%H:%M} IST",
+            "expiry_day_stop": f"entries for this expiring option close at {rules.early_stop:%H:%M} IST",
+            "entry_wait_over": "the entry window expired",
+            "stop_hit_before_entry": f"price reached the teacher stop of {money(self.levels.stop)} before entry",
+            "teacher_cancel": "the teacher cancelled this call",
+            "buy_not_filled": "the buy attempt limit was reached",
+        }.get(reason, reason.replace("_", " "))
+        return f"⏭ {self.label()} · Entry watch cancelled: {detail}. {self.entry_status()}"
+
     def sale_text(self, exit_price: Decimal, charges: Decimal, estimated: bool) -> str:
         result = "profit" if self.net > 0 else "loss" if self.net < 0 else "break-even"
+        reason = self.trade.end_reason.replace("_", " ")
+        if self.trade.end_reason == "protected" and self.trade.stop is not None:
+            reason = f"trailing stop triggered (SL {money(self.trade.stop)})"
+        elif self.trade.end_reason == "crossed_on_raise":
+            reason = "price already at or below the new trailing stop"
+        elif self.trade.end_reason == "oi_exit":
+            reason = "price fell and open interest turned against us"
+        elif self.trade.end_reason == "expiry_day_stop":
+            reason = "expiry day exit at or above entry on the last traded price"
         return (f"{'🟢' if self.net >= 0 else '🔴'} Sold {self.instrument()} · {self.sold_qty} at {exit_price:.2f}"
                 f"{' (estimate)' if estimated else ''}\n"
-                f"Avg buy {money(self.buy_value / self.bought_qty)} · Exit {self.trade.end_reason.replace('_', ' ')}\n"
+                f"Avg buy {money(self.buy_value / self.bought_qty)} · Exit {reason}\n"
                 f"Net {result} {money(self.net)} after {money(charges)} costs.")
 
     def label(self) -> str:
@@ -662,7 +692,7 @@ class Trader:
             live = self.live.get(key)
             if live is not None:
                 self.store.save(self.mode, live)
-                self.notices.append((f"❌ {live.label()} cancelled: day loss limit (checked after a restart).",
+                self.notices.append((live.watch_ended("day_loss_limit") + " Checked after restart.",
                                      key))
 
     def _restore(self, row) -> None:
@@ -869,7 +899,11 @@ class Trader:
             await self.say(f"⏭ Call {what} not traded: the teacher edited it before we could buy.", call_id)
             return
         if age > self.s.max_call_age_sec:
-            self.log(f"call {what} seen {int(age)} s late: not traded", call_id)
+            if received.astimezone(IST).date() == self.day:
+                await self.say(f"⏭ Skipped {what}. Trader picked up the signal {age:.1f}s after receipt "
+                               f"(limit {self.s.max_call_age_sec}s). No buy attempted for this call.", call_id)
+            else:
+                self.log(f"call {what} seen {int(age)} s late: not traded", call_id)
             return
         if not self.s.trading:
             await self.say(f"⏸ New call {what}: not traded (TE_TRADING is off).", call_id)
@@ -891,7 +925,11 @@ class Trader:
             return
         trade, why = self.book.admit(call_id, contract.tradingsymbol, levels, received, expiry=contract.expiry)
         if trade is None:
-            await self.say(f"⏭ Call {contract.label()} not traded: {why.replace('_', ' ')}.", call_id)
+            detail = {
+                "already_in_this_option": "an earlier entry or position on this option is still active",
+                "max_open_trades": f"all {self.rules.max_open} slots are in use, including waiting entries",
+            }.get(why, why.replace("_", " "))
+            await self.say(f"⏭ Call {contract.label()} not traded: {detail}.", call_id)
             return
         live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
         self.live[call_id] = live
@@ -902,6 +940,12 @@ class Trader:
         self.store.save(self.mode, live)
         await self.subscribe(live)
         await self.watch_legs(live)
+        # The quote/clock path still owns cancellation. Avoid a misleading watch alert
+        # when the entry cutoff has already passed or a quote ended the wait during subscribe.
+        now = self.clock()
+        if (trade.state != WAITING or now.astimezone(IST).time() >= self.rules.entry_cutoff
+                or self.rules.is_early_stop(now, contract.expiry)):
+            return
         size = (f"{self.rules.lots} lot ({live.planned_qty}), {self.rules.max_entry_lots} if OI favours it,"
                 if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
         if self.rules.strategy == PINNACLE_G_STRETCH3 and self.rules.second_lot:
@@ -1626,7 +1670,7 @@ class Trader:
             elif a.kind == A_CANCEL:
                 self.store.save(self.mode, live)
                 await self.unsubscribe_if_unused(live)
-                await self.say(f"❌ {live.label()} cancelled: {a.reason.replace('_', ' ')}.", live.call_id)
+                await self.say(live.watch_ended(a.reason), live.call_id)
 
     async def _give_up(self, live: Live, reason: str) -> None:
         live.trade.buy_unfilled()
@@ -1724,8 +1768,11 @@ class Trader:
                 why_two = "1 lot: not enough money for 2"
         need = limit * qty + side_charges(live.contract.exchange, "BUY", limit * qty) + 50
         if funds is None or funds < need:
-            await self.say(f"💸 Skipped {live.label()}: not enough money (needs about {money(need)}, free "
-                           f"{'unknown' if funds is None else money(funds)}).", live.call_id)
+            detail = ("free cash could not be verified" if funds is None else
+                      f"not enough money. Free {money(funds)}, short by {money(need - funds)}")
+            await self.say(f"💸 Skipped {live.label()}: {detail}. Need {money(need)} for {qty} units "
+                           f"at the {money(limit)} limit including fees and ₹50 reserve. "
+                           f"{live.entry_status()}", live.call_id)
             live.trade.buy_unfilled()
             live.trade.stop_waiting("not_enough_money")   # skipped quietly: the line above says why
             self.store.save(self.mode, live)
@@ -1824,7 +1871,11 @@ class Trader:
             what = {"stop": "stop", "stop_raised": "stop (raised)", "profit_lock": "profit lock: stop"}.get(
                 a.reason, a.reason.replace("_", " ") + ": stop")
             if lead:
-                await self.fill_notice(live, f"{lead}\n🛡 Stop loss (strategy SL) {money(a.price)}{lag}")
+                exposure = ""
+                if live.held > 0 and live.trade.entry is not None and live.trade.entry > a.price:
+                    distance = (live.trade.entry - a.price) * live.held
+                    exposure = f"\nLoss at SL {money(distance)} before costs. A worse fill can lose more."
+                await self.fill_notice(live, f"{lead}\n🛡 Stop loss (strategy SL) {money(a.price)}{lag}{exposure}")
             else:
                 await self.say(f"🛡 {live.label()}: {what} {a.price}." + lag, live.call_id)
         elif lag:
@@ -2032,10 +2083,18 @@ class Trader:
             if r["net"] is not None:
                 done += 1
                 total += _d(r["net"])
-                lines.append(f"• {what}: {snap.get('entry')} → {snap.get('exit')} "
-                             f"({(snap.get('end_reason') or '').replace('_', ' ')}) {money(r['net'])}")
+                reason = (snap.get("end_reason") or "").replace("_", " ")
+                if reason == "protected":
+                    reason = "trailing stop"
+                entry = money(snap["entry"]) if snap.get("entry") is not None else "?"
+                exit_px = money(snap["exit"]) if snap.get("exit") is not None else "?"
+                lines.append(f"• {what} × {r['sold_qty']}: {entry} → {exit_px} ({reason}) {money(r['net'])}")
             else:
-                lines.append(f"• {what}: {(snap.get('end_reason') or snap.get('state') or '').replace('_', ' ')}")
+                reason = snap.get("end_reason") or snap.get("state") or ""
+                detail = {"index_ran_without_oi": "index move without OI confirmation",
+                          "expiry_day_stop": "expiry entry cutoff"}.get(reason, reason.replace("_", " "))
+                status = "Skipped · " if snap.get("state") == CANCELLED and not r["buy_attempts"] else ""
+                lines.append(f"• {what}: {status}{detail}")
         head = f"📊 {day:%d %b}: {done} trade{'s' if done != 1 else ''}, net {money(total)}"
         if self.mode == "paper":
             head += f", wallet {money(self.wallet())}"
