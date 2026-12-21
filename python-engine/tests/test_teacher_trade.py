@@ -1,5 +1,5 @@
 """Owner's trade rules (18 Dec 2026): entry band, stop bump, profit lock, target ladder,
-peak trail, expiry-day stop, one trade per message."""
+peak trail, expiry entry cutoff, one trade per message."""
 from datetime import date, datetime, timedelta
 from decimal import Decimal as D
 
@@ -217,20 +217,44 @@ def test_expiry_day_no_new_buys_from_14_30(day):
         Action(CANCEL, None, "expiry_day_stop")]
 
 
-def test_expiry_day_open_trade_in_profit_is_sold_at_14_30():
+def test_expiry_day_open_trade_keeps_profit_lock_after_cutoff():
     start = TUE.replace(hour=13)
     t = opened(lv(80, 80, [90], 65), 80, base=start, expiry=TUE.date())
     assert t.on_quote(Quote(TUE.replace(hour=14, minute=29), D(84))) == [Action(MOVE_STOP, D(81), "profit_lock")]
-    assert t.on_quote(Quote(TUE.replace(hour=14, minute=30), D(84))) == [Action(SELL, None, "expiry_day_stop")]
+    assert t.on_quote(Quote(TUE.replace(hour=14, minute=30), D(84))) == []
+    assert t.on_quote(Quote(TUE.replace(hour=14, minute=31), D(81))) == [Action(SELL, None, "profit_lock")]
 
 
-def test_expiry_day_trade_in_loss_waits_for_par_then_sells():
+def test_expiry_day_trade_recovering_to_par_keeps_its_stop():
     start = THU.replace(hour=13)
     t = opened(lv(80, 80, [90], 65), 80, base=start, expiry=THU.date())
     at = THU.replace(hour=14, minute=30)
     assert t.on_quote(Quote(at, D(75))) == []
     assert t.on_quote(Quote(at + timedelta(minutes=5), D("79.95"))) == []
-    assert t.on_quote(Quote(at + timedelta(minutes=9), D(80))) == [Action(SELL, None, "expiry_day_stop")]
+    assert t.on_quote(Quote(at + timedelta(minutes=9), D(80))) == []
+    assert t.state == OPEN and t.stop == D(65)
+
+
+@pytest.mark.parametrize("day,cutoff", [(TUE, (14, 30)), (THU, (14, 30)), (T0, (15, 0))])
+def test_stretch_entry_cutoff_preserves_trail_and_oi_after_restore(day, cutoff):
+    at = day.replace(hour=cutoff[0], minute=cutoff[1])
+    expiry = EXP if day == T0 else day.date()
+    start = at - timedelta(minutes=1)
+    rules = TradeRules(strategy="pinnacle_g_stretch3")
+    levels = lv(80, 80, [90], 65)
+    waiting = TT(levels, rules, start, expiry)
+    reason = "entry_cutoff" if day == T0 else "expiry_day_stop"
+    assert waiting.on_quote(Quote(at, D(80), D(79), D(80))) == [Action(CANCEL, None, reason)]
+    t = opened(levels, 80, rules, start, expiry)
+    snap = t.snapshot()
+    assert t.on_quote(Quote(at, D(88), D(88))) == [Action(MOVE_STOP, D(87), "protected")]
+    higher = at + timedelta(seconds=1)
+    assert t.on_quote(Quote(higher, D(93), D(93))) == [Action(MOVE_STOP, D(92), "protected")]
+    assert t.on_quote(Quote(higher + timedelta(seconds=1), D(92), D(92))) == [Action(SELL, None, "protected")]
+    restored = TT(levels, rules, start, expiry)
+    restored.restore(snap)
+    assert restored.on_quote(Quote(at, D(80), D(80))) == []
+    assert restored.on_quote(Quote(higher, D(70), D(70)), oi=-1) == [Action(SELL, None, "oi_exit")]
 
 
 def test_expiry_day_trade_in_loss_still_has_its_stop_and_square_off():

@@ -97,7 +97,7 @@ teacher_userclient.py history --chat-id -1002614416699 --days 60 --out <file out
 
 - **Buying:** called price to +5, otherwise the message is ignored.
 - **Locks:** a profit lock of +3 → +1, the target ladder at target − 3, and a peak trail of 5 points.
-- **Limits:** 1 lot, at most 2 trades at once, a 15:00 entry cutoff and a 15:15 square-off. On the option's own expiry day it winds down from 14:30. A Rs 5,000 net daily loss stops new trades.
+- **Limits:** 1 lot, at most 2 trades at once, a 15:00 entry cutoff and a 15:15 square-off. On the option's own expiry day, new buys stop at 14:30 and open trades retain their usual exits. A Rs 5,000 net daily loss stops new trades.
 - **Teacher exits:** `teacher_exit()` is the hook; the approval flow (30 s auto-exit only when tagged to our trade) is in NEXT_PHASE.
 - It is pure, with no broker code. The rules are listed in [NEXT_PHASE.md](NEXT_PHASE.md#owners-trade-rules-decided-18-dec-2026-and-where-they-live). The trader (below) drives it.
 

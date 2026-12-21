@@ -19,11 +19,9 @@ Owner rules
   * Each target reached moves the stop up to that target - TE_TARGET_LOCK (3).
     After the first target the stop also trails the peak by TE_TRAIL (5 points):
     when the price peaks and falls back, it sells. The stop never moves down.
-  * No new buy after TE_ENTRY_CUTOFF (15:00); sell anything open at TE_SQUARE_OFF
-    (15:15).
-  * On the option's own expiry day, from TE_EARLY_STOP (14:30): no new buys; an
-    open trade in profit or at par is sold, one in loss is held under its stop and
-    sold as soon as it is back to par.
+  * TE_ENTRY_CUTOFF (15:00) and TE_EARLY_STOP (14:30 on the option's own expiry)
+    close entries only. Open positions keep their normal exits and protection.
+    TE_SQUARE_OFF (15:15) is the separate intraday safety exit.
   * Daily loss limit TE_MAX_DAY_LOSS (Rs 5,000 net): once reached, no new trades
     that day and waiting entries are cancelled; open trades keep their stops.
   * The teacher's own exit / cancel for a call (teacher_exit): the runner asks the
@@ -239,10 +237,14 @@ class TradeRules:
         take("TE_EARLY_STOP", "early_stop", _hhmm)
         return cls(**kw)
 
-    def is_early_stop(self, at: datetime, expiry: date) -> bool:
-        """From TE_EARLY_STOP on the day the traded option itself expires."""
+    def entry_cutoff_reason(self, at: datetime, expiry: date) -> Optional[str]:
+        """Return the reason to reject a new buy. Neither cutoff closes an open trade."""
         local = at.astimezone(IST)
-        return local.date() == expiry and local.time() >= self.early_stop
+        if local.time() >= self.entry_cutoff:
+            return "entry_cutoff"
+        if local.date() == expiry and local.time() >= self.early_stop:
+            return "expiry_day_stop"
+        return None
 
     def initial_stop(self, entry: Decimal, teacher_stop: Decimal) -> Decimal:
         gap = entry - teacher_stop
@@ -481,10 +483,9 @@ class TeacherTrade:
             return self._cancel("stop_hit_before_entry")
         if q.at - self.received_at > self.rules.entry_wait:
             return self._cancel("entry_wait_over")
-        if q.at.astimezone(IST).time() >= self.rules.entry_cutoff:
-            return self._cancel("entry_cutoff")
-        if self.rules.is_early_stop(q.at, self.expiry):
-            return self._cancel("expiry_day_stop")
+        reason = self.rules.entry_cutoff_reason(q.at, self.expiry)
+        if reason:
+            return self._cancel(reason)
         if ask is None:
             return []
         if ask > self.band_high:
@@ -509,8 +510,6 @@ class TeacherTrade:
             return []
         if ltp <= self.stop:
             return self._sell(self.stop_reason)
-        if self.rules.is_early_stop(q.at, self.expiry) and ltp >= self.entry:
-            return self._sell("expiry_day_stop")   # in profit or back to par: sell and stop
         r, targets = self.rules, self.levels.targets
         self.peak = ltp if self.peak is None else max(self.peak, ltp)
         new, why = self.stop, None
@@ -551,8 +550,6 @@ class TeacherTrade:
             return []
         if ltp <= self.stop:
             return self._sell(self.stop_reason)
-        if r.is_early_stop(q.at, self.expiry) and ltp >= self.entry:
-            return self._sell("expiry_day_stop")
         bid = _price(q.bid)
         if bid is None:
             return []

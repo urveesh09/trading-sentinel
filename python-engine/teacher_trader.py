@@ -943,8 +943,7 @@ class Trader:
         # The quote/clock path still owns cancellation. Avoid a misleading watch alert
         # when the entry cutoff has already passed or a quote ended the wait during subscribe.
         now = self.clock()
-        if (trade.state != WAITING or now.astimezone(IST).time() >= self.rules.entry_cutoff
-                or self.rules.is_early_stop(now, contract.expiry)):
+        if trade.state != WAITING or self.rules.entry_cutoff_reason(now, contract.expiry):
             return
         size = (f"{self.rules.lots} lot ({live.planned_qty}), {self.rules.max_entry_lots} if OI favours it,"
                 if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
@@ -1786,6 +1785,11 @@ class Trader:
                 live.trade.buy_unfilled()
                 self.log("buy waits for a fresh quote after broker checks", live.call_id)
                 return
+        # Broker checks can finish after a qualifying quote's entry window closes.
+        reason = self.rules.entry_cutoff_reason(self.clock(), live.contract.expiry)
+        if reason:
+            await self._give_up(live, reason)
+            return
         live.buy_attempts += 1
         self.store.save(self.mode, live)       # the attempt number is saved before the order leaves
         try:

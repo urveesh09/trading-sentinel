@@ -1,3 +1,9 @@
+## Teacher Execution entry cutoffs | 21 December 2026
+
+The option's actual expiry date gates entries at TE_EARLY_STOP (14:30 IST). TE_ENTRY_CUTOFF (15:00 IST) stops entries every day. Waiting calls cancel at the applicable boundary. The trader checks both the quote timestamp and the clock after broker checks before submitting a buy. Already submitted orders can fill later and still require reconciliation and protection.
+
+Open positions continue under their regular strategy rules through both entry cutoffs. An expiring option reaching or recovering to the entry price no longer triggers a sale. Stop protection, OI exits, profit trailing and teacher exits remain active. The separate TE_SQUARE_OFF intraday safety exit remains at 15:15 IST for both day types. The historical expiry_day_stop reason remains valid for cancelled entries and older exit records. No migration, task or environment change.
+
 ## Teacher Execution entry and exit notices | 21 December 2026
 
 Watch cancellations say whether a buy was attempted, an attempt has no confirmed fill, or the outcome remains uncertain. The attempt counter is saved before submission and cannot establish an exchange rejection. Cash notices distinguish unknown funds from a shortfall and include the limit, fees and INR 50 reserve. The trader suppresses watch announcements after cutoff. Clock and quote processing still apply the same entry rules. Reader-age and trader-pickup limits apply at separate stages.

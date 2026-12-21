@@ -80,8 +80,8 @@ Chosen after research Rounds 4-6 ([RESEARCH.md](RESEARCH.md)); it replaces the b
 | Stop | Teacher SL. +5 if our buy − SL > 20, +10 if ≥ 30 | `TE_STOP_*` |
 | Profit lock | At +3, the stop moves to entry + 1 | `TE_LOCK_ARM` = 3, `TE_LOCK_KEEP` = 1 |
 | Targets | Each target reached moves the stop to target − 3. After the first target the stop also trails the peak by **5 points**. The stop never moves down | `TE_TARGET_LOCK`, `TE_TRAIL` |
-| Day end | No new buys after 15:00. Sell everything at 15:15 | `TE_ENTRY_CUTOFF`, `TE_SQUARE_OFF` |
-| Expiry day (the option's **own expiry date**, not the weekday; follows holiday moves) | From 14:30: no new buys. In profit or at par: sell. In loss: keep the stop and sell the moment it is back to par | `TE_EARLY_STOP` = 14:30, `expiry=` per trade |
+| Day end | New buys stop at 15:00. Open trades retain their regular exits. Intraday square-off remains at 15:15 | `TE_ENTRY_CUTOFF`, `TE_SQUARE_OFF` |
+| Expiry day (the option's **own expiry date**, not the weekday; follows holiday moves) | New buys stop at 14:30. Open positions retain their ordinary stops, trailing and exit rules | `TE_EARLY_STOP` = 14:30, `expiry=` per trade |
 | Daily loss limit | Rs 5,000 net. When reached: no new trades, waiting entries are cancelled, open trades keep their stops | `TE_MAX_DAY_LOSS` = 5000, `TeacherBook.record_result` |
 | Teacher exit or cancel | See the approval flow below. The engine hook is `TeacherTrade.teacher_exit()`: it cancels while waiting and sells while held | — |
 | Near the first target (my proposal, **off by default**) | Once the price is halfway to T1, trail 3 below the peak, so a near-miss keeps most of its gain. Run it side by side on paper against the default before deciding | `TE_PRE_TRAIL_ARM` (off), `TE_PRE_TRAIL` = 3 |
