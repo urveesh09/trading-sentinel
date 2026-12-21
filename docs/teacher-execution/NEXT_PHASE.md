@@ -30,8 +30,8 @@ These are built and tested in `python-engine/teacher_trade.py` (`tests/test_teac
 | **Profit lock.** Once 3 points in profit, the stop moves to entry + 1, so the trade cannot end in a loss. Costs are about 1 point a lot | `TE_LOCK_ARM` (3), `TE_LOCK_KEEP` (1); "66%" style is also allowed | owner ("2–3 points") |
 | **Target ladder.** Each target reached moves the stop to that target − 3. The stop never moves down | `TE_TARGET_LOCK` (3) | owner |
 | **Peak trail.** After the first target, the stop also follows the peak by 5 points, so it sells when the price peaks and falls back | `TE_TRAIL` (5 points; "10%" would mean 10% of the peak price) | owner |
-| **Day end.** No new buy after 15:00. Sell anything still open at 15:15, even if it is still rising | `TE_ENTRY_CUTOFF`, `TE_SQUARE_OFF` | owner |
-| **Expiry day from 14:30.** Only on the traded option's **own expiry date** (not every Tuesday or Thursday; it follows a holiday-moved expiry). No new buys. An open trade in profit or at par is sold. One in loss keeps its stop and is sold the moment it is back to par. The 15:15 square-off still applies | `TE_EARLY_STOP` (14:30); the expiry is passed per trade | owner |
+| **Day end.** New buys stop at 15:00. Ordinary exits continue until the separate 15:15 intraday square-off | `TE_ENTRY_CUTOFF`, `TE_SQUARE_OFF` | owner |
+| **Expiry day from 14:30.** Only on the traded option's **own expiry date** (not every Tuesday or Thursday; it follows a holiday-moved expiry). New buys stop. Open positions keep their ordinary exit rules, including the separate 15:15 intraday square-off | `TE_EARLY_STOP` (14:30); the expiry is passed per trade | owner |
 | **Daily loss limit.** Rs 5,000 net for the day. Once reached: no new trades, entries still waiting are cancelled, open trades keep their stops | `TE_MAX_DAY_LOSS` (5000), `TeacherBook.record_result` | owner |
 | **Teacher exit or cancel.** Handled by the approval flow below. The engine hook `TeacherTrade.teacher_exit()` cancels a waiting entry and sells a held one | — | owner |
 | **Near the first target (proposal, off).** Once the price is a set share of the way to T1, trail the peak by 3, so a near-miss keeps most of its gain. Run as a paper shadow beside the default before deciding | `TE_PRE_TRAIL_ARM` (off; e.g. "50%"), `TE_PRE_TRAIL` (3) | proposal, owner to decide on paper results |
@@ -124,7 +124,7 @@ Before reuse, confirm each against the current code. The line numbers above are 
 - **"±10":** the profit lock (+3 arms it, +1 is kept), the target ladder and the peak trail.
 - **Entry:** called price to +5. Above that the message is ignored, and it never buys lower.
 - **One entry and one exit per message, at most 2 trades at once.**
-- **Day end:** 15:00 and 15:15. The option's own expiry day winds down from 14:30, following holiday moves.
+- **Day end:** 15:00 and 15:15. Entries for an expiring option stop at 14:30 on its actual expiry date, including holiday moves.
 - **Peak trail:** 5 points below the peak.
 - **Daily loss limit:** Rs 5,000 net.
 - **Teacher follow-ups:** the approval flow above (30 s auto-exit only when tagged to our trade).

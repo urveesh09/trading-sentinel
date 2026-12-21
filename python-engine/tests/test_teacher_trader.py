@@ -4454,6 +4454,57 @@ def test_stretch_size_stop_and_exit(tmp_path, mode, case, expected):
     run(go())
 
 
+@pytest.mark.parametrize("expiry", [True, False])
+def test_stretch_entry_cutoff_during_broker_checks(tmp_path, expiry):
+    fake = FakeKite(cash=25000)
+    w = World(tmp_path, mode="real", rules=STRETCH, broker=_kb(fake))
+    cutoff = T0.replace(hour=14 if expiry else 15, minute=30 if expiry else 0) + timedelta(days=int(expiry))
+    w.now = cutoff - timedelta(seconds=10)
+    funds = w.trader.broker.funds
+
+    async def slow_funds(c):
+        value = await funds(c)
+        w.now = cutoff
+        return value
+
+    w.trader.broker.funds = slow_funds
+    live = run(stretch_call(w, [(195, 98)]))
+    assert w.now == cutoff
+    assert live.trade.state == CANCELLED
+    assert live.trade.end_reason == ("expiry_day_stop" if expiry else "entry_cutoff")
+    assert live.buy_attempts == 0 and not fake.placed and fake.position == 0
+
+
+@pytest.mark.parametrize("mode", ["paper", "real"])
+@pytest.mark.parametrize("expiry", [True, False])
+def test_stretch_entry_cutoff_preserves_position_and_protection(tmp_path, mode, expiry):
+    fake = FakeKite(cash=25000)
+    w = World(tmp_path, mode=mode, rules=STRETCH, wallet=D(25000),
+              broker=_kb(fake) if mode == "real" else None)
+    cutoff = T0.replace(hour=14 if expiry else 15, minute=30 if expiry else 0) + timedelta(days=int(expiry))
+    w.now = cutoff - timedelta(minutes=1)
+
+    async def go():
+        live = await stretch_call(w, [(195, 98)])
+        assert live.held == 195
+        stop = live.stop_order
+        w.now = cutoff
+        await w.clock(0)
+        await depth_tick(w, 102, bids=[(195, 102)], asks=[(195, 103)], secs=0)
+        assert live.held == 195 and live.trade.state == OPEN and live.stop_order == stop
+        if mode == "real":
+            assert fake.position == 195 and fake.orders_[stop]["quantity"] == 195
+            assert len(fake.placed) == 2
+        await depth_tick(w, 111, bids=[(195, 111)], asks=[(195, 112)])
+        assert live.trade.stop_reason == "protected" and live.trade.stop > live.trade.entry
+        if mode == "real":
+            assert fake.orders_[live.stop_order]["trigger_price"] == live.trade.stop
+        await depth_tick(w, 108, bids=[(195, 108)], asks=[(195, 109)])
+        assert live.trade.end_reason == "protected" and live.held == fake.position == 0
+
+    run(go())
+
+
 @pytest.mark.parametrize("difference,expected", [("0", 195), ("-0.01", 130)])
 def test_stretch_cash_boundary(tmp_path, difference, expected):
     total = D(100 * 195)
