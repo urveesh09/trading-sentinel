@@ -1913,7 +1913,7 @@ class Trader:
             live.absorb_sell(s)
             live.version += 1
             price = b.value / b.qty if b.qty else live.buy_value / max(1, live.bought_qty)
-            if live.held <= 0 and not closed:
+            if live.bought_qty <= 0 and not closed:   # nothing of ours (bought and sold unseen is booked below)
                 self.store.save(self.mode, live)
                 return
             more = live.trade.late_fill(price, self.clock(), cost=self._cost(live, price))

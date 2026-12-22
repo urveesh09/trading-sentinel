@@ -12,6 +12,8 @@ Acceptance, met in Dev with Python 3.11.9. All tests in tests/test_teacher*.py p
 
 Rollout. GitHub, then Production fast-forward and a trader restart while flat. TE_MODE stays paper; the owner switches it. Rollback: return to 4aa19c45 and restart while flat. Remaining: compare the first real orders with these delays.
 
+Follow-up after PR 161, trader restart again. Random fault days found an older fault: a buy given up as unclear that later filled and was sold by hand, both first seen in one read, was counted but never booked, so its loss was missing from the day limit. _absorb now books it. The new test fails on 4aa19c45. All 695 tests pass and 2,062 further random fault days had no failure. Before the fix 1,916 days gave three: this one, and two sales by hand booked as a labelled estimate with new buys stopped for the day, which is intended when Zerodha gives no clean read.
+
 ## Teacher Execution instruction handling | 22 December 2026
 
 The 22 December audit found four instruction failures. A missing separator in a later target held a valid call, a reply naming the right option was read as chatter, an untouched watch blocked an explicit fresh call, and the closing report left out calls. Base 8c38d9c3, Dev worktree only. Files are teacher_parser, teacher_observer, teacher_trade, teacher_trader, teacher_userclient, teacher_telegram and their tests.

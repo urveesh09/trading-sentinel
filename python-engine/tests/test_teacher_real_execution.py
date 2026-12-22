@@ -14,7 +14,8 @@ import teacher_kite as tk
 import teacher_trader as tr
 from teacher_trade import CANCELLED, CLOSED, OPEN, WAITING, BUYING, Quote, TradeRules, offered
 from tests.test_teacher_trader import (CALL, CALL2, D, SMARTER, STRETCH, SYM, T0, TOKEN, TOKEN2,  # noqa: F401
-                                       FakeKite, World, _kb, _never_more_sell_orders_than_held, _working_stops,
+                                       FakeKite, World, _kb, _never_more_sell_orders_than_held, _outside_sell, _reset_timers,
+                                       _working_stops,
                                        contract, depth_tick, run, stretch_call, timedelta)
 
 GAP = 0.15                                    # the second between the two account reads, shortened
@@ -658,3 +659,33 @@ def test_a_price_already_overtaken_does_not_start_a_buy(tmp_path):
         await quiet(w)
     run(go())
     assert w.live().trade.state == CANCELLED and not fake.placed and not asked
+
+
+def test_a_given_up_buy_that_filled_and_was_sold_by_hand_counts_in_the_days_result(tmp_path):
+    """Found by the random fault days: both showed up in one read, were counted, and never booked,
+    so the loss was missing from the day's limit."""
+    fake = FakeKite()
+    w = World(tmp_path, mode="real", broker=_kb(fake), rules=TradeRules(max_day_loss=D(500)))
+
+    async def go():
+        w.post(1, CALL)
+        await w.poll()
+        fake.buy_fill, fake.ambiguous_next_place, fake.hide_orders = "none", True, 8
+        await w.tick(96.8, bid=96.5, ask=97)
+        live = w.live()
+        assert live.needs_recovery
+        fake.hide_orders = 10 ** 6
+        for _ in range(4):
+            _reset_timers(w)
+            await w.clock(1)
+        assert live.trade.state == CANCELLED and live.trade.end_reason == "buy_order_unclear"
+        fake._fill(fake.orders_["O1"], 65, 98.0)                    # it fills after all ...
+        await _outside_sell(fake, 65, 84.8)                         # ... and the owner sells it by hand
+        fake.hide_orders = 0
+        for _ in range(3):
+            _reset_timers(w)
+            await w.clock(1)
+        assert live.trade.state == CLOSED and live.net is not None and live.net < -858
+        assert w.trader.book.day_net == live.net and w.trader.book.stopped_for_the_day
+        assert fake.position == 0 and not _working_stops(fake)
+    run(go())

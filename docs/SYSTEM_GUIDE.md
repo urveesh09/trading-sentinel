@@ -9,6 +9,7 @@ Real mode only, unless noted. No settings and no migration.
 - **Request limit.** Reads and orders are each kept to 8 a second (Zerodha allows 10). A request refused for the limit is sent again after a second, at most twice. A stop order is never cancelled because a move was refused for the limit.
 - **Kite login.** If Zerodha refuses the login or the feed is down, the trader looks every 15 s for a newer one saved by Sentinel and takes it over without a restart. If there is none, the group is asked to log in again.
 - **Refusals.** When a call ends with no fill, the notice gives Zerodha's reason.
+- **Late fills.** A buy given up as unclear that filled and was already sold by hand is booked in the day result.
 - **Errors.** An unexpected error during an order leaves the trade as a restart would find it, so Zerodha is read before anything else is done. Closing the session waits up to 30 s for orders under way.
 
 ## Teacher Execution NIFTY trail | 22 December 2026
