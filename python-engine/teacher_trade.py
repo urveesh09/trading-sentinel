@@ -43,6 +43,10 @@ replaces the band, lock, target and trail rules above with the owner's chosen re
     each new call is bought only if OI favours it). The book keeps the facts they need.
 "pinnacle_g" adds the index entry filter, two exceptions and the selective one-lot
 cap to gsafe_smarter. See teacher_oi.py for the exact decision.
+TE_T1_LOCK (22 Dec 2026; on unless set to off for pinnacle_g_stretch3, NIFTY options only) changes that trail:
+from 80% of D it is at least 1.50 wide; once the best bid reaches T1 the stop stays at or above
+T1 less that width and follows the best bid by half of D, so the trade can run towards T2. The
+old trail is still followed on the side (old_exit) for the day's report; it never trades.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -135,6 +139,9 @@ class TradeRules:
     giveback_keep: Decimal = Decimal("0.5")    # ... the OI check once the day falls to this share of it
     protect_at: Decimal = Decimal("0.8")       # gsafe_smarter: share of D gained that starts the trail
     protect_trail: Decimal = Decimal("0.10")   # ... trail distance, share of D
+    t1_lock: bool = False                      # NIFTY: wider trail, held near T1 once reached (TE_T1_LOCK)
+    t1_lock_min: Decimal = Decimal("1.5")      # ... its smallest trail distance
+    t1_lock_trail: Decimal = Decimal("0.5")    # ... trail distance after T1, share of D
     floor_min: Decimal = Decimal(2)            # ... the trail never goes below fill + max(this, costs + tick)
     oi_exit_at: Decimal = Decimal(1)           # ... the OI exit needs the bid this many D below the fill
     lots: int = 1
@@ -186,7 +193,7 @@ class TradeRules:
         if self.giveback_arm <= 0 or not 0 < self.giveback_keep < 1:
             raise ValueError("TE_GIVEBACK_ARM must be positive and the kept share between 0 and 1")
         if not 0 < self.protect_at <= 1 or not 0 < self.protect_trail < 1 or self.oi_exit_at <= 0 \
-                or self.floor_min <= 0:
+                or self.floor_min <= 0 or self.t1_lock_min <= 0 or not 0 < self.t1_lock_trail < 1:
             raise ValueError("bad gsafe_smarter exit settings")
 
     @property
@@ -215,6 +222,8 @@ class TradeRules:
                 kw[key] = conv(raw)
 
         take("TE_STRATEGY", "strategy", lambda v: str(v).strip().lower())
+        kw["t1_lock"] = kw["strategy"] == PINNACLE_G_STRETCH3      # the owner's choice of 22 Dec 2026
+        take("TE_T1_LOCK", "t1_lock", _onoff)
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
         take("TE_LOTS", "lots", lambda v: int(str(v).strip()))
@@ -338,13 +347,17 @@ def _price(value) -> Optional[Decimal]:
 class TeacherTrade:
     """One call, at most one entry and one exit."""
 
-    def __init__(self, levels: CallLevels, rules: TradeRules, received_at: datetime, *, expiry: date):
+    def __init__(self, levels: CallLevels, rules: TradeRules, received_at: datetime, *, expiry: date,
+                 underlying: str = ""):
         """expiry: the traded option's own expiry date, from the instrument list."""
         if received_at.tzinfo is None:
             raise ValueError("received_at must be timezone-aware")
         if not isinstance(expiry, date) or isinstance(expiry, datetime):
             raise ValueError("expiry must be a date")
         self.levels, self.rules, self.received_at, self.expiry = levels, rules, received_at, expiry
+        self.t1_lock = rules.smarter and rules.t1_lock and underlying == "NIFTY"
+        self.old_stop: Optional[Decimal] = None      # t1_lock: where the old trail would stand ...
+        self.old_exit: Optional[Decimal] = None      # ... and the bid when it would have sold
         self.state = WAITING
         self.pre_trail_armed = False
         self.entry: Optional[Decimal] = None
@@ -393,6 +406,7 @@ class TeacherTrade:
         self.cost = Decimal(0) if cost is None else max(Decimal(0), _d(cost))
         if self.rules.smarter:
             self.peak = price           # the best bid seen since the fill (starts at the fill)
+            self.old_stop = self.old_exit = None
 
     def late_fill(self, price, at: datetime, cost=None) -> list:
         """A buy order filled after the trade had stopped waiting for it, or after it had
@@ -448,6 +462,8 @@ class TeacherTrade:
     _SNAP_PLAIN = ("state", "stop_reason", "targets_hit", "lock_armed", "pre_trail_armed", "end_reason")
     _SNAP_EXTRA = ("band_high", "cost")         # gsafe_smarter (missing in snapshots saved before it)
 
+    _SNAP_OLD = ("old_stop", "old_exit")        # t1_lock only
+
     def snapshot(self) -> dict:
         """The trade's moving parts as JSON-safe values, to rebuild it after a restart."""
         out = {k: getattr(self, k) for k in self._SNAP_PLAIN}
@@ -455,6 +471,8 @@ class TeacherTrade:
         out.update({k: None if getattr(self, k) is None else getattr(self, k).isoformat() for k in self._SNAP_TIME})
         out.update({k: str(getattr(self, k)) for k in self._SNAP_EXTRA})
         out["chased"] = self.chased
+        if self.t1_lock:
+            out.update({k: None if getattr(self, k) is None else str(getattr(self, k)) for k in self._SNAP_OLD})
         return out
 
     def restore(self, snap: dict) -> None:
@@ -473,6 +491,8 @@ class TeacherTrade:
             if snap.get(k) is not None:
                 setattr(self, k, _d(snap[k]))
         self.chased = bool(snap.get("chased", False))
+        for k in self._SNAP_OLD:
+            setattr(self, k, None if snap.get(k) is None else _d(snap[k]))
         if self.state in (OPEN, SELLING) and (self.entry is None or self.stop is None):
             raise ValueError("a held trade needs its entry and stop")
 
@@ -548,9 +568,11 @@ class TeacherTrade:
         ltp = _price(q.ltp)
         if ltp is None:
             return []
+        bid = _price(q.bid)
+        if self.old_stop is not None and self.old_exit is None and ltp <= self.old_stop:
+            self.old_exit = bid or ltp
         if ltp <= self.stop:
             return self._sell(self.stop_reason)
-        bid = _price(q.bid)
         if bid is None:
             return []
         e, targets = self.entry, self.levels.targets
@@ -564,6 +586,13 @@ class TeacherTrade:
         new, why = self.stop, self.stop_reason
         if self.peak - e >= gap * r.protect_at and self.peak > floor:
             cand = max(floor, self.peak - gap * r.protect_trail)
+            if self.t1_lock:
+                self._follow_old(to_tick(cand, r.tick), ltp, bid)
+                wide = max(gap * r.protect_trail, r.t1_lock_min)
+                cand = self.peak - wide
+                if self.peak >= targets[0]:
+                    cand = max(targets[0] - wide, self.peak - max(wide, gap * r.t1_lock_trail))
+                cand = max(floor, cand)
             if cand > new:
                 new, why = cand, "protected"
         new = to_tick(new, r.tick)
@@ -573,6 +602,13 @@ class TeacherTrade:
             self.stop, self.stop_reason = new, why
             return self._emit(Action(MOVE_STOP, new, why))
         return []
+
+    def _follow_old(self, stop: Decimal, ltp: Decimal, bid: Decimal) -> None:
+        """Where the 10% trail would stand, and the first bid at which it would have sold."""
+        if self.old_exit is None and stop > max(self.old_stop or Decimal(0), self.stop):
+            self.old_stop = stop
+            if min(ltp, bid) <= stop:
+                self.old_exit = bid
 
     def _sell(self, reason: str) -> list:
         self.state, self.end_reason = SELLING, reason
@@ -624,7 +660,8 @@ class TeacherBook:
         if self.peak_net >= self.rules.giveback_arm and self.day_net <= self.peak_net * self.rules.giveback_keep:
             self.gave_back = True
 
-    def admit(self, key, contract, levels: CallLevels, received_at: datetime, *, expiry: date):
+    def admit(self, key, contract, levels: CallLevels, received_at: datetime, *, expiry: date,
+              underlying: str = ""):
         """Returns (trade, None) or (None, reason)."""
         if key in self.trades:
             return None, "already_traded"
@@ -635,12 +672,12 @@ class TeacherBook:
             return None, "already_in_this_option"
         if len(live) >= self.rules.max_open:
             return None, "max_open_trades"
-        trade = TeacherTrade(levels, self.rules, received_at, expiry=expiry)
+        trade = TeacherTrade(levels, self.rules, received_at, expiry=expiry, underlying=underlying)
         self.trades[key] = (contract, trade)
         return trade, None
 
     def replace(self, old_key, key, contract, levels: CallLevels, received_at: datetime, *, expiry: date,
-                reason: str):
+                reason: str, underlying: str = ""):
         """A new call takes the place of one still waiting to buy, in one step: the old one is
         cancelled only when the new one is admitted, and its slot is the one used. Returns
         (trade, None), or (None, why) with the old call untouched. The caller has checked that no
@@ -657,7 +694,7 @@ class TeacherBook:
             return None, "already_in_this_option"
         if len(live) >= self.rules.max_open:
             return None, "max_open_trades"
-        trade = TeacherTrade(levels, self.rules, received_at, expiry=expiry)
+        trade = TeacherTrade(levels, self.rules, received_at, expiry=expiry, underlying=underlying)
         if trade.state != WAITING:
             return None, trade.end_reason
         old.stop_waiting(reason)

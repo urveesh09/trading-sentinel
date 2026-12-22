@@ -730,11 +730,11 @@ def test_report_survives_an_unreadable_ledger_and_sends_long_ones_in_parts(tmp_p
 
 
 # ============================================================================= settings
-def test_settings_default_off_and_reject_typos(monkeypatch):
+def test_settings_default_on_and_reject_typos(monkeypatch):
     s = tr.TraderSettings.from_env({}.get)
-    assert not s.corrections and not s.fresh_replace and not to.TeacherPolicy(channel_id=1).repair_targets
-    s = tr.TraderSettings.from_env({"TE_CORRECTIONS": "on", "TE_FRESH_REPLACE": "1"}.get)
-    assert s.corrections and s.fresh_replace
+    assert s.corrections and s.fresh_replace                # the owner's release of 22 Dec 2026
+    s = tr.TraderSettings.from_env({"TE_CORRECTIONS": "off", "TE_FRESH_REPLACE": "0"}.get)
+    assert not s.corrections and not s.fresh_replace
     with pytest.raises(ValueError):
         tr.TraderSettings.from_env({"TE_CORRECTIONS": "maybe"}.get)
 
@@ -754,6 +754,6 @@ def test_reader_takes_the_target_setting(monkeypatch, tmp_path):
     monkeypatch.setattr(tt, "read_setting", lambda k: env.get(k))
     argv = ["run", "--chat-id", str(CH), "--db", str(tmp_path / "x.db"), "--notify", "none"]
     reader.main(argv)
-    env["TE_REPAIR_TARGETS"] = "on"
+    env["TE_REPAIR_TARGETS"] = "off"
     reader.main(argv)
-    assert got == {0: False, 1: True}
+    assert got == {0: True, 1: False}

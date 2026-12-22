@@ -1,6 +1,6 @@
 ## Teacher Execution | Instruction handling | 22 December 2026
 
-Dev branch claude/teacher-instructions, not released. It adds merged later targets (TE_REPAIR_TARGETS), owner-confirmed option corrections (TE_CORRECTIONS), fresh calls taking an untouched watch (TE_FRESH_REPLACE), all off by default, and a daily report covering every posted call. See the system guide for behavior and the active plan for verification.
+Branch claude/teacher-instructions, approved for release on 22 December. It adds the NIFTY trail (TE_T1_LOCK), merged later targets (TE_REPAIR_TARGETS), owner-confirmed option corrections (TE_CORRECTIONS), fresh calls taking an untouched watch (TE_FRESH_REPLACE), all on by default, and a daily report covering every posted call. See the system guide for behavior and the active plan for verification.
 
 ## Teacher Execution | Pinnacle-G | 20 December 2026
 

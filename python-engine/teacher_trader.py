@@ -28,12 +28,13 @@ the call (never a second buy while the first may still fill). A trade still held
 time (no live price to sell it) is booked at the last price seen, as an estimate; an earlier
 day's unbooked trade is booked at start (real: only once Zerodha shows nothing held).
 
-Reading the teacher's instructions (each off unless set; reader and trader read the same .env):
-  TE_REPAIR_TARGETS=on   the reader splits one merged later target when only one reading fits
-  TE_CORRECTIONS=on      a reply to a call (or an edit of it) naming another option pauses the call
+Reading the teacher's instructions (each on unless set to off, 22 Dec 2026; reader and trader
+read the same .env):
+  TE_REPAIR_TARGETS      the reader splits one merged later target when only one reading fits
+  TE_CORRECTIONS         a reply to a call (or an edit of it) naming another option pauses the call
                          while it is still waiting to buy, and an owner chooses: the named option,
                          the old one, or neither. No answer: no buy. A bought call never switches.
-  TE_FRESH_REPLACE=on    an explicit FRESH call with new levels takes the place of a call on the
+  TE_FRESH_REPLACE       an explicit FRESH call with new levels takes the place of a call on the
                          same option still waiting to buy with no order ever sent.
 The day's report accounts for every call the teacher posted, traded or not.
 
@@ -146,10 +147,8 @@ class TraderSettings:
             kw["product"] = get("TE_PRODUCT").strip().upper()
         if get("TE_REPEAT_CALLS"):
             kw["repeat_calls"] = get("TE_REPEAT_CALLS").strip().lower() not in ("off", "0", "false", "no")
-        if get("TE_CORRECTIONS"):
-            kw["corrections"] = tt.onoff(get("TE_CORRECTIONS"))
-        if get("TE_FRESH_REPLACE"):
-            kw["fresh_replace"] = tt.onoff(get("TE_FRESH_REPLACE"))
+        kw["corrections"] = tt.onoff(get("TE_CORRECTIONS") or "on")
+        kw["fresh_replace"] = tt.onoff(get("TE_FRESH_REPLACE") or "on")
         if get("TEACHER_OWNER_IDS"):
             kw["owner_ids"] = frozenset(int(x) for x in get("TEACHER_OWNER_IDS").replace(" ", "").split(",") if x)
         return cls(**kw)
@@ -787,7 +786,8 @@ class Trader:
     def _live_from_row(self, row) -> Live:
         """A saved trade rebuilt as it was (an order that was out is asked about again)."""
         contract, levels = contract_from_json(row["contract"]), levels_from_json(row["levels"])
-        trade = TeacherTrade(levels, self.rules, datetime.fromisoformat(row["received_at"]), expiry=contract.expiry)
+        trade = TeacherTrade(levels, self.rules, datetime.fromisoformat(row["received_at"]), expiry=contract.expiry,
+                             underlying=contract.underlying)
         trade.restore(json.loads(row["snap"]))
         net = None if row["net"] is None else _d(row["net"])
         live = Live(row["call_id"], date.fromisoformat(row["day"]), contract, levels, trade,
@@ -1022,7 +1022,8 @@ class Trader:
         if self.s.fresh_replace and row["qualifier"] == "FRESH":
             if await self._replace_with_fresh(call_id, contract, levels, received):
                 return
-        trade, why = self.book.admit(call_id, contract.tradingsymbol, levels, received, expiry=contract.expiry)
+        trade, why = self.book.admit(call_id, contract.tradingsymbol, levels, received, expiry=contract.expiry,
+                                     underlying=contract.underlying)
         if trade is None:
             active = [lv for lv in self.live.values() if lv.trade.state in ACTIVE]
             if why == "already_in_this_option":
@@ -1071,7 +1072,7 @@ class Trader:
         if not old.untouched or self.broker is None or self.broker.unsettled(old.contract.tradingsymbol):
             return None, "an_order_was_already_tried"
         trade, why = self.book.replace(old.call_id, call_id, contract.tradingsymbol, levels, received,
-                                       expiry=contract.expiry, reason=reason)
+                                       expiry=contract.expiry, reason=reason, underlying=contract.underlying)
         if trade is None:
             return None, why
         live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
@@ -2439,7 +2440,7 @@ class Trader:
     def report_text(self, day: date) -> str:
         rows = self.store.trades(self.mode, day)
         notes = self.store.call_notes(self.mode)
-        lines, total, done = [], Decimal(0), 0
+        lines, old, total, done = [], [], Decimal(0), 0
         for r in rows:
             snap = json.loads(r["snap"])
             c = contract_from_json(r["contract"])
@@ -2454,6 +2455,12 @@ class Trader:
                 entry = money(snap["entry"]) if snap.get("entry") is not None else "?"
                 exit_px = money(snap["exit"]) if snap.get("exit") is not None else "?"
                 lines.append(f"• {what} × {r['sold_qty']}: {entry} → {exit_px} ({reason}) {money(r['net'])}")
+                if snap.get("old_exit") is not None and snap.get("exit") is not None:
+                    gain = (_d(snap["exit"]) - _d(snap["old_exit"])) * int(r["sold_qty"])
+                    old.append(gain)
+                    if gain:
+                        lines.append(f"   old trail: about {money(snap['old_exit'])}, so the new one made "
+                                     f"{money(abs(gain))} {'more' if gain > 0 else 'less'}")
             else:
                 reason = snap.get("end_reason") or snap.get("state") or ""
                 detail = {"index_ran_without_oi": "index move without OI confirmation",
@@ -2463,6 +2470,9 @@ class Trader:
                     detail = notes.get(r["call_id"], detail)
                 status = "Skipped · " if snap.get("state") == CANCELLED and not r["buy_attempts"] else ""
                 lines.append(f"• {what}: {status}{detail}")
+        if old:
+            lines.append(f"New NIFTY trail against the old, before charges: {money(sum(old))} on {len(old)} "
+                         f"trade{'s' if len(old) != 1 else ''}. Later trades might have differed.")
         head = f"📊 {day:%d %b}: {done} trade{'s' if done != 1 else ''}, net {money(total)}"
         if self.mode == "paper":
             head += f", wallet {money(self.wallet())}"
@@ -2777,8 +2787,9 @@ async def check(settings: TraderSettings) -> int:
              if rules.smarter and rules.second_lot else ""))
     print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}")
     on = lambda flag: "on" if flag else "off"
-    print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'off'))} (reader), "
+    print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}")
+    print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
     if settings.mode == "paper":
         print(f"paper starting balance: {money(settings.paper_wallet)}")
     try:

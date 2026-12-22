@@ -402,8 +402,7 @@ def _dispatch(args, session: Path) -> int:
         enabled_underlyings=frozenset(u.strip().upper() for u in args.underlyings.split(",") if u.strip()))
     if args.any_time:
         policy = replace(policy, entry_window=None)
-    if tt.read_setting("TE_REPAIR_TARGETS"):
-        policy = replace(policy, repair_targets=tt.onoff(tt.read_setting("TE_REPAIR_TARGETS")))
+    policy = replace(policy, repair_targets=tt.onoff(tt.read_setting("TE_REPAIR_TARGETS") or "on"))
     if args.store_text:
         policy = replace(policy, store_text=True)
     Path(args.db).parent.mkdir(parents=True, exist_ok=True)
