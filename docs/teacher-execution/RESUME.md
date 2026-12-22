@@ -1,3 +1,7 @@
+## Teacher Execution | Real orders | 22 December 2026
+
+Branch claude/teacher-real-execution, approved for release on 22 December. Orders no longer hold up the price feed, buy checks are shorter, only units offered inside the limit count, requests stay under Zerodha's limit, and a second Kite login in a day is taken over. TE_MODE is unchanged (paper) and is the owner's switch. See the system guide for behavior and the active plan for verification.
+
 ## Teacher Execution | Instruction handling | 22 December 2026
 
 Branch claude/teacher-instructions, approved for release on 22 December. It adds the NIFTY trail (TE_T1_LOCK), merged later targets (TE_REPAIR_TARGETS), owner-confirmed option corrections (TE_CORRECTIONS), fresh calls taking an untouched watch (TE_FRESH_REPLACE), all on by default, and a daily report covering every posted call. See the system guide for behavior and the active plan for verification.

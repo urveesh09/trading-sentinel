@@ -55,6 +55,7 @@ import secrets
 import sqlite3
 import sys
 import time as _time
+from collections import deque
 from dataclasses import dataclass, field
 from datetime import date, datetime, time, timedelta
 from decimal import Decimal
@@ -69,7 +70,7 @@ from teacher_observer import CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           PINNACLE_G_STRETCH3, TradeRules, _d, depth_price, sized, to_tick)
+                           PINNACLE_G_STRETCH3, TradeRules, _d, depth_price, offered, sized, to_tick)
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
 ENGINE_DIR = Path(__file__).resolve().parent
@@ -462,6 +463,9 @@ class Live:
     last_px: Optional[Decimal] = None         # the last sell-side price seen (bid, else last traded)
     last_px_at: Optional[datetime] = None
     px_saved_at: Optional[datetime] = None
+    why_unfilled: str = ""                    # real: Zerodha's words on the last buy that filled nothing
+    ticks: deque = field(default_factory=lambda: deque(maxlen=5000))   # real: prices not looked at yet
+    worker: Optional[asyncio.Task] = None     # real: looks at them, one at a time (Trader._work)
     lock: asyncio.Lock = field(default_factory=asyncio.Lock)
 
     @property
@@ -519,7 +523,8 @@ class Live:
         if self.needs_recovery or self.trade.end_reason == "buy_order_unclear":
             return "Buy status uncertain. Check Zerodha orders."
         if self.buy_attempts:
-            return f"Buy attempts recorded: {self.buy_attempts}. No fill confirmed."
+            why = f" Zerodha: {self.why_unfilled}." if self.why_unfilled else ""
+            return f"Buy attempts recorded: {self.buy_attempts}. No fill confirmed.{why}"
         return "No buy attempted for this call."
 
     def watch_ended(self, reason: str) -> str:
@@ -619,6 +624,7 @@ class Trader:
         self.sending_fills: set[int] = set()
         self.delivery = None  # Runtime owns the worker. Inline delivery in standalone replays.
         self.entry_segments = None  # Runtime starts real mode with no verified segments.
+        self.buying: Optional[str] = None         # real: the call whose buy is under way (one at a time)
         self.index_history = IndexHistory()
         self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
         self.chains: Dict[str, tuple] = {}        # underlying -> (day, expiry, {(strike, CE/PE): Contract})
@@ -1392,16 +1398,118 @@ class Trader:
             await self.execute(live, live.trade.teacher_exit(reason), None)
 
     # ------------------------------------------------------------------ prices and clock
-    async def on_quote(self, token: int, q: Quote) -> None:
+    def _note_tick(self, token: int, q: Quote) -> bool:
+        """What every price is noted for, whatever is under way. False: nothing to trade on it."""
         if self.rules.smarter:
             self.oi.sample(q.at)              # grid points before this tick first, then the tick
             self.oi.note(token, q.oi, q.at)
             if self.rules.pinnacle and token in INDEX_TOKEN.values():
                 self.index_history.note(token, q.at, q.ltp)
-                return
+                return False
         if self.broker is None:
-            return
+            return False
         self._note_fix_prices(token, q)
+        return True
+
+    async def on_tick(self, token: int, q: Quote) -> None:
+        """Real mode's price feed. An order takes seconds at Zerodha and the feed must never wait for
+        it: every price is only queued here, for the trades on that option, and each trade has its
+        own worker. So no other trade misses a price, and none is stamped later than it came."""
+        if not self._note_tick(token, q):
+            return
+        for live in list(self.live.values()):
+            if live.contract.token != token or live.trade.state not in ACTIVE:
+                continue
+            self._remember_price(live, q)
+            live.ticks.append(q)
+            if live.worker is None:
+                live.worker = asyncio.create_task(self._work(live))
+
+    async def _work(self, live: Live) -> None:
+        """Takes a trade's queued prices in order through the same rules as paper. Those that came
+        while its own order was out are looked at after it, as of their own time; orders are always
+        priced from the newest. Zerodha's stop order is moved once, to the latest level."""
+        move = None
+        try:
+            while live.ticks or move is not None:
+                async with live.lock:
+                    try:
+                        if live.ticks:
+                            move = await self._one_tick(live, live.ticks.popleft(), move)
+                        else:
+                            a, move = move, None
+                            if self._listening(live) and live.trade.state == OPEN and live.trade.stop == a.price:
+                                await self.execute(live, [a], None)
+                    except BaseException as exc:      # (also a cancel: the state must stay recoverable)
+                        if isinstance(exc, (Exception, asyncio.CancelledError)):
+                            self._broke_off(live, exc)
+                        if not isinstance(exc, Exception):
+                            raise
+                        move = None
+        finally:
+            live.worker = None
+
+    @staticmethod
+    def _listening(live: Live) -> bool:
+        return (live.trade.state in (WAITING, OPEN) and not live.needs_recovery and not live.retry_exit
+                and not live.paused)
+
+    async def _one_tick(self, live: Live, q: Quote, move):
+        """One queued price (the trade's lock is held). Returns the stop move still to be sent."""
+        t = live.trade
+        if not self._listening(live):
+            return None
+        if t.state == WAITING and live.ticks and not (q.ltp is not None and q.ltp <= live.levels.stop):
+            return None                       # never a buy on a price that is no longer the newest
+        if t.state == OPEN and t.entry_at is not None and q.at < t.entry_at:
+            return move                       # from before the buy filled
+        seen = sized(q, live.held if t.state == OPEN and live.held > 0 else live.planned_qty) \
+            if self.rules.smarter else q
+        actions = t.on_quote(seen, self.oi_signal(live, q.at)) if self.rules.smarter else t.on_quote(q)
+        if not actions:
+            return move
+        if [a.kind for a in actions] == [MOVE_STOP]:
+            return actions[0]                 # sent once the queue is empty (or replaced by a later one)
+        await self.execute(live, actions, seen)
+        return None
+
+    def _broke_off(self, live: Live, exc: BaseException) -> None:
+        """An action ended in an unexpected error: leave the trade as a restart would find it, so an
+        order that may be out is looked for before anything else."""
+        t = live.trade
+        if t.state == BUYING and not live.needs_recovery:
+            live.needs_recovery = True
+            live.unclear_tag = order_tag(live.call_id, "B", live.buy_attempts)
+            live.unclear_until = _time.monotonic() + UNCLEAR_BUY_SEC
+        elif t.state == SELLING:
+            live.retry_exit = live.retry_exit or t.end_reason or "retry"
+            t.sell_failed()
+            live.next_retry = _time.monotonic() + 5
+        live.version += 1
+        self.store.save(self.mode, live)
+        self.log(f"action broke off: {type(exc).__name__}: {exc}", live.call_id)
+        self.notices.append((f"⚠️ {live.label()}: an action broke off ({type(exc).__name__}). Checking Zerodha.",
+                             live.call_id))
+
+    async def settle_workers(self, seconds: float = 30) -> None:
+        """Before the Kite session closes: let orders under way finish."""
+        tasks = [lv.worker for lv in self.live.values() if lv.worker is not None]
+        if tasks:
+            _, late = await asyncio.wait(tasks, timeout=seconds)
+            for task in late:
+                task.cancel()
+            await asyncio.gather(*tasks, return_exceptions=True)
+
+    async def on_quote(self, token: int, q: Quote) -> None:
+        """A price, handled to the end before returning (paper's feed; real mode's is on_tick)."""
+        if self.mode == "real":
+            await self.on_tick(token, q)
+            for live in list(self.live.values()):
+                if live.contract.token == token and live.worker is not None:
+                    await live.worker
+            return
+        if not self._note_tick(token, q):
+            return
         for live in list(self.live.values()):
             if live.contract.token == token and live.trade.state in ACTIVE:
                 self._remember_price(live, q)
@@ -1475,6 +1583,14 @@ class Trader:
                 self.old_next = _time.monotonic() + 60
 
     # ------------------------------------------------------------------ Zerodha is the truth (real)
+    async def _routine_read(self) -> tuple:
+        """Zerodha's orders and positions, checked against the trade book. Also kept as the first of
+        the two reads every buy needs, so a buy does not have to wait a second for it."""
+        began = _time.monotonic()
+        snap = await self.broker.snapshot(check=True)
+        self.broker.note_read(snap, began)
+        return snap
+
     async def check_broker_stops(self) -> None:
         """Real mode, every 5 s, from one read of Zerodha's orders and position:
           1. finished orders of a call not yet counted are counted (a stop order that sold, also
@@ -1488,10 +1604,15 @@ class Trader:
         A read taken while any of the option's trades acted on an order is not used."""
         lives = [lv for lv in self.live.values() if lv.day == self.day]
         if not lives:
+            if self.entry_segments and time(9, 15) <= self.clock().time() < self.rules.entry_cutoff:
+                try:                          # the first call of the day can come at any moment
+                    await self._routine_read()
+                except Exception as exc:      # noqa: BLE001 - the buy then makes both reads itself
+                    self.log(f"Zerodha read skipped: {exc}")
             return
         before = {lv.call_id: lv.version for lv in lives}
         try:
-            snap = await self.broker.snapshot(check=True)   # (checked against the trade book)
+            snap = await self._routine_read()
         except Exception as exc:              # noqa: BLE001 - read again in 5 s
             self.log(f"Zerodha check skipped: {exc}")
             return
@@ -1991,6 +2112,39 @@ class Trader:
         await self.execute(live, live.trade.stop_waiting(reason), None)
 
     async def _buy(self, live: Live, a, q: Optional[Quote]) -> None:
+        if self.mode != "real":
+            await self._buy_now(live, a, q)
+            return
+        if self.buying is not None:           # one buy at a time: the cash, the lot rules and the day's
+            live.trade.buy_unfilled()         # result of one are settled before the next is decided
+            return
+        self.buying = live.call_id
+        try:
+            await self._buy_now(live, a, q)
+        finally:
+            self.buying = None
+
+    def _day_mark(self) -> tuple:
+        b = self.book
+        return None if b is None else (len(b.recorded), b.day_net, b.halted, b.last_loss, b.gave_back)
+
+    def _still_good(self, live: Live, limit: Decimal, base: int, mark: tuple) -> tuple:
+        """Real, after the account checks: (newest price, "") if the buy still stands, else (None, why)."""
+        if live.retry_exit:
+            return None, "an exit was asked for meanwhile"
+        if self._day_mark() != mark or self.entries_halted():
+            return None, "the day's result changed meanwhile"
+        q = self.fresh_quote(live)
+        if q is None:
+            return None, "no fresh price"
+        ask, ltp = sized(q, base).ask, q.ltp
+        if ltp is not None and ltp <= live.levels.stop:
+            return None, f"price {ltp} is at the teacher's stop"
+        if ask is None or not live.trade.band_low <= ask <= limit:
+            return None, f"ask {ask} is outside {live.trade.band_low}-{limit} now"
+        return q, ""
+
+    async def _buy_now(self, live: Live, a, q: Optional[Quote]) -> None:
         if self.entry_segments is not None and live.contract.exchange not in self.entry_segments:
             await self._give_up(live, f"{live.contract.exchange}_live_entry_check_failed")
             return
@@ -2006,6 +2160,7 @@ class Trader:
         if _time.monotonic() - live.last_unfilled < 3:
             live.trade.buy_unfilled()          # let the price settle before another order
             return
+        mark = self._day_mark()
         qty, limit = live.planned_qty, a.price
         two, why_two = False, ""
         if self.rules.smarter and live.bought_qty == 0:
@@ -2032,7 +2187,7 @@ class Trader:
                     why_two = f"1 lot: {decision.reason}"
                 elif self.book is not None and self.book.last_loss:
                     why_two = "1 lot: the last trade lost"
-                elif q is None or sized(q, 2 * base).ask is None or sized(q, 2 * base).ask > limit:
+                elif not self._offers(q, 2 * base, limit):
                     why_two = "1 lot: too little offered for 2 lots"
                 else:
                     two = True
@@ -2063,6 +2218,15 @@ class Trader:
             self.last_stop_check = 0.0        # book it at the next 5 s check (now)
             self.log(f"buy waits: {wait}", live.call_id)
             return
+        if self.mode == "real":               # the checks took time: decide on the price of now
+            now_q, why = self._still_good(live, limit, live.contract.lot_size, mark)
+            if now_q is None:
+                live.trade.buy_unfilled()     # nothing was sent: the next price decides again
+                self.log(f"buy waits: {why}", live.call_id)
+                return
+            q = now_q
+            if two and not self._offers(q, 2 * qty, limit):
+                two, why_two = False, "1 lot: too little offered for 2 lots"
         if two:                               # extra lots share the Pinnacle entry gate
             need2 = limit * 2 * qty + side_charges(live.contract.exchange, "BUY", limit * 2 * qty) + 50
             if funds is not None and funds >= need2:
@@ -2072,9 +2236,7 @@ class Trader:
                     # can hide an unfillable third lot in the average ask.
                     value = limit * 3 * qty
                     need3 = value + side_charges(live.contract.exchange, "BUY", value) + 50
-                    offered = sum(n for n, p in q.asks if n > 0 and 0 < p <= limit)
-                    ask3 = sized(q, 3 * qty).ask
-                    if funds >= need3 and offered >= 3 * qty and ask3 is not None and ask3 <= limit:
+                    if funds >= need3 and q.asks and self._offers(q, 3 * qty, limit):
                         count = 3
                 qty = live.planned_qty = count * qty
                 why_two = f"{count} lots: OI favours it"
@@ -2125,6 +2287,8 @@ class Trader:
         live.absorb_buy(fill)
         for n in fill.notes:
             self.log(n, live.call_id)
+        if self.mode == "real":
+            live.why_unfilled = "" if fill.qty else "; ".join(fill.notes)[:200]
         if live.bought_qty > 0:
             price = live.buy_value / live.bought_qty
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price))
@@ -2139,6 +2303,15 @@ class Trader:
             live.trade.buy_unfilled()
             live.last_unfilled = _time.monotonic()
             self.store.save(self.mode, live)
+
+    @staticmethod
+    def _offers(q: Optional[Quote], qty: int, limit: Decimal) -> bool:
+        """Is all of qty offered inside the limit? A limit order fills nothing above it, whatever the
+        average price. (A quote without depth is judged by its ask alone.)"""
+        if q is None:
+            return False
+        ask, room = sized(q, qty).ask, offered(q, limit)
+        return ask is not None and ask <= limit and (room is None or room >= qty)
 
     async def _verify_stop(self, live: Live, price: Optional[Decimal]) -> str:
         """Every stop order the trader reports on is read back from Zerodha first (waiting a few
@@ -2621,6 +2794,8 @@ class Runtime:
         if settings.mode == "paper":
             self.trader.broker = PaperBroker(self.trader.wallet)
         self.rest: Optional[KiteRest] = None
+        self.cfg = None                           # the Kite login in use
+        self.login_next = 0.0
         self.session_day: Optional[date] = None
         self.feed_task: Optional[asyncio.Task] = None
         self.stop = asyncio.Event()
@@ -2655,6 +2830,34 @@ class Runtime:
         if allowed - previous:
             await self.trader.say("Live buy checks passed for " + ", ".join(sorted(allowed)))
 
+    async def renew_login(self) -> None:
+        """A second Kite login in a day (any use of Sentinel's login page) can end the first. When
+        Zerodha refuses ours, or the price feed is down, take over the newest one Sentinel saved."""
+        rest, feed = self.rest, self.trader.feed
+        if rest is None or self.cfg is None or _time.monotonic() < self.login_next:
+            return
+        if not rest.denied and (feed is None or feed.connected):
+            return
+        self.login_next = _time.monotonic() + 15
+        why = "it is the same login"
+        try:
+            cfg = await asyncio.to_thread(load_config, self.session_day)
+        except KiteError as exc:
+            cfg, why = self.cfg, str(exc)
+        if self.rest is not rest:
+            return                                # the session closed meanwhile
+        if cfg.access_token != self.cfg.access_token:
+            self.cfg = cfg
+            rest.renew(cfg)
+            self.trader.log("newer Kite login taken over")
+            await self.trader.say("A newer Kite login was found and is in use.")
+        elif rest.denied:
+            await self.trader.alert_once("login", "Zerodha no longer accepts today's Kite login. Log in to Kite "
+                                         "again on Sentinel's page: the trader takes it over by itself. Until then "
+                                         "it cannot buy or sell; stop orders already at Zerodha keep working.",
+                                         every_sec=300)
+            self.trader.log(f"Kite login refused, no newer one: {why}")
+
     async def ensure_session(self, now: datetime) -> None:
         self.ensure_bot()
         in_hours = now.weekday() < 5 and self.s.session_from <= now.time() <= self.s.session_until
@@ -2678,12 +2881,14 @@ class Runtime:
             else:
                 self.trader.log(f"no Kite session yet: {exc}")
             return
-        self.rest = KiteRest(cfg, require_proxy=self.s.mode == "real")
+        self.rest, self.cfg = KiteRest(cfg, require_proxy=self.s.mode == "real"), cfg
         self.session_day = now.date()
         self.trader.instruments = Instruments(lambda: self.rest, DATA)
         if self.s.mode == "real":
             self.trader.broker = KiteBroker(self.rest, RealSettings(product=self.s.product), log=self.trader.log)
-        self.trader.feed = TickFeed(cfg.api_key, lambda: cfg.access_token, self.trader.on_quote, log=self.trader.log)
+        self.trader.feed = TickFeed(cfg.api_key, lambda: self.cfg.access_token,
+                                    self.trader.on_tick if self.s.mode == "real" else self.trader.on_quote,
+                                    log=self.trader.log)
         for live in self.trader.live.values():
             if live.trade.state in ACTIVE:
                 await self.trader.feed.subscribe(live.contract.token)
@@ -2699,6 +2904,7 @@ class Runtime:
             except (asyncio.CancelledError, Exception):    # noqa: BLE001
                 pass
             self.feed_task = None
+        await self.trader.settle_workers()    # an order under way finishes before its connection closes
         if self.rest is not None:
             await self.rest.close()
             self.rest = None
@@ -2757,6 +2963,7 @@ class Runtime:
                     + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
                     + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}.")
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
+                 asyncio.create_task(self.loop(3, self.renew_login, "login")),
                  asyncio.create_task(t.delivery.run()),
                  asyncio.create_task(self.ledger_loop()),
                  asyncio.create_task(self.loop(1.0, t.clock_tick, "clock"))]

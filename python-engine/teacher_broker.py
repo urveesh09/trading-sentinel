@@ -54,13 +54,14 @@ from __future__ import annotations
 import asyncio
 import hashlib
 import re
+import time
 from dataclasses import dataclass, field
-from decimal import ROUND_HALF_UP, Decimal
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from typing import Callable, Optional
 
 from teacher_kite import (DONE_STATUSES, Contract, KiteError, KiteRest, broker_quantity,
                           own_uncommitted_cash)
-from teacher_trade import Quote, to_tick
+from teacher_trade import Quote, depth_price, offered, to_tick
 
 # Zerodha options charges (Sentinel's config, schedule of 1 Apr 2026).
 BROKERAGE_PER_ORDER = Decimal(20)
@@ -472,7 +473,12 @@ class PaperBroker:
 
     async def buy(self, c: Contract, qty: int, limit: Decimal, q: Quote, call_id: str, attempt: int) -> Fill:
         fill = Fill()
-        if q is not None and q.ask is not None and q.ask <= limit:
+        room = None if q is None else offered(q, limit)
+        if room is not None and room < qty:   # a limit order takes only what is offered inside its limit
+            fill.notes.append(f"only {room} of {qty} offered at or below the limit")
+            qty = room
+            q = Quote(q.at, q.ltp, q.bid, depth_price(q.asks, qty), q.oi, q.bids, q.asks)
+        if qty > 0 and q is not None and q.ask is not None and q.ask <= limit:
             fill.add(qty, q.ask)
         else:
             fill.notes.append("no ask at or below the limit")
@@ -531,6 +537,8 @@ class RealSettings:
     stop_limit_gap: Decimal = Decimal("0.05")  # the stop order's limit: 5% below its trigger (min 1)
     poll_sec: float = 0.4
     settle_sec: float = 10.0           # time for a cancel to settle
+    read_gap_sec: float = 1.0          # before a buy: two reads this far apart must show the option free
+    early_read_sec: float = 10.0       # ... the first may be the routine 5 s read, if it is at most this old
 
 
 class KiteBroker:
@@ -541,6 +549,9 @@ class KiteBroker:
         self.rest, self.s, self.sleep, self.log = rest, settings, sleep, log
         self.pending = MemoryPending()     # the trader swaps in its SQLite one
         self.last_read: Optional[tuple] = None   # holds_other's last read (orders, positions)
+        self.mono = time.monotonic
+        self.early: Optional[tuple] = None       # the routine read: (orders, positions, began, ended)
+        self.refusal = ""                        # Zerodha's words on the last order it refused
 
     def unclear(self, sym: str) -> list:
         """Orders on this option that Zerodha has not shown yet (sent, reply lost, not in its
@@ -748,20 +759,40 @@ class KiteBroker:
                                             and o.get("exchange") == c.exchange and not self._done(o)
                                             for o in orders)
 
+    def note_read(self, snap: tuple, began: float) -> None:
+        """Keep a whole read, snapshot(check=True), as the first of the two before a buy."""
+        self.early = (snap[0], snap[1], began, self.mono())
+
+    def _early_free(self, c: Contract) -> bool:
+        """The routine read is recent and shows this option free. Anything else (none, old, stale
+        since, unreadable, or showing it taken) is False: two new reads are made, as without it."""
+        if self.early is None or self.mono() - self.early[2] > self.s.early_read_sec:
+            return False
+        try:
+            return not self._taken(self.early[0], self.early[1], c)
+        except Exception:             # noqa: BLE001 - any doubt: read twice again
+            return False
+
     async def holds_other(self, c: Contract) -> bool:
         """Before a buy (the last check before it is sent): is this option already taken in the
         account? True when Zerodha's position or its order list shows any of it held, or any
-        order on it is still working (an earlier buy that may yet fill, any sell). Two reads a
-        second apart must both show it free. Raises BrokerError (no buy now, asked again later)
+        order on it is still working (an earlier buy that may yet fill, any sell). Two reads at
+        least a second apart must both show it free: the first may be the routine read already
+        made (note_read), the second is always made here, last before the order. Raises BrokerError (no buy now, asked again later)
         when Zerodha cannot be read or its order list is stale. Both reads check every option the
         trader has orders on against Zerodha's trade book (unexplained executions: no buy)."""
         self.last_read = None
         for n in range(2):
+            if n == 0 and self._early_free(c):
+                rest = self.s.read_gap_sec - (self.mono() - self.early[3])
+                if rest > 0:
+                    await self.sleep(rest)
+                continue
             orders, positions = await self.snapshot(check=True)
             if self._taken(orders, positions, c):
                 return True
             if n == 0:
-                await self.sleep(1.0)
+                await self.sleep(self.s.read_gap_sec)
         self.last_read = (orders, positions)  # the trader books from it before buying (day loss limit)
         return False
 
@@ -813,6 +844,7 @@ class KiteBroker:
             if exc.certainty != "AMBIGUOUS":
                 self.pending.resolve(tag, "refused")
                 self.log(f"order refused: {exc}")
+                self.refusal = str(exc)
                 return None
             self.log(f"unclear order reply ({exc}); looking it up by its tag")
             oid = await self._find_by_tag(tag)          # (a list that shows it records its id)
@@ -892,7 +924,7 @@ class KiteBroker:
         oid = await self._place(order_tag(call_id, "B", attempt), exchange=c.exchange, tradingsymbol=c.tradingsymbol,
                                 side="BUY", quantity=qty, order_type="LIMIT", price=limit)
         if oid is None:
-            fill.notes.append("buy not placed")
+            fill.notes.append(f"buy refused: {self.refusal}")
             return fill
         st = await self._wait_done(oid, self.s.buy_wait_sec)
         if not self._done(st):
@@ -969,9 +1001,13 @@ class KiteBroker:
             return order_id
         except KiteError as exc:
             self.log(f"stop order move refused: {exc}")
+            if exc.status == 429:          # too many requests: the order works on where it was, and the
+                return order_id            # 5 s check moves it (never cancelled over a busy moment)
         try:
             st = await self._state(order_id)
         except KiteError:
+            return order_id
+        if self._at_trigger(st, stop):     # already there (moved by the 5 s check meanwhile)
             return order_id
         if str(st.get("status") or "").upper() in ("CANCELLED", "REJECTED") and not self._filled(st)[0]:
             return await self.protect(c, qty, stop, call_id, attempt)
@@ -987,6 +1023,12 @@ class KiteBroker:
         if self._filled(st)[0]:
             return order_id                # it sold meanwhile: the trader books it
         return await self.protect(c, qty, stop, call_id, attempt)
+
+    def _at_trigger(self, st: dict, stop: Decimal) -> bool:
+        try:
+            return not self._done(st) and Decimal(str(st.get("trigger_price"))) == stop
+        except InvalidOperation:
+            return False
 
     async def _working_stop(self, call_id: str) -> Optional[str]:
         """The newest of this call's stop orders still working at Zerodha (None if none)."""

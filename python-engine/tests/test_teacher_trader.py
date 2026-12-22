@@ -1357,14 +1357,14 @@ class Crash(Exception):
 
 
 class CrashBot(FakeBot):
-    def __init__(self, on):
+    def __init__(self, on, exc=Crash):
         super().__init__()
-        self.on = on
+        self.on, self.exc = on, exc
 
     async def send(self, text, buttons=None):
         if self.on and self.on in text:
             self.on = None
-            raise Crash(text)
+            raise self.exc(text)
         return await super().send(text, buttons)
 
 
@@ -1437,7 +1437,7 @@ def test_real_crash_while_announcing_the_buy_leaves_the_stop_order_in_place(tmp_
     """Audit 2.2: the stop order goes to Zerodha before any Telegram message."""
     fake = FakeKite()
     w = World(tmp_path, mode="real", broker=_kb(fake))
-    w.bot = CrashBot("Bought")
+    w.bot = CrashBot("Bought", Die)
     w.trader = w.make(_kb(fake))
     w.post(1, CALL)
 
@@ -1445,7 +1445,7 @@ def test_real_crash_while_announcing_the_buy_leaves_the_stop_order_in_place(tmp_
         await w.poll()
         await w.tick(96.8, bid=96.5, ask=97)
 
-    with pytest.raises(Crash):
+    with pytest.raises(Die):
         run(go())
     assert fake.position == 65 and len(_working_stops(fake)) == 1
     w.trader = w.make(_kb(fake))                                # restart
@@ -3361,6 +3361,7 @@ def test_found_stop_whose_replacement_is_rejected_is_never_reported_as_kept(tmp_
     run(w.poll())
     with pytest.raises(Die):
         run(w.tick(96.8, bid=96.5, ask=97))
+    _working_stops(fake)[0]["trigger_price"] = D(81)            # not where the trade's stop is
     fake.reject_modify, fake.reject_stops = True, True
     w.trader = w.make(_kb(fake))                                 # restart
     _reset_timers(w)
