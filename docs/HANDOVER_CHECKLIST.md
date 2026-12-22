@@ -1,6 +1,7 @@
 <!-- CQ01 -->
 
 - [x] Teacher real-order path (22 Dec): feed never waits, one buy at a time, paced requests, second Kite login taken over. Tested in Dev only against a simulated Zerodha.
+- [x] Unclear buy filled late and sold by hand now counts in the day result (22 Dec).
 - [ ] First real session: compare order times, fills and refusals with the plan. The owner switches TE_MODE.
 - [ ] Teacher instruction handling and the NIFTY trail (22 Dec) are on by default, approved by the owner for paper. Observe new paper days and compare the old trail in the daily report.
 ## CQ01 short check (2026-12-15, Dev only; not deployed)
