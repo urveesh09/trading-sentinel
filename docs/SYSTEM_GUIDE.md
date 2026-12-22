@@ -1,3 +1,15 @@
+## Teacher Execution instruction handling | 22 December 2026
+
+Dev only, not released. Three settings, all off by default. With them off, trades are unchanged.
+
+- TE_REPAIR_TARGETS=on (reader). One later target posted without its separator is split when T1 is separate and valid and the parts are above it, rising and at most ten times the entry. Those limits allow one reading at most. The reader notice shows the posted numbers. A merged first target stays held.
+- TE_CORRECTIONS=on (trader). A direct reply to a call naming only a different strike or side, or an edit doing so, pauses that call while it waits to buy. The group gets Use, Keep and Drop buttons. Use needs an account in TEACHER_OWNER_IDS. No answer means no buy. The new watch keeps the original receipt time and is stored as the call id plus "/c", and later replies to the post follow it. The pause is kept in tt_kv and asked again after a restart. If either option touches the teacher's stop while paused, that option can no longer be bought. A bought call or one with an order already tried is never switched.
+- TE_FRESH_REPLACE=on (trader). A FRESH call with changed levels takes the slot of a call on the same option that is still waiting with no order ever sent, none unclear and no exit pending. TeacherBook.replace and one SQLite write make the change atomic. Again and unmarked repeats do not replace.
+
+The daily report always lists the total calls posted, bought, watched and never watched, with the reason and the blocking call, plus later edits and deletions. Long reports are sent in parts. Refusal reasons are kept in the new table tt_calls. Older code ignores that table, so rollback needs no migration.
+
+Enable by adding a setting to python-engine/.env and restarting both Teacher tasks while flat. Check the result with teacher_trader.py check. Disable by removing the setting and restarting.
+
 ## Teacher Execution entry cutoffs | 21 December 2026
 
 The option's actual expiry date gates entries at TE_EARLY_STOP (14:30 IST). TE_ENTRY_CUTOFF (15:00 IST) stops entries every day. Waiting calls cancel at the applicable boundary. The trader checks both the quote timestamp and the clock after broker checks before submitting a buy. Already submitted orders can fill later and still require reconciliation and protection.

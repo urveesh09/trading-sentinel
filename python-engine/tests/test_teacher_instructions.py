@@ -399,8 +399,9 @@ def test_only_an_owner_may_answer(tmp_path, uid):
         assert "Not allowed" in await press(w, "Use 26100 CE", uid)
         assert w.live().paused
     run(go())
-    w = world(tmp_path / "b", owner_ids=frozenset())
-    assert not w.trader.allowed(5, override=True)            # no owners set: nobody can move a call
+    w = world(tmp_path / "b", owner_ids=frozenset())         # no owners set: nobody can move a call
+    w.post(1, CALL)
+    run(go())
 
 
 def test_off_means_the_old_behaviour(tmp_path):

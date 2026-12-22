@@ -1,4 +1,6 @@
 <!-- CQ01 -->
+
+- [ ] Teacher instruction handling (22 Dec) is in Dev on claude/teacher-instructions. Settings default off. Release, enabling and paper observation await the owner.
 ## CQ01 short check (2026-12-15, Dev only; not deployed)
 
 - [x] `partner_check_short.py` + wiring; flag `PARTNER_WATCH_CHECK_SHORT_ENABLED` (default True); "more" gives the full check.
