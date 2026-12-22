@@ -28,6 +28,15 @@ the call (never a second buy while the first may still fill). A trade still held
 time (no live price to sell it) is booked at the last price seen, as an estimate; an earlier
 day's unbooked trade is booked at start (real: only once Zerodha shows nothing held).
 
+Reading the teacher's instructions (each off unless set; reader and trader read the same .env):
+  TE_REPAIR_TARGETS=on   the reader splits one merged later target when only one reading fits
+  TE_CORRECTIONS=on      a reply to a call (or an edit of it) naming another option pauses the call
+                         while it is still waiting to buy, and an owner chooses: the named option,
+                         the old one, or neither. No answer: no buy. A bought call never switches.
+  TE_FRESH_REPLACE=on    an explicit FRESH call with new levels takes the place of a call on the
+                         same option still waiting to buy with no order ever sent.
+The day's report accounts for every call the teacher posted, traded or not.
+
 Other settings: TE_TRADING=off (no new trades; open ones are still managed), TE_CHANNEL_ID,
 and the TE_* trade rules of teacher_trade.TradeRules.
 
@@ -55,6 +64,7 @@ import teacher_telegram as tt
 from teacher_broker import (PAISA, AlreadyHeld, BrokerError, Fill, KiteBroker, PaperBroker, RealSettings,
                             order_ids, order_tag, side_charges, tag_prefix)
 from teacher_kite import Contract, Instruments, KiteError, KiteRest, TickFeed, load_config
+from teacher_observer import CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
@@ -101,6 +111,8 @@ class TraderSettings:
     max_followup_age_sec: int = 300
     buy_attempts: int = 3                 # marketable limit buys per call before giving up
     repeat_calls: bool = True             # a new call on an option already called today (none live)
+    corrections: bool = False             # the teacher names another option for a call: ask an owner
+    fresh_replace: bool = False           # a FRESH call replaces an untouched waiting one on its option
     product: str = "MIS"                  # real orders: MIS (Zerodha squares off at the close) or NRML
     session_from: time = time(8, 55)
     session_until: time = time(15, 45)
@@ -134,6 +146,10 @@ class TraderSettings:
             kw["product"] = get("TE_PRODUCT").strip().upper()
         if get("TE_REPEAT_CALLS"):
             kw["repeat_calls"] = get("TE_REPEAT_CALLS").strip().lower() not in ("off", "0", "false", "no")
+        if get("TE_CORRECTIONS"):
+            kw["corrections"] = tt.onoff(get("TE_CORRECTIONS"))
+        if get("TE_FRESH_REPLACE"):
+            kw["fresh_replace"] = tt.onoff(get("TE_FRESH_REPLACE"))
         if get("TEACHER_OWNER_IDS"):
             kw["owner_ids"] = frozenset(int(x) for x in get("TEACHER_OWNER_IDS").replace(" ", "").split(",") if x)
         return cls(**kw)
@@ -160,6 +176,8 @@ CREATE TABLE IF NOT EXISTS tt_seen(order_id TEXT NOT NULL, mode TEXT NOT NULL, d
   sym TEXT NOT NULL, side TEXT NOT NULL, filled INTEGER NOT NULL, PRIMARY KEY(order_id, mode));
 CREATE TABLE IF NOT EXISTS tt_working(order_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
   sym TEXT NOT NULL, side TEXT NOT NULL, PRIMARY KEY(order_id, mode));
+CREATE TABLE IF NOT EXISTS tt_calls(call_id TEXT NOT NULL, mode TEXT NOT NULL, at TEXT NOT NULL,
+  outcome TEXT NOT NULL, PRIMARY KEY(call_id, mode));
 """
 
 
@@ -204,31 +222,44 @@ class Store:
         self.db.execute("INSERT INTO tt_journal(at,mode,call_id,text) VALUES(?,?,?,?)",
                         (now_ist().isoformat(timespec="seconds"), mode, call_id, text))
 
-    def save(self, mode: str, live: "Live") -> None:
-        """Save the trade; in the same database write, its orders still unsettled (see
-        teacher_broker.MemoryPending) that it now holds - its stop order, or orders it has
-        counted - are settled: a crash can never leave an order both settled and unowned."""
-        t = live.trade
-        ids = sorted({str(i) for i in live.counted} | ({str(live.stop_order)} if live.stop_order else set()))
+    def note_call(self, mode: str, call_id: str, outcome: str) -> None:
+        """Why a call never became a trade (or gave its place away), for the day's report."""
+        self.db.execute("INSERT OR REPLACE INTO tt_calls(call_id,mode,at,outcome) VALUES(?,?,?,?)",
+                        (call_id, mode, now_ist().isoformat(timespec="seconds"), outcome))
+
+    def call_notes(self, mode: str) -> dict:
+        return {r["call_id"]: r["outcome"] for r in
+                self.db.execute("SELECT call_id, outcome FROM tt_calls WHERE mode=?", (mode,))}
+
+    def save(self, mode: str, *lives: "Live") -> None:
+        """Save the trade (several: all or none); in the same database write, its orders still
+        unsettled (see teacher_broker.MemoryPending) that it now holds - its stop order, or orders
+        it has counted - are settled: a crash can never leave an order both settled and unowned."""
         self.db.execute("BEGIN IMMEDIATE")
         try:
-            self.db.execute(
-                "INSERT OR REPLACE INTO tt_trades VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                (live.call_id, mode, live.day.isoformat(), contract_to_json(live.contract),
-                 levels_to_json(live.levels), live.received_at.isoformat(), live.planned_qty,
-                 json.dumps(t.snapshot()), live.stop_order, json.dumps(sorted(live.counted)), live.buy_attempts,
-                 live.sell_rounds, live.stop_moves, live.bought_qty, str(live.buy_value), live.buy_orders,
-                 live.sold_qty, str(live.sell_value), live.sell_orders, None if live.net is None else str(live.net),
-                 live.retry_exit, int(live.needs_recovery), now_ist().isoformat(timespec="seconds")))
-            if ids:
-                self.db.execute(f"UPDATE tt_pending SET resolved=?, how=? WHERE mode=? AND resolved IS NULL AND "
-                                f"order_id IN ({','.join('?' * len(ids))})",
-                                (now_ist().isoformat(timespec="seconds"), f"taken over by {live.call_id}", mode,
-                                 *ids))
+            for live in lives:
+                self._write(mode, live)
             self.db.execute("COMMIT")
         except BaseException:
             self.db.execute("ROLLBACK")
             raise
+
+    def _write(self, mode: str, live: "Live") -> None:
+        t = live.trade
+        ids = sorted({str(i) for i in live.counted} | ({str(live.stop_order)} if live.stop_order else set()))
+        self.db.execute(
+            "INSERT OR REPLACE INTO tt_trades VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (live.call_id, mode, live.day.isoformat(), contract_to_json(live.contract),
+             levels_to_json(live.levels), live.received_at.isoformat(), live.planned_qty,
+             json.dumps(t.snapshot()), live.stop_order, json.dumps(sorted(live.counted)), live.buy_attempts,
+             live.sell_rounds, live.stop_moves, live.bought_qty, str(live.buy_value), live.buy_orders,
+             live.sold_qty, str(live.sell_value), live.sell_orders, None if live.net is None else str(live.net),
+             live.retry_exit, int(live.needs_recovery), now_ist().isoformat(timespec="seconds")))
+        if ids:
+            self.db.execute(f"UPDATE tt_pending SET resolved=?, how=? WHERE mode=? AND resolved IS NULL AND "
+                            f"order_id IN ({','.join('?' * len(ids))})",
+                            (now_ist().isoformat(timespec="seconds"), f"taken over by {live.call_id}", mode,
+                             *ids))
 
     def trades(self, mode: str, day: date) -> list:
         return self.db.execute("SELECT * FROM tt_trades WHERE mode=? AND day=? ORDER BY received_at",
@@ -349,7 +380,7 @@ class Ledger:
         with self._conn() as c:
             return c.execute(
                 "SELECT e.event_id, e.message_id, e.kind AS ekind, e.reply_to, e.receipt_time, e.text,"
-                " i.kind, i.decision, i.reasons, i.call_id,"
+                " i.kind, i.decision, i.reasons, i.call_id, i.fields,"
                 " EXISTS(SELECT 1 FROM te_actions a WHERE a.event_id=e.event_id AND a.action='OBSERVE_ENTRY')"
                 " AS admitted"
                 " FROM te_events e JOIN te_interpretations i ON i.event_id=e.event_id"
@@ -359,6 +390,35 @@ class Ledger:
     def call(self, call_id: str):
         with self._conn() as c:
             return c.execute("SELECT * FROM te_calls WHERE call_id=?", (call_id,)).fetchone()
+
+    def day_calls(self, day: date) -> list:
+        """Every call posted that day, oldest first: {call_id, message_id, at, what, reasons, edited,
+        deleted}. Chatter with a buy word but no option or levels is not a call (owner rule)."""
+        with self._conn() as c:
+            rows = c.execute(
+                "SELECT e.message_id, e.kind AS ekind, e.source_time, e.receipt_time, i.kind, i.decision,"
+                " i.reasons, i.call_id, i.fields FROM te_events e JOIN te_interpretations i ON i.event_id=e.event_id"
+                " WHERE e.channel_id=? AND substr(e.receipt_time,1,10) IN (?,?) ORDER BY e.event_id",
+                (self.channel_id, day.isoformat(), (day - timedelta(days=1)).isoformat())).fetchall()
+        calls: Dict[int, dict] = {}
+        for r in rows:
+            mid, reasons = r["message_id"], json.loads(r["reasons"] or "[]")
+            if mid in calls:
+                calls[mid]["deleted"] |= r["ekind"] == "delete"
+                calls[mid]["edited"] |= "edited_after_receipt" in reasons
+                continue
+            if (r["ekind"] == "delete" or r["kind"] not in ENTRY_KINDS or r["decision"] == "NO_ACTION"
+                    or datetime.fromisoformat(r["source_time"]).astimezone(IST).date() != day):
+                continue
+            f = json.loads(r["fields"] or "{}")
+            low, high = f.get("entry_low"), f.get("entry_high")
+            what = " ".join(str(x) for x in (f.get("underlying"), f.get("strike"), f.get("option_type")) if x)
+            if low:
+                what += f" @{low}" if low == high else f" @{low}-{high}"
+            calls[mid] = {"call_id": r["call_id"] or f"{self.channel_id}:{mid}", "message_id": mid,
+                          "at": datetime.fromisoformat(r["receipt_time"]).astimezone(IST),
+                          "what": what or "unreadable call", "reasons": reasons, "edited": False, "deleted": False}
+        return list(calls.values())
 
     def link(self, message_id: Optional[int]) -> Optional[str]:
         if message_id is None:
@@ -399,6 +459,7 @@ class Live:
     unclear_until: float = 0.0                # real: an unclear buy is looked for in Zerodha's list until then
     unclear_tag: Optional[str] = None         # ... the tag of that order
     version: int = 0                          # +1 at every order action: a Zerodha read from before is stale
+    fix: Optional[dict] = None                # the teacher named another option: see Trader.propose
     last_px: Optional[Decimal] = None         # the last sell-side price seen (bid, else last traded)
     last_px_at: Optional[datetime] = None
     px_saved_at: Optional[datetime] = None
@@ -407,6 +468,17 @@ class Live:
     @property
     def held(self) -> int:
         return self.bought_qty - self.sold_qty
+
+    @property
+    def paused(self) -> bool:
+        """Waiting to buy, but which option the teacher means is an open question: no buy."""
+        return self.fix is not None and self.fix["status"] == "open" and self.trade.state == WAITING
+
+    @property
+    def untouched(self) -> bool:
+        """Waiting to buy with no order ever sent and none pending."""
+        return (self.trade.state == WAITING and not self.buy_attempts and not self.bought_qty
+                and not self.needs_recovery and not self.retry_exit)
 
     def _new_orders(self, fill: Fill) -> int:
         """Executed orders in this fill not already counted for the trade (an order filled in
@@ -438,6 +510,11 @@ class Live:
                 f"Gross P&L on this sale {money(fill.value - entry * fill.qty)} before costs. "
                 f"{self.held} still held.")
 
+    def blocking_text(self) -> str:
+        lv = self.levels
+        return (f"{self.received_at.astimezone(IST):%H:%M} {self.contract.strike} {self.contract.option_type} "
+                f"@{lv.entry_low}, {'waiting' if self.trade.state == WAITING else 'bought'}")
+
     def entry_status(self) -> str:
         # An attempt counter is persisted before submission. It cannot prove rejection.
         if self.needs_recovery or self.trade.end_reason == "buy_order_unclear":
@@ -456,6 +533,9 @@ class Live:
             "stop_hit_before_entry": f"price reached the teacher stop of {money(self.levels.stop)} before entry",
             "teacher_cancel": "the teacher cancelled this call",
             "buy_not_filled": "the buy attempt limit was reached",
+            "replaced_by_fresh_call": "the teacher's fresh call on this option took its place",
+            "contract_corrected": "the teacher corrected the option",
+            "dropped_by_owner": "dropped by the owner after the teacher's correction",
         }.get(reason, reason.replace("_", " "))
         return f"⏭ {self.label()} · Entry watch cancelled: {detail}. {self.entry_status()}"
 
@@ -534,6 +614,8 @@ class Trader:
         self.old_zero: Dict[str, int] = {}        # real: old-day call -> consistent "nothing held" reads so far
         self.unclear_asks: Dict[str, str] = {}    # open question id -> tag of the unclear order (the newest only)
         self.asked_at: Dict[str, float] = {}      # tag -> when the owner was last asked (delivered)
+        self.fix_asks: Dict[str, tuple] = {}      # open correction question id -> (call_id, message id)
+        self.fix_next: Dict[str, float] = {}      # call_id -> earliest time to ask (again)
         self.report_next = 0.0                    # the day's report: earliest next try (if not delivered)
         self.sending_fills: set[int] = set()
         self.delivery = None  # Runtime owns the worker. Inline delivery in standalone replays.
@@ -722,6 +804,9 @@ class Trader:
         elif trade.state == SELLING:
             trade.sell_failed()
             live.retry_exit = live.retry_exit or trade.end_reason or "restart"
+        fix = self.store.get(f"fix_{self.mode}_{live.call_id}")
+        if fix:                               # an unanswered correction still blocks the buy
+            live.fix = json.loads(fix)
         saved = self.store.get(f"px_{self.mode}_{live.call_id}")
         if saved:
             px, _, at = saved.partition("|")
@@ -855,8 +940,13 @@ class Trader:
             if (ev["decision"] == "ENTRY_CANDIDATE" and ev["admitted"]) or repeat:
                 await self.new_call(ev["call_id"], received, age, repeat)
             return
-        call_id = ev["call_id"]
+        call_id = self._current(ev["call_id"])
         live = self.live.get(call_id) if call_id else None
+        if self.s.corrections and live is not None and age <= self.s.max_followup_age_sec:
+            named = self._named_option(ev, reasons, live)
+            if named is not None:
+                await self.propose(live, *named, (ev["text"] or "")[:120])
+                return
         if ev["ekind"] == "edit":
             if live is not None and live.trade.state in ACTIVE and "edited_after_receipt" in reasons:
                 await self.say(f"✏️ The teacher edited the call {live.label()}. Our levels stay as first "
@@ -871,7 +961,7 @@ class Trader:
             return
         intent = classify(ev["kind"], ev["text"])
         text = (ev["text"] or ev["kind"] or "")[:120]
-        tagged_to = self.ledger.link(ev["reply_to"]) if ev["reply_to"] is not None else None
+        tagged_to = self._current(self.ledger.link(ev["reply_to"])) if ev["reply_to"] is not None else None
         if tagged_to is not None and tagged_to in self.live:
             target = self.live[tagged_to]
             if target.trade.state not in ACTIVE:
@@ -896,9 +986,12 @@ class Trader:
             return
         what = f"{row['underlying']} {row['strike']} {row['option_type']}"
         if int(row["revision"]) != 1:
+            self.store.note_call(self.mode, call_id, "edited before we could buy")
             await self.say(f"⏭ Call {what} not traded: the teacher edited it before we could buy.", call_id)
             return
         if age > self.s.max_call_age_sec:
+            self.store.note_call(self.mode, call_id, f"seen {age:.0f}s after it arrived "
+                                                     f"(limit {self.s.max_call_age_sec}s)")
             if received.astimezone(IST).date() == self.day:
                 await self.say(f"⏭ Skipped {what}. Trader picked up the signal {age:.1f}s after receipt "
                                f"(limit {self.s.max_call_age_sec}s). No buy attempted for this call.", call_id)
@@ -906,6 +999,7 @@ class Trader:
                 self.log(f"call {what} seen {int(age)} s late: not traded", call_id)
             return
         if not self.s.trading:
+            self.store.note_call(self.mode, call_id, "trading is switched off")
             await self.say(f"⏸ New call {what}: not traded (TE_TRADING is off).", call_id)
             return
         try:
@@ -917,18 +1011,28 @@ class Trader:
                 row["underlying"], int(row["strike"]), row["option_type"],
                 date.fromisoformat(row["expiry"]) if row["expiry"] else None, self.day)
         except (LookupError, ValueError, KiteError, TypeError) as exc:
+            self.store.note_call(self.mode, call_id, str(exc)[:150])
             await self.say(f"⏭ Call {what} not traded: {exc}", call_id)
             return
         if self.entry_segments is not None and contract.exchange not in self.entry_segments:
+            self.store.note_call(self.mode, call_id, f"live entry checks not passed for {contract.exchange}")
             await self.say(f"⏭ Call {contract.label()} skipped. Live entry checks have not passed "
                            f"for {contract.exchange}.", call_id)
             return
+        if self.s.fresh_replace and row["qualifier"] == "FRESH":
+            if await self._replace_with_fresh(call_id, contract, levels, received):
+                return
         trade, why = self.book.admit(call_id, contract.tradingsymbol, levels, received, expiry=contract.expiry)
         if trade is None:
+            active = [lv for lv in self.live.values() if lv.trade.state in ACTIVE]
+            if why == "already_in_this_option":
+                active = [lv for lv in active if lv.contract.tradingsymbol == contract.tradingsymbol]
+            by = ", ".join(lv.blocking_text() for lv in active)
             detail = {
-                "already_in_this_option": "an earlier entry or position on this option is still active",
-                "max_open_trades": f"all {self.rules.max_open} slots are in use, including waiting entries",
+                "already_in_this_option": f"an earlier entry or position on this option is still active ({by})",
+                "max_open_trades": f"all {self.rules.max_open} slots are in use, including waiting entries ({by})",
             }.get(why, why.replace("_", " "))
+            self.store.note_call(self.mode, call_id, detail)
             await self.say(f"⏭ Call {contract.label()} not traded: {detail}.", call_id)
             return
         live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
@@ -938,21 +1042,224 @@ class Trader:
             await self.say(f"⏭ Call {live.label()} not traded: {trade.end_reason.replace('_', ' ')}.", call_id)
             return
         self.store.save(self.mode, live)
+        await self._announce_watch(live, "Repeat call" if repeat else "Call")
+
+    async def _announce_watch(self, live: Live, head: str) -> None:
+        trade, levels = live.trade, live.levels
         await self.subscribe(live)
         await self.watch_legs(live)
         # The quote/clock path still owns cancellation. Avoid a misleading watch alert
         # when the entry cutoff has already passed or a quote ended the wait during subscribe.
         now = self.clock()
-        if trade.state != WAITING or self.rules.entry_cutoff_reason(now, contract.expiry):
+        if trade.state != WAITING or self.rules.entry_cutoff_reason(now, live.contract.expiry):
             return
         size = (f"{self.rules.lots} lot ({live.planned_qty}), {self.rules.max_entry_lots} if OI favours it,"
                 if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
         if self.rules.strategy == PINNACLE_G_STRETCH3 and self.rules.second_lot:
             size = f"1 lot ({live.planned_qty}), up to 3 with OI, depth and cash,"
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
-        await self.say(f"📥 {'Repeat call' if repeat else 'Call'} {live.label()} T {', '.join(map(str, levels.targets))}"
+        await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
-                       call_id)
+                       live.call_id)
+
+    # ------------------------------------------------------------------ one waiting call for another
+    def _take_place(self, old: Live, call_id: str, contract: Contract, levels: CallLevels,
+                    received: datetime, reason: str):
+        """Give an untouched waiting call's slot to another one: (new Live, None) or (None, why) with
+        the old call as it was. The caller holds old.lock; nothing is awaited here, and both trades
+        are saved in one write, so no crash can leave two watches or none."""
+        if not old.untouched or self.broker is None or self.broker.unsettled(old.contract.tradingsymbol):
+            return None, "an_order_was_already_tried"
+        trade, why = self.book.replace(old.call_id, call_id, contract.tradingsymbol, levels, received,
+                                       expiry=contract.expiry, reason=reason)
+        if trade is None:
+            return None, why
+        live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
+        old.version += 1
+        self.live[call_id] = live
+        self.store.save(self.mode, old, live)
+        return live, None
+
+    async def _replace_with_fresh(self, call_id: str, contract: Contract, levels: CallLevels,
+                                  received: datetime) -> bool:
+        """TE_FRESH_REPLACE: an explicit fresh call takes the place of a call on the same option that
+        is still waiting and was never ordered. False: nothing changed, the usual rules decide."""
+        old = next((lv for lv in self.live.values() if lv.trade.state in ACTIVE
+                    and lv.contract.tradingsymbol == contract.tradingsymbol), None)
+        if old is None or old.levels == levels or not old.untouched:
+            return False
+        async with old.lock:                  # (a buy of the old call may have been under way)
+            live, why = self._take_place(old, call_id, contract, levels, received, "replaced_by_fresh_call")
+        if live is None:
+            self.log(f"fresh call does not replace {old.label()}: {why}", call_id)
+            return False
+        self.store.note_call(self.mode, old.call_id, f"replaced by the fresh call at {received.astimezone(IST):%H:%M}")
+        self.log(f"{old.label()} from {old.received_at.astimezone(IST):%H:%M} gave its place to {call_id}",
+                 old.call_id)
+        await self._announce_watch(live, f"Fresh call (replaces the {old.received_at.astimezone(IST):%H:%M} call "
+                                         f"@{old.levels.entry_low}, never bought)")
+        return True
+
+    def _current(self, call_id: Optional[str]) -> Optional[str]:
+        """The call that carries this one on after a correction (itself when there was none)."""
+        while call_id is not None and f"{call_id}/c" in self.live:
+            call_id = f"{call_id}/c"
+        return call_id
+
+    def _named_option(self, ev, reasons: list, live: Live) -> Optional[tuple]:
+        """(underlying, strike, CE/PE, levels) when this reply or edit names another option than the
+        one the call is on now; None otherwise."""
+        f, c = json.loads(ev["fields"] or "{}"), live.contract
+        if CORRECTION in reasons:
+            named = {(m[0] or c.underlying, m[1], m[2]) for m in f.get("mentions", [])}
+            row = self.ledger.call(ev["call_id"])
+            named -= {(c.underlying, c.strike, c.option_type)}
+            if row is not None and len(named) > 1:
+                named -= {(row["underlying"], row["strike"], row["option_type"])}
+            return (*next(iter(named)), live.levels) if len(named) == 1 else None
+        if ev["ekind"] != "edit" or reasons != ["edited_after_receipt"] or ev["kind"] not in ENTRY_KINDS:
+            return None
+        named = (f.get("underlying"), f.get("strike"), f.get("option_type"))
+        first = self.live.get(ev["call_id"])  # an edit of the levels alone still shows the first option
+        if None in named or any(lv is not None and named == (lv.contract.underlying, lv.contract.strike,
+                                                             lv.contract.option_type) for lv in (live, first)):
+            return None
+        try:
+            return (*named, CallLevels(_d(f["entry_low"]), _d(f["entry_high"]),
+                                       tuple(_d(t) for t in f["targets"]), _d(f["stop"])))
+        except (ValueError, TypeError, KeyError):
+            return None
+
+    def _save_fix(self, live: Live) -> None:
+        self.store.put(f"fix_{self.mode}_{live.call_id}", json.dumps(live.fix))
+
+    async def propose(self, live: Live, underlying: str, strike: int, side: str, levels: CallLevels,
+                      text: str) -> None:
+        """TE_CORRECTIONS: the teacher says this call is about another option. Waiting to buy: the buy
+        is paused (saved, so a restart keeps it) and an owner chooses. Bought, or an order is out:
+        nothing is switched; the owner is told and may exit."""
+        async with live.lock:                 # (a buy under way ends first)
+            state = live.trade.state
+            if state not in ACTIVE:
+                return
+            named = [underlying, int(strike), side]
+            if live.fix is not None and live.fix["option"] == named:
+                return                        # asked or answered already (a reply, then the edit)
+            asked = live.fix
+            live.fix = {"option": named, "levels": levels_to_json(levels), "text": text,
+                        "status": "open" if state == WAITING else "bought", "token": None,
+                        "old_dead": bool(asked and asked["old_dead"]), "new_dead": False}
+            self._save_fix(live)
+        for aid in [a for a, (cid, _) in self.fix_asks.items() if cid == live.call_id]:
+            self.fix_asks.pop(aid)            # an older question can never answer this one
+        if live.paused:
+            await self._ask_fix(live)
+            return
+        ap = None
+        if not any(a.call_id == live.call_id for a in self.approvals.values()):
+            ap = Approval(secrets.token_hex(6), live.call_id, self.clock() + timedelta(seconds=UNTAGGED_ASK_SEC),
+                          False, text)
+            self.approvals[ap.aid] = ap
+        mid = await self.say(f"❓ Teacher: “{text}”. That names {underlying} {strike} {side}, but {live.label()} is "
+                             f"already {'being bought' if state == BUYING else 'bought'}. It is not switched and "
+                             f"carries on by the rules. Exit it?", live.call_id,
+                             buttons=[("Exit now", f"x:{ap.aid}"), ("Keep", f"k:{ap.aid}")] if ap else None)
+        if ap is not None:
+            ap.message_id = mid
+
+    async def _ask_fix(self, live: Live) -> None:
+        """Ask which option to follow. Not delivered, or lost in a restart: asked again."""
+        fix, old = live.fix, live.contract
+        u, strike, side = fix["option"]
+        self.fix_next[live.call_id] = _time.monotonic() + 30
+        try:                                  # watched from now: its own stop may be hit meanwhile
+            contract = await self.instruments.resolve(u, strike, side, old.expiry, self.day)
+            fix["token"] = contract.token
+            if self.feed is not None:
+                await self.feed.subscribe(contract.token)
+        except (LookupError, ValueError, KiteError, TypeError, AttributeError) as exc:
+            self.log(f"{u} {strike} {side} not found yet: {exc}", live.call_id)
+        cutoff = self.rules.early_stop if old.expiry == self.day else self.rules.entry_cutoff
+        until = min(live.received_at.astimezone(IST) + self.rules.entry_wait,
+                    datetime.combine(self.day, cutoff, IST))
+        aid = secrets.token_hex(6)
+        self.fix_asks[aid] = (live.call_id, None)
+        lv = levels_from_json(fix["levels"])
+        mid = await self.say(f"✏️ Teacher: “{fix['text']}”. The call {live.label()} now names {u} {strike} {side} "
+                             f"(entry {lv.entry_low}, SL {lv.stop}). Not bought yet: buying is paused. Which one? "
+                             f"No answer: nothing is bought (the call ends at {until:%H:%M}).", live.call_id,
+                             buttons=[(f"Use {strike} {side}", f"c:{aid}"),
+                                      (f"Keep {old.strike} {old.option_type}", f"o:{aid}"), ("Drop both", f"d:{aid}")])
+        if self.bot is not None and mid is None:
+            self.fix_asks.pop(aid, None)      # not delivered: again in 30 s
+            return
+        if aid in self.fix_asks:
+            self.fix_asks[aid] = (live.call_id, mid)
+
+    def _note_fix_prices(self, token: int, q: Quote) -> None:
+        """While a correction waits for its answer, either option touching the teacher's stop ends
+        that option's call, as it would for any call still waiting to buy."""
+        if q.ltp is None:
+            return
+        for live in self.live.values():
+            if not live.paused:
+                continue
+            fix = live.fix
+            if token == live.contract.token and not fix["old_dead"] and q.ltp <= live.levels.stop:
+                fix["old_dead"] = True
+            elif token == fix["token"] and not fix["new_dead"] and q.ltp <= levels_from_json(fix["levels"]).stop:
+                fix["new_dead"] = True
+            else:
+                continue
+            self._save_fix(live)
+
+    async def _answer_fix(self, kind: str, aid: str, who: str) -> str:
+        call_id, mid = self.fix_asks.pop(aid, (None, None))
+        live = self.live.get(call_id) if call_id else None
+        if live is None or not live.paused:
+            return "This question is closed."
+        u, strike, side = live.fix["option"]
+        contract = None
+        if kind == "c":
+            try:
+                contract = await self.instruments.resolve(u, strike, side, live.contract.expiry, self.day)
+            except (LookupError, ValueError, KiteError, TypeError, AttributeError) as exc:
+                self.log(f"{u} {strike} {side} not found: {exc}", call_id)
+                return "That option could not be looked up. Still paused; asking again."
+        async with live.lock:
+            if not live.paused or [u, strike, side] != live.fix["option"]:
+                return "This question is closed."
+            fix = live.fix
+            fix["status"] = {"c": "used", "o": "kept", "d": "dropped"}[kind]
+            new, said = None, f"{who} dropped both options."
+            if kind == "o":
+                said = f"{who} kept {live.label()}."
+                acts = live.trade.teacher_exit("stop_hit_before_entry") if fix["old_dead"] else []
+            elif kind == "d":
+                acts = live.trade.teacher_exit("dropped_by_owner")
+            else:
+                why = "it touched the teacher's stop meanwhile"
+                if not fix["new_dead"]:
+                    new, why = self._take_place(live, f"{call_id}/c", contract, levels_from_json(fix["levels"]),
+                                                live.received_at, "contract_corrected")
+                said = f"{who} chose {u} {strike} {side}."
+                if new is None:               # the teacher took the old option back either way
+                    said += f" Not watched: {why.replace('_', ' ')}."
+                    self.store.note_call(self.mode, call_id, f"corrected to {strike} {side}, not watched: "
+                                                             f"{why.replace('_', ' ')}")
+                    acts = live.trade.teacher_exit("contract_corrected")
+                else:
+                    self.store.note_call(self.mode, call_id, f"corrected to {strike} {side}")
+                    acts = []
+            self._save_fix(live)
+            await self.execute(live, acts, None)
+        self.log(said, call_id)
+        if self.bot is not None and mid:
+            await self.bot.edit(mid, f"✏️ {said}")
+        if new is not None:
+            await self._announce_watch(new, "Corrected call")
+            await self.unsubscribe_if_unused(live)
+        return said[:190]
 
     # ------------------------------------------------------------------ teacher follow-ups
     async def teacher_instruction(self, live: Live, intent: str, text: str, *, tagged: bool) -> None:
@@ -1022,11 +1329,13 @@ class Trader:
 
     async def on_press(self, data: str, who: str, uid: Optional[int] = None) -> str:
         kind, _, raw = data.partition(":")
-        if not self.allowed(uid, override=kind == "u"):
+        if not self.allowed(uid, override=kind in ("u", "c")):    # (both let new orders go out)
             self.log(f"button {kind} pressed by {who} (Telegram id {uid}): not allowed")
             return (f"Not allowed for this Telegram account (id {uid}). Only the accounts in TEACHER_OWNER_IDS "
                     f"may answer this.")
         self.log(f"button {kind} pressed by {who} (Telegram id {uid})")
+        if kind in ("c", "o", "d"):
+            return await self._answer_fix(kind, raw, who)
         if kind in ("u", "w"):
             tag = self.unclear_asks.get(raw)
             if tag is None or self.broker is None or not hasattr(self.broker, "pending"):
@@ -1091,12 +1400,13 @@ class Trader:
                 return
         if self.broker is None:
             return
+        self._note_fix_prices(token, q)
         for live in list(self.live.values()):
             if live.contract.token == token and live.trade.state in ACTIVE:
                 self._remember_price(live, q)
             if live.contract.token != token or live.trade.state not in (WAITING, OPEN):
                 continue
-            if live.lock.locked() or live.needs_recovery or live.retry_exit:
+            if live.lock.locked() or live.needs_recovery or live.retry_exit or live.paused:
                 continue
             async with live.lock:
                 if self.rules.smarter:       # prices for the whole position (depth), and the OI reading
@@ -1130,6 +1440,10 @@ class Trader:
                         await self.execute(live, live.trade.teacher_exit(live.retry_exit), None)
                 elif live.trade.state in (WAITING, OPEN):
                     await self.execute(live, live.trade.on_quote(Quote(now, None, None, None)), None)
+        asked = {cid for cid, _ in self.fix_asks.values()}
+        for live in [lv for lv in self.live.values() if lv.paused and lv.call_id not in asked]:
+            if self.instruments is not None and _time.monotonic() >= self.fix_next.get(live.call_id, 0.0):
+                await self._ask_fix(live)
         if self.mode == "real" and self.broker is not None and _time.monotonic() - self.last_stop_check >= 5:
             self.last_stop_check = _time.monotonic()
             await self.check_broker_stops()
@@ -2077,13 +2391,60 @@ class Trader:
         return self.store.get(f"unpriced_{self.mode}") == self.day.isoformat()
 
     # ------------------------------------------------------------------ report
+    _READER_WHY = {"target_implausible": "a target is not a possible price",
+                   "stale_signal": "it reached us too late", "expiry_missing": "no expiry",
+                   "outside_entry_window": "posted outside market hours",
+                   "duplicate_contract_open": "repeat of an earlier call on this option",
+                   "entry_via_edit": "it became a call only by an edit"}
+
+    def calls_text(self, day: date, rows: list) -> list:
+        """Every call the teacher posted that day, each once: how many were bought, and what became
+        of the ones that never reached the trade list above."""
+        try:
+            calls = self.ledger.day_calls(day)
+        except (sqlite3.Error, ValueError, AttributeError) as exc:
+            self.log(f"calls of the day unreadable: {type(exc).__name__}")
+            return ["⚠️ The reader's call list could not be read: calls we refused are not shown."]
+        if not calls:
+            return []
+        trades, notes = {r["call_id"]: r for r in rows}, self.store.call_notes(self.mode)
+        bought = watched = 0
+        out, marks = [], []
+        for c in calls:
+            chain = [c["call_id"]]
+            while f"{chain[-1]}/c" in trades:       # carried on by a corrected call
+                chain.append(f"{chain[-1]}/c")
+            seen = [trades[k] for k in chain if k in trades]
+            head = f"• {c['at']:%H:%M} {c['what']}"
+            if any(r["bought_qty"] for r in seen):
+                bought += 1
+            elif seen:
+                watched += 1
+            else:
+                why = notes.get(c["call_id"])
+                if why is None:
+                    held = [self._READER_WHY.get(r, r.replace("_", " ")) for r in c["reasons"]]
+                    why = "held by the reader: " + ", ".join(held) if held else "the trader never saw it"
+                out.append(f"{head}: {why}")
+            if c["deleted"] or c["edited"]:
+                marks.append(f"{head}: {' and '.join(w for w in ('edited', 'deleted') if c[w])} by the teacher later")
+        lines = [f"Calls posted: {len(calls)}. Bought {bought}, watched but not bought {watched}, "
+                 f"never watched {len(out)}."]
+        if out:
+            lines += ["Never watched:", *out]
+        if marks:
+            lines += ["Changed afterwards:", *marks]
+        return lines
+
     def report_text(self, day: date) -> str:
         rows = self.store.trades(self.mode, day)
+        notes = self.store.call_notes(self.mode)
         lines, total, done = [], Decimal(0), 0
         for r in rows:
             snap = json.loads(r["snap"])
             c = contract_from_json(r["contract"])
-            what = f"{c.underlying} {c.strike} {c.option_type}"
+            at = datetime.fromisoformat(r["received_at"]).astimezone(IST)
+            what = f"{at:%H:%M} {c.underlying} {c.strike} {c.option_type}"
             if r["net"] is not None:
                 done += 1
                 total += _d(r["net"])
@@ -2096,7 +2457,10 @@ class Trader:
             else:
                 reason = snap.get("end_reason") or snap.get("state") or ""
                 detail = {"index_ran_without_oi": "index move without OI confirmation",
-                          "expiry_day_stop": "expiry entry cutoff"}.get(reason, reason.replace("_", " "))
+                          "expiry_day_stop": "expiry entry cutoff",
+                          "entry_wait_over": "price never came into range in time"}.get(reason, reason.replace("_", " "))
+                if reason in ("replaced_by_fresh_call", "contract_corrected"):
+                    detail = notes.get(r["call_id"], detail)
                 status = "Skipped · " if snap.get("state") == CANCELLED and not r["buy_attempts"] else ""
                 lines.append(f"• {what}: {status}{detail}")
         head = f"📊 {day:%d %b}: {done} trade{'s' if done != 1 else ''}, net {money(total)}"
@@ -2104,12 +2468,27 @@ class Trader:
             head += f", wallet {money(self.wallet())}"
             if aside := self.store.get("paper_aside"):
                 head += f", paper surplus set aside to date {money(aside)}"
-        return head + ("\n" + "\n".join(lines) if lines else "\nNo calls traded.")
+        return "\n".join([head, *(lines or ["No calls traded."]), *self.calls_text(day, rows)])
 
     async def report(self, day: date) -> bool:
-        """Send the day's report; True once Telegram confirmed it (or there is no group to send to)."""
-        mid = await self.say(self.report_text(day), confirmed=True)
-        return self.bot is None or mid is not None
+        """Send the day's report; True once Telegram confirmed it (or there is no group to send to).
+        A long one goes in parts (Telegram cuts a message at 4,096 characters), and a part already
+        confirmed is not sent again when a later one has to be retried."""
+        parts = [""]
+        for line in self.report_text(day).split("\n"):
+            if len(parts[-1]) + len(line) > 3500:
+                parts.append("")
+            parts[-1] += ("\n" if parts[-1] else "") + line
+        key = f"report_parts_{self.mode}"
+        sent_day, _, n = (self.store.get(key) or "").partition("|")
+        sent = int(n) if sent_day == day.isoformat() else 0
+        for i, text in enumerate(parts):
+            if i < sent:
+                continue
+            if await self.say(text, confirmed=True) is None and self.bot is not None:
+                return False
+            self.store.put(key, f"{day.isoformat()}|{i + 1}")
+        return True
 
 
 # =============================================================================== running
@@ -2384,6 +2763,7 @@ def status_text(settings: TraderSettings) -> str:
     store = Store(TRADER_DB)
     trader = Trader.__new__(Trader)
     trader.store, trader.mode, trader.s = store, settings.mode, settings
+    trader.ledger, trader.log = Ledger(LEDGER_DB, settings.channel_id), lambda *a: None
     return f"mode {settings.mode}\n" + Trader.report_text(trader, now_ist().date())
 
 
@@ -2396,6 +2776,9 @@ async def check(settings: TraderSettings) -> int:
           + (f", up to {rules.max_entry_lots} with OI, depth and cash, give-back check from {money(rules.giveback_arm)}"
              if rules.smarter and rules.second_lot else ""))
     print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}")
+    on = lambda flag: "on" if flag else "off"
+    print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'off'))} (reader), "
+          f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}")
     if settings.mode == "paper":
         print(f"paper starting balance: {money(settings.paper_wallet)}")
     try:

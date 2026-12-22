@@ -122,6 +122,7 @@ class ParsedMessage:
     unknown_words: tuple[str, ...] = ()
     implicit_buy: bool = False            # a full call that never says BUY
     stop_unlabeled: bool = False          # stop read from a bare number alone on the last line
+    targets_posted: tuple[Decimal, ...] = ()   # as posted, when a merged later target was split
     parser_version: str = PARSER_VERSION
 
     @property
@@ -144,6 +145,7 @@ class ParsedMessage:
             "mentions": [[m.underlying, m.strike, m.option_type] for m in self.mentions],
             "unknown_words": list(self.unknown_words), "implicit_buy": self.implicit_buy,
             "stop_unlabeled": self.stop_unlabeled,
+            **({"targets_posted": [str(t) for t in self.targets_posted]} if self.targets_posted else {}),
             "parser_version": self.parser_version,
         }
 
@@ -310,8 +312,9 @@ class _Scan:
         return section, label
 
 
-def parse_message(text: str, trading_day: date) -> ParsedMessage:
-    """Interpret one post. trading_day resolves an expiry written without a year."""
+def parse_message(text: str, trading_day: date, *, repair_targets: bool = False) -> ParsedMessage:
+    """Interpret one post. trading_day resolves an expiry written without a year.
+    repair_targets: split one merged later target ("33,4060+") when only one reading fits."""
     scan = _Scan()
     scan.run(normalize(text))
     mentions = tuple(_mentions(scan))
@@ -320,7 +323,7 @@ def parse_message(text: str, trading_day: date) -> ParsedMessage:
     if scan.buy and (scan.sell or scan.exit or scan.cancel or scan.wait or scan.stop_change):
         return ParsedMessage(UNCLEAR, ("mixed_instruction",), mentions=mentions, unknown_words=unknown)
     if scan.buy:
-        return _entry(scan, trading_day, mentions, unknown)
+        return _entry(scan, trading_day, mentions, unknown, repair_targets=repair_targets)
     if scan.exit or scan.sell:
         return ParsedMessage(EXIT, (), mentions=mentions, unknown_words=unknown)
     if scan.cancel:
@@ -332,7 +335,7 @@ def parse_message(text: str, trading_day: date) -> ParsedMessage:
         # contract and an introduced price are present; the observer's policy
         # decides whether such a call may be admitted.
         if scan.contracts and scan.price_labeled and not (scan.stop_change or scan.wait):
-            return _entry(scan, trading_day, mentions, unknown, implicit_buy=True)
+            return _entry(scan, trading_day, mentions, unknown, implicit_buy=True, repair_targets=repair_targets)
         return ParsedMessage(UNCLEAR, ("levels_without_buy",), mentions=mentions, unknown_words=unknown)
     if scan.stop_change or scan.sl_keywords:
         return ParsedMessage(STOP_CHANGE, (), mentions=mentions, unknown_words=unknown)
@@ -359,7 +362,60 @@ def _mentions(scan: _Scan):
             yield c
 
 
-def _entry(scan: _Scan, trading_day: date, mentions, unknown, implicit_buy: bool = False) -> ParsedMessage:
+def corrected_contract(text: str, underlying: str, strike: int, option_type: str) -> ContractRef | None:
+    """The option a reply to a call says it really is ("This trade is 25350 PE"), or None.
+
+    Only a bare naming counts: one contract other than the call's own, on the same index, on a
+    real strike, with no price, target, stop, progress or trade word. The call's own strike may
+    be repeated ("not 25400 PE, 25350 PE")."""
+    scan = _Scan()
+    scan.run(normalize(text))
+    if (scan.buy or scan.sell or scan.exit or scan.cancel or scan.stop_change or scan.wait or scan.update_words
+            or scan.price_labeled or scan.price_unlabeled or scan.price_unsupported or scan.targets
+            or scan.target_keywords or scan.labels or scan.sl_keywords or scan.dates or scan.expiry_words
+            or scan.loose_option_types or any(n != strike for n in scan.stray)):
+        return None
+    named = {ContractRef(m.underlying or underlying, m.strike, m.option_type) for m in _mentions(scan)}
+    if any(u != underlying for u in scan.loose_underlyings):
+        return None
+    named.discard(ContractRef(underlying, strike, option_type))
+    if len(named) != 1:
+        return None
+    ref = next(iter(named))
+    if ref.underlying != underlying or ref.strike % STRIKE_STEP[underlying]:
+        return None
+    return ref
+
+
+def _split_merged(targets: tuple[Decimal, ...], entry_high: Decimal) -> tuple[int, tuple[Decimal, ...]] | None:
+    """(index, parts) of one later target posted without its separator, or None.
+
+    T1 decides the trade, so it must be a separate, valid number and is never repaired. The
+    merged number must have exactly one reading as two or three rising targets that all pass
+    the usual limits; two possible readings, or none, stay held."""
+    limit = entry_high * TARGET_MAX_MULTIPLE
+    bad = [i for i, t in enumerate(targets) if t > limit]
+    if len(bad) != 1 or bad[0] == 0 or targets[0] <= entry_high:
+        return None
+    i, raw = bad[0], str(targets[bad[0]])
+    if not raw.isdigit():
+        return None
+    cuts = [(a,) for a in range(1, len(raw))]
+    cuts += [(a, b) for a in range(1, len(raw)) for b in range(a + 1, len(raw))]
+    readings = []
+    for cut in cuts:
+        parts = [raw[a:b] for a, b in zip((0, *cut), (*cut, len(raw)))]
+        if any(p.startswith("0") for p in parts):
+            continue
+        numbers = tuple(Decimal(p) for p in parts)
+        whole = (*targets[:i], *numbers, *targets[i + 1:])
+        if whole[-1] <= limit and all(a < b for a, b in zip(whole, whole[1:])):
+            readings.append(numbers)
+    return (i, readings[0]) if len(readings) == 1 else None
+
+
+def _entry(scan: _Scan, trading_day: date, mentions, unknown, implicit_buy: bool = False,
+           repair_targets: bool = False) -> ParsedMessage:
     reasons: list[str] = []
     add = reasons.append
 
@@ -444,6 +500,14 @@ def _entry(scan: _Scan, trading_day: date, mentions, unknown, implicit_buy: bool
             targets = targets[:-1]
         else:
             add("stop_ambiguous_unlabeled")
+    targets_posted: tuple[Decimal, ...] = ()
+    if repair_targets and high is not None and len(targets) >= 2 and not scan.labels:
+        split = _split_merged(targets, high)
+        if split is not None:
+            i, parts = split
+            targets_posted = targets
+            kept[i:i + 1] = [(p, kept[i][1] and p == parts[-1], None) for p in parts]
+            targets = tuple(t[0] for t in kept)
     targets_open = tuple(t[1] for t in kept)
     if not targets:
         add("targets_missing")
@@ -494,6 +558,7 @@ def _entry(scan: _Scan, trading_day: date, mentions, unknown, implicit_buy: bool
         strike=strike, option_type=option_type, expiry=expiry, entry_low=low, entry_high=high,
         targets=targets, targets_open=targets_open, stop=stop, mentions=mentions,
         unknown_words=unknown, implicit_buy=implicit_buy, stop_unlabeled=stop_unlabeled,
+        targets_posted=targets_posted,
     )
 
 

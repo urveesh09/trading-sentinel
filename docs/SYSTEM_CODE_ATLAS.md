@@ -3014,7 +3014,7 @@ Engine dependencies: `teacher_trade`
 
 Teacher Execution, phase 2: observe-only call ledger. Takes channel events (new post, edit, delete), interprets each with teacher_parser, links follow-ups to calls and records everything in a durable SQLite ledger. Its only output is an interpretation per event and, for a complete and admissible entry, one OBSERVE_ENTRY row per call revision. It has no broker access and places no orders; nothing here imports broker code. Guarantees (tested in tests/test_teacher_execution.py): - the same delivery processed twice changes nothing the second time; - commentary, updates, exits and noise never create an entry action; - an edit, a re-entry, a stale or out-of-window post, an ambiguous reference or a
 
-Top-level declarations: `TeacherPolicy` (line 101), `ChannelEvent` (line 126), `Outcome` (line 151), `_sha` (line 161), `_uniq` (line 165), `TeacherObserver` (line 169), `event_from_json` (line 451), `replay` (line 463), `main` (line 492)
+Top-level declarations: `TeacherPolicy` (line 102), `ChannelEvent` (line 128), `Outcome` (line 153), `_sha` (line 163), `_uniq` (line 167), `TeacherObserver` (line 171), `event_from_json` (line 467), `replay` (line 479), `main` (line 508)
 
 Engine dependencies: `teacher_parser`
 
@@ -3032,7 +3032,7 @@ Engine dependencies: `teacher_trade`
 
 Teacher Execution, phase 2: read one channel post into explicit fields. Pure and deterministic: text and trading day in, ParsedMessage out. No I/O, no clock, no broker and no AI. Design rule: a post becomes a complete entry only when every field is explicit and consistent and every word in it is accounted for. Anything else carries a reason and is held, never guessed. See docs/teacher-execution/README.md for the contract this implements.
 
-Top-level declarations: `ContractRef` (line 97), `ParsedMessage` (line 108), `_s` (line 151), `normalize` (line 155), `_num` (line 179), `_Scan` (line 186), `parse_message` (line 313), `_mentions` (line 353), `_entry` (line 362), `_resolve_expiry` (line 500)
+Top-level declarations: `ContractRef` (line 97), `ParsedMessage` (line 108), `_s` (line 153), `normalize` (line 157), `_num` (line 181), `_Scan` (line 188), `parse_message` (line 315), `_mentions` (line 356), `corrected_contract` (line 365), `_split_merged` (line 390), `_entry` (line 417), `_resolve_expiry` (line 565)
 
 ## `python-engine/teacher_service.py`
 
@@ -3048,7 +3048,7 @@ Related tests: `python-engine/tests/test_teacher_service.py`
 
 Teacher Execution: Telegram Bot API listener (observe only). Feeds posts from ONE chat into teacher_observer and, when asked, replies to each post with how it was read. It never places an order and imports no broker code. It uses its own bot token (TEACHER_BOT_TOKEN), separate from the partner bot, so the two getUpdates consumers never steal each other's updates. The token is read from the environment or python-engine/.env and is never printed. A bot sees a group's messages only when it is an admin there (or privacy mode is off), and a channel's posts only when it is a channel admin. That suits a test chat the owner controls. Reading the teacher's channel without a bot admitted there needs a
 
-Top-level declarations: `log` (line 44), `read_setting` (line 48), `TelegramError` (line 64), `update_to_event` (line 71), `_price` (line 99), `describe` (line 103), `Listener` (line 127), `discover` (line 200), `main` (line 219)
+Top-level declarations: `log` (line 44), `onoff` (line 48), `read_setting` (line 57), `TelegramError` (line 73), `update_to_event` (line 80), `_price` (line 108), `describe` (line 112), `Listener` (line 141), `discover` (line 214), `main` (line 233)
 
 Engine dependencies: `teacher_parser`
 
@@ -3064,13 +3064,13 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 81), `_print_line` (line 85), `TraderSettings` (line 94), `contract_to_json` (line 166), `contract_from_json` (line 172), `levels_to_json` (line 178), `levels_from_json` (line 183), `Store` (line 188), `StorePending` (line 256), `Ledger` (line 333), `Live` (line 374), `Approval` (line 485), `classify` (line 494), `money` (line 509), `Trader` (line 516), `Delivery` (line 2116), `inspect_account` (line 2191), `Runtime` (line 2220), `status_text` (line 2383), `check` (line 2390), `main` (line 2441)
+Top-level declarations: `now_ist` (line 91), `_print_line` (line 95), `TraderSettings` (line 104), `contract_to_json` (line 184), `contract_from_json` (line 190), `levels_to_json` (line 196), `levels_from_json` (line 201), `Store` (line 206), `StorePending` (line 287), `Ledger` (line 364), `Live` (line 434), `Approval` (line 565), `classify` (line 574), `money` (line 589), `Trader` (line 596), `Delivery` (line 2495), `inspect_account` (line 2570), `Runtime` (line 2599), `status_text` (line 2762), `check` (line 2770), `main` (line 2824)
 
-Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_oi`, `teacher_parser`, `teacher_trade`, `teacher_userclient`
+Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_trade`, `teacher_userclient`
 
 Related tests: `python-engine/tests/test_teacher_trader.py`
 
-Declared tables: `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_seen`, `tt_trades`, `tt_working`
+Declared tables: `tt_calls`, `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_seen`, `tt_trades`, `tt_working`
 
 ## `python-engine/teacher_userclient.py`
 

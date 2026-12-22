@@ -30,7 +30,7 @@ from datetime import date, datetime, time, timedelta, timezone
 
 from teacher_parser import (
     ENTRY_KINDS, EXIT, CANCEL, STOP_CHANGE, UNCLEAR, UPDATE, NOISE, REENTRY,
-    ContractRef, ParsedMessage, parse_message,
+    ContractRef, ParsedMessage, corrected_contract, parse_message,
 )
 
 IST = timezone(timedelta(hours=5, minutes=30))  # India has no daylight saving
@@ -94,6 +94,7 @@ CREATE TABLE IF NOT EXISTS te_anomalies(
 
 
 EXPIRY_EXPLICIT = "explicit"    # only a date written in the post
+CORRECTION = "contract_correction"   # a direct reply to a call naming a different option
 EXPIRY_NEAREST = "nearest"      # no date written: the nearest listed expiry, resolved at order time
 
 
@@ -115,6 +116,7 @@ class TeacherPolicy:
     max_clock_skew_sec: float = 5.0
     entry_window: tuple[time, time] | None = (time(9, 15), time(15, 30))  # None: any time (testing)
     allowed_authors: frozenset[str] | None = None   # None: the channel alone identifies the source
+    repair_targets: bool = False                     # split one merged later target (TE_REPAIR_TARGETS)
     store_text: bool = False                         # keep only a hash unless told otherwise
 
     def __post_init__(self) -> None:
@@ -260,7 +262,11 @@ class TeacherObserver:
 
     def _post(self, db, ev: ChannelEvent, event_id: int, via_edit: bool) -> Outcome:
         day = ev.source_time.astimezone(IST).date()
-        parsed = parse_message(ev.text, day)
+        parsed = parse_message(ev.text, day, repair_targets=self.policy.repair_targets)
+        corrected = self._corrects(db, ev, day)
+        if corrected is not None:
+            self._set_link(db, ev.message_id, corrected)
+            return Outcome(PROCESSED, HOLD, parsed.kind, (CORRECTION,), corrected, parsed=parsed)
         if self._owner_ignores(parsed):
             call_id, _ = self._resolve_link(db, ev.reply_to, parsed.mentions, day)
             if call_id:
@@ -276,6 +282,16 @@ class TeacherObserver:
         reasons = [*parsed.reasons, *([_HOLD_REASON[parsed.kind]] if parsed.kind in _HOLD_REASON else []),
                    *link_reasons]
         return Outcome(PROCESSED, HOLD, parsed.kind, _uniq(reasons), call_id, parsed=parsed)
+
+    def _corrects(self, db, ev: ChannelEvent, day: date) -> str | None:
+        """The call this direct reply corrects to another option. Recorded only: the trader asks an
+        owner before anything changes, and the call's own row keeps what was posted."""
+        call = self._origin_call(db, ev.reply_to) if ev.reply_to is not None else None
+        if (call is None or call["status"] == CALL_SOURCE_DELETED or call["trading_day"] != day.isoformat()
+                or call["underlying"] is None or call["strike"] is None):
+            return None
+        ref = corrected_contract(ev.text, call["underlying"], call["strike"], call["option_type"])
+        return call["call_id"] if ref is not None else None
 
     def _admissible_reasons(self, parsed: ParsedMessage) -> list[str]:
         """Parser reasons after the owner's expiry and implicit-buy settings."""
@@ -342,7 +358,7 @@ class TeacherObserver:
 
     def _edit_call(self, db, ev, event_id, call) -> Outcome:
         day = date.fromisoformat(call["trading_day"])
-        parsed = parse_message(ev.text, day)
+        parsed = parse_message(ev.text, day, repair_targets=self.policy.repair_targets)
         if parsed.kind in ENTRY_KINDS and self._call_values(parsed) == self._row_values(call):
             return Outcome(PROCESSED, NO_ACTION, parsed.kind, ("edit_no_change",), call["call_id"], parsed=parsed)
         reasons = ["edited_after_receipt"]

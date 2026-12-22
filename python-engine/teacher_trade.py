@@ -639,6 +639,31 @@ class TeacherBook:
         self.trades[key] = (contract, trade)
         return trade, None
 
+    def replace(self, old_key, key, contract, levels: CallLevels, received_at: datetime, *, expiry: date,
+                reason: str):
+        """A new call takes the place of one still waiting to buy, in one step: the old one is
+        cancelled only when the new one is admitted, and its slot is the one used. Returns
+        (trade, None), or (None, why) with the old call untouched. The caller has checked that no
+        order of the old call was ever sent."""
+        if key in self.trades:
+            return None, "already_traded"
+        if self.stopped_for_the_day:
+            return None, "day_loss_limit"
+        old = self.trades[old_key][1] if old_key in self.trades else None
+        if old is None or old.state != WAITING:
+            return None, "not_waiting"
+        live = [c for k, (c, t) in self.trades.items() if t.state in ACTIVE and k != old_key]
+        if contract in live:
+            return None, "already_in_this_option"
+        if len(live) >= self.rules.max_open:
+            return None, "max_open_trades"
+        trade = TeacherTrade(levels, self.rules, received_at, expiry=expiry)
+        if trade.state != WAITING:
+            return None, trade.end_reason
+        old.stop_waiting(reason)
+        self.trades[key] = (contract, trade)
+        return trade, None
+
     def restore(self, key, contract, trade: "TeacherTrade", net_rupees=None) -> None:
         """Put back one of today's trades after a restart (with its result if it has one).
         Restore closed trades in the order they closed, so the loss limit latches as it did."""
