@@ -45,6 +45,15 @@ def log(msg: str) -> None:
     print(f"{datetime.now().strftime('%H:%M:%S')} {msg}", flush=True)
 
 
+def onoff(text) -> bool:
+    raw = str(text).strip().lower()
+    if raw in ("1", "on", "yes", "true"):
+        return True
+    if raw in ("0", "off", "no", "false"):
+        return False
+    raise ValueError(f"expected on or off, got {text!r}")
+
+
 def read_setting(name: str) -> str | None:
     """Environment first, then python-engine/.env, then the repo .env."""
     if os.environ.get(name):
@@ -113,8 +122,13 @@ def describe(outcome: to.Outcome) -> str | None:
         expiry = p.expiry.isoformat() if p.expiry else "nearest"
         call = (f"BUY {p.underlying or '?'} {p.strike} {p.option_type} @ {entry}\n"
                 f"Targets {targets} | SL {_price(p.stop)} | expiry {expiry}")
+        if p.targets_posted:
+            call += f"\nTargets posted as {', '.join(_price(t) for t in p.targets_posted)}: read with the missing comma"
     if outcome.decision == to.ENTRY_CANDIDATE:
         return f"✅ WOULD ENTER (observe only, no order)\n{call}"
+    if outcome.decision == to.HOLD and outcome.reasons == (to.CORRECTION,):
+        named = " / ".join(f"{m.strike} {m.option_type}" for m in p.mentions)
+        return f"✏️ The teacher's reply to call {outcome.call_id.split(':')[-1]} names {named}"
     if outcome.decision == to.HOLD:
         head = f"⏸ HELD - {(outcome.kind or 'message').lower().replace('_', ' ')}"
         return "\n".join(x for x in (head, call, f"Why: {why}" if why else "") if x)

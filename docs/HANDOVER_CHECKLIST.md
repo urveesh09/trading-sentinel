@@ -1,4 +1,6 @@
 <!-- CQ01 -->
+
+- [ ] Teacher instruction handling and the NIFTY trail (22 Dec) are on by default, approved by the owner for paper. Observe new paper days and compare the old trail in the daily report.
 ## CQ01 short check (2026-12-15, Dev only; not deployed)
 
 - [x] `partner_check_short.py` + wiring; flag `PARTNER_WATCH_CHECK_SHORT_ENABLED` (default True); "more" gives the full check.

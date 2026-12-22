@@ -1,3 +1,7 @@
+## Teacher Execution | Instruction handling | 22 December 2026
+
+Branch claude/teacher-instructions, approved for release on 22 December. It adds the NIFTY trail (TE_T1_LOCK), merged later targets (TE_REPAIR_TARGETS), owner-confirmed option corrections (TE_CORRECTIONS), fresh calls taking an untouched watch (TE_FRESH_REPLACE), all on by default, and a daily report covering every posted call. See the system guide for behavior and the active plan for verification.
+
 ## Teacher Execution | Pinnacle-G | 20 December 2026
 
 Pinnacle-G (`pinnacle_g`) implements the saved three improvements on top of G-safe-Smarter. Paper and real use the same entry and sizing logic before the broker. Mode remains independently selected by `TE_MODE`. No database migration. The production release target is paper.
