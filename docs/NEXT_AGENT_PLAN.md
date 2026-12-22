@@ -1,3 +1,16 @@
+## Teacher Execution instruction handling | 22 December 2026
+
+The 22 December audit found four instruction failures. A missing separator in a later target held a valid call, a reply naming the right option was read as chatter, an untouched watch blocked an explicit fresh call, and the closing report left out calls. Base 8c38d9c3, Dev worktree only. Files are teacher_parser, teacher_observer, teacher_trade, teacher_trader, teacher_userclient, teacher_telegram and their tests.
+
+- TE_REPAIR_TARGETS, default off. Split one merged later target only when T1 is separate and valid and exactly one split into two or three rising values passes the existing limits. Never repair T1, entry, stop, strike, side or expiry.
+- TE_CORRECTIONS, default off. A direct reply to a call (or an edit of it) naming a different strike or side pauses an unbought watch and asks an owner to use the new option, keep the old one or drop both. No answer means no buy. Never switch a submitted, unclear or filled order. Keep the original receipt time, so the entry window is not extended. Survive a restart.
+- TE_FRESH_REPLACE, default off. An explicit FRESH call with changed levels on the exact option replaces a watch with no buy attempt, holding, unclear order or pending exit. Slot change and both saves are atomic. A refused replacement leaves the old watch in place.
+- Reporting, always on. Account for every new call of the day once, with its final outcome, the blocking call, and later edits or deletion. Additive table tt_calls, no change to existing tables.
+
+Acceptance. With all three settings off, replay must equal the deployed control trade for trade on 22 December and the 20 earlier sessions at three clocks. With each on, the runtime code must reproduce the audit's isolated research result, or the difference must be explained. Judge full-day results, all combinations, and owner answer delays of 0 to 300 seconds. Test races, restart at each stage, double delivery, expiry, refusal and the simulated Zerodha broker. These are seen dates, so no result here proves profitability.
+
+Rollout needs the owner's word. Release through GitHub with the settings off, then enable per setting. Rollback is turning the setting off and restarting while flat. AI fallback parsing, trend continuation and later expiry entries are outside this slice.
+
 ## Teacher Execution entry cutoffs | 21 December 2026
 
 An expiry entry cutoff was also selling positions at or above entry. Make the contract expiry and ordinary entry cutoffs apply to waiting buys alone in teacher_trade.py. Recheck the clock in teacher_trader.py if broker checks span the boundary. Preserve protection, OI exits, trailing, manual exits, sizing and recovery of actual fills. Keep the separate 15:15 intraday safety exit as in the hold-only comparison. Test both entry boundaries, profit and recovery through par, ordinary exits and simulated broker orders. Run the Teacher suite and refresh the atlas. No schema or credential changes. Promote via GitHub while flat, verify the running trader and roll back by GitHub revert and trader restart. Fresh session evidence remains outstanding.
