@@ -337,6 +337,14 @@ def sized(q: "Quote", qty: int) -> "Quote":
                  depth_price(q.asks, qty) if q.asks else q.ask, q.oi, q.bids, q.asks)
 
 
+def offered(q: "Quote", limit: Decimal) -> Optional[int]:
+    """How many units the shown offers hold at or below a buy limit (None without depth). The average
+    price of a larger order can be inside the limit while part of it is offered only above it."""
+    if not q.asks:
+        return None
+    return sum(int(n) for n, p in q.asks if n and p and n > 0 and 0 < p <= limit)
+
+
 def _price(value) -> Optional[Decimal]:
     if value is None:
         return None

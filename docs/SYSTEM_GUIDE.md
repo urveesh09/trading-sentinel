@@ -1,3 +1,16 @@
+## Teacher Execution real orders | 22 December 2026
+
+Real mode only, unless noted. No settings and no migration.
+
+- **Prices.** The feed never waits for an order. Each trade queues its own prices and handles them in order with their arrival times. While a call waits to buy, only the newest price can start a buy, but an older one at the teacher's stop still cancels it. Several stop moves in the queue are sent to Zerodha once, at the last level.
+- **Buying.** One buy at a time. After the account checks the trader looks again at the newest price, the offers, the day's result and any exit request. If something changed, nothing is sent, no attempt is counted and the next price decides again.
+- **Account checks.** Two reads at least 1 s apart must show the option free. The first may be the routine 5 s read if it is at most 10 s old. It also runs before the first call of the day.
+- **Size (paper too).** Two or three lots need that many units offered at or below the limit. Paper fills only those units.
+- **Request limit.** Reads and orders are each kept to 8 a second (Zerodha allows 10). A request refused for the limit is sent again after a second, at most twice. A stop order is never cancelled because a move was refused for the limit.
+- **Kite login.** If Zerodha refuses the login or the feed is down, the trader looks every 15 s for a newer one saved by Sentinel and takes it over without a restart. If there is none, the group is asked to log in again.
+- **Refusals.** When a call ends with no fill, the notice gives Zerodha's reason.
+- **Errors.** An unexpected error during an order leaves the trade as a restart would find it, so Zerodha is read before anything else is done. Closing the session waits up to 30 s for orders under way.
+
 ## Teacher Execution NIFTY trail | 22 December 2026
 
 TE_T1_LOCK, on unless set to off for pinnacle_g_stretch3 and off for the other strategies. It applies to NIFTY options only. SENSEX keeps the trail of 10% of D (first target less fill).

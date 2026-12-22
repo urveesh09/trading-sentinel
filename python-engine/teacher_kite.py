@@ -23,6 +23,7 @@ import json
 import math
 import struct
 import subprocess
+from collections import deque
 from dataclasses import dataclass
 from datetime import date, datetime
 from decimal import Decimal
@@ -131,6 +132,30 @@ def latest_state(history: list) -> dict:
         return history[-1]
 
 
+class Pace:
+    """Zerodha answers at most 10 reads and 10 orders a second and refuses the rest (HTTP 429). A buy
+    with its stop order, next to the 5 s check, asks for more than that. So requests queue here, in
+    order, a little under the limit (Sentinel uses the same login). A refused one was never
+    processed and is sent again after a second, orders too."""
+
+    def __init__(self, per_second: int = 8, tries: int = 3):
+        self.n, self.tries, self.sent, self.lock = per_second, tries, deque(maxlen=per_second), asyncio.Lock()
+
+    async def run(self, send):
+        for left in range(self.tries - 1, -1, -1):
+            async with self.lock:
+                now = asyncio.get_running_loop().time
+                if len(self.sent) == self.n and now() - self.sent[0] < 1.05:
+                    await asyncio.sleep(1.05 - (now() - self.sent[0]))
+                self.sent.append(now())
+            try:
+                return await send()
+            except KiteError as exc:
+                if exc.status != 429 or not left:
+                    raise
+            await asyncio.sleep(1.0)
+
+
 class KiteRest:
     def __init__(self, cfg: KiteConfig, *, read_http: Optional[httpx.AsyncClient] = None,
                  order_http: Optional[httpx.AsyncClient] = None, require_proxy: bool = True):
@@ -146,6 +171,15 @@ class KiteRest:
         if self.orders_http is not None:
             self.orders_http.headers.update(headers)
         self.require_proxy = require_proxy
+        self.read_pace, self.order_pace = Pace(), Pace()
+        self.denied = False              # Zerodha no longer accepts this login (see renew)
+
+    def renew(self, cfg: KiteConfig) -> None:
+        """A newer login of the same day, taken over in place: nothing under way is interrupted."""
+        for http in (self.read, self.orders_http):
+            if http is not None:
+                http.headers["Authorization"] = f"token {cfg.api_key}:{cfg.access_token}"
+        self.denied = False
 
     async def close(self) -> None:
         await self.read.aclose()
@@ -160,11 +194,15 @@ class KiteRest:
             body = {}
         etype = str(body.get("error_type") or "")
         msg = str(body.get("message") or f"HTTP {resp.status_code}")[:300]
-        ambiguous = resp.status_code >= 500 or etype == "NetworkException"
+        ambiguous = resp.status_code >= 500 or (etype == "NetworkException" and resp.status_code != 429)
         return KiteError(msg, certainty="AMBIGUOUS" if ambiguous else "REJECTED",
                          status=resp.status_code, error_type=etype)
 
     async def _call(self, http: httpx.AsyncClient, method: str, path: str, *, data=None, raw=False):
+        pace = self.read_pace if method == "GET" else self.order_pace
+        return await pace.run(lambda: self._send(http, method, path, data=data, raw=raw))
+
+    async def _send(self, http: httpx.AsyncClient, method: str, path: str, *, data=None, raw=False):
         try:
             resp = await http.request(method, path, data=data)
         except (httpx.ConnectError, httpx.ConnectTimeout, httpx.ProxyError) as exc:
@@ -172,7 +210,10 @@ class KiteRest:
         except httpx.HTTPError as exc:
             raise KiteError(f"no answer from Kite ({type(exc).__name__})", certainty="AMBIGUOUS") from None
         if resp.status_code != 200:
-            raise self._fail(resp)
+            exc = self._fail(resp)
+            if exc.error_type == "TokenException":
+                self.denied = True
+            raise exc
         if raw:
             return resp.text
         try:

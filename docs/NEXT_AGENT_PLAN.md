@@ -1,3 +1,17 @@
+## Teacher Execution real orders | 22 December 2026
+
+Problem. In real mode the price feed waited for every order, so other trades got no prices for seconds and queued prices were stamped as new. A buy spent about 2.1 s on account checks. Larger orders were judged on the average offer, although a limit order fills nothing above its limit. An audit of the real path found two more faults: requests were not paced against Zerodha's limit of 10 a second, and a second Kite login in a day was never picked up. Base 4aa19c45. Files: teacher_trade, teacher_trader, teacher_broker, teacher_kite, tests/test_teacher_real_execution.py. No schema, setting or strategy change.
+
+- Real prices go to one worker per trade (Trader.on_tick, _work). One buy at a time. Before sending, the price, day result, halt and exit requests are checked again.
+- The routine 5 s account read can be the first of the two reads before a buy (at most 10 s old, still at least 1 s apart). The second is always new.
+- Two or three lots need that many units offered at or below the limit, on paper too.
+- Pace queues reads and orders at 8 a second each and resends a request refused with HTTP 429, which was never processed.
+- renew_login takes over a newer Kite login when the current one is refused or the feed is down.
+
+Acceptance, met in Dev with Python 3.11.9. All tests in tests/test_teacher*.py pass (694, 41 of them new). Eighteen deliberately broken guards were each caught, with an unbroken control passing. Paper equals the control on 66 of 66 day-clocks, where the control already fills only what is offered inside the limit (one trade of the released code differs). The real path ran end to end against a simulated Zerodha on the same 66 day-clocks: 447 buys, never short, no holding without its stop order while idle, books equal, nothing left open. Median time from decision to order 0.42 s. Simulated fills and network delays are assumptions; no exchange order was tested.
+
+Rollout. GitHub, then Production fast-forward and a trader restart while flat. TE_MODE stays paper; the owner switches it. Rollback: return to 4aa19c45 and restart while flat. Remaining: compare the first real orders with these delays.
+
 ## Teacher Execution instruction handling | 22 December 2026
 
 The 22 December audit found four instruction failures. A missing separator in a later target held a valid call, a reply naming the right option was read as chatter, an untouched watch blocked an explicit fresh call, and the closing report left out calls. Base 8c38d9c3, Dev worktree only. Files are teacher_parser, teacher_observer, teacher_trade, teacher_trader, teacher_userclient, teacher_telegram and their tests.
