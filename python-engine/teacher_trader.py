@@ -66,7 +66,7 @@ import teacher_telegram as tt
 from teacher_broker import (PAISA, AlreadyHeld, BrokerError, Fill, KiteBroker, PaperBroker, RealSettings,
                             order_ids, order_tag, side_charges, tag_prefix)
 from teacher_kite import Contract, Instruments, KiteError, KiteRest, TickFeed, load_config
-from teacher_observer import CORRECTION
+from teacher_observer import CALL_SOURCE_DELETED, CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
@@ -115,6 +115,7 @@ class TraderSettings:
     repeat_calls: bool = True             # a new call on an option already called today (none live)
     corrections: bool = False             # the teacher names another option for a call: ask an owner
     fresh_replace: bool = False           # a FRESH call replaces an untouched waiting one on its option
+    delete_cancels: bool = False          # a call the teacher deletes before we bought it ends, freeing its slot
     product: str = "MIS"                  # real orders: MIS (Zerodha squares off at the close) or NRML
     session_from: time = time(8, 55)
     session_until: time = time(15, 45)
@@ -150,6 +151,7 @@ class TraderSettings:
             kw["repeat_calls"] = get("TE_REPEAT_CALLS").strip().lower() not in ("off", "0", "false", "no")
         kw["corrections"] = tt.onoff(get("TE_CORRECTIONS") or "on")
         kw["fresh_replace"] = tt.onoff(get("TE_FRESH_REPLACE") or "on")
+        kw["delete_cancels"] = tt.onoff(get("TE_DELETE_CANCELS") or "on")
         if get("TEACHER_OWNER_IDS"):
             kw["owner_ids"] = frozenset(int(x) for x in get("TEACHER_OWNER_IDS").replace(" ", "").split(",") if x)
         return cls(**kw)
@@ -460,6 +462,7 @@ class Live:
     unclear_tag: Optional[str] = None         # ... the tag of that order
     version: int = 0                          # +1 at every order action: a Zerodha read from before is stale
     fix: Optional[dict] = None                # the teacher named another option: see Trader.propose
+    deleted: bool = False                     # TE_DELETE_CANCELS: the teacher deleted the post of this call
     last_px: Optional[Decimal] = None         # the last sell-side price seen (bid, else last traded)
     last_px_at: Optional[datetime] = None
     px_saved_at: Optional[datetime] = None
@@ -476,6 +479,11 @@ class Live:
     def paused(self) -> bool:
         """Waiting to buy, but which option the teacher means is an open question: no buy."""
         return self.fix is not None and self.fix["status"] == "open" and self.trade.state == WAITING
+
+    @property
+    def withdrawn(self) -> bool:
+        """Deleted by the teacher and not bought: no buy; the call ends as soon as no order is out."""
+        return self.deleted and self.trade.state == WAITING
 
     @property
     def untouched(self) -> bool:
@@ -536,6 +544,7 @@ class Live:
             "entry_wait_over": "the entry window expired",
             "stop_hit_before_entry": f"price reached the teacher stop of {money(self.levels.stop)} before entry",
             "teacher_cancel": "the teacher cancelled this call",
+            "teacher_deleted": "the teacher deleted this call",
             "buy_not_filled": "the buy attempt limit was reached",
             "replaced_by_fresh_call": "the teacher's fresh call on this option took its place",
             "contract_corrected": "the teacher corrected the option",
@@ -786,10 +795,21 @@ class Trader:
 
     def _restore(self, row) -> None:
         live = self._live_from_row(row)
+        if self.s.delete_cancels and live.trade.state in (WAITING, BUYING):
+            live.deleted = self._post_deleted(live.call_id)     # (the next clock tick ends it)
         self.book.restore(live.call_id, live.contract.tradingsymbol, live.trade,
                           live.net if live.trade.state == CLOSED else None)
         self.live[live.call_id] = live
         self.log(f"restored {live.label()} ({live.trade.state})", live.call_id)
+
+    def _post_deleted(self, call_id: str) -> bool:
+        """Has the teacher deleted the post of this call (or the post it was corrected from)?"""
+        try:
+            row = self.ledger.call(call_id.split("/", 1)[0])
+        except sqlite3.Error as exc:
+            self.log(f"the reader's ledger could not be read: {exc}", call_id)
+            return False
+        return row is not None and row["status"] == CALL_SOURCE_DELETED
 
     def _live_from_row(self, row) -> Live:
         """A saved trade rebuilt as it was (an order that was out is asked about again)."""
@@ -962,8 +982,7 @@ class Trader:
             return
         if ev["ekind"] == "delete":
             if live is not None and live.trade.state in ACTIVE:
-                await self.say(f"🗑 The teacher deleted the call {live.label()}. The trade carries on by the "
-                               f"rules.", call_id)
+                await self.post_deleted(live)
             return
         if age > self.s.max_followup_age_sec:
             return
@@ -988,6 +1007,23 @@ class Trader:
         for target in [lv for lv in targets if lv.trade.state in ACTIVE]:
             await self.teacher_instruction(target, intent, text, tagged=False)
 
+    async def post_deleted(self, live: Live) -> None:
+        """The teacher deleted the post of a call. Bought: it carries on by the rules. Not bought
+        (TE_DELETE_CANCELS): it ends and its slot is free before the next message is read."""
+        if self.s.delete_cancels and live.trade.state in (WAITING, BUYING):
+            live.deleted = True               # at once: a buy still in its checks sends no order
+            async with live.lock:             # (an order already out ends first)
+                if live.withdrawn and not live.needs_recovery:
+                    await self.execute(live, live.trade.teacher_exit("teacher_deleted"), None)
+                    return
+            if live.trade.state in (WAITING, BUYING):
+                await self.say(f"🗑 The teacher deleted the call {live.label()}. A buy order was already out: if it "
+                               f"filled, the trade carries on by the rules, otherwise the call ends.", live.call_id)
+                return
+        if live.trade.state in ACTIVE:
+            await self.say(f"🗑 The teacher deleted the call {live.label()}. The trade carries on by the rules.",
+                           live.call_id)
+
     async def new_call(self, call_id: str, received: datetime, age: float, repeat: bool) -> None:
         row = self.ledger.call(call_id)
         if row is None or call_id in self.live:   # (seen again after a restart: already ours)
@@ -996,6 +1032,10 @@ class Trader:
         if int(row["revision"]) != 1:
             self.store.note_call(self.mode, call_id, "edited before we could buy")
             await self.say(f"⏭ Call {what} not traded: the teacher edited it before we could buy.", call_id)
+            return
+        if self.s.delete_cancels and row["status"] == CALL_SOURCE_DELETED:
+            self.store.note_call(self.mode, call_id, "deleted before we could buy")
+            await self.say(f"⏭ Call {what} not traded: the teacher deleted it before we could buy.", call_id)
             return
         if age > self.s.max_call_age_sec:
             self.store.note_call(self.mode, call_id, f"seen {age:.0f}s after it arrived "
@@ -1454,7 +1494,7 @@ class Trader:
     @staticmethod
     def _listening(live: Live) -> bool:
         return (live.trade.state in (WAITING, OPEN) and not live.needs_recovery and not live.retry_exit
-                and not live.paused)
+                and not live.paused and not live.withdrawn)
 
     async def _one_tick(self, live: Live, q: Quote, move):
         """One queued price (the trade's lock is held). Returns the stop move still to be sent."""
@@ -1517,7 +1557,8 @@ class Trader:
                 self._remember_price(live, q)
             if live.contract.token != token or live.trade.state not in (WAITING, OPEN):
                 continue
-            if live.lock.locked() or live.needs_recovery or live.retry_exit or live.paused:
+            if live.lock.locked() or live.needs_recovery or live.retry_exit or live.paused \
+                    or live.withdrawn:
                 continue
             async with live.lock:
                 if self.rules.smarter:       # prices for the whole position (depth), and the OI reading
@@ -1549,6 +1590,8 @@ class Trader:
                     if _time.monotonic() >= live.next_retry:
                         live.next_retry = _time.monotonic() + 5
                         await self.execute(live, live.trade.teacher_exit(live.retry_exit), None)
+                elif live.withdrawn:          # after a restart, or an order that ended with nothing filled
+                    await self.execute(live, live.trade.teacher_exit("teacher_deleted"), None)
                 elif live.trade.state in (WAITING, OPEN):
                     await self.execute(live, live.trade.on_quote(Quote(now, None, None, None)), None)
         asked = {cid for cid, _ in self.fix_asks.values()}
@@ -2134,6 +2177,8 @@ class Trader:
         """Real, after the account checks: (newest price, "") if the buy still stands, else (None, why)."""
         if live.retry_exit:
             return None, "an exit was asked for meanwhile"
+        if live.deleted:
+            return None, "the teacher deleted the call meanwhile"
         if self._day_mark() != mark or self.entries_halted():
             return None, "the day's result changed meanwhile"
         q = self.fresh_quote(live)
@@ -2999,7 +3044,8 @@ async def check(settings: TraderSettings) -> int:
     print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}")
     on = lambda flag: "on" if flag else "off"
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
-          f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}")
+          f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}, "
+          f"deleted call not bought ends {on(settings.delete_cancels)}")
     print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
     if rules.strategy == SENSEX_GUARDIAN:
         print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "

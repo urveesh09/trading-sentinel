@@ -1,3 +1,14 @@
+## Teacher Execution deleted calls | 23 December 2026
+
+When the teacher deletes the post of a call we have not bought, the call ends at once ("the teacher deleted this call") and its slot is free before the next message is read. Paper and real, every strategy. Switch: TE_DELETE_CANCELS, on unless set to off.
+
+- **Bought trades** carry on by the rules, as before. A deletion never sells.
+- **A buy under way.** The deletion is noted at once, so a buy still in its account checks sends no order. If the order was already out, the trader waits for its result: anything filled is an ordinary trade with its stop, nothing filled ends the call with no second attempt. With an unclear order the call ends only once Zerodha shows that nothing filled.
+- **Restart.** A waiting call whose post is marked deleted in the reader's ledger cannot buy and ends at the first clock tick. A call deleted before the trader read it is not traded and is named in the day report.
+- **Corrected calls.** Deleting the original post also ends an unbought corrected option and closes an open correction question.
+
+A call refused because the slots were full is still final. It is not tried again when a slot frees up.
+
 ## Teacher Execution SENSEX guardian | 23 December 2026
 
 Strategy pinnacle_g_stretch3_sensex_guardian. Entries, lots, cash, day limits, cutoffs and everything on NIFTY are those of pinnacle_g_stretch3. On SENSEX options, before the usual protection at 80% of D (first target less fill):

@@ -1,3 +1,13 @@
+## Teacher Execution deleted calls | 23 December 2026
+
+Problem. On 23 December the teacher deleted a SENSEX call seconds after posting it and posted it again with another strike. The deleted call kept waiting to buy and kept the second slot, so the corrected call was refused ("all 2 slots are in use") and the withdrawn one could still have been bought with real money. Base d5a16c4b (SENSEX guardian), branch claude/teacher-deleted-waiting-call, so one release carries both. Files: teacher_trader, tests/test_teacher_deleted_call.py, tests/test_teacher_instructions.py. No schema or migration. One setting, TE_DELETE_CANCELS, default on.
+
+Acceptance, checked in Dev with Python 3.11.9 (counts in the handover checklist). The day's sequence is replayed in paper and against a simulated Zerodha: with the switch off it reproduces the refusal, with it on the corrected call is watched and bought and the open trade is untouched. Also covered: deletion during the checks, while the order is out (filled, part filled, unfilled), with an unknown outcome, across restarts, after a correction, and random days with slow orders.
+
+Rollout. GitHub, together with the SENSEX guardian, after market hours with no position open. Rollback: TE_DELETE_CANCELS=off and restart the trader task.
+
+Remaining. If the teacher posts the corrected call first and deletes the wrong one afterwards, the corrected call is still refused when both slots are full. Not seen so far.
+
 ## Teacher Execution SENSEX guardian | 23 December 2026
 
 Problem. SENSEX calls with a far first target rarely reach the 80% protection. They can be well in profit and still lose the full stop, as both real SENSEX trades of 23 December did. Base 47677514. Files: teacher_trade, teacher_trader, scripts/teacher_trader_task.ps1, tests/test_teacher_sensex_guardian.py. No schema, migration or environment setting. The strategy name is the switch.

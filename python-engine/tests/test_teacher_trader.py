@@ -1025,7 +1025,8 @@ def test_real_mode_unclear_buy_is_recovered_from_zerodha(tmp_path):
 def test_settings_validation():
     assert tr.TraderSettings.from_env(lambda k: {"TE_MODE": "REAL", "TE_PAPER_WALLET": "20000",
                                                  "TE_TRADING": "off"}.get(k)) == \
-           tr.TraderSettings(mode="real", paper_wallet=D(20000), trading=False, corrections=True, fresh_replace=True)
+           tr.TraderSettings(mode="real", paper_wallet=D(20000), trading=False, corrections=True, fresh_replace=True,
+                             delete_cancels=True)
     with pytest.raises(ValueError):
         tr.TraderSettings(mode="live")
     with pytest.raises(ValueError):

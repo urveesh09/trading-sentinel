@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Deleted Teacher calls (23 Dec): a call deleted before we bought it ends and frees its slot. Dev only, on top of the SENSEX guardian. 827 Teacher tests pass (47 new), and seven deliberately broken guards were each caught.
+- [ ] Release with the SENSEX guardian after market hours, no position open.
 - [x] SENSEX guardian strategy (23 Dec): built and tested in Dev only, not merged, not pinned. 780 Teacher tests pass (85 new); one timing test needs an unloaded PC.
 - [ ] Owner decides on releasing pinnacle_g_stretch3_sensex_guardian; release after market hours with no position open.
 - [x] Teacher real-order path (22 Dec): feed never waits, one buy at a time, paced requests, second Kite login taken over. Tested in Dev only against a simulated Zerodha.
