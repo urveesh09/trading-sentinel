@@ -1,3 +1,15 @@
+## Teacher Execution roomier NIFTY lock | 23 December 2026
+
+Problem. On 23 December the lock sold a NIFTY option well before its largest move. The owner asked for breathing space. Study: docs/research/simulation/teacher-smart-lock-20261223 in the Dev tree (local only). Same branch as the deleted calls, so one release carries the SENSEX guardian, deleted calls and this. Files: teacher_trade, teacher_trader, new teacher_room, tests/test_teacher_room.py. New table tt_room (created on start, nothing migrated). Setting TE_NIFTY_ROOM, default on with the guardian strategy (owner, 23 December).
+
+Evidence. Not proven better. Over 22 days it changes the total by about +22,500 / +22,800 / +4,400 rupees at three message speeds, but two days carry it. In the sealed exam (3,335 trades, Jul to Nov 2026) it is about even, and it lost on 21 older teacher calls. It was first built to record only; the owner chose to trade it from the release, and the earlier lock is recorded for comparison.
+
+Acceptance, checked in Dev with Python 3.11.9 (counts in the handover checklist). Whole-day replays of the built code, 22 days at three message speeds: with watch every real trade is identical to the run before the change, and the recorded sale price equals a run with the lock switched on for 254 of 254 comparable trades. The release setup (guardian strategy, lock on) nets +88,503 / +85,079 / +45,507 against +61,801 / +57,899 / +37,184 for the strategy now in Production; most days change little and two days carry the gain. The upgrade and the way back were rehearsed on a copy of the live ledger: past trades unchanged. Also covered: late fills, restarts, the teacher's exit after our sale, 15:15 without a price, errors inside the recorder, paper and a simulated Zerodha.
+
+Rollout. GitHub, after market hours with no position open. Rollback of this lock alone: TE_NIFTY_ROOM=watch (or off) and restart the trader task.
+
+Remaining. After about 30 new locked NIFTY trades the owner reviews whether to keep it on, from the running total in the day report. If the teacher edits or answers in a way that needs an owner's button after our sale, the record does not know that answer.
+
 ## Teacher Execution deleted calls | 23 December 2026
 
 Problem. On 23 December the teacher deleted a SENSEX call seconds after posting it and posted it again with another strike. The deleted call kept waiting to buy and kept the second slot, so the corrected call was refused ("all 2 slots are in use") and the withdrawn one could still have been bought with real money. Base d5a16c4b (SENSEX guardian), branch claude/teacher-deleted-waiting-call, so one release carries both. Files: teacher_trader, tests/test_teacher_deleted_call.py, tests/test_teacher_instructions.py. No schema or migration. One setting, TE_DELETE_CANCELS, default on.

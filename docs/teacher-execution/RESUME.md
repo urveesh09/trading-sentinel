@@ -1,3 +1,7 @@
+## Teacher Execution | Roomier NIFTY lock | 23 December 2026
+
+Branch claude/teacher-deleted-waiting-call, Dev only. A roomier NIFTY profit lock trades with the guardian strategy (TE_NIFTY_ROOM, on by the owner's choice) and the earlier lock is recorded beside it. It is not proven better. See the system guide for behavior and the active plan for evidence.
+
 ## Teacher Execution | Deleted calls | 23 December 2026
 
 Branch claude/teacher-deleted-waiting-call, on top of claude/teacher-sensex-guardian, Dev only. A call the teacher deletes before we bought it ends and frees its slot (TE_DELETE_CANCELS, default on). Bought trades carry on. See the system guide for behavior and the active plan for verification.

@@ -17,6 +17,7 @@ T0 = datetime(2026, 12, 23, 9, 30, tzinfo=IST)
 EXPIRY = date(2026, 12, 24)
 NEW = TradeRules.from_env({"TE_STRATEGY": SENSEX_GUARDIAN}.get)
 OLD = TradeRules.from_env({"TE_STRATEGY": "pinnacle_g_stretch3"}.get)
+SAME = dataclasses.replace(NEW, nifty_room="off")       # without the roomier NIFTY lock (test_teacher_room.py)
 FAR = CallLevels(D(240), D(240), (D(300),), D(200))
 ENGINE = Path(tr.__file__).resolve().parent
 
@@ -62,7 +63,8 @@ def test_none_of_them_is_missing():
 
 def test_everything_else_is_stretch_3():
     assert SENSEX_GUARDIAN == "pinnacle_g_stretch3_sensex_guardian" and SENSEX_GUARDIAN in STRATEGIES
-    assert dataclasses.replace(NEW, strategy=OLD.strategy) == OLD and NEW.t1_lock
+    assert dataclasses.replace(NEW, strategy=OLD.strategy, nifty_room="off") == OLD and NEW.t1_lock
+    assert (NEW.nifty_room, OLD.nifty_room) == ("on", "off")          # the roomier NIFTY lock
     for name in ("smarter", "pinnacle", "stretch3", "max_entry_lots"):
         assert getattr(NEW, name) == getattr(OLD, name)
     assert NEW.max_entry_lots == 3 and not TradeRules(strategy="pinnacle_g").stretch3
@@ -86,7 +88,7 @@ def test_no_code_asks_for_the_old_name_alone():
 
 
 def test_only_sensex():
-    book = TeacherBook(NEW)
+    book = TeacherBook(SAME)
     a, _ = book.admit("a", "S", FAR, T0, expiry=EXPIRY, underlying="SENSEX")
     b, _ = book.admit("b", "N", FAR, T0, expiry=EXPIRY, underlying="NIFTY")
     c, _ = book.replace("a", "c", "S", FAR, T0, expiry=EXPIRY, reason="x", underlying="SENSEX")
@@ -210,9 +212,9 @@ def test_random_paths(seed):
             if why == "stop" and stop0 != lv.stop:
                 why = "stop_raised"
             assert (gi, gwhy, gstops) == (i, why, stops)
-        # NIFTY and anything else: the two strategies are the same trade, saved the same way
+        # NIFTY and anything else: the SENSEX exits change nothing, saved the same way
         for under in ("NIFTY", ""):
-            (a, x), (b, y) = drive(NEW, under, lv, fill, cost, path), drive(OLD, under, lv, fill, cost, path)
+            (a, x), (b, y) = drive(SAME, under, lv, fill, cost, path), drive(OLD, under, lv, fill, cost, path)
             assert a == b and x.history == y.history and x.snapshot() == y.snapshot()
 
 

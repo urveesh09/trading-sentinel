@@ -70,7 +70,8 @@ from teacher_observer import CALL_SOURCE_DELETED, CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           STRETCH3, SENSEX_GUARDIAN, TradeRules, _d, depth_price, offered, sized, to_tick)
+                           STRETCH3, SENSEX_GUARDIAN, TradeRules, _d, _price, depth_price, offered, sized, to_tick)
+from teacher_room import ROOM, T1, Moves, Twin
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
 ENGINE_DIR = Path(__file__).resolve().parent
@@ -180,6 +181,9 @@ CREATE TABLE IF NOT EXISTS tt_working(order_id TEXT NOT NULL, mode TEXT NOT NULL
   sym TEXT NOT NULL, side TEXT NOT NULL, PRIMARY KEY(order_id, mode));
 CREATE TABLE IF NOT EXISTS tt_calls(call_id TEXT NOT NULL, mode TEXT NOT NULL, at TEXT NOT NULL,
   outcome TEXT NOT NULL, PRIMARY KEY(call_id, mode));
+CREATE TABLE IF NOT EXISTS tt_room(call_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
+  kind TEXT NOT NULL, snap TEXT NOT NULL, locked INTEGER NOT NULL, exit TEXT, updated TEXT NOT NULL,
+  PRIMARY KEY(call_id, mode));
 """
 
 
@@ -266,6 +270,24 @@ class Store:
     def trades(self, mode: str, day: date) -> list:
         return self.db.execute("SELECT * FROM tt_trades WHERE mode=? AND day=? ORDER BY received_at",
                                (mode, day.isoformat())).fetchall()
+
+    def save_room(self, mode: str, live: "Live") -> None:
+        """The other NIFTY lock followed beside this trade (teacher_room.Twin): for the report only."""
+        w = live.room
+        self.db.execute("INSERT OR REPLACE INTO tt_room VALUES(?,?,?,?,?,?,?,?)",
+                        (live.call_id, mode, live.day.isoformat(), w.kind, json.dumps(w.snapshot()), int(w.locked),
+                         None if w.exit is None else str(w.exit), now_ist().isoformat(timespec="seconds")))
+
+    def room(self, mode: str, call_id: str):
+        return self.db.execute("SELECT * FROM tt_room WHERE mode=? AND call_id=?", (mode, call_id)).fetchone()
+
+    def room_results(self, mode: str, kind: str, until: date) -> list:
+        """(day, rupees of the other lock less ours) of every booked trade whose lock started."""
+        rows = self.db.execute("SELECT r.day, r.exit, t.sold_qty, t.sell_value FROM tt_room r JOIN tt_trades t USING(call_id, mode)"
+                               " WHERE r.mode=? AND r.kind=? AND r.day<=? AND r.locked=1 AND r.exit IS NOT NULL"
+                               " AND t.net IS NOT NULL AND t.sold_qty>0 ORDER BY r.day",
+                               (mode, kind, until.isoformat())).fetchall()
+        return [(r["day"], _d(r["exit"]) * r["sold_qty"] - _d(r["sell_value"])) for r in rows]
 
     def money_flow(self, mode: str) -> Decimal:
         """Money in and out of every saved trade of this mode: sells less buys, after costs.
@@ -468,6 +490,10 @@ class Live:
     px_saved_at: Optional[datetime] = None
     why_unfilled: str = ""                    # real: Zerodha's words on the last buy that filled nothing
     ticks: deque = field(default_factory=lambda: deque(maxlen=5000))   # real: prices not looked at yet
+    moves: Optional[Moves] = None             # TE_NIFTY_ROOM: the option's normal movement since the call
+    room: Optional[Twin] = None               # ... the lock not in use, followed beside this trade
+    room_broken: bool = False                 # ... it failed once: not followed any more
+    room_freed: bool = False                  # ... ended after the trade: its price is not needed any more
     worker: Optional[asyncio.Task] = None     # real: looks at them, one at a time (Trader._work)
     lock: asyncio.Lock = field(default_factory=asyncio.Lock)
 
@@ -839,6 +865,7 @@ class Trader:
         if saved:
             px, _, at = saved.partition("|")
             live.last_px, live.last_px_at = _d(px), datetime.fromisoformat(at)
+        self._restore_room(live)
         return live
 
     async def subscribe(self, live: Live) -> None:
@@ -848,8 +875,88 @@ class Trader:
     async def unsubscribe_if_unused(self, live: Live) -> None:
         if self.feed is None or live.contract.token in self.watched:
             return
-        if not any(o.contract.token == live.contract.token and o.trade.state in ACTIVE for o in self.live.values()):
+        if not any(o.contract.token == live.contract.token
+                   and (o.trade.state in ACTIVE or (o.room is not None and o.room.running))
+                   for o in self.live.values()):
             await self.feed.unsubscribe(live.contract.token)
+
+    # ------------------------------------------------------------------ the other NIFTY lock (TE_NIFTY_ROOM)
+    def _twin(self, live: Live, kind: str) -> Twin:
+        return Twin(kind, live.levels, self.rules, live.received_at, expiry=live.contract.expiry,
+                    movement=live.moves.value)
+
+    def _follows_room(self, live: Live) -> bool:
+        return (self.rules.smarter and self.rules.nifty_room != "off" and live.contract.underlying == "NIFTY"
+                and not live.room_broken)
+
+    def _room_failed(self, live: Live, exc: Exception) -> None:
+        live.room, live.room_broken, live.trade.movement = None, True, None
+        self.log(f"the other NIFTY lock is not followed any more: {type(exc).__name__}: {exc}", live.call_id)
+
+    def _restore_room(self, live: Live) -> None:
+        if not self._follows_room(live):
+            return
+        try:
+            live.moves = Moves(live.received_at)
+            live.trade.movement = live.moves.value
+            row = self.store.room(self.mode, live.call_id)
+            if row is not None:
+                twin = self._twin(live, row["kind"])
+                twin.restore(json.loads(row["snap"]))
+                live.room = twin
+        except Exception as exc:              # noqa: BLE001 - a record only: the trade itself comes back
+            self._room_failed(live, exc)
+
+    def _save_room(self, live: Live, at: datetime) -> None:
+        """At once when it starts or ends, else at most every 5 s."""
+        t = live.room.trade
+        now = (t.entry_at, t.state, t.stop, live.room.leave_at)
+        was = live.room.saved
+        if was is None or was[0][:2] != now[:2] or (was[0] != now and (at - was[1]).total_seconds() >= 5):
+            self.store.save_room(self.mode, live)
+            live.room.saved = (now, at)
+
+    def _note_room(self, token: int, q: Quote) -> None:
+        """Every price, before the trade itself looks at it: the option's movement, and the lock that is
+        not in use. Places no order and changes nothing of the trade."""
+        for live in list(self.live.values()):
+            if live.contract.token != token or not self._follows_room(live):
+                continue
+            t = live.trade
+            try:
+                if live.moves is None:
+                    live.moves = Moves(live.received_at)
+                live.moves.note(q.at, _price(q.bid))
+                t.movement = live.moves.value
+                if t.state == CANCELLED or t.entry_at is None or q.at < t.entry_at:
+                    continue
+                if live.room is None or live.room.entry_at != t.entry_at:      # (a late fill starts again)
+                    if t.state == CLOSED:
+                        continue
+                    live.room = self._twin(live, T1 if self.rules.nifty_room == "on" else ROOM)
+                    live.room.start(t.entry, t.entry_at, t.cost)
+                    live.room_freed = False
+                if live.room.running:
+                    live.room.follow(t, q.at)
+                    live.room.on_quote(sized(q, max(1, live.bought_qty)), self.oi_signal(live, q.at))
+                    self._save_room(live, q.at)
+            except Exception as exc:          # noqa: BLE001 - must never reach the trade
+                self._room_failed(live, exc)
+
+    async def _room_clock(self, now: datetime) -> None:
+        """Once a second: ends that no price brings (the trade's own end, the teacher's exit, 15:15)."""
+        for live in list(self.live.values()):
+            if live.room is not None and live.room.running:
+                try:
+                    live.room.follow(live.trade, now)
+                    live.room.on_quote(Quote(now, None, None, None))
+                    self._save_room(live, now)
+                except Exception as exc:      # noqa: BLE001
+                    self._room_failed(live, exc)
+            if (live.room is not None or live.room_broken) and not live.room_freed \
+                    and live.trade.state not in ACTIVE and (live.room is None or not live.room.running):
+                live.room_freed = True
+                await self.unsubscribe_if_unused(live)
 
     # ------------------------------------------------------------------ open interest (gsafe_smarter)
     async def _chain(self, underlying: str) -> Optional[tuple]:
@@ -992,6 +1099,8 @@ class Trader:
         if tagged_to is not None and tagged_to in self.live:
             target = self.live[tagged_to]
             if target.trade.state not in ACTIVE:
+                if intent is not None and target.room is not None and target.room.leave_at is None:
+                    target.room.leave_at = now + timedelta(seconds=self.s.approval_sec)   # as a held trade would
                 return
             if intent is None:
                 if ev["kind"] == STOP_CHANGE:
@@ -1451,6 +1560,7 @@ class Trader:
         if self.broker is None:
             return False
         self._note_fix_prices(token, q)
+        self._note_room(token, q)
         return True
 
     async def on_tick(self, token: int, q: Quote) -> None:
@@ -1594,6 +1704,7 @@ class Trader:
                     await self.execute(live, live.trade.teacher_exit("teacher_deleted"), None)
                 elif live.trade.state in (WAITING, OPEN):
                     await self.execute(live, live.trade.on_quote(Quote(now, None, None, None)), None)
+        await self._room_clock(now)
         asked = {cid for cid, _ in self.fix_asks.values()}
         for live in [lv for lv in self.live.values() if lv.paused and lv.call_id not in asked]:
             if self.instruments is not None and _time.monotonic() >= self.fix_next.get(live.call_id, 0.0):
@@ -2683,6 +2794,7 @@ class Trader:
                     if gain:
                         lines.append(f"   old trail: about {money(snap['old_exit'])}, so the new one made "
                                      f"{money(abs(gain))} {'more' if gain > 0 else 'less'}")
+                lines += self._room_line(r)
             else:
                 reason = snap.get("end_reason") or snap.get("state") or ""
                 detail = {"index_ran_without_oi": "index move without OI confirmation",
@@ -2695,12 +2807,40 @@ class Trader:
         if old:
             lines.append(f"New NIFTY trail against the old, before charges: {money(sum(old))} on {len(old)} "
                          f"trade{'s' if len(old) != 1 else ''}. Later trades might have differed.")
+        lines += self._room_total(day)
         head = f"📊 {day:%d %b}: {done} trade{'s' if done != 1 else ''}, net {money(total)}"
         if self.mode == "paper":
             head += f", wallet {money(self.wallet())}"
             if aside := self.store.get("paper_aside"):
                 head += f", paper surplus set aside to date {money(aside)}"
         return "\n".join([head, *(lines or ["No calls traded."]), *self.calls_text(day, rows)])
+
+    def _room_line(self, r) -> list:
+        """The lock that was not in use, on one booked trade whose lock started."""
+        w = self.store.room(self.mode, r["call_id"])
+        if w is None or not w["locked"] or w["exit"] is None or not r["sold_qty"]:
+            return []
+        diff = _d(w["exit"]) * r["sold_qty"] - _d(r["sell_value"])      # the other lock less ours
+        gap = " (some prices were missed)" if json.loads(w["snap"]).get("restarted") else ""
+        if w["kind"] == ROOM:
+            word = f"{money(abs(diff))} {'more' if diff > 0 else 'less'}" if diff else "the same"
+            return [f"   roomier lock, recording only: about {money(w['exit'])}, {word}{gap}"]
+        word = f"the roomier lock made {money(abs(diff))} {'less' if diff > 0 else 'more'}" if diff else "the same"
+        return [f"   earlier lock: about {money(w['exit'])}, {word}{gap}"]
+
+    def _room_total(self, day: date) -> list:
+        out = []
+        for kind, sign, name in ((ROOM, 1, "Roomier NIFTY lock, recording only"),
+                                 (T1, -1, "Roomier NIFTY lock against the earlier one")):
+            done = [(d, sign * x) for d, x in self.store.room_results(self.mode, kind, day)]
+            today = [x for d, x in done if d == day.isoformat()]
+            if not today:
+                continue
+            better, worse = sum(x > 0 for _, x in done), sum(x < 0 for _, x in done)
+            out.append(f"{name}, before charges: {money(sum(today))} today. Since {date.fromisoformat(done[0][0]):%d %b}: "
+                       f"{money(sum(x for _, x in done))} on {len(done)} trade{'s' if len(done) != 1 else ''}, "
+                       f"{better} better, {worse} worse. Later trades might have differed.")
+        return out
 
     async def report(self, day: date) -> bool:
         """Send the day's report; True once Telegram confirmed it (or there is no group to send to).
@@ -2939,7 +3079,7 @@ class Runtime:
                                     self.trader.on_tick if self.s.mode == "real" else self.trader.on_quote,
                                     log=self.trader.log)
         for live in self.trader.live.values():
-            if live.trade.state in ACTIVE:
+            if live.trade.state in ACTIVE or (live.room is not None and live.room.running):
                 await self.trader.feed.subscribe(live.contract.token)
         self.feed_task = asyncio.create_task(self.trader.feed.run(self.stop))
         self.trader.log(f"Kite session ready for {now.date()} ({self.s.mode})")
@@ -3010,7 +3150,8 @@ class Runtime:
                      "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
                     + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
                     + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
-                    + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}.")
+                    + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}."
+                    + (" Roomier NIFTY profit lock: ON." if self.rules.smarter and self.rules.nifty_room == "on" else ""))
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
                  asyncio.create_task(self.loop(3, self.renew_login, "login")),
                  asyncio.create_task(t.delivery.run()),
@@ -3046,7 +3187,10 @@ async def check(settings: TraderSettings) -> int:
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}, "
           f"deleted call not bought ends {on(settings.delete_cancels)}")
-    print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
+    if not (rules.smarter and rules.nifty_room == "on"):
+        print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
+    print("roomier NIFTY lock (TE_NIFTY_ROOM): " + {"off": "off", "watch": "recorded beside each trade, never trades",
+                                                   "on": "ON, it sells real trades"}[rules.nifty_room if rules.smarter else "off"])
     if rules.strategy == SENSEX_GUARDIAN:
         print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "
               f"OI exit at most {rules.guard_oi_exit} points below the fill")

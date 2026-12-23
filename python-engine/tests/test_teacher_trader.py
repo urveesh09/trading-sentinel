@@ -4401,7 +4401,7 @@ STRETCH = TradeRules(strategy="pinnacle_g_stretch3")
 
 
 def test_stretch_profile():
-    env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000"}
+    env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000", "TE_NIFTY_ROOM": "off"}
     assert tr.TraderSettings.from_env(env.get).paper_wallet == 25000
     assert TradeRules.from_env({**env, "TE_T1_LOCK": "off"}.get) == STRETCH
     assert TradeRules.from_env(env.get) == __import__("dataclasses").replace(STRETCH, t1_lock=True)  # 22 Dec

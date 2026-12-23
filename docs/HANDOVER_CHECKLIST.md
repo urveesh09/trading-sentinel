@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Roomier NIFTY lock (23 Dec): trades NIFTY with the guardian strategy (TE_NIFTY_ROOM, on by the owner's choice), the earlier lock is recorded beside it. Not proven better. Dev only. 955 Teacher tests pass (128 new). Of 23 deliberate breaks 22 were caught and one changes nothing.
+- [ ] Release with the SENSEX guardian and deleted calls after market hours, no position open. Pin pinnacle_g_stretch3_sensex_guardian with install, a restart keeps the old strategy. Review the lock after about 30 locked NIFTY trades.
 - [x] Deleted Teacher calls (23 Dec): a call deleted before we bought it ends and frees its slot. Dev only, on top of the SENSEX guardian. 827 Teacher tests pass (47 new), and seven deliberately broken guards were each caught.
 - [ ] Release with the SENSEX guardian after market hours, no position open.
 - [x] SENSEX guardian strategy (23 Dec): built and tested in Dev only, not merged, not pinned. 780 Teacher tests pass (85 new); one timing test needs an unloaded PC.
