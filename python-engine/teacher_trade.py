@@ -47,6 +47,11 @@ TE_T1_LOCK (22 Dec 2026; on unless set to off for pinnacle_g_stretch3, NIFTY opt
 from 80% of D it is at least 1.50 wide; once the best bid reaches T1 the stop stays at or above
 T1 less that width and follows the best bid by half of D, so the trade can run towards T2. The
 old trail is still followed on the side (old_exit) for the day's report; it never trades.
+"pinnacle_g_stretch3_sensex_guardian" (23 Dec 2026) is pinnacle_g_stretch3 with two more exits, on
+SENSEX options only and before the 80% protection starts:
+  * once the best bid has gained 20 points, the stop holds half of that gain (never below the floor
+    above costs), as long as the price is still above that level; it only moves up;
+  * the open interest exit needs the bid 12 points below the fill, or D below it when D is smaller.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -69,7 +74,9 @@ IST = timezone(timedelta(hours=5, minutes=30))
 CLASSIC, GSAFE_SMARTER = "classic", "gsafe_smarter"
 PINNACLE_G = "pinnacle_g"
 PINNACLE_G_STRETCH3 = "pinnacle_g_stretch3"
-STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, PINNACLE_G_STRETCH3)
+SENSEX_GUARDIAN = "pinnacle_g_stretch3_sensex_guardian"
+STRETCH3 = (PINNACLE_G_STRETCH3, SENSEX_GUARDIAN)      # everything Stretch 3 does applies to both
+STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, *STRETCH3)
 MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
 
 WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED = (
@@ -144,6 +151,9 @@ class TradeRules:
     t1_lock_trail: Decimal = Decimal("0.5")    # ... trail distance after T1, share of D
     floor_min: Decimal = Decimal(2)            # ... the trail never goes below fill + max(this, costs + tick)
     oi_exit_at: Decimal = Decimal(1)           # ... the OI exit needs the bid this many D below the fill
+    guard_arm: Decimal = Decimal(20)           # SENSEX guardian: points gained (best bid) that start the lock
+    guard_keep: Decimal = Decimal("0.5")       # ... share of the best gain the stop then holds
+    guard_oi_exit: Decimal = Decimal(12)       # ... the OI exit needs at most this many points below the fill
     lots: int = 1
     entry_above: Decimal = Decimal(5)
     min_room: Decimal = Decimal(2)
@@ -195,6 +205,8 @@ class TradeRules:
         if not 0 < self.protect_at <= 1 or not 0 < self.protect_trail < 1 or self.oi_exit_at <= 0 \
                 or self.floor_min <= 0 or self.t1_lock_min <= 0 or not 0 < self.t1_lock_trail < 1:
             raise ValueError("bad gsafe_smarter exit settings")
+        if self.guard_arm <= 0 or not 0 < self.guard_keep < 1 or self.guard_oi_exit <= 0:
+            raise ValueError("bad SENSEX guardian settings")
 
     @property
     def smarter(self) -> bool:
@@ -202,13 +214,17 @@ class TradeRules:
 
     @property
     def pinnacle(self) -> bool:
-        return self.strategy in (PINNACLE_G, PINNACLE_G_STRETCH3)
+        return self.strategy == PINNACLE_G or self.stretch3
+
+    @property
+    def stretch3(self) -> bool:
+        return self.strategy in STRETCH3
 
     @property
     def max_entry_lots(self) -> int:
         if not self.smarter or not self.second_lot:
             return self.lots
-        return 3 if self.strategy == PINNACLE_G_STRETCH3 else 2 * self.lots
+        return 3 if self.stretch3 else 2 * self.lots
 
     @classmethod
     def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
@@ -222,7 +238,7 @@ class TradeRules:
                 kw[key] = conv(raw)
 
         take("TE_STRATEGY", "strategy", lambda v: str(v).strip().lower())
-        kw["t1_lock"] = kw["strategy"] == PINNACLE_G_STRETCH3      # the owner's choice of 22 Dec 2026
+        kw["t1_lock"] = kw["strategy"] in STRETCH3      # the owner's choice of 22 Dec 2026
         take("TE_T1_LOCK", "t1_lock", _onoff)
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
@@ -364,6 +380,7 @@ class TeacherTrade:
             raise ValueError("expiry must be a date")
         self.levels, self.rules, self.received_at, self.expiry = levels, rules, received_at, expiry
         self.t1_lock = rules.smarter and rules.t1_lock and underlying == "NIFTY"
+        self.guardian = rules.strategy == SENSEX_GUARDIAN and underlying == "SENSEX"
         self.old_stop: Optional[Decimal] = None      # t1_lock: where the old trail would stand ...
         self.old_exit: Optional[Decimal] = None      # ... and the bid when it would have sold
         self.state = WAITING
@@ -588,7 +605,10 @@ class TeacherTrade:
         self.peak = bid if self.peak is None else max(self.peak, bid)
         while self.targets_hit < len(targets) and self.peak >= targets[self.targets_hit]:
             self.targets_hit += 1                              # for the reports only
-        if bid <= e - gap * r.oi_exit_at and oi < 0:
+        drop = gap * r.oi_exit_at
+        if self.guardian:
+            drop = min(drop, r.guard_oi_exit)
+        if bid <= e - drop and oi < 0:
             return self._sell("oi_exit")
         floor = e + max(r.floor_min, self.cost + r.tick)
         new, why = self.stop, self.stop_reason
@@ -603,6 +623,10 @@ class TeacherTrade:
                 cand = max(floor, cand)
             if cand > new:
                 new, why = cand, "protected"
+        elif self.guardian and self.peak - e >= r.guard_arm:
+            cand = to_tick(max(floor, e + (self.peak - e) * r.guard_keep), r.tick, up=True)
+            if cand > new and min(ltp, bid) > cand:
+                new, why = cand, "guardian"
         new = to_tick(new, r.tick)
         if new > self.stop:
             if min(ltp, bid) <= new:

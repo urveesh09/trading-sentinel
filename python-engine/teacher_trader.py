@@ -70,7 +70,7 @@ from teacher_observer import CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           PINNACLE_G_STRETCH3, TradeRules, _d, depth_price, offered, sized, to_tick)
+                           STRETCH3, SENSEX_GUARDIAN, TradeRules, _d, depth_price, offered, sized, to_tick)
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
 ENGINE_DIR = Path(__file__).resolve().parent
@@ -134,7 +134,7 @@ class TraderSettings:
         kw = {}
         if get("TE_MODE"):
             kw["mode"] = get("TE_MODE").strip().lower()
-        if (get("TE_STRATEGY") or "").strip().lower() == PINNACLE_G_STRETCH3:
+        if (get("TE_STRATEGY") or "").strip().lower() in STRETCH3:
             kw["paper_wallet"] = Decimal(25000)  # profile seed, never a deposit into an active ledger
         elif get("TE_PAPER_WALLET"):
             kw["paper_wallet"] = _d(get("TE_PAPER_WALLET"))
@@ -548,6 +548,8 @@ class Live:
         reason = self.trade.end_reason.replace("_", " ")
         if self.trade.end_reason == "protected" and self.trade.stop is not None:
             reason = f"trailing stop triggered (SL {money(self.trade.stop)})"
+        elif self.trade.end_reason == "guardian" and self.trade.stop is not None:
+            reason = f"SENSEX guardian stop triggered (SL {money(self.trade.stop)})"
         elif self.trade.end_reason == "crossed_on_raise":
             reason = "price already at or below the new trailing stop"
         elif self.trade.end_reason == "oi_exit":
@@ -635,7 +637,7 @@ class Trader:
             old = self.store.get("paper_wallet")        # the wallet as kept before 19 Dec (one-off move)
             start = _d(old) if old is not None else settings.paper_wallet
             self.store.put("paper_base", (start - self.store.money_flow("paper")).quantize(PAISA))
-        if (self.mode == "paper" and rules.strategy == PINNACLE_G_STRETCH3
+        if (self.mode == "paper" and rules.stretch3
                 and _d(self.store.get("paper_base")) == 15000 and settings.paper_wallet == 25000
                 and not self.store.db.execute("SELECT 1 FROM tt_trades WHERE mode='paper' LIMIT 1").fetchone()):
             self.store.put("paper_base", settings.paper_wallet)  # unused legacy seed only
@@ -722,7 +724,7 @@ class Trader:
         """Paper only. Rebuild the cumulative surplus from settled daily closes.
         Each new high in cumulative net sets aside only the increase. Never refill a loss.
         Replaying a close after a crash or a missed report gives the same balance."""
-        if self.mode != "paper" or self.rules.strategy != PINNACLE_G_STRETCH3:
+        if self.mode != "paper" or not self.rules.stretch3:
             return
         daily = {}
         for r in self.store.db.execute(
@@ -1062,7 +1064,7 @@ class Trader:
             return
         size = (f"{self.rules.lots} lot ({live.planned_qty}), {self.rules.max_entry_lots} if OI favours it,"
                 if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
-        if self.rules.strategy == PINNACLE_G_STRETCH3 and self.rules.second_lot:
+        if self.rules.stretch3 and self.rules.second_lot:
             size = f"1 lot ({live.planned_qty}), up to 3 with OI, depth and cash,"
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
@@ -2231,7 +2233,7 @@ class Trader:
             need2 = limit * 2 * qty + side_charges(live.contract.exchange, "BUY", limit * 2 * qty) + 50
             if funds is not None and funds >= need2:
                 count = 2
-                if self.rules.strategy == PINNACLE_G_STRETCH3:
+                if self.rules.stretch3:
                     # Three requires actual depth within the limit. A cheap top level
                     # can hide an unfillable third lot in the average ask.
                     value = limit * 3 * qty
@@ -2625,6 +2627,8 @@ class Trader:
                 reason = (snap.get("end_reason") or "").replace("_", " ")
                 if reason == "protected":
                     reason = "trailing stop"
+                elif reason == "guardian":
+                    reason = "SENSEX guardian stop"
                 entry = money(snap["entry"]) if snap.get("entry") is not None else "?"
                 exit_px = money(snap["exit"]) if snap.get("exit") is not None else "?"
                 lines.append(f"• {what} × {r['sold_qty']}: {entry} → {exit_px} ({reason}) {money(r['net'])}")
@@ -2997,6 +3001,9 @@ async def check(settings: TraderSettings) -> int:
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}")
     print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
+    if rules.strategy == SENSEX_GUARDIAN:
+        print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "
+              f"OI exit at most {rules.guard_oi_exit} points below the fill")
     if settings.mode == "paper":
         print(f"paper starting balance: {money(settings.paper_wallet)}")
     try:

@@ -1,3 +1,16 @@
+## Teacher Execution SENSEX guardian | 23 December 2026
+
+Problem. SENSEX calls with a far first target rarely reach the 80% protection. They can be well in profit and still lose the full stop, as both real SENSEX trades of 23 December did. Base 47677514. Files: teacher_trade, teacher_trader, scripts/teacher_trader_task.ps1, tests/test_teacher_sensex_guardian.py. No schema, migration or environment setting. The strategy name is the switch.
+
+- New strategy pinnacle_g_stretch3_sensex_guardian: all of Stretch 3, plus two exits on SENSEX options before the 80% protection (see the system guide). Every place that asked for the Stretch 3 name now asks TradeRules.stretch3 or STRETCH3, so lots, wallet, NIFTY trail and notices stay the same.
+- Merging this code changes nothing by itself. The scheduled task stays pinned to pinnacle_g_stretch3 until it is installed with the new name.
+
+Acceptance, met in Dev with Python 3.11.9. All tests in tests/test_teacher*.py pass (counts in the handover checklist). 1,000 random trades with restarts match a second description of both strategies, and on NIFTY the two strategies give identical trades. Seventeen deliberately broken guards were caught; one more break is equivalent to the code. On 66 recorded day-clocks the built strategy equals the studied rule and pinnacle_g_stretch3 equals the released code, trade for trade. The real order path against a simulated Zerodha was clean on 22 days. Net on those seen days rose 4,196 / 4,405 / 3,960 rupees at the three message timings, from 3 to 8 changed trades each on 11 SENSEX days. That is little evidence and no forecast.
+
+Rollout. GitHub, then with no position open and after market hours fast-forward Production and run teacher_trader_task.ps1 install -Strategy pinnacle_g_stretch3_sensex_guardian. A restart in market hours empties the open interest and index history, so for three minutes calls get fewer lots or other entry decisions. Rollback: install -Strategy pinnacle_g_stretch3 while flat. Do that before any return to older code, which stops on the new name.
+
+Remaining. Compare each new SENSEX trade with Stretch 3. Known and older than this change, seen on one of 1,047 random fault days and identical under Stretch 3: if the owner sells one option by hand at a loss past the day limit while Zerodha returns empty positions, a waiting buy on another option can go out just before that loss is confirmed.
+
 ## Teacher Execution real orders | 22 December 2026
 
 Problem. In real mode the price feed waited for every order, so other trades got no prices for seconds and queued prices were stamped as new. A buy spent about 2.1 s on account checks. Larger orders were judged on the average offer, although a limit order fills nothing above its limit. An audit of the real path found two more faults: requests were not paced against Zerodha's limit of 10 a second, and a second Kite login in a day was never picked up. Base 4aa19c45. Files: teacher_trade, teacher_trader, teacher_broker, teacher_kite, tests/test_teacher_real_execution.py. No schema, setting or strategy change.

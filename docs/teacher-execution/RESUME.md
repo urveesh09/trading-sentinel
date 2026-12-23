@@ -1,3 +1,7 @@
+## Teacher Execution | SENSEX guardian | 23 December 2026
+
+Branch claude/teacher-sensex-guardian, Dev only. New strategy pinnacle_g_stretch3_sensex_guardian: Stretch 3 plus a lock from 20 points of gain and an earlier open interest exit, SENSEX options only. Production stays on pinnacle_g_stretch3 until the owner decides. See the system guide for behavior and the active plan for verification.
+
 ## Teacher Execution | Real orders | 22 December 2026
 
 Branch claude/teacher-real-execution, approved for release on 22 December. Orders no longer hold up the price feed, buy checks are shorter, only units offered inside the limit count, requests stay under Zerodha's limit, and a second Kite login in a day is taken over. TE_MODE is unchanged (paper) and is the owner's switch. See the system guide for behavior and the active plan for verification.

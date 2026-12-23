@@ -1,3 +1,14 @@
+## Teacher Execution SENSEX guardian | 23 December 2026
+
+Strategy pinnacle_g_stretch3_sensex_guardian. Entries, lots, cash, day limits, cutoffs and everything on NIFTY are those of pinnacle_g_stretch3. On SENSEX options, before the usual protection at 80% of D (first target less fill):
+
+- **Lock.** Once the best bid (for the whole position) has gained 20 points, the stop holds half of the best gain, rounded up to the tick and never below the floor above costs. It is set only while both the bid and the last trade are above that level, and never moves down. At 80% of D the usual trail takes over.
+- **Open interest exit.** With open interest against the trade, it sells once the bid is 12 points below the fill, or D below it when D is smaller. Before, always D.
+
+The 20 and 12 points and the half are constants in TradeRules (guard_arm, guard_keep, guard_oi_exit). Calls whose first target is less than 25 points away reach 80% first, so the lock does not touch them. The exit notice says "SENSEX guardian stop triggered". In real mode Zerodha's own stop order moves with the lock. Nothing new is saved: the lock is rebuilt from the saved best bid and stop, and an open trade can pass between the two strategies on a restart.
+
+Select it with teacher_trader_task.ps1 install -Strategy and the name. teacher_trader.py check prints the rule. Code from before 23 December stops on the new name, so pin pinnacle_g_stretch3 again before going back.
+
 ## Teacher Execution real orders | 22 December 2026
 
 Real mode only, unless noted. No settings and no migration.

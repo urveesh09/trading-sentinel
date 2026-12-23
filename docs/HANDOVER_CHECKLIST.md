@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] SENSEX guardian strategy (23 Dec): built and tested in Dev only, not merged, not pinned. 780 Teacher tests pass (85 new); one timing test needs an unloaded PC.
+- [ ] Owner decides on releasing pinnacle_g_stretch3_sensex_guardian; release after market hours with no position open.
 - [x] Teacher real-order path (22 Dec): feed never waits, one buy at a time, paced requests, second Kite login taken over. Tested in Dev only against a simulated Zerodha.
 - [x] Unclear buy filled late and sold by hand now counts in the day result (22 Dec).
 - [ ] First real session: compare order times, fills and refusals with the plan. The owner switches TE_MODE.
