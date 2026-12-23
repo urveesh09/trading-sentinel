@@ -47,6 +47,18 @@ TE_T1_LOCK (22 Dec 2026; on unless set to off for pinnacle_g_stretch3, NIFTY opt
 from 80% of D it is at least 1.50 wide; once the best bid reaches T1 the stop stays at or above
 T1 less that width and follows the best bid by half of D, so the trade can run towards T2. The
 old trail is still followed on the side (old_exit) for the day's report; it never trades.
+"pinnacle_g_stretch3_sensex_guardian" (23 Dec 2026) is pinnacle_g_stretch3 with two more exits, on
+SENSEX options only and before the 80% protection starts:
+  * once the best bid has gained 20 points, the stop holds half of that gain (never below the floor
+    above costs), as long as the price is still above that level; it only moves up;
+  * the open interest exit needs the bid 12 points below the fill, or D below it when D is smaller.
+TE_NIFTY_ROOM (23 Dec 2026; NIFTY options only) is a roomier lock: off, watch or on. "on" is the default of
+pinnacle_g_stretch3_sensex_guardian: it trades in place of TE_T1_LOCK, which is followed beside each trade for the
+day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trades. It starts at the same 80% of D, then:
+  * before T1 the stop follows the best bid by 2 points (D under 10), 4 (D 10 to 20) or the larger of 4 and 10% of D;
+  * from T1 it holds at least fill + 75% of D and follows by 14 times the option's normal 5-second movement
+    (never closer than the trail above; 1% of the fill stands in for the movement when it is not known yet);
+  * from T2 it also holds the middle between T1 and T2.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -69,7 +81,9 @@ IST = timezone(timedelta(hours=5, minutes=30))
 CLASSIC, GSAFE_SMARTER = "classic", "gsafe_smarter"
 PINNACLE_G = "pinnacle_g"
 PINNACLE_G_STRETCH3 = "pinnacle_g_stretch3"
-STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, PINNACLE_G_STRETCH3)
+SENSEX_GUARDIAN = "pinnacle_g_stretch3_sensex_guardian"
+STRETCH3 = (PINNACLE_G_STRETCH3, SENSEX_GUARDIAN)      # everything Stretch 3 does applies to both
+STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, *STRETCH3)
 MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
 
 WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED = (
@@ -142,8 +156,16 @@ class TradeRules:
     t1_lock: bool = False                      # NIFTY: wider trail, held near T1 once reached (TE_T1_LOCK)
     t1_lock_min: Decimal = Decimal("1.5")      # ... its smallest trail distance
     t1_lock_trail: Decimal = Decimal("0.5")    # ... trail distance after T1, share of D
+    nifty_room: str = "off"                    # NIFTY: the roomier lock, "off", "watch" or "on" (TE_NIFTY_ROOM)
+    room_gaps: tuple = (Decimal(2), Decimal(4))      # ... before T1: points when D is under 10, and up to 20
+    room_d: tuple = (Decimal(10), Decimal(20))       # ... those borders of D
+    room_hold: Decimal = Decimal("0.75")       # ... share of D held once T1 is reached
+    room_moves: Decimal = Decimal(14)          # ... trail after T1, in normal 5-second movements
     floor_min: Decimal = Decimal(2)            # ... the trail never goes below fill + max(this, costs + tick)
     oi_exit_at: Decimal = Decimal(1)           # ... the OI exit needs the bid this many D below the fill
+    guard_arm: Decimal = Decimal(20)           # SENSEX guardian: points gained (best bid) that start the lock
+    guard_keep: Decimal = Decimal("0.5")       # ... share of the best gain the stop then holds
+    guard_oi_exit: Decimal = Decimal(12)       # ... the OI exit needs at most this many points below the fill
     lots: int = 1
     entry_above: Decimal = Decimal(5)
     min_room: Decimal = Decimal(2)
@@ -195,6 +217,13 @@ class TradeRules:
         if not 0 < self.protect_at <= 1 or not 0 < self.protect_trail < 1 or self.oi_exit_at <= 0 \
                 or self.floor_min <= 0 or self.t1_lock_min <= 0 or not 0 < self.t1_lock_trail < 1:
             raise ValueError("bad gsafe_smarter exit settings")
+        if self.nifty_room not in ("off", "watch", "on"):
+            raise ValueError(f"TE_NIFTY_ROOM must be off, watch or on, got {self.nifty_room!r}")
+        if min(self.room_gaps) <= 0 or not 0 < self.room_d[0] <= self.room_d[1] or not 0 < self.room_hold < 1 \
+                or self.room_moves <= 0:
+            raise ValueError("bad roomier NIFTY lock settings")
+        if self.guard_arm <= 0 or not 0 < self.guard_keep < 1 or self.guard_oi_exit <= 0:
+            raise ValueError("bad SENSEX guardian settings")
 
     @property
     def smarter(self) -> bool:
@@ -202,13 +231,17 @@ class TradeRules:
 
     @property
     def pinnacle(self) -> bool:
-        return self.strategy in (PINNACLE_G, PINNACLE_G_STRETCH3)
+        return self.strategy == PINNACLE_G or self.stretch3
+
+    @property
+    def stretch3(self) -> bool:
+        return self.strategy in STRETCH3
 
     @property
     def max_entry_lots(self) -> int:
         if not self.smarter or not self.second_lot:
             return self.lots
-        return 3 if self.strategy == PINNACLE_G_STRETCH3 else 2 * self.lots
+        return 3 if self.stretch3 else 2 * self.lots
 
     @classmethod
     def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
@@ -222,8 +255,10 @@ class TradeRules:
                 kw[key] = conv(raw)
 
         take("TE_STRATEGY", "strategy", lambda v: str(v).strip().lower())
-        kw["t1_lock"] = kw["strategy"] == PINNACLE_G_STRETCH3      # the owner's choice of 22 Dec 2026
+        kw["t1_lock"] = kw["strategy"] in STRETCH3      # the owner's choice of 22 Dec 2026
         take("TE_T1_LOCK", "t1_lock", _onoff)
+        kw["nifty_room"] = "on" if kw["strategy"] == SENSEX_GUARDIAN else "off"     # the owner's choice of 23 Dec 2026
+        take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
         take("TE_LOTS", "lots", lambda v: int(str(v).strip()))
@@ -363,7 +398,11 @@ class TeacherTrade:
         if not isinstance(expiry, date) or isinstance(expiry, datetime):
             raise ValueError("expiry must be a date")
         self.levels, self.rules, self.received_at, self.expiry = levels, rules, received_at, expiry
-        self.t1_lock = rules.smarter and rules.t1_lock and underlying == "NIFTY"
+        self.room = rules.smarter and rules.nifty_room == "on" and underlying == "NIFTY"
+        self.t1_lock = rules.smarter and rules.t1_lock and underlying == "NIFTY" and not self.room
+        self.movement: Optional[Callable] = None     # room: normal 5-second movement at a time (teacher_room.Moves)
+        self.move: Optional[Decimal] = None          # ... as measured when the lock started
+        self.guardian = rules.strategy == SENSEX_GUARDIAN and underlying == "SENSEX"
         self.old_stop: Optional[Decimal] = None      # t1_lock: where the old trail would stand ...
         self.old_exit: Optional[Decimal] = None      # ... and the bid when it would have sold
         self.state = WAITING
@@ -414,7 +453,7 @@ class TeacherTrade:
         self.cost = Decimal(0) if cost is None else max(Decimal(0), _d(cost))
         if self.rules.smarter:
             self.peak = price           # the best bid seen since the fill (starts at the fill)
-            self.old_stop = self.old_exit = None
+            self.old_stop = self.old_exit = self.move = None
 
     def late_fill(self, price, at: datetime, cost=None) -> list:
         """A buy order filled after the trade had stopped waiting for it, or after it had
@@ -479,6 +518,8 @@ class TeacherTrade:
         out.update({k: None if getattr(self, k) is None else getattr(self, k).isoformat() for k in self._SNAP_TIME})
         out.update({k: str(getattr(self, k)) for k in self._SNAP_EXTRA})
         out["chased"] = self.chased
+        if self.room:
+            out["move"] = None if self.move is None else str(self.move)
         if self.t1_lock:
             out.update({k: None if getattr(self, k) is None else str(getattr(self, k)) for k in self._SNAP_OLD})
         return out
@@ -499,6 +540,7 @@ class TeacherTrade:
             if snap.get(k) is not None:
                 setattr(self, k, _d(snap[k]))
         self.chased = bool(snap.get("chased", False))
+        self.move = None if snap.get("move") is None else _d(snap["move"])
         for k in self._SNAP_OLD:
             setattr(self, k, None if snap.get(k) is None else _d(snap[k]))
         if self.state in (OPEN, SELLING) and (self.entry is None or self.stop is None):
@@ -588,7 +630,10 @@ class TeacherTrade:
         self.peak = bid if self.peak is None else max(self.peak, bid)
         while self.targets_hit < len(targets) and self.peak >= targets[self.targets_hit]:
             self.targets_hit += 1                              # for the reports only
-        if bid <= e - gap * r.oi_exit_at and oi < 0:
+        drop = gap * r.oi_exit_at
+        if self.guardian:
+            drop = min(drop, r.guard_oi_exit)
+        if bid <= e - drop and oi < 0:
             return self._sell("oi_exit")
         floor = e + max(r.floor_min, self.cost + r.tick)
         new, why = self.stop, self.stop_reason
@@ -601,8 +646,14 @@ class TeacherTrade:
                 if self.peak >= targets[0]:
                     cand = max(targets[0] - wide, self.peak - max(wide, gap * r.t1_lock_trail))
                 cand = max(floor, cand)
+            elif self.room:
+                cand = max(floor, self._room_stop(gap, q.at))
             if cand > new:
                 new, why = cand, "protected"
+        elif self.guardian and self.peak - e >= r.guard_arm:
+            cand = to_tick(max(floor, e + (self.peak - e) * r.guard_keep), r.tick, up=True)
+            if cand > new and min(ltp, bid) > cand:
+                new, why = cand, "guardian"
         new = to_tick(new, r.tick)
         if new > self.stop:
             if min(ltp, bid) <= new:
@@ -610,6 +661,21 @@ class TeacherTrade:
             self.stop, self.stop_reason = new, why
             return self._emit(Action(MOVE_STOP, new, why))
         return []
+
+    def _room_stop(self, gap: Decimal, at: datetime) -> Decimal:
+        """TE_NIFTY_ROOM: where the roomier lock stands for the best bid so far (gap is D)."""
+        r, targets = self.rules, self.levels.targets
+        if self.move is None:
+            self.move = (self.movement(at) if self.movement else None) or self.entry / 100
+        near = max(gap * r.protect_trail, r.t1_lock_min)
+        if self.peak < targets[0]:
+            small, large = r.room_gaps
+            return self.peak - (small if gap < r.room_d[0] else large if gap <= r.room_d[1] else max(near, large))
+        hold = self.entry + gap * r.room_hold
+        second = targets[1] if len(targets) > 1 else targets[0] + gap
+        if self.peak >= second:
+            hold = max(hold, (targets[0] + second) / 2)
+        return max(hold, self.peak - max(near, r.room_moves * self.move))
 
     def _follow_old(self, stop: Decimal, ltp: Decimal, bid: Decimal) -> None:
         """Where the 10% trail would stand, and the first bid at which it would have sold."""

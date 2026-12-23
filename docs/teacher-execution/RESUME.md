@@ -1,3 +1,15 @@
+## Teacher Execution | Roomier NIFTY lock | 23 December 2026
+
+Branch claude/teacher-deleted-waiting-call, Dev only. A roomier NIFTY profit lock trades with the guardian strategy (TE_NIFTY_ROOM, on by the owner's choice) and the earlier lock is recorded beside it. It is not proven better. See the system guide for behavior and the active plan for evidence.
+
+## Teacher Execution | Deleted calls | 23 December 2026
+
+Branch claude/teacher-deleted-waiting-call, on top of claude/teacher-sensex-guardian, Dev only. A call the teacher deletes before we bought it ends and frees its slot (TE_DELETE_CANCELS, default on). Bought trades carry on. See the system guide for behavior and the active plan for verification.
+
+## Teacher Execution | SENSEX guardian | 23 December 2026
+
+Branch claude/teacher-sensex-guardian, Dev only. New strategy pinnacle_g_stretch3_sensex_guardian: Stretch 3 plus a lock from 20 points of gain and an earlier open interest exit, SENSEX options only. Production stays on pinnacle_g_stretch3 until the owner decides. See the system guide for behavior and the active plan for verification.
+
 ## Teacher Execution | Real orders | 22 December 2026
 
 Branch claude/teacher-real-execution, approved for release on 22 December. Orders no longer hold up the price feed, buy checks are shorter, only units offered inside the limit count, requests stay under Zerodha's limit, and a second Kite login in a day is taken over. TE_MODE is unchanged (paper) and is the owner's switch. See the system guide for behavior and the active plan for verification.

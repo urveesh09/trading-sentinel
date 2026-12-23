@@ -139,7 +139,7 @@ def test_reader_records_a_correction_only_for_a_direct_reply_to_a_live_call_of_t
 
 # ============================================================================= helpers for the trader
 def world(tmp_path, **kw):
-    kw = {"corrections": True, "fresh_replace": True, **kw}
+    kw = {"corrections": True, "fresh_replace": True, "delete_cancels": True, **kw}
     w = smart_world(tmp_path, oi=0, **kw)
     return w
 

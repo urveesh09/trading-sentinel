@@ -1,3 +1,38 @@
+## Teacher Execution roomier NIFTY lock | 23 December 2026
+
+A second profit lock for NIFTY options. Setting TE_NIFTY_ROOM: off, watch or on. Default on with pinnacle_g_stretch3_sensex_guardian, off with every other strategy.
+
+- **The rule.** It starts, like the current one, once the best bid has gained 80% of D (T1 less our fill). Before T1 the stop follows the best bid by 2 points (D under 10), 4 (D 10 to 20) or the larger of 4 and 10% of D. From T1 it holds at least fill + 75% of D and follows by 14 times the option's normal 5-second movement, never closer than the larger of 1.50 and 10% of D. From T2 it also holds the middle between T1 and T2. It never moves down and never goes below the floor above costs.
+- **The movement** is the root mean square 5-second change of the best bid over the last 5 minutes, at most back to the call, measured once when the lock starts. With fewer than 6 readings, 1% of the fill stands in.
+- **on.** The roomier lock sells real trades and the earlier lock is the one recorded.
+- **watch.** The earlier lock sells real trades and the roomier one is recorded.
+- **The record.** A silent copy of each bought NIFTY trade (teacher_room.py, table tt_room) follows the lock that is not in use on the same prices. It places no order, takes no slot and changes nothing of the trade. If our trade is sold first, it watches on until it would have sold, at the latest at 15:15. The day report shows its price per trade and the running total. An error in it ends only the record.
+- **Restart.** The record goes on and the report says that some prices were missed.
+
+SENSEX options are not affected.
+
+## Teacher Execution deleted calls | 23 December 2026
+
+When the teacher deletes the post of a call we have not bought, the call ends at once ("the teacher deleted this call") and its slot is free before the next message is read. Paper and real, every strategy. Switch: TE_DELETE_CANCELS, on unless set to off.
+
+- **Bought trades** carry on by the rules, as before. A deletion never sells.
+- **A buy under way.** The deletion is noted at once, so a buy still in its account checks sends no order. If the order was already out, the trader waits for its result: anything filled is an ordinary trade with its stop, nothing filled ends the call with no second attempt. With an unclear order the call ends only once Zerodha shows that nothing filled.
+- **Restart.** A waiting call whose post is marked deleted in the reader's ledger cannot buy and ends at the first clock tick. A call deleted before the trader read it is not traded and is named in the day report.
+- **Corrected calls.** Deleting the original post also ends an unbought corrected option and closes an open correction question.
+
+A call refused because the slots were full is still final. It is not tried again when a slot frees up.
+
+## Teacher Execution SENSEX guardian | 23 December 2026
+
+Strategy pinnacle_g_stretch3_sensex_guardian. Entries, lots, cash, day limits, cutoffs and everything on NIFTY are those of pinnacle_g_stretch3. On SENSEX options, before the usual protection at 80% of D (first target less fill):
+
+- **Lock.** Once the best bid (for the whole position) has gained 20 points, the stop holds half of the best gain, rounded up to the tick and never below the floor above costs. It is set only while both the bid and the last trade are above that level, and never moves down. At 80% of D the usual trail takes over.
+- **Open interest exit.** With open interest against the trade, it sells once the bid is 12 points below the fill, or D below it when D is smaller. Before, always D.
+
+The 20 and 12 points and the half are constants in TradeRules (guard_arm, guard_keep, guard_oi_exit). Calls whose first target is less than 25 points away reach 80% first, so the lock does not touch them. The exit notice says "SENSEX guardian stop triggered". In real mode Zerodha's own stop order moves with the lock. Nothing new is saved: the lock is rebuilt from the saved best bid and stop, and an open trade can pass between the two strategies on a restart.
+
+Select it with teacher_trader_task.ps1 install -Strategy and the name. teacher_trader.py check prints the rule. Code from before 23 December stops on the new name, so pin pinnacle_g_stretch3 again before going back.
+
 ## Teacher Execution real orders | 22 December 2026
 
 Real mode only, unless noted. No settings and no migration.

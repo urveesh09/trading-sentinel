@@ -112,7 +112,7 @@ Styling is normalized before reading: bold Unicode, emoji, markdown, dashes, ₹
 - **Idempotency.** `(channel, message, kind, revision)` is unique. A redelivery is a no-op. The same key with different text is a CONFLICT and is logged in `te_anomalies`.
 - **Entry gates.** Stale after 30 s, clock skew over 5 s, outside 09:15–15:30 IST, an underlying other than NIFTY, a non-allowlisted author when an allowlist is set, a second open call on the same contract, a reply to an existing call, a re-entry and an entry created by an edit all hold.
 - **Links.** Follow-ups link by reply, through reply chains, then by a unique explicit contract on the same trading day. A conflict, an ambiguous match or no link is recorded. Updates and noise are always NO_ACTION.
-- **Edits and deletes.** An edit that changes a call bumps its revision and holds it. An older revision is ignored. A deletion marks the call `SOURCE_DELETED` and never exits.
+- **Edits and deletes.** An edit that changes a call bumps its revision and holds it. An older revision is ignored. A deletion marks the call `SOURCE_DELETED` and never exits. The trader ends the call if it is not bought yet (TE_DELETE_CANCELS).
 - **Output.** One `OBSERVE_ENTRY` row per admitted call revision. Each event is one transaction, so a crash leaves no partial state.
 
 **Acceptance (met with invented fixtures, 109 tests).** Every pattern row above is covered. Two overlapping strikes route correctly. A redelivery creates no second action. Commentary creates no call. A restart mid-stream followed by a full replay reproduces the single-pass ledger exactly. The replay scores labelled JSONL (`expected_decision`) and exits non-zero on any false entry.

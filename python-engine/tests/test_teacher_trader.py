@@ -1025,7 +1025,8 @@ def test_real_mode_unclear_buy_is_recovered_from_zerodha(tmp_path):
 def test_settings_validation():
     assert tr.TraderSettings.from_env(lambda k: {"TE_MODE": "REAL", "TE_PAPER_WALLET": "20000",
                                                  "TE_TRADING": "off"}.get(k)) == \
-           tr.TraderSettings(mode="real", paper_wallet=D(20000), trading=False, corrections=True, fresh_replace=True)
+           tr.TraderSettings(mode="real", paper_wallet=D(20000), trading=False, corrections=True, fresh_replace=True,
+                             delete_cancels=True)
     with pytest.raises(ValueError):
         tr.TraderSettings(mode="live")
     with pytest.raises(ValueError):
@@ -4400,7 +4401,7 @@ STRETCH = TradeRules(strategy="pinnacle_g_stretch3")
 
 
 def test_stretch_profile():
-    env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000"}
+    env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000", "TE_NIFTY_ROOM": "off"}
     assert tr.TraderSettings.from_env(env.get).paper_wallet == 25000
     assert TradeRules.from_env({**env, "TE_T1_LOCK": "off"}.get) == STRETCH
     assert TradeRules.from_env(env.get) == __import__("dataclasses").replace(STRETCH, t1_lock=True)  # 22 Dec

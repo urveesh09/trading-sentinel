@@ -1,3 +1,38 @@
+## Teacher Execution roomier NIFTY lock | 23 December 2026
+
+Problem. On 23 December the lock sold a NIFTY option well before its largest move. The owner asked for breathing space. Study: docs/research/simulation/teacher-smart-lock-20261223 in the Dev tree (local only). Same branch as the deleted calls, so one release carries the SENSEX guardian, deleted calls and this. Files: teacher_trade, teacher_trader, new teacher_room, tests/test_teacher_room.py. New table tt_room (created on start, nothing migrated). Setting TE_NIFTY_ROOM, default on with the guardian strategy (owner, 23 December).
+
+Evidence. Not proven better. Over 22 days it changes the total by about +22,500 / +22,800 / +4,400 rupees at three message speeds, but two days carry it. In the sealed exam (3,335 trades, Jul to Nov 2026) it is about even, and it lost on 21 older teacher calls. It was first built to record only; the owner chose to trade it from the release, and the earlier lock is recorded for comparison.
+
+Acceptance, checked in Dev with Python 3.11.9 (counts in the handover checklist). Whole-day replays of the built code, 22 days at three message speeds: with watch every real trade is identical to the run before the change, and the recorded sale price equals a run with the lock switched on for 254 of 254 comparable trades. The release setup (guardian strategy, lock on) nets +88,503 / +85,079 / +45,507 against +61,801 / +57,899 / +37,184 for the strategy now in Production; most days change little and two days carry the gain. The upgrade and the way back were rehearsed on a copy of the live ledger: past trades unchanged. Also covered: late fills, restarts, the teacher's exit after our sale, 15:15 without a price, errors inside the recorder, paper and a simulated Zerodha.
+
+Rollout. GitHub, after market hours with no position open. Rollback of this lock alone: TE_NIFTY_ROOM=watch (or off) and restart the trader task.
+
+Remaining. After about 30 new locked NIFTY trades the owner reviews whether to keep it on, from the running total in the day report. If the teacher edits or answers in a way that needs an owner's button after our sale, the record does not know that answer.
+
+## Teacher Execution deleted calls | 23 December 2026
+
+Problem. On 23 December the teacher deleted a SENSEX call seconds after posting it and posted it again with another strike. The deleted call kept waiting to buy and kept the second slot, so the corrected call was refused ("all 2 slots are in use") and the withdrawn one could still have been bought with real money. Base d5a16c4b (SENSEX guardian), branch claude/teacher-deleted-waiting-call, so one release carries both. Files: teacher_trader, tests/test_teacher_deleted_call.py, tests/test_teacher_instructions.py. No schema or migration. One setting, TE_DELETE_CANCELS, default on.
+
+Acceptance, checked in Dev with Python 3.11.9 (counts in the handover checklist). The day's sequence is replayed in paper and against a simulated Zerodha: with the switch off it reproduces the refusal, with it on the corrected call is watched and bought and the open trade is untouched. Also covered: deletion during the checks, while the order is out (filled, part filled, unfilled), with an unknown outcome, across restarts, after a correction, and random days with slow orders.
+
+Rollout. GitHub, together with the SENSEX guardian, after market hours with no position open. Rollback: TE_DELETE_CANCELS=off and restart the trader task.
+
+Remaining. If the teacher posts the corrected call first and deletes the wrong one afterwards, the corrected call is still refused when both slots are full. Not seen so far.
+
+## Teacher Execution SENSEX guardian | 23 December 2026
+
+Problem. SENSEX calls with a far first target rarely reach the 80% protection. They can be well in profit and still lose the full stop, as both real SENSEX trades of 23 December did. Base 47677514. Files: teacher_trade, teacher_trader, scripts/teacher_trader_task.ps1, tests/test_teacher_sensex_guardian.py. No schema, migration or environment setting. The strategy name is the switch.
+
+- New strategy pinnacle_g_stretch3_sensex_guardian: all of Stretch 3, plus two exits on SENSEX options before the 80% protection (see the system guide). Every place that asked for the Stretch 3 name now asks TradeRules.stretch3 or STRETCH3, so lots, wallet, NIFTY trail and notices stay the same.
+- Merging this code changes nothing by itself. The scheduled task stays pinned to pinnacle_g_stretch3 until it is installed with the new name.
+
+Acceptance, met in Dev with Python 3.11.9. All tests in tests/test_teacher*.py pass (counts in the handover checklist). 1,000 random trades with restarts match a second description of both strategies, and on NIFTY the two strategies give identical trades. Seventeen deliberately broken guards were caught; one more break is equivalent to the code. On 66 recorded day-clocks the built strategy equals the studied rule and pinnacle_g_stretch3 equals the released code, trade for trade. The real order path against a simulated Zerodha was clean on 22 days. Net on those seen days rose 4,196 / 4,405 / 3,960 rupees at the three message timings, from 3 to 8 changed trades each on 11 SENSEX days. That is little evidence and no forecast.
+
+Rollout. GitHub, then with no position open and after market hours fast-forward Production and run teacher_trader_task.ps1 install -Strategy pinnacle_g_stretch3_sensex_guardian. A restart in market hours empties the open interest and index history, so for three minutes calls get fewer lots or other entry decisions. Rollback: install -Strategy pinnacle_g_stretch3 while flat. Do that before any return to older code, which stops on the new name.
+
+Remaining. Compare each new SENSEX trade with Stretch 3. Known and older than this change, seen on one of 1,047 random fault days and identical under Stretch 3: if the owner sells one option by hand at a loss past the day limit while Zerodha returns empty positions, a waiting buy on another option can go out just before that loss is confirmed.
+
 ## Teacher Execution real orders | 22 December 2026
 
 Problem. In real mode the price feed waited for every order, so other trades got no prices for seconds and queued prices were stamped as new. A buy spent about 2.1 s on account checks. Larger orders were judged on the average offer, although a limit order fills nothing above its limit. An audit of the real path found two more faults: requests were not paced against Zerodha's limit of 10 a second, and a second Kite login in a day was never picked up. Base 4aa19c45. Files: teacher_trade, teacher_trader, teacher_broker, teacher_kite, tests/test_teacher_real_execution.py. No schema, setting or strategy change.

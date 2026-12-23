@@ -3034,6 +3034,16 @@ Teacher Execution, phase 2: read one channel post into explicit fields. Pure and
 
 Top-level declarations: `ContractRef` (line 97), `ParsedMessage` (line 108), `_s` (line 153), `normalize` (line 157), `_num` (line 181), `_Scan` (line 188), `parse_message` (line 315), `_mentions` (line 356), `corrected_contract` (line 365), `_split_merged` (line 390), `_entry` (line 417), `_resolve_expiry` (line 565)
 
+## `python-engine/teacher_room.py`
+
+The roomier NIFTY lock beside the current one (TE_NIFTY_ROOM, 23 Dec 2026). Moves how much the option's best bid normally moves in 5 seconds, from the prices since the call. Twin the same trade under the lock that is not in use: same buy, same prices, no orders. It is fed from the price stream and never touches the real trade. When the real trade was sold by its lock the twin watches on until it would have sold too, at the latest at the square-off time.
+
+Top-level declarations: `Moves` (line 23), `Twin` (line 54)
+
+Engine dependencies: `teacher_trade`
+
+Related tests: `python-engine/tests/test_teacher_room.py`
+
 ## `python-engine/teacher_service.py`
 
 Always-on runner for the teacher reader or trader (started by Windows Task Scheduler). --program reader (default): runs `teacher_userclient.py run` (watch-only), log data/teacher_reader.log. --program trader: runs `teacher_trader.py run` (paper or real by TE_MODE), log data/teacher_trader.log. The child runs with no window and is started again whenever it stops: after 1 minute, doubling up to 30 minutes while it keeps failing quickly (so a broken login never turns into a burst of connections). Install with scripts/teacher_reader_task.ps1 / scripts/teacher_trader_task.ps1.
@@ -3056,7 +3066,7 @@ Engine dependencies: `teacher_parser`
 
 Teacher Execution trade rules: the owner's buy, stop and exit rules (18 Dec 2026). Pure and deterministic: quotes in, actions out. No broker, no I/O, no clock. Paper trading (phase 3) and real orders (phase 4) both drive this one object, so the rules are written and tested once. Prices are Decimal points of premium. Owner rules * One entry and one exit per call: no averaging, no partial exit, no re-entry, and no second trade on an option that is already being traded. * Size: TE_LOTS lots (default 1). * Buy only between the called price and TE_ENTRY_ABOVE (5) above it, never lower. Above that the call is ignored at once (a wrong message, or the move is gone); below it, wait for the price to r
 
-Top-level declarations: `_d` (line 82), `to_tick` (line 92), `Amount` (line 99), `_onoff` (line 120), `_hhmm` (line 129), `TradeRules` (line 135), `CallLevels` (line 268), `Quote` (line 293), `Action` (line 308), `depth_price` (line 314), `sized` (line 331), `offered` (line 340), `_price` (line 348), `TeacherTrade` (line 355), `TeacherBook` (line 638)
+Top-level declarations: `_d` (line 96), `to_tick` (line 106), `Amount` (line 113), `_onoff` (line 134), `_hhmm` (line 143), `TradeRules` (line 149), `CallLevels` (line 303), `Quote` (line 328), `Action` (line 343), `depth_price` (line 349), `sized` (line 366), `offered` (line 375), `_price` (line 383), `TeacherTrade` (line 390), `TeacherBook` (line 704)
 
 Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests/test_teacher_trader.py`
 
@@ -3064,13 +3074,13 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 93), `_print_line` (line 97), `TraderSettings` (line 106), `contract_to_json` (line 184), `contract_from_json` (line 190), `levels_to_json` (line 196), `levels_from_json` (line 201), `Store` (line 206), `StorePending` (line 287), `Ledger` (line 364), `Live` (line 434), `Approval` (line 569), `classify` (line 578), `money` (line 593), `Trader` (line 600), `Delivery` (line 2678), `inspect_account` (line 2753), `Runtime` (line 2782), `status_text` (line 2979), `check` (line 2987), `main` (line 3042)
+Top-level declarations: `now_ist` (line 94), `_print_line` (line 98), `TraderSettings` (line 107), `contract_to_json` (line 190), `contract_from_json` (line 196), `levels_to_json` (line 202), `levels_from_json` (line 207), `Store` (line 212), `StorePending` (line 311), `Ledger` (line 388), `Live` (line 458), `Approval` (line 606), `classify` (line 615), `money` (line 630), `Trader` (line 637), `Delivery` (line 2867), `inspect_account` (line 2942), `Runtime` (line 2971), `status_text` (line 3169), `check` (line 3177), `main` (line 3239)
 
-Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_trade`, `teacher_userclient`
+Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 
 Related tests: `python-engine/tests/test_teacher_trader.py`
 
-Declared tables: `tt_calls`, `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_seen`, `tt_trades`, `tt_working`
+Declared tables: `tt_calls`, `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_room`, `tt_seen`, `tt_trades`, `tt_working`
 
 ## `python-engine/teacher_userclient.py`
 
