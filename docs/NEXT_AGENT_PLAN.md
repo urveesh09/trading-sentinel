@@ -1,3 +1,17 @@
+## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
+
+Problem. (1) The close of the day's session could wait for ever for a price connection that had lost its cancel; a trader left running overnight would then not trade the next day. Seen on 24 December and reproduced with a local price server. (2) The free cash read before a buy did not include the day's booked option loss, so lots were chosen with money already lost. (3) After a loss the next call always had one lot; the owner wants two when conditions favour it. Base 3c02aee8, branch claude/teacher-close-cash-lots. Files: teacher_kite (cash, TickFeed.end), teacher_trader (close, lots, messages), teacher_oi (IndexHistory.with_us), teacher_trade (setting), tests/test_teacher_close_cash_lots.py. No new table, one optional setting (TE_LOSS_TWO).
+
+Evidence. (1) The old close never ended in 5 of 88 tries, and in all tries with prices arriving without a pause; the new one ended in all 200. (2) On the account the live balance was exactly the cash of the morning less the day's option result. (3) 23 recorded days, NIFTY, after charges and with hidden dips: 1,393 +/- 1,716 more, 6 calls of 97 changed, 5 of them won, the largest loss among them 2,192 at two lots, the worst day unchanged. Two lots after every loss made the worst day about 1,100 worse, three lots about 2,200. This is not proof of a gain; it was chosen because it did no harm. A loss does not predict the next trade: 70% won after a loss and 71% after a win on 150 other sessions.
+
+Acceptance. The session closes and the next day's opens even when a price arrives in the same moment as the close; a connection that cannot be stopped is left behind silent; the free cash is never more than the live balance; after a loss two lots only with open interest, index and depth in favour and money for it, never three; nothing else changes. With TE_LOSS_TWO off the new code repeats the 23 days of the old code trade for trade, and with it on the tested rule. Counts in the handover checklist.
+
+Limits. Six changed trades say little; look again after about 20 real ones. The evening replay counts a profit of the day as cash and the real trader does not.
+
+Rollout. GitHub, after the market closes with no position open, then install the trader task with the same pinned strategy. Rollback: TE_LOSS_TWO=off for the lots alone, or check out 3c02aee8 and install again (then restart the trader every morning).
+
+Remaining. The day limit stays at 5,000 by the owner's decision. Sentinel's own kite_client.own_uncommitted_cash has the same cash gap and was not changed. The 24 December entry in SPECIAL_DAYS can go with a later release.
+
 ## Teacher Execution SENSEX on paper only | 24 December 2026
 
 Problem. SENSEX adds almost nothing to the result and a large part of the losses. The owner decided to keep it on paper. Base 1f92776d, branch claude/teacher-sensex-paper. Files: teacher_trade (rule and date), teacher_trader (refusal at the call, in the book and before a buy; messages), teacher_daycheck (second, SENSEX-only replay and its message), tests/test_teacher_sensex_paper.py. No new table, one optional setting (TE_SENSEX_PAPER).

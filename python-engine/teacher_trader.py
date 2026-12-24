@@ -2379,7 +2379,7 @@ class Trader:
             return
         mark = self._day_mark()
         qty, limit = live.planned_qty, a.price
-        two, why_two = False, ""
+        two, why_two, after_loss = False, "", False
         if self.rules.smarter and live.bought_qty == 0:
             at = q.at if q is not None else self.clock()
             oi = self.oi_signal(live, at)
@@ -2405,12 +2405,17 @@ class Trader:
                     why_two = f"1 lot: the limit for {live.contract.underlying}"
                 elif decision is not None and decision.single:
                     why_two = f"1 lot: {decision.reason}"
-                elif self.book is not None and self.book.last_loss:
-                    why_two = "1 lot: the last trade lost"
-                elif not self._offers(q, 2 * base, limit):
-                    why_two = "1 lot: too little offered for 2 lots"
                 else:
-                    two = True
+                    after_loss = self.book is not None and self.book.last_loss
+                    if after_loss and not self.rules.loss_two:
+                        why_two = "1 lot: the last trade lost"
+                    elif after_loss and not self.index_history.with_us(live.contract.underlying,
+                                                                       live.contract.option_type, at):
+                        why_two = "1 lot: the last trade lost and the index is not clearly moving our way"
+                    elif not self._offers(q, 2 * base, limit):
+                        why_two = "1 lot: too little offered for 2 lots"
+                    else:
+                        two = True
         if self.broker.unsettled(live.contract.tradingsymbol):   # an earlier order may still fill or sell
             await self._give_up(live, "an_earlier_order_of_this_option_is_unclear")
             return
@@ -2451,7 +2456,7 @@ class Trader:
             need2 = limit * 2 * qty + side_charges(live.contract.exchange, "BUY", limit * 2 * qty) + 50
             if funds is not None and funds >= need2:
                 count = 2
-                if self.rules.stretch3 and most >= 3:
+                if self.rules.stretch3 and most >= 3 and not after_loss:      # after a loss: 2 at most
                     # Three requires actual depth within the limit. A cheap top level
                     # can hide an unfillable third lot in the average ask.
                     value = limit * 3 * qty
@@ -2459,7 +2464,8 @@ class Trader:
                     if funds >= need3 and q.asks and self._offers(q, 3 * qty, limit):
                         count = 3
                 qty = live.planned_qty = count * qty
-                why_two = f"{count} lots: OI favours it"
+                why_two = f"{count} lots: OI favours it" + (
+                    ", and after a loss the index moves our way" if after_loss else "")
             else:
                 why_two = "1 lot: not enough money for 2"
         if self.rules.hard_day_loss:          # the stop itself must keep the day inside its limit
@@ -3270,14 +3276,26 @@ class Runtime:
         self.trader.log(f"Kite session ready for {now.date()} ({self.s.mode})")
         await self.refresh_access()
 
+    async def end_feed(self, tries: int = 5, seconds: float = 3) -> None:
+        """Stop the price feed, never waiting without a limit: a feed that missed its cancel once held the
+        close of the day for ever, and that process would not have traded the next day (24 Dec 2026)."""
+        task, self.feed_task = self.feed_task, None
+        if task is None:
+            return
+        if self.trader.feed is not None:
+            self.trader.feed.end()                # from here on it passes nothing on
+        for _ in range(tries):
+            task.cancel()
+            if (await asyncio.wait({task}, timeout=seconds))[0]:
+                break
+        else:
+            self.trader.log(f"the price feed did not stop within {tries * seconds:.0f} s; it is left behind")
+            return
+        if not task.cancelled() and task.exception() is not None:
+            self.trader.log(f"price feed ended with {type(task.exception()).__name__}")
+
     async def close_session(self) -> None:
-        if self.feed_task is not None:
-            self.feed_task.cancel()
-            try:
-                await self.feed_task
-            except (asyncio.CancelledError, Exception):    # noqa: BLE001
-                pass
-            self.feed_task = None
+        await self.end_feed()
         await self.trader.settle_workers()    # an order under way finishes before its connection closes
         if self.rest is not None:
             await self.rest.close()
@@ -3337,7 +3355,9 @@ class Runtime:
         await t.say(("Trader started in PAPER mode: live prices, no real orders." if self.s.mode == "paper" else
                      "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
                     + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
-                    + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
+                    + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash"
+                       + (", 2 after a loss if the index moves our way" if self.rules.loss_two else "") + ")"
+                       if self.rules.smarter and self.rules.second_lot else "")
                     + sensex_terms(rules, t.day, "SENSEX at most {}")
                     + f", max {rules.max_open} trades, day loss limit {money(rules.max_day_loss)}"
                     + (" today only, open trades counted" if rules.hard_day_loss else "")
@@ -3382,6 +3402,8 @@ async def check(settings: TraderSettings) -> int:
     print(f"strategy: {rules.strategy} (TE_STRATEGY), {rules.lots} lot"
           + (f", up to {rules.max_entry_lots} with OI, depth and cash, give-back check from {money(rules.giveback_arm)}"
              if rules.smarter and rules.second_lot else ""))
+    print("right after a loss (TE_LOSS_TWO): " + ("up to 2 lots when OI favours the call and the index moved our way "
+          "over 1 and 3 minutes, else 1" if rules.smarter and rules.second_lot and rules.loss_two else "1 lot"))
     print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}"
           + sensex_terms(rules, now_ist().date(), "SENSEX at most {} lot"))
     today = rules.for_day(now_ist().date())

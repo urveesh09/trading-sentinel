@@ -1,3 +1,10 @@
+## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
+
+- **The day's session always closes.** At 15:45 the trader ends the price connection and closes its Kite session. In Python 3.11 asyncio.wait_for loses a cancel that comes in the same moment as a price, so the price loop could go on and the close waited for it for ever; such a process opened no session the next morning. Now the connection is marked as ended (TickFeed.end): it passes no price or order message on and stops at the next one even without the cancel. The close asks up to five times, 3 s apart, and then goes on, with a line in the log if the connection is still there.
+- **Free cash includes the day's loss.** For bought options Zerodha keeps m2m_realised at 0 and takes a booked loss from the live balance only. The trader read the cash of the morning again before every buy, so it chose lots with money already lost. teacher_kite.own_uncommitted_cash is now never more than available.live_balance. A profit of the day is still not counted. An unreadable live balance refuses the buy; an answer without that field is handled as before. The evening replay's paper wallet does count a profit, so after a win its lots can differ from the real ones when money is short.
+- **Two lots after a loss** (TE_LOSS_TWO, on by default with pinnacle_g_stretch3_sensex_guardian, off with every other strategy). The call after a losing trade had one lot. It now has two, never three, when open interest favours it, the index is not weak, and the index moved the option's way over the last minute and over the last three (exact seconds; a missing one means one lot). Depth and money are checked as for any second lot. The buy message says so. SENSEX is not affected.
+- **Not changed:** the 5,000 day limit, every stop, lock, target and entry rule.
+
 ## Teacher Execution SENSEX on paper only | 24 December 2026
 
 With pinnacle_g_stretch3_sensex_guardian, from 28 December 2026. Setting TE_SENSEX_PAPER: on (the default with this strategy) or off (SENSEX gets real orders again, one lot).

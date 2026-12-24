@@ -59,6 +59,17 @@ class IndexHistory:
             self.pruned = sec
         self.prices.setdefault(token, {})[sec] = price
 
+    def with_us(self, underlying: str, side: str, at: datetime) -> bool:
+        """Did the index move the option's way over the last minute and over the last three? Exact
+        seconds, as tested (24 Dec 2026): a missing one, or no move at all, is no."""
+        if at.astimezone(IST).date() != self.day:
+            return False
+        series = self.prices.get(INDEX_TOKEN.get(underlying), {})
+        end = int(_sec(at)) - 1
+        sign = 1 if side == "CE" else -1
+        return all(s in series for s in (end, end - 60, end - 180)) and all(
+            sign * (series[end] - series[end - back]) > 0 for back in (60, 180))
+
     def entry(self, underlying: str, side: str, at: datetime, oi: int, warming: bool) -> EntryDecision:
         """Pinnacle-G. Price comparisons are signed in the option's direction."""
         series = self.prices.get(INDEX_TOKEN.get(underlying), {}) if at.astimezone(IST).date() == self.day else {}

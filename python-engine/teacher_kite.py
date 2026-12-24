@@ -298,15 +298,24 @@ def _finite(value, *, non_negative=False):
 
 
 def own_uncommitted_cash(margins, positions, orders) -> Optional[Decimal]:
-    """Own cash still free today (copied from Sentinel's kite_client, the owner's "no extra
-    margin" rule): equity available cash, minus open long positions, pending buys and today's
-    realised loss. Malformed evidence or a short position gives None (refuse the buy)."""
+    """Own cash still free today (from Sentinel's kite_client, the owner's "no extra margin"
+    rule): equity available cash, minus open long positions, pending buys and today's realised
+    loss, and never more than Zerodha's live balance. For bought options Zerodha keeps
+    m2m_realised at 0 and takes the day's loss from the live balance only (24 Dec 2026), so
+    without it the cash of the morning was counted again after every loss. A profit of the day is
+    not counted. Malformed evidence or a short position gives None (refuse the buy)."""
     equity = (margins or {}).get("equity") if isinstance(margins, dict) else None
     if not isinstance(equity, dict) or equity.get("enabled") is False:
         return None
-    own_cash = _finite((equity.get("available") or {}).get("cash"), non_negative=True)
+    available = equity.get("available") or {}
+    own_cash = _finite(available.get("cash"), non_negative=True)
     if own_cash is None:
         return None
+    live_balance = own_cash                   # an answer without the field: the sum below alone
+    if "live_balance" in available:
+        live_balance = _finite(available.get("live_balance"))
+        if live_balance is None:
+            return None
     realised_loss = 0.0
     utilised = equity.get("utilised")
     if isinstance(utilised, dict) and "m2m_realised" in utilised:
@@ -339,7 +348,7 @@ def own_uncommitted_cash(margins, positions, orders) -> Optional[Decimal]:
         if qty is None or not price:
             return None
         pending += qty * price
-    return Decimal(str(round(max(0.0, own_cash - committed - pending - realised_loss), 2)))
+    return Decimal(str(round(max(0.0, min(own_cash - committed - pending - realised_loss, live_balance)), 2)))
 
 
 def broker_quantity(positions: dict, exchange: str, tradingsymbol: str, product: str = "MIS") -> Optional[int]:
@@ -511,6 +520,13 @@ class TickFeed:
         self.latest: Dict[int, Quote] = {}
         self._socket = None
         self.connected = False
+        self.ended = False
+
+    def end(self) -> None:
+        """This connection is not used again: no price or message is passed on from now, and run() ends
+        at the next one even if it missed its cancel (asyncio.wait_for in Python 3.11 loses a cancel
+        that comes in the same moment as a price)."""
+        self.ended = True
 
     def _url(self) -> str:
         return f"{KITE_WS}?{urlencode({'api_key': self.api_key, 'access_token': self.token_fn()})}"
@@ -551,6 +567,8 @@ class TickFeed:
             self.log(f"order message not used ({type(exc).__name__})")
 
     async def handle(self, frame) -> None:
+        if self.ended:
+            return
         if isinstance(frame, str):
             self._text(frame)
             return
@@ -572,14 +590,14 @@ class TickFeed:
         connect = self.connect or (lambda url: websockets.connect(url, open_timeout=15, ping_interval=None,
                                                                   close_timeout=2, max_size=2 ** 22))
         delay = 2
-        while not stop.is_set():
+        while not (stop.is_set() or self.ended):
             try:
                 async with connect(self._url()) as sock:
                     self._socket, self.connected, delay = sock, True, 2
                     self.log("price feed connected")
                     await self._send_subscribe(sorted(self.tokens))
                     silent = 0.0
-                    while not stop.is_set():
+                    while not (stop.is_set() or self.ended):
                         try:
                             frame = await asyncio.wait_for(sock.recv(), timeout=5)
                         except asyncio.TimeoutError:
@@ -595,6 +613,8 @@ class TickFeed:
                 self.log(f"price feed dropped ({type(exc).__name__}); reconnecting in {delay} s")
             finally:
                 self._socket, self.connected = None, False
+            if self.ended:
+                return
             try:
                 await asyncio.wait_for(stop.wait(), timeout=delay)
             except asyncio.TimeoutError:

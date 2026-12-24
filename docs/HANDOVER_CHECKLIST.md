@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Teacher session close, free cash and two lots after a loss (24 Dec): built in Dev on 3c02aee8. 1149 Teacher tests pass (73 new). All 28 deliberate breaks were caught. 138 replayed day runs are equal to the study trade for trade (TE_LOSS_TWO off: the old code; on: the tested rule). 200 closings against a local price server all ended.
+- [ ] Release after the market closes with no position open: install the trader with the same pinned strategy, check the start message ("up to 3 with OI, depth and cash, 2 after a loss if the index moves our way"). On 28 December after 15:45 check the log line "order messages: ..." (the session closed), and on 29 December that the session opens at 08:55 without a restart.
 - [x] Teacher SENSEX on paper only from 28 December (24 Dec): built in Dev on 1f92776d. 1076 Teacher tests pass (16 new). All 19 deliberate breaks were caught. The paper run was also tried on the recording of a real day.
 - [ ] Release after the market closes with no position open: install the trader with the same pinned strategy, check the start message ("SENSEX at most 1 (on paper only from 28 Dec)"). On 28 December check that it says "SENSEX on paper only" and day loss limit 5,000, and that the evening message has the SENSEX paper lines.
 - [x] Teacher one-lot SENSEX and the terms for 24 December (24 Dec): built in Dev on 98bdafcc. 1060 Teacher tests pass (46 new). Of 24 deliberate breaks 23 were caught and one changes nothing.

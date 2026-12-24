@@ -3016,7 +3016,7 @@ Related tests: `python-engine/tests/test_teacher_daycheck.py`
 
 Teacher Execution: Kite access for the trader (owner's account). Read-only towards Production: the API key, the static-IP order proxy and the read relay come from Production's .env files, and today's access token from the Production engine container's /data/kite_token.json. Nothing is ever written there. * KiteRest - margins, positions, orders, order history, place / modify / cancel, instrument lists. Orders leave through the static-IP proxy only. * Instruments - the exact option (NFO for NIFTY, BFO for SENSEX): symbol, token, lot size, tick size and real expiry. * TickFeed - the trader's own Kite WebSocket (full mode: last price, best bid and ask) for only the options being traded. Secrets
 
-Top-level declarations: `KiteError` (line 53), `read_env_file` (line 63), `KiteConfig` (line 80), `load_token` (line 91), `load_config` (line 109), `latest_state` (line 125), `Pace` (line 135), `KiteRest` (line 159), `_finite` (line 291), `own_uncommitted_cash` (line 300), `broker_quantity` (line 345), `Contract` (line 363), `Instruments` (line 378), `split_frame` (line 461), `_u32` (line 479), `decode_quote` (line 483), `TickFeed` (line 502)
+Top-level declarations: `KiteError` (line 53), `read_env_file` (line 63), `KiteConfig` (line 80), `load_token` (line 91), `load_config` (line 109), `latest_state` (line 125), `Pace` (line 135), `KiteRest` (line 159), `_finite` (line 291), `own_uncommitted_cash` (line 300), `broker_quantity` (line 354), `Contract` (line 372), `Instruments` (line 387), `split_frame` (line 470), `_u32` (line 488), `decode_quote` (line 492), `TickFeed` (line 511)
 
 Engine dependencies: `teacher_trade`
 
@@ -3034,7 +3034,7 @@ Declared tables: `te_actions`, `te_anomalies`, `te_calls`, `te_events`, `te_inte
 
 Teacher Execution: open interest around a called option (gsafe_smarter, 19 Dec 2026). The research signal (docs/teacher-execution/RESEARCH.md, Rounds 5-6), unchanged: * every 5 s (IST clock grid) the open interest of each watched option is sampled from its latest tick, if that tick is at most 30 s old; * for a call on strike K, CE = the sum over K-2..K+2 strikes of the CE open interest, PE the same for puts (all ten must be sampled, both sums non-zero); * the put/call ratio PE/CE now against 180 s before: rising favours a CE (+1), falling favours a PE (+1); the opposite is -1; anything missing is 0 (unknown). Pure: ticks and clock times in, a direction out. The trader feeds it from the Kite
 
-Top-level declarations: `_sec` (line 29), `EntryDecision` (line 34), `IndexHistory` (line 40), `OiBoard` (line 97)
+Top-level declarations: `_sec` (line 29), `EntryDecision` (line 34), `IndexHistory` (line 40), `OiBoard` (line 108)
 
 Engine dependencies: `teacher_trade`
 
@@ -3076,7 +3076,7 @@ Engine dependencies: `teacher_parser`
 
 Teacher Execution trade rules: the owner's buy, stop and exit rules (18 Dec 2026). Pure and deterministic: quotes in, actions out. No broker, no I/O, no clock. Paper trading (phase 3) and real orders (phase 4) both drive this one object, so the rules are written and tested once. Prices are Decimal points of premium. Owner rules * One entry and one exit per call: no averaging, no partial exit, no re-entry, and no second trade on an option that is already being traded. * Size: TE_LOTS lots (default 1). * Buy only between the called price and TE_ENTRY_ABOVE (5) above it, never lower. Above that the call is ignored at once (a wrong message, or the move is gone); below it, wait for the price to r
 
-Top-level declarations: `_d` (line 98), `to_tick` (line 108), `Amount` (line 115), `_onoff` (line 136), `_hhmm` (line 145), `TradeRules` (line 160), `CallLevels` (line 348), `Quote` (line 373), `Action` (line 388), `depth_price` (line 394), `sized` (line 411), `offered` (line 420), `_price` (line 428), `TeacherTrade` (line 435), `TeacherBook` (line 763)
+Top-level declarations: `_d` (line 101), `to_tick` (line 111), `Amount` (line 118), `_onoff` (line 139), `_hhmm` (line 148), `TradeRules` (line 163), `CallLevels` (line 354), `Quote` (line 379), `Action` (line 394), `depth_price` (line 400), `sized` (line 417), `offered` (line 426), `_price` (line 434), `TeacherTrade` (line 441), `TeacherBook` (line 769)
 
 Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests/test_teacher_trader.py`
 
@@ -3084,7 +3084,7 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 96), `_print_line` (line 100), `TraderSettings` (line 109), `contract_to_json` (line 196), `contract_from_json` (line 202), `levels_to_json` (line 208), `levels_from_json` (line 213), `Store` (line 218), `StorePending` (line 322), `Ledger` (line 399), `Live` (line 469), `Approval` (line 625), `classify` (line 634), `money` (line 649), `Trader` (line 656), `Delivery` (line 3047), `inspect_account` (line 3122), `Runtime` (line 3151), `sensex_terms` (line 3361), `status_text` (line 3369), `check` (line 3377), `main` (line 3446)
+Top-level declarations: `now_ist` (line 96), `_print_line` (line 100), `TraderSettings` (line 109), `contract_to_json` (line 196), `contract_from_json` (line 202), `levels_to_json` (line 208), `levels_from_json` (line 213), `Store` (line 218), `StorePending` (line 322), `Ledger` (line 399), `Live` (line 469), `Approval` (line 625), `classify` (line 634), `money` (line 649), `Trader` (line 656), `Delivery` (line 3053), `inspect_account` (line 3128), `Runtime` (line 3157), `sensex_terms` (line 3381), `status_text` (line 3389), `check` (line 3397), `main` (line 3468)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 
