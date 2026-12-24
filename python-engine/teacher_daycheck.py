@@ -5,6 +5,9 @@ the day's recorded messages at the time they really arrived, the owner's button 
 prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is
 what the time and the orders at Zerodha cost.
 
+An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
+not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result.
+
 A separate program that only reads: the trader's and the reader's databases are opened read only, the ticks are
 the recorder's checked archive, nothing is sent to Zerodha, and it does not run in market hours. It writes
 data/teacher_daycheck/<day>.json and, with --notify, one short message to the Teacher group.
@@ -192,18 +195,25 @@ class SilentBot:
         return None
 
 
-async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks=None) -> dict:
-    """The day through the trader's own code. {call id: {...}} of what it bought, and the rest with the reason."""
+def day_rules(d: Day, setting=tt.read_setting) -> TradeRules:
+    """The settings the trader had, whatever it traded with."""
+    return TradeRules.from_env(lambda name: d.strategy if name == "TE_STRATEGY" else setting(name))
+
+
+async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks=None, paper_side: bool = False) -> dict:
+    """The day through the trader's own code. {call id: {...}} of what it bought, and the rest with the reason.
+    paper_side: only the indices that are on paper only that day, with their own START_CASH."""
     get = lambda name: {"TE_MODE": "paper", "TE_STRATEGY": d.strategy}.get(name) or setting(name)
-    rules = TradeRules.from_env(get)
+    rules = dataclasses.replace(day_rules(d, setting), paper_side=paper_side)
+    cash = START_CASH if paper_side else d.cash
     settings = dataclasses.replace(tr.TraderSettings.from_env(get), owner_ids=frozenset({1}), channel_id=d.channel_id,
-                                   paper_wallet=d.cash)
+                                   paper_wallet=cash)
     observer = to.TeacherObserver(str(tmp / "reader.db"), to.TeacherPolicy(
         channel_id=d.channel_id, store_text=True, repair_targets=tt.onoff(setting("TE_REPAIR_TARGETS") or "on")))
     store, start = tr.Store(tmp / "trader.db"), datetime.combine(d.day, time(0), IST)
     for db in (observer.conn, store.db):
         db.execute("PRAGMA synchronous=OFF")
-    store.put("paper_base", d.cash)
+    store.put("paper_base", cash)
     clock = SimpleNamespace(now=start + timedelta(hours=8, minutes=55))
     options, feed, trouble = ListedOptions(folder), Feed(), []
     saved, tr._time = tr._time, SimpleNamespace(monotonic=lambda: (clock.now - start).total_seconds())
@@ -321,6 +331,38 @@ def compare(d: Day, r: dict) -> dict:
             "rows": rows, "prices_used": r["prices_used"], "trouble": r["trouble"]}
 
 
+def paper_result(r: dict) -> dict:
+    """The paper run of the indices without real orders, as it is kept with the day."""
+    rows = sorted(r["trades"].values(), key=lambda x: x["bought_at"])
+    return {"trades": rows, "net": str(sum((Decimal(x["net"]) for x in rows if x["net"] is not None), Decimal(0))),
+            "not_bought": r["not_bought"], "trouble": r["trouble"]}
+
+
+def paper_lines(res: dict, earlier: list) -> list:
+    """The paper result of the day and since it began, for the evening's message."""
+    p = res.get("paper")
+    if p is None:
+        return []
+    name = " and ".join(p["indices"])
+    if "failed" in p:
+        return [f"🧪 {name} on paper: today's result could not be made ({p['failed']})."]
+    won = lambda rows: sum(Decimal(x["net"] or 0) > 0 for x in rows)
+    count = lambda rows: f"{len(rows)} trade{'s' if len(rows) != 1 else ''}, {won(rows)} won"
+    rows = p["trades"]
+    lines = [f"🧪 {name} on paper (no real money): " + (
+        f"{count(rows)}, {money(Decimal(p['net']))}." if rows else "no trades today.")]
+    lines += [f"• {x['what']}, {x['lots']} lot{'s' if x['lots'] != 1 else ''}: {money(Decimal(x['net'] or 0))}." for x in rows]
+    before = [e for e in earlier if "trades" in e.get("paper", {})]
+    if before:
+        every = [x for e in before for x in e["paper"]["trades"]] + rows
+        since = min(date.fromisoformat(e["day"]) for e in before)
+        lines.append(f"Since {since:%d %b}: {count(every)}, "
+                     f"{money(sum((Decimal(x['net'] or 0) for x in every), Decimal(0)))}.")
+    if p["trouble"]:
+        lines.append(f"⚠️ The paper run had {len(p['trouble'])} errors: treat its numbers with care.")
+    return lines
+
+
 def like_for_like(results: list) -> dict:
     """What buying and selling cost against the replay's prices, on trades that both sides sold at the same time."""
     rows = [x for res in results for x in res["rows"] if x.get("same_exit")]
@@ -360,7 +402,7 @@ def message(res: dict, earlier: list) -> str:
             lines.append(f"Since {since:%d %b}: {every['trades']} like-for-like trades, {costs(every)}.")
     if res["trouble"]:
         lines.append(f"⚠️ The replay had {len(res['trouble'])} errors: treat its numbers with care.")
-    return "\n".join(lines)
+    return "\n".join(lines + paper_lines(res, earlier))
 
 
 # =============================================================================== running
@@ -376,6 +418,15 @@ def check_day(d: Day, folder: Path) -> dict:
     began = _time.monotonic()
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         res = compare(d, asyncio.run(replay(d, folder, Path(tmp))))
+    indices = day_rules(d).for_day(d.day).paper_only
+    if indices:
+        try:                                  # (a failure here never costs the day its real comparison)
+            with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+                res["paper"] = paper_result(asyncio.run(replay(d, folder, Path(tmp), paper_side=True)))
+        except Exception as exc:              # noqa: BLE001
+            print(f"{d.day}: the paper run failed: {type(exc).__name__}: {exc}", flush=True)
+            res["paper"] = {"failed": type(exc).__name__}
+        res["paper"]["indices"] = list(indices)
     res["seconds"] = round(_time.monotonic() - began)
     save(res)
     return res

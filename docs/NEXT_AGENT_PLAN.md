@@ -1,3 +1,17 @@
+## Teacher Execution SENSEX on paper only | 24 December 2026
+
+Problem. SENSEX adds almost nothing to the result and a large part of the losses. The owner decided to keep it on paper. Base 1f92776d, branch claude/teacher-sensex-paper. Files: teacher_trade (rule and date), teacher_trader (refusal at the call, in the book and before a buy; messages), teacher_daycheck (second, SENSEX-only replay and its message), tests/test_teacher_sensex_paper.py. No new table, one optional setting (TE_SENSEX_PAPER).
+
+Evidence. Replay of 23 recorded days with today's rules and hidden dips, after charges, one lot of SENSEX: 73 trades, 51 won, 11,358 profit and 10,100 loss, net 1,258 +/- 3,832. NIFTY on the same days: 71,456. So SENSEX brought about 2% of the net and 27% of the money lost. Without its two best days it is negative.
+
+Acceptance. From 28 December no SENSEX order in real mode by any way a call can come in; NIFTY trades exactly as if the SENSEX calls had not been posted; a held SENSEX trade is still sold; 24 December is still checked with SENSEX as real; the evening message shows the paper trades and the running total. Counts in the handover checklist.
+
+Limits. Paper does not have the delay and prices of real orders. A SENSEX trade made only 17 rupees on average in the replay, so a small paper profit is not yet a reason to go back to real orders.
+
+Rollout. GitHub, after the market closes with no position open, then install the trader task with the same pinned strategy. The daily check task needs no change. Rollback: TE_SENSEX_PAPER=off, or check out 1f92776d and install again.
+
+Remaining. Bring SENSEX back only after about 30 paper trades in profit, by the owner's word. Not decided yet: a permanent hard day limit, and a step-down brake before a fourth lot. The 24 December entry in SPECIAL_DAYS can go once that day has been checked.
+
 ## Teacher Execution one-lot SENSEX and the owner's terms for 24 December | 24 December 2026
 
 Problem. The first real morning of the guardian strategy reached the 5,000 day limit at 09:40, mostly through two three-lot SENSEX trades. The owner decided: SENSEX at most one lot from now on, NIFTY up to three; for this one day a limit of 6,000 for the account, with their own trade counted, as a hard stop; and for this one day NIFTY profit steps before the 80% lock. Base 98bdafcc, branch claude/teacher-day-limit. Files: teacher_trade, teacher_trader, tests/test_teacher_day_terms.py, two adapted settings tests. No new table, no new required setting.

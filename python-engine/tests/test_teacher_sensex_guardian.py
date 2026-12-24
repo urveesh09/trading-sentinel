@@ -63,7 +63,8 @@ def test_none_of_them_is_missing():
 
 def test_everything_else_is_stretch_3():
     assert SENSEX_GUARDIAN == "pinnacle_g_stretch3_sensex_guardian" and SENSEX_GUARDIAN in STRATEGIES
-    assert dataclasses.replace(NEW, strategy=OLD.strategy, nifty_room="off", sensex_lots=None) == OLD and NEW.t1_lock
+    assert dataclasses.replace(NEW, strategy=OLD.strategy, nifty_room="off", sensex_lots=None, sensex_paper=False) == OLD and NEW.t1_lock
+    assert (NEW.sensex_paper, OLD.sensex_paper) == (True, False)      # test_teacher_sensex_paper.py
     assert (NEW.sensex_lots, OLD.sensex_lots) == (1, None)            # test_teacher_day_terms.py
     assert (NEW.nifty_room, OLD.nifty_room) == ("on", "off")          # the roomier NIFTY lock
     for name in ("smarter", "pinnacle", "stretch3", "max_entry_lots"):

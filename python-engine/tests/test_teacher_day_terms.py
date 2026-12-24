@@ -10,7 +10,8 @@ import pytest
 import teacher_trade
 import teacher_trader as tr
 from teacher_broker import side_charges
-from teacher_trade import (BUYING, CANCELLED, CLOSED, IST, OPEN, SELL, SENSEX_GUARDIAN, SPECIAL_DAYS, WAITING, CallLevels,
+from teacher_trade import (BUYING, CANCELLED, CLOSED, IST, OPEN, SELL, SENSEX_GUARDIAN,
+                           SENSEX_PAPER_FROM, SPECIAL_DAYS, WAITING, CallLevels,
                            Quote, TeacherTrade, TradeRules, to_tick)
 from tests.test_teacher_trader import (CALL, CALL2, T0, TOKEN, TOKEN2, TwoKite, World, _kb, _reset_timers, contract,
                                        depth_tick, run, stretch_call)
@@ -52,8 +53,11 @@ def test_the_terms_hold_for_one_day_and_one_strategy_only():
     assert dataclasses.replace(TODAY, max_day_loss=D(5000), outside_net=D(0), hard_day_loss=False, early_steps=False) == USUAL
     assert list(SPECIAL_DAYS) == [DAY]
     for i in range(-400, 400):
-        if i:
-            assert USUAL.for_day(DAY + timedelta(days=i)) is USUAL
+        day = DAY + timedelta(days=i)
+        if i and day < SENSEX_PAPER_FROM:
+            assert USUAL.for_day(day) is USUAL
+        elif i:                                                      # SENSEX on paper (test_teacher_sensex_paper.py)
+            assert USUAL.for_day(day) == dataclasses.replace(USUAL, paper_only=("SENSEX",))
     assert USUAL.outside_net == 0 and (USUAL.max_day_loss, USUAL.hard_day_loss, USUAL.early_steps) == (D(5000), False, False)
     for name in set(teacher_trade.STRATEGIES) - {SENSEX_GUARDIAN}:
         rules = TradeRules.from_env({"TE_STRATEGY": name}.get)

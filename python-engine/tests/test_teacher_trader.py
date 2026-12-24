@@ -4404,7 +4404,7 @@ def test_stretch_profile():
     env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000", "TE_NIFTY_ROOM": "off"}
     assert tr.TraderSettings.from_env(env.get).paper_wallet == 25000
     same = __import__("dataclasses").replace
-    usual = lambda e: same(TradeRules.from_env(e.get), sensex_lots=None)          # (24 Dec: test_teacher_day_terms.py)
+    usual = lambda e: same(TradeRules.from_env(e.get), sensex_lots=None, sensex_paper=False)   # (24 Dec: own tests)
     assert usual({**env, "TE_T1_LOCK": "off"}) == STRETCH
     assert usual(env) == same(STRETCH, t1_lock=True)                              # 22 Dec
     assert (STRETCH.max_open, STRETCH.max_day_loss, STRETCH.giveback_arm) == (2, 5000, 1500)

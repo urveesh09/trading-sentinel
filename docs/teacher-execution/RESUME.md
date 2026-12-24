@@ -1,3 +1,7 @@
+## Teacher Execution | SENSEX on paper only | 24 December 2026
+
+Branch claude/teacher-sensex-paper on 1f92776d. From 28 December SENSEX calls get no real order with the guardian strategy (TE_SENSEX_PAPER); the daily check trades them on paper in a second replay and reports the result. See the system guide for behavior and the active plan for evidence and limits.
+
 ## Teacher Execution | One-lot SENSEX, terms for 24 December | 24 December 2026
 
 Branch claude/teacher-day-limit on 98bdafcc. SENSEX buys at most one lot with the guardian strategy (TE_SENSEX_LOTS), NIFTY up to three. For 24 December only: a 6,000 day limit that counts open trades and the owner's own trade, and NIFTY profit steps before the 80% lock. See the system guide for behavior and the active plan for evidence and limits.

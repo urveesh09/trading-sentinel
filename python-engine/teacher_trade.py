@@ -52,7 +52,8 @@ SENSEX options only and before the 80% protection starts:
   * once the best bid has gained 20 points, the stop holds half of that gain (never below the floor
     above costs), as long as the price is still above that level; it only moves up;
   * the open interest exit needs the bid 12 points below the fill, or D below it when D is smaller.
-  * at most one lot (TE_SENSEX_LOTS, 24 Dec 2026).
+  * at most one lot (TE_SENSEX_LOTS, 24 Dec 2026);
+  * from 28 Dec 2026 on paper only (TE_SENSEX_PAPER): no real order, the evening check trades it on paper.
 TE_NIFTY_ROOM (23 Dec 2026; NIFTY options only) is a roomier lock: off, watch or on. "on" is the default of
 pinnacle_g_stretch3_sensex_guardian: it trades in place of TE_T1_LOCK, which is followed beside each trade for the
 day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trades. It starts at the same 80% of D, then:
@@ -151,6 +152,9 @@ SPECIAL_DAYS = {
     date(2026, 12, 24): {"max_day_loss": Decimal(6000), "outside_net": Decimal(1900), "hard_day_loss": True, "early_steps": True},
 }
 
+# From this day SENSEX calls get no real order with the guardian strategy (the owner's choice of 24 Dec 2026; TE_SENSEX_PAPER).
+SENSEX_PAPER_FROM = date(2026, 12, 28)
+
 
 @dataclass(frozen=True)
 class TradeRules:
@@ -195,6 +199,9 @@ class TradeRules:
     hard_day_loss: bool = False                # the limit counts open trades too: no first stop risks more than is left
     outside_net: Decimal = Decimal(0)          # the owner's own trades of that day, counted in the limit (rounded down)
     sensex_lots: Optional[int] = None          # most lots of a SENSEX call (TE_SENSEX_LOTS); None: as any other call
+    sensex_paper: bool = False                 # SENSEX is traded on paper only (TE_SENSEX_PAPER) ...
+    paper_only: tuple = ()                     # ... the indices without real orders on this day (set by for_day)
+    paper_side: bool = False                   # ... the evening's paper run: only those indices, nothing else
     early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
     step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
     step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
@@ -265,9 +272,16 @@ class TradeRules:
         most = self.max_entry_lots
         return most if self.sensex_lots is None or underlying != "SENSEX" else min(most, self.sensex_lots)
 
+    def takes(self, underlying: str) -> bool:
+        """May calls of this index be bought here? An index on paper only never gets a real order."""
+        return (underlying in self.paper_only) == self.paper_side
+
     def for_day(self, day: date) -> "TradeRules":
-        """These rules with the owner's own terms for that one day, if there are any (SPECIAL_DAYS)."""
-        terms = SPECIAL_DAYS.get(day) if self.strategy == SENSEX_GUARDIAN else None
+        """These rules with the owner's own terms for that one day, if there are any (SPECIAL_DAYS), and with the
+        indices that are on paper only that day."""
+        terms = dict(SPECIAL_DAYS.get(day) or {}) if self.strategy == SENSEX_GUARDIAN else {}
+        if self.sensex_paper and day >= SENSEX_PAPER_FROM:
+            terms["paper_only"] = ("SENSEX",)
         return replace(self, **terms) if terms else self
 
     @classmethod
@@ -288,6 +302,8 @@ class TradeRules:
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
         kw["sensex_lots"] = 1 if kw["strategy"] == SENSEX_GUARDIAN else None        # the owner's choice of 24 Dec 2026
         take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
+        kw["sensex_paper"] = kw["strategy"] == SENSEX_GUARDIAN                      # the owner's choice of 24 Dec 2026
+        take("TE_SENSEX_PAPER", "sensex_paper", _onoff)
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
         take("TE_LOTS", "lots", lambda v: int(str(v).strip()))
@@ -787,6 +803,8 @@ class TeacherBook:
         """Returns (trade, None) or (None, reason)."""
         if key in self.trades:
             return None, "already_traded"
+        if not self.rules.takes(underlying):
+            return None, "paper_only"
         if self.stopped_for_the_day:
             return None, "day_loss_limit"
         live = [(c, t) for c, t in self.trades.values() if t.state in ACTIVE]
@@ -806,6 +824,8 @@ class TeacherBook:
         order of the old call was ever sent."""
         if key in self.trades:
             return None, "already_traded"
+        if not self.rules.takes(underlying):
+            return None, "paper_only"
         if self.stopped_for_the_day:
             return None, "day_loss_limit"
         old = self.trades[old_key][1] if old_key in self.trades else None

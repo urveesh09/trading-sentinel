@@ -56,7 +56,7 @@ import sqlite3
 import sys
 import time as _time
 from collections import deque
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, datetime, time, timedelta
 from decimal import Decimal
 from pathlib import Path
@@ -70,7 +70,8 @@ from teacher_observer import CALL_SOURCE_DELETED, CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           STRETCH3, SENSEX_GUARDIAN, TradeRules, _d, _price, depth_price, offered, sized, to_tick)
+                           STRETCH3, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, SPECIAL_DAYS, TradeRules, _d, _price,
+                           depth_price, offered, sized, to_tick)
 from teacher_room import ROOM, T1, Moves, Twin
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
@@ -587,6 +588,7 @@ class Live:
             "buy_not_filled": "the buy attempt limit was reached",
             "replaced_by_fresh_call": "the teacher's fresh call on this option took its place",
             "contract_corrected": "the teacher corrected the option",
+            "paper_only": f"{self.contract.underlying} is on paper only, no real order",
             "dropped_by_owner": "dropped by the owner after the teacher's correction",
         }.get(reason, reason.replace("_", " "))
         return f"⏭ {self.label()} · Entry watch cancelled: {detail}. {self.entry_status()}"
@@ -1126,6 +1128,8 @@ class Trader:
         intent = classify(ev["kind"], ev["text"])
         text = (ev["text"] or ev["kind"] or "")[:120]
         tagged_to = self._current(self.ledger.link(ev["reply_to"])) if ev["reply_to"] is not None else None
+        if self._about_paper(tagged_to or call_id):
+            return                            # never a question about our real trades
         if tagged_to is not None and tagged_to in self.live:
             target = self.live[tagged_to]
             if target.trade.state not in ACTIVE:
@@ -1163,6 +1167,13 @@ class Trader:
             await self.say(f"🗑 The teacher deleted the call {live.label()}. The trade carries on by the rules.",
                            live.call_id)
 
+    def _about_paper(self, call_id: Optional[str]) -> bool:
+        """Is this a call we do not hold, on an index that is on paper only?"""
+        if call_id is None or call_id in self.live or not self.rules.paper_only:
+            return False
+        row = self.ledger.call(call_id.split("/", 1)[0])
+        return row is not None and not self.rules.takes(row["underlying"])
+
     async def new_call(self, call_id: str, received: datetime, age: float, repeat: bool) -> None:
         row = self.ledger.call(call_id)
         if row is None or call_id in self.live:   # (seen again after a restart: already ours)
@@ -1184,6 +1195,12 @@ class Trader:
                                f"(limit {self.s.max_call_age_sec}s). No buy attempted for this call.", call_id)
             else:
                 self.log(f"call {what} seen {int(age)} s late: not traded", call_id)
+            return
+        if not self.rules.takes(row["underlying"]):
+            self.store.note_call(self.mode, call_id, "not part of the paper run" if self.rules.paper_side else
+                                 f"{row['underlying']} is on paper only")
+            await self.say(f"🧪 Call {what}: {row['underlying']} is on paper only, no real order. "
+                           f"Its paper result comes with this evening's check.", call_id)
             return
         if not self.s.trading:
             self.store.note_call(self.mode, call_id, "trading is switched off")
@@ -2307,6 +2324,9 @@ class Trader:
         await self.execute(live, live.trade.stop_waiting(reason), None)
 
     async def _buy(self, live: Live, a, q: Optional[Quote]) -> None:
+        if not self.rules.takes(live.contract.underlying):
+            await self._give_up(live, "paper_only")     # whatever way the call came in: no order leaves
+            return
         if self.mode != "real":
             await self._buy_now(live, a, q)
             return
@@ -3132,6 +3152,8 @@ class Runtime:
     """Wires the trader to Kite, the bot and the clock, and keeps them going all day."""
 
     def __init__(self, settings: TraderSettings, rules: TradeRules):
+        if settings.mode == "paper":              # everything is on paper then: SENSEX is traded as well
+            rules = replace(rules, sensex_paper=False)
         self.s, self.rules = settings, rules
         self.store = Store(TRADER_DB)
         self.ledger = Ledger(LEDGER_DB, settings.channel_id)
@@ -3316,7 +3338,7 @@ class Runtime:
                      "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
                     + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
                     + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
-                    + (f", SENSEX at most {rules.sensex_lots}" if rules.sensex_lots else "")
+                    + sensex_terms(rules, t.day, "SENSEX at most {}")
                     + f", max {rules.max_open} trades, day loss limit {money(rules.max_day_loss)}"
                     + (" today only, open trades counted" if rules.hard_day_loss else "")
                     + (f", with {money(rules.outside_net)} from your own trade." if rules.outside_net else ".")
@@ -3336,6 +3358,14 @@ class Runtime:
             await self.close_session()
 
 
+def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:
+    """', ...' for the start message and the check: how SENSEX is traded on this day."""
+    if rules.for_day(day).paper_only:
+        return ", SENSEX on paper only"
+    return ((", " + lots.format(rules.sensex_lots) if rules.sensex_lots else "")
+            + (f" (on paper only from {SENSEX_PAPER_FROM:%d %b})" if rules.sensex_paper else ""))
+
+
 def status_text(settings: TraderSettings) -> str:
     store = Store(TRADER_DB)
     trader = Trader.__new__(Trader)
@@ -3353,9 +3383,9 @@ async def check(settings: TraderSettings) -> int:
           + (f", up to {rules.max_entry_lots} with OI, depth and cash, give-back check from {money(rules.giveback_arm)}"
              if rules.smarter and rules.second_lot else ""))
     print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}"
-          + (f", SENSEX at most {rules.sensex_lots} lot" if rules.sensex_lots else ""))
+          + sensex_terms(rules, now_ist().date(), "SENSEX at most {} lot"))
     today = rules.for_day(now_ist().date())
-    if today != rules:
+    if now_ist().date() in SPECIAL_DAYS and today != rules:
         print(f"TODAY ONLY: day loss limit {money(today.max_day_loss)} with open trades counted"
               + (f", and {money(today.outside_net)} from the owner's own trade" if today.outside_net else "")
               + (", early NIFTY profit steps" if today.early_steps else ""))
