@@ -1,3 +1,13 @@
+## Teacher Execution one-lot SENSEX and the owner's terms for 24 December | 24 December 2026
+
+With pinnacle_g_stretch3_sensex_guardian only.
+
+- **SENSEX buys one lot** (TE_SENSEX_LOTS, 1 to 3, default 1 with this strategy; no own limit with the others). NIFTY keeps up to three lots under the same conditions as before.
+- **SPECIAL_DAYS in teacher_trade.py** holds terms for single dates. The trader applies them when a day starts (TradeRules.for_day) and drops them the next day; no setting has to be changed back. The only entry is 24 December 2026: day limit 6,000 instead of 5,000, about 1,900 from the owner's own trade counted in, open trades counted, and NIFTY profit steps.
+- **A day limit that counts open trades** (hard_day_loss, that day only). At the buy the first stop, and so the stop order at Zerodha, is placed no lower than what is left of the limit allows, after charges, other open trades at their stops, and 100 rupees kept free. The largest size is taken for which that stop is the usual one or at least as far below the price as T1 is above it. If not even one lot fits, the call is skipped with a message. Once a second the trader also adds open trades at the price of now: if the limit is reached all the same, it sells everything and stops for the day. A jump past the stop can still cost a little more.
+- **NIFTY profit steps** (early_steps, that day only, before the 80% protection starts). From 30% of D gained the stop holds the floor above costs. From 50% it holds 30% of D, from 60% 40%, from 70% 50%. It never moves down. The exit reads "early profit lock".
+- **The saved stop for the day** now carries the limit it was reached under when that is not the usual one. A stop saved under a smaller limit does not hold on a day whose limit is larger.
+
 ## Teacher Execution faster reads and the daily check | 24 December 2026
 
 Real mode only, unless noted. No strategy rule, lot, limit or stop changed. One additive table (tt_sales), nothing to migrate.

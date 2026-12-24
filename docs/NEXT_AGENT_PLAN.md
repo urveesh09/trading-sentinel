@@ -1,3 +1,17 @@
+## Teacher Execution one-lot SENSEX and the owner's terms for 24 December | 24 December 2026
+
+Problem. The first real morning of the guardian strategy reached the 5,000 day limit at 09:40, mostly through two three-lot SENSEX trades. The owner decided: SENSEX at most one lot from now on, NIFTY up to three; for this one day a limit of 6,000 for the account, with their own trade counted, as a hard stop; and for this one day NIFTY profit steps before the 80% lock. Base 98bdafcc, branch claude/teacher-day-limit. Files: teacher_trade, teacher_trader, tests/test_teacher_day_terms.py, two adapted settings tests. No new table, no new required setting.
+
+Evidence. 23 days of recorded prices with hidden dips. SENSEX made 9 +/- 59 a lot after charges, NIFTY 286 +/- 76. Capping SENSEX at one lot costs 8,666 +/- 5,442 on those days, nearly all from two of them; it is a choice for smaller losses, not for more profit. The NIFTY steps cost 151 +/- 58 a lot on the teacher's calls (286 falls to 135) and change nothing on made-up calls (+2 +/- 10). In return no trade that had gained 30% of D ended as a loss (15% did), and losses fall from 184 to 78 a lot. Starting at 10% of D costs more (203 a lot). So the steps are for that day only and should not become the rule without the owner's word.
+
+Acceptance, checked in Dev with Python 3.11.9 (counts in the handover checklist): the terms hold on 24 December 2026 only; one lot of SENSEX and three of NIFTY in paper and real mode; a restart after the 5,000 stop goes on and one after the 6,000 stop does not; the worst result at the stops stays inside the limit, also with two open trades; random paths differ from the usual rules only by the steps.
+
+Limits. The owner's own trade is a fixed number, so later trades by hand are not seen. The evening check of 24 December replays the whole day under the new terms, so the morning's three-lot SENSEX trades will not match.
+
+Rollout. GitHub, in market hours by the owner's order, with no position open, then install the trader task with the same pinned strategy. Rollback: check out 98bdafcc and install again (it stops at 5,000), or TE_SENSEX_LOTS=3 for the lots alone.
+
+Remaining. Remove the 24 December entry with the next release; it has no effect after that day.
+
 ## Teacher Execution faster reads and the daily check | 24 December 2026
 
 Problem. The audit of 24 December found time lost around orders and messages, and no record of how long a sale takes. The owner asked for four things: faster order confirmation, sale times with a daily comparison of real and replay prices, one-step selling in simulation only, and reading the channel every 1 to 2 s. Base 46f9352a, branch claude/teacher-fast-confirm. Files: teacher_broker, teacher_kite, teacher_trader, teacher_userclient, new teacher_daycheck, scripts/teacher_daycheck_task.ps1, tests/test_teacher_order_messages.py, tests/test_teacher_fast_read.py, tests/test_teacher_daycheck.py. New table tt_sales (created on start). Settings TE_ORDER_PUSH and TE_FAST_READ, both default on.

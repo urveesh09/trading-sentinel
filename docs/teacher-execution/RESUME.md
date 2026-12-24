@@ -1,3 +1,7 @@
+## Teacher Execution | One-lot SENSEX, terms for 24 December | 24 December 2026
+
+Branch claude/teacher-day-limit on 98bdafcc. SENSEX buys at most one lot with the guardian strategy (TE_SENSEX_LOTS), NIFTY up to three. For 24 December only: a 6,000 day limit that counts open trades and the owner's own trade, and NIFTY profit steps before the 80% lock. See the system guide for behavior and the active plan for evidence and limits.
+
 ## Teacher Execution | Faster reads and the daily check | 24 December 2026
 
 Branch claude/teacher-fast-confirm on 46f9352a. Zerodha's order messages cut the waits between order reads (TE_ORDER_PUSH), the reader asks Telegram for new posts every 2 s in market hours (TE_FAST_READ), sale times are recorded, and each evening a separate read-only program replays the day and compares its prices with the real ones. No strategy change. See the system guide for behavior and the active plan for verification.

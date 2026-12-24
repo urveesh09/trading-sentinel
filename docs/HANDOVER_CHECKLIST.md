@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Teacher one-lot SENSEX and the terms for 24 December (24 Dec): built in Dev on 98bdafcc. 1060 Teacher tests pass (46 new). Of 24 deliberate breaks 23 were caught and one changes nothing.
+- [ ] Release in market hours by the owner's order with no position open: install the trader with the same pinned strategy, check the start message (day loss limit 6,000 today only, SENSEX at most 1). On 28 December check that it says 5,000 again.
 - [x] Teacher faster order confirmation, 2 s channel read, sale times and daily check (24 Dec): built in Dev on 46f9352a. 1014 Teacher tests pass (59 new), also with made-up, late and dropped order messages. All 32 deliberate breaks were caught.
 - [ ] Release with no position open (24 December before the open, by the owner's choice): restart reader and trader with the same strategy, install the "Teacher Day Check" task, look for "fast channel read works" in the reader log. After the first live day read the "order messages" and "sale msg=" log lines.
 - [ ] One-step selling was simulated only. Real use needs Zerodha's confirmation and the owner's decision.
