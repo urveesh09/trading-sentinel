@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher faster order confirmation, 2 s channel read, sale times and daily check (24 Dec): built in Dev on 46f9352a. 1014 Teacher tests pass (59 new), also with made-up, late and dropped order messages. All 32 deliberate breaks were caught.
+- [ ] Release with no position open (24 December before the open, by the owner's choice): restart reader and trader with the same strategy, install the "Teacher Day Check" task, look for "fast channel read works" in the reader log. After the first live day read the "order messages" and "sale msg=" log lines.
+- [ ] One-step selling was simulated only. Real use needs Zerodha's confirmation and the owner's decision.
 - [x] Roomier NIFTY lock (23 Dec): trades NIFTY with the guardian strategy (TE_NIFTY_ROOM, on by the owner's choice), the earlier lock is recorded beside it. Not proven better. Dev only. 955 Teacher tests pass (128 new). Of 23 deliberate breaks 22 were caught and one changes nothing.
 - [ ] Release with the SENSEX guardian and deleted calls after market hours, no position open. Pin pinnacle_g_stretch3_sensex_guardian with install, a restart keeps the old strategy. Review the lock after about 30 locked NIFTY trades.
 - [x] Deleted Teacher calls (23 Dec): a call deleted before we bought it ends and frees its slot. Dev only, on top of the SENSEX guardian. 827 Teacher tests pass (47 new), and seven deliberately broken guards were each caught.
