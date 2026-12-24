@@ -54,6 +54,9 @@ SENSEX options only and before the 80% protection starts:
   * the open interest exit needs the bid 12 points below the fill, or D below it when D is smaller.
   * at most one lot (TE_SENSEX_LOTS, 24 Dec 2026);
   * from 28 Dec 2026 on paper only (TE_SENSEX_PAPER): no real order, the evening check trades it on paper.
+TE_LOSS_TWO (24 Dec 2026; on by default with pinnacle_g_stretch3_sensex_guardian, off with the others): right after a
+loss two lots, never three, when OI favours the call, the index is not weak and it moved the option's way over the last
+minute and the last three (teacher_oi.IndexHistory.with_us). Otherwise one lot, as before.
 TE_NIFTY_ROOM (23 Dec 2026; NIFTY options only) is a roomier lock: off, watch or on. "on" is the default of
 pinnacle_g_stretch3_sensex_guardian: it trades in place of TE_T1_LOCK, which is followed beside each trade for the
 day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trades. It starts at the same 80% of D, then:
@@ -202,6 +205,7 @@ class TradeRules:
     sensex_paper: bool = False                 # SENSEX is traded on paper only (TE_SENSEX_PAPER) ...
     paper_only: tuple = ()                     # ... the indices without real orders on this day (set by for_day)
     paper_side: bool = False                   # ... the evening's paper run: only those indices, nothing else
+    loss_two: bool = False                     # 2 lots right after a loss when OI and the index favour the call (TE_LOSS_TWO)
     early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
     step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
     step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
@@ -304,6 +308,8 @@ class TradeRules:
         take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
         kw["sensex_paper"] = kw["strategy"] == SENSEX_GUARDIAN                      # the owner's choice of 24 Dec 2026
         take("TE_SENSEX_PAPER", "sensex_paper", _onoff)
+        kw["loss_two"] = kw["strategy"] == SENSEX_GUARDIAN                          # the owner's choice of 24 Dec 2026
+        take("TE_LOSS_TWO", "loss_two", _onoff)
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
         take("TE_LOTS", "lots", lambda v: int(str(v).strip()))
