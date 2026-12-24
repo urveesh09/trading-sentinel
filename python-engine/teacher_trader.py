@@ -83,6 +83,7 @@ ZERO_HERO = -1002614416699
 CANCEL_WORDS = re.compile(r"\b(ignore|avoid|cancel|skip|don'?t buy|dont buy|do not buy|no entry)\b")
 EXIT_WORDS = re.compile(r"\b(exit|book|square off|sl hit)\b")
 NOTIFY_STOP_REASONS = ("stop", "stop_raised", "profit_lock")      # target_N is also announced
+DAY_LIMIT_RESERVE = Decimal(100)   # hard day limit: kept free for a sale a little below its stop
 UNTAGGED_ASK_SEC = 900                    # an untagged question stays open 15 min, then "kept"
 FRESH_QUOTE_SEC = 30                      # an older price is never used to sell (paper or real)
 UNCLEAR_BUY_SEC = 60                      # an unclear buy order is looked for this long, then the call ends
@@ -597,6 +598,10 @@ class Live:
             reason = f"trailing stop triggered (SL {money(self.trade.stop)})"
         elif self.trade.end_reason == "guardian" and self.trade.stop is not None:
             reason = f"SENSEX guardian stop triggered (SL {money(self.trade.stop)})"
+        elif self.trade.end_reason == "early_lock" and self.trade.stop is not None:
+            reason = f"early profit lock triggered (SL {money(self.trade.stop)})"
+        elif self.trade.end_reason == "day_limit_stop" and self.trade.stop is not None:
+            reason = f"stop set by today's loss limit triggered (SL {money(self.trade.stop)})"
         elif self.trade.end_reason == "crossed_on_raise":
             reason = "price already at or below the new trailing stop"
         elif self.trade.end_reason == "oi_exit":
@@ -650,6 +655,7 @@ class Trader:
     def __init__(self, settings: TraderSettings, rules: TradeRules, store: Store, ledger: Ledger, *,
                  bot=None, broker=None, instruments=None, feed=None, clock=now_ist, log=None):
         self.s, self.rules, self.store, self.ledger = settings, rules, store, ledger
+        self.usual = rules                        # (self.rules: the same, with that one day's own terms if any)
         self.bot, self.broker, self.instruments, self.feed = bot, broker, instruments, feed
         self.clock = clock
         self.log_fn = log or _print_line
@@ -813,7 +819,8 @@ class Trader:
         if self.day == today:
             return
         self._set_aside(today - timedelta(days=1))
-        self.day, self.book = today, TeacherBook(self.rules)
+        self.day, self.rules = today, self.usual.for_day(today)
+        self.book = TeacherBook(self.rules)
         self.chains = {}                      # today's option lists and open interest start again
         self.live = {k: v for k, v in self.live.items() if v.trade.state in ACTIVE and v.day == today}
         rows = sorted(self.store.trades(self.mode, today),        # closed ones in the order they closed
@@ -822,14 +829,25 @@ class Trader:
             if row["call_id"] in self.live:
                 continue
             self._restore(row)
-        if self.store.get(f"halted_{self.mode}") == today.isoformat():
-            self.book.halt()                  # the loss limit was reached earlier today
+        day, _, limit = (self.store.get(f"halted_{self.mode}") or "").partition("|")
+        if day == today.isoformat():          # the loss limit was reached earlier today ...
+            reached = _d(limit) if limit else self.usual.max_day_loss
+            if self.rules.max_day_loss <= reached:
+                self.book.halt()
+            else:                             # ... but the owner has set a larger one for today since
+                self.log(f"the day's limit was reached at {money(reached)}; today's is {money(self.rules.max_day_loss)}")
         for key, _ in self.book.cancel_waiting():   # e.g. a restart before their cancel was saved
             live = self.live.get(key)
             if live is not None:
                 self.store.save(self.mode, live)
                 self.notices.append((live.watch_ended("day_loss_limit") + " Checked after restart.",
                                      key))
+
+    def _save_halt(self) -> None:
+        """The day is over for new trades, also after a restart (with the limit reached when it is not the usual one)."""
+        limit = self.rules.max_day_loss
+        self.store.put(f"halted_{self.mode}",
+                       self.day.isoformat() + ("" if limit == self.usual.max_day_loss else f"|{limit}"))
 
     def _restore(self, row) -> None:
         live = self._live_from_row(row)
@@ -1226,7 +1244,8 @@ class Trader:
         size = (f"{self.rules.lots} lot ({live.planned_qty}), {self.rules.max_entry_lots} if OI favours it,"
                 if self.rules.smarter and self.rules.second_lot else f"{self.rules.lots} lot ({live.planned_qty})")
         if self.rules.stretch3 and self.rules.second_lot:
-            size = f"1 lot ({live.planned_qty}), up to 3 with OI, depth and cash,"
+            most = self.rules.most_lots(live.contract.underlying)
+            size = f"1 lot ({live.planned_qty})" + (f", up to {most} with OI, depth and cash," if most > 1 else "")
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -1716,6 +1735,10 @@ class Trader:
                     await self.execute(live, live.trade.teacher_exit("teacher_deleted"), None)
                 elif live.trade.state in (WAITING, OPEN):
                     await self.execute(live, live.trade.on_quote(Quote(now, None, None, None)), None)
+        try:
+            await self._hard_day_stop()
+        except Exception as exc:              # noqa: BLE001 - never stops the clock (Zerodha's stops keep working)
+            self.log(f"day limit check failed: {type(exc).__name__}: {exc}")
         await self._room_clock(now)
         asked = {cid for cid, _ in self.fix_asks.values()}
         for live in [lv for lv in self.live.values() if lv.paused and lv.call_id not in asked]:
@@ -2084,7 +2107,8 @@ class Trader:
             if live.bought_qty <= 0 and not closed:   # nothing of ours (bought and sold unseen is booked below)
                 self.store.save(self.mode, live)
                 return
-            more = live.trade.late_fill(price, self.clock(), cost=self._cost(live, price))
+            more = live.trade.late_fill(price, self.clock(), cost=self._cost(live, price),
+                                        least_stop=self._least_stop(live, price, live.held))
             if live.held <= 0:                # bought and sold again unseen: book it once more
                 live.trade.teacher_exit("late_fill")
                 await self.after_sell(live, "found at Zerodha")
@@ -2229,7 +2253,8 @@ class Trader:
             return
         if live.bought_qty > 0:
             price = live.buy_value / live.bought_qty
-            more = live.trade.bought(price, self.clock(), cost=self._cost(live, price))
+            more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
+                                     least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
             await self._opened(live, more, f"✅ Bought {live.instrument()} · {live.bought_qty} at {price:.2f} "
                                            f"(found at Zerodha after an unclear reply or a restart).")
@@ -2252,6 +2277,8 @@ class Trader:
         text += f"\n{live.target_text()}"
         if live.trade.stop != live.levels.stop:
             text += f"\nTeacher SL {money(live.levels.stop)}"
+        if live.trade.stop_reason == "day_limit_stop":
+            text += f"\nStop placed closer so the day stays within {money(self.rules.max_day_loss)}"
         stops = [a for a in more if a.kind in (SET_STOP, MOVE_STOP)]
         for i, a in enumerate(stops):
             await self._stop(live, a, lead=text if i == 0 else None)
@@ -2352,8 +2379,11 @@ class Trader:
                 return
             base = self.rules.lots * live.contract.lot_size
             qty = live.planned_qty = base
+            most = self.rules.most_lots(live.contract.underlying)
             if self.rules.second_lot and oi > 0:
-                if decision is not None and decision.single:
+                if most < 2 * self.rules.lots:
+                    why_two = f"1 lot: the limit for {live.contract.underlying}"
+                elif decision is not None and decision.single:
                     why_two = f"1 lot: {decision.reason}"
                 elif self.book is not None and self.book.last_loss:
                     why_two = "1 lot: the last trade lost"
@@ -2401,7 +2431,7 @@ class Trader:
             need2 = limit * 2 * qty + side_charges(live.contract.exchange, "BUY", limit * 2 * qty) + 50
             if funds is not None and funds >= need2:
                 count = 2
-                if self.rules.stretch3:
+                if self.rules.stretch3 and most >= 3:
                     # Three requires actual depth within the limit. A cheap top level
                     # can hide an unfillable third lot in the average ask.
                     value = limit * 3 * qty
@@ -2412,6 +2442,22 @@ class Trader:
                 why_two = f"{count} lots: OI favours it"
             else:
                 why_two = "1 lot: not enough money for 2"
+        if self.rules.hard_day_loss:          # the stop itself must keep the day inside its limit
+            lots = self._lots_in_day_limit(live, q, qty, limit)
+            if lots * live.contract.lot_size < qty:
+                qty = live.planned_qty = lots * live.contract.lot_size
+                why_two = f"{lots} lot{'s' if lots > 1 else ''}: today's loss limit leaves no room for more"
+            if not lots:
+                left = max(Decimal(0), self.rules.max_day_loss + self._worst_day(live))
+                live.planned_qty = live.contract.lot_size
+                await self.say(f"🛑 Skipped {live.label()}: only {money(left)} is left of today's "
+                               f"{money(self.rules.max_day_loss)} loss limit (open trades counted at their stops), "
+                               f"too little for a sensible stop. {live.entry_status()}", live.call_id)
+                live.trade.buy_unfilled()
+                live.trade.stop_waiting("too_little_left_of_the_day_limit")
+                self.store.save(self.mode, live)
+                await self.unsubscribe_if_unused(live)
+                return
         need = limit * qty + side_charges(live.contract.exchange, "BUY", limit * qty) + 50
         if funds is None or funds < need:
             detail = ("free cash could not be verified" if funds is None else
@@ -2461,7 +2507,8 @@ class Trader:
             live.why_unfilled = "" if fill.qty else "; ".join(fill.notes)[:200]
         if live.bought_qty > 0:
             price = live.buy_value / live.bought_qty
-            more = live.trade.bought(price, self.clock(), cost=self._cost(live, price))
+            more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
+                                     least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
             extra = f" (wallet {money(self.wallet())})" if self.mode == "paper" else ""
             if why_two:
@@ -2473,6 +2520,70 @@ class Trader:
             live.trade.buy_unfilled()
             live.last_unfilled = _time.monotonic()
             self.store.save(self.mode, live)
+
+    # ------------------------------------------------------------------ a day limit that counts open trades
+    @staticmethod
+    def _net_at(live: Live, price: Decimal) -> Decimal:
+        """This trade's result if all it still holds were sold at this price, after charges."""
+        ex, value = live.contract.exchange, live.sell_value + price * live.held
+        return (value - live.buy_value - side_charges(ex, "BUY", live.buy_value, live.buy_orders)
+                - side_charges(ex, "SELL", value, live.sell_orders + 1))
+
+    def _worst_day(self, but: Optional[Live] = None) -> Decimal:
+        """The day's result if every other open trade were sold at its stop (their gains are not counted)."""
+        total = self.book.counted_net
+        for lv in self.live.values():
+            if lv is not but and lv.day == self.day and lv.held > 0 and lv.trade.state != CLOSED:
+                total += min(Decimal(0), self._net_at(lv, lv.trade.stop or Decimal(0)))
+        return total
+
+    def _least_stop(self, live: Live, price: Decimal, qty: int) -> Optional[Decimal]:
+        """hard_day_loss: the lowest stop of this buy that keeps the day inside its limit; else None."""
+        if not self.rules.hard_day_loss or qty <= 0:
+            return None
+        ex, value = live.contract.exchange, price * qty
+        room = (self.rules.max_day_loss + self._worst_day(live) - DAY_LIMIT_RESERVE
+                - side_charges(ex, "BUY", value) - side_charges(ex, "SELL", value))
+        return price - room / qty
+
+    def _lots_in_day_limit(self, live: Live, q: Optional[Quote], qty: int, limit: Decimal) -> int:
+        """The most lots (up to qty) for which the day's limit still allows the usual stop, or one at least as
+        far below the price as T1 is above it. 0: not even one lot."""
+        lot = live.contract.lot_size
+        for lots in range(qty // lot, 0, -1):
+            price = (sized(q, lots * lot).ask if q is not None else None) or limit
+            least = self._least_stop(live, price, lots * lot)
+            if least <= self.rules.initial_stop(price, live.levels.stop) \
+                    or price - least >= live.levels.targets[0] - price:
+                return lots
+        return 0
+
+    async def _hard_day_stop(self) -> None:
+        """hard_day_loss: once booked results plus open trades at the price of now reach the limit, sell
+        everything and stop for the day. (The stop orders at Zerodha are set to act before this.)"""
+        if not self.rules.hard_day_loss or self.book is None or self.broker is None:
+            return
+        held = [lv for lv in self.live.values() if lv.day == self.day and lv.held > 0 and lv.trade.state == OPEN]
+        total = self.book.counted_net
+        for lv in held:
+            q = self.fresh_quote(lv)
+            seen = [] if q is None else [p for p in (sized(q, lv.held).bid, q.ltp) if p]
+            price = max(seen) if seen else lv.last_px or lv.trade.stop
+            total += self._net_at(lv, price)
+        going = [lv for lv in held if not lv.retry_exit]
+        if not going or total > -self.rules.max_day_loss:
+            return
+        self.book.halt()
+        self._save_halt()
+        self.log(f"hard day stop: booked and open {total}")
+        for lv in going:
+            await self.exit_trade(lv.call_id, "day_loss_limit")
+        await self.say(f"🛑 Today's loss limit {money(self.rules.max_day_loss)} reached with open trades counted: "
+                       f"everything open is sold, no new trades today.")
+        for key, acts in self.book.cancel_waiting():
+            other = self.live.get(key)
+            if other is not None:
+                await self.execute(other, acts, None)
 
     @staticmethod
     def _offers(q: Optional[Quote], qty: int, limit: Decimal) -> bool:
@@ -2657,7 +2768,7 @@ class Trader:
         was_halted = self.book.stopped_for_the_day
         cancels = self.book.record_result(live.call_id, live.net)
         if self.book.stopped_for_the_day:
-            self.store.put(f"halted_{self.mode}", live.day.isoformat())
+            self._save_halt()
         self.store.save(self.mode, live)
         for key, _ in cancels:                 # saved before any message, so a restart cannot revive them
             other = self.live.get(key)
@@ -2667,7 +2778,8 @@ class Trader:
         await self.unsubscribe_if_unused(live)
         extra = f" Wallet {money(self.wallet())}." if self.mode == "paper" else ""
         receipt = live.sale_text(exit_price, charges, missing > 0)
-        await self.fill_notice(live, f"{receipt}\nDay net {money(self.book.day_net)}.{extra}{note}")
+        own = f" ({money(self.book.counted_net)} with your own trade)" if self.rules.outside_net else ""
+        await self.fill_notice(live, f"{receipt}\nDay net {money(self.book.day_net)}{own}.{extra}{note}")
         if self.book.stopped_for_the_day and not was_halted:
             await self.say(f"🛑 Day loss limit {money(self.rules.max_day_loss)} reached: no new trades for the "
                            f"rest of today, even if open trades win some back.")
@@ -2831,6 +2943,8 @@ class Trader:
                     reason = "trailing stop"
                 elif reason == "guardian":
                     reason = "SENSEX guardian stop"
+                elif reason == "early_lock":
+                    reason = "early profit lock"
                 entry = money(snap["entry"]) if snap.get("entry") is not None else "?"
                 exit_px = money(snap["exit"]) if snap.get("exit") is not None else "?"
                 lines.append(f"• {what} × {r['sold_qty']}: {entry} → {exit_px} ({reason}) {money(r['net'])}")
@@ -3196,13 +3310,18 @@ class Runtime:
         t = self.trader
         self.ensure_bot()
         t.ensure_day(now_ist().date())
+        rules = t.rules                           # (with today's own terms, if there are any)
         wallet = f" Paper wallet {money(t.wallet())}." if self.s.mode == "paper" else ""
         await t.say(("Trader started in PAPER mode: live prices, no real orders." if self.s.mode == "paper" else
                      "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
                     + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
                     + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash)" if self.rules.smarter and self.rules.second_lot else "")
-                    + f", max {self.rules.max_open} trades, day loss limit {money(self.rules.max_day_loss)}."
-                    + (" Roomier NIFTY profit lock: ON." if self.rules.smarter and self.rules.nifty_room == "on" else ""))
+                    + (f", SENSEX at most {rules.sensex_lots}" if rules.sensex_lots else "")
+                    + f", max {rules.max_open} trades, day loss limit {money(rules.max_day_loss)}"
+                    + (" today only, open trades counted" if rules.hard_day_loss else "")
+                    + (f", with {money(rules.outside_net)} from your own trade." if rules.outside_net else ".")
+                    + (" Roomier NIFTY profit lock: ON." if self.rules.smarter and self.rules.nifty_room == "on" else "")
+                    + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else ""))
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
                  asyncio.create_task(self.loop(3, self.renew_login, "login")),
                  asyncio.create_task(t.delivery.run()),
@@ -3233,7 +3352,13 @@ async def check(settings: TraderSettings) -> int:
     print(f"strategy: {rules.strategy} (TE_STRATEGY), {rules.lots} lot"
           + (f", up to {rules.max_entry_lots} with OI, depth and cash, give-back check from {money(rules.giveback_arm)}"
              if rules.smarter and rules.second_lot else ""))
-    print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}")
+    print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}"
+          + (f", SENSEX at most {rules.sensex_lots} lot" if rules.sensex_lots else ""))
+    today = rules.for_day(now_ist().date())
+    if today != rules:
+        print(f"TODAY ONLY: day loss limit {money(today.max_day_loss)} with open trades counted"
+              + (f", and {money(today.outside_net)} from the owner's own trade" if today.outside_net else "")
+              + (", early NIFTY profit steps" if today.early_steps else ""))
     on = lambda flag: "on" if flag else "off"
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}, "

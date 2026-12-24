@@ -52,6 +52,7 @@ SENSEX options only and before the 80% protection starts:
   * once the best bid has gained 20 points, the stop holds half of that gain (never below the floor
     above costs), as long as the price is still above that level; it only moves up;
   * the open interest exit needs the bid 12 points below the fill, or D below it when D is smaller.
+  * at most one lot (TE_SENSEX_LOTS, 24 Dec 2026).
 TE_NIFTY_ROOM (23 Dec 2026; NIFTY options only) is a roomier lock: off, watch or on. "on" is the default of
 pinnacle_g_stretch3_sensex_guardian: it trades in place of TE_T1_LOCK, which is followed beside each trade for the
 day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trades. It starts at the same 80% of D, then:
@@ -72,7 +73,7 @@ Recommendations built in (each a setting)
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date, datetime, time, timedelta, timezone
 from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal, InvalidOperation
 from typing import Callable, Optional
@@ -145,6 +146,12 @@ def _hhmm(text: str) -> time:
     return time(int(hh), int(mm))
 
 
+# The owner's own terms for one single day (24 Dec 2026: "just for today"); every other day keeps the rules as they are.
+SPECIAL_DAYS = {
+    date(2026, 12, 24): {"max_day_loss": Decimal(6000), "outside_net": Decimal(1900), "hard_day_loss": True, "early_steps": True},
+}
+
+
 @dataclass(frozen=True)
 class TradeRules:
     strategy: str = CLASSIC                    # TradeRules.from_env defaults to GSAFE_SMARTER
@@ -185,6 +192,12 @@ class TradeRules:
     early_stop: time = time(14, 30)            # on the option's own expiry day
     max_open: int = 2
     max_day_loss: Decimal = Decimal(5000)      # rupees, net of costs
+    hard_day_loss: bool = False                # the limit counts open trades too: no first stop risks more than is left
+    outside_net: Decimal = Decimal(0)          # the owner's own trades of that day, counted in the limit (rounded down)
+    sensex_lots: Optional[int] = None          # most lots of a SENSEX call (TE_SENSEX_LOTS); None: as any other call
+    early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
+    step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
+    step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
     tick: Decimal = Decimal("0.05")
 
     def __post_init__(self):
@@ -224,6 +237,10 @@ class TradeRules:
             raise ValueError("bad roomier NIFTY lock settings")
         if self.guard_arm <= 0 or not 0 < self.guard_keep < 1 or self.guard_oi_exit <= 0:
             raise ValueError("bad SENSEX guardian settings")
+        if self.sensex_lots is not None and not 1 <= self.sensex_lots <= 3:
+            raise ValueError(f"TE_SENSEX_LOTS must be 1..3, got {self.sensex_lots}")
+        if not Decimal("0.2") <= self.step_floor_at <= self.step_from <= self.protect_at:
+            raise ValueError("bad early step settings")
 
     @property
     def smarter(self) -> bool:
@@ -243,6 +260,16 @@ class TradeRules:
             return self.lots
         return 3 if self.stretch3 else 2 * self.lots
 
+    def most_lots(self, underlying: str) -> int:
+        """The most lots one call of this index may buy."""
+        most = self.max_entry_lots
+        return most if self.sensex_lots is None or underlying != "SENSEX" else min(most, self.sensex_lots)
+
+    def for_day(self, day: date) -> "TradeRules":
+        """These rules with the owner's own terms for that one day, if there are any (SPECIAL_DAYS)."""
+        terms = SPECIAL_DAYS.get(day) if self.strategy == SENSEX_GUARDIAN else None
+        return replace(self, **terms) if terms else self
+
     @classmethod
     def from_env(cls, get: Callable[[str], Optional[str]] = os.environ.get) -> "TradeRules":
         """Read TE_* settings; anything unset keeps its default, except TE_STRATEGY, which is
@@ -259,6 +286,8 @@ class TradeRules:
         take("TE_T1_LOCK", "t1_lock", _onoff)
         kw["nifty_room"] = "on" if kw["strategy"] == SENSEX_GUARDIAN else "off"     # the owner's choice of 23 Dec 2026
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
+        kw["sensex_lots"] = 1 if kw["strategy"] == SENSEX_GUARDIAN else None        # the owner's choice of 24 Dec 2026
+        take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
         take("TE_LOTS", "lots", lambda v: int(str(v).strip()))
@@ -403,6 +432,7 @@ class TeacherTrade:
         self.movement: Optional[Callable] = None     # room: normal 5-second movement at a time (teacher_room.Moves)
         self.move: Optional[Decimal] = None          # ... as measured when the lock started
         self.guardian = rules.strategy == SENSEX_GUARDIAN and underlying == "SENSEX"
+        self.steps = rules.smarter and rules.early_steps and underlying == "NIFTY"
         self.old_stop: Optional[Decimal] = None      # t1_lock: where the old trail would stand ...
         self.old_exit: Optional[Decimal] = None      # ... and the bid when it would have sold
         self.state = WAITING
@@ -436,17 +466,25 @@ class TeacherTrade:
             return self._open_smarter(q, oi) if self.rules.smarter else self._open(q)
         return []                       # BUYING / SELLING wait for the fill; ended trades ignore quotes
 
-    def bought(self, price, at: datetime, cost=None) -> list:
+    def bought(self, price, at: datetime, cost=None, least_stop=None) -> list:
         """The buy filled (paper: at the ask). Places the first stop. cost: round-trip costs per
-        unit (gsafe_smarter's floor)."""
+        unit (gsafe_smarter's floor). least_stop: the lowest stop the day's loss limit allows."""
         self._expect(BUYING)
         price = _d(price)
         if price > self.band_high:
             raise ValueError(f"filled {price} above the buy limit {self.band_high}")
         self.state, self.entry, self.entry_at = OPEN, price, at
         self._start(price, cost)
-        self.stop = to_tick(self.rules.initial_stop(price, self.levels.stop), self.rules.tick)
+        return self._first_stop(price, least_stop)
+
+    def _first_stop(self, price: Decimal, least) -> list:
+        tick = self.rules.tick
+        self.stop = to_tick(self.rules.initial_stop(price, self.levels.stop), tick)
         self.stop_reason = "stop" if self.stop == self.levels.stop else "stop_raised"
+        if least is not None:
+            least = min(to_tick(_d(least), tick, up=True), to_tick(price - tick, tick))    # (always below the fill)
+            if least > self.stop:
+                self.stop, self.stop_reason = least, "day_limit_stop"
         return self._emit(Action(SET_STOP, self.stop, self.stop_reason))
 
     def _start(self, price: Decimal, cost) -> None:
@@ -455,7 +493,7 @@ class TeacherTrade:
             self.peak = price           # the best bid seen since the fill (starts at the fill)
             self.old_stop = self.old_exit = self.move = None
 
-    def late_fill(self, price, at: datetime, cost=None) -> list:
+    def late_fill(self, price, at: datetime, cost=None, least_stop=None) -> list:
         """A buy order filled after the trade had stopped waiting for it, or after it had
         closed (Zerodha reported it late). The position is real, so the trade is open from
         here, with its first stop; no band check (the order's own limit bounded the price)."""
@@ -465,9 +503,7 @@ class TeacherTrade:
         self.state, self.entry, self.entry_at, self.end_reason = OPEN, price, at, None
         self.exit = self.exit_at = None
         self._start(price, cost)
-        self.stop = to_tick(self.rules.initial_stop(price, self.levels.stop), self.rules.tick)
-        self.stop_reason = "stop" if self.stop == self.levels.stop else "stop_raised"
-        return self._emit(Action(SET_STOP, self.stop, self.stop_reason))
+        return self._first_stop(price, least_stop)
 
     def buy_unfilled(self) -> list:
         """The buy order ended with nothing filled: no entry happened, keep waiting."""
@@ -654,6 +690,13 @@ class TeacherTrade:
             cand = to_tick(max(floor, e + (self.peak - e) * r.guard_keep), r.tick, up=True)
             if cand > new and min(ltp, bid) > cand:
                 new, why = cand, "guardian"
+        elif self.steps and self.peak - e >= gap * r.step_floor_at:
+            cand = floor
+            if self.peak - e >= gap * r.step_from:             # 50% gained holds 30%, 60% holds 40%, 70% holds 50%
+                cand = max(cand, e + gap * (int((self.peak - e) * 10 / gap) - 2) / 10)
+            cand = to_tick(cand, r.tick, up=True)
+            if cand > new and min(ltp, bid) > cand:
+                new, why = cand, "early_lock"
         new = to_tick(new, r.tick)
         if new > self.stop:
             if min(ltp, bid) <= new:
@@ -720,6 +763,11 @@ class TeacherBook:
     def stopped_for_the_day(self) -> bool:
         return self.halted
 
+    @property
+    def counted_net(self) -> Decimal:
+        """What the day's loss limit is compared with."""
+        return self.day_net + self.rules.outside_net
+
     def halt(self) -> None:
         """Stop new trades for the rest of the day (the loss limit was reached earlier)."""
         self.halted = True
@@ -727,7 +775,7 @@ class TeacherBook:
     def _add_result(self, net_rupees) -> None:
         net = _d(net_rupees)
         self.day_net += net
-        if self.day_net <= -self.rules.max_day_loss:
+        if self.counted_net <= -self.rules.max_day_loss:
             self.halted = True
         self.last_loss = net < 0
         self.peak_net = max(self.peak_net, self.day_net)

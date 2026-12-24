@@ -4403,8 +4403,10 @@ STRETCH = TradeRules(strategy="pinnacle_g_stretch3")
 def test_stretch_profile():
     env = {"TE_STRATEGY": STRETCH.strategy, "TE_PAPER_WALLET": "15000", "TE_NIFTY_ROOM": "off"}
     assert tr.TraderSettings.from_env(env.get).paper_wallet == 25000
-    assert TradeRules.from_env({**env, "TE_T1_LOCK": "off"}.get) == STRETCH
-    assert TradeRules.from_env(env.get) == __import__("dataclasses").replace(STRETCH, t1_lock=True)  # 22 Dec
+    same = __import__("dataclasses").replace
+    usual = lambda e: same(TradeRules.from_env(e.get), sensex_lots=None)          # (24 Dec: test_teacher_day_terms.py)
+    assert usual({**env, "TE_T1_LOCK": "off"}) == STRETCH
+    assert usual(env) == same(STRETCH, t1_lock=True)                              # 22 Dec
     assert (STRETCH.max_open, STRETCH.max_day_loss, STRETCH.giveback_arm) == (2, 5000, 1500)
     assert STRETCH.max_entry_lots == 3 and PINNACLE.max_entry_lots == 2
     with pytest.raises(ValueError, match="TE_LOTS"):
