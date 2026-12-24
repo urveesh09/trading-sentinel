@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Teacher SENSEX on paper only from 28 December (24 Dec): built in Dev on 1f92776d. 1076 Teacher tests pass (16 new). All 19 deliberate breaks were caught. The paper run was also tried on the recording of a real day.
+- [ ] Release after the market closes with no position open: install the trader with the same pinned strategy, check the start message ("SENSEX at most 1 (on paper only from 28 Dec)"). On 28 December check that it says "SENSEX on paper only" and day loss limit 5,000, and that the evening message has the SENSEX paper lines.
 - [x] Teacher one-lot SENSEX and the terms for 24 December (24 Dec): built in Dev on 98bdafcc. 1060 Teacher tests pass (46 new). Of 24 deliberate breaks 23 were caught and one changes nothing.
 - [ ] Release in market hours by the owner's order with no position open: install the trader with the same pinned strategy, check the start message (day loss limit 6,000 today only, SENSEX at most 1). On 28 December check that it says 5,000 again.
 - [x] Teacher faster order confirmation, 2 s channel read, sale times and daily check (24 Dec): built in Dev on 46f9352a. 1014 Teacher tests pass (59 new), also with made-up, late and dropped order messages. All 32 deliberate breaks were caught.

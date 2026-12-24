@@ -1,3 +1,13 @@
+## Teacher Execution SENSEX on paper only | 24 December 2026
+
+With pinnacle_g_stretch3_sensex_guardian, from 28 December 2026. Setting TE_SENSEX_PAPER: on (the default with this strategy) or off (SENSEX gets real orders again, one lot).
+
+- **No real SENSEX order.** The trader notes the call ("SENSEX is on paper only"), sends one short message and takes no slot, no cash and no part of the day limit for it. The trade book refuses it as well, and a last guard right before every buy stops a SENSEX call that came in another way (a correction, a restart, a setting changed during the day). A SENSEX trade already held is watched and sold as before.
+- **Follow-ups** on such a call ("exit", "book") ask no question about our own trades.
+- **The paper result** comes with the daily check. After the comparison of the real trades it replays the day a second time for SENSEX only, with the same code and rules, its own 25,000 rupees and its own day limit. The message gives each trade, the day's result and the total since the start; data/teacher_daycheck/<day>.json keeps it under "paper". If this second run fails, the real comparison is still kept.
+- **What paper cannot show:** the delay and the prices of real orders; the first part of the same message measures that on the real NIFTY trades. It also sells on recorded once-a-second prices, so it misses a dip between two of them; over 23 days that made no clear difference for SENSEX (8,810 without such dips, 9,315 +/- 9,082 with them, at up to three lots).
+- **Which day counts:** the choice goes by date (SENSEX_PAPER_FROM in teacher_trade.py), so a check of 24 December or earlier still treats SENSEX as real. A trader wholly in paper mode trades SENSEX as before.
+
 ## Teacher Execution one-lot SENSEX and the owner's terms for 24 December | 24 December 2026
 
 With pinnacle_g_stretch3_sensex_guardian only.
