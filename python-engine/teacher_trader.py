@@ -117,6 +117,7 @@ class TraderSettings:
     corrections: bool = False             # the teacher names another option for a call: ask an owner
     fresh_replace: bool = False           # a FRESH call replaces an untouched waiting one on its option
     delete_cancels: bool = False          # a call the teacher deletes before we bought it ends, freeing its slot
+    order_push: bool = True               # real: Zerodha's order messages cut the waits between order reads short
     product: str = "MIS"                  # real orders: MIS (Zerodha squares off at the close) or NRML
     session_from: time = time(8, 55)
     session_until: time = time(15, 45)
@@ -153,6 +154,7 @@ class TraderSettings:
         kw["corrections"] = tt.onoff(get("TE_CORRECTIONS") or "on")
         kw["fresh_replace"] = tt.onoff(get("TE_FRESH_REPLACE") or "on")
         kw["delete_cancels"] = tt.onoff(get("TE_DELETE_CANCELS") or "on")
+        kw["order_push"] = tt.onoff(get("TE_ORDER_PUSH") or "on")
         if get("TEACHER_OWNER_IDS"):
             kw["owner_ids"] = frozenset(int(x) for x in get("TEACHER_OWNER_IDS").replace(" ", "").split(",") if x)
         return cls(**kw)
@@ -184,6 +186,8 @@ CREATE TABLE IF NOT EXISTS tt_calls(call_id TEXT NOT NULL, mode TEXT NOT NULL, a
 CREATE TABLE IF NOT EXISTS tt_room(call_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
   kind TEXT NOT NULL, snap TEXT NOT NULL, locked INTEGER NOT NULL, exit TEXT, updated TEXT NOT NULL,
   PRIMARY KEY(call_id, mode));
+CREATE TABLE IF NOT EXISTS tt_sales(call_id TEXT NOT NULL, mode TEXT NOT NULL, day TEXT NOT NULL,
+  data TEXT NOT NULL, PRIMARY KEY(call_id, mode));
 """
 
 
@@ -270,6 +274,11 @@ class Store:
     def trades(self, mode: str, day: date) -> list:
         return self.db.execute("SELECT * FROM tt_trades WHERE mode=? AND day=? ORDER BY received_at",
                                (mode, day.isoformat())).fetchall()
+
+    def save_sale(self, mode: str, live: "Live", data: dict) -> None:
+        """How and when a real trade was sold (Trader._note_sale): a record only, never read back here."""
+        self.db.execute("INSERT OR REPLACE INTO tt_sales VALUES(?,?,?,?)",
+                        (live.call_id, mode, live.day.isoformat(), json.dumps(data)))
 
     def save_room(self, mode: str, live: "Live") -> None:
         """The other NIFTY lock followed beside this trade (teacher_room.Twin): for the report only."""
@@ -494,6 +503,8 @@ class Live:
     room: Optional[Twin] = None               # ... the lock not in use, followed beside this trade
     room_broken: bool = False                 # ... it failed once: not followed any more
     room_freed: bool = False                  # ... ended after the trade: its price is not needed any more
+    sale: dict = field(default_factory=dict)  # real: how its sale is going (Trader._note_sale); not saved
+    sell_ids: list = field(default_factory=list)   # ... the orders that sold it (counted ones)
     worker: Optional[asyncio.Task] = None     # real: looks at them, one at a time (Trader._work)
     lock: asyncio.Lock = field(default_factory=asyncio.Lock)
 
@@ -531,6 +542,7 @@ class Live:
     def absorb_sell(self, fill: Fill) -> None:
         self.sell_orders += self._new_orders(fill)
         self.counted.update(fill.ids)
+        self.sell_ids += fill.filled_ids
         self.sold_qty += fill.qty
         self.sell_value += fill.value
 
@@ -1954,7 +1966,7 @@ class Trader:
             st = None
             if new:
                 try:
-                    st = await self.broker.confirm_stop(new, owner.counted)
+                    st = await self.broker.confirm_stop(new, owner.counted, trigger=stop)
                 except Exception:             # noqa: BLE001
                     st = None
             if owner.stop_order == oid:
@@ -2368,7 +2380,7 @@ class Trader:
             return
         if self.mode == "real":
             self.log(f"prebuy msg={live.call_id.split(':')[-1]} "
-                     f"checks_ms={(_time.monotonic()-started)*1000:.0f}", live.call_id)
+                     f"checks_ms={(_time.monotonic()-started)*1000:.0f} free={funds}", live.call_id)
         wait = self._unbooked(live)           # the day's result must be whole before a buy
         if wait:
             live.trade.buy_unfilled()
@@ -2484,7 +2496,7 @@ class Trader:
                     if self.broker.unclear(live.contract.tradingsymbol) else "the 5 s check places one")
             return f"NO stop order at Zerodha: {own}; {then}."
         try:
-            st = await self.broker.confirm_stop(live.stop_order, live.counted)
+            st = await self.broker.confirm_stop(live.stop_order, live.counted, trigger=price)
         except Exception:                     # noqa: BLE001
             st = None
         if st is None or st.status == "UNKNOWN":
@@ -2537,6 +2549,10 @@ class Trader:
         if not live.retry_exit:               # the exit is saved before any order is touched
             live.retry_exit = a.reason
         self.store.save(self.mode, live)
+        if not live.sale:                     # (a retry keeps the first decision's time)
+            q = self._sell_quote(live)
+            live.sale = {"at": self.clock(), "mono": _time.monotonic(), "stop_order": live.stop_order,
+                         "bid": None if q is None else q.bid, "ltp": None if q is None else q.ltp, "steps": []}
         try:
             fill = await self.broker.sell(live.contract, live.held, lambda: self._sell_quote(live), live.call_id,
                                           live.counted, live.sell_rounds, restop=live.trade.stop,
@@ -2550,6 +2566,7 @@ class Trader:
                                   f"5 s; check Zerodha.", every_sec=120)
             return
         live.sell_rounds += 1
+        live.sale["steps"] += fill.steps
         live.absorb_sell(fill)
         for n in fill.notes:
             self.log(n, live.call_id)
@@ -2646,6 +2663,7 @@ class Trader:
             other = self.live.get(key)
             if other is not None:
                 self.store.save(self.mode, other)
+        self._note_sale(live)
         await self.unsubscribe_if_unused(live)
         extra = f" Wallet {money(self.wallet())}." if self.mode == "paper" else ""
         receipt = live.sale_text(exit_price, charges, missing > 0)
@@ -2657,6 +2675,34 @@ class Trader:
             other = self.live.get(key)
             if other is not None:
                 await self.execute(other, acts, None)
+
+    def _note_sale(self, live: Live) -> None:
+        """Real: when this trade's sale was decided, how long each step took, Zerodha's own time of the
+        executions, and what was on the bid when it was decided (teacher_daycheck compares it with a
+        replay). Written after the sale is booked; whatever goes wrong here changes nothing."""
+        if self.mode != "real":
+            return
+        sale, live.sale = live.sale, {}
+        ids, live.sell_ids = sorted(order_ids(live.sell_ids)), []
+        try:
+            when = getattr(self.broker, "sold_at", {})
+            t0, stop_order = sale.get("mono"), sale.get("stop_order") or live.stop_order
+            by = "zerodha_stop" if stop_order in ids else "trader" if sale else "found"
+            took = None if t0 is None else round((_time.monotonic() - t0) * 1000)
+            steps = [[what, round((at - t0) * 1000)] for what, at in sale.get("steps", ())]
+            text = lambda x: None if x is None else str(x)
+            data = {"reason": live.trade.end_reason, "by": by, "stop": text(live.trade.stop), "qty": live.sold_qty,
+                    "price": str((live.sell_value / live.sold_qty).quantize(Decimal("0.0001"))),
+                    "decided": sale["at"].isoformat() if sale else None, "bid": text(sale.get("bid")),
+                    "ltp": text(sale.get("ltp")), "took_ms": took, "steps": steps,
+                    "zerodha": {i: when.get(i) for i in ids}, "booked": self.clock().isoformat()}
+            self.store.save_sale(self.mode, live, data)
+            self.log(f"sale msg={live.call_id.split(':')[-1]} by={by} reason={data['reason']} stop={data['stop']} "
+                     f"bid={data['bid']} price={data['price']} decided={sale['at'].time().isoformat('milliseconds') if sale else None} "
+                     f"total_ms={took} steps={steps} zerodha={sorted(set(filter(None, data['zerodha'].values())))}",
+                     live.call_id)
+        except Exception as exc:              # noqa: BLE001 - the sale itself is booked
+            self.log(f"sale times not recorded: {type(exc).__name__}: {exc}", live.call_id)
 
     async def _take_outside(self, live: Live) -> None:
         """Real: sells made outside the trader that took this trade's holding (by hand or
@@ -3074,9 +3120,12 @@ class Runtime:
         self.session_day = now.date()
         self.trader.instruments = Instruments(lambda: self.rest, DATA)
         if self.s.mode == "real":
-            self.trader.broker = KiteBroker(self.rest, RealSettings(product=self.s.product), log=self.trader.log)
+            self.trader.broker = KiteBroker(self.rest, RealSettings(product=self.s.product), log=self.trader.log,
+                                            push=self.s.order_push)
         self.trader.feed = TickFeed(cfg.api_key, lambda: self.cfg.access_token,
                                     self.trader.on_tick if self.s.mode == "real" else self.trader.on_quote,
+                                    on_order=self.trader.broker.order_update
+                                    if self.s.mode == "real" and self.s.order_push else None,
                                     log=self.trader.log)
         for live in self.trader.live.values():
             if live.trade.state in ACTIVE or (live.room is not None and live.room.running):
@@ -3098,6 +3147,8 @@ class Runtime:
             await self.rest.close()
             self.rest = None
         if self.s.mode == "real":
+            if self.s.order_push and self.trader.broker is not None:
+                self.trader.log(self.trader.broker.push_summary())
             self.trader.entry_segments = frozenset()
             self.trader.broker = None             # the closed session cannot place or read orders
         self.session_day = None
@@ -3187,6 +3238,7 @@ async def check(settings: TraderSettings) -> int:
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}, "
           f"deleted call not bought ends {on(settings.delete_cancels)}")
+    print(f"Zerodha's order messages (TE_ORDER_PUSH): {on(settings.order_push)}")
     if not (rules.smarter and rules.nifty_room == "on"):
         print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
     print("roomier NIFTY lock (TE_NIFTY_ROOM): " + {"off": "off", "watch": "recorded beside each trade, never trades",

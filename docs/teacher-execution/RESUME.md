@@ -1,3 +1,7 @@
+## Teacher Execution | Faster reads and the daily check | 24 December 2026
+
+Branch claude/teacher-fast-confirm on 46f9352a. Zerodha's order messages cut the waits between order reads (TE_ORDER_PUSH), the reader asks Telegram for new posts every 2 s in market hours (TE_FAST_READ), sale times are recorded, and each evening a separate read-only program replays the day and compares its prices with the real ones. No strategy change. See the system guide for behavior and the active plan for verification.
+
 ## Teacher Execution | Roomier NIFTY lock | 23 December 2026
 
 Branch claude/teacher-deleted-waiting-call, Dev only. A roomier NIFTY profit lock trades with the guardian strategy (TE_NIFTY_ROOM, on by the owner's choice) and the earlier lock is recorded beside it. It is not proven better. See the system guide for behavior and the active plan for evidence.

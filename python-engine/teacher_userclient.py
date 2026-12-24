@@ -40,6 +40,8 @@ DEFAULT_DB = ENGINE_DIR / "data" / "teacher_execution.db"
 BACKFILL = 30            # recent messages re-read on every start (gap recovery)
 NOTIFY_PREFIX = "📨 Teacher reader (signal only)\n"
 HISTORY_INTERVAL = 6.0
+FAST_INTERVAL = 2.0      # TE_FAST_READ: seconds between two reads of the open channel (see fast_posts)
+SELF_TEST = timedelta(minutes=2)      # ... it also runs this long after every start, whatever the hour
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
@@ -120,26 +122,119 @@ async def check_latest(client, entity, chat_id: int, watcher: Watcher, since: da
     if not before:
         return
     rows = await client.get_messages(entity, limit=1, min_id=before)
-    if not rows:
-        return
-    msg = rows[0]
-    received = now()
-    if (msg.id != watcher.latest_id + 1 or msg.edit_date is not None
-            or _aware(msg.date) < since or getattr(msg, "chat_id", None) != chat_id):
-        return
-    event = message_to_event(chat_id, msg, "new", received)
-    if event is None or (received - event.source_time).total_seconds() > watcher.observer.policy.max_signal_age_sec:
-        return
-    await watcher.handle(event, source="history")
+    if rows:
+        await take_new(rows, chat_id, watcher, since, now(), "history")
 
 
-async def recent_posts(client, entity, chat_id, watcher, since):
+async def take_new(rows, chat_id: int, watcher: Watcher, since: datetime, received: datetime, source: str) -> int:
+    """New posts from a read, oldest first, each only if it is the very next one after the last known.
+    The first that is not (a gap), or that is edited, old or from before the start, is left to push with
+    everything after it. Returns how many were taken."""
+    taken = 0
+    for msg in sorted(rows, key=lambda m: m.id):
+        if msg.id <= watcher.latest_id:
+            continue                          # push was first
+        if (msg.id != watcher.latest_id + 1 or getattr(msg, "date", None) is None or msg.edit_date is not None
+                or _aware(msg.date) < since or getattr(msg, "chat_id", None) != chat_id):
+            break
+        event = message_to_event(chat_id, msg, "new", received)
+        if event is None or (received - event.source_time).total_seconds() > watcher.observer.policy.max_signal_age_sec:
+            break
+        await watcher.handle(event, source=source)
+        taken += 1
+    return taken
+
+
+def in_session(local: datetime) -> bool:
+    return local.weekday() < 5 and 9*60+15 <= local.hour*60+local.minute < 15*60+15
+
+
+def flood_note(client, request):
+    """Telethon sleeps through Telegram's "slow down" by itself and only notes it here, by request."""
+    return (getattr(client, "_flood_waited_requests", None) or {}).get(request.CONSTRUCTOR_ID)
+
+
+async def fast_posts(client, entity, chat_id, watcher, since, now=lambda: datetime.now(timezone.utc)):
+    """In market hours, ask Telegram every FAST_INTERVAL what is new in the channel, the way Telegram's
+    own apps follow a channel that is open on the screen (updates.getChannelDifference). Push stays on
+    beside it; whichever brings a post first is used, the other is a duplicate. One request at a time.
+    Returns the reason as soon as Telegram wants a slower pace or keeps refusing: the 6 s read then goes
+    on for the rest of the day (read_channel). A connection that is down is only waited for."""
+    from telethon import errors, utils
+    from telethon.tl import functions, types
+    channel, Read = utils.get_input_channel(entity), functions.updates.GetChannelDifferenceRequest
+    pts, wait, failures, refused, saw = None, FAST_INTERVAL, 0, 0, False
+    reads, taken, slowest = 0, 0, 0.0
+    clock = asyncio.get_running_loop().time
+
+    def summary() -> str:
+        return f"{reads} reads, {taken} posts before push, slowest {slowest*1000:.0f} ms"
+    while True:
+        await asyncio.sleep(wait)
+        if not (in_session(now().astimezone(IST)) or now() - since < SELF_TEST):
+            if reads:
+                tt.log(f"fast channel read: {summary()}")
+            pts, wait, failures, refused = None, FAST_INTERVAL, 0, 0
+            reads, taken, slowest = 0, 0, 0.0
+            continue
+        noted, began = flood_note(client, Read), clock()
+        try:
+            if pts is None:                   # from now on: what came before is push's
+                pts = (await client(functions.channels.GetFullChannelRequest(channel))).full_chat.pts
+            diff = await client(Read(channel=channel, filter=types.ChannelMessagesFilterEmpty(), pts=pts,
+                                     limit=100, force=False))
+            took = clock() - began
+            if isinstance(diff, types.updates.ChannelDifferenceTooLong):
+                pts = diff.dialog.pts         # (too much at once: push has it)
+            else:
+                pts = diff.pts
+                taken += await take_new(getattr(diff, "new_messages", ()), chat_id, watcher, since, now(), "read")
+        except errors.FloodError as exc:
+            return f"Telegram asked to wait {getattr(exc, 'seconds', None) or '?'} s"
+        except Exception as exc:              # noqa: BLE001 - push still works
+            failures += 1
+            wait = min(30.0, FAST_INTERVAL * 2 ** failures)
+            if isinstance(exc, errors.RPCError):
+                pts, refused = None, refused + 1      # (its place in the channel may be what is refused)
+                if refused >= 3:
+                    return f"Telegram refused it {refused} times ({type(exc).__name__})"
+            tt.log(f"fast channel read failed ({type(exc).__name__}), again in {wait:g} s, push still on")
+            continue
+        reads, slowest, failures, refused, wait = reads + 1, max(slowest, took), 0, 0, FAST_INTERVAL
+        if not saw:
+            saw = True
+            tt.log(f"fast channel read works: {took*1000:.0f} ms, Telegram's own pace {diff.timeout or 1} s")
+        if flood_note(client, Read) not in (None, noted):
+            return f"Telegram asked to slow down (waited {took:.0f} s; {summary()})"
+        if (diff.timeout or 0) > FAST_INTERVAL:
+            if diff.timeout > HISTORY_INTERVAL:
+                return f"Telegram wants {diff.timeout} s between these reads ({summary()})"
+            wait = float(diff.timeout)
+
+
+async def read_channel(client, entity, chat_id, watcher, since, fast: bool = True):
+    """The channel read beside push: fast while Telegram allows it, else every 6 s until the next day."""
+    while True:
+        if fast:
+            try:
+                why = await fast_posts(client, entity, chat_id, watcher, since)
+            except Exception as exc:          # noqa: BLE001 - never worse than the 6 s read
+                why = type(exc).__name__
+            tt.log(f"fast channel read off for today: {why}. Checking every {HISTORY_INTERVAL:g}s instead.")
+        day = datetime.now(IST).date()
+        await recent_posts(client, entity, chat_id, watcher, since,
+                           until=(lambda local: local.date() != day) if fast else None)
+
+
+async def recent_posts(client, entity, chat_id, watcher, since, until=None):
     """Push remains primary. No parallel requests or rapid retries on Telegram limits."""
     delay = HISTORY_INTERVAL
     while True:
         await asyncio.sleep(delay)
         local = datetime.now(IST)
-        if local.weekday() >= 5 or not (9*60+15 <= local.hour*60+local.minute < 15*60+15):
+        if until is not None and until(local):
+            return
+        if not in_session(local):
             delay = HISTORY_INTERVAL
             continue
         try:
@@ -288,8 +383,9 @@ async def cmd_run(session: Path, observer: to.TeacherObserver, chat_id: int, not
             await watcher.handle(to.ChannelEvent(chat_id, int(mid), "delete", now, now))
 
     tt.log(f"reading '{name}' ({chat_id}) as the partner; read only, no orders")
-    tt.log(f"Push active. Latest post check every {HISTORY_INTERVAL:g}s during market hours.")
-    tasks = [asyncio.create_task(recent_posts(client, entity, chat_id, watcher, since))]
+    fast = tt.onoff(tt.read_setting("TE_FAST_READ") or "on")
+    tt.log(f"Push active. Channel read every {FAST_INTERVAL if fast else HISTORY_INTERVAL:g}s during market hours.")
+    tasks = [asyncio.create_task(read_channel(client, entity, chat_id, watcher, since, fast))]
     if notices:
         tasks.append(asyncio.create_task(notices.run()))
         await notices.enqueue(f"{NOTIFY_PREFIX}Started on '{name}'. Read only, no orders.")

@@ -503,8 +503,9 @@ class TickFeed:
     """One Kite WebSocket for the options being traded; reconnects on its own."""
 
     def __init__(self, api_key: str, token_fn: Callable[[], str], on_quote: Callable, *,
+                 on_order: Optional[Callable[[dict], None]] = None,
                  connect=None, clock=lambda: datetime.now(IST), log=print):
-        self.api_key, self.token_fn, self.on_quote = api_key, token_fn, on_quote
+        self.api_key, self.token_fn, self.on_quote, self.on_order = api_key, token_fn, on_quote, on_order
         self.connect, self.clock, self.log = connect, clock, log
         self.tokens: set = set()
         self.latest: Dict[int, Quote] = {}
@@ -537,9 +538,24 @@ class TickFeed:
                 except Exception:         # noqa: BLE001
                     pass
 
+    def _text(self, frame: str) -> None:
+        """Zerodha writes every change of the account's orders as a text message on this connection.
+        Passed on, never logged (it holds the account id). Whatever goes wrong with one, prices go on."""
+        if self.on_order is None:
+            return
+        try:
+            msg = json.loads(frame)
+            if isinstance(msg, dict) and msg.get("type") == "order" and isinstance(msg.get("data"), dict):
+                self.on_order(msg["data"])
+        except Exception as exc:          # noqa: BLE001
+            self.log(f"order message not used ({type(exc).__name__})")
+
     async def handle(self, frame) -> None:
-        if isinstance(frame, str) or len(frame) < 2:
-            return                        # text messages (order updates, errors) and heartbeats
+        if isinstance(frame, str):
+            self._text(frame)
+            return
+        if len(frame) < 2:
+            return                        # a heartbeat
         at = self.clock()
         try:
             packets = split_frame(frame)

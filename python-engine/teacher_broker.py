@@ -57,7 +57,7 @@ import re
 import time
 from dataclasses import dataclass, field
 from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
-from typing import Callable, Optional
+from typing import Callable, Dict, Optional
 
 from teacher_kite import (DONE_STATUSES, Contract, KiteError, KiteRest, broker_quantity,
                           own_uncommitted_cash)
@@ -189,6 +189,7 @@ class Fill:
     cap: Optional[int] = None          # sell only: Zerodha's holding on a consistent read before the cancel
     cap_from: int = 0                  # ... and what this fill had sold by then
     filled_ids: list = field(default_factory=list)   # the ids among `ids` that filled something
+    steps: list = field(default_factory=list)        # sell only: [what, time.monotonic()] as it went
 
     @property
     def price(self) -> Optional[Decimal]:
@@ -230,6 +231,8 @@ class StopState:
 
 
 CONFIRMED_WORKING = ("TRIGGER PENDING", "OPEN")
+EARLY_READS = 10                   # one wait reads an order early at most this often (then every poll_sec)
+TOLD_SEC = 5.0                     # an order message older than this confirms nothing
 
 
 @dataclass
@@ -496,7 +499,7 @@ class PaperBroker:
     async def stop_check(self, order_id, counted) -> StopState:
         return StopState("NONE")
 
-    async def confirm_stop(self, order_id, counted, wait: float = 3.0) -> StopState:
+    async def confirm_stop(self, order_id, counted, wait: float = 3.0, trigger=None) -> StopState:
         return StopState("NONE")
 
     async def ensure_protect(self, c, qty, stop, call_id, attempt) -> Optional[str]:
@@ -545,13 +548,82 @@ class KiteBroker:
     mode = "real"
 
     def __init__(self, rest: KiteRest, settings: RealSettings = RealSettings(), *, sleep=asyncio.sleep,
-                 log=print):
+                 log=print, push: bool = False):
         self.rest, self.s, self.sleep, self.log = rest, settings, sleep, log
+        self.push = push                   # Zerodha's order messages come in through order_update
+        self.news: Dict[str, tuple] = {}   # order id -> (messages so far, the latest, when it came)
+        self.bell = asyncio.Event()        # rung (and replaced) at every message
+        self.stats = {"states": {}, "early": 0, "saved": 0.0, "told": 0}   # for push_summary
+        self.sold_at: Dict[str, str] = {}  # finished order id -> Zerodha's own time of its last execution
         self.pending = MemoryPending()     # the trader swaps in its SQLite one
         self.last_read: Optional[tuple] = None   # holds_other's last read (orders, positions)
         self.mono = time.monotonic
         self.early: Optional[tuple] = None       # the routine read: (orders, positions, began, ended)
         self.refusal = ""                        # Zerodha's words on the last order it refused
+
+    # ---------------------------------------------------------------- order messages
+    def order_update(self, data: dict) -> None:
+        """One of Zerodha's order messages (from the price feed's connection). It only says WHEN to read an
+        order again: every fill, cancel and rejection still comes from that read. Alone it confirms
+        one thing, a stop order working at the trigger asked for (see _told)."""
+        oid = str(data.get("order_id") or "")
+        if not oid:
+            return
+        count = self.news.pop(oid, (0,))[0] + 1
+        self.news[oid] = (count, data, self.mono())
+        while len(self.news) > 500:
+            del self.news[next(iter(self.news))]
+        status = str(data.get("status") or "?")[:30].upper()
+        self.stats["states"][status] = self.stats["states"].get(status, 0) + 1
+        bell, self.bell = self.bell, asyncio.Event()
+        bell.set()
+
+    def _heard(self, order_id) -> int:
+        return self.news.get(str(order_id), (0,))[0]
+
+    async def _nap(self, order_id, seen: int, early: int) -> float:
+        """The wait between two reads of an order: poll_sec, or less once a message about it came in after
+        the last read began (seen: how many there were then). early: early reads left; after them only
+        plain waits, so an order filling in many parts can neither flood Zerodha nor hold up a deadline.
+        Without messages this is the plain wait. Returns the seconds waited."""
+        if not self.push or early <= 0:
+            await self.sleep(self.s.poll_sec)
+            return self.s.poll_sec
+        began = self.mono()
+        while self._heard(order_id) == seen:
+            left = self.s.poll_sec - (self.mono() - began)
+            if left <= 0:
+                return self.s.poll_sec
+            try:
+                await asyncio.wait_for(self.bell.wait(), left)
+            except asyncio.TimeoutError:
+                return self.s.poll_sec
+        waited = min(self.s.poll_sec, self.mono() - began)
+        self.stats["early"] += 1
+        self.stats["saved"] += self.s.poll_sec - waited
+        return waited
+
+    def push_summary(self) -> str:
+        """One line for the log: did Zerodha's order messages come in, and what did they save?"""
+        s = self.stats
+        states = ", ".join(f"{k} {n}" for k, n in sorted(s["states"].items())) or "none"
+        return (f"order messages: {states}; {s['early']} order reads made early ({s['saved']:.1f} s saved), "
+                f"{s['told']} stop orders confirmed by message")
+
+    def _told(self, order_id, trigger: Optional[Decimal]) -> Optional[StopState]:
+        """Zerodha's latest message says this stop order waits at exactly this trigger: that is its
+        confirmation. None on anything else (another state, another trigger, an old message)."""
+        _, data, at = self.news.get(str(order_id), (0, None, 0.0))
+        if trigger is None or data is None or self.mono() - at > TOLD_SEC:
+            return None
+        try:
+            if str(data.get("status") or "").upper() != "TRIGGER PENDING" \
+                    or Decimal(str(data.get("trigger_price"))) != trigger:
+                return None
+        except InvalidOperation:
+            return None
+        self.stats["told"] += 1
+        return StopState("WORKING", pending=_pending(data), trigger=trigger, confirmed=True, raw="trigger pending")
 
     def unclear(self, sym: str) -> list:
         """Orders on this option that Zerodha has not shown yet (sent, reply lost, not in its
@@ -583,6 +655,8 @@ class KiteBroker:
             self.pending.note_fill(oid, sym, side, filled)
         if self._done(o):
             self.pending.forget_working(oid)
+            if filled > 0:
+                self.sold_at[oid] = _fill_order(o)[0]
         else:
             self.pending.note_working(oid, sym, side)
 
@@ -860,17 +934,19 @@ class KiteBroker:
         self.pending.add(tag, tag[len(tag_prefix("x"))], qty, c.tradingsymbol, oid)
 
     async def _wait_done(self, order_id: str, seconds: float) -> dict:
-        """Poll until COMPLETE / CANCELLED / REJECTED or the time is up; the last state read."""
-        waited, st = 0.0, {}
+        """Read the order until COMPLETE / CANCELLED / REJECTED or the time is up; the last state read."""
+        waited, st, early = 0.0, {}, EARLY_READS
         while True:
+            seen = self._heard(order_id)
             try:
                 st = await self._state(order_id) or st
             except KiteError:
                 pass
             if self._done(st) or waited >= seconds:
                 return st
-            await self.sleep(self.s.poll_sec)
-            waited += self.s.poll_sec
+            nap = await self._nap(order_id, seen, early)
+            early -= nap < self.s.poll_sec
+            waited += nap
 
     @staticmethod
     def _done(st: dict) -> bool:
@@ -1064,20 +1140,29 @@ class KiteBroker:
         return StopState("WORKING", pending=_pending(st), trigger=None if trig is None else Decimal(str(trig)),
                          confirmed=status in CONFIRMED_WORKING, raw=status.lower())
 
-    async def confirm_stop(self, order_id: Optional[str], counted, wait: float = 3.0) -> StopState:
+    async def confirm_stop(self, order_id: Optional[str], counted, wait: float = 3.0,
+                           trigger: Optional[Decimal] = None) -> StopState:
         """The stop order's state once Zerodha has settled it: accepted and working, or
         finished (e.g. rejected a moment after it arrived). Status UNKNOWN when it cannot be
-        read; WORKING with confirmed=False when it is still being validated after `wait` s."""
-        waited, last = 0.0, StopState("UNKNOWN")
+        read; WORKING with confirmed=False when it is still being validated after `wait` s.
+        trigger: where it was just put. Zerodha's own order message saying so is enough (_told)."""
+        waited, last, early, why = 0.0, StopState("UNKNOWN"), EARLY_READS, None
         while True:
+            told = self._told(order_id, trigger)
+            if told is not None:
+                return told
+            seen = self._heard(order_id)
             try:
                 last = await self.stop_check(order_id, counted)
-            except Exception:             # noqa: BLE001 - read again
-                pass
+            except Exception as exc:      # noqa: BLE001 - read again
+                why = f"{type(exc).__name__}: {exc}"
             if last.status != "UNKNOWN" and (last.status != "WORKING" or last.confirmed) or waited >= wait:
+                if last.status == "UNKNOWN":
+                    self.log(f"stop order {order_id} could not be read for {wait:g} s ({why})")
                 return last
-            await self.sleep(self.s.poll_sec)
-            waited += self.s.poll_sec
+            nap = await self._nap(order_id, seen, early)
+            early -= nap < self.s.poll_sec
+            waited += nap
 
     # ---------------------------------------------------------------- reconciliation
     async def snapshot(self, check=False) -> tuple:
@@ -1254,6 +1339,7 @@ class KiteBroker:
         if held > 0 and self._price(quote_fn) is None:
             fill.notes.append("no live price: nothing sold, Zerodha's stop order left in place")
             return
+        fill.steps.append(["checked", self.mono()])
         before = fill.qty
         await self._settle_tagged(call_id, "SX", set(counted) | set(fill.ids), into=fill)   # cancel working ones
         prefix = tag_prefix(call_id)
@@ -1267,6 +1353,7 @@ class KiteBroker:
                 fill.add(got, avg, sid)
         if fill.qty > before:
             fill.notes.append(f"{fill.qty - before} sold while cancelling the working orders")
+        fill.steps.append(["stop gone", self.mono()])
         fill.cap, fill.cap_from = held, before              # at most held, less what sells from here, is left
         fill.left = qty - fill.qty
         if fill.left <= 0:
@@ -1293,6 +1380,7 @@ class KiteBroker:
             oid = await self._place(tag, exchange=c.exchange,
                                     tradingsymbol=c.tradingsymbol, side="SELL", quantity=fill.left,
                                     order_type="LIMIT", price=price)
+            fill.steps.append([f"order {attempt} sent" if oid else f"order {attempt} refused", self.mono()])
             if oid is None:
                 await self.sleep(1.0)
                 continue
@@ -1305,6 +1393,7 @@ class KiteBroker:
                     raise
             got, avg = self._filled(st)
             fill.add(got, avg, oid)
+            fill.steps.append([f"order {attempt} done", self.mono()])
             fill.left -= got
 
     async def _protect_again(self, fill: Fill, c: Contract, call_id: str, round_no: int, restop: Decimal,

@@ -2998,9 +2998,19 @@ Top-level declarations: `TeacherBot` (line 27), `settings` (line 89), `_find_cha
 
 Teacher Execution brokers: paper (a Rs 15,000 wallet, live prices) and real (the owner's Kite). Both take the same calls from the trader: funds(contract) money free for a new buy (real: that read must show the option free too) holds_other(contract) real: the account already holds this option, or a buy order for it is still working (never mix, never a second buy) buy(...) a limit buy; returns what filled (0 = nothing) protect / move_protect the stop: real places a stop-loss order at Zerodha as a safety net (it also triggers if this PC stops); paper keeps none stop_order_fill(...) real: has Zerodha's stop order sold the position? stop_check(...) real: is the stop order working, sold, or gone (
 
-Top-level declarations: `side_charges` (line 77), `order_tag` (line 89), `tag_prefix` (line 97), `BrokerError` (line 101), `OrderUnclear` (line 105), `AlreadyHeld` (line 109), `OrderBlocked` (line 113), `MemoryPending` (line 118), `Fill` (line 178), `StopState` (line 220), `CallView` (line 236), `held_by_orders` (line 252), `_pending` (line 275), `_fill_order` (line 285), `_key` (line 293), `needs_fills` (line 297), `unexplained` (line 318), `attach_fills` (line 346), `unknown_owners` (line 375), `traded` (line 381), `ownership` (line 386), `order_ids` (line 450), `PaperBroker` (line 456), `RealSettings` (line 530), `KiteBroker` (line 544)
+Top-level declarations: `side_charges` (line 77), `order_tag` (line 89), `tag_prefix` (line 97), `BrokerError` (line 101), `OrderUnclear` (line 105), `AlreadyHeld` (line 109), `OrderBlocked` (line 113), `MemoryPending` (line 118), `Fill` (line 178), `StopState` (line 221), `CallView` (line 239), `held_by_orders` (line 255), `_pending` (line 278), `_fill_order` (line 288), `_key` (line 296), `needs_fills` (line 300), `unexplained` (line 321), `attach_fills` (line 349), `unknown_owners` (line 378), `traded` (line 384), `ownership` (line 389), `order_ids` (line 453), `PaperBroker` (line 459), `RealSettings` (line 533), `KiteBroker` (line 547)
 
 Engine dependencies: `teacher_kite`, `teacher_trade`
+
+## `python-engine/teacher_daycheck.py`
+
+Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. A separate program that only reads: the trader's and the reader's databases are opened read only, the ticks are the recorder's checked archive, nothing is sent to Zerodha, and it does not run in market hours. It writes data/teacher
+
+Top-level declarations: `read_only` (line 52), `Day` (line 60), `load_day` (line 71), `archive_ready` (line 120), `records` (line 127), `ListedOptions` (line 146), `Feed` (line 169), `SilentBot` (line 181), `replay` (line 195), `compare` (line 287), `like_for_like` (line 324), `message` (line 332), `results` (line 367), `check_day` (line 375), `save` (line 384), `busy` (line 392), `run` (line 396), `tell` (line 435), `quiet_priority` (line 449), `main` (line 458)
+
+Engine dependencies: `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
+
+Related tests: `python-engine/tests/test_teacher_daycheck.py`
 
 ## `python-engine/teacher_kite.py`
 
@@ -3074,19 +3084,19 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 94), `_print_line` (line 98), `TraderSettings` (line 107), `contract_to_json` (line 190), `contract_from_json` (line 196), `levels_to_json` (line 202), `levels_from_json` (line 207), `Store` (line 212), `StorePending` (line 311), `Ledger` (line 388), `Live` (line 458), `Approval` (line 606), `classify` (line 615), `money` (line 630), `Trader` (line 637), `Delivery` (line 2867), `inspect_account` (line 2942), `Runtime` (line 2971), `status_text` (line 3169), `check` (line 3177), `main` (line 3239)
+Top-level declarations: `now_ist` (line 94), `_print_line` (line 98), `TraderSettings` (line 107), `contract_to_json` (line 194), `contract_from_json` (line 200), `levels_to_json` (line 206), `levels_from_json` (line 211), `Store` (line 216), `StorePending` (line 320), `Ledger` (line 397), `Live` (line 467), `Approval` (line 618), `classify` (line 627), `money` (line 642), `Trader` (line 649), `Delivery` (line 2913), `inspect_account` (line 2988), `Runtime` (line 3017), `status_text` (line 3220), `check` (line 3228), `main` (line 3291)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 
 Related tests: `python-engine/tests/test_teacher_trader.py`
 
-Declared tables: `tt_calls`, `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_room`, `tt_seen`, `tt_trades`, `tt_working`
+Declared tables: `tt_calls`, `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pending`, `tt_room`, `tt_sales`, `tt_seen`, `tt_trades`, `tt_working`
 
 ## `python-engine/teacher_userclient.py`
 
 Teacher Execution: read one Telegram chat through the partner's own account. A user-account client (Telethon, MTProto) logged in as the partner sees every message the partner sees, including restricted channels, without anyone adding a bot. This module only READS that one chat: it never sends, forwards, reacts or marks anything in it, and it places no orders. Each post goes to teacher_observer; the reading is printed and, by default, sent to the owner's existing Sentinel bot chat (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, sendMessage only, so Sentinel's own update polling is untouched). Settings (environment or python-engine/.env; never printed): TEACHER_TG_API_ID, TEACHER_TG_API_HASH from my.t
 
-Top-level declarations: `_aware` (line 47), `message_to_event` (line 51), `Watcher` (line 72), `check_latest` (line 112), `recent_posts` (line 136), `ReaderNotices` (line 154), `owner_notifier` (line 177), `single_instance` (line 196), `_client` (line 218), `cmd_login` (line 228), `cmd_chats` (line 236), `cmd_run` (line 251), `replay_history` (line 305), `format_history` (line 320), `cmd_history` (line 340), `main` (line 363), `_dispatch` (line 389)
+Top-level declarations: `_aware` (line 49), `message_to_event` (line 53), `Watcher` (line 74), `check_latest` (line 114), `take_new` (line 129), `in_session` (line 148), `flood_note` (line 152), `fast_posts` (line 157), `read_channel` (line 215), `recent_posts` (line 229), `ReaderNotices` (line 249), `owner_notifier` (line 272), `single_instance` (line 291), `_client` (line 313), `cmd_login` (line 323), `cmd_chats` (line 331), `cmd_run` (line 346), `replay_history` (line 401), `format_history` (line 416), `cmd_history` (line 436), `main` (line 459), `_dispatch` (line 485)
 
 ## `python-engine/tick_recorder.py`
 

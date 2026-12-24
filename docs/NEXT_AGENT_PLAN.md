@@ -1,3 +1,17 @@
+## Teacher Execution faster reads and the daily check | 24 December 2026
+
+Problem. The audit of 24 December found time lost around orders and messages, and no record of how long a sale takes. The owner asked for four things: faster order confirmation, sale times with a daily comparison of real and replay prices, one-step selling in simulation only, and reading the channel every 1 to 2 s. Base 46f9352a, branch claude/teacher-fast-confirm. Files: teacher_broker, teacher_kite, teacher_trader, teacher_userclient, new teacher_daycheck, scripts/teacher_daycheck_task.ps1, tests/test_teacher_order_messages.py, tests/test_teacher_fast_read.py, tests/test_teacher_daycheck.py. New table tt_sales (created on start). Settings TE_ORDER_PUSH and TE_FAST_READ, both default on.
+
+Acceptance, checked in Dev with Python 3.11.9 (counts in the handover checklist). All Teacher tests pass with no order messages, with honest ones and with false, late, doubled and dropped ones. The daily check gives the same result to the paisa as the research simulator on 21, 22 and 23 December.
+
+Limits. Zerodha's messages, the pace Telegram allows and the seconds gained can only be seen live. Order numbers here come from a simulated Zerodha.
+
+One-step selling (change the stop order into a limit sell) was simulated only and is not in the code. On 34 sales decided by the trader over 23 days it sold in about 0.1 s instead of 1.1 s and left no time without an order, but the money gained was small: +323 rupees in all, +10 +/- 9 a sale. Price stops gain nothing, since Zerodha's own stop order sells first. Before real use: Zerodha's written confirmation that a stop order may become a limit order, one real test with a single lot, and the 25-change limit per order.
+
+Rollout. GitHub, before the open on 24 December by the owner's choice, with no position open, then restart reader and trader with the pinned strategy and install the daily check task. Rollback: TE_ORDER_PUSH=off or TE_FAST_READ=off and restart that task, or remove the check task. Older code ignores the new table.
+
+Remaining. After the first live day read the log lines "order messages", "fast channel read" and "sale msg=".
+
 ## Teacher Execution roomier NIFTY lock | 23 December 2026
 
 Problem. On 23 December the lock sold a NIFTY option well before its largest move. The owner asked for breathing space. Study: docs/research/simulation/teacher-smart-lock-20261223 in the Dev tree (local only). Same branch as the deleted calls, so one release carries the SENSEX guardian, deleted calls and this. Files: teacher_trade, teacher_trader, new teacher_room, tests/test_teacher_room.py. New table tt_room (created on start, nothing migrated). Setting TE_NIFTY_ROOM, default on with the guardian strategy (owner, 23 December).
