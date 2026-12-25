@@ -452,7 +452,8 @@ async def run_hourly_report(db_path: str, regime: str, open_positions: list,
                              data_quality_audit: Optional[dict] = None,
                              universe_as_of: Optional[str] = None,
                              universe_age_days: Optional[int] = None,
-                             now: Optional[datetime] = None) -> None:
+                             now: Optional[datetime] = None,
+                             book_lines: Optional[list] = None) -> None:
     """
     Top-level entry point for the scheduler job.
 
@@ -490,6 +491,8 @@ async def run_hourly_report(db_path: str, regime: str, open_positions: list,
         universe_as_of=universe_as_of,
         universe_age_days=universe_age_days,
     )
+    if book_lines:          # [PENNY-ONE 2026-12-25] the overnight strategy and its shadow
+        body = "\n".join([body, *book_lines])
     await rpt.send(
         body=body,
         webhook_url=settings.PENNY_HOURLY_REPORT_WEBHOOK,

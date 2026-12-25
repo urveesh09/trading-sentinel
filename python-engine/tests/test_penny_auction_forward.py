@@ -195,14 +195,14 @@ def test_postclose_missing_evidence_never_credits_an_exit(cache, bad):
     assert next(r for r in read(cache) if r["variant"] == f.SMART[0])["status"] == "OPEN"
 
 
-def test_overnight_v2_v3_ordering_and_funded_postclose_quantities(cache):
+def test_the_shadow_buys_the_v2_picks_within_its_own_funded_book(cache):
     overnight(cache)
     q = {t: quote("15:51:00", price=20., volume=20000) for t in ("AAA", "BBB", "CCC")}
     phase(cache, "POST_BASE", q, "15:51:00")
     records = read(cache)
-    assert len(records) == 4 and all(r["intent_at"].endswith("15:51:00+05:30") for r in records)
-    for v in f.OVERNIGHT:
-        assert sum(r["reserve"] for r in records if r["variant"] == v) <= 25000
+    assert [(r["variant"], r["ticker"]) for r in records] == [(f.SHADOW, "AAA"), (f.SHADOW, "BBB")]
+    assert all(r["intent_at"].endswith("15:51:00+05:30") for r in records)
+    assert sum(r["reserve"] for r in records) <= 25000
     before = {(r["variant"], r["ticker"]): r["order_quantity"] for r in records}
     end = {t: quote("16:03:00", trade="15:59:00", price=20., volume=100000) for t in q}
     phase(cache, "POST_END", end, "16:03:00")
@@ -222,7 +222,7 @@ def test_an_unobserved_overnight_entry_is_no_evidence_and_frees_its_slots(cache)
     phase(cache, "POST_END", {}, "16:03:00")
     assert all(r["status"] == f.NO_EVIDENCE for r in read(cache))
     with f.store(cache) as c:
-        assert f.free_cash(c, f.OVERNIGHT[0]) == 25000
+        assert f.free_cash(c, f.SHADOW) == 25000
     f.capture_overnight(cache, day=NEXT, decided=at("15:20:00", NEXT), picks=[SimpleNamespace(ticker="AAA")],
                         nights={"AAA": .002}, features={"AAA": {"near_hi20": 0.}}, fillers=[], late=None)
     phase(cache, "POST_BASE", {"AAA": quote("15:51:00", price=20., day=NEXT)}, "15:51:00", NEXT)
@@ -273,13 +273,84 @@ def test_production_postclose_packets_are_evidence_at_their_real_age(cache):
     phase(cache, "POST_BASE", {t: prod_packet(t, "close") for t in PROD}, "15:51:00", NOV6)
     phase(cache, "POST_END", {t: prod_packet(t, "post") for t in PROD}, "16:03:00", NOV6)
     got = {(r["variant"], r["ticker"]): r for r in read(cache)}
-    for variant in ("OVERNIGHT_V2", "OVERNIGHT_V3"):
-        mtnl, ttml = got[variant, "MTNL"], got[variant, "TTML"]
-        assert mtnl["later_volume"] == 13832 and ttml["later_volume"] == 9691
-        # 1% of the later post-close volume, never more than the funded order.
-        assert (mtnl["status"], mtnl["modeled_quantity"]) == ("OPEN", 138)
-        assert (ttml["status"], ttml["modeled_quantity"]) == ("OPEN", 96)
-        assert mtnl["order_quantity"] > 138 and ttml["order_quantity"] > 96
+    mtnl, ttml = got[f.SHADOW, "MTNL"], got[f.SHADOW, "TTML"]
+    assert mtnl["later_volume"] == 13832 and ttml["later_volume"] == 9691
+    # 1% of the later post-close volume, never more than the funded order.
+    assert (mtnl["status"], mtnl["modeled_quantity"]) == ("OPEN", 138)
+    assert (ttml["status"], ttml["modeled_quantity"]) == ("OPEN", 96)
+    assert mtnl["order_quantity"] > 138 and ttml["order_quantity"] > 96
+
+
+async def _collect(cache, monkeypatch, phase_name, clock, quotes, day=DAY):
+    import edge_overnight_paper as eop
+    async def get(_kite, names):
+        return {n: quotes[n] for n in names if n in quotes}
+    monkeypatch.setattr(eop, "_quotes", get)
+    return await f.collect(object(), phase_name, cache, now=at(clock, day))
+
+
+@pytest.mark.asyncio
+async def test_volume_traded_before_the_1551_read_counts_for_the_waiting_order(cache, monkeypatch):
+    """Production Nov 9-Dec 24: first post-close trades print at 15:50, a quarter of them before 15:51."""
+    overnight(cache)
+    names = ("AAA", "BBB")
+    await _collect(cache, monkeypatch, "PRE_CLOSE", "15:45:00",
+                   {t: quote("15:31:00", trade="15:29:59", price=20., volume=20000) for t in names})
+    await _collect(cache, monkeypatch, "POST_BASE", "15:51:00",
+                   {t: quote("15:50:40", trade="15:50:30", price=20., volume=60000) for t in names})
+    await _collect(cache, monkeypatch, "POST_END", "16:03:00",
+                   {t: quote("15:50:40", trade="15:50:30", price=20., volume=60000) for t in names})
+    got = read(cache)
+    assert {r["ticker"] for r in got} == set(names)
+    assert all(r["later_volume"] == 40000 and r["modeled_quantity"] == 400 and r["status"] == "OPEN" for r in got)
+
+
+@pytest.mark.asyncio
+async def test_without_the_1545_read_only_volume_after_1551_counts(cache, monkeypatch):
+    overnight(cache)
+    base = {t: quote("15:50:40", trade="15:50:30", price=20., volume=60000) for t in ("AAA", "BBB")}
+    await _collect(cache, monkeypatch, "POST_BASE", "15:51:00", base)
+    await _collect(cache, monkeypatch, "POST_END", "16:03:00", base)
+    assert {(r["status"], r["reason"]) for r in read(cache)} == {("REFUSED", "no_later_postclose_volume")}
+
+
+def after_close(*, sell=0, buy=0, ask=20., clock="15:58:00", volume=20000):
+    q = quote(clock, trade="15:29:59", price=20., volume=volume)
+    return q | {"sell_quantity": sell, "buy_quantity": buy, "depth": {
+        "buy": [{"price": 20., "quantity": buy}], "sell": [{"price": ask, "quantity": sell}]}}
+
+
+@pytest.mark.parametrize("change, status, quantity", [
+    (dict(sell=5000), "OPEN", 5000),                      # sellers left waiting: the whole order fills
+    (dict(sell=200), "OPEN", 200),                        # only what was offered
+    (dict(sell=100), "REFUSED", None),                    # under a quarter of the order
+    (dict(buy=90000), "REFUSED", None),                   # buyers queued, no seller: nothing to buy
+    (dict(sell=5000, buy=10), "REFUSED", None),           # someone was ahead of us
+    (dict(sell=5000, ask=20.5), "REFUSED", None),         # not the post-close book
+    (dict(sell=5000, clock="15:31:00"), "REFUSED", None),       # before the session
+])
+def test_the_shadow_gets_only_shares_that_were_really_on_offer(cache, change, status, quantity):
+    overnight(cache)
+    base = {t: quote("15:31:00", trade="15:29:59", price=20., volume=20000) for t in ("AAA", "BBB")}
+    phase(cache, "POST_BASE", base, "15:51:00")
+    phase(cache, "POST_END", {t: after_close(**change) for t in base}, "16:03:00")
+    got = read(cache)
+    assert {r["status"] for r in got} == {status}
+    if quantity:
+        assert {r["modeled_quantity"] for r in got} == {min(quantity, r["order_quantity"]) for r in got}
+
+
+def test_the_old_arms_take_no_new_entries_but_their_open_rows_still_sell(cache):
+    overnight(cache)
+    with f.store(cache) as c:
+        row = f.intent("OVERNIGHT_V3", "OLD", at("15:51:00"), 20., 100, 2050.)
+        f.save(c, row | {"status": "OPEN", "entry_price": 20., "modeled_quantity": 100})
+    phase(cache, "POST_BASE", {t: quote("15:51:00", price=20., volume=20000) for t in ("AAA", "BBB")}, "15:51:00")
+    assert {r["variant"] for r in read(cache) if r["ticker"] != "OLD"} == {f.SHADOW}
+    phase(cache, "EXIT_INTENTS", {}, "09:03:00", NEXT)
+    phase(cache, "MATCH", {"OLD": quote("09:12:00", trade="09:08:20", opening=21., day=NEXT)}, "09:12:00", NEXT)
+    old = next(r for r in read(cache) if r["ticker"] == "OLD")
+    assert old["status"] == "CLOSED" and old["exit_basis"] == "AUCTION_CAPACITY_MODEL"
 
 
 def test_unresolved_smart_halts_both_paired_entry_arms_next_day(cache):
@@ -357,14 +428,14 @@ async def test_new_scheduler_jobs_have_their_own_calendar_and_enable_gates(cache
     monkeypatch.setattr("scheduler_setup.asyncio.get_running_loop", lambda: SimpleNamespace(create_task=close_startup))
     main.register_penny_scheduler_jobs(scheduler)
     jobs = [j for j in scheduler.get_jobs() if j.id.startswith("penny_auction_")]
-    assert len(jobs) == 5
+    assert len(jobs) == 6
     for job in jobs:
         await job.func(**job.kwargs)
     collect.assert_not_awaited()
     monkeypatch.setattr(main, "is_trading_day", AsyncMock(return_value=True))
     for job in jobs:
         await job.func(**job.kwargs)
-    assert collect.await_count == 5
+    assert collect.await_count == 6
 
 
 @pytest.mark.asyncio
@@ -381,6 +452,7 @@ async def test_classic_cnc_retirement_prevents_entry_scan(cache, monkeypatch):
 @pytest.mark.asyncio
 async def test_original_preopen_job_captures_forward_inputs_without_changing_legacy_book(cache, monkeypatch):
     import penny_smart_v3 as native
+    monkeypatch.setattr(settings, "PENNY_SMART_V3_ENTRIES_ENABLED", True)
     monkeypatch.setattr(native, "universe", lambda kite: ["AAA"])
     monkeypatch.setattr(native, "daily_medians", lambda *a: {"AAA": (2e6, 1e5)})
     monkeypatch.setattr(native, "thin_estimates", lambda *a: ({"AAA": 10000}, {"AAA": "test"}))

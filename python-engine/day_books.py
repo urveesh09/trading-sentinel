@@ -15,6 +15,9 @@ They are separate books with separate capital, so the subtotal (main + Smart
 V1 + overnight) is a sum of closed trades, not an account balance or NAV.
 Smart V2 is a parallel experiment on its own capital and is never added. A
 book that cannot be read is reported as unavailable, never as zero.
+
+[PENNY-ONE 2026-12-25] The Smart books are off: they appear only on a day they
+closed something. The EDGE shadow has its own line and is never added.
 """
 from __future__ import annotations
 
@@ -57,6 +60,7 @@ def _main_ledger(db_path: str, day: date) -> dict:
 
 
 def _smart_books(db_path: str, day: date) -> dict:
+    from config import settings
     from penny_smart_shadow import smart_db_path, smart_policies
     path = smart_db_path(db_path)
     if not os.path.exists(path):
@@ -76,8 +80,15 @@ def _smart_books(db_path: str, day: date) -> dict:
                     nets.append(float(json.loads(raw)["net_pnl"]))
                 except (TypeError, ValueError, KeyError):
                     continue
-            out[policy] = {"closes": len(nets), "net": round(sum(nets), 4)}
+            if nets or settings.PENNY_SMART_SHADOW_ENABLED:
+                out[policy] = {"closes": len(nets), "net": round(sum(nets), 4)}
     return out
+
+
+def _shadow_book(db_path: str, day: date) -> dict:
+    from penny_strategy import _shadow_book as read
+    book = read(db_path, day.isoformat())
+    return {"closes": book["sold_today"], "net": round(book["net_today"], 4), "open": len(book["holds"])}
 
 
 def _overnight_book(db_path: str, day: date) -> Optional[dict]:
@@ -98,13 +109,18 @@ def _overnight_book(db_path: str, day: date) -> Optional[dict]:
 
 def all_books_day(db_path: str, day: date) -> dict:
     """Closed results of every paper book on ``day`` (IST), read-only."""
-    out: dict = {"date": day.isoformat(), "main": None, "smart": {}, "overnight": None, "unavailable": []}
-    for name, read in (("main", _main_ledger), ("smart", _smart_books), ("overnight", _overnight_book)):
+    from config import settings
+    out: dict = {"date": day.isoformat(), "main": None, "smart": {}, "overnight": None, "shadow": None,
+                 "unavailable": []}
+    for name, read in (("main", _main_ledger), ("smart", _smart_books), ("overnight", _overnight_book),
+                       ("shadow", _shadow_book)):
         try:
             out[name] = read(db_path, day)
-        except (sqlite3.Error, OSError) as exc:
+        except (sqlite3.Error, OSError, ValueError, KeyError, TypeError) as exc:
             out["unavailable"].append(f"{name}:{type(exc).__name__}")
-    parts = [out["main"], out["smart"].get(BASE_POLICY), out["overnight"]]
+    out["smart_expected"] = bool(settings.PENNY_SMART_SHADOW_ENABLED or out["smart"]
+                                 or any(u.startswith("smart:") for u in out["unavailable"]))
+    parts = [out["main"], out["overnight"]] + ([out["smart"].get(BASE_POLICY)] if out["smart_expected"] else [])
     out["closed_subtotal"] = round(sum(p["net"] for p in parts if p), 4)
     out["subtotal_complete"] = all(parts)
     return out
@@ -126,8 +142,10 @@ def format_all_books(summary: dict) -> list[str]:
                  else "  Main ledger: unavailable")
     smart = summary.get("smart") or {}
     base = smart.get(BASE_POLICY)
-    lines.append(f"  Smart V1: {_rs(base['net'])} ({_closes(base['closes'])})" if base
-                 else "  Smart V1: unavailable")
+    with_smart = summary.get("smart_expected", True)
+    if with_smart:
+        lines.append(f"  Smart V1: {_rs(base['net'])} ({_closes(base['closes'])})" if base
+                     else "  Smart V1: unavailable")
     night = summary.get("overnight")
     if night:
         held = (f"; holding {night['open']}, Rs {night['open_principal']:,.2f} at entry"
@@ -136,7 +154,11 @@ def format_all_books(summary: dict) -> list[str]:
     else:
         lines.append("  Overnight: unavailable")
     note = "" if summary.get("subtotal_complete") else ", partial"
-    lines.append(f"  Closed subtotal: {_rs(summary['closed_subtotal'])} (main + Smart V1 + overnight{note})")
+    added = "main + Smart V1 + overnight" if with_smart else "main + overnight"
+    lines.append(f"  Closed subtotal: {_rs(summary['closed_subtotal'])} ({added}{note})")
+    shadow = summary.get("shadow")
+    if shadow:
+        lines.append(f"  EDGE shadow (experiment, not added): {_rs(shadow['net'])} ({_closes(shadow['closes'])})")
     for policy, book in sorted(smart.items()):
         if policy != BASE_POLICY:
             lines.append(f"  {policy.replace('PEN_SMART_', 'Smart ')} (parallel experiment, not added): "

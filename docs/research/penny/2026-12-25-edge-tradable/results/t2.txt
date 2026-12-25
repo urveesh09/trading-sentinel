@@ -1,0 +1,9 @@
+train 60753 test 23471 11
+rank corr with result 0.179
+{0: -0.0, 1: 0.18, 2: 0.23, 3: 0.19, 4: 0.22, 5: 0.29, 6: 0.38, 7: 0.46, 8: 0.55, 9: 0.88}
+LEARNED top 2 each night           n= 624 net    43383 /trade +0.56% t=+6.2 win 61% ex-best5    37894 worst fall   3391 months+ 14/16
+LEARNED, only when gain > costs    n= 624 net    43383 /trade +0.56% t=+6.2 win 61% ex-best5    37894 worst fall   3391 months+ 14/16
+LEARNED, wallet 1 lakh             n= 624 net   202425 /trade +0.65% t=+7.2 win 63% ex-best5   180208 worst fall  11637 months+ 14/16
+random heavily traded stocks: mean -15976
+importance {'mret': 772, 'mnight': 659, 'gap0': 390, 'night_mean': 362, 'ret': 332, 'ret20': 266, 'clv': 241, 'range_pct': 228}
+seconds 13

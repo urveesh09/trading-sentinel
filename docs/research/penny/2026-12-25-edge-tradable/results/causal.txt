@@ -1,0 +1,19 @@
+stock-days 30875 no 15:15 price 0.141 scale mismatch 0.018
+at 15:15, >=5 crore, sellers present: 18496
+funds left out ['ABSLBANETF', 'ALPHA', 'ALPHAETF', 'ALPL30IETF', 'AONEGOLD', 'AUTOIETF', 'BANK10ADD', 'BANK10BETF', 'BANKADD', 'BANKBETA', 'BANKIETF', 'BANKNIFTY1', 'BFSI', 'BIRLATOTAL', 'BSE500IETF', 'BSLNIFTY', 'CEMNTGROWW', 'CHEMICAL', 'CONS', 'EBANK10', 'ENERGY', 'FINIETF', 'FMCGIETF', 'GOLDADD', 'GROWWCHEM', 'GROWWHOSPI', 'GROWWMETAL', 'GROWWPOWER', 'GROWWRAIL', 'GROWWRLTY', 'GROWWSLVR', 'GSEC10YEAR', 'HDFCBSE500', 'HDFCMID150', 'HDFCMOMENT', 'HDFCNIFBAN', 'HDFCNIFIT', 'HDFCPVTBAN', 'HEALTHY', 'INSURADD', 'INSUREIETF', 'IT', 'ITADD', 'ITBEES', 'ITETF', 'ITIETF', 'IVZSILVER', 'JETFREIGHT', 'LARGEMID50', 'LOWVOL1', 'LOWVOLIETF', 'LTGILTBEES', 'LTGILTCASE', 'MAHKTECH', 'MIDBANKADD', 'MIDCAP', 'MIDCAPIETF', 'MIDQ50ADD', 'MOCAPITAL', 'MOENERGY', 'MOIPO', 'MOLOWVOL', 'MOMENTUM30', 'MOMMIDCAP', 'MOMOMENTUM', 'MONIFTY100', 'MONIFTY500', 'MSCIINDIA', 'NIF100IETF', 'NV20IETF', 'PHARMABEES', 'PVTBANIETF', 'PVTBANK', 'PVTBANKADD', 'QUAL30IETF', 'SBIPSUBNK', 'SBIVALETF', 'SECLEDBETA', 'SILVER001', 'SILVER1', 'SILVERADD', 'SILVERCASE', 'SML100CASE', 'TECH', 'VALUE']
+rank corr 0.145
+LEARNED at 15:15, stocks only      n= 616 net     9044 /trade +0.12% t=+1.3 win 49% ex-best5     4425 worst fall   6905 months+ 8/16
+      by night t=+1.3 nights up 53% halves -991 / 10035  Nov-Dec 2026 -6905
+LEARNED with funds                 n= 616 net    26063 /trade +0.34% t=+3.7 win 55% ex-best5    21292 worst fall   5829 months+ 12/16
+      by night t=+3.4 nights up 61% halves 16084 / 9979  Nov-Dec 2026 -5829
+LEARNED, buy 0.10% dearer          n= 616 net     1366 /trade +0.02% t=+0.2 win 47% ex-best5    -3187 worst fall   7796 months+ 7/16
+      by night t=+0.2 nights up 48% halves -4822 / 6188  Nov-Dec 2026 -7796
+LEARNED, wallet 1 lakh             n= 616 net    64548 /trade +0.21% t=+2.4 win 52% ex-best5    45829 worst fall  24329 months+ 8/16
+      by night t=+2.3 nights up 57% halves 10195 / 54353  Nov-Dec 2026 -24329
+EDGE rule 5cr+ at 15:15            n= 394 net     6952 /trade +0.14% t=+1.1 win 50% ex-best5     1159 worst fall   6836 months+ 10/16
+      by night t=+1.1 nights up 50% halves -4986 / 11939  Nov-Dec 2026 -3360
+EDGE rule, wallet 1 lakh           n= 394 net    45953 /trade +0.23% t=+1.9 win 52% ex-best5    22527 worst fall  22086 months+ 10/16
+      by night t=+1.8 nights up 55% halves -11277 / 57230  Nov-Dec 2026 -11098
+random: -26449 -34308 -21737
+15:15 price vs official close, learned picks % 0.064
+39

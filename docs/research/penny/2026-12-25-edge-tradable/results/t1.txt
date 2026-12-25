@@ -1,0 +1,24 @@
+precomputing the EDGE scan for every session (one-off, cached) ...
+  133,774 candidates on 1916 sessions; regime proxy None
+pool 14798 15
+== 2019-04-01 2022-12-31 pool 7076 5cr+ 1956
+today, as the paper books it       n=2439 net    72038 /trade +0.36% t=+5.6 win 53% ex-best5    65538 worst fall  11816 months+ 31/45
+today, honest                      n=2440 net   -16189 /trade -0.13% t=-2.0 win 48% ex-best5   -22415 worst fall  32978 months+ 20/45
+RULE 5cr+, 2 tickets               n=1129 net    87384 /trade +0.62% t=+7.6 win 63% ex-best5    80487 worst fall   9087 months+ 36/45
+5cr+, 1 ticket                     n= 683 net   117312 /trade +0.69% t=+6.1 win 63% ex-best5   103435 worst fall  10106 months+ 35/45
+RULE, wallet 1 lakh                n=1129 net   401801 /trade +0.71% t=+8.7 win 65% ex-best5   373963 worst fall  34138 months+ 36/45
+RULE, buy 0.10% dearer             n=1129 net    73228 /trade +0.52% t=+6.3 win 62% ex-best5    66402 worst fall   9768 months+ 31/45
+   random order among the same picks: mean 73810 range 65125 77887
+   random heavily traded stocks (no EDGE signal): mean -41906
+   night % by traded value {Interval(0.0, 0.5, closed='right'): {'size': 2636.0, 'mean': 1.28}, Interval(0.5, 2.0, closed='right'): {'size': 1517.0, 'mean': 1.5}, Interval(2.0, 5.0, closed='right'): {'size': 967.0, 'mean': 1.34}, Interval(5.0, 20.0, closed='right'): {'size': 1018.0, 'mean': 1.22}, Interval(20.0, 1000000000.0, closed='right'): {'size': 938.0, 'mean': 1.12}}
+== 2023-01-01 2025-06-30 pool 4564 5cr+ 2030
+today, as the paper books it       n=1692 net    54122 /trade +0.39% t=+5.8 win 49% ex-best5    46951 worst fall   6735 months+ 25/30
+today, honest                      n=1692 net    28921 /trade +0.20% t=+3.0 win 49% ex-best5    21813 worst fall  16582 months+ 19/30
+RULE 5cr+, 2 tickets               n= 966 net    61083 /trade +0.51% t=+6.8 win 60% ex-best5    52620 worst fall   6485 months+ 26/30
+5cr+, 1 ticket                     n= 534 net    78762 /trade +0.59% t=+5.3 win 59% ex-best5    64208 worst fall  11251 months+ 26/30
+RULE, wallet 1 lakh                n= 966 net   289068 /trade +0.60% t=+8.1 win 63% ex-best5   254957 worst fall  20185 months+ 26/30
+RULE, buy 0.10% dearer             n= 966 net    49002 /trade +0.41% t=+5.5 win 59% ex-best5    40607 worst fall   8050 months+ 24/30
+   random order among the same picks: mean 47395 range 38004 55575
+   random heavily traded stocks (no EDGE signal): mean -19050
+   night % by traded value {Interval(0.0, 0.5, closed='right'): {'size': 715.0, 'mean': 1.63}, Interval(0.5, 2.0, closed='right'): {'size': 1064.0, 'mean': 1.51}, Interval(2.0, 5.0, closed='right'): {'size': 755.0, 'mean': 1.51}, Interval(5.0, 20.0, closed='right'): {'size': 928.0, 'mean': 1.03}, Interval(20.0, 1000000000.0, closed='right'): {'size': 1102.0, 'mean': 1.11}}
+seconds 19

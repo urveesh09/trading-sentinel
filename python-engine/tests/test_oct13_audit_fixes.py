@@ -679,6 +679,7 @@ async def test_error_then_healthy_scan_retries_and_completed_day_is_idempotent(t
     from apscheduler.schedulers.asyncio import AsyncIOScheduler
     import main
 
+    monkeypatch.setattr(settings, "PENNY_EDGE_DISABLE_PAPER", False)      # off in config since 2026-12-25
     monkeypatch.setattr(settings, "DB_PATH", str(tmp_path / "cache.db"))
     results = [{"status": "ERROR", "regime": "ERROR"}, {"status": "COMPLETED", "candidates_total": 0}]
     calls = []
