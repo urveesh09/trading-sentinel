@@ -189,6 +189,15 @@ async def build_status_snapshot(db_path: str) -> Dict[str, Any]:
     penny_pnl = today_by_source.get("PENNY", 0.0)
     penny_bal = 2500.0 + penny_pnl  # assume the penny pool is 2500
 
+    # [PENNY-ONE 2026-12-25] The two Penny books that run, paper.
+    penny_lines: list = []
+    try:
+        from zoneinfo import ZoneInfo
+        from penny_strategy import status_lines
+        penny_lines = status_lines(db_path, datetime.now(ZoneInfo("Asia/Kolkata")))
+    except Exception as e:
+        logger.warning("status_penny_books_failed error=%s", type(e).__name__)
+
     # Nifty today = SYSTEM + MOMENTUM
     nifty_pnl_today = today_by_source.get("SYSTEM", 0.0) + today_by_source.get("MOMENTUM", 0.0)
 
@@ -210,6 +219,7 @@ async def build_status_snapshot(db_path: str) -> Dict[str, Any]:
         "order_execution": execution,
         "penny_reservations": reservations,
         "by_source_today": today_by_source,
+        "penny_lines": penny_lines,
     }
 
 
@@ -240,10 +250,12 @@ def format_status(snap: Dict[str, Any]) -> str:
 
     p = snap["penny"]
     p_sign = "+" if p["pnl_today"] >= 0 else ""
-    lines.append(
-        f"Penny ({p['regime']}): Rs {p['balance_estimate']:.0f} (est) | "
-        f"today {p_sign}Rs {p['pnl_today']:.0f} | open={p['open_positions']}"
-    )
+    if _classic_worth_a_line(p) or not snap.get("penny_lines"):
+        lines.append(
+            f"Penny ({p['regime']}): Rs {p['balance_estimate']:.0f} (est) | "
+            f"today {p_sign}Rs {p['pnl_today']:.0f} | open={p['open_positions']}"
+        )
+    lines.extend(f"Penny {line}" for line in snap.get("penny_lines") or [])
 
     n = snap["nifty"]
     n_bal_str = f"Rs {n['balance']:.0f}" if n["balance"] is not None else "n/a"
@@ -300,6 +312,12 @@ def format_performance(perf: Dict[str, Any]) -> str:
 
 # ---- end-of-day digest ----------------------------------------------
 
+def _classic_worth_a_line(p: Dict[str, Any]) -> bool:
+    """[PENNY-ONE 2026-12-25] Classic is retired: silent unless it is switched on, trades or holds."""
+    from penny_strategy import classic_enabled
+    return bool(classic_enabled() or p["pnl_today"] or p["open_positions"])
+
+
 def format_eod_digest(snap: Dict[str, Any]) -> str:
     """End-of-day digest for the 16:00 IST scheduled job.
 
@@ -313,10 +331,11 @@ def format_eod_digest(snap: Dict[str, Any]) -> str:
     p = snap["penny"]
     p_sign = "+" if p["pnl_today"] >= 0 else ""
     # [S23-M2] "Classic": Smart and overnight are separate books, below.
-    lines.append(
-        f"Classic Penny: {p_sign}Rs {p['pnl_today']:.0f} across {p['open_positions']} "
-        f"still-open positions"
-    )
+    if _classic_worth_a_line(p):
+        lines.append(
+            f"Classic Penny: {p_sign}Rs {p['pnl_today']:.0f} across {p['open_positions']} "
+            f"still-open positions"
+        )
 
     n = snap["nifty"]
     n_sign = "+" if n["pnl_today"] >= 0 else ""

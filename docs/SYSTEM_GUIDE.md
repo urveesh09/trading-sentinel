@@ -1,3 +1,11 @@
+## Penny messages show the books that run | 25 December 2026
+
+The hourly, 15:30 and /status messages counted only Classic, which is retired, so they said "No action in Penny this hour" while the overnight book traded every day.
+
+- **Hourly (10:00-14:00), 15:30 and /status** now say in one line per book what was sold today, what is held and the total (penny_strategy.message, status_lines). At 15:30 a missing 15:20 buying run is a warning. A book that cannot be read says so and is never shown as zero.
+- **16:00 digest:** the retired Smart books and Classic appear only on a day they closed or hold something. The EDGE shadow has its own line and is not added to the subtotal.
+- With Classic switched on, its old hourly and 15:30 reports come back with the two lines added.
+
 ## Penny: one strategy, one shadow | 25 December 2026
 
 Owner's order. Both are paper books of Rs 25,000; no Penny book places a real order.

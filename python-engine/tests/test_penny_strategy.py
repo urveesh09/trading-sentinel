@@ -153,3 +153,128 @@ async def test_the_alarm_still_watches_a_leg_that_may_enter(monkeypatch, db_path
     monkeypatch.setattr("penny_accept_watchdog.zero_accept_scan", seen)
     await _jobs(monkeypatch)["penny_accept_watchdog"].func()
     assert [c.kwargs["leg"] for c in seen.await_args_list] == ["MIS"]
+
+
+# ---- the messages --------------------------------------------------------------------------------
+
+DAY, BEFORE = "2026-12-24", "2026-12-23"
+
+
+def _at(clock, day=DAY):
+    from edge_overnight_paper import IST
+    return datetime.fromisoformat(f"{day}T{clock}").replace(tzinfo=IST)
+
+
+def _strategy_rows(db, rows, entry=None):
+    import edge_overnight_paper as eop
+    with eop._store(eop.overnight_db_path(db)) as conn:
+        for bought, ticker, status, sold, net in rows:
+            conn.execute("INSERT INTO edge_overnight_paper_trades (trade_date,ticker,kind,strength,entry_ltp,"
+                         "entry_price,shares,entry_ts,status,exit_date,net_pnl) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                         (bought, ticker, "MO", 1.0, 20.0, 20.0, 100, "t", status, sold, net))
+        if entry is not None:
+            eop._record_run(conn, DAY, "ENTRY", entry, _at("15:21"))
+
+
+def _shadow_rows(db, *rows):
+    import penny_auction_forward as f
+    with f.store(db) as c:
+        for ticker, status, net in rows:
+            row = f.intent(f.SHADOW, ticker, _at("15:51", BEFORE), 20., 100, 2050.) | {"status": status}
+            f.save(c, row | ({"net": net, "exit_at": _at("09:12").isoformat()} if status == "CLOSED" else {}))
+        f.save(c, f.intent("OVERNIGHT_V2", "OLD", _at("15:51", BEFORE), 20., 100, 2050.)
+               | {"status": "CLOSED", "net": -999., "exit_at": _at("09:12").isoformat()})       # not the shadow
+
+
+def test_the_message_says_what_both_books_did(db_path):
+    _strategy_rows(db_path, [(BEFORE, "AAA", "CLOSED", DAY, 340.4), (BEFORE, "BBB", "CLOSED", DAY, -100.),
+                             ("2026-12-22", "CCC", "CLOSED", BEFORE, -1000.), ("2026-12-22", "STUCK", "OPEN", None, None)])
+    _shadow_rows(db_path, ("AAA", "CLOSED", 80.), ("BBB", "REFUSED", None))
+    assert ps.message(db_path, _at("10:00")).split("\n") == [
+        "Penny 10:00 (paper)",
+        "EDGE overnight: sold 2 today, Rs +240; still holds STUCK from before. Total Rs -760 over 3 trades.",
+        "Shadow (buys after the close): sold 1 today, Rs +80; holds nothing. Total Rs +80 over 1 trade.",
+        "Next buy 15:20."]
+
+
+@pytest.mark.parametrize("entry, last", [
+    ({"opened": []}, "Shadow (buys after the close): holds nothing. No trade finished yet."),
+    (None, "WARNING: today's 15:20 buying run is missing."),
+    ({"status": "DATA_UNAVAILABLE"}, "WARNING: today's 15:20 buying run is missing."),
+])
+def test_a_missed_buying_run_is_said_at_1530(db_path, entry, last):
+    _strategy_rows(db_path, [(DAY, "NEW", "OPEN", None, None)], entry)
+    lines = ps.status_lines(db_path, _at("15:30"))
+    assert lines[0] == "EDGE overnight: bought NEW today. No trade finished yet." and lines[-1] == last
+
+
+def test_a_book_that_cannot_be_read_is_not_shown_as_zero(db_path):
+    from pathlib import Path
+    import penny_auction_forward as f
+    Path(f.store_path(db_path)).write_bytes(b"not a database, longer than a header" * 10)
+    _strategy_rows(db_path, [], {"opened": []})
+    assert ps.status_lines(db_path, _at("15:30")) == ["EDGE overnight: holds nothing. No trade finished yet.",
+                                                      "Shadow (buys after the close): cannot be read right now."]
+
+
+@pytest.fixture
+def telegram(monkeypatch, db_path):
+    import main
+    sent = AsyncMock()
+    monkeypatch.setattr("penny_hourly_report.PennyHourlyReport.send", sent)
+    monkeypatch.setattr("penny_hourly_report.is_in_report_window", lambda now: True)
+    monkeypatch.setattr(settings, "DB_PATH", db_path)
+    monkeypatch.setattr(main, "is_trading_day", AsyncMock(return_value=True))
+    monkeypatch.setattr("position_tracker.get_open_positions", AsyncMock(return_value=[]))
+    monkeypatch.setattr(main.kite, "access_token", None)
+    return sent
+
+
+def _body(sent):
+    sent.assert_awaited_once()
+    return sent.await_args.kwargs["body"]
+
+
+@pytest.mark.asyncio
+async def test_the_hourly_message_is_the_running_books(telegram):
+    import main
+    await main.run_penny_hourly_report()
+    assert "EDGE overnight:" in _body(telegram) and "No action in Penny" not in _body(telegram)
+
+
+@pytest.mark.asyncio
+async def test_with_classic_on_its_hourly_report_carries_the_books_too(telegram, monkeypatch):
+    import main
+    monkeypatch.setattr(settings, "PENNY_CLASSIC_MIS_ENTRIES_ENABLED", True)
+    await main.run_penny_hourly_report()
+    assert "No action in Penny this hour" in _body(telegram) and "EDGE overnight:" in _body(telegram)
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("classic", [False, True])
+async def test_the_1530_message_is_the_running_books(telegram, monkeypatch, classic):
+    import main
+    monkeypatch.setattr(settings, "PENNY_CLASSIC_MIS_ENTRIES_ENABLED", classic)
+    await main._run_penny_daily_attribution()
+    assert "EDGE overnight:" in _body(telegram)
+    assert ("Penny daily attribution" in _body(telegram)) is classic
+
+
+def test_the_digest_drops_the_retired_books_and_shows_the_shadow(db_path):
+    from datetime import date
+    from day_books import all_books_day, format_all_books
+    _strategy_rows(db_path, [(BEFORE, "AAA", "CLOSED", DAY, 340.)])
+    _shadow_rows(db_path, ("AAA", "CLOSED", 80.))
+    with sqlite3.connect(db_path) as conn:
+        conn.execute("CREATE TABLE IF NOT EXISTS bankroll_ledger (timestamp TEXT, event_type TEXT, pnl REAL)")
+    lines = format_all_books(all_books_day(db_path, date(2026, 12, 24)))
+    assert lines[1:] == ["  Main ledger: Rs +0.00 (0 closes)", "  Overnight: Rs +340.00 (1 close); holding none",
+                         "  Closed subtotal: Rs +340.00 (main + overnight)",
+                         "  EDGE shadow (experiment, not added): Rs +80.00 (1 close)"]
+
+
+@pytest.mark.asyncio
+async def test_status_shows_the_running_books(db_path):
+    from operator_status import build_status_snapshot, format_status
+    text = format_status(await build_status_snapshot(db_path))
+    assert "Penny EDGE overnight: holds nothing." in text and "(est)" not in text and len(text) < 1500

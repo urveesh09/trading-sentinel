@@ -1556,6 +1556,17 @@ async def run_penny_force_close_mis():
         logger.error("penny_force_close_mis_crashed error=%s", str(e))
 
 
+async def _send_penny_message(body: str) -> None:
+    """Telegram first, webhook fallback: the hourly report's transport, with its credentials."""
+    from penny_hourly_report import PennyHourlyReport
+    await PennyHourlyReport(db_path=settings.DB_PATH).send(
+        body=body,
+        webhook_url=settings.PENNY_HOURLY_REPORT_WEBHOOK,
+        telegram_token=settings.TELEGRAM_BOT_TOKEN,
+        telegram_chat_id=settings.TELEGRAM_CHAT_ID,
+    )
+
+
 async def _run_penny_daily_attribution():
     """
     [TIER3-DAILY-ATTRIBUTION 2026-06-25] 15:30 IST daily P&L summary.
@@ -1574,22 +1585,15 @@ async def _run_penny_daily_attribution():
         logger.info("penny_daily_attribution_skip reason=non_trading_day")
         return
     try:
-        from penny_daily_attribution import build_daily_attribution
-        body = build_daily_attribution(
-            db_path=settings.DB_PATH, source=_classic_penny_source()
-        )
+        from penny_daily_attribution import build_daily_attribution, compute_daily_metrics
+        import penny_strategy
+        body = penny_strategy.message(settings.DB_PATH, datetime.now(IST))
+        source = _classic_penny_source()
+        if penny_strategy.classic_enabled() or compute_daily_metrics(settings.DB_PATH, source=source).has_data:
+            body += "\n" + build_daily_attribution(db_path=settings.DB_PATH, source=source)
         # Local log (mandatory heartbeat -- matches hourly pattern).
         logger.info("penny_daily_attribution body=%s", body)
-        # Telegram primary, webhook fallback -- reuse the transport
-        # the hourly report uses, which has all the credentials wired.
-        from penny_hourly_report import PennyHourlyReport
-        sender = PennyHourlyReport(db_path=settings.DB_PATH)
-        await sender.send(
-            body=body,
-            webhook_url=settings.PENNY_HOURLY_REPORT_WEBHOOK,
-            telegram_token=settings.TELEGRAM_BOT_TOKEN,
-            telegram_chat_id=settings.TELEGRAM_CHAT_ID,
-        )
+        await _send_penny_message(body)
     except Exception as e:
         logger.error("penny_daily_attribution_crashed error=%s", str(e))
 
@@ -1725,6 +1729,13 @@ async def run_penny_hourly_report():
         positions = await get_open_positions(settings.DB_PATH)
         penny_source = _classic_penny_source()
         penny_pos = [p for p in positions if p.get("source") == penny_source]
+        # [PENNY-ONE 2026-12-25] The report below is Classic's own: with Classic
+        # retired it said "No action in Penny this hour" while the overnight
+        # book traded every day. Say what the running books hold and made.
+        import penny_strategy
+        if not penny_strategy.scan_needed() and not penny_pos:
+            await _send_penny_message(penny_strategy.message(settings.DB_PATH, now_ist))
+            return
         bankroll = settings.PENNY_PAPER_BANKROLL if not settings.PENNY_LIVE_TRADING else settings.PENNY_LIVE_BANKROLL
         # 2026-06-24 bankroll fix: pass the module-level ledger_writer so
         # penny P&L closes flow into the dashboard's bankroll_ledger with
@@ -1845,6 +1856,7 @@ async def run_penny_hourly_report():
             universe_as_of=_uni_as_of,
             universe_age_days=_uni_age_days,
             now=now_ist,
+            book_lines=penny_strategy.status_lines(settings.DB_PATH, now_ist),
         )
     except Exception as e:
         logger.error("penny_hourly_report_failed", error=str(e))

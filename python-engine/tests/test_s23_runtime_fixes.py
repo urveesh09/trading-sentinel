@@ -154,7 +154,9 @@ def test_the_digest_reports_every_book(tmp_path, monkeypatch):
             "nifty": {"market_regime": "BEAR_RS_ONLY", "pnl_today": 0.0, "open_positions": 0},
             "halted": False, "halt_reasons": [], "all_books": books}
     body = format_eod_digest(snap)
-    assert "Classic Penny: +Rs 0" in body and "Closed subtotal: Rs -471.53" in body
+    assert "Classic Penny" not in body and "Closed subtotal: Rs -471.53" in body      # retired and flat: no line
+    snap["penny"]["open_positions"] = 1
+    assert "Classic Penny: +Rs 0 across 1 still-open positions" in format_eod_digest(snap)
 
 
 def test_an_unreadable_book_is_unavailable_not_zero(tmp_path, monkeypatch):
