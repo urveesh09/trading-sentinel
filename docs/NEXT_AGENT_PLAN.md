@@ -1,3 +1,17 @@
+## Partner lot promise | 25 December 2026
+
+Problem. The owner wants the partner to keep to 2 lots: a "BROKEN PROMISE" message with a crying sticker after every buy that leaves more, the owner told at the same moment and again when the lots are back at 2 or less, and a switch in the environment that is on by default.
+
+Files and contracts. partner_lot_promise (new, pure: crossings, step, texts), partner_watch (kind LOTS in the outbox, _lots_items, the owner's messages beside the tick, state key lot_promise:<day>), config (PARTNER_WATCH_LOT_PROMISE_ENABLED = True, PARTNER_WATCH_LOT_PROMISE_MAX = 2), assets/partner-cry.webp and its drawing in scripts/build_partner_stickers.py. No table, no migration, no order path.
+
+Acceptance. Total lots of all open options; told once per buy order; nothing repeated after a restart; a switch within one second is not a break; a fault in it never stops the tick's other messages; switched off it sends nothing.
+
+Expected number of messages. On the partner's 34 stored days (to 24 December) 31 have a break. 24 December: 36 buys told and 33 ways back, so 36 messages to the partner and 69 to the owner. Fewer only if the partner keeps the promise.
+
+Rollout. With the joint release, normal engine restart. Rollback: PARTNER_WATCH_LOT_PROMISE_ENABLED=false in the .env at the project root and recreate the python-engine container.
+
+Remaining. After the release read the first message of each kind once.
+
 ## EDGE overnight: the Rs 5 crore shadow and honest sales | 25 December 2026
 
 Problem. The strategy's booked gain sits in stocks too thin to sell in the opening auction: with measured costs it replays at -18,651 (booked method +14,058) for Sep 2025 - Dec 2026, and the after-close shadow lost money on the orders that could be filled. Report: docs/research/penny/2026-12-25-edge-tradable/REPORT.md. The owner said yes on 25 December to both changes and to the merge; the owner deploys it together with other work.

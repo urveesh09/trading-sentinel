@@ -1636,6 +1636,12 @@ class Settings(BaseSettings):
     # Each repeats after a 5-point buffer. Messages only. OWNER: False keeps only the partner's.
     PARTNER_WATCH_PNL_LEVELS_ENABLED: bool = True
     PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED: bool = True
+    # [LP01 2026-12-25] The lot promise (partner_lot_promise): a buy that leaves the partner with more than MAX lots,
+    # all open options together, gets a "BROKEN PROMISE" message with a crying sticker, and the owner is told; back at
+    # MAX or less only the owner is told. Messages only. Switch: PARTNER_WATCH_LOT_PROMISE_ENABLED=false in the .env at
+    # the project root, then recreate the python-engine container; remove the line (or true) to switch it back on.
+    PARTNER_WATCH_LOT_PROMISE_ENABLED: bool = True
+    PARTNER_WATCH_LOT_PROMISE_MAX: int = 2
     # [HL01 2026-12-11] Market lines (partner_market_lines): a check adds NIFTY's calibrated 30-minute range, how often
     # normal moves reach the plan stop's distance, and that up or down has no reliable lean; sell-type warnings
     # (P&L levels, DAY, range breaks) add each open trade's exit line (Sentinel's own exit rule on the future: the

@@ -4,6 +4,7 @@
 (back to +25%, down 25% for the darker DANGER version), fire (back to +10%) and a nuclear blast (down 50%). Drawn
 here in the flat style of partner-stop.webp, so they are original artwork with no third-party licence.
 [PL02 2026-12-08] A sigh (back at the starting amount).
+[LP01 2026-12-25] A crying face (more than the promised 2 lots, partner_lot_promise).
 
 Telegram static stickers: WEBP, 512 x 512, transparent. Each is drawn at 4x and reduced for smooth edges.
 
@@ -256,6 +257,37 @@ def sigh() -> Image.Image:
     return _finish(img, outline=12)
 
 
+# --- cry (😢) ----------------------------------------------------------------------------------------------------
+
+def cry() -> Image.Image:
+    """[LP01] "More than 2 lots": a sad face with a tear, and BROKEN PROMISE."""
+    img = _canvas()
+    d = ImageDraw.Draw(img)
+    ink = (66, 45, 20, 255)
+    d.ellipse([_p(66, 20), _p(446, 400)], fill=(217, 158, 11, 255))
+    d.ellipse([_p(76, 26), _p(436, 382)], fill=(250, 204, 21, 255))
+    # brows raised in the middle
+    d.line([_p(140, 140), _p(214, 108)], fill=ink, width=14 * K)
+    d.line([_p(298, 108), _p(372, 140)], fill=ink, width=14 * K)
+    # open, wet eyes
+    for x in (180, 332):
+        d.ellipse([_p(x - 26, 156), _p(x + 26, 220)], fill=ink)
+        d.ellipse([_p(x - 14, 166), _p(x + 6, 188)], fill=(255, 255, 255, 255))
+        d.ellipse([_p(x + 2, 196), _p(x + 14, 208)], fill=(219, 234, 254, 255))
+    # the mouth, turned down
+    d.arc([_p(196, 278), _p(316, 374)], 200, 340, fill=ink, width=14 * K)
+    # one tear from the left eye: a drop with its light
+    d.polygon([_p(*q) for q in (*_bezier((160, 222), (152, 262), (128, 284), (128, 316)),
+                                *_bezier((128, 316), (128, 362), (192, 362), (192, 316)),
+                                *_bezier((192, 316), (192, 284), (168, 262), (160, 222)))], fill=(37, 99, 235, 255))
+    d.polygon([_p(*q) for q in (*_bezier((160, 240), (154, 270), (137, 290), (137, 316)),
+                                *_bezier((137, 316), (137, 350), (183, 350), (183, 316)),
+                                *_bezier((183, 316), (183, 290), (166, 270), (160, 240)))], fill=(96, 165, 250, 255))
+    d.ellipse([_p(146, 304), _p(158, 326)], fill=(219, 234, 254, 255))
+    _banner(img, 442, "BROKEN PROMISE", (185, 28, 28, 255), px=40, w=400)
+    return _finish(img, outline=12)
+
+
 STICKERS = {
     "partner-confetti.webp": confetti,
     "partner-radiation.webp": radiation,
@@ -263,6 +295,7 @@ STICKERS = {
     "partner-fire.webp": fire,
     "partner-blast.webp": blast,
     "partner-sigh.webp": sigh,
+    "partner-cry.webp": cry,
 }
 
 
