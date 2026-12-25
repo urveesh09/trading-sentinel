@@ -42,6 +42,7 @@ from typing import Optional
 import teacher_observer as to
 import teacher_telegram as tt
 import teacher_trader as tr
+from teacher_calendar import market_day
 from teacher_extra import ExtraLots
 from teacher_kite import Instruments, decode_quote
 from teacher_oi import INDEX_TOKEN
@@ -490,7 +491,7 @@ def save(res: dict) -> None:
 
 
 def busy(now: datetime) -> bool:
-    return now.weekday() < 5 and BUSY[0] <= now.time() < BUSY[1]
+    return market_day(now.date()) and BUSY[0] <= now.time() < BUSY[1]
 
 
 def run(args, now=tr.now_ist, sleep=_time.sleep) -> int:
@@ -505,7 +506,7 @@ def run(args, now=tr.now_ist, sleep=_time.sleep) -> int:
             if busy(now()):
                 print(f"{now():%d %b %H:%M} market hours: not now", flush=True)
                 return 0
-            if day.isoformat() in done and not args.day or day in failed or day.weekday() >= 5:
+            if day.isoformat() in done and not args.day or day in failed or not market_day(day):
                 continue
             if day == at.date() and at.time() < BUSY[1]:
                 continue

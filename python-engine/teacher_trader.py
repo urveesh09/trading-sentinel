@@ -62,6 +62,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Callable, Dict, Optional
 
+import teacher_calendar as calendar
 import teacher_telegram as tt
 from teacher_broker import (PAISA, AlreadyHeld, BrokerError, Fill, KiteBroker, PaperBroker, RealSettings,
                             order_ids, order_tag, side_charges, tag_prefix)
@@ -1011,6 +1012,8 @@ class Trader:
         (nearest expiry) stay subscribed in full mode, so their open interest builds up all day."""
         if not self.rules.smarter or self.feed is None or _time.monotonic() < self.chain_next:
             return
+        if not calendar.market_day(self.clock().date()):
+            return
         self.chain_next = _time.monotonic() + 30
         if self.feed is not self._chain_feed:     # a new session's feed starts empty
             self._chain_feed, self.watched = self.feed, set()
@@ -1195,6 +1198,11 @@ class Trader:
                                f"(limit {self.s.max_call_age_sec}s). No buy attempted for this call.", call_id)
             else:
                 self.log(f"call {what} seen {int(age)} s late: not traded", call_id)
+            return
+        why = calendar.closed(self.day)
+        if why:
+            self.store.note_call(self.mode, call_id, f"market closed ({why})")
+            await self.say(f"⏭ Call {what} not traded: the market is closed today ({why}).", call_id)
             return
         if not self.rules.takes(row["underlying"]):
             self.store.note_call(self.mode, call_id, "not part of the paper run" if self.rules.paper_side else
@@ -1772,7 +1780,8 @@ class Trader:
                 await self.exit_trade(ap.call_id, "teacher_exit_timeout")
             else:
                 await self._edit(ap, "⏱ No answer: the trade is kept.")
-        if (now.time() >= self.s.report_at and self.store.get(f"report_{self.mode}") != now.date().isoformat()
+        if (now.time() >= self.s.report_at and calendar.market_day(now.date())
+                and self.store.get(f"report_{self.mode}") != now.date().isoformat()
                 and _time.monotonic() >= self.report_next):
             self.report_next = _time.monotonic() + 60     # not delivered: tried again in a minute
             await self.close_leftovers()          # the day is marked reported only after both are done
@@ -3235,10 +3244,27 @@ class Runtime:
                                          every_sec=300)
             self.trader.log(f"Kite login refused, no newer one: {why}")
 
+    async def calendar_note(self, now: datetime) -> None:
+        """Once on a holiday: why nothing happens today. And a week apart: the next year's list is needed."""
+        today, store = now.date(), self.trader.store
+        why = calendar.closed(today)
+        if now.time() < self.s.session_from or why == "weekend":
+            return
+        if why and store.get("holiday_told") != today.isoformat():
+            store.put("holiday_told", today.isoformat())
+            await self.trader.say(f"🏖 Market holiday today ({why}): NIFTY and SENSEX are closed. No trades, and "
+                                  f"nothing is asked of Zerodha. Next trading day: "
+                                  f"{calendar.next_market_day(today):%a %d %b}.")
+        if calendar.list_ends(today):
+            told = store.get("holiday_list_told")
+            if told is None or today - date.fromisoformat(told) >= timedelta(days=7):
+                store.put("holiday_list_told", today.isoformat())
+                await self.trader.say(f"📅 The holiday list ends with {calendar.LAST_YEAR}. Please have NSE's list for "
+                                      f"{calendar.LAST_YEAR + 1} added, else the trader tries to work on holidays.")
+
     async def ensure_session(self, now: datetime) -> None:
         self.ensure_bot()
-        in_hours = now.weekday() < 5 and self.s.session_from <= now.time() <= self.s.session_until
-        if not in_hours:
+        if not (calendar.market_day(now.date()) and self.s.session_from <= now.time() <= self.s.session_until):
             await self.close_session()
             return
         if self.session_day == now.date() and self.rest is not None:
@@ -3365,6 +3391,7 @@ class Runtime:
                     + (" Roomier NIFTY profit lock: ON." if self.rules.smarter and self.rules.nifty_room == "on" else "")
                     + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else ""))
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
+                 asyncio.create_task(self.loop(60, lambda: self.calendar_note(now_ist()), "calendar")),
                  asyncio.create_task(self.loop(3, self.renew_login, "login")),
                  asyncio.create_task(t.delivery.run()),
                  asyncio.create_task(self.ledger_loop()),
@@ -3411,6 +3438,9 @@ async def check(settings: TraderSettings) -> int:
         print(f"TODAY ONLY: day loss limit {money(today.max_day_loss)} with open trades counted"
               + (f", and {money(today.outside_net)} from the owner's own trade" if today.outside_net else "")
               + (", early NIFTY profit steps" if today.early_steps else ""))
+    day = now_ist().date()
+    print(f"today: {'market closed (' + calendar.closed(day) + ')' if calendar.closed(day) else 'trading day'}, next "
+          f"trading day {calendar.next_market_day(day):%a %d %b %Y}, holidays known through {calendar.LAST_YEAR}")
     on = lambda flag: "on" if flag else "off"
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}, "

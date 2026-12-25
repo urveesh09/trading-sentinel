@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher holiday calendar (25 Dec): built in Dev on e95096ad. All Teacher tests pass (21 new); the guard on what the channel reader may import now covers the calendar too, which may use dates only. 15 deliberate breaks: 14 caught at once, the last one (a wrong 2027 date) by a test added for it. No trade or order was open at the release.
+- [ ] Release: merge, pull in Production, start the Teacher Reader and Teacher Trader tasks again. On a holiday there is one message and no Zerodha request; on 28 December a line "Kite session ready" from 08:55.
+- [ ] The engine's own holiday list needs 2027 before 26 January (see the active plan).
 - [x] Teacher extra NIFTY lot on paper (25 Dec): built in Dev on 005275f8, only in the evening check. 1167 Teacher tests (18 new) pass; one stopwatch test of the real execution file went 6 ms over its limit while four replays ran beside it and passed twice with the whole file on a quiet PC. 24 of 25 deliberate breaks were caught, the other changes nothing. Four recorded days (21 to 24 Dec) were replayed with it; the two that were also run without it are equal in every trade.
 - [x] Joint release checks (25 Dec): #168, #169 and this branch together. Full engine suite on the merged tree: 453 test files, 7,882 pass, none fail. Production holds 14 overnight paper legs and one Smart V3 leg; the retired Smart books are flat; no Production setting overrides the new defaults.
 - [ ] Release: merge, pull in Production, rebuild the three containers (the Teacher programs need no new start). On 28 December the evening message must have a line that starts with "Extra lot on paper". First look on 2 January with the bar in the active plan.

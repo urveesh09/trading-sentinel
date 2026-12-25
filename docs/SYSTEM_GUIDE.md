@@ -1,3 +1,10 @@
+## Teacher Execution holiday calendar | 25 December 2026
+
+- **What it is.** teacher_calendar.py holds the days NSE and BSE are closed in 2026 and 2027, besides Saturday and Sunday. NIFTY and SENSEX options close on the same days. The trader, the channel reader and the evening check use it; the engine keeps its own list (market_calendar) and a test compares the two for every year both know.
+- **On a closed day.** The trader opens no Zerodha session: no login, price feed, order read, free cash check or login warning. From 08:55 on a holiday one message says why and when the next trading day is; weekends stay silent. A call posted that day gets one "not traded" line. The 15:35 report is not sent. The reader stops its fast channel read (push stays on) and the evening check skips the day.
+- **What stays.** Buttons, the group connection and the channel push keep running. Nothing changes on a trading day.
+- **Upkeep.** The exchanges can move a holiday by circular: change the date in the file. From 20 December 2027 the trader asks once a week for the 2028 list. Without it holidays of 2028 are treated as trading days, as before this change. An evening Muhurat session is not traded.
+
 ## Teacher Execution extra NIFTY lot on paper | 25 December 2026
 
 - **What it is.** From 28 December the evening check (teacher_daycheck, weekdays 17:30) keeps one more NIFTY lot beside the trades of its replay, on paper only (teacher_extra.py). It is tried with pinnacle_g_stretch3_sensex_guardian, which the owner calls Start_I. The live trader does not import it and no order, stop, lot count or limit changes.

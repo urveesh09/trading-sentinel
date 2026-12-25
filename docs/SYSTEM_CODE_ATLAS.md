@@ -3020,13 +3020,21 @@ Top-level declarations: `side_charges` (line 77), `order_tag` (line 89), `tag_pr
 
 Engine dependencies: `teacher_kite`, `teacher_trade`
 
+## `python-engine/teacher_calendar.py`
+
+Teacher Execution: the days NSE and BSE are closed (NIFTY and SENSEX options trade on the same days). Saturdays, Sundays and the holidays below. On these days the trader opens no Zerodha session, the reader does not hurry in the channel and the evening check has nothing to do. An evening Muhurat session is not a trading day here. 2026: NSE/CMTR/72260 and the list Sentinel's engine uses (market_calendar.NSE_HOLIDAYS_STATIC; a test compares them). 2027: NSE circulars FAOP78112 and CMTR78111 and BSE notice 20261222-8, all of 22 December 2026, read through Zerodha's holiday page, which gives both exchanges, and three reports on 25 December 2026: every date agreed. The exchanges can move a holida
+
+Top-level declarations: `closed` (line 51), `market_day` (line 56), `next_market_day` (line 60), `list_ends` (line 67)
+
+Related tests: `python-engine/tests/test_teacher_calendar.py`
+
 ## `python-engine/teacher_daycheck.py`
 
 Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result. From 28 Dec 2026 the
 
-Top-level declarations: `read_only` (line 60), `Day` (line 68), `load_day` (line 79), `archive_ready` (line 128), `records` (line 135), `ListedOptions` (line 154), `Feed` (line 177), `SilentBot` (line 189), `day_rules` (line 203), `replay` (line 208), `compare` (line 314), `paper_result` (line 351), `paper_lines` (line 358), `extra_lines` (line 386), `like_for_like` (line 412), `message` (line 420), `results` (line 455), `check_day` (line 463), `save` (line 484), `busy` (line 492), `run` (line 496), `tell` (line 535), `quiet_priority` (line 549), `main` (line 558)
+Top-level declarations: `read_only` (line 61), `Day` (line 69), `load_day` (line 80), `archive_ready` (line 129), `records` (line 136), `ListedOptions` (line 155), `Feed` (line 178), `SilentBot` (line 190), `day_rules` (line 204), `replay` (line 209), `compare` (line 315), `paper_result` (line 352), `paper_lines` (line 359), `extra_lines` (line 387), `like_for_like` (line 413), `message` (line 421), `results` (line 456), `check_day` (line 464), `save` (line 485), `busy` (line 493), `run` (line 497), `tell` (line 536), `quiet_priority` (line 550), `main` (line 559)
 
-Engine dependencies: `teacher_extra`, `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
+Engine dependencies: `teacher_calendar`, `teacher_extra`, `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
 
 Related tests: `python-engine/tests/test_teacher_daycheck.py`
 
@@ -3112,7 +3120,7 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 96), `_print_line` (line 100), `TraderSettings` (line 109), `contract_to_json` (line 196), `contract_from_json` (line 202), `levels_to_json` (line 208), `levels_from_json` (line 213), `Store` (line 218), `StorePending` (line 322), `Ledger` (line 399), `Live` (line 469), `Approval` (line 625), `classify` (line 634), `money` (line 649), `Trader` (line 656), `Delivery` (line 3053), `inspect_account` (line 3128), `Runtime` (line 3157), `sensex_terms` (line 3381), `status_text` (line 3389), `check` (line 3397), `main` (line 3468)
+Top-level declarations: `now_ist` (line 97), `_print_line` (line 101), `TraderSettings` (line 110), `contract_to_json` (line 197), `contract_from_json` (line 203), `levels_to_json` (line 209), `levels_from_json` (line 214), `Store` (line 219), `StorePending` (line 323), `Ledger` (line 400), `Live` (line 470), `Approval` (line 626), `classify` (line 635), `money` (line 650), `Trader` (line 657), `Delivery` (line 3062), `inspect_account` (line 3137), `Runtime` (line 3166), `sensex_terms` (line 3408), `status_text` (line 3416), `check` (line 3424), `main` (line 3498)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 
@@ -3124,7 +3132,9 @@ Declared tables: `tt_calls`, `tt_fill_notices`, `tt_journal`, `tt_kv`, `tt_pendi
 
 Teacher Execution: read one Telegram chat through the partner's own account. A user-account client (Telethon, MTProto) logged in as the partner sees every message the partner sees, including restricted channels, without anyone adding a bot. This module only READS that one chat: it never sends, forwards, reacts or marks anything in it, and it places no orders. Each post goes to teacher_observer; the reading is printed and, by default, sent to the owner's existing Sentinel bot chat (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, sendMessage only, so Sentinel's own update polling is untouched). Settings (environment or python-engine/.env; never printed): TEACHER_TG_API_ID, TEACHER_TG_API_HASH from my.t
 
-Top-level declarations: `_aware` (line 49), `message_to_event` (line 53), `Watcher` (line 74), `check_latest` (line 114), `take_new` (line 129), `in_session` (line 148), `flood_note` (line 152), `fast_posts` (line 157), `read_channel` (line 215), `recent_posts` (line 229), `ReaderNotices` (line 249), `owner_notifier` (line 272), `single_instance` (line 291), `_client` (line 313), `cmd_login` (line 323), `cmd_chats` (line 331), `cmd_run` (line 346), `replay_history` (line 401), `format_history` (line 416), `cmd_history` (line 436), `main` (line 459), `_dispatch` (line 485)
+Top-level declarations: `_aware` (line 50), `message_to_event` (line 54), `Watcher` (line 75), `check_latest` (line 115), `take_new` (line 130), `in_session` (line 149), `flood_note` (line 153), `fast_posts` (line 158), `read_channel` (line 216), `recent_posts` (line 230), `ReaderNotices` (line 250), `owner_notifier` (line 273), `single_instance` (line 292), `_client` (line 314), `cmd_login` (line 324), `cmd_chats` (line 332), `cmd_run` (line 347), `replay_history` (line 402), `format_history` (line 417), `cmd_history` (line 437), `main` (line 460), `_dispatch` (line 486)
+
+Engine dependencies: `teacher_calendar`
 
 ## `python-engine/tick_recorder.py`
 

@@ -33,6 +33,7 @@ from pathlib import Path
 
 import teacher_observer as to
 import teacher_telegram as tt
+from teacher_calendar import market_day
 
 ENGINE_DIR = Path(__file__).resolve().parent
 DEFAULT_SESSION = ENGINE_DIR / "data" / "teacher_partner"        # Telethon adds ".session"
@@ -146,7 +147,7 @@ async def take_new(rows, chat_id: int, watcher: Watcher, since: datetime, receiv
 
 
 def in_session(local: datetime) -> bool:
-    return local.weekday() < 5 and 9*60+15 <= local.hour*60+local.minute < 15*60+15
+    return market_day(local.date()) and 9*60+15 <= local.hour*60+local.minute < 15*60+15
 
 
 def flood_note(client, request):
