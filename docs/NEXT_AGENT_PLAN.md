@@ -1,3 +1,15 @@
+## Teacher Execution extra NIFTY lot on paper | 25 December 2026
+
+Problem. The owner wants to know on new days whether one more NIFTY lot (a fourth one at most) pays, before any money goes into it. The strategy pinnacle_g_stretch3_sensex_guardian is called Start_I by the owner from now on; its name in the code and settings does not change. Base 005275f8, branch claude/teacher-extra-lot-paper. Files: teacher_extra (new), teacher_daycheck, tests/test_teacher_extra.py. No new table, no setting, no change in the trader, the reader or any order.
+
+Evidence so far. 45 calls on 35 recorded days, all seen: 42 extra lots, 39 in profit, 31,725 rupees together, 18,650 of it from two trades. Calls that were deleted at their source are missing from the older days, so this is probably too good. Drawn at random from made-up calls without any lead, five days (about six extra lots) still end in profit 58 to 60% of the time. Five good days therefore show that it works as designed, not that it earns.
+
+Acceptance. From 28 December the evening message has the extra lot's result of the day and since the start. The replay with and without it is equal trade for trade. A failure in it never costs the day its comparison. Nothing outside the evening check uses it.
+
+First look on 2 January 2027, with the bar set before the first day: at least five extra lots, together in profit after charges, at most one of them lost. Fewer than five: one more week on paper. After that it needs its own build in the trader (a second stop order for the lot that can leave alone), its own tests and the owner's word.
+
+Rollout. GitHub, then pull in Production. The trader does not need a new start: only the evening's program uses the change. Rollback: check out 005275f8.
+
 ## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
 
 Problem. (1) The close of the day's session could wait for ever for a price connection that had lost its cancel; a trader left running overnight would then not trade the next day. Seen on 24 December and reproduced with a local price server. (2) The free cash read before a buy did not include the day's booked option loss, so lots were chosen with money already lost. (3) After a loss the next call always had one lot; the owner wants two when conditions favour it. Base 3c02aee8, branch claude/teacher-close-cash-lots. Files: teacher_kite (cash, TickFeed.end), teacher_trader (close, lots, messages), teacher_oi (IndexHistory.with_us), teacher_trade (setting), tests/test_teacher_close_cash_lots.py. No new table, one optional setting (TE_LOSS_TWO).
