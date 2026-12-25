@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] EDGE tradable-stocks research (2026-12-25): rules frozen in f84ca5e1 and 1641ba53 before scoring; report and raw results in docs/research/penny/2026-12-25-edge-tradable. Dev only, no runtime change.
+- [ ] Owner decision: the one Penny shadow becomes the Rs 5 crore rule; EDGE sales booked at what the auction could take.
 - [x] Penny messages (25 Dec): built in Dev, branch claude/penny-streamline. 11 new tests. Full engine suite in parallel parts: every test passes except test_scanner_tick_proceeds_in_hours when it runs after test_operator_status on a market holiday; the original code 005275f8 fails the same way. Two timing tests failed only while six parts ran at once and pass alone. Not pushed.
 - [ ] After the release read the 10:00 and 15:30 messages once.
 - [x] Penny one strategy, one shadow (25 Dec): built in Dev, branch claude/penny-streamline. 12 new tests; the old books' own tests still pass with their switch on. Not pushed.

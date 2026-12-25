@@ -1,3 +1,11 @@
+## EDGE overnight: trade only what can be sold (research, 2026-12-25)
+
+- **Status:** research finished, Dev only (branch claude/penny-streamline, not pushed, not deployed). No runtime change. Report: docs/research/penny/2026-12-25-edge-tradable/REPORT.md.
+- **Finding:** the booked gain sits in stocks too thin to sell in the opening auction. With measured costs, today's book replays at -18,651 (booked method: +14,058) for Sep 2025 - Dec 2026.
+- **Candidate:** same scan, only stocks with Rs 5 crore or more traded that day, two equal tickets. At real 15:15 prices: +25,230 (Jan 2024 - Jun 2025) and +6,952 (Sep 2025 - Dec 2026) on Rs 25,000. It failed the frozen worst-fall limit on the older daily-bar windows, and Q4 2026 loses. Not proven.
+- **Failed:** the learned picker (LightGBM) at 15:15 prices without funds; buying before the upper-limit lock.
+- **Next, needs the owner's yes:** make the candidate the one shadow (replacing the after-close shadow) and book every EDGE sale at what the auction could take. Acceptance: a deeper ranked list for the shadow, value screen from the 15:20 quote, tests, replay on Production copies. Judge after 40 or more closed trades. Rollback: the shadow's switch.
+
 ## Penny: one strategy, one shadow | 25 December 2026
 
 Owner's order of 25 December: fix the penny bugs one by one in Dev, then run one confirmed EDGE strategy and one shadow experiment, nothing else, then discuss the strategy. Base 005275f8 (what Production runs), branch claude/penny-streamline, paper only, no order path is touched.

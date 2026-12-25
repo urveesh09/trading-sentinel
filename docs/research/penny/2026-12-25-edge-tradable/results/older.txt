@@ -1,0 +1,19 @@
+stock-days 30537 no 15:15 price 0.081 scale mismatch 0.024
+at 15:15, >=5 crore, sellers present: 19581
+EDGE rule 5cr+ at 15:15, 2024-25   n= 467 net    25230 /trade +0.43% t=+3.7 win 58% ex-best5    18349 worst fall   3068 months+ 15/18
+      by night t=+3.5 nights up 56% halves 18954 / 6276  Nov-Dec 2026 0
+EDGE rule, wallet 1 lakh           n= 467 net   122562 /trade +0.53% t=+4.5 win 61% ex-best5    94768 worst fall  10795 months+ 15/18
+      by night t=+4.2 nights up 58% halves 86888 / 35674  Nov-Dec 2026 0
+EDGE rule, buy 0.10% dearer        n= 467 net    19394 /trade +0.33% t=+2.8 win 56% ex-best5    12580 worst fall   4322 months+ 14/18
+      by night t=+2.7 nights up 54% halves 15978 / 3415  Nov-Dec 2026 0
+same picks bought at official close n= 467 net    23019 /trade +0.40% t=+3.7 win 57% ex-best5    16314 worst fall   3414 months+ 14/18
+      by night t=+3.5 nights up 57% halves 17405 / 5615  Nov-Dec 2026 0
+15:15 over close % -0.043 night from 15:15 % 0.96 from close % 0.91
+LEARNED (to 2022) at 15:15         n= 712 net    33104 /trade +0.37% t=+3.9 win 54% ex-best5    24074 worst fall   5399 months+ 14/18
+      by night t=+3.6 nights up 58% halves 25667 / 7437  Nov-Dec 2026 0
+random -21848
+      n       net  night
+k                       
+MO  448  23821.38   0.97
+MR   19   1408.24   1.14
+28
