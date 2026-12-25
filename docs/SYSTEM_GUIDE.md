@@ -1,3 +1,12 @@
+## Penny EDGE shadow: only shares that were really for sale | 25 December 2026
+
+The one EDGE experiment is EDGE_SHADOW in penny_auction_forward (its own Rs 25,000 paper book, from its first entry after release). It takes the V2 picks, at most two, and orders them after the close at the official closing price. The old arms OVERNIGHT_V2 and OVERNIGHT_V3 take no new entries; their record stays.
+
+- **What it may buy.** The most of: 1% of the shares traded in the 15:50-16:00 session, or the shares still offered at the closing price at 16:03 with no buyer waiting. Less than a quarter of the order is a refusal. An offer at another price, a packet from before 15:50 or any buyer in the queue counts as nothing.
+- **When the count starts.** A new read at 15:45 (PRE_CLOSE). Before, only volume after 15:51 counted, and about a quarter of it had already traded. Without the 15:45 read the count starts at 15:51.
+- **Sale in the opening auction.** Kite stamps the matched opening trade 09:08 or 09:09 (38 of 38). The book asked for 09:10 or later, refused every one and sold at the 09:30 bid. It now uses the main book's window (AUCTION_MATCH_TRADES, 09:07-09:12).
+- **At 16:03** all of the day's V2 picks are quoted, also those not ordered, as a record.
+
 ## Penny Smart V3: a position left by a missed day now closes | 25 December 2026
 
 - **What was wrong.** Smart V3 closes a position on the next session only. It did not run on 23 November (reason not traced), so the BNAGROCHEM position of 20 November was skipped on every later morning. It held the only slot of SV3_REF and blocked that book for 22 sessions.

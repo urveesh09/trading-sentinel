@@ -48,10 +48,13 @@ def test_later_trade_without_increasing_volume_is_not_valid_zero_capacity():
     assert amount is None and reason == "volume_trade_clock_inconsistent"
 
 
-def test_pre_matching_trade_stamp_cannot_be_treated_as_verified_auction_fill(cache):
+@pytest.mark.parametrize("trade, status", [("09:06:30", f.NO_EVIDENCE), ("09:08:00", "OPEN"), ("09:09:10", "OPEN")])
+def test_only_a_trade_stamped_after_order_entry_closed_is_the_auction_match(cache, trade, status):
+    """Order entry closes at a random moment from 09:07. Every matched opening trade Production has
+    recorded (38 of 38 to Dec 24) is stamped 09:08 or 09:09, so those are the auction's own stamps."""
     smart(cache)
-    phase(cache, "MATCH", {"AAA": quote("09:08:05", trade="09:08:00")}, "09:12:00")
-    assert all(r["status"] == f.NO_EVIDENCE for r in read(cache))
+    phase(cache, "MATCH", {"AAA": quote("09:09:15", trade=trade)}, "09:12:00")
+    assert {r["status"] for r in read(cache)} == {status}
 
 
 def test_valid_matching_packet_may_be_older_than_live_quote_ttl(cache):

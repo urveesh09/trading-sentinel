@@ -22,11 +22,19 @@ from config import settings
 
 IST = ZoneInfo("Asia/Kolkata")
 SMART = ("SMART_OPEN_CLOSE", "SMART_OPEN_MORNING")
-OVERNIGHT = ("OVERNIGHT_V2", "OVERNIGHT_V3")
+# [EDGE-ONE-SHADOW 2026-12-25] The one EDGE experiment: the V2 picks bought after the close, filled only
+# with shares that were really there. It starts its own Rs 25,000 book on its first entry, because the
+# earlier OVERNIGHT_V2/V3 rows were measured on wrong clocks (below). Those two arms take no new entries;
+# their open rows still exit and their record stays readable.
+SHADOW = "EDGE_SHADOW"
+SHADOW_DECLARED = "2026-12-25"
+ENTRY_ARMS = {SHADOW: "OVERNIGHT_V2"}          # arm -> the ranked pick list it buys from
+OVERNIGHT = ("OVERNIGHT_V2", "OVERNIGHT_V3", SHADOW)
 WINDOWS = {
     "EXIT_INTENTS": (time(9, 0), time(9, 5)),
     "MATCH": (time(9, 12), time(9, 14)),
     "MORNING": (time(9, 30), time(15, 20)),
+    "PRE_CLOSE": (time(15, 45), time(15, 49)),
     "POST_BASE": (time(15, 51), time(15, 52)),
     "POST_END": (time(16, 3), time(16, 5)),
 }
@@ -38,6 +46,7 @@ LIVE_PACKET_AGE_SEC = 30
 # be today's and from at least this time. Production Nov 5-6: at 16:03 every packet was 182-612 s old.
 AUCTION_SETTLED_SINCE = time(9, 0)
 CLOSE_SETTLED_SINCE = time(15, 30)
+POSTCLOSE_START = time(15, 50)
 # The end of a PENDING row's only evidence phase; after it the row can never resolve.
 EVIDENCE_ENDS = {"SMART": WINDOWS["MATCH"][1], "OVERNIGHT": WINDOWS["POST_END"][1]}
 logger = logging.getLogger(__name__)
@@ -268,7 +277,7 @@ def capture_smart(cache, quotes, medians, thin, at):
 
 
 def capture_overnight(cache, *, day, decided, picks, nights, features, fillers, late):
-    """Freeze the actual ranked 15:20 inputs, including V3 fillers, before outcomes."""
+    """Freeze the actual ranked 15:20 inputs (and V3's, while that shadow runs) before outcomes."""
     if not enabled() or not settings.EDGE_OVERNIGHT_PAPER_ENABLED:
         return
     from edge_overnight_paper import _at_hi20
@@ -315,9 +324,22 @@ def close_row(r, price, at, basis):
              costs=cost, net=(price - r["entry_price"]) * qty - cost)
 
 
-def _modeled_entry(r, price, volume, share):
+def unsold_at_close(q, close):
+    """Shares offered at the closing price in the post-close session with nobody bidding for them.
+    A buy order waiting in that session would have been given these. Zero unless the packet is from
+    that session and every offer shown is at ``close`` (Production Nov 9-Dec 24: 22 of 22 such books)."""
+    provider, sell = stamp(q.get("timestamp")), q.get("sell_quantity")
+    offers = [x for x in (q.get("depth") or {}).get("sell") or [] if positive(x.get("quantity"))]
+    if (not provider or provider.time() < POSTCLOSE_START or not positive(sell) or positive(q.get("buy_quantity"))
+            or not offers or any(not positive(x.get("price")) or abs(float(x["price"]) - close) >= .0001
+                                 for x in offers)):
+        return 0
+    return int(float(sell))
+
+
+def _modeled_entry(r, price, available):
     """Order quantity is immutable. Partial modeled shares never enlarge it."""
-    qty = min(r["order_quantity"], int(float(volume) * share))
+    qty = min(r["order_quantity"], int(available))
     if qty < 1 or qty < .25 * r["order_quantity"]:
         r.update(status="REFUSED", reason="below_capacity_model_minimum")
     else:
@@ -328,22 +350,22 @@ def apply_phase(c, phase, quotes, at):
     """One observed batch. Uses no prices or volumes outside its declared phase."""
     if phase not in WINDOWS or not WINDOWS[phase][0] <= at.time() < WINDOWS[phase][1]:
         raise ValueError("outside phase window")
+    from edge_overnight_paper import AUCTION_MATCH_TRADES
     day = at.date().isoformat()
     expire(c, at)
     if phase == "POST_BASE":
+        before = session_start_volumes(c, day)
         source = (c.execute("SELECT payload FROM sources WHERE family='OVERNIGHT' AND day=?", (day,)).fetchone()
                   if settings.EDGE_OVERNIGHT_PAPER_ENABLED else None)
         if source:
             source = json.loads(source[0])
-            for variant in OVERNIGHT:
-                if variant == "OVERNIGHT_V3" and not source["v3_inputs_complete"]:
-                    continue
+            for variant, picks in ENTRY_ARMS.items():
                 existing = [r for r in rows(c) if r["variant"] == variant
                             and (r["day"] == day or r["status"] in OPEN_EXPOSURE)]
                 slots = 2 - len(existing)
                 cash = free_cash(c, variant)
                 ticket = cash / slots if slots > 0 else 0.
-                for ticker in source[variant]:
+                for ticker in source[picks]:
                     if slots < 1 or any(r["ticker"] == ticker for r in existing):
                         continue
                     q = quotes.get(ticker) or {}
@@ -356,9 +378,15 @@ def apply_phase(c, phase, quotes, at):
                     price = float(q["last_price"])
                     qty, reserve = funded_quantity(min(ticket, cash), price, intraday=False)
                     if qty:
+                        # The order would wait from the 15:50 start of the session, so its volume
+                        # counts from the packet before it (Production Nov 9-Dec 24: a quarter of the
+                        # post-close volume had already traded by 15:51).
+                        start = before.get(ticker)
+                        if not start or start["volume"] > float(q["volume"]):
+                            start = {"volume": float(q["volume"]), "at": at.isoformat()}
                         r = intent(variant, ticker, at, price, qty, reserve,
-                                   base_volume=float(q["volume"]), decision_quote=q,
-                                   entry_model="1pct_later_postclose_volume")
+                                   base_volume=start["volume"], base_at=start["at"], decision_quote=q,
+                                   entry_model="1pct_session_volume_or_unsold_shares")
                         save(c, r)
                         existing.append(r)
                         cash -= reserve
@@ -368,10 +396,10 @@ def apply_phase(c, phase, quotes, at):
         if phase == "EXIT_INTENTS" and r["status"] == "OPEN" and r["variant"] in OVERNIGHT and r["day"] < day:
             r["auction_exit_intent_at"] = at.isoformat()
         elif phase == "MATCH":
-            # Published matching is 09:10-09:12. An old provider packet can
-            # be the settled result, but a 09:08 trade stamp is unverified.
-            why = quality(q, at, trade_window=(time(9, 10), time(9, 12, 1)),
-                          settled_since=AUCTION_SETTLED_SINCE)
+            # [AUCTION-STAMP 2026-12-25] The same window as the main book. Kite stamps the matched
+            # opening trade 09:08-09:09 (Production to Dec 24: 38 of 38), so the published 09:10-09:12
+            # window refused every one and all nine sales slipped to the 09:30 bid.
+            why = quality(q, at, trade_window=AUCTION_MATCH_TRADES, settled_since=AUCTION_SETTLED_SINCE)
             opening = (q.get("ohlc") or {}).get("open")
             usable = not why and positive(opening) and positive(q.get("volume"))
             if r["variant"] in SMART and r["day"] == day and r["status"] == "PENDING":
@@ -380,7 +408,7 @@ def apply_phase(c, phase, quotes, at):
                 elif opening > r["limit"]:
                     r.update(status="REFUSED", reason="open_above_frozen_limit")
                 else:
-                    _modeled_entry(r, float(opening), q["volume"], .10)
+                    _modeled_entry(r, float(opening), float(q["volume"]) * .10)
             elif r["variant"] in OVERNIGHT and r["day"] < day and r["status"] == "OPEN":
                 intended = stamp(r.get("auction_exit_intent_at"))
                 if usable and intended and intended.date() == at.date() and float(q["volume"]) * .10 >= r["modeled_quantity"]:
@@ -395,21 +423,36 @@ def apply_phase(c, phase, quotes, at):
                 r["close_intent"] = {"at": at.isoformat(), "price": float(q["last_price"]), "volume": float(q["volume"])}
         elif phase == "POST_END" and r["day"] == day:
             base = r.get("close_intent") if r["variant"] in SMART else {
-                "at": r["intent_at"], "price": r["limit"], "volume": r.get("base_volume")}
+                "at": r.get("base_at") or r["intent_at"], "price": r["limit"], "volume": r.get("base_volume")}
             if not base or r["status"] not in OPEN_EXPOSURE:
                 continue
             volume, why = later_volume(q, at, base)
             if r["variant"] in OVERNIGHT and r["status"] == "PENDING":
                 if volume is None:
                     r.update(status=NO_EVIDENCE, reason=why)
-                elif volume == 0:
-                    r.update(status="REFUSED", reason="no_later_postclose_volume", later_volume=0.)
+                    save(c, r)
+                    continue
+                unsold = unsold_at_close(q, r["limit"])
+                r.update(later_volume=volume, unsold_at_close=unsold,
+                         buyers_waiting=int(q["buy_quantity"]) if positive(q.get("buy_quantity")) else 0)
+                if volume == 0 and not unsold:
+                    r.update(status="REFUSED", reason="no_later_postclose_volume")
                 else:
-                    r["later_volume"] = volume
-                    _modeled_entry(r, r["limit"], volume, .01)
+                    _modeled_entry(r, r["limit"], max(volume * .01, unsold))
             elif r["variant"] == SMART[0] and volume and volume * .01 >= r["modeled_quantity"]:
                 close_row(r, base["price"], at, "POSTCLOSE_CAPACITY_MODEL")
         save(c, r)
+
+
+def session_start_volumes(c, day):
+    """ticker -> volume and receipt time before the 15:50 post-close session (the PRE_CLOSE batch)."""
+    run = c.execute("SELECT payload FROM runs WHERE day=? AND phase='PRE_CLOSE'", (day,)).fetchone()
+    if not run:
+        return {}
+    run = json.loads(run[0])
+    received = stamp(run["at"])
+    return {t: {"volume": float(q["volume"]), "at": run["at"]} for t, q in (run.get("quotes") or {}).items()
+            if positive(q.get("volume")) and traded_today(q, received)}
 
 
 def postclose_base_ok(q, at):
@@ -442,11 +485,11 @@ async def collect(kite, phase, cache=None, now=None):
                 return {"status": "idle"}
         else:
             names = {r["ticker"] for r in records if r["status"] in OPEN_EXPOSURE}
-        if phase == "POST_BASE":
+        if phase in ("PRE_CLOSE", "POST_BASE", "POST_END"):      # POST_END: the picks not bought, for the record
             source = c.execute("SELECT payload FROM sources WHERE family='OVERNIGHT' AND day=?", (day,)).fetchone()
             if source:
                 s = json.loads(source[0])
-                names.update(s[OVERNIGHT[0]] + s[OVERNIGHT[1]])
+                names.update(t for picks in ENTRY_ARMS.values() for t in s[picks])
     error = None
     try:
         from edge_overnight_paper import _quotes

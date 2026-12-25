@@ -1220,7 +1220,7 @@ def register_penny_scheduler_jobs(scheduler):
 
     for phase, hour, minute in (
         ("EXIT_INTENTS", 9, 3), ("MATCH", 9, 12),
-        ("MORNING", "9-15", "*"), ("POST_BASE", 15, 51), ("POST_END", 16, 3),
+        ("MORNING", "9-15", "*"), ("PRE_CLOSE", 15, 45), ("POST_BASE", 15, 51), ("POST_END", 16, 3),
     ):
         scheduler.add_job(
             _run_penny_auction_forward_safe, "cron", day_of_week="mon-fri",

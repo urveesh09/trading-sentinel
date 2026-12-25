@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Penny EDGE shadow with real after-close shares and the right auction window (25 Dec): built in Dev, branch claude/penny-streamline. Strict-book tests: 55 pass, 6 fail with the old rules put back. Replay on copies of the Production records, 31 days, 57 orders: 19 filled, net -1,275; all 6 real auction packets are usable (0 before). Had every order filled, 54 of them would show +17,373: the 35 that could not be bought hold all of that profit. Not pushed.
+- [ ] After the release check on the first day that the run list has PRE_CLOSE, POST_BASE and POST_END, and next morning that a sale says AUCTION_CAPACITY_MODEL.
 - [x] Penny Smart V3 stuck position (25 Dec): built in Dev on 005275f8, branch claude/penny-streamline. 5 new tests, 2 fail on the old code. Smart V3 tests: 15 pass. Not pushed.
 - [ ] After the release check that SV3_REF closed BNAGROCHEM (expected 13.23, next_open_locked_history, dated 23 November).
 - [x] Teacher session close, free cash and two lots after a loss (24 Dec): built in Dev on 3c02aee8. 1149 Teacher tests pass (73 new). All 28 deliberate breaks were caught. 138 replayed day runs are equal to the study trade for trade (TE_LOSS_TWO off: the old code; on: the tested rule). 200 closings against a local price server all ended.
