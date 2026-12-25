@@ -1,3 +1,15 @@
+## Penny: one strategy, one shadow | 25 December 2026
+
+Owner's order of 25 December: fix the penny bugs one by one in Dev, then run one confirmed EDGE strategy and one shadow experiment, nothing else, then discuss the strategy. Base 005275f8 (what Production runs), branch claude/penny-streamline, paper only, no order path is touched.
+
+Slices. (1) Smart V3 position stuck since 20 November: penny_smart_v3. (2) Strict after-close book: its opening-auction window refused every real auction print and its volume count started a minute late; it becomes the one shadow, EDGE_SHADOW: penny_auction_forward, scheduler_setup. (3) Switches: EDGE daytime, Smart V1/V2, Smart V3 entries, Classic shadows and the six older overnight shadows take no new entries; open positions still close; the idle per-minute scan, the zero-accept alarm and /health follow. (4) The hourly, 15:30 and 16:00 messages show the books that run.
+
+Acceptance. Each fault has a test that fails on the old code. No open position is stranded by a switch. The main overnight book's picks, sizes and prices are unchanged. No false alarm from a retired part. Full engine suite passes.
+
+Rollout. GitHub, outside market hours, normal engine restart. Rollback: each switch in config.py by itself, or the previous commit; no stored data is changed or migrated.
+
+Remaining. Strategy discussion with the owner (which rules the main book should have, and what the shadow must show before it may replace it).
+
 ## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
 
 Problem. (1) The close of the day's session could wait for ever for a price connection that had lost its cancel; a trader left running overnight would then not trade the next day. Seen on 24 December and reproduced with a local price server. (2) The free cash read before a buy did not include the day's booked option loss, so lots were chosen with money already lost. (3) After a loss the next call always had one lot; the owner wants two when conditions favour it. Base 3c02aee8, branch claude/teacher-close-cash-lots. Files: teacher_kite (cash, TickFeed.end), teacher_trader (close, lots, messages), teacher_oi (IndexHistory.with_us), teacher_trade (setting), tests/test_teacher_close_cash_lots.py. No new table, one optional setting (TE_LOSS_TWO).

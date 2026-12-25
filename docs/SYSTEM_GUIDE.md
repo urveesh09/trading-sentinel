@@ -1,3 +1,9 @@
+## Penny Smart V3: a position left by a missed day now closes | 25 December 2026
+
+- **What was wrong.** Smart V3 closes a position on the next session only. It did not run on 23 November (reason not traced), so the BNAGROCHEM position of 20 November was skipped on every later morning. It held the only slot of SV3_REF and blocked that book for 22 sessions.
+- **Now** a position older than the previous session is priced from the daily bars (penny_smart_v3._history_exit): its entry day's official close, or the next traded session's open if it was locked at the lower circuit. The exit is dated on the day it could have been sold. The exit_basis is official_close_history or next_open_locked_history.
+- **It keeps waiting** when the bars are missing or when the cached open of the entry day is more than 0.5% away from the recorded one (a split, for example).
+
 ## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
 
 - **The day's session always closes.** At 15:45 the trader ends the price connection and closes its Kite session. In Python 3.11 asyncio.wait_for loses a cancel that comes in the same moment as a price, so the price loop could go on and the close waited for it for ever; such a process opened no session the next morning. Now the connection is marked as ended (TickFeed.end): it passes no price or order message on and stops at the next one even without the cancel. The close asks up to five times, 3 s apart, and then goes on, with a line in the log if the connection is still there.

@@ -1,5 +1,7 @@
 <!-- CQ01 -->
 
+- [x] Penny Smart V3 stuck position (25 Dec): built in Dev on 005275f8, branch claude/penny-streamline. 5 new tests, 2 fail on the old code. Smart V3 tests: 15 pass. Not pushed.
+- [ ] After the release check that SV3_REF closed BNAGROCHEM (expected 13.23, next_open_locked_history, dated 23 November).
 - [x] Teacher session close, free cash and two lots after a loss (24 Dec): built in Dev on 3c02aee8. 1149 Teacher tests pass (73 new). All 28 deliberate breaks were caught. 138 replayed day runs are equal to the study trade for trade (TE_LOSS_TWO off: the old code; on: the tested rule). 200 closings against a local price server all ended.
 - [ ] Release after the market closes with no position open: install the trader with the same pinned strategy, check the start message ("up to 3 with OI, depth and cash, 2 after a loss if the index moves our way"). On 28 December after 15:45 check the log line "order messages: ..." (the session closed), and on 29 December that the session opens at 08:55 without a restart.
 - [x] Teacher SENSEX on paper only from 28 December (24 Dec): built in Dev on 1f92776d. 1076 Teacher tests pass (16 new). All 19 deliberate breaks were caught. The paper run was also tried on the recording of a real day.
