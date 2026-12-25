@@ -99,6 +99,17 @@ def enabled() -> bool:
     return bool(getattr(settings, "PENNY_SMART_V3_ENABLED", True))
 
 
+def entries_enabled() -> bool:
+    """[PENNY-ONE 2026-12-25] New entries; an open position settles either way."""
+    return enabled() and bool(settings.PENNY_SMART_V3_ENTRIES_ENABLED)
+
+
+def _nothing_to_do(conn, today: str) -> bool:
+    return not entries_enabled() and not conn.execute(
+        "SELECT 1 FROM sv3_trades WHERE status='OPEN' OR (status='DECIDED' AND trade_date=?) LIMIT 1",
+        (today,)).fetchone()
+
+
 def bankroll() -> float:
     return float(getattr(settings, "PENNY_SMART_V3_BANKROLL", 2000.0))
 
@@ -287,6 +298,8 @@ async def run_preopen(kite, db_path: Optional[str] = None, now: Optional[datetim
     with _store(store_path(db_path)) as conn:
         if (done := _already_ran(conn, today, "PREOPEN")) is not None:
             return {**done, "repeat": True}
+        if _nothing_to_do(conn, today):
+            return {"status": "RETIRED"}
         if not _within(now, PREOPEN_WINDOW):
             summary = {"status": "OUTSIDE_WINDOW", "at": now.isoformat()}
             _record_run(conn, today, "PREOPEN", summary, now)
@@ -295,7 +308,7 @@ async def run_preopen(kite, db_path: Optional[str] = None, now: Optional[datetim
                             "bid_1515, low_1515, lower_circuit FROM sv3_trades WHERE status='OPEN' AND trade_date < ?",
                             (today,)).fetchall()
     from edge_overnight_paper import prior_session
-    names = universe(kite)
+    names = universe(kite) if entries_enabled() else []
     quotes = await _quotes(kite, sorted({*names, *(r[2] for r in held)})) if (names or held) else {}
     medians = daily_medians(db_path, names, today)
     with _store(store_path(db_path)) as conn:
@@ -327,7 +340,8 @@ async def run_preopen(kite, db_path: Optional[str] = None, now: Optional[datetim
         _record_run(conn, today, "PREOPEN", summary, now)
     try:
         from penny_auction_forward import capture_smart
-        capture_smart(db_path, quotes_u, medians, thin, injected_now or datetime.now(IST))
+        if entries_enabled():
+            capture_smart(db_path, quotes_u, medians, thin, injected_now or datetime.now(IST))
     except Exception as exc:
         logger.warning("penny_auction_smart_capture_failed err=%s", type(exc).__name__)
     logger.info("penny_smart_v3_preopen %s", summary)
@@ -432,6 +446,8 @@ async def run_open(kite, db_path: Optional[str] = None, now: Optional[datetime] 
     with _store(store_path(db_path)) as conn:
         if (done := _already_ran(conn, today, "OPEN")) is not None:
             return {**done, "repeat": True}
+        if _nothing_to_do(conn, today):
+            return {"status": "RETIRED"}
         if not _within(now, OPEN_WINDOW):
             summary = {"status": "OUTSIDE_WINDOW", "at": now.isoformat()}
             _record_run(conn, today, "OPEN", summary, now)
@@ -441,8 +457,9 @@ async def run_open(kite, db_path: Optional[str] = None, now: Optional[datetime] 
                             (today,)).fetchall()
         decided = [r[0] for r in conn.execute("SELECT ticker FROM sv3_trades WHERE variant='SV3_PREOPEN' AND "
                                               "trade_date=? AND status='DECIDED'", (today,)).fetchall()]
-    names = universe(kite)
-    quotes = await _quotes(kite, sorted({*names, *(r[2] for r in held), *decided}))
+    names = universe(kite) if entries_enabled() else []
+    wanted = sorted({*names, *(r[2] for r in held), *decided})
+    quotes = await _quotes(kite, wanted) if wanted else {}
     medians = daily_medians(db_path, names, today)
     prior = prior_session(today, db_path)
     with _store(store_path(db_path)) as conn:
@@ -482,6 +499,8 @@ async def run_bid(kite, db_path: Optional[str] = None, now: Optional[datetime] =
     with _store(store_path(db_path)) as conn:
         if (done := _already_ran(conn, today, "BID")) is not None:
             return {**done, "repeat": True}
+        if _nothing_to_do(conn, today):
+            return {"status": "RETIRED"}
         rows = conn.execute("SELECT variant, ticker, entry_price, shares FROM sv3_trades WHERE status='OPEN' "
                             "AND trade_date=?", (today,)).fetchall()
     quotes = await _quotes(kite, sorted({r[1] for r in rows})) if rows else {}

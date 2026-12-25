@@ -1,3 +1,26 @@
+## Penny: one strategy, one shadow | 25 December 2026
+
+Owner's order. Both are paper books of Rs 25,000; no Penny book places a real order.
+
+- **The strategy: EDGE overnight** (edge_overnight_paper, EDGE_OVERNIGHT_PAPER_ENABLED). Buys the EDGE picks at 15:20 at the asks on display and sells in the next opening auction. Its picks, sizes and prices are unchanged.
+- **The shadow: EDGE_SHADOW** (penny_auction_forward, PENNY_AUCTION_FORWARD_ENABLED). The same picks with the V2 rules, bought after the close, only with shares that were really for sale.
+
+Every other Penny book takes no new entries (python-engine/penny_strategy.py says what follows from that):
+
+| Book | Switch | Record to 24 December |
+|---|---|---|
+| EDGE daytime (09:30) | PENNY_EDGE_DISABLE_PAPER = True | -34,693 over 40 trades |
+| Smart V1 and V2 | PENNY_SMART_SHADOW_ENABLED = False | -654 over 388, -360 over 396 |
+| Smart V3 | PENNY_SMART_V3_ENTRIES_ENABLED = False (new) | one pick in 33 sessions |
+| Classic variants PEN_* | PENNY_SHADOW_ENABLED = False | research only |
+| Six older overnight shadows | EDGE_OVERNIGHT_SHADOWS_ENABLED = False | ON_V2 and ON_V3 counted shares nobody could buy |
+| After-close probe | EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED = False | the shadow reads the same names itself |
+
+- **What is still open is closed.** The older overnight shadows and Smart V3 sell their open positions with the switch off. Before, switching the overnight shadows off left their legs open for good.
+- **The per-minute daytime scan stops** when no book uses it (penny_strategy.scan_needed). The check of open Classic stops goes on. This saves one Kite quote batch a minute.
+- **No false alarms.** The zero-accept alarm watches only legs that may enter; the 07:50 list and the 09:30 EDGE message are not sent; /health calls Penny stale when the overnight strategy has not completed a run for 24 hours.
+- **Back on:** each switch brings its own book back.
+
 ## Penny EDGE shadow: only shares that were really for sale | 25 December 2026
 
 The one EDGE experiment is EDGE_SHADOW in penny_auction_forward (its own Rs 25,000 paper book, from its first entry after release). It takes the V2 picks, at most two, and orders them after the close at the official closing price. The old arms OVERNIGHT_V2 and OVERNIGHT_V3 take no new entries; their record stays.

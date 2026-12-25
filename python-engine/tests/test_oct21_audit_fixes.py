@@ -627,6 +627,9 @@ def overnight(tmp_path, monkeypatch):
     monkeypatch.setattr("penny_edge_live.scan_today", lambda **_k: {"positions": ranked, "candidates": ranked})
     monkeypatch.setattr(eop, "universe_from_cache", lambda _db: ["AAA", "BBB"])
     monkeypatch.setattr(settings, "PENNY_EDGE_MAX_POSITIONS", 3)
+    # Off in config since 2026-12-25 (penny_strategy); their code is still covered.
+    monkeypatch.setattr(settings, "EDGE_OVERNIGHT_SHADOWS_ENABLED", True)
+    monkeypatch.setattr(settings, "EDGE_OVERNIGHT_V3_SHADOW_ENABLED", True)
     quotes = {"AAA": _quote(20.0, 20.2, 19.8, 20.0, 900000.0),
               # BBB's book starts 0.5% above LTP: its fill costs more than 0.35%.
               "BBB": _wide_quote(20.0, 900000.0, TODAY, 20.10),

@@ -416,6 +416,12 @@ async def run_penny_scanner_once():
     # fictitious winning paper outcome.  Run the paper-only stop check on the
     # existing market-hours cadence before looking for another entry.
     await run_penny_paper_stop_monitor()
+    # [PENNY-ONE 2026-12-25] No book lives on this scan any more: spare Kite a
+    # quote batch a minute and the log ~15,000 refusals a day.
+    from penny_strategy import scan_needed
+    if not scan_needed():
+        _last_penny_scan_outcome = "RETIRED"
+        return
     await sync_penny_daily_brake(scanner, now_ist)
     _last_penny_scan_attempt_at = datetime.now(timezone.utc)
     _last_penny_scan_outcome = "IN_FLIGHT"

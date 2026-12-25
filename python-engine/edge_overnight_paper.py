@@ -430,7 +430,8 @@ def book_state(conn: sqlite3.Connection, bankroll: float) -> dict:
 
 
 def shadows_enabled() -> bool:
-    return bool(getattr(settings, "EDGE_OVERNIGHT_SHADOWS_ENABLED", True))
+    """New entries of the OVERNIGHT_SHADOWS. Their open legs close either way (``_shadow_open``)."""
+    return bool(getattr(settings, "EDGE_OVERNIGHT_SHADOWS_ENABLED", False))
 
 
 def shadow_entries_enabled(shadow: "OvernightShadow") -> bool:
@@ -627,8 +628,7 @@ def _at_hi20(f: Optional[dict]) -> bool:
 
 
 def _shadow_open(conn: sqlite3.Connection, today: str) -> list:
-    if not shadows_enabled():
-        return []
+    # [PENNY-ONE 2026-12-25] Not gated: switched off with legs open, they stayed open for good.
     return conn.execute("SELECT variant, trade_date, ticker, entry_price, shares FROM edge_overnight_shadow_trades "
                         "WHERE status='OPEN' AND trade_date < ?", (today,)).fetchall()
 
@@ -1223,10 +1223,14 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
     opened, skipped, cash = _admit(scan["positions"], fresh, state, slots=slots, today=today,
                                    decided=decided, late=late)
     nights = None
-    if shadow_states and any(s.night_min is not None for s in OVERNIGHT_SHADOWS):
+    from penny_auction_forward import enabled as auction_shadow_enabled
+    if auction_shadow_enabled() or (shadow_states and any(s.night_min is not None for s in OVERNIGHT_SHADOWS)):
         ranked = [pick.ticker for pick in scan["positions"]]
         opens = {t: ((fresh.get(t) or quotes.get(t) or {}).get("ohlc") or {}).get("open") for t in ranked}
-        nights = night_means(db_path, ranked, today, opens)
+        try:
+            nights = night_means(db_path, ranked, today, opens)
+        except Exception as exc:                      # noqa: BLE001 - a shadow's input never blocks the book
+            logger.warning("edge_overnight_night_means_failed error=%s", type(exc).__name__)
     shadows = _shadow_entries(scan["positions"], fresh, shadow_states, today=today, decided=decided, late=late,
                               nights=nights, features=features, fillers=fillers, filler_fresh=filler_fresh)
 

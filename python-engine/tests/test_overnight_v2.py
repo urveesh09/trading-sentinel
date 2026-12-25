@@ -11,6 +11,14 @@ from config import settings
 from penny_risk import calc_penny_costs
 from tests.test_edge_overnight_paper import HISTORY, NEXT, TODAY, _at, _quote
 
+@pytest.fixture(autouse=True)
+def _older_shadows_on(monkeypatch):
+    """Off in config since 2026-12-25 (penny_strategy); their code is still covered here."""
+    from config import settings as live
+    for name in ("EDGE_OVERNIGHT_SHADOWS_ENABLED", "EDGE_OVERNIGHT_V3_SHADOW_ENABLED",
+                 "EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED"):
+        monkeypatch.setattr(live, name, True)
+
 
 def _night_cache(tmp_path, opens: dict) -> str:
     """Flat closes at 20.0; each ticker opens at ``opens[ticker]`` every cached session."""

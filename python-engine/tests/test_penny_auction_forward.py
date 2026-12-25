@@ -452,6 +452,7 @@ async def test_classic_cnc_retirement_prevents_entry_scan(cache, monkeypatch):
 @pytest.mark.asyncio
 async def test_original_preopen_job_captures_forward_inputs_without_changing_legacy_book(cache, monkeypatch):
     import penny_smart_v3 as native
+    monkeypatch.setattr(settings, "PENNY_SMART_V3_ENTRIES_ENABLED", True)
     monkeypatch.setattr(native, "universe", lambda kite: ["AAA"])
     monkeypatch.setattr(native, "daily_medians", lambda *a: {"AAA": (2e6, 1e5)})
     monkeypatch.setattr(native, "thin_estimates", lambda *a: ({"AAA": 10000}, {"AAA": "test"}))

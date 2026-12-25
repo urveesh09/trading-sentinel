@@ -611,6 +611,11 @@ def register_penny_scheduler_jobs(scheduler):
             if not await _main.is_trading_day(today, settings.DB_PATH):
                 logger.info("penny_premarket_report_skip reason=non_trading_day")
                 return
+            # The list is the daytime scan's; without that scan it says nothing.
+            from penny_strategy import scan_needed
+            if not scan_needed():
+                logger.info("penny_premarket_report_skip reason=daytime_scan_retired")
+                return
             from penny_premarket_report import run_premarket_report
             try:
                 await run_premarket_report()
@@ -686,6 +691,10 @@ def register_penny_scheduler_jobs(scheduler):
         if not await _main.is_trading_day(today, settings.DB_PATH):
             logger.info("penny_edge_scan_skip reason=non_trading_day")
             return
+        from penny_strategy import edge_daytime_enabled
+        if not edge_daytime_enabled():
+            logger.info("penny_edge_scan_skip reason=daytime_legs_disabled")
+            return
         # [FIX-PHASE3-AUDIT 2026-07-09] No-token guard -- same rationale
         # as run_penny_scanner_once (2026-07-09 missed-login incident).
         if not _main.kite.access_token:
@@ -733,6 +742,10 @@ def register_penny_scheduler_jobs(scheduler):
         from penny_edge_orchestrator import run_edge_catchup
         if edge_scan_completed_on(settings.DB_PATH, datetime.now(IST).date()):
             logger.info("penny_edge_scan_catchup_skip reason=completed_today")
+            return
+        from penny_strategy import edge_daytime_enabled
+        if not edge_daytime_enabled():
+            logger.info("penny_edge_scan_catchup_skip reason=daytime_legs_disabled")
             return
         await run_edge_catchup(now_fn=lambda: datetime.now(IST),
                                token_ready=lambda: bool(_main.kite.access_token),
@@ -1541,7 +1554,13 @@ def register_penny_scheduler_jobs(scheduler):
         # the EDGE leg -- the only one placing live orders -- wrote no rows at all.
         #
         # A per-leg scan means a dead leg cannot hide behind a live one.
-        for _leg in ("MIS", "CNC", "EDGE"):
+        # [PENNY-ONE 2026-12-25] Only legs that may still enter: the retired ones
+        # raised this alarm every evening.
+        from penny_strategy import zero_accept_legs
+        _legs = zero_accept_legs()
+        if not _legs:
+            logger.info("penny_accept_watchdog_skip reason=no_leg_takes_entries")
+        for _leg in _legs:
             try:
                 payload = await zero_accept_scan(
                     settings.DB_PATH,

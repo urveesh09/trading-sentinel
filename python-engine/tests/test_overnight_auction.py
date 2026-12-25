@@ -7,6 +7,14 @@ import edge_overnight_paper as eop
 from penny_risk import calc_penny_costs
 from tests.test_edge_overnight_paper import NEXT, TODAY, _Kite, _at, _cache, _quote, entry_quotes  # noqa: F401
 
+@pytest.fixture(autouse=True)
+def _older_shadows_on(monkeypatch):
+    """Off in config since 2026-12-25 (penny_strategy); their code is still covered here."""
+    from config import settings as live
+    for name in ("EDGE_OVERNIGHT_SHADOWS_ENABLED", "EDGE_OVERNIGHT_V3_SHADOW_ENABLED",
+                 "EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED"):
+        monkeypatch.setattr(live, name, True)
+
 
 def _auction_quote(open_price, volume, *, day=NEXT, trade="09:09:00", stamp="09:12:40"):
     return {"ohlc": {"open": open_price, "high": open_price, "low": open_price, "close": 20.0},
