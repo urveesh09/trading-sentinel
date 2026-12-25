@@ -737,11 +737,12 @@ class Settings(BaseSettings):
     PENNY_BREAKOUT_TIME_START:     int   = 10*60 + 30  # 10:30 IST in minutes
     PENNY_BREAKOUT_TIME_END:       int   = 14*60 + 30  # 14:30 IST in minutes
     # [PENNY-ONE 2026-12-25] Owner's order: one Penny strategy (EDGE overnight,
-    # EDGE_OVERNIGHT_PAPER_ENABLED) and one shadow (EDGE_SHADOW,
-    # PENNY_AUCTION_FORWARD_ENABLED). Every other Penny book is off for new
-    # entries: this switch, PENNY_SMART_SHADOW_ENABLED,
+    # EDGE_OVERNIGHT_PAPER_ENABLED) and one shadow (ON_LIQUID,
+    # EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED). Every other Penny book is off for
+    # new entries: this switch, PENNY_SMART_SHADOW_ENABLED,
     # PENNY_SMART_V3_ENTRIES_ENABLED, PENNY_EDGE_DISABLE_PAPER,
-    # EDGE_OVERNIGHT_SHADOWS_ENABLED and the two PENNY_CLASSIC_*_ENTRIES_ENABLED.
+    # PENNY_AUCTION_FORWARD_ENABLED, EDGE_OVERNIGHT_SHADOWS_ENABLED and the two
+    # PENNY_CLASSIC_*_ENTRIES_ENABLED.
     # Records stay; each switch turns its own book back on.
     # Classic variants on the daytime scan; never reach PennyExecutor.
     PENNY_SHADOW_ENABLED:          bool  = False
@@ -910,7 +911,9 @@ class Settings(BaseSettings):
     PENNY_CLASSIC_MIS_ENTRIES_ENABLED: bool = False
     PENNY_CLASSIC_CNC_ENTRIES_ENABLED: bool = False
     # Funded auction comparisons only. No broker orders or changes to legacy books.
-    PENNY_AUCTION_FORWARD_ENABLED: bool = True
+    # [ON-LIQUID 2026-12-25] Off for new entries (open rows still close): its
+    # after-close orders that could be filled lost money; ON_LIQUID took its place.
+    PENNY_AUCTION_FORWARD_ENABLED: bool = False
     # LTP is not a verified pre-open indicative price. Keep observation on,
     # but require explicit research opt-in for the conditional Smart entry arms.
     PENNY_SMART_AUCTION_ENTRIES_ENABLED: bool = False
@@ -1673,14 +1676,17 @@ class Settings(BaseSettings):
     # [O21-ON 2026-10-21] Forward shadows of the EDGE overnight paper book
     # (edge_overnight_paper.OVERNIGHT_SHADOWS): research only, own cash.
     # [PENNY-ONE 2026-12-25] Off for new entries (open legs still close). ON_V2 and
-    # ON_V3 booked their profit on shares nobody could have bought; EDGE_SHADOW
-    # (penny_auction_forward) is the one that runs.
+    # ON_V3 booked their profit on shares nobody could have bought; ON_LIQUID,
+    # with its own switch below, is the one that runs.
     EDGE_OVERNIGHT_SHADOWS_ENABLED: bool = False
+    # [ON-LIQUID 2026-12-25] The one Penny shadow: EDGE overnight's scan and
+    # refusals, only stocks that traded Rs 5 crore or more by 15:20, two equal
+    # halves of its own Rs 25,000. Rollback: false (no new entries; open legs close).
+    EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED: bool = True
     # [OV2 2026-11-04] Read-only quotes of the day's ranked overnight picks at
     # 15:32 and 16:03: did the post-close session trade enough to fill ON_V2?
     # No order is placed. Rollback: false (no probe jobs do anything).
-    # [PENNY-ONE 2026-12-25] Off: EDGE_SHADOW reads the same names at 15:45, 15:51
-    # and 16:03 itself.
+    # [PENNY-ONE 2026-12-25] Off with ON_V2, the only shadow that buys after the close.
     EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED: bool = False
     # Separate strict capacity collector, not a fill/order or strategy switch.
     # Off by default; reads the existing ranked shortlist at 15:49/15:51/16:03.

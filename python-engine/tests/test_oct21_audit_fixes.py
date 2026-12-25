@@ -624,7 +624,9 @@ def overnight(tmp_path, monkeypatch):
         return SimpleNamespace(ticker=ticker, signal_subtype="MO_strong", adjusted_strength=1.0, shares=150)
 
     ranked = [pick("AAA"), pick("BBB")]
-    monkeypatch.setattr("penny_edge_live.scan_today", lambda **_k: {"positions": ranked, "candidates": ranked})
+    monkeypatch.setattr("penny_edge_live.scan_today", lambda **_k: {"positions": ranked, "candidates": ranked,
+                                                                     "regime": None})
+    monkeypatch.setattr("penny_edge_engine.rank_and_pick", lambda candidates, *_a, **_k: list(candidates))
     monkeypatch.setattr(eop, "universe_from_cache", lambda _db: ["AAA", "BBB"])
     monkeypatch.setattr(settings, "PENNY_EDGE_MAX_POSITIONS", 3)
     # Off in config since 2026-12-25 (penny_strategy); their code is still covered.
@@ -668,7 +670,8 @@ async def test_shadows_exit_on_the_same_quotes_and_are_compared_with_the_book(ov
     await eop.run_overnight_entry(overnight.kite, cache, now=overnight.at(overnight.today, 15, 20))
     exit_quotes = {"AAA": overnight.quote(20.6, 20.8, 20.1, 20.3, 50000.0, NEXT),
                    "BBB": overnight.quote(20.2, 20.4, 20.0, 20.1, 50000.0, NEXT)}
-    from tests.test_edge_overnight_paper import _Kite
+    from tests.test_edge_overnight_paper import _Kite, match_auction
+    await match_auction(cache, {"AAA": 20.6, "BBB": 20.2})
     await eop.run_overnight_exit(_Kite(exit_quotes), cache, now=overnight.at(NEXT, 9, 17))
     with sqlite3.connect(eop.overnight_db_path(cache)) as conn:
         rows = conn.execute("SELECT variant, ticker, status, exit_price, net_pnl, entry_price, shares "
@@ -686,13 +689,14 @@ async def test_shadows_exit_on_the_same_quotes_and_are_compared_with_the_book(ov
     assert by_name["ON_TIGHT_SPREAD"]["config"] == {"slots": None, "fill_cash_share": False,
                                                     "max_entry_cost_pct": 0.0035, "night_min": None,
                                                     "entry_basis": "fill", "hi_first": False, "filler": None,
-                                                    "kinds": None}
+                                                    "kinds": None, "min_value": None}
     assert by_name["ON_TWO_LARGER"]["avg_position_value"] > 2 * comparison["book"]["avg_position_value"]
 
 
 @pytest.mark.asyncio
 async def test_shadows_can_be_switched_off(overnight, monkeypatch):
     monkeypatch.setattr(settings, "EDGE_OVERNIGHT_SHADOWS_ENABLED", False)
+    monkeypatch.setattr(settings, "EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED", False)
     eop, cache = overnight.eop, overnight.cache
     summary = await eop.run_overnight_entry(overnight.kite, cache, now=overnight.at(overnight.today, 15, 20))
     assert "shadows" not in summary

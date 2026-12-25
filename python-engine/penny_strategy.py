@@ -1,9 +1,9 @@
 """[PENNY-ONE 2026-12-25] Which Penny books run (owner's order): one strategy, one shadow.
 
   - The strategy: EDGE overnight (``edge_overnight_paper``). Buys the EDGE picks at 15:20 at the asks
-    on display, sells in the next opening auction.
-  - The shadow: EDGE_SHADOW (``penny_auction_forward``). The same picks with the V2 rules, bought after
-    the close, only with shares that were really for sale.
+    on display, sells next morning at what the opening auction and the buyers after it could take.
+  - The shadow: ON_LIQUID (same module). The same scan and refusals, only stocks that traded Rs 5 crore
+    or more by 15:20, two equal halves of its own Rs 25,000.
 
 Both are paper books. Every other Penny book takes no new entries; what it still holds is closed by its
 own exit job. This module answers what follows from that for the jobs, alarms and messages.
@@ -63,7 +63,8 @@ def classic_enabled() -> bool:
 
 # ---- what the two books hold and made (read-only; the messages use these lines) ------------------
 
-def _strategy_book(db_path: str, day: str) -> dict:
+def _overnight_book(db_path: str, day: str, source: str) -> dict:
+    """``source``: the table and, for the shadow, its rows. A constant of this module, never input."""
     from edge_overnight_paper import overnight_db_path
     path = overnight_db_path(db_path)
     if not os.path.exists(path):
@@ -72,8 +73,8 @@ def _strategy_book(db_path: str, day: str) -> dict:
         trades, net, sold, net_today = conn.execute(
             "SELECT COUNT(*), COALESCE(SUM(net_pnl), 0), COALESCE(SUM(exit_date=?), 0), "
             "COALESCE(SUM(CASE WHEN exit_date=? THEN net_pnl END), 0) "
-            "FROM edge_overnight_paper_trades WHERE status='CLOSED'", (day, day)).fetchone()
-        holds = conn.execute("SELECT ticker, trade_date FROM edge_overnight_paper_trades WHERE status='OPEN' "
+            f"FROM {source} AND status='CLOSED'", (day, day)).fetchone()
+        holds = conn.execute(f"SELECT ticker, trade_date FROM {source} AND status='OPEN' "
                              "ORDER BY trade_date, ticker").fetchall()
         entry = conn.execute("SELECT summary FROM edge_overnight_paper_runs WHERE run_date=? AND phase='ENTRY'",
                              (day,)).fetchone()
@@ -81,19 +82,13 @@ def _strategy_book(db_path: str, day: str) -> dict:
             "bought": bool(entry) and json.loads(entry[0]).get("status") != "DATA_UNAVAILABLE"}
 
 
+def _strategy_book(db_path: str, day: str) -> dict:
+    return _overnight_book(db_path, day, "edge_overnight_paper_trades WHERE 1")
+
+
 def _shadow_book(db_path: str, day: str) -> dict:
-    from penny_auction_forward import SHADOW, rows, store_path
-    path = store_path(db_path)
-    mine = []
-    if os.path.exists(path):
-        with closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=2.0)) as conn:
-            mine = [r for r in rows(conn) if r["variant"] == SHADOW]
-    closed = [r for r in mine if r["status"] == "CLOSED"]
-    today = [r for r in closed if str(r["exit_at"])[:10] == day]
-    return {"trades": len(closed), "net": sum(r["net"] for r in closed), "sold_today": len(today),
-            "net_today": sum(r["net"] for r in today),
-            "holds": [(r["ticker"], r["day"]) for r in mine if r["status"] == "OPEN"],
-            "refused": sum(r["status"] == "REFUSED" for r in mine)}
+    from edge_overnight_paper import LIQUID_SHADOW
+    return _overnight_book(db_path, day, f"edge_overnight_shadow_trades WHERE variant='{LIQUID_SHADOW}'")
 
 
 def books(db_path: str, now: datetime) -> dict:
@@ -134,7 +129,7 @@ def _line(name: str, book: Optional[dict], day: str) -> str:
 def status_lines(db_path: str, now: datetime) -> list[str]:
     """Two or three short lines: the strategy, the shadow, and a missed 15:20 run if there was one."""
     both, day = books(db_path, now), now.date().isoformat()
-    lines = [_line("EDGE overnight", both["strategy"], day), _line("Shadow (buys after the close)", both["shadow"], day)]
+    lines = [_line("EDGE overnight", both["strategy"], day), _line("Shadow (only busy stocks)", both["shadow"], day)]
     if both["strategy"] and not both["strategy"]["bought"]:
         lines.append("Next buy 15:20." if now.time() < ENTRY_RUN else "WARNING: today's 15:20 buying run is missing.")
     return lines

@@ -14,8 +14,9 @@ from tests.test_oct21_audit_fixes import overnight  # noqa: F401  (fixture)
 
 def test_only_the_overnight_strategy_and_its_shadow_take_entries():
     on = {name: field.default for name, field in Settings.model_fields.items()}
-    assert on["EDGE_OVERNIGHT_PAPER_ENABLED"] and on["PENNY_AUCTION_FORWARD_ENABLED"]
+    assert on["EDGE_OVERNIGHT_PAPER_ENABLED"] and on["EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED"]
     assert not any(on[n] for n in (
+        "PENNY_AUCTION_FORWARD_ENABLED",
         "PENNY_LIVE_TRADING", "PENNY_CLASSIC_MIS_ENTRIES_ENABLED", "PENNY_CLASSIC_CNC_ENTRIES_ENABLED",
         "PENNY_SHADOW_ENABLED", "PENNY_SMART_SHADOW_ENABLED", "PENNY_SMART_V3_ENTRIES_ENABLED",
         "PENNY_SMART_AUCTION_ENTRIES_ENABLED", "EDGE_OVERNIGHT_SHADOWS_ENABLED", "EDGE_OVERNIGHT_V3_SHADOW_ENABLED"))
@@ -36,9 +37,11 @@ def _night_history(monkeypatch, means):
 
 
 @pytest.mark.asyncio
-async def test_the_shadow_gets_its_picks_with_the_older_shadows_off(overnight, monkeypatch):  # noqa: F811
+async def test_the_after_close_book_can_be_switched_back_on(overnight, monkeypatch):  # noqa: F811
     import penny_auction_forward as f
     monkeypatch.setattr(settings, "EDGE_OVERNIGHT_SHADOWS_ENABLED", False)
+    monkeypatch.setattr(settings, "EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED", False)
+    monkeypatch.setattr(settings, "PENNY_AUCTION_FORWARD_ENABLED", True)
     _night_history(monkeypatch, {"AAA": .002, "BBB": .0001})
     summary = await overnight.eop.run_overnight_entry(overnight.kite, overnight.cache,
                                                       now=overnight.at(overnight.today, 15, 20))
@@ -143,6 +146,10 @@ async def test_retired_parts_raise_no_alarm_and_send_nothing(monkeypatch, db_pat
     for name in ("penny_accept_watchdog", "penny_edge_scan", "penny_premarket_report"):
         await jobs[name].func()
     never.assert_not_awaited()
+    collect = AsyncMock()                       # switched off, but asked: it may still hold something to sell
+    monkeypatch.setattr("penny_auction_forward.collect", collect)
+    await jobs["penny_auction_match"].func(phase="MATCH")
+    collect.assert_awaited_once()
 
 
 @pytest.mark.asyncio
@@ -177,28 +184,29 @@ def _strategy_rows(db, rows, entry=None):
 
 
 def _shadow_rows(db, *rows):
-    import penny_auction_forward as f
-    with f.store(db) as c:
-        for ticker, status, net in rows:
-            row = f.intent(f.SHADOW, ticker, _at("15:51", BEFORE), 20., 100, 2050.) | {"status": status}
-            f.save(c, row | ({"net": net, "exit_at": _at("09:12").isoformat()} if status == "CLOSED" else {}))
-        f.save(c, f.intent("OVERNIGHT_V2", "OLD", _at("15:51", BEFORE), 20., 100, 2050.)
-               | {"status": "CLOSED", "net": -999., "exit_at": _at("09:12").isoformat()})       # not the shadow
+    import edge_overnight_paper as eop
+    with eop._store(eop.overnight_db_path(db)) as conn:
+        for variant, ticker, status, net in [*((eop.LIQUID_SHADOW, *r) for r in rows),
+                                             ("ON_V2", "OLD", "CLOSED", -999.)]:                # not the shadow
+            conn.execute("INSERT INTO edge_overnight_shadow_trades (variant,trade_date,ticker,kind,entry_ltp,"
+                         "entry_price,shares,entry_ts,status,exit_date,net_pnl) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                         (variant, BEFORE, ticker, "MO", 20.0, 20.0, 100, "t", status,
+                          DAY if status == "CLOSED" else None, net))
 
 
 def test_the_message_says_what_both_books_did(db_path):
     _strategy_rows(db_path, [(BEFORE, "AAA", "CLOSED", DAY, 340.4), (BEFORE, "BBB", "CLOSED", DAY, -100.),
                              ("2026-12-22", "CCC", "CLOSED", BEFORE, -1000.), ("2026-12-22", "STUCK", "OPEN", None, None)])
-    _shadow_rows(db_path, ("AAA", "CLOSED", 80.), ("BBB", "REFUSED", None))
+    _shadow_rows(db_path, ("AAA", "CLOSED", 80.))
     assert ps.message(db_path, _at("10:00")).split("\n") == [
         "Penny 10:00 (paper)",
         "EDGE overnight: sold 2 today, Rs +240; still holds STUCK from before. Total Rs -760 over 3 trades.",
-        "Shadow (buys after the close): sold 1 today, Rs +80; holds nothing. Total Rs +80 over 1 trade.",
+        "Shadow (only busy stocks): sold 1 today, Rs +80; holds nothing. Total Rs +80 over 1 trade.",
         "Next buy 15:20."]
 
 
 @pytest.mark.parametrize("entry, last", [
-    ({"opened": []}, "Shadow (buys after the close): holds nothing. No trade finished yet."),
+    ({"opened": []}, "Shadow (only busy stocks): holds nothing. No trade finished yet."),
     (None, "WARNING: today's 15:20 buying run is missing."),
     ({"status": "DATA_UNAVAILABLE"}, "WARNING: today's 15:20 buying run is missing."),
 ])
@@ -210,11 +218,10 @@ def test_a_missed_buying_run_is_said_at_1530(db_path, entry, last):
 
 def test_a_book_that_cannot_be_read_is_not_shown_as_zero(db_path):
     from pathlib import Path
-    import penny_auction_forward as f
-    Path(f.store_path(db_path)).write_bytes(b"not a database, longer than a header" * 10)
-    _strategy_rows(db_path, [], {"opened": []})
-    assert ps.status_lines(db_path, _at("15:30")) == ["EDGE overnight: holds nothing. No trade finished yet.",
-                                                      "Shadow (buys after the close): cannot be read right now."]
+    import edge_overnight_paper as eop
+    Path(eop.overnight_db_path(db_path)).write_bytes(b"not a database, longer than a header" * 10)
+    assert ps.status_lines(db_path, _at("15:30")) == ["EDGE overnight: cannot be read right now.",
+                                                      "Shadow (only busy stocks): cannot be read right now."]
 
 
 @pytest.fixture

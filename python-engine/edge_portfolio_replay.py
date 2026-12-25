@@ -42,7 +42,10 @@ order, and a pick refused by the runtime's own daily-bar realism rules
 a close locked at the day's high after a >= 1.9% rise) is replaced by the
 next. Quote-only refusals (circuit limit, depth, staleness) are not visible
 in daily bars and are not replayed. Since October 19 each pick may use at
-most the free cash divided by the open slots (runtime O19-O1).
+most the free cash divided by the open slots (runtime O19-O1). Since December
+25 the runtime books a sale at what the opening auction and the bids could
+take; daily bars show neither, so this replay still sells the whole lot at the
+open and flatters thin stocks (docs/research/penny/2026-12-25-edge-tradable).
 """
 from __future__ import annotations
 

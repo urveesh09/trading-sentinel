@@ -1,22 +1,28 @@
-## EDGE overnight: trade only what can be sold (research, 2026-12-25)
+## EDGE overnight: the Rs 5 crore shadow and honest sales | 25 December 2026
 
-- **Status:** research finished, Dev only (branch claude/penny-streamline, not pushed, not deployed). No runtime change. Report: docs/research/penny/2026-12-25-edge-tradable/REPORT.md.
-- **Finding:** the booked gain sits in stocks too thin to sell in the opening auction. With measured costs, today's book replays at -18,651 (booked method: +14,058) for Sep 2025 - Dec 2026.
-- **Candidate:** same scan, only stocks with Rs 5 crore or more traded that day, two equal tickets. At real 15:15 prices: +25,230 (Jan 2024 - Jun 2025) and +6,952 (Sep 2025 - Dec 2026) on Rs 25,000. It failed the frozen worst-fall limit on the older daily-bar windows, and Q4 2026 loses. Not proven.
-- **Failed:** the learned picker (LightGBM) at 15:15 prices without funds; buying before the upper-limit lock.
-- **Next, needs the owner's yes:** make the candidate the one shadow (replacing the after-close shadow) and book every EDGE sale at what the auction could take. Acceptance: a deeper ranked list for the shadow, value screen from the 15:20 quote, tests, replay on Production copies. Judge after 40 or more closed trades. Rollback: the shadow's switch.
+Problem. The strategy's booked gain sits in stocks too thin to sell in the opening auction: with measured costs it replays at -18,651 (booked method +14,058) for Sep 2025 - Dec 2026, and the after-close shadow lost money on the orders that could be filled. Report: docs/research/penny/2026-12-25-edge-tradable/REPORT.md. The owner said yes on 25 December to both changes and to the merge; the owner deploys it together with other work.
+
+Files and contracts. edge_overnight_paper: OvernightShadow.min_value and ON_LIQUID, liquid_picks, paper_sale and walk_bids, column open_exit_net (added by itself, nothing rewritten). penny_auction_forward and scheduler_setup: no new entries, open rows still close. penny_strategy and the messages read the new shadow. config: EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED = True, PENNY_AUCTION_FORWARD_ENABLED = False. Paper only, no order path.
+
+Acceptance. The strategy buys exactly what it bought before. The shadow takes only stocks at Rs 5 crore or more, in the scan's order, two equal halves, and a failure of its input never stops the strategy. No sale is booked that the auction and the buyers on display could not take. No open position is stranded. Every new rule has a test that fails without it.
+
+Judging the shadow, fixed before its first trade. Only its own nights count, after 40 closed trades (about six weeks at the December rate of 22 buys in 17 sessions). Better means: net above zero, still above zero without its best trade, and more than the strategy on the same nights. 40 trades cannot prove an edge; passing means it goes on, not real money.
+
+Rollout. GitHub, outside market hours, normal engine restart, together with the owner's other changes. Rollback: EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED = False stops the shadow's entries; the sale booking goes back only with the previous commit.
+
+Remaining. The checks after the release are in the handover checklist. Open question for the owner: the strategy has no limit on how far above the last price it buys (SBGLP on 24 December: 20.69 against 18.91, 9.4%; the next worst of 131 buys is 2.9%).
 
 ## Penny: one strategy, one shadow | 25 December 2026
 
 Owner's order of 25 December: fix the penny bugs one by one in Dev, then run one confirmed EDGE strategy and one shadow experiment, nothing else, then discuss the strategy. Base 005275f8 (what Production runs), branch claude/penny-streamline, paper only, no order path is touched.
 
-Slices. (1) Smart V3 position stuck since 20 November: penny_smart_v3. (2) Strict after-close book: its opening-auction window refused every real auction print and its volume count started a minute late; it becomes the one shadow, EDGE_SHADOW: penny_auction_forward, scheduler_setup. (3) Switches: EDGE daytime, Smart V1/V2, Smart V3 entries, Classic shadows and the six older overnight shadows take no new entries; open positions still close; the idle per-minute scan, the zero-accept alarm and /health follow. (4) The hourly, 15:30 and 16:00 messages show the books that run.
+Slices. (1) Smart V3 position stuck since 20 November: penny_smart_v3. (2) Strict after-close book: its opening-auction window refused every real auction print and its volume count started a minute late; it was to be the one shadow, EDGE_SHADOW; replaced the same day by ON_LIQUID, see above: penny_auction_forward, scheduler_setup. (3) Switches: EDGE daytime, Smart V1/V2, Smart V3 entries, Classic shadows and the six older overnight shadows take no new entries; open positions still close; the idle per-minute scan, the zero-accept alarm and /health follow. (4) The hourly, 15:30 and 16:00 messages show the books that run.
 
 Acceptance. Each fault has a test that fails on the old code. No open position is stranded by a switch. The main overnight book's picks, sizes and prices are unchanged. No false alarm from a retired part. Full engine suite passes.
 
 Rollout. GitHub, outside market hours, normal engine restart. Rollback: each switch in config.py by itself, or the previous commit; no stored data is changed or migrated.
 
-Status 25 December. All four slices are built and committed in Dev (5aa42091, 37b543d1, 1f6b4812, eba0a25a); not pushed, not deployed.
+Status 25 December. All four slices are built and committed (5aa42091, 37b543d1, 1f6b4812, eba0a25a). They go to evolve/smart-strategies with the pull request of this branch; not deployed.
 
 Remaining. Strategy discussion with the owner (which rules the main book should have, and what the shadow must show before it may replace it). Evidence for it: the strategy made 0.34% a trade before charges of 0.43% on a Rs 7,700 ticket (128 trades, net -636). Bought after the close, the V2 picks that could really be bought lost money (19 orders, net -1,275). Bought at 15:20 they made +0.25% a trade against +0.13% for the strategy on the same 29 nights (t 0.5): not proven, and about 1,000 trades would be needed to prove a gain of that size.
 

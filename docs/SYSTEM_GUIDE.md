@@ -10,8 +10,10 @@ The hourly, 15:30 and /status messages counted only Classic, which is retired, s
 
 Owner's order. Both are paper books of Rs 25,000; no Penny book places a real order.
 
-- **The strategy: EDGE overnight** (edge_overnight_paper, EDGE_OVERNIGHT_PAPER_ENABLED). Buys the EDGE picks at 15:20 at the asks on display and sells in the next opening auction. Its picks, sizes and prices are unchanged.
-- **The shadow: EDGE_SHADOW** (penny_auction_forward, PENNY_AUCTION_FORWARD_ENABLED). The same picks with the V2 rules, bought after the close, only with shares that were really for sale.
+- **The strategy: EDGE overnight** (edge_overnight_paper, EDGE_OVERNIGHT_PAPER_ENABLED). Buys the EDGE picks at 15:20 at the asks on display and sells the next morning. Its picks, sizes and buying prices are unchanged.
+- **The shadow: ON_LIQUID** (same module, EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED). The same scan and refusals, but only stocks that traded Rs 5 crore or more by the 15:20 quote (last price x volume), two equal halves of its own Rs 25,000. It looks through every ranked candidate, not only the strategy's top ten (liquid_picks), and its names are re-quoted in the same request as the strategy's, so it adds no wait. If its list fails, the strategy still trades.
+- **Every sale is booked at what could be sold** (paper_sale; both books and the old shadows' last legs). The opening price for up to 10% of the volume the auction matched (read at 09:13), the rest to the buyers on display. Without that reading the whole lot goes to those buyers. With too few buyers the stock stays held and is tried again every 5 minutes to 15:20, then the next morning. Before, the whole lot was booked at the opening price: 28 sales from 9 to 24 December show +178 that way and -1,420 this way. Older rows are not changed; open_exit_net keeps the old figure on every new row.
+- **Not covered:** funds (gold, silver) are not kept out of the shadow. In the replay they were 14 of 405 picks and changed nothing.
 
 Every other Penny book takes no new entries (python-engine/penny_strategy.py says what follows from that):
 
@@ -22,16 +24,17 @@ Every other Penny book takes no new entries (python-engine/penny_strategy.py say
 | Smart V3 | PENNY_SMART_V3_ENTRIES_ENABLED = False (new) | one pick in 33 sessions |
 | Classic variants PEN_* | PENNY_SHADOW_ENABLED = False | research only |
 | Six older overnight shadows | EDGE_OVERNIGHT_SHADOWS_ENABLED = False | ON_V2 and ON_V3 counted shares nobody could buy |
-| After-close probe | EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED = False | the shadow reads the same names itself |
+| After-close books (EDGE_SHADOW, OVERNIGHT_V2/V3) | PENNY_AUCTION_FORWARD_ENABLED = False | orders that could be filled: -1,275 over 19 |
+| After-close probe | EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED = False | only ON_V2 needed it |
 
 - **What is still open is closed.** The older overnight shadows and Smart V3 sell their open positions with the switch off. Before, switching the overnight shadows off left their legs open for good.
 - **The per-minute daytime scan stops** when no book uses it (penny_strategy.scan_needed). The check of open Classic stops goes on. This saves one Kite quote batch a minute.
 - **No false alarms.** The zero-accept alarm watches only legs that may enter; the 07:50 list and the 09:30 EDGE message are not sent; /health calls Penny stale when the overnight strategy has not completed a run for 24 hours.
 - **Back on:** each switch brings its own book back.
 
-## Penny EDGE shadow: only shares that were really for sale | 25 December 2026
+## Penny after-close book: only shares that were really for sale (switched off) | 25 December 2026
 
-The one EDGE experiment is EDGE_SHADOW in penny_auction_forward (its own Rs 25,000 paper book, from its first entry after release). It takes the V2 picks, at most two, and orders them after the close at the official closing price. The old arms OVERNIGHT_V2 and OVERNIGHT_V3 take no new entries; their record stays.
+EDGE_SHADOW in penny_auction_forward. **It takes no entries** (PENNY_AUCTION_FORWARD_ENABLED = False): its orders that could be filled lost money, so ON_LIQUID took its place before it ever ran. Rows the module still holds are priced until they close (holds_anything). Switched on, it takes the V2 picks, at most two, and orders them after the close at the official closing price. The old arms OVERNIGHT_V2 and OVERNIGHT_V3 take no new entries; their record stays.
 
 - **What it may buy.** The most of: 1% of the shares traded in the 15:50-16:00 session, or the shares still offered at the closing price at 16:03 with no buyer waiting. Less than a quarter of the order is a refusal. An offer at another price, a packet from before 15:50 or any buyer in the queue counts as nothing.
 - **When the count starts.** A new read at 15:45 (PRE_CLOSE). Before, only volume after 15:51 counted, and about a quarter of it had already traded. Without the 15:45 read the count starts at 15:51.

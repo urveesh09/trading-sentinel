@@ -9,6 +9,7 @@ import pytest
 import edge_overnight_paper as eop
 from config import settings
 from penny_risk import calc_penny_costs
+from tests.test_edge_overnight_paper import match_auction
 from tests.test_edge_overnight_paper import HISTORY, NEXT, TODAY, _at, _quote
 
 @pytest.fixture(autouse=True)
@@ -95,6 +96,7 @@ async def test_on_v2_books_its_pnl_from_the_official_close(v2):
     await eop.run_overnight_entry(v2.kite, v2.cache, now=_at(TODAY, 15, 20))
     exit_quote = _quote(20.6, 20.8, 20.1, 20.3, 50000.0, NEXT)
     exit_quote["ohlc"]["close"] = 19.9                    # the entry day's official close
+    await match_auction(v2.cache, dict.fromkeys(("AAA", "BBB", "CCC"), 20.6))
     await eop.run_overnight_exit(_Kite({t: exit_quote for t in ("AAA", "BBB", "CCC")}), v2.cache,
                                  now=_at(NEXT, 9, 17))
     rows = _rows(v2.cache, "ON_V2")
@@ -112,7 +114,7 @@ async def test_on_v2_books_its_pnl_from_the_official_close(v2):
     assert v2_row["since"] == TODAY.isoformat() and v2_row["entry_basis_counts"] == {"official_close": 2}
     assert v2_row["config"] == {"slots": 2, "fill_cash_share": True, "max_entry_cost_pct": None,
                                 "night_min": 0.001, "entry_basis": "official_close", "hi_first": False,
-                                "filler": None, "kinds": None}
+                                "filler": None, "kinds": None, "min_value": None}
     assert v2_row["book_same_nights"]["closed"] == 3
 
 

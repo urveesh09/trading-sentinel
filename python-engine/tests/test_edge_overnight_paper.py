@@ -70,6 +70,16 @@ def _at(day, hh, mm):
     return datetime(day.year, day.month, day.day, hh, mm, tzinfo=eop.IST)
 
 
+async def match_auction(cache, opens, *, day=None, volume=10.0 ** 7):
+    """The 09:13 reading: each name's opening price and the volume its auction matched."""
+    day = day or NEXT
+    kite = _Kite({t: {"ohlc": {"open": o, "high": o, "low": o, "close": 20.0}, "last_price": o, "volume": volume,
+                      "last_trade_time": f"{day.isoformat()} 09:09:00", "timestamp": f"{day.isoformat()} 09:12:40",
+                      "depth": {"buy": [], "sell": []}} for t, o in opens.items()})
+    kite.instrument_cache = {t: i for i, t in enumerate(opens, 1)}
+    return await eop.record_auction_evidence(kite, cache, now=_at(day, 9, 13))
+
+
 @pytest.fixture
 def entry_quotes():
     # AAA rebounds hard off a deep intraday low on 3x volume (EDGE MR candidate);
@@ -100,6 +110,7 @@ async def test_exit_sells_at_the_next_opening_auction_with_delivery_costs(tmp_pa
     cache = _cache(tmp_path)
     entry = await eop.run_overnight_entry(_Kite(entry_quotes), cache, now=_at(TODAY, 15, 20))
     shares, entry_price = entry["opened"][0]["shares"], entry["opened"][0]["entry_price"]
+    await match_auction(cache, {"AAA": 20.6})
     summary = await eop.run_overnight_exit(_Kite({"AAA": _quote(20.6, 20.8, 20.1, 20.3, 50000.0, NEXT)}),
                                            cache, now=_at(NEXT, 9, 17))
     trade = summary["closed"][0]
@@ -181,7 +192,7 @@ async def test_overlapping_flushes_send_a_notice_once(tmp_path, entry_quotes):
 
 
 @pytest.mark.asyncio
-async def test_catch_up_late_exit_sells_at_ltp_not_the_missed_auction(tmp_path, entry_quotes):
+async def test_catch_up_late_exit_sells_to_the_bids_not_at_the_missed_auction(tmp_path, entry_quotes):
     cache = _cache(tmp_path)
     await eop.run_overnight_entry(_Kite(entry_quotes), cache, now=_at(TODAY, 15, 20))
     quotes = {"AAA": _quote(20.6, 20.8, 20.1, 20.3, 50000.0, NEXT)}
@@ -189,7 +200,7 @@ async def test_catch_up_late_exit_sells_at_ltp_not_the_missed_auction(tmp_path, 
     assert await eop.catch_up(_Kite(quotes), cache, now=_at(NEXT, 11, 5)) == ["EXIT"]
     with sqlite3.connect(eop.overnight_db_path(cache)) as conn:
         row = conn.execute("SELECT exit_price, exit_reason, exit_open FROM edge_overnight_paper_trades").fetchone()
-    assert row == (round(20.3 * 0.9995, 4), "CATCHUP_LTP", 20.6)
+    assert row == (20.29, "CATCHUP_BIDS", 20.6)                                     # the best bid on display
     assert await eop.catch_up(_Kite(quotes), cache, now=_at(NEXT, 11, 10)) == []    # once only
 
 
@@ -299,13 +310,13 @@ async def test_waiting_leg_is_retried_the_same_session_oct7_praeng(tmp_path, ent
     with sqlite3.connect(eop.overnight_db_path(cache)) as conn:
         row = conn.execute("SELECT status, exit_reason, exit_price, exit_date FROM edge_overnight_paper_trades").fetchone()
         notices = conn.execute("SELECT phase FROM edge_overnight_paper_notices ORDER BY phase").fetchall()
-    assert row == ("CLOSED", "OPEN_RETRY", round(20.4 * 0.9995, 4), NEXT.isoformat())
+    assert row == ("CLOSED", "OPEN_RETRY", 20.29, NEXT.isoformat())        # no auction match: the bids, not the open
     assert notices == [("ENTRY",), ("EXIT",), ("EXIT_RETRY_0925",)]
     assert await eop.catch_up(_Kite({"AAA": traded}), cache, now=_at(NEXT, 9, 30)) == []   # closed once
 
 
 @pytest.mark.asyncio
-async def test_retry_after_the_auction_grace_sells_at_ltp_and_stops_at_the_close(tmp_path, entry_quotes):
+async def test_retry_after_the_auction_grace_sells_to_the_bids_and_stops_at_the_close(tmp_path, entry_quotes):
     cache = _cache(tmp_path)
     await eop.run_overnight_entry(_Kite(entry_quotes), cache, now=_at(TODAY, 15, 20))
     await eop.run_overnight_exit(_Kite({}), cache, now=_at(NEXT, 9, 17))
@@ -314,9 +325,9 @@ async def test_retry_after_the_auction_grace_sells_at_ltp_and_stops_at_the_close
         == {"closed": [], "waiting": []}                                  # past EXIT_LATEST: carried
     summary = await eop.retry_waiting_exits(_Kite({"AAA": traded}), cache, now=_at(NEXT, 11, 0))
     trade = summary["closed"][0]
-    assert trade["reason"] == "CATCHUP_LTP" and trade["exit_price"] == round(20.3 * 0.9995, 4)
-    assert trade["after_open_rs"] == pytest.approx((20.3 - 20.4) * eop_shares(cache))
-    assert "[CATCHUP_LTP]" in eop.format_exit_telegram(summary)
+    assert trade["reason"] == "CATCHUP_BIDS" and trade["exit_price"] == 20.29
+    assert trade["after_open_rs"] == pytest.approx((20.29 - 20.4) * eop_shares(cache))
+    assert "[CATCHUP_BIDS]" in eop.format_exit_telegram(summary)
 
 
 def eop_shares(cache):

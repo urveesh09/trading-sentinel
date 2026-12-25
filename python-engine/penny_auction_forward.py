@@ -22,10 +22,11 @@ from config import settings
 
 IST = ZoneInfo("Asia/Kolkata")
 SMART = ("SMART_OPEN_CLOSE", "SMART_OPEN_MORNING")
-# [EDGE-ONE-SHADOW 2026-12-25] The one EDGE experiment: the V2 picks bought after the close, filled only
-# with shares that were really there. It starts its own Rs 25,000 book on its first entry, because the
-# earlier OVERNIGHT_V2/V3 rows were measured on wrong clocks (below). Those two arms take no new entries;
-# their open rows still exit and their record stays readable.
+# [EDGE-ONE-SHADOW 2026-12-25] The V2 picks bought after the close, filled only with shares that were really
+# there. Retired the same day, before it ever ran: the forward orders that could be filled lost money, so
+# ON_LIQUID (edge_overnight_paper) is the one shadow. PENNY_AUCTION_FORWARD_ENABLED is off, which stops new
+# entries of every arm; rows still open keep being priced until they close (``collect``). Switched on, it
+# starts its own Rs 25,000 book, because the OVERNIGHT_V2/V3 rows were measured on wrong clocks (below).
 SHADOW = "EDGE_SHADOW"
 SHADOW_DECLARED = "2026-12-25"
 ENTRY_ARMS = {SHADOW: "OVERNIGHT_V2"}          # arm -> the ranked pick list it buys from
@@ -53,7 +54,19 @@ logger = logging.getLogger(__name__)
 
 
 def enabled():
+    """New entries. Open rows are followed to their close either way."""
     return bool(settings.PENNY_AUCTION_FORWARD_ENABLED)
+
+
+def holds_anything(cache):
+    path = store_path(cache)
+    if not Path(path).exists():
+        return False
+    with closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=2.0)) as c:
+        try:
+            return any(r["status"] in OPEN_EXPOSURE for r in rows(c))
+        except sqlite3.OperationalError:              # a store without its tables holds nothing
+            return False
 
 
 def smart_entries_enabled():
@@ -462,7 +475,8 @@ def postclose_base_ok(q, at):
 
 async def collect(kite, phase, cache=None, now=None):
     """Bounded quote batch, calendar-gated by caller, never an order request."""
-    if not enabled():
+    cache = cache or settings.DB_PATH
+    if not enabled() and not holds_anything(cache):
         return {"status": "disabled"}
     if phase not in WINDOWS:
         raise ValueError("unknown forward phase")
@@ -470,7 +484,6 @@ async def collect(kite, phase, cache=None, now=None):
     start, end = WINDOWS[phase]
     if not start <= at.time() < end:
         return {"status": "outside_window"}
-    cache = cache or settings.DB_PATH
     day = at.date().isoformat()
     key = phase + ("_" + at.strftime("%H%M") if phase == "MORNING" else "")
     with store(cache) as c:

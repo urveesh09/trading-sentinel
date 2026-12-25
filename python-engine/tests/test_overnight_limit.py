@@ -6,6 +6,7 @@ import pytest
 
 import edge_overnight_paper as eop
 from penny_risk import calc_penny_costs
+from tests.test_edge_overnight_paper import match_auction
 from tests.test_edge_overnight_paper import NEXT, TODAY, _Kite, _at, _cache, _quote, entry_quotes  # noqa: F401
 
 @pytest.fixture(autouse=True)
@@ -139,6 +140,7 @@ async def test_a_filled_limit_is_sold_next_morning_from_the_limit_price(tmp_path
     clock = _Clock(_at(TODAY, 15, 21))
     at_limit = {"AAA": _poll_quote(20.0, ask=20.0, ask_qty=shares, volume=301000, at=clock.now.time())}
     await eop.work_limit_orders(_SeqKite([at_limit]), cache, clock=clock, sleep=clock.sleep)
+    await match_auction(cache, {"AAA": 20.6})
     await eop.run_overnight_exit(_Kite({"AAA": _quote(20.6, 20.8, 20.1, 20.3, 50000.0, NEXT)}), cache,
                                  now=_at(NEXT, 9, 17))
     with sqlite3.connect(eop.overnight_db_path(cache)) as conn:

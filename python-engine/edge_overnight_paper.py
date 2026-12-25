@@ -10,20 +10,24 @@ move overnight, while the runtime EDGE buys the following morning.
   ``scan_today`` ranks them on a temporary copy of recent history plus that bar.
   Each pick is bought on paper at LTP + ``ENTRY_SLIPPAGE_BPS``, capped by 1% of
   today's traded value and by own cash.
-* 09:17 IST (``run_overnight_exit``): every open position is sold at today's
-  opening-auction price (the quote's ``ohlc.open``) less ``EXIT_SLIPPAGE_BPS``.
-  A ticker with no trade today stays open and is retried the next session.
+* 09:17 IST (``run_overnight_exit``): every open position is sold the way it
+  could really be sold (``paper_sale``, since 2026-12-25): at today's opening
+  price less ``EXIT_SLIPPAGE_BPS`` for up to ``AUCTION_EXIT_SHARE`` of the
+  volume the auction matched (read at 09:13), the rest to the bids on display.
+  Without proof of the auction the whole lot goes to those bids. A ticker with
+  no trade today, or too few buyers, stays open and is retried. Until Dec 24
+  the whole lot was booked at the opening price; ``open_exit_net`` keeps that
+  figure on every later row.
 * Restart catch-up (``catch_up``, every 5 min in market hours): a missed exit
-  runs later the same session. Up to ``AUCTION_EXIT_LATEST`` it still uses the
-  opening-auction price; later it sells at the then-current LTP
-  (``CATCHUP_LTP``), never at an auction the process was not present for. A
-  missed entry is caught up only before ``ENTRY_LATEST`` (pre-close).
+  runs later the same session. It is credited the auction only when the 09:13
+  reading proves it, else it sells to the bids then on display
+  (``CATCHUP_BIDS``). A missed entry is caught up only before ``ENTRY_LATEST``
+  (pre-close).
 * Waiting-leg retry (``retry_waiting_exits``, from the same catch-up, audit
-  Oct 7 T1): after today's EXIT receipt, a position that had no trade at 09:17
-  is retried until ``EXIT_LATEST``. It sells at the open (``OPEN_RETRY``) while
-  inside the auction grace, else at LTP (``CATCHUP_LTP``). Each refusal keeps
-  its exact predicate (``no_quote``, ``no_open_price``, ``no_basis_price``,
-  ``no_trade_today`` with the quote's last trade time). Still untraded at
+  Oct 7 T1): after today's EXIT receipt, a position that could not be sold at
+  09:17 is retried by the same rule until ``EXIT_LATEST``. Each refusal keeps
+  its exact predicate (``no_quote``, ``no_open_price``, ``no_trade_today`` with
+  the quote's last trade time, ``bid_depth_short``). Still unsold at
   ``EXIT_LATEST`` means an explicit carry to the next session.
 * Telegram summaries are written to an outbox in the same transaction as the
   phase receipt and sent by ``flush_notices``, which marks a notice sent only
@@ -105,6 +109,10 @@ class OvernightShadow:
     # [ON-MO 2026-12-08] Optional: only picks whose kind starts with one of
     # these prefixes are admitted (a refused pick does not use a slot).
     kinds: Optional[tuple] = None
+    # [ON-LIQUID 2026-12-25] Optional: only stocks that traded at least this
+    # many rupees today by the 15:20 quote, from every ranked candidate
+    # (``liquid_picks``) instead of the book's top RANK_DEPTH.
+    min_value: Optional[float] = None
 
 
 # [O21-ON 2026-10-21] Declared before any scoring, from the book's own cost
@@ -163,7 +171,18 @@ OVERNIGHT_SHADOWS = (
                     "plain overnight filler (up >= 5%, upper half of the day's range, >= 2x the 20-day median "
                     "volume, night mean >= 0.1%); failed its sealed check under 50% winner denial",
                     night_min=0.001, entry_basis="official_close", hi_first=True, filler="F3"),
+    # [ON-LIQUID 2026-12-25] The one shadow that takes entries (owner's order).
+    # docs/research/penny/2026-12-25-edge-tradable/REPORT.md: the book's gain
+    # sits in stocks too thin to sell. At 15:15 prices with honest costs this
+    # rule made +25,230 (2024-01..2025-06) and +6,952 (2025-09..2026-12, last
+    # quarter -2,424). Those years are seen, so only its own nights count.
+    OvernightShadow("ON_LIQUID", 2, True, None,
+                    "the book's scan and refusals, only stocks that traded Rs 5 crore or more by 15:20, "
+                    "two equal halves",
+                    min_value=5e7),
 )
+LIQUID_SHADOW = "ON_LIQUID"
+OVERNIGHT_LIQUID_DECLARED = "2026-12-25"
 OVERNIGHT_V2_DECLARED = "2026-11-04"
 OVERNIGHT_V3_DECLARED = "2026-11-04"
 OVERNIGHT_LIMIT_DECLARED = "2026-12-08"
@@ -215,22 +234,37 @@ def capacity_exit(evidence: Optional[dict], quote: Optional[dict], shares: int) 
     if not _finite_positive(open_price) or not _finite_positive(volume):
         return None, "auction_evidence_incomplete"
     at_open = min(int(shares), int(AUCTION_EXIT_SHARE * float(volume)))
-    value, left = at_open * float(open_price) * (1 - EXIT_SLIPPAGE_BPS / 10000.0), int(shares) - at_open
-    if left:
-        depth = (quote or {}).get("depth")
-        bids = sorted(((float(level["price"]), int(level["quantity"])) for level in
-                       ((depth.get("buy") if isinstance(depth, dict) else None) or [])
-                       if isinstance(level, dict) and _finite_positive(level.get("price"))
-                       and _finite_positive(level.get("quantity"))), reverse=True)
-        for price, qty in bids:
-            take = min(qty, left)
-            value, left = value + take * price, left - take
-            if not left:
-                break
-        if left:
-            return None, "bid_depth_short"
+    rest = walk_bids(quote, int(shares) - at_open)
+    if rest is None:
+        return None, "bid_depth_short"
+    value = at_open * float(open_price) * (1 - EXIT_SLIPPAGE_BPS / 10000.0) + rest
     basis = "auction" if at_open == shares else "bids" if at_open == 0 else "auction+bids"
     return round(value / shares, 4), basis
+
+
+def walk_bids(quote: Optional[dict], shares: int) -> Optional[float]:
+    """Rupees for selling ``shares`` into the displayed bids, or None when they cannot take them all."""
+    depth = (quote or {}).get("depth")
+    bids = sorted(((float(level["price"]), int(level["quantity"])) for level in
+                   ((depth.get("buy") if isinstance(depth, dict) else None) or [])
+                   if isinstance(level, dict) and _finite_positive(level.get("price"))
+                   and _finite_positive(level.get("quantity"))), reverse=True)
+    value, left = 0.0, int(shares)
+    for price, qty in bids:
+        take = min(qty, left)
+        value, left = value + take * price, left - take
+    return None if left else value
+
+
+def paper_sale(evidence: Optional[dict], quote: Optional[dict], shares: int) -> tuple[Optional[float], str]:
+    """[ON-LIQUID 2026-12-25] (average price, basis) of the booked sale, (None, "bid_depth_short") when the
+    buyers on display cannot take it. Today's auction reading, when usable, proves what the open could take;
+    without it the whole lot goes to the bids and the basis says why (``bids:<reason>``)."""
+    price, basis = capacity_exit(evidence, quote, shares)
+    if price is not None:
+        return price, basis
+    value = walk_bids(quote, shares)
+    return (None, "bid_depth_short") if value is None else (round(value / shares, 4), f"bids:{basis}")
 
 
 def _price_exit(quote: dict, *, today: str, auction: bool, trade_date: str, ticker: str,
@@ -241,40 +275,33 @@ def _price_exit(quote: dict, *, today: str, auction: bool, trade_date: str, tick
     quote = quote or {}
     ohlc = quote.get("ohlc") or {}
     open_price = ohlc.get("open")
-    basis = open_price if auction else quote.get("last_price")
     stamp = str(quote.get("last_trade_time") or quote.get("timestamp") or "")
     refusal = ("no_quote" if not quote else "no_open_price" if not _finite_positive(open_price)
-               else "no_basis_price" if not _finite_positive(basis)
                else "no_trade_today" if not stamp.startswith(today) else None)
-    if refusal is not None:
-        return None, {"ticker": ticker, "trade_date": trade_date, "reason": refusal,
+    exit_price, basis = (None, "") if refusal else paper_sale(evidence, quote, shares)
+    if exit_price is None:
+        return None, {"ticker": ticker, "trade_date": trade_date, "reason": refusal or basis,
                       "last_trade_time": stamp[:19] or None}
-    exit_price = round(float(basis) * (1 - EXIT_SLIPPAGE_BPS / 10000.0), 4)
+
+    def net_at(price: float) -> float:
+        return round((price - entry_price) * shares
+                     - float(calc_penny_costs(entry_price, price, shares, is_intraday=False)), 4)
+
     costs = float(calc_penny_costs(entry_price, exit_price, shares, is_intraday=False))
-    net = round((exit_price - entry_price) * shares - costs, 4)
-    reason = ("CATCHUP_LTP" if not auction else "OPEN_DELAYED" if delayed
+    reason = ("CATCHUP_BIDS" if not auction and basis.startswith("bids") else "OPEN_DELAYED" if delayed
               else "OPEN_RETRY" if retry else "NEXT_OPEN")
     item = {"trade_date": trade_date, "ticker": ticker, "exit_open": float(open_price),
-            "exit_price": exit_price, "costs": round(costs, 4), "net_pnl": net, "reason": reason}
-    # [S23-S1 2026-10-23] The modelled exit is the open less 5 bp, but the
-    # exit runs at 09:17 and two Oct 23 entries showed ~3% displayed spreads.
-    # Record what selling into the quote's best bid would have paid, so the
-    # comparison can show how far the model sits above it. Measurement only.
+            "exit_price": exit_price, "costs": round(costs, 4), "net_pnl": net_at(exit_price), "reason": reason,
+            # The honest sale under the names it was measured by from Dec 8 to Dec 24, when it was not booked,
+            # and what the old booking (the whole lot at the open) would have shown.
+            "capacity_basis": basis, "capacity_exit_price": exit_price, "capacity_exit_net": net_at(exit_price),
+            "open_exit_net": net_at(round(float(open_price) * (1 - EXIT_SLIPPAGE_BPS / 10000.0), 4))}
+    if evidence and not evidence.get("reason") and _finite_positive(evidence.get("auction_volume")):
+        item["auction_volume"] = float(evidence["auction_volume"])
+    # [S23-S1 2026-10-23] What selling everything at the quote's best bid would have paid. Measurement only.
     bid = _best_bid(quote)
     if bid is not None:
-        bid_costs = float(calc_penny_costs(entry_price, bid, shares, is_intraday=False))
-        item["exit_bid"] = bid
-        item["exit_bid_net"] = round((bid - entry_price) * shares - bid_costs, 4)
-    # [ON-AUCTION] Measurement only: the booked exit is unchanged.
-    if auction:
-        cap_price, cap_basis = capacity_exit(evidence, quote, shares)
-        item["capacity_basis"] = cap_basis
-        if evidence and not evidence.get("reason") and _finite_positive(evidence.get("auction_volume")):
-            item["auction_volume"] = float(evidence["auction_volume"])
-        if cap_price is not None:
-            cap_costs = float(calc_penny_costs(entry_price, cap_price, shares, is_intraday=False))
-            item["capacity_exit_price"] = cap_price
-            item["capacity_exit_net"] = round((cap_price - entry_price) * shares - cap_costs, 4)
+        item["exit_bid"], item["exit_bid_net"] = bid, net_at(bid)
     # [OVERNIGHT-ATTRIBUTION 2026-10-06, date-checked 2026-10-07 T3] A quote's
     # ohlc.close is the PREVIOUS session's close. It is the entry day's close
     # only when the entry day is the session right before today; a missed
@@ -291,8 +318,7 @@ def _price_exit(quote: dict, *, today: str, auction: bool, trade_date: str, tick
         item["entry_day_close"] = float(prior_close)
         item["entry_vs_close_rs"] = round((float(prior_close) - entry_price) * shares, 4)
         item["overnight_rs"] = round((float(open_price) - float(prior_close)) * shares, 4)
-        if not auction:
-            item["after_open_rs"] = round((float(basis) - float(open_price)) * shares, 4)
+        item["after_open_rs"] = round((exit_price - float(open_price)) * shares, 4)
     return item, None
 # [ON-AUCTION 2026-12-08] Owner suggestion 3: prove the morning sell. NSE
 # pre-open: orders 09:00-09:08, matching by 09:12, continuous trading 09:15.
@@ -371,7 +397,10 @@ def _store(path: str):
                     conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} REAL")
             # [ON-AUCTION] The auction's matched volume and the exit at auction capacity.
             for column, kind in (("auction_volume", "REAL"), ("capacity_exit_price", "REAL"),
-                                 ("capacity_exit_net", "REAL"), ("capacity_basis", "TEXT")):
+                                 ("capacity_exit_net", "REAL"), ("capacity_basis", "TEXT"),
+                                 # [ON-LIQUID] The net had the whole lot sold at the open: set only on rows
+                                 # booked by ``paper_sale``. Older rows booked that figure as their net.
+                                 ("open_exit_net", "REAL")):
                 if column not in have:
                     conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {kind}")
         # [OV2 2026-11-04] The price a shadow's P&L used, its basis, and the
@@ -435,10 +464,12 @@ def shadows_enabled() -> bool:
 
 
 def shadow_entries_enabled(shadow: "OvernightShadow") -> bool:
-    """[OV3] ON_V3 has its own switch; every other shadow follows the shadows flag."""
-    if shadow.name == "ON_V3":
-        return bool(getattr(settings, "EDGE_OVERNIGHT_V3_SHADOW_ENABLED", True))
-    return True
+    """[ON-LIQUID] ON_LIQUID has its own switch. The older ones follow the shadows flag, ON_V3 also its own."""
+    if shadow.name == LIQUID_SHADOW:
+        return bool(settings.EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED)
+    if shadow.name == "ON_V3" and not getattr(settings, "EDGE_OVERNIGHT_V3_SHADOW_ENABLED", True):
+        return False
+    return shadows_enabled()
 
 
 def shadow_state(conn: sqlite3.Connection, variant: str, bankroll: float) -> dict:
@@ -565,7 +596,8 @@ def filler_picks(features: dict, exclude: set, depth: int = FILLER_DEPTH) -> lis
 
 def _shadow_entries(picks, fresh: dict, shadow_states: dict, *, today: str, decided: datetime,
                     late: Optional[dict], nights: Optional[dict] = None, features: Optional[dict] = None,
-                    fillers: Optional[list] = None, filler_fresh: Optional[dict] = None) -> dict:
+                    fillers: Optional[list] = None, filler_fresh: Optional[dict] = None,
+                    liquid: Optional[list] = None) -> dict:
     out = {}
     for shadow in OVERNIGHT_SHADOWS:
         state = shadow_states.get(shadow.name)
@@ -593,6 +625,8 @@ def _shadow_entries(picks, fresh: dict, shadow_states: dict, *, today: str, deci
                                      "kind": pick.signal_subtype})
             eligible = kept
         quotes, night_of = fresh, dict(nights or {})
+        if shadow.min_value is not None:
+            eligible = list(liquid or [])
         if shadow.hi_first:
             # [OV3] Stable: the scan's order is kept inside each group.
             eligible.sort(key=lambda p: not _at_hi20((features or {}).get(p.ticker)))
@@ -620,7 +654,19 @@ def _shadow_entries(picks, fresh: dict, shadow_states: dict, *, today: str, deci
                                 "cash_after": round(state["cash"], 4)}
             continue
         out[shadow.name] = {"opened": opened, "skipped": screened + skipped, "cash_after": round(cash, 4)}
+        if shadow.min_value is not None:
+            out[shadow.name]["shortlist"] = [p.ticker for p in eligible]
     return out
+
+
+def liquid_picks(scan: dict, bars_today: dict, equity: float, min_value: float) -> list:
+    """[ON-LIQUID] Every ranked candidate of the scan, not only the top RANK_DEPTH, that traded at least
+    ``min_value`` rupees today (LTP x volume of the quote the scan used), in the scan's order."""
+    from penny_edge_engine import rank_and_pick
+    ranked = rank_and_pick(scan["candidates"], scan["regime"], equity, max_positions=len(scan["candidates"]),
+                           min_strength=float(settings.PENNY_EDGE_MIN_STRENGTH))
+    return [p for p in ranked if p.ticker in bars_today
+            and bars_today[p.ticker][3] * bars_today[p.ticker][4] >= min_value]
 
 
 def _at_hi20(f: Optional[dict]) -> bool:
@@ -672,11 +718,11 @@ def _close_shadow_items(conn: sqlite3.Connection, today: str, closed: list[dict]
             "UPDATE edge_overnight_shadow_trades SET status='CLOSED', exit_date=?, exit_open=?, exit_price=?, "
             "costs=?, net_pnl=?, exit_reason=?, entry_day_close=?, exit_bid=?, exit_bid_net=?, "
             "pnl_entry_price=?, entry_basis=?, auction_volume=?, capacity_exit_price=?, capacity_exit_net=?, "
-            "capacity_basis=? WHERE variant=? AND trade_date=? AND ticker=? AND status='OPEN'",
+            "capacity_basis=?, open_exit_net=? WHERE variant=? AND trade_date=? AND ticker=? AND status='OPEN'",
             (today, c["exit_open"], c["exit_price"], c["costs"], c["net_pnl"], c["reason"],
              c.get("entry_day_close"), c.get("exit_bid"), c.get("exit_bid_net"),
              c.get("pnl_entry_price"), c.get("entry_basis"), c.get("auction_volume"), c.get("capacity_exit_price"),
-             c.get("capacity_exit_net"), c.get("capacity_basis"),
+             c.get("capacity_exit_net"), c.get("capacity_basis"), c.get("open_exit_net"),
              c["variant"], c["trade_date"], c["ticker"]))
 
 
@@ -1159,9 +1205,8 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
         if previous is not None:
             return {**previous, "repeat": True}
         state = book_state(conn, float(settings.EDGE_OVERNIGHT_PAPER_BANKROLL))
-        shadow_states = ({shadow.name: shadow_state(conn, shadow.name, float(settings.EDGE_OVERNIGHT_PAPER_BANKROLL))
-                          for shadow in OVERNIGHT_SHADOWS if shadow_entries_enabled(shadow)}
-                         if shadows_enabled() else {})
+        shadow_states = {shadow.name: shadow_state(conn, shadow.name, float(settings.EDGE_OVERNIGHT_PAPER_BANKROLL))
+                         for shadow in OVERNIGHT_SHADOWS if shadow_entries_enabled(shadow)}
 
     tickers = universe_from_cache(db_path)
     try:
@@ -1187,9 +1232,18 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
     finally:
         os.remove(scan_path)
 
+    # [ON-LIQUID] The shadow's own ranked list. Both shortlists are re-quoted in one request: the shadow
+    # adds no wait before the book decides.
+    liquid = []
+    if LIQUID_SHADOW in shadow_states:
+        try:
+            liquid = liquid_picks(scan, bars_today, shadow_states[LIQUID_SHADOW]["equity"],
+                                  next(s.min_value for s in OVERNIGHT_SHADOWS if s.name == LIQUID_SHADOW))
+        except Exception as exc:                      # noqa: BLE001 - a shadow's input never blocks the book
+            logger.warning("edge_overnight_liquid_inputs_failed error=%s", type(exc).__name__)
     # The scan takes minutes; price and refuse on a fresh quote of the shortlist.
     try:
-        fresh = await _quotes(kite, [pick.ticker for pick in scan["positions"]])
+        fresh = await _quotes(kite, list(dict.fromkeys(pick.ticker for pick in [*scan["positions"], *liquid])))
     except Exception as exc:                          # noqa: BLE001 - a failed refresh refuses, never stale fills
         logger.warning("edge_overnight_entry_requote_failed error=%s", type(exc).__name__)
         fresh = {}
@@ -1224,7 +1278,8 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
                                    decided=decided, late=late)
     nights = None
     from penny_auction_forward import enabled as auction_shadow_enabled
-    if auction_shadow_enabled() or (shadow_states and any(s.night_min is not None for s in OVERNIGHT_SHADOWS)):
+    if (auction_shadow_enabled() or settings.EDGE_OVERNIGHT_EXECUTION_EVIDENCE_ENABLED       # both record them
+            or any(s.night_min is not None and s.name in shadow_states for s in OVERNIGHT_SHADOWS)):
         ranked = [pick.ticker for pick in scan["positions"]]
         opens = {t: ((fresh.get(t) or quotes.get(t) or {}).get("ohlc") or {}).get("open") for t in ranked}
         try:
@@ -1232,7 +1287,8 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
         except Exception as exc:                      # noqa: BLE001 - a shadow's input never blocks the book
             logger.warning("edge_overnight_night_means_failed error=%s", type(exc).__name__)
     shadows = _shadow_entries(scan["positions"], fresh, shadow_states, today=today, decided=decided, late=late,
-                              nights=nights, features=features, fillers=fillers, filler_fresh=filler_fresh)
+                              nights=nights, features=features, fillers=fillers, filler_fresh=filler_fresh,
+                              liquid=liquid)
 
     # Optional evidence only: archive inputs already known at this decision.
     # Its failure cannot change admissions or block the existing paper book.
@@ -1263,6 +1319,10 @@ async def run_overnight_entry(kite, db_path: Optional[str] = None, now: Optional
         summary["shadows"] = {name: {"opened": [{"ticker": o["ticker"], "shares": o["shares"],
                                                  "entry_price": o["entry_price"]} for o in result["opened"]],
                                      "skipped": len(result["skipped"]), "cash_after": result["cash_after"],
+                                     **({"shortlist": result["shortlist"],
+                                         "refused": [{"ticker": s["ticker"], "reason": s["reason"]}
+                                                     for s in result["skipped"]]}
+                                        if "shortlist" in result else {}),
                                      **({"pending_limits": [{"ticker": o["ticker"], "shares": o["shares"],
                                                              "limit_price": o["limit_price"]}
                                                             for o in result["pending"]]}
@@ -1521,7 +1581,7 @@ async def record_auction_evidence(kite, db_path: Optional[str] = None, now: Opti
 
 
 async def run_overnight_exit(kite, db_path: Optional[str] = None, now: Optional[datetime] = None) -> dict:
-    """09:17 IST: sell every earlier-session paper position at today's opening auction."""
+    """09:17 IST: sell every earlier-session paper position (``paper_sale``)."""
     db_path = db_path or settings.DB_PATH
     now = now or datetime.now(IST)
     today = now.date().isoformat()
@@ -1760,14 +1820,17 @@ def overnight_shadow_comparison(db_path: Optional[str] = None) -> dict:
     """[O21-ON] Each shadow against the book on the same nights (since the
     first shadow entry). Paper and research only: nothing here is a fill."""
     store = overnight_db_path(db_path or settings.DB_PATH)
-    out = {"declared": OVERNIGHT_SHADOWS_DECLARED, "enabled": shadows_enabled(), "since": None,
+    entering = [s.name for s in OVERNIGHT_SHADOWS if shadow_entries_enabled(s)]
+    out = {"declared": OVERNIGHT_SHADOWS_DECLARED, "enabled": bool(entering), "entering": entering, "since": None,
            "book": None, "shadows": [], "research_only": True,
            "notes": ["Same picks, quotes and decision time at entry and the same exit quotes as the book; "
                      "each shadow has its own cash.",
                      "Declared before scoring; compare only on the nights since the first shadow entry.",
                      "[S23-S1] ON_TIGHT_SPREAD limits the fill premium over LTP, not the displayed bid-ask "
                      "spread; realism.entry_spread_pct is the displayed spread. realism.exit_at_bid and "
-                     "entry_at_close are counterfactuals on the same trades, for measurement only."]}
+                     "entry_at_close are counterfactuals on the same trades, for measurement only.",
+                     "[ON-LIQUID] A row with open_exit_net was booked at what the auction and the bids could take; "
+                     "a row without it booked the whole lot at the open."]}
     from overnight_execution_evidence import summary as execution_evidence_summary
     out['execution_evidence'] = execution_evidence_summary(
         db_path or settings.DB_PATH, ticket=float(settings.EDGE_OVERNIGHT_PAPER_BANKROLL) / 2)
@@ -1824,12 +1887,12 @@ def _close_items(conn: sqlite3.Connection, today: str, closed: list[dict]) -> No
         conn.execute(
             "UPDATE edge_overnight_paper_trades SET status='CLOSED', exit_date=?, exit_open=?, exit_price=?, "
             "costs=?, net_pnl=?, exit_reason=?, entry_day_close=?, exit_bid=?, exit_bid_net=?, auction_volume=?, "
-            "capacity_exit_price=?, capacity_exit_net=?, capacity_basis=? "
+            "capacity_exit_price=?, capacity_exit_net=?, capacity_basis=?, open_exit_net=? "
             "WHERE trade_date=? AND ticker=? AND status='OPEN'",
             (today, c["exit_open"], c["exit_price"], c["costs"], c["net_pnl"], c["reason"],
              c.get("entry_day_close"), c.get("exit_bid"), c.get("exit_bid_net"), c.get("auction_volume"),
              c.get("capacity_exit_price"), c.get("capacity_exit_net"), c.get("capacity_basis"),
-             c["trade_date"], c["ticker"]))
+             c.get("open_exit_net"), c["trade_date"], c["ticker"]))
 
 
 def _exit_summary(conn: sqlite3.Connection, today: str, phase: str, closed: list, waiting: list) -> dict:
@@ -1863,24 +1926,16 @@ def format_exit_telegram(summary: dict) -> str:
         if "overnight_rs" in c:
             line += (f" (15:20 entry vs close Rs {c['entry_vs_close_rs']:+,.2f}, "
                      f"overnight close->open Rs {c['overnight_rs']:+,.2f}")
-            if "after_open_rs" in c:
-                line += f", open->sale Rs {c['after_open_rs']:+,.2f}"
-            line += ")"
+            line += f", open->sale Rs {c['after_open_rs']:+,.2f})"
         lines.append(line)
-    sized = [c for c in summary["closed"] if c.get("auction_volume") is not None]
-    if sized:
-        proven = [c for c in sized if c.get("capacity_exit_net") is not None]
-        inside = sum(c.get("capacity_basis") == "auction" for c in sized)
-        line = f"  auction check: {inside} of {len(sized)} sold inside 10% of the auction volume"
-        if proven:
-            line += (f"; at that capacity Rs {sum(c['capacity_exit_net'] for c in proven):+,.2f} "
-                     f"vs booked Rs {sum(c['net_pnl'] for c in proven):+,.2f} on {len(proven)}")
-        if len(proven) < len(sized):
-            line += f"; {len(sized) - len(proven)} not priceable (bid depth short)"
-        lines.append(line)
-    elif any(c.get("capacity_basis") for c in summary["closed"]):
-        lines.append("  auction check: no usable 09:12-09:15 auction evidence today")
+    if summary["closed"]:
+        whole = sum(c["capacity_basis"] == "auction" for c in summary["closed"])
+        lines.append(f"  {whole} of {len(summary['closed'])} fully sold in the opening auction"
+                     + ("" if whole == len(summary["closed"]) else ", the rest to the buyers after it"))
+        if any(c["capacity_basis"].startswith("bids:") for c in summary["closed"]):
+            lines.append("  WARNING: the 09:13 auction reading is missing for some of these")
     if summary["waiting"]:
-        lines.append("  still held, retried until 15:20: "
-                     + ", ".join(f"{w['ticker']} ({w['reason']})" for w in summary["waiting"]))
+        lines.append("  still held, retried until 15:20: " + ", ".join(
+            f"{w['ticker']} ({'too few buyers' if w['reason'] == 'bid_depth_short' else w['reason']})"
+            for w in summary["waiting"]))
     return "\n".join(lines)

@@ -1217,9 +1217,8 @@ def register_penny_scheduler_jobs(scheduler):
 
     # [PENNY-AUCTION] Independent funded paper comparison. Each invocation
     # checks the trading calendar and its own receipt window before any quote.
+    # [ON-LIQUID 2026-12-25] Switched off, it still prices the rows left open (``collect`` decides).
     async def _run_penny_auction_forward_safe(phase: str):
-        if not settings.PENNY_AUCTION_FORWARD_ENABLED:
-            return
         today = datetime.now(IST).date()
         if not await _main.is_trading_day(today, settings.DB_PATH):
             return
