@@ -1,3 +1,7 @@
+## Teacher Execution | Holiday calendar | 25 December 2026
+
+Branch claude/teacher-holidays on e95096ad. On NSE and BSE holidays of 2026 and 2027 the Teacher programs leave Zerodha alone (teacher_calendar.py). See the system guide for behavior and the active plan for the sources and the open point about the engine's own list.
+
 ## Teacher Execution | Extra NIFTY lot on paper | 25 December 2026
 
 Branch claude/teacher-extra-lot-paper on 005275f8. The evening check keeps one more NIFTY lot beside its replay, on paper only, from 28 December (teacher_extra.py). The live trader is not changed. The owner calls the strategy pinnacle_g_stretch3_sensex_guardian Start_I. See the system guide for behavior and the active plan for evidence, limits and the bar for 2 January.

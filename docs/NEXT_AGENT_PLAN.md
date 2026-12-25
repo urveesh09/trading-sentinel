@@ -1,3 +1,17 @@
+## Teacher Execution holiday calendar | 25 December 2026
+
+Problem. The trader knew weekends but no holidays. On Christmas it opened a Zerodha session at 08:55 and then retried a dead login every 15 s: about 1,200 journal lines and 33 warnings to the group by 10:45. The owner's order: a calendar of the NIFTY and SENSEX holidays, for next year too, released and restarted today.
+
+Files. teacher_calendar (new), teacher_trader, teacher_userclient, teacher_daycheck, tests/test_teacher_calendar.py. No table, no setting, no trading rule. Base e95096ad, branch claude/teacher-holidays.
+
+Source. 2027 from the NSE circulars FAOP78112 and CMTR78111 and BSE notice 20261222-8 (22 December 2026). NSE's own site did not answer; the dates were read through Zerodha's holiday page (both exchanges) and three reports, all the same.
+
+Acceptance. No Zerodha request on a closed day, one message, trading days unchanged. A session left open from the day before ends.
+
+Rollout. GitHub, pull in Production, new start of the Teacher Reader and Teacher Trader tasks. The containers do not use these files. Rollback: check out e95096ad and start both tasks again.
+
+Open, not part of this change. The engine's own list ends with 2026 and its saved holidays too, so it takes 26 January 2027 for a trading day. It needs the 2027 dates in market_calendar, in the gateway's fallback list and in the saved holidays before that day.
+
 ## Teacher Execution extra NIFTY lot on paper | 25 December 2026
 
 Problem. The owner wants to know on new days whether one more NIFTY lot (a fourth one at most) pays, before any money goes into it. The strategy pinnacle_g_stretch3_sensex_guardian is called Start_I by the owner from now on; its name in the code and settings does not change. Base 005275f8, branch claude/teacher-extra-lot-paper. Files: teacher_extra (new), teacher_daycheck, tests/test_teacher_extra.py. No new table, no setting, no change in the trader, the reader or any order.

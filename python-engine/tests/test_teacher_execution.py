@@ -872,7 +872,8 @@ def test_wing_has_no_broker_imports():
     allowed = {"teacher_parser.py": std,
                "teacher_observer.py": std | {"teacher_parser"},
                "teacher_telegram.py": std | {"teacher_parser", "teacher_observer", "httpx"},
-               "teacher_userclient.py": std | {"teacher_observer", "teacher_telegram", "httpx", "telethon",
+               "teacher_calendar.py": {"__future__", "datetime", "typing"},              # dates only, so the reader may use it
+               "teacher_userclient.py": std | {"teacher_observer", "teacher_telegram", "teacher_calendar", "httpx", "telethon",
                                                "msvcrt", "fcntl"}}
     for name, ok in allowed.items():
         tree = ast.parse(open(os.path.join(here, name), encoding="utf-8").read())
