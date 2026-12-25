@@ -1,6 +1,6 @@
 <!-- CQ01 -->
 
-- [x] Penny messages (25 Dec): built in Dev, branch claude/penny-streamline. 12 new tests. Full engine suite in parallel parts: every test passes except test_scanner_tick_proceeds_in_hours when it runs after test_operator_status on a market holiday; the original code 005275f8 fails the same way. Two timing tests failed only while six parts ran at once and pass alone. Not pushed.
+- [x] Penny messages (25 Dec): built in Dev, branch claude/penny-streamline. 11 new tests. Full engine suite in parallel parts: every test passes except test_scanner_tick_proceeds_in_hours when it runs after test_operator_status on a market holiday; the original code 005275f8 fails the same way. Two timing tests failed only while six parts ran at once and pass alone. Not pushed.
 - [ ] After the release read the 10:00 and 15:30 messages once.
 - [x] Penny one strategy, one shadow (25 Dec): built in Dev, branch claude/penny-streamline. 12 new tests; the old books' own tests still pass with their switch on. Not pushed.
 - [ ] Release outside market hours with Smart V1 and V2 flat (they were on 24 December). Next morning check that the 11 open legs of the older overnight shadows closed, and that the log has no penny_scan_complete lines.

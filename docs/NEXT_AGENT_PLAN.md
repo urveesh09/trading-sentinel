@@ -8,7 +8,9 @@ Acceptance. Each fault has a test that fails on the old code. No open position i
 
 Rollout. GitHub, outside market hours, normal engine restart. Rollback: each switch in config.py by itself, or the previous commit; no stored data is changed or migrated.
 
-Remaining. Strategy discussion with the owner (which rules the main book should have, and what the shadow must show before it may replace it).
+Status 25 December. All four slices are built and committed in Dev (5aa42091, 37b543d1, 1f6b4812, eba0a25a); not pushed, not deployed.
+
+Remaining. Strategy discussion with the owner (which rules the main book should have, and what the shadow must show before it may replace it). Evidence for it: the strategy made 0.34% a trade before charges of 0.43% on a Rs 7,700 ticket (128 trades, net -636). Bought after the close, the V2 picks that could really be bought lost money (19 orders, net -1,275). Bought at 15:20 they made +0.25% a trade against +0.13% for the strategy on the same 29 nights (t 0.5): not proven, and about 1,000 trades would be needed to prove a gain of that size.
 
 ## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
 
