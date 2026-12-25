@@ -1,3 +1,7 @@
+## Teacher Execution | Extra NIFTY lot on paper | 25 December 2026
+
+Branch claude/teacher-extra-lot-paper on 005275f8. The evening check keeps one more NIFTY lot beside its replay, on paper only, from 28 December (teacher_extra.py). The live trader is not changed. The owner calls the strategy pinnacle_g_stretch3_sensex_guardian Start_I. See the system guide for behavior and the active plan for evidence, limits and the bar for 2 January.
+
 ## Teacher Execution | Session close, free cash, lots after a loss | 24 December 2026
 
 Branch claude/teacher-close-cash-lots on 3c02aee8. The session close no longer waits without a limit, the free cash includes the day's booked loss, and two lots are allowed right after a loss when open interest and the index favour the call (TE_LOSS_TWO). The day limit stays at 5,000 by the owner's decision. See the system guide for behavior and the active plan for evidence and limits.

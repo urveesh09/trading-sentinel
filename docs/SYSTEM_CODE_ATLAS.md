@@ -3022,13 +3022,23 @@ Engine dependencies: `teacher_kite`, `teacher_trade`
 
 ## `python-engine/teacher_daycheck.py`
 
-Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result. A separate program t
+Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result. From 28 Dec 2026 the
 
-Top-level declarations: `read_only` (line 55), `Day` (line 63), `load_day` (line 74), `archive_ready` (line 123), `records` (line 130), `ListedOptions` (line 149), `Feed` (line 172), `SilentBot` (line 184), `day_rules` (line 198), `replay` (line 203), `compare` (line 297), `paper_result` (line 334), `paper_lines` (line 341), `like_for_like` (line 366), `message` (line 374), `results` (line 409), `check_day` (line 417), `save` (line 435), `busy` (line 443), `run` (line 447), `tell` (line 486), `quiet_priority` (line 500), `main` (line 509)
+Top-level declarations: `read_only` (line 60), `Day` (line 68), `load_day` (line 79), `archive_ready` (line 128), `records` (line 135), `ListedOptions` (line 154), `Feed` (line 177), `SilentBot` (line 189), `day_rules` (line 203), `replay` (line 208), `compare` (line 314), `paper_result` (line 351), `paper_lines` (line 358), `extra_lines` (line 386), `like_for_like` (line 412), `message` (line 420), `results` (line 455), `check_day` (line 463), `save` (line 484), `busy` (line 492), `run` (line 496), `tell` (line 535), `quiet_priority` (line 549), `main` (line 558)
 
-Engine dependencies: `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
+Engine dependencies: `teacher_extra`, `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
 
 Related tests: `python-engine/tests/test_teacher_daycheck.py`
+
+## `python-engine/teacher_extra.py`
+
+Teacher Execution: the extra lot of the strategy the owner calls Start_I. ON PAPER ONLY (owner, 25 Dec 2026). One more NIFTY lot on top of the 1, 2 or 3 the trader buys. The evening's replay (teacher_daycheck) keeps it beside its own trades: what it would have paid, sold at and earned after charges. The live trader does not use this file, no order knows about it, and nothing here changes the replay's trades, money or comparison. * Added when the option is fast for how close its first target is: the root mean square of its last price's one-second moves over the last 60 s is above SPEED (0.1034) of T1 minus the buy price. * Left out when NIFTY moved more than RUN (50) points the option's way o
+
+Top-level declarations: `second` (line 37), `beyond` (line 42), `Prices` (line 59), `ExtraLot` (line 102), `ExtraLots` (line 152)
+
+Engine dependencies: `teacher_broker`, `teacher_oi`, `teacher_trade`
+
+Related tests: `python-engine/tests/test_teacher_extra.py`
 
 ## `python-engine/teacher_kite.py`
 

@@ -8,6 +8,9 @@ what the time and the orders at Zerodha cost.
 An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
 not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result.
 
+From 28 Dec 2026 the first replay also keeps the extra NIFTY lot of Start_I on paper beside its trades
+(teacher_extra.py). It changes nothing in the replay, and no real order knows about it.
+
 A separate program that only reads: the trader's and the reader's databases are opened read only, the ticks are
 the recorder's checked archive, nothing is sent to Zerodha, and it does not run in market hours. It writes
 data/teacher_daycheck/<day>.json and, with --notify, one short message to the Teacher group.
@@ -39,9 +42,10 @@ from typing import Optional
 import teacher_observer as to
 import teacher_telegram as tt
 import teacher_trader as tr
+from teacher_extra import ExtraLots
 from teacher_kite import Instruments, decode_quote
 from teacher_oi import INDEX_TOKEN
-from teacher_trade import ACTIVE, IST, Quote, TradeRules
+from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, Quote, TradeRules
 from teacher_trader import LEDGER_DB, TRADER_DB, contract_from_json, money
 
 OUT = tr.DATA / "teacher_daycheck"
@@ -50,6 +54,7 @@ BUSY = (time(8, 30), time(15, 50))            # never on a trading day between t
 START_CASH = Decimal(25000)                   # when the day's log does not say what was free
 PRESS = re.compile(r"^button ([xkcod]) pressed by (.+) \(Telegram id \d+\)$")
 SAME_EXIT_SEC = 30                            # exits further apart than this went differently, not slower
+EXTRA_FROM = date(2026, 12, 28)               # the extra lot's paper trial starts here (the owner's choice of 25 Dec 2026)
 
 
 def read_only(path: Path) -> sqlite3.Connection:
@@ -200,9 +205,11 @@ def day_rules(d: Day, setting=tt.read_setting) -> TradeRules:
     return TradeRules.from_env(lambda name: d.strategy if name == "TE_STRATEGY" else setting(name))
 
 
-async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks=None, paper_side: bool = False) -> dict:
+async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks=None, paper_side: bool = False,
+                 extra: Optional[ExtraLots] = None) -> dict:
     """The day through the trader's own code. {call id: {...}} of what it bought, and the rest with the reason.
-    paper_side: only the indices that are on paper only that day, with their own START_CASH."""
+    paper_side: only the indices that are on paper only that day, with their own START_CASH.
+    extra: follows the NIFTY trades with the paper extra lot; it only looks."""
     get = lambda name: {"TE_MODE": "paper", "TE_STRATEGY": d.strategy}.get(name) or setting(name)
     rules = dataclasses.replace(day_rules(d, setting), paper_side=paper_side)
     cash = START_CASH if paper_side else d.cash
@@ -248,14 +255,19 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
                     clock.now = max(clock.now, due)
                     observer.process(events.pop(0))
                     await trader.poll_ledger()
+                    if extra is not None:
+                        extra.after(trader, None, None)
                 else:
                     clock.now = max(clock.now, seconds)
                     seconds += timedelta(seconds=1)
                     await press()
                     await trader.clock_tick()
+                    if extra is not None:
+                        extra.after(trader, None, None)
 
         epoch = int(start.timestamp()) * 10**9
         used = 0
+        nifty = {INDEX_TOKEN["NIFTY"]} | {r["token"] for r in options.rows_ if r["underlying"] == "NIFTY"}
         for ns, token, packet in ticks if ticks is not None else records(folder, options.tokens(d.day)):
             at = start + timedelta(microseconds=(ns - epoch) // 1000)
             if at < clock.now - timedelta(minutes=1) and at < start + timedelta(hours=8, minutes=55):
@@ -266,15 +278,20 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
                 continue
             used += 1
             clock.now = max(clock.now, at)
-            if len(packet) >= 184 and any(lv.contract.token == token and (lv.trade.state in ACTIVE or lv.room is not None)
-                                          or lv.fix is not None for lv in trader.live.values()):
+            ours = len(packet) >= 184 and any(lv.contract.token == token and (lv.trade.state in ACTIVE or lv.room is not None)
+                                              or lv.fix is not None for lv in trader.live.values())
+            if ours:
                 _, q = decode_quote(packet, clock.now)
             else:                             # only its price and open interest are looked at
                 ltp = int.from_bytes(packet[4:8], "big")
                 q = Quote(clock.now, Decimal(ltp) / 100 if ltp else None, None, None,
                           int.from_bytes(packet[48:52], "big") if len(packet) >= 184 else None)
             feed.latest[token] = q
+            if extra is not None and token in nifty:
+                extra.note(token, clock.now, q.ltp)
             await trader.on_quote(token, q)
+            if extra is not None and ours:
+                extra.after(trader, token, q)
         await until(last)
         rows = {}
         for key, lv in trader.live.items():
@@ -363,6 +380,35 @@ def paper_lines(res: dict, earlier: list) -> list:
     return lines
 
 
+LEFT_OUT = {"ran": "NIFTY had already run {run:.0f} points", "money": "not enough money", "offers": "too few units on offer"}
+
+
+def extra_lines(res: dict, earlier: list) -> list:
+    """The paper extra lot of the day and since the trial began, for the evening's message."""
+    x = res.get("extra")
+    if x is None:
+        return []
+    if x.get("failed"):
+        return [f"🧪 Extra lot on paper: today's result could not be made ({x['failed'].partition(':')[0]})."]
+    ended = lambda rows: [r for r in rows if r["added"] and r["net"] is not None]
+    text = lambda rows: (f"{len(rows)} trade{'s' if len(rows) != 1 else ''}, {sum(Decimal(r['net']) > 0 for r in rows)} won, "
+                         f"{money(sum((Decimal(r['net']) for r in rows), Decimal(0)))}.")
+    rows = x["trades"]
+    lines = [f"🧪 Extra lot on paper (no real money): {text(ended(rows))}" if ended(rows) else
+             f"🧪 Extra lot on paper: not used today ({len(rows)} NIFTY trade{'s' if len(rows) != 1 else ''})."]
+    for r in rows:
+        name = f"• {r['what']}, on top of {r['normal_lots']} lot{'s' if r['normal_lots'] != 1 else ''}"
+        if r["added"]:
+            lines.append(f"{name}: " + ("still open." if r["net"] is None else f"{money(Decimal(r['net']))}."))
+        elif r["why"] in LEFT_OUT:
+            lines.append(f"{name}: left out, {LEFT_OUT[r['why']].format(run=Decimal(r['run'] or 0))}.")
+    before = [e for e in earlier if "trades" in e.get("extra", {}) and not e["extra"].get("failed")]
+    if before:
+        since = min(date.fromisoformat(e["day"]) for e in before)
+        lines.append(f"Extra lot since {since:%d %b}: {text(ended([r for e in before for r in e['extra']['trades']] + rows))}")
+    return lines
+
+
 def like_for_like(results: list) -> dict:
     """What buying and selling cost against the replay's prices, on trades that both sides sold at the same time."""
     rows = [x for res in results for x in res["rows"] if x.get("same_exit")]
@@ -402,7 +448,7 @@ def message(res: dict, earlier: list) -> str:
             lines.append(f"Since {since:%d %b}: {every['trades']} like-for-like trades, {costs(every)}.")
     if res["trouble"]:
         lines.append(f"⚠️ The replay had {len(res['trouble'])} errors: treat its numbers with care.")
-    return "\n".join(lines + paper_lines(res, earlier))
+    return "\n".join(lines + paper_lines(res, earlier) + extra_lines(res, earlier))
 
 
 # =============================================================================== running
@@ -416,8 +462,11 @@ def results() -> list:
 
 def check_day(d: Day, folder: Path) -> dict:
     began = _time.monotonic()
+    extra = ExtraLots() if d.strategy == SENSEX_GUARDIAN and d.day >= EXTRA_FROM else None
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        res = compare(d, asyncio.run(replay(d, folder, Path(tmp))))
+        res = compare(d, asyncio.run(replay(d, folder, Path(tmp), extra=extra)))
+    if extra is not None:
+        res["extra"] = extra.result()
     indices = day_rules(d).for_day(d.day).paper_only
     if indices:
         try:                                  # (a failure here never costs the day its real comparison)

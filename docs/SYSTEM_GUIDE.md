@@ -1,3 +1,10 @@
+## Teacher Execution extra NIFTY lot on paper | 25 December 2026
+
+- **What it is.** From 28 December the evening check (teacher_daycheck, weekdays 17:30) keeps one more NIFTY lot beside the trades of its replay, on paper only (teacher_extra.py). It is tried with pinnacle_g_stretch3_sensex_guardian, which the owner calls Start_I. The live trader does not import it and no order, stop, lot count or limit changes.
+- **When it is added.** On top of the 1, 2 or 3 lots the replay buys, when the option is fast for how close its first target is: the root mean square of its one-second moves over the last 60 s is above 0.1034 of T1 less the buy price. It is left out when NIFTY moved more than 50 points the option's way in the last 600 whole seconds (no such check before 09:25:01), when the offers inside the buy limit do not cover all lots, or when the money does not. A profit of the day is not counted as money, as at Zerodha. The 50 point rule never touches the normal lots.
+- **What it pays and costs.** It is bought at the offers after the normal lots and sold at the bids after them, and carries only the charges it adds. It is sold with the trade; once the bid was 4 over the average buy price, a price back at 2 over it sells this lot alone, with the charges of its own order.
+- **Where it is seen.** The evening message has its result of the day, the fast trades it was left out of with the reason, and the total since the first day. The day's file has every NIFTY trade with the speed, distance, index move and whether the last trade had lost. An error in it ends the paper lot for that day and is said; the comparison of the real trades is made as before.
+
 ## Partner lot promise: never more than 2 lots | 25 December 2026
 
 Owner's order. partner_lot_promise, called by partner_watch (kind LOTS). Messages only: no order is placed, changed or blocked.
