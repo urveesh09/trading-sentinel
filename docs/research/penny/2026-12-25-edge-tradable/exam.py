@@ -31,4 +31,4 @@ def t2():
     te['score']=md.predict(te[F]); te['k']='ML'; te['adj']=te.score; print('rank corr with result',round(te.score.corr(te.night,method='spearman'),3)); te['dec']=pd.qcut(te.score,10,labels=False); print((100*te.groupby('dec').night.mean()).round(2).to_dict())
     q=te.sort_values(['si','score'],ascending=[True,False],kind='mergesort'); show(run(q,2,5*CR),0,'LEARNED top 2 each night'); show(run(q[q.score>=.0055],2,5*CR),0,'LEARNED, only when gain > costs'); show(run(q,2,5*CR,bank=100000.),0,'LEARNED, wallet 1 lakh')
     z=[run(q,2,5*CR,'random',seed=i).net.sum() for i in range(5)]; print('random heavily traded stocks: mean',round(np.mean(z))); print('importance',dict(sorted(zip(F,md.feature_importances_),key=lambda x:-x[1])[:8]))
-{'t1':t1,'t2':t2}[sys.argv[1]](); print('seconds',round(time.time()-t0))
+if __name__=="__main__": {"t1":t1,'t2':t2}[sys.argv[1]](); print('seconds',round(time.time()-t0))

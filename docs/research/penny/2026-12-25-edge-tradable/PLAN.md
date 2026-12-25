@@ -26,3 +26,13 @@ traded value with measured costs. Regime is neutral there (no proxy series).
 LightGBM on every heavily traded band stock (not only EDGE signals), trained on Yahoo to 2025-06-30, scored once on 2025-09-19..2026-12-23.
 **Pass:** net > 0, net without best 5 > 0, beats the T1 rule on the same window (+6,688) and random heavily traded stocks. One configuration, no tuning afterwards.
 A pass means "worth a paper shadow", never a promise of profit.
+
+## Amendment A1 (written after T1/T2 were scored, before any 15:15 price was read)
+Scores so far: T1 fails its own worst-fall limit (9,087 and 6,485 against 6,250) and passes every other check in both windows (+87,384, +61,083).
+T2 passes (+43,383, 14 of 16 months), but about half of it is gold and silver funds, Nov and Dec 2026 lose, and both tests buy near the official
+close using the finished daily bar. A real order decides and pays at 15:15-15:20.
+**A1 test:** Yahoo hourly bars (public). For each heavily traded stock and day, rebuild the bar as it stood at 15:15 (open, high, low, volume so far, last price),
+recompute the features, choose, pay the 15:15 price + 0.15%, sell at the next official open - 0.05%. Funds (ETFs) are excluded by instrument name.
+Same model, same training data, two tickets, fixed Rs 25,000. Window 2025-09-19..2026-12-23. The EDGE rule (Rs 5 crore so far by 15:15) and random
+picks are scored on the same prices.
+**Pass:** net > 0, net without best 5 > 0, both halves > 0, t by night > 2, beats the EDGE rule. Nov-Dec 2026 is reported separately.
