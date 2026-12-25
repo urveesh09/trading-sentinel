@@ -1,3 +1,13 @@
+## Partner lot promise: never more than 2 lots | 25 December 2026
+
+Owner's order. partner_lot_promise, called by partner_watch (kind LOTS). Messages only: no order is placed, changed or blocked.
+
+- **To the partner:** every buy that leaves more than 2 lots held sends "You have bought more than 2 lots (3 lots). BROKEN PROMISE. 😢" in bold and then a crying sticker (assets/partner-cry.webp).
+- **To the owner:** the same moment, with the time, the lots and the options held. Back at 2 lots or less only the owner is told. No money figures. A failed send is tried three times, in order, so the way back never comes before the buy.
+- **What counts:** all open options together (2 NIFTY + 1 SENSEX = 3 lots), from Zerodha's fills plus what was carried in from yesterday, at the end of each second. A sale and a buy in the same second are a switch, not both held. A buy sold again between two 5-second reads still counts.
+- **Once each:** each buy order is told once, buys seen in one read are one message, and the day's memory is saved (partner_watch_state, lot_promise:<day>), so a restart repeats nothing. A buy missed while the watch was off is told late only while they still hold more than 2.
+- **Switch:** PARTNER_WATCH_LOT_PROMISE_ENABLED in the .env at the project root, on by default. Set it to false and recreate the python-engine container to switch it off; the partner's Zerodha login survives that. PARTNER_WATCH_LOT_PROMISE_MAX (2) is the limit.
+
 ## Penny messages show the books that run | 25 December 2026
 
 The hourly, 15:30 and /status messages counted only Classic, which is retired, so they said "No action in Penny this hour" while the overnight book traded every day.

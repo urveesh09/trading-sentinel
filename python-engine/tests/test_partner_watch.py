@@ -630,6 +630,8 @@ def watch(kite, monkeypatch):
     monkeypatch.setattr(settings, "PARTNER_WATCH_STRATEGY_VIEW_ENABLED", False)
     # [PX01] The profit lock has its own tests (test_partner_profit_lock).
     monkeypatch.setattr(settings, "PARTNER_WATCH_PROFIT_LOCK_ENABLED", False)
+    # [LP01] The lot promise has its own tests (test_partner_lot_promise).
+    monkeypatch.setattr(settings, "PARTNER_WATCH_LOT_PROMISE_ENABLED", False)
     monkeypatch.setattr(partner_bot, "partner_enabled", lambda: True)
     monkeypatch.setattr(partner_bot, "send_partner_result", send)
     monkeypatch.setattr(pw, "_is_trading_day", trading_day)

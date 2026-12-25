@@ -97,6 +97,10 @@ What it sends (live, loss first)
             it is never sent (no step is invented). Oct 26: 21 buys in under
             three hours, about 30% of the day's cash lost, and nothing about
             the day as a whole was said.
+  LOTS      [LP01] a buy left more than 2 lots held, all options together
+            (partner_lot_promise): "BROKEN PROMISE" and a crying sticker, and
+            the owner is told; back at 2 or less only the owner is told.
+            PARTNER_WATCH_LOT_PROMISE_ENABLED in the environment switches it.
   BLIND     [O24f] a read the watch needs has failed for a while: the orders
             (60 s), the positions while the overnight list is unknown
             (120 s), the GTTs while a holding's protection is unknown
@@ -282,6 +286,7 @@ import structlog
 
 import background_tasks
 import partner_broker_sync as zerodha
+import partner_lot_promise as lot_promise
 import partner_pnl_levels as pnl_levels
 import partner_profit_protection as profit_protection
 from config import settings
@@ -345,7 +350,9 @@ TICK = 0.05
 # [N06] SENTINEL / SENTINEL_EXIT: the Sentinel's own main trades as advice (partner_sentinel), fixed texts.
 ALWAYS_SENT = ("WATCH_ON", "PROMPT", "RECONNECT", "BLIND", "BACK", "CHECK", "SENTINEL", "SENTINEL_EXIT",
                # [N09] fixed texts: the morning plan, the partner's own rule, a range break, the full plan on request
-               "GAMEPLAN", "RULE", "BREAK", "MORE", "GOOD")
+               "GAMEPLAN", "RULE", "BREAK", "MORE", "GOOD",
+               # [LP01] a buy that took them over the promised lots: what happened, true whenever it is read
+               "LOTS")
 GUARD_TOLERANCE = 0.005                    # a stop within 0.5% under the buy price still guards it
 QUIET_PREFIX = "watch"
 # Kite states in which an SL order still waits to protect (a modify in flight included).
@@ -358,7 +365,7 @@ LIFETIME_SEC = {"PLAN": 180, "ADDED": 180, "NO_STOP": 900, "PARTIAL": 900, "REMO
                 "EXCESS": 900, "ORPHAN": 900, "PRODUCT": 900, "BLIND": 600, "BACK": 300, "CHECK": 120, "DAY": 600,
                 "SENTINEL": 120, "SENTINEL_EXIT": 900,
                 "GAMEPLAN": 1800, "RULE": 300, "STREAK": 180, "BREAK": 180, "MORE": 120, "GOOD": 300,
-                "LEVEL": 120, "HOLD": 300, "PAUSE": 120, "LOCK": 60}
+                "LEVEL": 120, "HOLD": 300, "PAUSE": 120, "LOCK": 60, "LOTS": 300}
 MAX_ATTEMPTS = 4
 RETRY_GAP = timedelta(seconds=10)
 # [O24d] The outbox sends the most urgent first.
@@ -366,7 +373,7 @@ PRIORITY = {"UNFILLED": 0, "BROKEN": 1, "REMOVED": 1, "LOWERED": 1, "REFUSED": 1
             "BLIND": 1, "CHECK": 1, "NO_STOP": 2, "PARTIAL": 2, "DAY": 2, "ADDED": 3,
             "PLAN": 3, "CLOSE": 4, "BACK": 4, "WATCH_ON": 5, "PROMPT": 5, "RECONNECT": 5, "SENTINEL": 2,
             "SENTINEL_EXIT": 2, "MORE": 1, "RULE": 2, "STREAK": 2, "BREAK": 2, "GAMEPLAN": 4, "GOOD": 4,
-            "LEVEL": 1, "HOLD": 2, "PAUSE": 1, "LOCK": 1}
+            "LEVEL": 1, "HOLD": 2, "PAUSE": 1, "LOCK": 1, "LOTS": 1}
 SENT, DONE, RETRY, MUTED, WAIT, LATER = "SENT", "DONE", "RETRY", "MUTED", "WAIT", "LATER"
 QUEUED = "queued"
 REFRESHING = "refreshing"                 # [O25M] a CHECK being worked out again: still due until replaced
@@ -2654,6 +2661,9 @@ async def _deliver(db_path: str, entry: _Entry, now: datetime) -> str:
         result = await send_partner_result(text, kind=kind, bold=bool(meta and meta.bold),
                                            sticker_after=meta.sticker if meta else None,
                                            sticker_emoji=meta.emoji if meta else None)
+    elif entry.kind == "LOTS":
+        result = await send_partner_result(text, kind=kind, bold=True, sticker_after=lot_promise.STICKER,
+                                           sticker_emoji=lot_promise.STICKER_EMOJI)
     else:
         result = await send_partner_result(text, kind=kind, reply_markup=keyboard)
     delivered = bool(result.delivered)
@@ -2958,6 +2968,10 @@ class _State:
     headsup_retry_at: Optional[datetime] = None
     levels: Optional[pnl_levels.Levels] = None        # [PL01] the day's P&L levels (also in partner_watch_state)
     owner_tasks: set = field(default_factory=set)     # [PL01] the owner's level messages being sent
+    lots: Optional[lot_promise.Told] = None           # [LP01] the day's lot-promise memory (also in partner_watch_state)
+    lot_sizes: dict = field(default_factory=dict)     # [LP01] tradingsymbol -> lot size (0: not known yet)
+    lots_owner: list = field(default_factory=list)    # [LP01] the owner's lot messages still to send, in order
+    lots_task: Optional[asyncio.Task] = None
     locks: dict = field(default_factory=dict)         # [PX01] episode -> partner_profit_lock.Lock (best bid since the buy)
     lock_task: Optional[asyncio.Task] = None
 
@@ -3324,7 +3338,8 @@ async def _events(db_path: str, day: str, rows: list, now: datetime, market: Mar
     """What this book read has to say. Protection first; then the view the
     messages are built from and the outbox; then the plans (returned: the
     tasks started) and the shadow looks."""
-    trips = trips_from_fills(fills_of(rows, _state.trades), _state.carried, now.date())
+    fills = fills_of(rows, _state.trades)
+    trips = trips_from_fills(fills, _state.carried, now.date())
     holdings = holdings_of(trips, _state.positions, _state.positions_at)
     _note_differences(holdings)
     seeded = _state.seeded
@@ -3424,6 +3439,8 @@ async def _events(db_path: str, day: str, rows: list, now: datetime, market: Mar
         out.append(stop_item)
     # [PL01] The P&L levels against the day's starting amount (+25/+50 up, back to +50/+25/+10, the start, -25/-50).
     out.extend(await _level_items(db_path, day, so_far, holdings, now))
+    # [LP01] More than the promised lots after a buy (both are told), and back to them (only the owner).
+    out.extend(await _lots_items(db_path, day, fills, now))
     # [EQ01] A pause after each losing sale, with the partner's record on buying again at once.
     out.extend(_pause_items(day, trips, now))
     # [PX01] The profit lock: one SELL once an open trade has risen and given part of it back (beside the tick).
@@ -4986,6 +5003,102 @@ async def _b_level(db_path: str, context: dict, view: View, now: datetime):
         note = await _lines_note(db_path, view, now)
         text = f"{text}\n{note}" if note else text
     return text, f"P&L level {name}", None
+
+
+# --- [LP01 2026-12-25] the lot promise (partner_lot_promise) -----------------------------------------------------
+
+LOTS_OWNER_TRIES = 3
+LOTS_OWNER_GAP_SEC = 10.0
+
+
+def _lots_on() -> bool:
+    return bool(getattr(settings, "PARTNER_WATCH_LOT_PROMISE_ENABLED", False))
+
+
+def _lot_of(exchange: str, symbol: str) -> Optional[int]:
+    """The option's lot size, kept once known: the morning books, else its underlying's (``zerodha.resolve_option``).
+    An option with none is not counted (logged once) and looked up again."""
+    if not _state.lot_sizes.get(symbol):
+        lot = int(getattr(contract_of(exchange, symbol), "lot_size", 0) or 0)
+        if not lot:
+            lot = int((zerodha.resolve_option(symbol, exchange) or {}).get("lot_size") or 0)
+        if not lot and symbol not in _state.lot_sizes:
+            logger.warning("partner_watch_lot_unknown symbol=%s", symbol)
+        _state.lot_sizes[symbol] = lot
+    return _state.lot_sizes[symbol] or None
+
+
+async def _load_lots(db_path: str, day: str) -> lot_promise.Told:
+    if _state.lots is not None and _state.lots.day == day:
+        return _state.lots
+    told = lot_promise.Told(day=day)
+    try:
+        saved = await _get_state(db_path, f"lot_promise:{day}")
+        if saved:
+            told = lot_promise.Told.from_json(json.loads(saved))
+    except (sqlite3.Error, ValueError, KeyError, TypeError, AttributeError) as exc:
+        logger.warning("partner_watch_lots_unread err=%s", type(exc).__name__)
+    _state.lots = told
+    return told
+
+
+async def _lots_items(db_path: str, day: str, fills: list, now: datetime) -> list:
+    """[LP01] This tick's lot-promise message to the partner (outbox, kind LOTS); the owner's go beside the tick. Never
+    raises: the tick's protection messages do not depend on it. Waits for the overnight list (what is held today)."""
+    if not _lots_on() or not _state.carried_known:
+        return []
+    try:
+        limit = int(settings.PARTNER_WATCH_LOT_PROMISE_MAX)
+        found = lot_promise.crossings(fills, _state.carried, _lot_of, limit)
+        told = await _load_lots(db_path, day)
+        before = json.dumps(told.to_json())
+        over, back = lot_promise.step(told, found, now)
+        if json.dumps(told.to_json()) != before:
+            try:
+                await _set_state(db_path, f"lot_promise:{day}", json.dumps(told.to_json()), now)
+            except sqlite3.Error as exc:
+                logger.warning("partner_watch_lots_unsaved err=%s", type(exc).__name__)
+        out = []
+        if over is not None:
+            logger.info("partner_watch_lots_over lots=%g orders=%s", over.lots, ",".join(over.orders))
+            _tell_owner_lots(lot_promise.owner_over_text(over, limit, _option))
+            out.append((f"lots:{day}:{'+'.join(over.orders)}", "LOTS", None,
+                        {"text": lot_promise.partner_text(over, limit), "summary": "broken lot promise",
+                         "lots": over.lots}, over.at, None))
+        if back is not None:
+            logger.info("partner_watch_lots_back lots=%g", back.lots)
+            _tell_owner_lots(lot_promise.owner_back_text(back, limit, _option))
+        return out
+    except Exception as exc:
+        logger.warning("partner_watch_lots_failed err=%s", type(exc).__name__)
+        return []
+
+
+def _tell_owner_lots(text: str) -> None:
+    """[LP01] The owner's lot messages, one after the other beside the tick (the way back never before the buy)."""
+    _state.lots_owner.append(text)
+    if _state.lots_task is None or _state.lots_task.done():
+        _state.lots_task = background_tasks.spawn(_send_owner_lots(_state.lots_owner), name="partner_watch_owner_lots")
+        _state.owner_tasks.add(_state.lots_task)
+        _state.lots_task.add_done_callback(_state.owner_tasks.discard)
+
+
+async def _send_owner_lots(waiting: list) -> None:
+    """Each text up to LOTS_OWNER_TRIES times: a rare second copy is better than the owner not knowing."""
+    from operator_alert import notify_operator_message
+    while waiting:
+        sent = False
+        for attempt in range(LOTS_OWNER_TRIES):
+            if attempt:
+                await asyncio.sleep(LOTS_OWNER_GAP_SEC)
+            try:
+                sent = bool(await notify_operator_message(waiting[0], bold=True, event="partner_lot_promise"))
+            except Exception as exc:      # never the tick
+                logger.warning("partner_watch_owner_lots_failed err=%s", type(exc).__name__)
+            if sent:
+                break
+        logger.info("partner_watch_owner_lots sent=%s", sent)
+        waiting.pop(0)
 
 
 def _profit_plan_loss(holdings: list) -> Optional[float]:
