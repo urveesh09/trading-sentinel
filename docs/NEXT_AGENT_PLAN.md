@@ -10,6 +10,48 @@ First look on 2 January 2027, with the bar set before the first day: at least fi
 
 Rollout. GitHub, then pull in Production. The trader does not need a new start: only the evening's program uses the change. Rollback: check out 005275f8.
 
+## Partner lot promise | 25 December 2026
+
+Problem. The owner wants the partner to keep to 2 lots: a "BROKEN PROMISE" message with a crying sticker after every buy that leaves more, the owner told at the same moment and again when the lots are back at 2 or less, and a switch in the environment that is on by default.
+
+Files and contracts. partner_lot_promise (new, pure: crossings, step, texts), partner_watch (kind LOTS in the outbox, _lots_items, the owner's messages beside the tick, state key lot_promise:<day>), config (PARTNER_WATCH_LOT_PROMISE_ENABLED = True, PARTNER_WATCH_LOT_PROMISE_MAX = 2), assets/partner-cry.webp and its drawing in scripts/build_partner_stickers.py. No table, no migration, no order path.
+
+Acceptance. Total lots of all open options; told once per buy order; nothing repeated after a restart; a switch within one second is not a break; a fault in it never stops the tick's other messages; switched off it sends nothing.
+
+Expected number of messages. On the partner's 34 stored days (to 24 December) 31 have a break. 24 December: 36 buys told and 33 ways back, so 36 messages to the partner and 69 to the owner. Fewer only if the partner keeps the promise.
+
+Rollout. With the joint release, normal engine restart. Rollback: PARTNER_WATCH_LOT_PROMISE_ENABLED=false in the .env at the project root and recreate the python-engine container.
+
+Remaining. After the release read the first message of each kind once.
+
+## EDGE overnight: the Rs 5 crore shadow and honest sales | 25 December 2026
+
+Problem. The strategy's booked gain sits in stocks too thin to sell in the opening auction: with measured costs it replays at -18,651 (booked method +14,058) for Sep 2025 - Dec 2026, and the after-close shadow lost money on the orders that could be filled. Report: docs/research/penny/2026-12-25-edge-tradable/REPORT.md. The owner said yes on 25 December to both changes and to the merge; the owner deploys it together with other work.
+
+Files and contracts. edge_overnight_paper: OvernightShadow.min_value and ON_LIQUID, liquid_picks, paper_sale and walk_bids, column open_exit_net (added by itself, nothing rewritten). penny_auction_forward and scheduler_setup: no new entries, open rows still close. penny_strategy and the messages read the new shadow. config: EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED = True, PENNY_AUCTION_FORWARD_ENABLED = False. Paper only, no order path.
+
+Acceptance. The strategy buys exactly what it bought before. The shadow takes only stocks at Rs 5 crore or more, in the scan's order, two equal halves, and a failure of its input never stops the strategy. No sale is booked that the auction and the buyers on display could not take. No open position is stranded. Every new rule has a test that fails without it.
+
+Judging the shadow, fixed before its first trade. Only its own nights count, after 40 closed trades (about six weeks at the December rate of 22 buys in 17 sessions). Better means: net above zero, still above zero without its best trade, and more than the strategy on the same nights. 40 trades cannot prove an edge; passing means it goes on, not real money.
+
+Rollout. GitHub, outside market hours, normal engine restart, together with the owner's other changes. Rollback: EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED = False stops the shadow's entries; the sale booking goes back only with the previous commit.
+
+Remaining. The checks after the release are in the handover checklist. Open question for the owner: the strategy has no limit on how far above the last price it buys (SBGLP on 24 December: 20.69 against 18.91, 9.4%; the next worst of 131 buys is 2.9%).
+
+## Penny: one strategy, one shadow | 25 December 2026
+
+Owner's order of 25 December: fix the penny bugs one by one in Dev, then run one confirmed EDGE strategy and one shadow experiment, nothing else, then discuss the strategy. Base 005275f8 (what Production runs), branch claude/penny-streamline, paper only, no order path is touched.
+
+Slices. (1) Smart V3 position stuck since 20 November: penny_smart_v3. (2) Strict after-close book: its opening-auction window refused every real auction print and its volume count started a minute late; it was to be the one shadow, EDGE_SHADOW; replaced the same day by ON_LIQUID, see above: penny_auction_forward, scheduler_setup. (3) Switches: EDGE daytime, Smart V1/V2, Smart V3 entries, Classic shadows and the six older overnight shadows take no new entries; open positions still close; the idle per-minute scan, the zero-accept alarm and /health follow. (4) The hourly, 15:30 and 16:00 messages show the books that run.
+
+Acceptance. Each fault has a test that fails on the old code. No open position is stranded by a switch. The main overnight book's picks, sizes and prices are unchanged. No false alarm from a retired part. Full engine suite passes.
+
+Rollout. GitHub, outside market hours, normal engine restart. Rollback: each switch in config.py by itself, or the previous commit; no stored data is changed or migrated.
+
+Status 25 December. All four slices are built and committed (5aa42091, 37b543d1, 1f6b4812, eba0a25a). They go to evolve/smart-strategies with the pull request of this branch; not deployed.
+
+Remaining. Strategy discussion with the owner (which rules the main book should have, and what the shadow must show before it may replace it). Evidence for it: the strategy made 0.34% a trade before charges of 0.43% on a Rs 7,700 ticket (128 trades, net -636). Bought after the close, the V2 picks that could really be bought lost money (19 orders, net -1,275). Bought at 15:20 they made +0.25% a trade against +0.13% for the strategy on the same 29 nights (t 0.5): not proven, and about 1,000 trades would be needed to prove a gain of that size.
+
 ## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
 
 Problem. (1) The close of the day's session could wait for ever for a price connection that had lost its cancel; a trader left running overnight would then not trade the next day. Seen on 24 December and reproduced with a local price server. (2) The free cash read before a buy did not include the day's booked option loss, so lots were chosen with money already lost. (3) After a loss the next call always had one lot; the owner wants two when conditions favour it. Base 3c02aee8, branch claude/teacher-close-cash-lots. Files: teacher_kite (cash, TickFeed.end), teacher_trader (close, lots, messages), teacher_oi (IndexHistory.with_us), teacher_trade (setting), tests/test_teacher_close_cash_lots.py. No new table, one optional setting (TE_LOSS_TWO).

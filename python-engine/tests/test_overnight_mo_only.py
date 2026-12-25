@@ -6,6 +6,14 @@ import pytest
 
 from config import settings
 
+@pytest.fixture(autouse=True)
+def _older_shadows_on(monkeypatch):
+    """Off in config since 2026-12-25 (penny_strategy); their code is still covered here."""
+    from config import settings as live
+    for name in ("EDGE_OVERNIGHT_SHADOWS_ENABLED", "EDGE_OVERNIGHT_V3_SHADOW_ENABLED",
+                 "EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED"):
+        monkeypatch.setattr(live, name, True)
+
 
 @pytest.mark.asyncio
 async def test_mo_only_skips_mean_reversion_and_gives_its_slot_to_the_next_pick(tmp_path, monkeypatch):

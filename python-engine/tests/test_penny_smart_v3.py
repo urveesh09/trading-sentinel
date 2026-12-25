@@ -57,6 +57,7 @@ class _Kite:
 def env(tmp_path, monkeypatch):
     monkeypatch.setattr(sv3, "universe", lambda _kite: list(NAMES))
     monkeypatch.setattr(settings, "PENNY_SMART_V3_BANKROLL", 2000.0)
+    monkeypatch.setattr(settings, "PENNY_SMART_V3_ENTRIES_ENABLED", True)     # off in config since 2026-12-25
     return _cache(tmp_path), _Kite()
 
 
@@ -165,6 +166,68 @@ def test_a_lower_circuit_lock_sells_at_the_next_open_with_delivery_charges(env):
     shares = int(2000 // 19.1)
     want = (17.3 - 19.1) * shares - calc_penny_costs(19.1, 17.3, shares, is_intraday=False)
     assert row[2:3] + row[5:7] == ("CLOSED", 17.3, "next_open_locked") and row[7] == pytest.approx(want)
+
+
+def _stuck_ref(cache, *, bars, low=13.92, bid=None, ltp=13.92, lc=13.92):
+    """The Production Nov 20 SV3_REF position (BNAGROCHEM) and the daily bars that followed."""
+    with sv3._store(sv3.store_path(cache)) as conn:
+        conn.execute("INSERT INTO sv3_trades (variant, trade_date, ticker, status, prev_close, open_price, entry_price, "
+                     "shares, ltp_1515, bid_1515, low_1515, lower_circuit) VALUES "
+                     "('SV3_REF', '2026-10-29', 'ZZZ', 'OPEN', 14.65, 13.92, 13.92, 121, ?, ?, ?, ?)", (ltp, bid, low, lc))
+    with sqlite3.connect(cache) as conn:
+        conn.executemany("INSERT INTO ohlcv_cache VALUES ('ZZZ',?,?,?,?,?,1000)", bars)
+
+
+def test_a_position_left_by_a_missed_session_is_settled_from_the_daily_bars(env):
+    cache, kite = env
+    _stuck_ref(cache, bars=[("2026-10-29", 13.92, 13.92, 13.92, 13.92), ("2026-10-30", 13.23, 13.5, 13.23, 13.23)])
+    kite.quotes = {"AAA": _q(19.0, open_=19.0), "ZZZ": _q(12.8, open_=12.85, close=13.23)}
+    s = _run(sv3.run_open(kite, cache, _at(D2, 9, 16)))
+    row = _rows(cache, "SV3_REF")[0]
+    want = (13.23 - 13.92) * 121 - calc_penny_costs(13.92, 13.23, 121, is_intraday=False)
+    assert row[2] == "CLOSED" and row[5:7] == (13.23, "next_open_locked_history") and row[7] == pytest.approx(want)
+    with sqlite3.connect(sv3.store_path(cache)) as conn:          # booked on the session it could be sold
+        assert conn.execute("SELECT exit_date FROM sv3_trades WHERE ticker='ZZZ'").fetchone()[0] == "2026-10-30"
+    assert s["waiting"] == 0 and s["ref_cash_in_use"] is False    # the slot is free again the same morning
+    assert sv3.comparison(cache)["variants"]["SV3_REF"]["locked_exits"] == 1
+
+
+def test_a_late_unlocked_position_settles_at_its_own_official_close(env):
+    cache, kite = env
+    _stuck_ref(cache, bars=[("2026-10-29", 13.92, 14.4, 13.8, 14.3), ("2026-10-30", 13.0, 13.0, 13.0, 13.0)],
+               low=13.8, bid=14.2, ltp=14.2, lc=12.5)
+    kite.quotes = {"AAA": _q(20.0, open_=20.0)}
+    _run(sv3.run_open(kite, cache, _at(D2, 9, 16)))
+    row = _rows(cache, "SV3_REF")[0]
+    assert row[5:7] == (14.3, "official_close_history")
+    assert row[7] == pytest.approx((14.3 - 13.92) * 121 - calc_penny_costs(13.92, 14.3, 121, is_intraday=True))
+
+
+@pytest.mark.parametrize("bars", [
+    [],                                                                          # no history yet
+    [("2026-10-29", 13.92, 13.92, 13.92, 13.92)],                                 # locked and not traded since
+    [("2026-10-29", 1.392, 1.392, 1.392, 1.392), ("2026-10-30", 1.3, 1.3, 1.3, 1.3)],     # split-adjusted bars
+])
+def test_a_late_position_without_provable_prices_keeps_waiting(env, bars):
+    cache, kite = env
+    _stuck_ref(cache, bars=bars)
+    kite.quotes = {"AAA": _q(19.0, open_=19.0), "ZZZ": _q(12.8, open_=12.85, close=13.23)}
+    s = _run(sv3.run_open(kite, cache, _at(D2, 9, 16)))
+    assert _rows(cache, "SV3_REF")[0][2] == "OPEN" and s["waiting"] == 1 and s["ref_cash_in_use"] is True
+
+
+def test_with_entries_off_the_open_position_still_closes_and_then_the_jobs_rest(env, monkeypatch):
+    """The state of Production on Dec 24: entries off, the Nov 20 position still open."""
+    cache, kite = env
+    monkeypatch.setattr(settings, "PENNY_SMART_V3_ENTRIES_ENABLED", False)
+    _stuck_ref(cache, bars=[("2026-10-29", 13.92, 13.92, 13.92, 13.92), ("2026-10-30", 13.23, 13.5, 13.23, 13.23)])
+    kite.quotes = {"AAA": _q(19.0, open_=19.0), "ZZZ": _q(12.8, open_=12.85, close=13.23)}      # AAA would be a pick
+    s = _run(sv3.run_preopen(kite, cache, _at(D2, 9, 7)))
+    assert s["picks"] == [] and [x["basis"] for x in s["settled"]] == ["next_open_locked_history"]
+    kite.get_quote = None                                   # nothing held: no quote is asked for
+    assert _run(sv3.run_open(kite, cache, _at(D2, 9, 16))) == {"status": "RETIRED"}
+    assert _run(sv3.run_bid(kite, cache, _at(D2, 15, 15))) == {"status": "RETIRED"}
+    assert [r[2] for r in _rows(cache, "SV3_REF")] == ["CLOSED"] and _rows(cache, "SV3_PREOPEN") == []
 
 
 def test_losses_reduce_the_next_days_capital(env):

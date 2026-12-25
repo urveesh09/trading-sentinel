@@ -51,9 +51,9 @@ def reset_edge_positions():
 
 
 def test_settings_load():
-    """Default config: paper + live both enabled, paper=Rs 100k, live=Rs 1k."""
+    """Default config: both daytime legs off (paper since 2026-12-25), paper=Rs 100k, live=Rs 1k."""
     from config import settings
-    assert getattr(settings, "PENNY_EDGE_DISABLE_PAPER", False) is False
+    assert getattr(settings, "PENNY_EDGE_DISABLE_PAPER", False) is True
     assert getattr(settings, "PENNY_EDGE_DISABLE_LIVE", False) is True
     assert peo._edge_paper_bankroll() == 100000.0
     assert peo._edge_live_bankroll() == peo.settings.PENNY_EDGE_LIVE_BANKROLL

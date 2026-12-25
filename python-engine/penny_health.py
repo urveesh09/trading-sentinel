@@ -209,6 +209,15 @@ async def build_health_snapshot(db_path: str, penny_source: str = "PENNY") -> Di
         snap["penny"]["last_scan_outcome"] = getattr(
             _main, "_last_penny_scan_outcome", "NEVER"
         )
+        from penny_strategy import last_run_at, scan_needed
+        if not scan_needed():
+            # [PENNY-ONE 2026-12-25] The daytime scan is retired; Penny is alive
+            # when the overnight strategy completes its 09:17 and 15:20 runs.
+            ran = last_run_at(db_path)
+            snap["penny"].update(
+                last_scan_at=ran.isoformat() if ran else None, last_scan_age=_age_str(ran, now),
+                is_stale=_is_stale(ran, now), last_scan_outcome="RETIRED",
+            )
     except Exception as e:
         logger.warning("health_penny_section_failed error=%s", str(e))
 

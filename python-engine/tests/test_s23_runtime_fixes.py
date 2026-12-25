@@ -154,7 +154,9 @@ def test_the_digest_reports_every_book(tmp_path, monkeypatch):
             "nifty": {"market_regime": "BEAR_RS_ONLY", "pnl_today": 0.0, "open_positions": 0},
             "halted": False, "halt_reasons": [], "all_books": books}
     body = format_eod_digest(snap)
-    assert "Classic Penny: +Rs 0" in body and "Closed subtotal: Rs -471.53" in body
+    assert "Classic Penny" not in body and "Closed subtotal: Rs -471.53" in body      # retired and flat: no line
+    snap["penny"]["open_positions"] = 1
+    assert "Classic Penny: +Rs 0 across 1 still-open positions" in format_eod_digest(snap)
 
 
 def test_an_unreadable_book_is_unavailable_not_zero(tmp_path, monkeypatch):
@@ -181,7 +183,7 @@ async def test_overnight_trades_record_the_spread_and_the_exit_bid(overnight):
     # at 09:17. Both are now recorded so the comparison can measure them.
     import sqlite3
     from penny_risk import calc_penny_costs
-    from tests.test_edge_overnight_paper import NEXT, _Kite
+    from tests.test_edge_overnight_paper import NEXT, _Kite, match_auction
     eop, cache = overnight.eop, overnight.cache
     await eop.run_overnight_entry(overnight.kite, cache, now=overnight.at(overnight.today, 15, 20))
     store = eop.overnight_db_path(cache)
@@ -191,6 +193,7 @@ async def test_overnight_trades_record_the_spread_and_the_exit_bid(overnight):
     assert entry["AAA"] == (19.99, 20.01)                    # best bid / best ask at entry
     exit_quotes = {"AAA": overnight.quote(20.6, 20.8, 20.1, 20.3, 50000.0, NEXT),
                    "BBB": overnight.quote(20.2, 20.4, 20.0, 20.1, 50000.0, NEXT)}
+    await match_auction(cache, {"AAA": 20.6, "BBB": 20.2})
     await eop.run_overnight_exit(_Kite(exit_quotes), cache, now=overnight.at(NEXT, 9, 17))
     with sqlite3.connect(store) as conn:
         rows = {t: r for t, *r in conn.execute(

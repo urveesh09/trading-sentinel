@@ -230,6 +230,14 @@
     },
     {
       "func": "_run_penny_auction_forward_safe",
+      "id": "penny_auction_pre_close",
+      "kwargs": [
+        "phase"
+      ],
+      "trigger": "cron[day_of_week='mon-fri', hour='15', minute='45']"
+    },
+    {
+      "func": "_run_penny_auction_forward_safe",
       "id": "penny_auction_post_base",
       "kwargs": [
         "phase"

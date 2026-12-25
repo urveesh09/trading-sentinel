@@ -102,7 +102,7 @@ def test_previously_held_etf_is_still_settled_after_new_entry_exclusion(tmp_path
         c.execute('INSERT INTO sv3_trades(variant,trade_date,ticker,status,prev_close,entry_price,shares,open_price) VALUES(?,?,?,?,?,?,?,?)',
             ('SV3_REF','2026-11-03','METAL','OPEN',21.,20.,10,20.))
         rows=[('SV3_REF','2026-11-03','METAL',20.,10,20.,None,None,None,None)]
-        closed=v3._settle(c,rows,{'METAL':{'ohlc':{'close':21.,'open':21.2}}},'2026-11-04','2026-11-03')
+        closed=v3._settle(c,rows,{'METAL':{'ohlc':{'close':21.,'open':21.2}}},'2026-11-04','2026-11-03',cache)
         assert closed and c.execute("SELECT status FROM sv3_trades WHERE ticker='METAL'").fetchone()[0]=='CLOSED'
 
 

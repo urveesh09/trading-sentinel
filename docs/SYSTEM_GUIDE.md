@@ -5,6 +5,65 @@
 - **What it pays and costs.** It is bought at the offers after the normal lots and sold at the bids after them, and carries only the charges it adds. It is sold with the trade; once the bid was 4 over the average buy price, a price back at 2 over it sells this lot alone, with the charges of its own order.
 - **Where it is seen.** The evening message has its result of the day, the fast trades it was left out of with the reason, and the total since the first day. The day's file has every NIFTY trade with the speed, distance, index move and whether the last trade had lost. An error in it ends the paper lot for that day and is said; the comparison of the real trades is made as before.
 
+## Partner lot promise: never more than 2 lots | 25 December 2026
+
+Owner's order. partner_lot_promise, called by partner_watch (kind LOTS). Messages only: no order is placed, changed or blocked.
+
+- **To the partner:** every buy that leaves more than 2 lots held sends "You have bought more than 2 lots (3 lots). BROKEN PROMISE. 😢" in bold and then a crying sticker (assets/partner-cry.webp).
+- **To the owner:** the same moment, with the time, the lots and the options held. Back at 2 lots or less only the owner is told. No money figures. A failed send is tried three times, in order, so the way back never comes before the buy.
+- **What counts:** all open options together (2 NIFTY + 1 SENSEX = 3 lots), from Zerodha's fills plus what was carried in from yesterday, at the end of each second. A sale and a buy in the same second are a switch, not both held. A buy sold again between two 5-second reads still counts.
+- **Once each:** each buy order is told once, buys seen in one read are one message, and the day's memory is saved (partner_watch_state, lot_promise:<day>), so a restart repeats nothing. A buy missed while the watch was off is told late only while they still hold more than 2.
+- **Switch:** PARTNER_WATCH_LOT_PROMISE_ENABLED in the .env at the project root, on by default. Set it to false and recreate the python-engine container to switch it off; the partner's Zerodha login survives that. PARTNER_WATCH_LOT_PROMISE_MAX (2) is the limit.
+
+## Penny messages show the books that run | 25 December 2026
+
+The hourly, 15:30 and /status messages counted only Classic, which is retired, so they said "No action in Penny this hour" while the overnight book traded every day.
+
+- **Hourly (10:00-14:00), 15:30 and /status** now say in one line per book what was sold today, what is held and the total (penny_strategy.message, status_lines). At 15:30 a missing 15:20 buying run is a warning. A book that cannot be read says so and is never shown as zero.
+- **16:00 digest:** the retired Smart books and Classic appear only on a day they closed or hold something. The EDGE shadow has its own line and is not added to the subtotal.
+- With Classic switched on, its old hourly and 15:30 reports come back with the two lines added.
+
+## Penny: one strategy, one shadow | 25 December 2026
+
+Owner's order. Both are paper books of Rs 25,000; no Penny book places a real order.
+
+- **The strategy: EDGE overnight** (edge_overnight_paper, EDGE_OVERNIGHT_PAPER_ENABLED). Buys the EDGE picks at 15:20 at the asks on display and sells the next morning. Its picks, sizes and buying prices are unchanged.
+- **The shadow: ON_LIQUID** (same module, EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED). The same scan and refusals, but only stocks that traded Rs 5 crore or more by the 15:20 quote (last price x volume), two equal halves of its own Rs 25,000. It looks through every ranked candidate, not only the strategy's top ten (liquid_picks), and its names are re-quoted in the same request as the strategy's, so it adds no wait. If its list fails, the strategy still trades.
+- **Every sale is booked at what could be sold** (paper_sale; both books and the old shadows' last legs). The opening price for up to 10% of the volume the auction matched (read at 09:13), the rest to the buyers on display. Without that reading the whole lot goes to those buyers. With too few buyers the stock stays held and is tried again every 5 minutes to 15:20, then the next morning. Before, the whole lot was booked at the opening price: 28 sales from 9 to 24 December show +178 that way and -1,420 this way. Older rows are not changed; open_exit_net keeps the old figure on every new row.
+- **Not covered:** funds (gold, silver) are not kept out of the shadow. In the replay they were 14 of 405 picks and changed nothing.
+
+Every other Penny book takes no new entries (python-engine/penny_strategy.py says what follows from that):
+
+| Book | Switch | Record to 24 December |
+|---|---|---|
+| EDGE daytime (09:30) | PENNY_EDGE_DISABLE_PAPER = True | -34,693 over 40 trades |
+| Smart V1 and V2 | PENNY_SMART_SHADOW_ENABLED = False | -654 over 388, -360 over 396 |
+| Smart V3 | PENNY_SMART_V3_ENTRIES_ENABLED = False (new) | one pick in 33 sessions |
+| Classic variants PEN_* | PENNY_SHADOW_ENABLED = False | research only |
+| Six older overnight shadows | EDGE_OVERNIGHT_SHADOWS_ENABLED = False | ON_V2 and ON_V3 counted shares nobody could buy |
+| After-close books (EDGE_SHADOW, OVERNIGHT_V2/V3) | PENNY_AUCTION_FORWARD_ENABLED = False | orders that could be filled: -1,275 over 19 |
+| After-close probe | EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED = False | only ON_V2 needed it |
+
+- **What is still open is closed.** The older overnight shadows and Smart V3 sell their open positions with the switch off. Before, switching the overnight shadows off left their legs open for good.
+- **The per-minute daytime scan stops** when no book uses it (penny_strategy.scan_needed). The check of open Classic stops goes on. This saves one Kite quote batch a minute.
+- **No false alarms.** The zero-accept alarm watches only legs that may enter; the 07:50 list and the 09:30 EDGE message are not sent; /health calls Penny stale when the overnight strategy has not completed a run for 24 hours.
+- **Back on:** each switch brings its own book back.
+
+## Penny after-close book: only shares that were really for sale (switched off) | 25 December 2026
+
+EDGE_SHADOW in penny_auction_forward. **It takes no entries** (PENNY_AUCTION_FORWARD_ENABLED = False): its orders that could be filled lost money, so ON_LIQUID took its place before it ever ran. Rows the module still holds are priced until they close (holds_anything). Switched on, it takes the V2 picks, at most two, and orders them after the close at the official closing price. The old arms OVERNIGHT_V2 and OVERNIGHT_V3 take no new entries; their record stays.
+
+- **What it may buy.** The most of: 1% of the shares traded in the 15:50-16:00 session, or the shares still offered at the closing price at 16:03 with no buyer waiting. Less than a quarter of the order is a refusal. An offer at another price, a packet from before 15:50 or any buyer in the queue counts as nothing.
+- **When the count starts.** A new read at 15:45 (PRE_CLOSE). Before, only volume after 15:51 counted, and about a quarter of it had already traded. Without the 15:45 read the count starts at 15:51.
+- **Sale in the opening auction.** Kite stamps the matched opening trade 09:08 or 09:09 (38 of 38). The book asked for 09:10 or later, refused every one and sold at the 09:30 bid. It now uses the main book's window (AUCTION_MATCH_TRADES, 09:07-09:12).
+- **At 16:03** all of the day's V2 picks are quoted, also those not ordered, as a record.
+
+## Penny Smart V3: a position left by a missed day now closes | 25 December 2026
+
+- **What was wrong.** Smart V3 closes a position on the next session only. It did not run on 23 November (reason not traced), so the BNAGROCHEM position of 20 November was skipped on every later morning. It held the only slot of SV3_REF and blocked that book for 22 sessions.
+- **Now** a position older than the previous session is priced from the daily bars (penny_smart_v3._history_exit): its entry day's official close, or the next traded session's open if it was locked at the lower circuit. The exit is dated on the day it could have been sold. The exit_basis is official_close_history or next_open_locked_history.
+- **It keeps waiting** when the bars are missing or when the cached open of the entry day is more than 0.5% away from the recorded one (a split, for example).
+
 ## Teacher Execution session close, free cash and lots after a loss | 24 December 2026
 
 - **The day's session always closes.** At 15:45 the trader ends the price connection and closes its Kite session. In Python 3.11 asyncio.wait_for loses a cancel that comes in the same moment as a price, so the price loop could go on and the close waited for it for ever; such a process opened no session the next morning. Now the connection is marked as ended (TickFeed.end): it passes no price or order message on and stops at the next one even without the cancel. The close asks up to five times, 3 s apart, and then goes on, with a line in the log if the connection is still there.

@@ -736,13 +736,23 @@ class Settings(BaseSettings):
     PENNY_PROFIT_LOCK_ENABLED:     bool  = True
     PENNY_BREAKOUT_TIME_START:     int   = 10*60 + 30  # 10:30 IST in minutes
     PENNY_BREAKOUT_TIME_END:       int   = 14*60 + 30  # 14:30 IST in minutes
-    # Broker-free evidence side-channel; never reaches PennyExecutor.
-    PENNY_SHADOW_ENABLED:          bool  = True
+    # [PENNY-ONE 2026-12-25] Owner's order: one Penny strategy (EDGE overnight,
+    # EDGE_OVERNIGHT_PAPER_ENABLED) and one shadow (ON_LIQUID,
+    # EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED). Every other Penny book is off for
+    # new entries: this switch, PENNY_SMART_SHADOW_ENABLED,
+    # PENNY_SMART_V3_ENTRIES_ENABLED, PENNY_EDGE_DISABLE_PAPER,
+    # PENNY_AUCTION_FORWARD_ENABLED, EDGE_OVERNIGHT_SHADOWS_ENABLED and the two
+    # PENNY_CLASSIC_*_ENTRIES_ENABLED.
+    # Records stay; each switch turns its own book back on.
+    # Classic variants on the daytime scan; never reach PennyExecutor.
+    PENNY_SHADOW_ENABLED:          bool  = False
     # Independent durable paper allocation, no broker orders; reuses scanner
     # data and <=3-symbol exit quote batches. ON from Oct 5, 2026 by owner
     # direction to collect forward (unseen) evidence: the candidate failed its
     # seen-data diagnostic (penny-smart-t4) and is not a trading policy.
-    PENNY_SMART_SHADOW_ENABLED:    bool  = True
+    # [PENNY-ONE 2026-12-25] Off (V1 and V2): V1 -Rs 654 over 388 trades and V2
+    # -Rs 360 over 396. Turn off only while both books are flat.
+    PENNY_SMART_SHADOW_ENABLED:    bool  = False
     PENNY_SMART_SHADOW_BANKROLL:   float = 2000.0
     PENNY_BREAKOUT_TIME_EXIT:      int   = 15*60       # 15:00 IST
     # [TIER3-DAILY-ATTRIBUTION 2026-06-25] 15:30 IST = 30 min after the
@@ -901,7 +911,9 @@ class Settings(BaseSettings):
     PENNY_CLASSIC_MIS_ENTRIES_ENABLED: bool = False
     PENNY_CLASSIC_CNC_ENTRIES_ENABLED: bool = False
     # Funded auction comparisons only. No broker orders or changes to legacy books.
-    PENNY_AUCTION_FORWARD_ENABLED: bool = True
+    # [ON-LIQUID 2026-12-25] Off for new entries (open rows still close): its
+    # after-close orders that could be filled lost money; ON_LIQUID took its place.
+    PENNY_AUCTION_FORWARD_ENABLED: bool = False
     # LTP is not a verified pre-open indicative price. Keep observation on,
     # but require explicit research opt-in for the conditional Smart entry arms.
     PENNY_SMART_AUCTION_ENTRIES_ENABLED: bool = False
@@ -918,10 +930,13 @@ class Settings(BaseSettings):
     # The operator can disable either leg via PENNY_EDGE_DISABLE_PAPER /
     # PENNY_EDGE_DISABLE_LIVE. Live is fail-closed by default because the
     # current after-cost cohort is negative and below the promotion sample.
-    PENNY_EDGE_DISABLE_PAPER:        bool  = False
-    # Fail closed while EDGE_LIVE has no positive after-cost evidence.  Paper
-    # evaluation remains enabled; live must be an explicit environment opt-in
-    # after the promotion gates pass rather than an accidental code default.
+    # [PENNY-ONE 2026-12-25] The daytime paper leg is off too: -Rs 34,693 of
+    # Rs 1,00,000 over 40 trades; its picks fell from open to close on 30 of 32
+    # days. The overnight book uses the same scan with its own bankroll.
+    PENNY_EDGE_DISABLE_PAPER:        bool  = True
+    # Fail closed while EDGE_LIVE has no positive after-cost evidence.  Live
+    # must be an explicit environment opt-in after the promotion gates pass
+    # rather than an accidental code default.
     PENNY_EDGE_DISABLE_LIVE:         bool  = True
     PENNY_EDGE_PAPER_BANKROLL:       float = 100000.0  # 100k paper
     # Allocation is retained for paper-comparable reporting and any future
@@ -1343,6 +1358,10 @@ class Settings(BaseSettings):
     # Jan-Jul 2026 check (docs/research/penny/2026-11-04-intraday/REPORT.md).
     # Rollback: false (jobs stop; nothing else reads the store).
     PENNY_SMART_V3_ENABLED: bool = True
+    # [PENNY-ONE 2026-12-25] No new Smart V3 entries: the 09:07 quote almost never
+    # shows the auction price (4 of 1,962), so it found one pick in 33 sessions.
+    # Its jobs run only while a position is still open, to close it.
+    PENNY_SMART_V3_ENTRIES_ENABLED: bool = False
     PENNY_SMART_V3_BANKROLL: float = 2000.0
     # Read-only 09:12 matching-volume / 09:30 displayed-bid evidence; no orders.
     PENNY_SMART_MORNING_EVIDENCE_ENABLED: bool = False
@@ -1617,6 +1636,12 @@ class Settings(BaseSettings):
     # Each repeats after a 5-point buffer. Messages only. OWNER: False keeps only the partner's.
     PARTNER_WATCH_PNL_LEVELS_ENABLED: bool = True
     PARTNER_WATCH_PNL_LEVELS_OWNER_ENABLED: bool = True
+    # [LP01 2026-12-25] The lot promise (partner_lot_promise): a buy that leaves the partner with more than MAX lots,
+    # all open options together, gets a "BROKEN PROMISE" message with a crying sticker, and the owner is told; back at
+    # MAX or less only the owner is told. Messages only. Switch: PARTNER_WATCH_LOT_PROMISE_ENABLED=false in the .env at
+    # the project root, then recreate the python-engine container; remove the line (or true) to switch it back on.
+    PARTNER_WATCH_LOT_PROMISE_ENABLED: bool = True
+    PARTNER_WATCH_LOT_PROMISE_MAX: int = 2
     # [HL01 2026-12-11] Market lines (partner_market_lines): a check adds NIFTY's calibrated 30-minute range, how often
     # normal moves reach the plan stop's distance, and that up or down has no reliable lean; sell-type warnings
     # (P&L levels, DAY, range breaks) add each open trade's exit line (Sentinel's own exit rule on the future: the
@@ -1656,18 +1681,26 @@ class Settings(BaseSettings):
     PARTNER_WATCH_OWNER_HEADSUP_ENABLED: bool = True
     # [O21-ON 2026-10-21] Forward shadows of the EDGE overnight paper book
     # (edge_overnight_paper.OVERNIGHT_SHADOWS): research only, own cash.
-    EDGE_OVERNIGHT_SHADOWS_ENABLED: bool = True
+    # [PENNY-ONE 2026-12-25] Off for new entries (open legs still close). ON_V2 and
+    # ON_V3 booked their profit on shares nobody could have bought; ON_LIQUID,
+    # with its own switch below, is the one that runs.
+    EDGE_OVERNIGHT_SHADOWS_ENABLED: bool = False
+    # [ON-LIQUID 2026-12-25] The one Penny shadow: EDGE overnight's scan and
+    # refusals, only stocks that traded Rs 5 crore or more by 15:20, two equal
+    # halves of its own Rs 25,000. Rollback: false (no new entries; open legs close).
+    EDGE_OVERNIGHT_LIQUID_SHADOW_ENABLED: bool = True
     # [OV2 2026-11-04] Read-only quotes of the day's ranked overnight picks at
     # 15:32 and 16:03: did the post-close session trade enough to fill ON_V2?
     # No order is placed. Rollback: false (no probe jobs do anything).
-    EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED: bool = True
+    # [PENNY-ONE 2026-12-25] Off with ON_V2, the only shadow that buys after the close.
+    EDGE_OVERNIGHT_POSTCLOSE_PROBE_ENABLED: bool = False
     # Separate strict capacity collector, not a fill/order or strategy switch.
     # Off by default; reads the existing ranked shortlist at 15:49/15:51/16:03.
     EDGE_OVERNIGHT_EXECUTION_EVIDENCE_ENABLED: bool = False
     # [OV3 2026-11-04] The ON_V3 paper shadow (ON_V2 + 20-day-high picks first +
     # plain overnight fillers). Paper only; failed its sealed check under 50%
     # winner denial. Rollback: false (ON_V3 opens nothing; open legs still close).
-    EDGE_OVERNIGHT_V3_SHADOW_ENABLED: bool = True
+    EDGE_OVERNIGHT_V3_SHADOW_ENABLED: bool = False
 
     # Hedge-first partner advisory. This is deliberately independent from
     # PARTNER_BOT_ENABLED. It is enabled for Phase 1, while reconciled holdings

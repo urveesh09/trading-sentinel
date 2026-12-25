@@ -72,6 +72,7 @@ PREOPEN_WINDOW = (time(9, 0), time(9, 8))
 OPEN_WINDOW = (time(9, 15, 30), time(9, 45))
 BID_WINDOW = (time(15, 10), time(15, 29))
 LOCK_TOL = 1e-4
+HISTORY_PRICE_TOL = 0.005        # a late settlement needs the cached entry-day open to be the one we recorded
 
 _SCHEMA = (
     """CREATE TABLE IF NOT EXISTS sv3_trades (
@@ -96,6 +97,17 @@ _SCHEMA = (
 
 def enabled() -> bool:
     return bool(getattr(settings, "PENNY_SMART_V3_ENABLED", True))
+
+
+def entries_enabled() -> bool:
+    """[PENNY-ONE 2026-12-25] New entries; an open position settles either way."""
+    return enabled() and bool(settings.PENNY_SMART_V3_ENTRIES_ENABLED)
+
+
+def _nothing_to_do(conn, today: str) -> bool:
+    return not entries_enabled() and not conn.execute(
+        "SELECT 1 FROM sv3_trades WHERE status='OPEN' OR (status='DECIDED' AND trade_date=?) LIMIT 1",
+        (today,)).fetchone()
 
 
 def bankroll() -> float:
@@ -286,6 +298,8 @@ async def run_preopen(kite, db_path: Optional[str] = None, now: Optional[datetim
     with _store(store_path(db_path)) as conn:
         if (done := _already_ran(conn, today, "PREOPEN")) is not None:
             return {**done, "repeat": True}
+        if _nothing_to_do(conn, today):
+            return {"status": "RETIRED"}
         if not _within(now, PREOPEN_WINDOW):
             summary = {"status": "OUTSIDE_WINDOW", "at": now.isoformat()}
             _record_run(conn, today, "PREOPEN", summary, now)
@@ -294,11 +308,11 @@ async def run_preopen(kite, db_path: Optional[str] = None, now: Optional[datetim
                             "bid_1515, low_1515, lower_circuit FROM sv3_trades WHERE status='OPEN' AND trade_date < ?",
                             (today,)).fetchall()
     from edge_overnight_paper import prior_session
-    names = universe(kite)
+    names = universe(kite) if entries_enabled() else []
     quotes = await _quotes(kite, sorted({*names, *(r[2] for r in held)})) if (names or held) else {}
     medians = daily_medians(db_path, names, today)
     with _store(store_path(db_path)) as conn:
-        settled = _settle(conn, held, quotes, today, prior_session(today, db_path), allow_locked=False)
+        settled = _settle(conn, held, quotes, today, prior_session(today, db_path), db_path, allow_locked=False)
         cap = capital(conn, "SV3_PREOPEN")
         quotes_u = {t: q for t, q in quotes.items() if t in names}
         conn.executemany("INSERT OR REPLACE INTO sv3_preopen VALUES (?,?,?,?,?,?,?)", [
@@ -326,19 +340,56 @@ async def run_preopen(kite, db_path: Optional[str] = None, now: Optional[datetim
         _record_run(conn, today, "PREOPEN", summary, now)
     try:
         from penny_auction_forward import capture_smart
-        capture_smart(db_path, quotes_u, medians, thin, injected_now or datetime.now(IST))
+        if entries_enabled():
+            capture_smart(db_path, quotes_u, medians, thin, injected_now or datetime.now(IST))
     except Exception as exc:
         logger.warning("penny_auction_smart_capture_failed err=%s", type(exc).__name__)
     logger.info("penny_smart_v3_preopen %s", summary)
     return summary
 
 
-def _settle(conn, rows: list, quotes: dict, today: str, prior: str, *, allow_locked: bool = True) -> list:
+def _history_exit(db_path: str, row: tuple, today: str) -> Optional[tuple]:
+    """(exit price, basis, intraday, exit date) for a position older than the prior session, from the
+    daily bars: its entry day's official close, or the next traded session's open if it was locked.
+    None (keep waiting) without both facts, or if the cached bar is not the price we recorded
+    (a split or other adjustment since)."""
+    (_, trade_date, ticker, _, _, open_price, ltp, bid, low, lc) = row
+    with _read_only(db_path) as cache:
+        bars = cache.execute("SELECT date, open, close FROM ohlcv_cache WHERE ticker=? AND date>=? AND date<? "
+                             "ORDER BY date LIMIT 2", (ticker, trade_date, today)).fetchall()
+    if not bars or str(bars[0][0])[:10] != trade_date or not all(map(_positive, bars[0][1:])):
+        return None
+    day_open, day_close = float(bars[0][1]), float(bars[0][2])
+    if abs(day_open / float(open_price) - 1) > HISTORY_PRICE_TOL:
+        return None
+    if not locked(close=day_close, open_=float(open_price), low_1515=low, bid_1515=bid, ltp_1515=ltp,
+                  lower_circuit=lc):
+        return day_close, "official_close_history", True, trade_date
+    if len(bars) < 2 or not _positive(bars[1][1]):
+        return None
+    return float(bars[1][1]), "next_open_locked_history", False, str(bars[1][0])[:10]
+
+
+def _settle(conn, rows: list, quotes: dict, today: str, prior: str, db_path: str, *,
+            allow_locked: bool = True) -> list:
     """Close positions from the prior session at its official close (the quote's ohlc.close), or a
     locked one at today's open. ``allow_locked=False`` (09:07: no official open yet) leaves locked
-    positions for the 09:16 run."""
+    positions for the 09:16 run.
+
+    [SV3-STUCK 2026-12-25] A position older than the prior session is priced from the daily bars
+    (``_history_exit``). It used to be skipped for good: SV3 did not run on Nov 23, so the Nov 20
+    BNAGROCHEM position never closed and held SV3_REF's only slot for the next 22 sessions."""
     closed = []
-    for (variant, trade_date, ticker, entry, shares, open_price, ltp, bid, low, lc) in rows:
+    for row in rows:
+        (variant, trade_date, ticker, entry, shares, open_price, ltp, bid, low, lc) = row
+        if trade_date < prior:
+            late = _history_exit(db_path, row, today)
+            if late is None:
+                continue
+            exit_price, basis, intraday, exit_date = late
+            closed.append(_book_exit(conn, variant, trade_date, ticker, entry, shares, exit_price, basis,
+                                     intraday, exit_date))
+            continue
         q = quotes.get(ticker) or {}
         ohlc = q.get("ohlc") or {}
         close_prev, open_today = ohlc.get("close"), ohlc.get("open")
@@ -352,13 +403,17 @@ def _settle(conn, rows: list, quotes: dict, today: str, prior: str, *, allow_loc
             exit_price, basis, intraday = float(open_today), "next_open_locked", False
         else:
             exit_price, basis, intraday = float(close_prev), "official_close", True
-        fees = charges(entry, exit_price, shares, intraday=intraday)
-        net = round((exit_price - entry) * shares - fees, 4)
-        conn.execute("UPDATE sv3_trades SET status='CLOSED', exit_date=?, exit_price=?, exit_basis=?, costs=?, "
-                     "net_pnl=? WHERE variant=? AND trade_date=? AND ticker=?",
-                     (today, exit_price, basis, round(fees, 4), net, variant, trade_date, ticker))
-        closed.append({"variant": variant, "ticker": ticker, "net": net, "basis": basis})
+        closed.append(_book_exit(conn, variant, trade_date, ticker, entry, shares, exit_price, basis, intraday, today))
     return closed
+
+
+def _book_exit(conn, variant, trade_date, ticker, entry, shares, exit_price, basis, intraday, exit_date) -> dict:
+    fees = charges(entry, exit_price, shares, intraday=intraday)
+    net = round((exit_price - entry) * shares - fees, 4)
+    conn.execute("UPDATE sv3_trades SET status='CLOSED', exit_date=?, exit_price=?, exit_basis=?, costs=?, "
+                 "net_pnl=? WHERE variant=? AND trade_date=? AND ticker=?",
+                 (exit_date, exit_price, basis, round(fees, 4), net, variant, trade_date, ticker))
+    return {"variant": variant, "ticker": ticker, "net": net, "basis": basis}
 
 
 def _enter(conn, variant: str, c, q: dict, today: str, now: datetime, cap: float, *, limit: Optional[float]) -> dict:
@@ -391,6 +446,8 @@ async def run_open(kite, db_path: Optional[str] = None, now: Optional[datetime] 
     with _store(store_path(db_path)) as conn:
         if (done := _already_ran(conn, today, "OPEN")) is not None:
             return {**done, "repeat": True}
+        if _nothing_to_do(conn, today):
+            return {"status": "RETIRED"}
         if not _within(now, OPEN_WINDOW):
             summary = {"status": "OUTSIDE_WINDOW", "at": now.isoformat()}
             _record_run(conn, today, "OPEN", summary, now)
@@ -400,12 +457,13 @@ async def run_open(kite, db_path: Optional[str] = None, now: Optional[datetime] 
                             (today,)).fetchall()
         decided = [r[0] for r in conn.execute("SELECT ticker FROM sv3_trades WHERE variant='SV3_PREOPEN' AND "
                                               "trade_date=? AND status='DECIDED'", (today,)).fetchall()]
-    names = universe(kite)
-    quotes = await _quotes(kite, sorted({*names, *(r[2] for r in held), *decided}))
+    names = universe(kite) if entries_enabled() else []
+    wanted = sorted({*names, *(r[2] for r in held), *decided})
+    quotes = await _quotes(kite, wanted) if wanted else {}
     medians = daily_medians(db_path, names, today)
     prior = prior_session(today, db_path)
     with _store(store_path(db_path)) as conn:
-        closed = _settle(conn, held, quotes, today, prior)
+        closed = _settle(conn, held, quotes, today, prior, db_path)
         conn.executemany("INSERT OR REPLACE INTO sv3_first_minute VALUES (?,?,?,?)", [
             (today, t, float(q.get("volume") or q.get("volume_traded") or 0.0), now.isoformat())
             for t, q in quotes.items() if t in names])
@@ -441,6 +499,8 @@ async def run_bid(kite, db_path: Optional[str] = None, now: Optional[datetime] =
     with _store(store_path(db_path)) as conn:
         if (done := _already_ran(conn, today, "BID")) is not None:
             return {**done, "repeat": True}
+        if _nothing_to_do(conn, today):
+            return {"status": "RETIRED"}
         rows = conn.execute("SELECT variant, ticker, entry_price, shares FROM sv3_trades WHERE status='OPEN' "
                             "AND trade_date=?", (today,)).fetchall()
     quotes = await _quotes(kite, sorted({r[1] for r in rows})) if rows else {}
@@ -496,7 +556,7 @@ def comparison(db_path: Optional[str] = None) -> dict:
                     "closed": len(closed), "open": sum(r[0] == "OPEN" for r in rows), "net_pnl": round(sum(nets), 2),
                     "wins": sum(x > 0 for x in nets), "profit_factor": round(gains / losses, 3) if losses else None,
                     "avg_net": round(sum(nets) / len(nets), 2) if nets else None,
-                    "locked_exits": sum(r[3] == "next_open_locked" for r in closed),
+                    "locked_exits": sum(str(r[3]).startswith("next_open_locked") for r in closed),
                     "at_1515_bid": {"closes": len(bids), "net": round(sum(bids), 2)},
                     "refusals": refusals}
             pre = conn.execute("SELECT COUNT(DISTINCT trade_date), COUNT(*), SUM(last_price IS NOT NULL AND "

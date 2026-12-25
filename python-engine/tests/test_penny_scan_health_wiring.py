@@ -4,8 +4,15 @@ from unittest.mock import AsyncMock, MagicMock, patch
 import pytest
 
 
+@pytest.fixture
+def daytime_scan(monkeypatch):
+    """The per-minute scan is retired in config since 2026-12-25; these cover it when a book uses it."""
+    from config import settings
+    monkeypatch.setattr(settings, "PENNY_SHADOW_ENABLED", True)
+
+
 @pytest.mark.asyncio
-async def test_successful_scan_sets_aware_last_scan_timestamp(monkeypatch):
+async def test_successful_scan_sets_aware_last_scan_timestamp(monkeypatch, daytime_scan):
     import main
 
     scanner = MagicMock()
@@ -30,7 +37,7 @@ async def test_successful_scan_sets_aware_last_scan_timestamp(monkeypatch):
 
 
 @pytest.mark.asyncio
-async def test_failed_scan_does_not_set_last_scan_timestamp(monkeypatch):
+async def test_failed_scan_does_not_set_last_scan_timestamp(monkeypatch, daytime_scan):
     import main
 
     scanner = MagicMock()
@@ -50,7 +57,7 @@ async def test_failed_scan_does_not_set_last_scan_timestamp(monkeypatch):
 
 
 @pytest.mark.asyncio
-async def test_health_reports_never_stale_and_recent_healthy(monkeypatch, db_path):
+async def test_health_reports_never_stale_and_recent_healthy(monkeypatch, db_path, daytime_scan):
     import main
     from penny_health import build_health_snapshot
 
@@ -84,7 +91,7 @@ async def test_health_reports_never_stale_and_recent_healthy(monkeypatch, db_pat
 
 
 @pytest.mark.asyncio
-async def test_health_distinguishes_inflight_attempt_from_completed_scan(monkeypatch, db_path):
+async def test_health_distinguishes_inflight_attempt_from_completed_scan(monkeypatch, db_path, daytime_scan):
     import main
     from penny_health import build_health_snapshot
 
