@@ -59,7 +59,7 @@ def test_the_terms_hold_for_one_day_and_one_strategy_only():
         elif i:                                                      # SENSEX on paper (test_teacher_sensex_paper.py)
             assert USUAL.for_day(day) == dataclasses.replace(USUAL, paper_only=("SENSEX",))
     assert USUAL.outside_net == 0 and (USUAL.max_day_loss, USUAL.hard_day_loss, USUAL.early_steps) == (D(5000), False, False)
-    for name in set(teacher_trade.STRATEGIES) - {SENSEX_GUARDIAN}:
+    for name in set(teacher_trade.STRATEGIES) - set(teacher_trade.GUARDIANS):
         rules = TradeRules.from_env({"TE_STRATEGY": name}.get)
         assert rules.for_day(DAY) is rules and rules.sensex_lots is None
 

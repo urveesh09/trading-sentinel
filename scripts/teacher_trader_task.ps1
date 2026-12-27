@@ -5,13 +5,14 @@
 # Paper or real is decided by TE_MODE in python-engine\.env (paper when unset); after changing
 # it, run "restart" to keep the task strategy. Use "check" to check that same strategy.
 # install -Strategy pinnacle_g_stretch3 pins the strategy independently of TE_MODE.
-# pinnacle_g_stretch3_sensex_guardian is the same with extra SENSEX exits. Pin another one back
-# before going to code older than 23 Dec 2026, which does not know that name.
+# pinnacle_g_stretch3_sensex_guardian (Start_I) is the same with extra SENSEX exits. start_ii (Start_II)
+# is Start_I with other NIFTY rules. Back to Start_I: install -Strategy pinnacle_g_stretch3_sensex_guardian,
+# also before going to code older than 28 Dec 2026, which does not know start_ii.
 # Runs as the logged-in user, with no window and no stored password. The log is
 # python-engine\data\teacher_trader.log. Keep the PC awake during market hours.
 param(
     [ValidateSet("install", "remove", "status", "restart", "check")][string]$Do = "status",
-    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g", "pinnacle_g_stretch3", "pinnacle_g_stretch3_sensex_guardian")][string]$Strategy
+    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g", "pinnacle_g_stretch3", "pinnacle_g_stretch3_sensex_guardian", "start_ii")][string]$Strategy
 )
 $ErrorActionPreference = "Stop"
 $Name = "Teacher Trader"

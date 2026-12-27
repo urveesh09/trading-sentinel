@@ -13,7 +13,7 @@ import pytest
 import teacher_kite as tk
 import teacher_trader as tr
 from teacher_oi import INDEX_TOKEN, IndexHistory
-from teacher_trade import CLOSED, OPEN, SENSEX_GUARDIAN, STRATEGIES, Quote, TradeRules
+from teacher_trade import CLOSED, GUARDIANS, OPEN, SENSEX_GUARDIAN, STRATEGIES, Quote, TradeRules
 from tests.test_teacher_trader import CALL, STRETCH, SYM, T0, TOKEN, FakeKite, World, _kb, _packet, _frame, depth_tick, run
 
 RULES = TradeRules.from_env({"TE_STRATEGY": SENSEX_GUARDIAN}.get)
@@ -207,7 +207,7 @@ def test_the_setting():
     env = lambda **kw: TradeRules.from_env({"TE_STRATEGY": SENSEX_GUARDIAN, **kw}.get)
     assert env().loss_two and not env(TE_LOSS_TWO="off").loss_two
     assert dataclasses.replace(env(), loss_two=False) == env(TE_LOSS_TWO="off")
-    for name in set(STRATEGIES) - {SENSEX_GUARDIAN}:
+    for name in set(STRATEGIES) - set(GUARDIANS):
         assert not TradeRules.from_env({"TE_STRATEGY": name}.get).loss_two
     with pytest.raises(ValueError):
         env(TE_LOSS_TWO="maybe")

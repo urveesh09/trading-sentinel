@@ -71,7 +71,7 @@ from teacher_observer import CALL_SOURCE_DELETED, CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           STRETCH3, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, SPECIAL_DAYS, TradeRules, _d, _price,
+                           STRETCH3, GUARDIANS, SENSEX_PAPER_FROM, SPECIAL_DAYS, TradeRules, _d, _price,
                            depth_price, offered, sized, to_tick)
 from teacher_room import ROOM, T1, Moves, Twin
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
@@ -1271,6 +1271,8 @@ class Trader:
         if self.rules.stretch3 and self.rules.second_lot:
             most = self.rules.most_lots(live.contract.underlying)
             size = f"1 lot ({live.planned_qty})" + (f", up to {most} with OI, depth and cash," if most > 1 else "")
+            if self.rules.always_two(live.contract.underlying):
+                size = f"2 lots ({2 * live.planned_qty}), 1 if the money or the offers do not cover 2,"
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -2388,11 +2390,11 @@ class Trader:
             return
         mark = self._day_mark()
         qty, limit = live.planned_qty, a.price
-        two, why_two, after_loss = False, "", False
+        two, why_two, after_loss, even = False, "", False, False
         if self.rules.smarter and live.bought_qty == 0:
             at = q.at if q is not None else self.clock()
             oi = self.oi_signal(live, at)
-            decision = None
+            decision, even = None, self.rules.always_two(live.contract.underlying)
             if self.rules.pinnacle:
                 c = live.contract
                 early = oi == 0 and self.oi.early_support(self._legs(live), c.option_type, at)
@@ -2401,7 +2403,7 @@ class Trader:
                 if decision.skip:
                     await self._give_up(live, "index_ran_without_oi")
                     return
-                if decision.single and oi <= 0:
+                if decision.single and oi <= 0 and not even:
                     why_two = f"1 lot: {decision.reason}"
             if self.book is not None and self.book.gave_back and oi <= 0:
                 await self._give_up(live, "today_gave_back_half_its_best_and_OI_does_not_favour_this_call")
@@ -2409,7 +2411,10 @@ class Trader:
             base = self.rules.lots * live.contract.lot_size
             qty = live.planned_qty = base
             most = self.rules.most_lots(live.contract.underlying)
-            if self.rules.second_lot and oi > 0:
+            if even:                          # two lots, whatever open interest says and also after a loss
+                two = self._offers(q, 2 * base, limit)
+                why_two = "" if two else "1 lot: too little offered for 2 lots"
+            elif self.rules.second_lot and oi > 0:
                 if most < 2 * self.rules.lots:
                     why_two = f"1 lot: the limit for {live.contract.underlying}"
                 elif decision is not None and decision.single:
@@ -2473,7 +2478,7 @@ class Trader:
                     if funds >= need3 and q.asks and self._offers(q, 3 * qty, limit):
                         count = 3
                 qty = live.planned_qty = count * qty
-                why_two = f"{count} lots: OI favours it" + (
+                why_two = f"{count} lots" if even else f"{count} lots: OI favours it" + (
                     ", and after a loss the index moves our way" if after_loss else "")
             else:
                 why_two = "1 lot: not enough money for 2"
@@ -3381,9 +3386,7 @@ class Runtime:
         await t.say(("Trader started in PAPER mode: live prices, no real orders." if self.s.mode == "paper" else
                      "Trader started in REAL mode: it places orders on your Zerodha account.") + wallet
                     + f" Strategy {self.rules.strategy}: {self.rules.lots} lot"
-                    + (f" (up to {self.rules.max_entry_lots} with OI, depth and cash"
-                       + (", 2 after a loss if the index moves our way" if self.rules.loss_two else "") + ")"
-                       if self.rules.smarter and self.rules.second_lot else "")
+                    + lots_text(self.rules)
                     + sensex_terms(rules, t.day, "SENSEX at most {}")
                     + f", max {rules.max_open} trades, day loss limit {money(rules.max_day_loss)}"
                     + (" today only, open trades counted" if rules.hard_day_loss else "")
@@ -3403,6 +3406,16 @@ class Runtime:
                 task.cancel()
             await asyncio.gather(*tasks, return_exceptions=True)
             await self.close_session()
+
+
+def lots_text(rules: TradeRules) -> str:
+    """' (...)' after '1 lot' in the start message and the check: when more lots are bought."""
+    if not rules.smarter or not rules.second_lot:
+        return ""
+    if rules.nifty_two:
+        return " (NIFTY 2 on every call the money and the offers cover)"
+    return (f" (up to {rules.max_entry_lots} with OI, depth and cash"
+            + (", 2 after a loss if the index moves our way" if rules.loss_two else "") + ")")
 
 
 def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:
@@ -3427,9 +3440,11 @@ async def check(settings: TraderSettings) -> int:
           f"{'on' if settings.trading else 'OFF'}")
     rules = TradeRules.from_env(tt.read_setting)
     print(f"strategy: {rules.strategy} (TE_STRATEGY), {rules.lots} lot"
-          + (f", up to {rules.max_entry_lots} with OI, depth and cash, give-back check from {money(rules.giveback_arm)}"
-             if rules.smarter and rules.second_lot else ""))
-    print("right after a loss (TE_LOSS_TWO): " + ("up to 2 lots when OI favours the call and the index moved our way "
+          + (f"{', NIFTY 2 on every call the money and the offers cover' if rules.nifty_two else f', up to {rules.max_entry_lots} with OI, depth and cash'}"
+             f", give-back check from {money(rules.giveback_arm)}" if rules.smarter and rules.second_lot else ""))
+    if not rules.nifty_oi_exit:
+        print(f"NIFTY: no open interest exit, a buy needs {rules.room('NIFTY')} points to T1")
+    print("right after a loss (TE_LOSS_TWO): " + ("as any call" if rules.nifty_two and rules.second_lot else "up to 2 lots when OI favours the call and the index moved our way "
           "over 1 and 3 minutes, else 1" if rules.smarter and rules.second_lot and rules.loss_two else "1 lot"))
     print(f"max calls: {rules.max_open}, day loss lock {money(rules.max_day_loss)}"
           + sensex_terms(rules, now_ist().date(), "SENSEX at most {} lot"))
@@ -3450,7 +3465,7 @@ async def check(settings: TraderSettings) -> int:
         print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
     print("roomier NIFTY lock (TE_NIFTY_ROOM): " + {"off": "off", "watch": "recorded beside each trade, never trades",
                                                    "on": "ON, it sells real trades"}[rules.nifty_room if rules.smarter else "off"])
-    if rules.strategy == SENSEX_GUARDIAN:
+    if rules.strategy in GUARDIANS:
         print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "
               f"OI exit at most {rules.guard_oi_exit} points below the fill")
     if settings.mode == "paper":

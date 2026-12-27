@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 
 import teacher_trader as tr
-from teacher_trade import (BUYING, CLOSED, IST, OPEN, SELL, SENSEX_GUARDIAN, STRATEGIES, CallLevels, Quote,
+from teacher_trade import (BUYING, CLOSED, GUARDIANS, IST, OPEN, SELL, SENSEX_GUARDIAN, STRATEGIES, CallLevels, Quote,
                            TeacherBook, TeacherTrade, TradeRules, to_tick)
 
 T0 = datetime(2026, 12, 23, 9, 30, tzinfo=IST)
@@ -84,7 +84,7 @@ def test_everything_else_is_stretch_3():
 def test_no_code_asks_for_the_old_name_alone():
     """A comparison with one Stretch 3 name would quietly leave the other without that rule."""
     for f in ENGINE.glob("teacher_*.py"):
-        assert not re.search(r"[!=]=\s*(PINNACLE_G_STRETCH3|[\"']pinnacle_g_stretch3)", f.read_text(encoding="utf8")), f
+        assert not re.search(r"[!=]=\s*(PINNACLE_G_STRETCH3|SENSEX_GUARDIAN|[\"']pinnacle_g_stretch3)", f.read_text(encoding="utf8")), f
     task = (ENGINE.parent / "scripts/teacher_trader_task.ps1").read_text(encoding="utf8")
     assert set(re.findall(r'"([^"]+)"', re.search(r"ValidateSet\((.*?)\)\]\[string\]\$Strategy", task)[1])) == set(STRATEGIES)
     pin = re.search(r"Arguments -match '([^']+)'", task)[1]             # restart and check read the pinned name back
@@ -98,7 +98,7 @@ def test_only_sensex():
     c, _ = book.replace("a", "c", "S", FAR, T0, expiry=EXPIRY, reason="x", underlying="SENSEX")
     assert a.guardian and c.guardian and not b.guardian and b.t1_lock and not a.t1_lock
     for s in STRATEGIES:
-        if s != SENSEX_GUARDIAN:
+        if s not in GUARDIANS:
             assert not TeacherTrade(FAR, TradeRules(strategy=s), T0, expiry=EXPIRY, underlying="SENSEX").guardian
 
 
