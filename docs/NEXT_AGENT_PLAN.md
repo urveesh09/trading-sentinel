@@ -1,3 +1,17 @@
+## Teacher Execution Start_II | 27 December 2026
+
+Problem. Start_I (pinnacle_g_stretch3_sensex_guardian) sells many NIFTY trades early on open interest that would have won, and its signs for 1, 2 or 3 lots choose no better than chance. The owner's order of 27 December: trade NIFTY with the improved rules for real from the next session and keep Start_I on paper.
+
+Files. teacher_trade (strategy start_ii, three nifty_ rules), teacher_trader (lots, texts), teacher_daycheck (Start_I on paper), scripts/teacher_trader_task.ps1, tests/test_teacher_start_ii.py. No table and no new setting. Base 2c89491c, branch claude/teacher-start-ii.
+
+Evidence (private study, 2025-26, the trader's own code, Rs 25,000 a day). 132 learning days: 159,801 against 117,392 for Start_I, losing days 41 against 51. 51 testing days, rules frozen and five marks written before the look: 56,759 against 42,378, losing days 15 against 19, worst day -5,144 against -3,423. As good by luck on the testing days in 14%. On the 33 newest days it is behind Start_I, 82,375 against 88,618. Limits: 34 plans were compared on the learning days, deleted calls before 21 December are missing, older days use one-second prices. The same 13 days from ticks and from one-second prices: 55,776 and 39,828, so one-second prices do not flatter it.
+
+Acceptance. The build makes the same trades as the tested plan on every day. Start_I and SENSEX stay as they were. SENSEX gets no real order. A failed paper run never costs the day its real comparison.
+
+Rollout. GitHub, pull in Production, then teacher_trader_task.ps1 install -Strategy start_ii with nothing open and the market closed. The containers do not use these files. Rollback: install -Strategy pinnacle_g_stretch3_sensex_guardian (Start_I; also before going to code older than this).
+
+Next. Compare the two lines of the evening message after 10 and 20 trading days. The paper trial of the extra lot (28 December to 1 January) now follows Start_I's paper trades; if it passes, it needs a new decision, because Start_II buys two lots.
+
 ## Teacher Execution holiday calendar | 25 December 2026
 
 Problem. The trader knew weekends but no holidays. On Christmas it opened a Zerodha session at 08:55 and then retried a dead login every 15 s: about 1,200 journal lines and 33 warnings to the group by 10:45. The owner's order: a calendar of the NIFTY and SENSEX holidays, for next year too, released and restarted today.

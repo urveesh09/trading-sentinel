@@ -1,3 +1,7 @@
+## Teacher Execution | Start_II | 27 December 2026
+
+Branch claude/teacher-start-ii on 2c89491c. The strategy start_ii trades NIFTY with two lots on every call, no open interest exit and 5 points of room to the first target; Start_I trades the same calls on paper in the evening check. SENSEX stays on paper. See the system guide for behavior and the active plan for evidence, limits and the way back.
+
 ## Teacher Execution | Holiday calendar | 25 December 2026
 
 Branch claude/teacher-holidays on e95096ad. On NSE and BSE holidays of 2026 and 2027 the Teacher programs leave Zerodha alone (teacher_calendar.py). See the system guide for behavior and the active plan for the sources and the open point about the engine's own list.

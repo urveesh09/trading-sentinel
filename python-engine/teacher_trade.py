@@ -64,6 +64,13 @@ day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trade
   * from T1 it holds at least fill + 75% of D and follows by 14 times the option's normal 5-second movement
     (never closer than the trail above; 1% of the fill stands in for the movement when it is not known yet);
   * from T2 it also holds the middle between T1 and T2.
+"start_ii" (27 Dec 2026, the owner calls it Start_II) is pinnacle_g_stretch3_sensex_guardian (Start_I) with three
+changes on NIFTY calls; SENSEX is as before (on paper only):
+  * no open interest exit: a trade ends by its stop, its lock, 15:15 or the teacher's word;
+  * a buy needs 5 points of room to T1 and to the teacher's stop (Start_I: TE_MIN_ROOM, 2);
+  * two lots on every call, whatever open interest says and also after a loss; one when the money or the offers do
+    not cover two (TE_SECOND_LOT=off: always one). The two entry filters of Start_I stay (index ran without OI;
+    after a given-back day OI must favour the call).
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -87,7 +94,9 @@ CLASSIC, GSAFE_SMARTER = "classic", "gsafe_smarter"
 PINNACLE_G = "pinnacle_g"
 PINNACLE_G_STRETCH3 = "pinnacle_g_stretch3"
 SENSEX_GUARDIAN = "pinnacle_g_stretch3_sensex_guardian"
-STRETCH3 = (PINNACLE_G_STRETCH3, SENSEX_GUARDIAN)      # everything Stretch 3 does applies to both
+START_II = "start_ii"
+GUARDIANS = (SENSEX_GUARDIAN, START_II)                # Start_I and Start_II: the same but for the nifty_* rules
+STRETCH3 = (PINNACLE_G_STRETCH3, *GUARDIANS)           # everything Stretch 3 does applies to all
 STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, *STRETCH3)
 MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
 
@@ -206,6 +215,9 @@ class TradeRules:
     paper_only: tuple = ()                     # ... the indices without real orders on this day (set by for_day)
     paper_side: bool = False                   # ... the evening's paper run: only those indices, nothing else
     loss_two: bool = False                     # 2 lots right after a loss when OI and the index favour the call (TE_LOSS_TWO)
+    nifty_two: bool = False                    # start_ii: two lots on every NIFTY call, whatever OI says
+    nifty_min_room: Optional[Decimal] = None   # start_ii: min_room of NIFTY calls; None: as any other call
+    nifty_oi_exit: bool = True                 # start_ii: False, no open interest exit on NIFTY
     early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
     step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
     step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
@@ -250,6 +262,10 @@ class TradeRules:
             raise ValueError("bad SENSEX guardian settings")
         if self.sensex_lots is not None and not 1 <= self.sensex_lots <= 3:
             raise ValueError(f"TE_SENSEX_LOTS must be 1..3, got {self.sensex_lots}")
+        if self.nifty_two and not self.stretch3:
+            raise ValueError("two lots on every NIFTY call need the start_ii rules")
+        if self.nifty_min_room is not None and self.nifty_min_room < 0:
+            raise ValueError("the NIFTY room must not be negative")
         if not Decimal("0.2") <= self.step_floor_at <= self.step_from <= self.protect_at:
             raise ValueError("bad early step settings")
 
@@ -273,8 +289,18 @@ class TradeRules:
 
     def most_lots(self, underlying: str) -> int:
         """The most lots one call of this index may buy."""
+        if self.always_two(underlying):
+            return 2
         most = self.max_entry_lots
         return most if self.sensex_lots is None or underlying != "SENSEX" else min(most, self.sensex_lots)
+
+    def always_two(self, underlying: str) -> bool:
+        """Two lots on every call of this index, whatever open interest says (start_ii, NIFTY)?"""
+        return self.nifty_two and self.second_lot and underlying == "NIFTY"
+
+    def room(self, underlying: str) -> Decimal:
+        """How far a buy must stay from the first target and from the teacher's stop."""
+        return self.nifty_min_room if self.nifty_min_room is not None and underlying == "NIFTY" else self.min_room
 
     def takes(self, underlying: str) -> bool:
         """May calls of this index be bought here? An index on paper only never gets a real order."""
@@ -283,7 +309,7 @@ class TradeRules:
     def for_day(self, day: date) -> "TradeRules":
         """These rules with the owner's own terms for that one day, if there are any (SPECIAL_DAYS), and with the
         indices that are on paper only that day."""
-        terms = dict(SPECIAL_DAYS.get(day) or {}) if self.strategy == SENSEX_GUARDIAN else {}
+        terms = dict(SPECIAL_DAYS.get(day) or {}) if self.strategy in GUARDIANS else {}
         if self.sensex_paper and day >= SENSEX_PAPER_FROM:
             terms["paper_only"] = ("SENSEX",)
         return replace(self, **terms) if terms else self
@@ -302,13 +328,15 @@ class TradeRules:
         take("TE_STRATEGY", "strategy", lambda v: str(v).strip().lower())
         kw["t1_lock"] = kw["strategy"] in STRETCH3      # the owner's choice of 22 Dec 2026
         take("TE_T1_LOCK", "t1_lock", _onoff)
-        kw["nifty_room"] = "on" if kw["strategy"] == SENSEX_GUARDIAN else "off"     # the owner's choice of 23 Dec 2026
+        if kw["strategy"] == START_II:                  # the owner's choice of 27 Dec 2026
+            kw.update(nifty_two=True, nifty_min_room=Decimal(5), nifty_oi_exit=False)
+        kw["nifty_room"] = "on" if kw["strategy"] in GUARDIANS else "off"           # the owner's choice of 23 Dec 2026
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
-        kw["sensex_lots"] = 1 if kw["strategy"] == SENSEX_GUARDIAN else None        # the owner's choice of 24 Dec 2026
+        kw["sensex_lots"] = 1 if kw["strategy"] in GUARDIANS else None              # the owner's choice of 24 Dec 2026
         take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
-        kw["sensex_paper"] = kw["strategy"] == SENSEX_GUARDIAN                      # the owner's choice of 24 Dec 2026
+        kw["sensex_paper"] = kw["strategy"] in GUARDIANS                            # the owner's choice of 24 Dec 2026
         take("TE_SENSEX_PAPER", "sensex_paper", _onoff)
-        kw["loss_two"] = kw["strategy"] == SENSEX_GUARDIAN                          # the owner's choice of 24 Dec 2026
+        kw["loss_two"] = kw["strategy"] in GUARDIANS                                # the owner's choice of 24 Dec 2026
         take("TE_LOSS_TWO", "loss_two", _onoff)
         take("TE_SECOND_LOT", "second_lot", _onoff)
         take("TE_GIVEBACK_ARM", "giveback_arm", _d)
@@ -453,7 +481,9 @@ class TeacherTrade:
         self.t1_lock = rules.smarter and rules.t1_lock and underlying == "NIFTY" and not self.room
         self.movement: Optional[Callable] = None     # room: normal 5-second movement at a time (teacher_room.Moves)
         self.move: Optional[Decimal] = None          # ... as measured when the lock started
-        self.guardian = rules.strategy == SENSEX_GUARDIAN and underlying == "SENSEX"
+        self.guardian = rules.strategy in GUARDIANS and underlying == "SENSEX"
+        self.oi_exit = rules.nifty_oi_exit or underlying != "NIFTY"
+        self.min_room = rules.room(underlying)
         self.steps = rules.smarter and rules.early_steps and underlying == "NIFTY"
         self.old_stop: Optional[Decimal] = None      # t1_lock: where the old trail would stand ...
         self.old_exit: Optional[Decimal] = None      # ... and the bid when it would have sold
@@ -473,8 +503,8 @@ class TeacherTrade:
         self.chased = False             # gsafe_smarter: bought above the band, up to the halfway cap
         self.cost = Decimal(0)          # gsafe_smarter: round-trip costs per unit, set at the fill
         r, lv = rules, levels
-        self.band_low = to_tick(max(lv.entry_low, lv.stop + r.min_room), r.tick, up=True)
-        self.band_high = to_tick(min(lv.entry_high + r.entry_above, lv.targets[0] - r.min_room), r.tick)
+        self.band_low = to_tick(max(lv.entry_low, lv.stop + self.min_room), r.tick, up=True)
+        self.band_high = to_tick(min(lv.entry_high + r.entry_above, lv.targets[0] - self.min_room), r.tick)
         if self.band_low > self.band_high:
             self._cancel("no_room_to_buy")
 
@@ -620,7 +650,7 @@ class TeacherTrade:
             if not self.rules.smarter:      # a wrong message, or the move is already gone
                 return self._cancel("price_above_band")
             lv, r = self.levels, self.rules
-            cap = to_tick(min(lv.entry_high + (lv.targets[0] - lv.entry_high) / 2, lv.targets[0] - r.min_room),
+            cap = to_tick(min(lv.entry_high + (lv.targets[0] - lv.entry_high) / 2, lv.targets[0] - self.min_room),
                           r.tick)
             if ask > cap:
                 return []                   # too far above: keep waiting for it to come back
@@ -691,7 +721,7 @@ class TeacherTrade:
         drop = gap * r.oi_exit_at
         if self.guardian:
             drop = min(drop, r.guard_oi_exit)
-        if bid <= e - drop and oi < 0:
+        if self.oi_exit and bid <= e - drop and oi < 0:
             return self._sell("oi_exit")
         floor = e + max(r.floor_min, self.cost + r.tick)
         new, why = self.stop, self.stop_reason

@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher Start_II (27 Dec): built in Dev on 2c89491c. All Teacher tests pass (43 new). 20 deliberate breaks: 18 caught at once, one by a test added for it, one changes nothing. The build makes the very trades of the tested plan on all 183 days (511 trades), and Start_I (33 days) and SENSEX (22 days) are equal in every trade to Production. The evening check was run on the recorded 23 December with it: no errors, 6 minutes.
+- [ ] Release: merge, pull in Production, pin start_ii with teacher_trader_task.ps1 install (nothing open, market closed). On 28 December the start message must say "Strategy start_ii" and "SENSEX on paper only", a NIFTY call "2 lots (130)", and the evening message must have a line "Start_I on paper".
+- [ ] Look at Start_II against Start_I after 10 and 20 trading days (see the active plan).
 - [x] Teacher holiday calendar (25 Dec): built in Dev on e95096ad. All Teacher tests pass (21 new); the guard on what the channel reader may import now covers the calendar too, which may use dates only. 15 deliberate breaks: 14 caught at once, the last one (a wrong 2027 date) by a test added for it. No trade or order was open at the release.
 - [ ] Release: merge, pull in Production, start the Teacher Reader and Teacher Trader tasks again. On a holiday there is one message and no Zerodha request; on 28 December a line "Kite session ready" from 08:55.
 - [ ] The engine's own holiday list needs 2027 before 26 January (see the active plan).

@@ -1,3 +1,10 @@
+## Teacher Execution Start_II | 27 December 2026
+
+- **What it is.** The strategy start_ii (the owner says Start_II) is Start_I (pinnacle_g_stretch3_sensex_guardian) with other NIFTY rules. The Teacher Trader task pins it; TE_MODE decides paper or real as before.
+- **NIFTY.** Two lots on every call, also after a loss and whatever open interest says; one lot when the free cash or the offers inside the buy limit do not cover two; TE_SECOND_LOT=off makes it always one. A buy needs 5 points to the first target and to the teacher's stop, so a call with a nearer first target is left out ("no room to buy"). There is no open interest exit: a trade ends by its stop, the profit lock, 15:15 or the teacher's word.
+- **As in Start_I.** First stop, profit lock, buy zone, waiting time, the filter "index ran without OI", the check after a day gave back half, two open trades, the day limit of 5,000, the buying hours, and SENSEX on paper only with its own rules.
+- **Evening check.** The replay follows Start_II. One more replay lets Start_I trade the same NIFTY calls on paper with the same cash, and the message shows both results at the same prices, for the day and since the start. The paper extra lot stays with Start_I. A failure there never costs the real comparison.
+
 ## Teacher Execution holiday calendar | 25 December 2026
 
 - **What it is.** teacher_calendar.py holds the days NSE and BSE are closed in 2026 and 2027, besides Saturday and Sunday. NIFTY and SENSEX options close on the same days. The trader, the channel reader and the evening check use it; the engine keeps its own list (market_calendar) and a test compares the two for every year both know.

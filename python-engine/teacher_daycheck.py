@@ -8,7 +8,10 @@ what the time and the orders at Zerodha cost.
 An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
 not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result.
 
-From 28 Dec 2026 the first replay also keeps the extra NIFTY lot of Start_I on paper beside its trades
+While Start_II (start_ii) trades NIFTY with real money, Start_I (pinnacle_g_stretch3_sensex_guardian) trades the
+same NIFTY calls on paper in one more replay, with the same cash: its paper result.
+
+From 28 Dec 2026 the replay of Start_I also keeps its extra NIFTY lot on paper beside its trades
 (teacher_extra.py). It changes nothing in the replay, and no real order knows about it.
 
 A separate program that only reads: the trader's and the reader's databases are opened read only, the ticks are
@@ -46,7 +49,7 @@ from teacher_calendar import market_day
 from teacher_extra import ExtraLots
 from teacher_kite import Instruments, decode_quote
 from teacher_oi import INDEX_TOKEN
-from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, Quote, TradeRules
+from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, START_II, Quote, TradeRules
 from teacher_trader import LEDGER_DB, TRADER_DB, contract_from_json, money
 
 OUT = tr.DATA / "teacher_daycheck"
@@ -381,6 +384,27 @@ def paper_lines(res: dict, earlier: list) -> list:
     return lines
 
 
+def start_i_lines(res: dict, earlier: list) -> list:
+    """Start_I on paper beside Start_II, both at the replay's prices: the day and since it began."""
+    p = res.get("start_i")
+    if p is None:
+        return []
+    if "failed" in p:
+        return [f"🧪 Start_I on paper: today's result could not be made ({p['failed']})."]
+    both = lambda rs: [sum((Decimal(x) for x in side), Decimal(0)) for side in
+                       ([r["start_i"]["net"] for r in rs], [r["replay_net"] for r in rs])]
+    text = lambda rs: "Start_I {}, Start_II {} at the same prices".format(*map(money, both(rs)))
+    rows = p["trades"]
+    lines = [f"🧪 Start_I on paper (no real money): {len(rows)} NIFTY trade{'s' if len(rows) != 1 else ''}, "
+             f"{sum(Decimal(x['net'] or 0) > 0 for x in rows)} won. {text([res])}."]
+    before = [e for e in earlier if "trades" in e.get("start_i", {})]
+    if before:
+        lines.append(f"Since {min(date.fromisoformat(e['day']) for e in before):%d %b}: {text([*before, res])}.")
+    if p["trouble"]:
+        lines.append(f"⚠️ Start_I's paper run had {len(p['trouble'])} errors: treat its numbers with care.")
+    return lines
+
+
 LEFT_OUT = {"ran": "NIFTY had already run {run:.0f} points", "money": "not enough money", "offers": "too few units on offer"}
 
 
@@ -449,7 +473,7 @@ def message(res: dict, earlier: list) -> str:
             lines.append(f"Since {since:%d %b}: {every['trades']} like-for-like trades, {costs(every)}.")
     if res["trouble"]:
         lines.append(f"⚠️ The replay had {len(res['trouble'])} errors: treat its numbers with care.")
-    return "\n".join(lines + paper_lines(res, earlier) + extra_lines(res, earlier))
+    return "\n".join(lines + start_i_lines(res, earlier) + paper_lines(res, earlier) + extra_lines(res, earlier))
 
 
 # =============================================================================== running
@@ -463,9 +487,17 @@ def results() -> list:
 
 def check_day(d: Day, folder: Path) -> dict:
     began = _time.monotonic()
-    extra = ExtraLots() if d.strategy == SENSEX_GUARDIAN and d.day >= EXTRA_FROM else None
+    extra = ExtraLots() if d.strategy in (SENSEX_GUARDIAN, START_II) and d.day >= EXTRA_FROM else None
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        res = compare(d, asyncio.run(replay(d, folder, Path(tmp), extra=extra)))
+        res = compare(d, asyncio.run(replay(d, folder, Path(tmp), extra=None if d.strategy == START_II else extra)))
+    if d.strategy == START_II:                # Start_I trades the same calls on paper; the extra lot is Start_I's
+        try:                                  # (a failure here never costs the day its real comparison)
+            with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+                res["start_i"] = paper_result(asyncio.run(replay(
+                    dataclasses.replace(d, strategy=SENSEX_GUARDIAN), folder, Path(tmp), extra=extra)))
+        except Exception as exc:              # noqa: BLE001
+            print(f"{d.day}: Start_I's paper run failed: {type(exc).__name__}: {exc}", flush=True)
+            res["start_i"], extra = {"failed": type(exc).__name__}, None
     if extra is not None:
         res["extra"] = extra.result()
     indices = day_rules(d).for_day(d.day).paper_only

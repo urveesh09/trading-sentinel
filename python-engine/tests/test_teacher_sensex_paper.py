@@ -10,7 +10,7 @@ import pytest
 import teacher_daycheck as dc
 import teacher_trade
 import teacher_trader as tr
-from teacher_trade import (CANCELLED, CLOSED, OPEN, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, STRATEGIES, WAITING, TeacherBook,
+from teacher_trade import (CANCELLED, CLOSED, GUARDIANS, OPEN, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, STRATEGIES, WAITING, TeacherBook,
                            CallLevels, TradeRules)
 from tests.test_teacher_day_terms import MODES, USUAL, again, world
 from tests.test_teacher_daycheck import at, ledgers, packet, quiet, write_archive  # noqa: F401 (quiet: a fixture)
@@ -60,7 +60,7 @@ def test_the_setting_and_its_first_day():
         assert side.takes("SENSEX") == (i >= 0) and not side.takes("NIFTY")
         if i >= 0:                                                                   # nothing else changes
             assert dataclasses.replace(rules, paper_only=()) == USUAL
-    for name in set(STRATEGIES) - {SENSEX_GUARDIAN}:
+    for name in set(STRATEGIES) - set(GUARDIANS):
         rules = TradeRules.from_env({"TE_STRATEGY": name}.get)
         assert not rules.sensex_paper and rules.for_day(SENSEX_PAPER_FROM) is rules
     with pytest.raises(ValueError):

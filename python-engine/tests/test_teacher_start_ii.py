@@ -1,0 +1,254 @@
+"""Start_II (start_ii, 27 Dec 2026): Start_I with other NIFTY rules on real money (two lots on every call, no open
+interest exit, 5 points of room to T1), and Start_I on paper beside it in the evening check."""
+import dataclasses
+import json
+from datetime import date
+from decimal import Decimal as D
+
+import pytest
+
+import teacher_daycheck as dc
+import teacher_trader as tr
+from teacher_broker import side_charges
+from teacher_trade import (BUY, CANCELLED, CLOSED, OPEN, SELL, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, START_II, STRATEGIES,
+                           WAITING, CallLevels, Quote, TeacherTrade, TradeRules)
+from tests.test_teacher_close_cash_lots import called
+from tests.test_teacher_day_terms import MODES
+from tests.test_teacher_daycheck import CH, DAY, at, ledgers, quiet, ticks, write_archive  # noqa: F401
+from tests.test_teacher_extra import a_day, go
+from tests.test_teacher_trader import EXP, T0, FakeKite, World, _kb, depth_tick, run
+
+env = lambda name, **kw: TradeRules.from_env({"TE_STRATEGY": name, **kw}.get)
+ONE, TWO = env(SENSEX_GUARDIAN), env(START_II)
+
+
+# ============================================================================= the settings
+def test_it_is_start_i_but_for_three_nifty_rules():
+    assert START_II == "start_ii" and START_II in STRATEGIES and TWO.smarter and TWO.pinnacle and TWO.stretch3
+    assert dataclasses.replace(TWO, strategy=SENSEX_GUARDIAN, nifty_two=False, nifty_min_room=None, nifty_oi_exit=True) == ONE
+    assert (TWO.nifty_two, TWO.nifty_min_room, TWO.nifty_oi_exit) == (True, 5, False)
+    assert (TWO.most_lots("NIFTY"), TWO.most_lots("SENSEX"), TWO.room("NIFTY"), TWO.room("SENSEX")) == (2, 1, 5, 2)
+    assert (TWO.max_day_loss, TWO.max_open, TWO.nifty_room, TWO.sensex_paper, TWO.lots) == (5000, 2, "on", True, 1)
+    assert env(START_II, TE_SECOND_LOT="off").most_lots("NIFTY") == 1
+    assert TWO.for_day(SENSEX_PAPER_FROM).paper_only == ("SENSEX",)
+    for name in set(STRATEGIES) - {START_II}:
+        r = env(name)
+        assert (r.nifty_two, r.nifty_min_room, r.nifty_oi_exit) == (False, None, True) and r.room("NIFTY") == r.min_room
+    for bad in ({"nifty_two": True}, {"nifty_min_room": D(-1)}, {"strategy": START_II, "lots": 2}):
+        with pytest.raises(ValueError):
+            TradeRules(**bad)
+    assert tr.TraderSettings.from_env({"TE_STRATEGY": START_II}.get).paper_wallet == 25000
+
+
+def test_what_it_says_about_itself():
+    assert tr.lots_text(TWO) == " (NIFTY 2 on every call the money and the offers cover)"
+    assert tr.lots_text(ONE) == " (up to 3 with OI, depth and cash, 2 after a loss if the index moves our way)"
+    assert tr.lots_text(TradeRules()) == tr.lots_text(env(START_II, TE_SECOND_LOT="off")) == ""
+
+
+# ============================================================================= one trade
+def trade(rules, underlying="NIFTY", t1=110, stop=80, high=95):
+    return TeacherTrade(CallLevels(D(95), D(high), (D(t1), D(t1 + 20)), D(stop)), rules, T0, expiry=EXP, underlying=underlying)
+
+
+def quote(px, bid=None):
+    return Quote(T0, D(str(px)), D(str(px if bid is None else bid)), D(str(px)))
+
+
+def test_the_room_to_the_first_target_and_to_the_stop():
+    for rules, high, low in ((ONE, 100, 95), (TWO, 98, 95)):
+        t = trade(rules, t1=103)
+        assert (t.band_high, t.band_low) == (min(high, 101), low)
+    assert trade(TWO, stop=92).band_low == 97 and trade(ONE, stop=92).band_low == 95
+    for t1, state in ((100, WAITING), (99, CANCELLED)):               # T1 five points over the call is the least
+        t = trade(TWO, t1=t1)
+        assert t.state == state and trade(ONE, t1=t1).state == WAITING
+    assert t.end_reason == "no_room_to_buy" and trade(TWO, "SENSEX", t1=99).state == WAITING
+    chase = trade(TWO, t1=106)                                        # above the band: halfway, never nearer than 5
+    assert chase.on_quote(quote(100.6)) == []
+    assert chase.on_quote(quote(100.5))[0].kind == BUY and chase.band_high == D("100.50")
+    near = trade(TWO, t1=104)
+    assert near.on_quote(quote(99.5)) == [] and near.on_quote(quote(99))[0].kind == BUY
+
+
+def test_sensex_keeps_start_is_rules():
+    one, two = trade(ONE, "SENSEX"), trade(TWO, "SENSEX")
+    assert one.guardian and two.guardian and not trade(TWO).guardian and trade(TWO).room and not two.room
+    assert (one.band_low, one.band_high, one.oi_exit) == (two.band_low, two.band_high, two.oi_exit) == (95, 100, True)
+
+
+def test_no_open_interest_exit_on_nifty_only():
+    def fallen(rules, underlying):
+        t = trade(rules, underlying)
+        t.on_quote(quote(96))
+        t.bought(D(96), T0, cost=D(1))
+        return t, t.on_quote(quote(81.9), -1)
+    for rules, underlying, sold in ((ONE, "NIFTY", True), (TWO, "NIFTY", False), (ONE, "SENSEX", True), (TWO, "SENSEX", True)):
+        t, acts = fallen(rules, underlying)
+        assert [a.kind for a in acts] == ([SELL] if sold else []) and (t.end_reason == "oi_exit") == sold, (rules.strategy, underlying)
+    t, _ = fallen(TWO, "NIFTY")
+    assert t.on_quote(quote(80), -1)[0].reason == t.stop_reason == "stop"             # the stop still sells
+
+
+def test_the_lock_is_start_is():
+    for path in ([98, 107, 109, 104], [98, 107.5, 111, 125, 131, 118], [97, 107.2, 105, 103]):
+        ends = []
+        for rules in (ONE, TWO):
+            t = trade(rules)
+            t.on_quote(quote(96))
+            t.bought(D(96), T0, cost=D(1))
+            stops = []
+            for px in path:
+                t.on_quote(quote(px), 1)
+                stops.append((t.state, t.stop, t.end_reason))
+            ends.append(stops)
+        assert ends[0] == ends[1] and ends[0][-1][0] != OPEN
+
+
+# ============================================================================= the lots
+CASES = {                              # what changes: (arguments, rules, lots, words in the message)
+    "OI for it": (dict(oi=1), TWO, 2, "(2 lots)"),
+    "OI neutral, index against": (dict(oi=0, path=lambda b: b), TWO, 2, "(2 lots)"),
+    "OI against, index against": (dict(oi=-1, path=lambda b: b), TWO, 2, "(2 lots)"),
+    "after a loss": (dict(loss=True, path=lambda b: b), TWO, 2, "(2 lots)"),
+    "after a loss, OI against": (dict(loss=True, oi=-1, path=lambda b: b), TWO, 2, "(2 lots)"),
+    "index weak": (dict(path=lambda b: 180 - b + (900 if b == 105 else 0)), TWO, 2, "(2 lots)"),
+    "no index minute": (dict(oi=0, minute=False), TWO, 2, "(2 lots)"),
+    "index ran without OI": (dict(oi=0), TWO, 0, None),               # Start_I's filter stays
+    "thin": (dict(n=129), TWO, 1, "too little offered for 2 lots"),
+    "just enough offered": (dict(n=130), TWO, 2, "(2 lots)"),
+    "one lot always": (dict(), env(START_II, TE_SECOND_LOT="off"), 1, None),
+    "Start_I": (dict(), ONE, 3, "3 lots: OI favours it"),
+}
+
+
+@MODES
+@pytest.mark.parametrize("case", CASES)
+def test_two_lots_on_every_call(tmp_path, mode, case):
+    args, rules, lots, words = CASES[case]
+    fake = FakeKite(cash=60000.0)
+    w = World(tmp_path, mode=mode, rules=rules, wallet=D(60000), broker=_kb(fake) if mode == "real" else None)
+
+    async def play():
+        live = await called(w, **args)
+        assert live.bought_qty == 65 * lots
+        watch, = [t for t in w.texts() if "Watching for entry" in t]
+        assert ("2 lots (130), 1 if the money or the offers do not cover 2," in watch) == (rules is TWO)
+        if mode == "real":
+            assert fake.position == 65 * lots and len([p for p in fake.placed if p["side"] == "BUY"]) == (lots > 0)
+        if not lots:
+            assert live.trade.end_reason == "index_ran_without_oi"
+            return
+        assert live.trade.state == OPEN and live.planned_qty == 65 * lots
+        if mode == "real":
+            assert fake.orders_[live.stop_order]["quantity"] == 65 * lots              # the whole holding is protected
+        bought, = [t for t in w.texts() if "✅ Bought" in t]
+        assert words is None or words in bought
+        w.now = T0.replace(hour=15, minute=15)
+        await depth_tick(w, 97, bids=[(400, 97)], asks=[(400, 98)], secs=0)
+        assert live.trade.state == CLOSED and live.sold_qty == 65 * lots and fake.position == 0
+    run(play())
+
+
+NEED = lambda lots: D(100) * 65 * lots + side_charges("NFO", "BUY", D(100) * 65 * lots) + 50
+
+
+@pytest.mark.parametrize("cash,lots", [(60000, 2), (NEED(2) + 1, 2), (NEED(2) - 1, 1), (NEED(1) + 1, 1), (NEED(1) - 1, 0)])
+def test_the_money_decides_between_two_one_and_none(tmp_path, cash, lots):
+    fake = FakeKite(cash=float(cash))
+    w = World(tmp_path, mode="real", rules=TWO, broker=_kb(fake))
+
+    async def play():
+        assert (await called(w)).bought_qty == 65 * lots == fake.position
+        assert any("1 lot: not enough money for 2" in t for t in w.texts()) == (lots == 1)
+        assert any("not enough money. Free" in t for t in w.texts()) == (lots == 0)
+    run(play())
+
+
+@MODES
+def test_a_day_that_gave_back_half_still_asks_open_interest(tmp_path, mode):
+    for oi, lots in ((1, 2), (0, 0), (-1, 0)):
+        fake = FakeKite(cash=60000.0)
+        (tmp_path / str(oi)).mkdir()
+        w = World(tmp_path / str(oi), mode=mode, rules=TWO, wallet=D(60000), broker=_kb(fake) if mode == "real" else None)
+
+        async def play():
+            w.trader.ensure_day(w.now.date())
+            w.trader.book.gave_back = True
+            assert (await called(w, oi=oi, path=lambda b: b if oi <= 0 else 180 - b)).bought_qty == 65 * lots
+        run(play())
+
+
+@MODES
+def test_the_day_limit_and_a_restart_are_as_before(tmp_path, mode):
+    fake = FakeKite(cash=60000.0)
+    w = World(tmp_path, mode=mode, rules=TWO, wallet=D(60000), broker=_kb(fake) if mode == "real" else None)
+
+    async def play():
+        live = await called(w)
+        assert live.held == 130
+        w.trader = w.make(_kb(fake) if mode == "real" else None)
+        w.trader.ensure_day(w.now.date())
+        back = w.live()
+        assert back is not live and back.held == 130 and back.trade.state == OPEN and not back.trade.oi_exit
+        assert back.trade.band_high == live.trade.band_high
+        w.trader.book.halt()
+        w.post(2, "BUY NIFTY 26100 CE 22 DEC @95 TARGET 110/130 SL 80")
+        await w.poll()
+        assert f"{CH}:2" not in w.trader.live
+    run(play())
+
+
+# ============================================================================= the evening check
+def test_start_i_trades_the_same_calls_on_paper(tmp_path, quiet, monkeypatch):  # noqa: F811
+    d, folder = go(tmp_path, a_day([98, 104, 109, 110, 100]))
+    alone = dc.check_day(d, folder)
+    d.strategy = START_II
+    res = dc.check_day(d, folder)
+    row, = res["rows"]
+    assert row["replay"]["lots"] == 2 and res["strategy"] == START_II
+    one, = res["start_i"]["trades"]
+    assert one == alone["rows"][0]["replay"] and one["lots"] == 1 and "extra" not in res and "start_i" not in alone
+    text = dc.message(res, [])
+    m = lambda x: dc.money(D(x))
+    assert (f"🧪 Start_I on paper (no real money): 1 NIFTY trade, 1 won. Start_I {m(one['net'])}, "
+            f"Start_II {m(row['replay']['net'])} at the same prices.") in text
+    assert "Since" not in text and "Start_I" not in dc.message(alone, [])
+    text = dc.message(res, [{**res, "day": "2026-12-18"}, {**alone, "day": "2026-12-17"},
+                            {**res, "day": "2026-12-16", "start_i": {"failed": "X"}}])
+    assert f"Since 18 Dec: Start_I {m(2 * D(one['net']))}, Start_II {m(2 * D(row['replay']['net']))} at the same prices." in text
+    assert json.loads((dc.OUT / f"{DAY}.json").read_text(encoding="utf-8")) == res
+
+
+def test_the_extra_lot_stays_with_start_i(tmp_path, quiet, monkeypatch):  # noqa: F811
+    monkeypatch.setattr(dc, "EXTRA_FROM", DAY)
+    d, folder = go(tmp_path, a_day([98, 104, 109, 110, 100]))
+    alone = dc.check_day(d, folder)
+    d.strategy = START_II
+    res = dc.check_day(d, folder)
+    assert res["extra"] == alone["extra"] and res["extra"]["trades"][0]["normal_lots"] == 1
+
+
+def test_a_failed_paper_run_never_costs_the_day_its_comparison(tmp_path, quiet, monkeypatch):  # noqa: F811
+    monkeypatch.setattr(dc, "EXTRA_FROM", DAY)
+    d, folder = go(tmp_path, a_day([98, 70]))
+    d.strategy, good = START_II, dc.replay
+
+    async def bad(day, *a, **k):
+        if day.strategy == SENSEX_GUARDIAN:
+            raise RuntimeError("x")
+        return await good(day, *a, **k)
+    monkeypatch.setattr(dc, "replay", bad)
+    res = dc.check_day(d, folder)
+    assert res["rows"][0]["replay"]["net"] and res["start_i"] == {"failed": "RuntimeError"} and "extra" not in res
+    assert "Start_I on paper: today's result could not be made (RuntimeError)." in dc.message(res, [])
+
+
+def test_the_strategy_is_read_back_from_the_log(tmp_path):
+    reader, trader = ledgers(tmp_path)
+    store = tr.Store(trader)
+    store.db.execute("INSERT INTO tt_journal(at,mode,call_id,text) VALUES(?,?,?,?)", (
+        at("08:50:00").isoformat(), "real", None, f"Trader started in REAL mode: it places orders. Strategy {TWO.strategy}: 1 lot"
+        + tr.lots_text(TWO)))
+    store.db.close()
+    assert dc.load_day(DAY, reader, trader, CH).strategy == START_II
