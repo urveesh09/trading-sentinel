@@ -6,7 +6,8 @@ prices. It buys at the ask and sells at the bid of the moment it decides. The di
 what the time and the orders at Zerodha cost.
 
 An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
-not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result.
+not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
+strategy and by its shadow (teacher_sensex_rules.py), both on paper.
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
 1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE).
@@ -43,7 +44,9 @@ from types import SimpleNamespace
 from typing import Optional
 
 import teacher_observer as to
+import teacher_sensex_rules as sx
 import teacher_telegram as tt
+import teacher_trade
 import teacher_trader as tr
 from teacher_calendar import market_day
 from teacher_extra import ExtraLots
@@ -213,12 +216,14 @@ def day_rules(d: Day, setting=tt.read_setting) -> TradeRules:
 
 
 async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks=None, paper_side: bool = False,
-                 extra: Optional[ExtraLots] = None) -> dict:
+                 extra: Optional[ExtraLots] = None, sensex: Optional[str] = None) -> dict:
     """The day through the trader's own code. {call id: {...}} of what it bought, and the rest with the reason.
     paper_side: only the indices that are on paper only that day, with their own START_CASH.
-    extra: follows the NIFTY trades with the paper extra lot; it only looks."""
+    extra: follows the NIFTY trades with the paper extra lot; it only looks.
+    sensex: SENSEX is traded by this strategy of teacher_sensex_rules."""
     get = lambda name: {"TE_MODE": "paper", "TE_STRATEGY": d.strategy}.get(name) or setting(name)
     rules = dataclasses.replace(day_rules(d, setting), paper_side=paper_side)
+    rules = sx.rules_for(rules) if sensex else rules
     cash = START_CASH if paper_side else d.cash
     settings = dataclasses.replace(tr.TraderSettings.from_env(get), owner_ids=frozenset({1}), channel_id=d.channel_id,
                                    paper_wallet=cash)
@@ -231,8 +236,11 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
     clock = SimpleNamespace(now=start + timedelta(hours=8, minutes=55))
     options, feed, trouble = ListedOptions(folder), Feed(), []
     saved, tr._time = tr._time, SimpleNamespace(monotonic=lambda: (clock.now - start).total_seconds())
+    usual, Trader = teacher_trade.TeacherTrade, sx.trader_class(sensex, tr.Trader) if sensex else tr.Trader
     try:
-        trader = tr.Trader(settings, rules, store, tr.Ledger(tmp / "reader.db", d.channel_id), bot=SilentBot(),
+        if sensex:                            # (this replay's trades only: put back below)
+            teacher_trade.TeacherTrade = sx.trade_class(sensex, usual)
+        trader = Trader(settings, rules, store, tr.Ledger(tmp / "reader.db", d.channel_id), bot=SilentBot(),
                            instruments=options, feed=feed, clock=lambda: clock.now,
                            log=lambda m: trouble.append(m) if " failed" in m or "broke off" in m else None)
         trader.broker = tr.PaperBroker(trader.wallet)
@@ -312,7 +320,7 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
             k: v for k, v in store.call_notes("paper").items() if k not in trader.live}
         return {"trades": rows, "not_bought": left, "prices_used": used, "trouble": trouble[:20]}
     finally:
-        tr._time = saved
+        tr._time, teacher_trade.TeacherTrade = saved, usual
         observer.close()
         store.db.close()
 
@@ -363,27 +371,35 @@ def paper_result(r: dict) -> dict:
 
 
 def paper_lines(res: dict, earlier: list) -> list:
-    """The paper result of the day and since it began, for the evening's message."""
-    p = res.get("paper")
-    if p is None:
-        return []
-    name = " and ".join(p["indices"])
-    if "failed" in p:
-        return [f"🧪 {name} on paper: today's result could not be made ({p['failed']})."]
-    won = lambda rows: sum(Decimal(x["net"] or 0) > 0 for x in rows)
-    count = lambda rows: f"{len(rows)} trade{'s' if len(rows) != 1 else ''}, {won(rows)} won"
-    rows = p["trades"]
-    lines = [f"🧪 {name} on paper (no real money): " + (
-        f"{count(rows)}, {money(Decimal(p['net']))}." if rows else "no trades today.")]
-    lines += [f"• {x['what']}, {x['lots']} lot{'s' if x['lots'] != 1 else ''}: {money(Decimal(x['net'] or 0))}." for x in rows]
-    before = [e for e in earlier if "trades" in e.get("paper", {})]
-    if before:
-        every = [x for e in before for x in e["paper"]["trades"]] + rows
-        since = min(date.fromisoformat(e["day"]) for e in before)
-        lines.append(f"Since {since:%d %b}: {count(every)}, "
-                     f"{money(sum((Decimal(x['net'] or 0) for x in every), Decimal(0)))}.")
-    if p["trouble"]:
-        lines.append(f"⚠️ The paper run had {len(p['trouble'])} errors: treat its numbers with care.")
+    """The SENSEX main strategy and its shadow, both on paper: the day and since they began, for the evening's message."""
+    lines = []
+    for key in ("paper", "shadow"):
+        p = res.get(key)
+        if p is None:
+            continue
+        name = sx.NAMES.get(p.get("rule"), "SENSEX")
+        if "failed" in p:
+            lines.append(f"🧪 {name} on paper: today's result could not be made ({p['failed']}).")
+            continue
+        won = lambda rows: sum(Decimal(x["net"] or 0) > 0 for x in rows)
+        count = lambda rows: f"{len(rows)} trade{'s' if len(rows) != 1 else ''}, {won(rows)} won"
+        rows = p["trades"]
+        lines.append(f"🧪 {name} on paper (no real money): " + (
+            f"{count(rows)}, {money(Decimal(p['net']))}." if rows else "no trades today."))
+        if key == "paper":
+            lines += [f"• {x['what']}, {x['lots']} lot{'s' if x['lots'] != 1 else ''}: {money(Decimal(x['net'] or 0))}."
+                      for x in rows]
+        # Only days that have both, so the two can be compared.
+        before = [e for e in earlier if all("trades" in e.get(k, {}) and e[k].get("rule") == res.get(k, {}).get("rule")
+                                            for k in ("paper", "shadow"))]
+        if before and all("trades" in res.get(k, {}) for k in ("paper", "shadow")):
+            days = [e[key] for e in before] + [p]
+            since = min(date.fromisoformat(e["day"]) for e in before)
+            lines.append(f"Since {since:%d %b}: {count([x for e in days for x in e['trades']])}, "
+                         f"{money(sum((Decimal(e['net']) for e in days), Decimal(0)))}, "
+                         f"worst day {money(min(Decimal(e['net']) for e in days))}.")
+        if p["trouble"]:
+            lines.append(f"⚠️ This paper run had {len(p['trouble'])} errors: treat its numbers with care.")
     return lines
 
 
@@ -511,17 +527,23 @@ def check_day(d: Day, folder: Path) -> dict:
     if extra is not None:
         res["extra"] = extra.result()
     indices = day_rules(d).for_day(d.day).paper_only
-    if indices:
-        try:                                  # (a failure here never costs the day its real comparison)
-            with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-                res["paper"] = paper_result(asyncio.run(replay(d, folder, Path(tmp), paper_side=True)))
-        except Exception as exc:              # noqa: BLE001
-            print(f"{d.day}: the paper run failed: {type(exc).__name__}: {exc}", flush=True)
-            res["paper"] = {"failed": type(exc).__name__}
-        res["paper"]["indices"] = list(indices)
+    if "SENSEX" in indices:
+        res["paper"], res["shadow"] = (sensex_run(d, folder, name) for name in (sx.MAIN, sx.SHADOW))
     res["seconds"] = round(_time.monotonic() - began)
     save(res)
     return res
+
+
+def sensex_run(d: Day, folder: Path, name: str) -> dict:
+    """The day's SENSEX calls on paper, by Start_I's rules and this strategy's changes, whatever NIFTY is traded with."""
+    try:                                      # (a failure here never costs the day its other results)
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            res = paper_result(asyncio.run(replay(dataclasses.replace(d, strategy=SENSEX_GUARDIAN), folder, Path(tmp),
+                                                  paper_side=True, sensex=name)))
+    except Exception as exc:                  # noqa: BLE001
+        print(f"{d.day}: the paper run of {sx.NAMES[name]} failed: {type(exc).__name__}: {exc}", flush=True)
+        res = {"failed": type(exc).__name__}
+    return {**res, "rule": name}
 
 
 def save(res: dict) -> None:

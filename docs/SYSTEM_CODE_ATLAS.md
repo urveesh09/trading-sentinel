@@ -3030,9 +3030,9 @@ Related tests: `python-engine/tests/test_teacher_calendar.py`
 
 ## `python-engine/teacher_daycheck.py`
 
-Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result. One other strategy t
+Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main st
 
-Top-level declarations: `read_only` (line 67), `Day` (line 75), `load_day` (line 86), `archive_ready` (line 135), `records` (line 142), `ListedOptions` (line 161), `Feed` (line 184), `SilentBot` (line 196), `day_rules` (line 210), `replay` (line 215), `compare` (line 321), `paper_result` (line 358), `paper_lines` (line 365), `beside_lines` (line 390), `extra_lines` (line 419), `like_for_like` (line 445), `message` (line 453), `results` (line 488), `check_day` (line 496), `save` (line 527), `busy` (line 535), `run` (line 539), `tell` (line 578), `quiet_priority` (line 592), `main` (line 601)
+Top-level declarations: `read_only` (line 70), `Day` (line 78), `load_day` (line 89), `archive_ready` (line 138), `records` (line 145), `ListedOptions` (line 164), `Feed` (line 187), `SilentBot` (line 199), `day_rules` (line 213), `replay` (line 218), `compare` (line 329), `paper_result` (line 366), `paper_lines` (line 373), `beside_lines` (line 406), `extra_lines` (line 435), `like_for_like` (line 461), `message` (line 469), `results` (line 504), `check_day` (line 512), `sensex_run` (line 537), `save` (line 549), `busy` (line 557), `run` (line 561), `tell` (line 600), `quiet_priority` (line 614), `main` (line 623)
 
 Engine dependencies: `teacher_calendar`, `teacher_extra`, `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
 
@@ -3089,6 +3089,16 @@ Top-level declarations: `Moves` (line 23), `Twin` (line 54)
 Engine dependencies: `teacher_trade`
 
 Related tests: `python-engine/tests/test_teacher_room.py`
+
+## `python-engine/teacher_sensex_rules.py`
+
+Teacher Execution: the two SENSEX strategies. BOTH ON PAPER ONLY (the owner's choice of 28 Dec 2026). The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them: * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the first of: twice the teacher's distance below the buy (the emergency stop); back at the buy plus costs; 60 minutes after the touch. * SHADOW: Start_I as it is, so that only the exit is different. Both: two lots of every call, one when the day's limit does not allow two. The limit counts open trades at their stops (MAIN: at their emergency stops), and no stop stands lower than the limit allows (h
+
+Top-level declarations: `SensexRules` (line 34), `rules_for` (line 41), `emergency` (line 46), `check` (line 50), `trader_class` (line 55), `trade_class` (line 85)
+
+Engine dependencies: `teacher_trade`
+
+Related tests: `python-engine/tests/test_teacher_sensex_rules.py`
 
 ## `python-engine/teacher_service.py`
 

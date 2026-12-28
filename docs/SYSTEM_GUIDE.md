@@ -4,6 +4,14 @@
 - **Lots.** Decided at the price of the buy. One lot when the first target is less than 8% above it. Else three, when the first stops of everything open and of these three lots leave the day above its loss limit (losses of the day count, profits do not); else two. Fewer when the free cash or the offers do not cover them. In real mode the price just before the order decides.
 - **Where it runs.** Only in the evening check, on paper. The Teacher Trader task still pins start_ii for real orders.
 - **Evening check.** One strategy trades the same NIFTY calls on paper beside the real one, with the same cash: Start_III beside Start_II, and Start_II beside Start_III if that is ever pinned. The message shows the day, the lots, and since the two run together both totals and both worst days. This replaces Start_I's paper run and with it the paper extra lot. The result file has them under "beside".
+## Teacher Execution SENSEX main and shadow on paper | 28 December 2026
+
+- **What it is.** teacher_sensex_rules.py holds the two SENSEX strategies, both on paper. Only the evening check (teacher_daycheck) uses it; the trader, the reader and every order are unchanged.
+- **Main, second chance (second_two).** Start_I's first stop, but touching it does not sell. After that the trade is sold at the first of: twice the teacher's distance below the buy (emergency), back at the buy plus costs (second_back), 60 minutes after the touch (second_late), or by Start_I's other rules.
+- **Shadow (start_i_two).** Start_I as it is, so that only the exit is different.
+- **Both.** Two lots, one when the day's 5,000 limit does not allow two. The limit counts open trades at their stops (main: at their emergency stops) and no stop stands lower than it allows. This uses hard_day_loss, which is off in the live trader. Everything else is Start_I's, whatever strategy trades NIFTY.
+- **Evening check.** They replace the one-lot Start_I SENSEX paper run. The day's file has them as paper (main) and shadow, each with its rule. The message tells each one's trades and result, and since they run together the sum and the worst day. A failure costs only its own run.
+- **Not for real money.** TE_SENSEX_PAPER=off would trade Start_I with one lot, not the second chance: the live trader does not know it.
 
 ## Teacher Execution Start_II | 27 December 2026
 
