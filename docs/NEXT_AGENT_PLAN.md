@@ -13,6 +13,20 @@ Acceptance. The build makes the same trades as the tested plan on every day. Sta
 Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed; it keeps the pinned start_ii. The containers do not use these files. Rollback: go back to the previous merge and restart the task.
 
 Next. After 10 and 20 trading days compare the two totals and worst days in the evening message. Real money needs the owner's word: teacher_trader_task.ps1 install -Strategy start_iii; Start_II is then the one on paper by itself. The paper trial of the extra lot ended with Start_I's paper run; its code still runs when Start_I is the real strategy.
+## Teacher Execution SENSEX main with up to three lots, on paper | 28 December 2026, evening
+
+Problem. One or two SENSEX lots earn little because the first target is worth about half as many rupees a lot as on NIFTY while the charges are the same. The owner asked for the right number of lots.
+
+Files. teacher_sensex_rules (MAIN_LOTS, SecondTrader._even_lots, name second_three), the two SENSEX tests. No setting, no table, no change in the trader or any order. Branch claude/teacher-sensex-three-lots on 4fea2595.
+
+Evidence (private study, trader code, after charges, 25,000 a day, limit 5,000). 140 training days: 88,958 against 58,537 with two lots (open interest unknown 30,158 against 23,038). 82 days set aside: 22,194 against 12,870 (10,797 against 3,780). Worst day -4,970, unknown view -5,032. 24 December: -4,524. More money at work, not a better rule. No rule that picks lots by target, price, risk, hour or the state of the day beat a fixed number. All days were seen before: not proven.
+
+Acceptance. The build makes the trades of the tested plan sx_second_three_hard; the shadow stays as it was.
+
+Rollout. GitHub, then pull in Production before 17:30. No new start of the trader. Rollback: revert the merge.
+
+Next. Judge on new days only. No real SENSEX order without the owner's word: the live trader knows neither the second chance nor this lot count.
+
 ## Teacher Execution SENSEX main and shadow on paper | 28 December 2026
 
 Problem. Start_I earns nothing on SENSEX: its first stop sells and the price often comes back. The owner's order of 28 December: develop one main and one shadow strategy for SENSEX, both on paper, also in Production.

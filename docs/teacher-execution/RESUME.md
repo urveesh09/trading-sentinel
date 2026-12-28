@@ -3,7 +3,7 @@
 Branch claude/teacher-start-iii on 6d7d98fd. The strategy start_iii is Start_II with one or three NIFTY lots. It trades on paper in the evening check, in the place of Start_I; Start_II keeps the real money. See the system guide for behavior and the active plan for the evidence, the decision and what would change it.
 ## Teacher Execution | SENSEX main and shadow on paper | 28 December 2026
 
-Branch claude/teacher-sensex-stops on a1c5ed9b. The evening check trades the SENSEX calls on paper by two strategies (teacher_sensex_rules.py), two lots each: main is the second chance, shadow is Start_I. The trader is unchanged. See the system guide for behavior and the active plan for evidence and limits.
+Branch claude/teacher-sensex-stops on a1c5ed9b. The evening check trades the SENSEX calls on paper by two strategies (teacher_sensex_rules.py), main up to three lots, shadow two: main is the second chance, shadow is Start_I. The trader is unchanged. See the system guide for behavior and the active plan for evidence and limits.
 
 ## Teacher Execution | Start_II | 27 December 2026
 

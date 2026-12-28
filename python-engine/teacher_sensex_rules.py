@@ -7,13 +7,13 @@ The evening check (teacher_daycheck) replays the day's SENSEX calls with each of
     after the touch.
   * SHADOW: Start_I as it is, so that only the exit is different.
 
-Both: two lots of every call, one when the day's limit does not allow two. The limit counts open trades at their
-stops (MAIN: at their emergency stops), and no stop stands lower than the limit allows (hard_day_loss, off in the
-live trader). Everything else (the moment of the buy, the open interest exit, the guardian, the lock, 15:15) is
+Lots of every call: MAIN three, SHADOW two; fewer when the day's limit, the money or the offers do not cover them.
+The limit counts open trades at their stops (MAIN: at their emergency stops), and no stop stands lower than the limit
+allows (hard_day_loss, off in the live trader). Everything else (the moment of the buy, the open interest exit, the guardian, the lock, 15:15) is
 Start_I's, whatever NIFTY is traded with.
 
 The live trader does not use this file and no order knows about it. What was tested, and against what: plans
-sx_second_two_hard and sx_start_two_hard, docs/teacher-execution/INHERITANCE.md.
+sx_second_three_hard and sx_start_two_hard, docs/teacher-execution/INHERITANCE.md.
 """
 from __future__ import annotations
 
@@ -24,15 +24,17 @@ from typing import Optional
 
 from teacher_trade import CLOSED, IST, Quote, TeacherTrade, TradeRules, _price, sized
 
-MAIN, SHADOW = "second_two", "start_i_two"
+MAIN, SHADOW = "second_three", "start_i_two"
 NAMES = {MAIN: "SENSEX main (second chance)", SHADOW: "SENSEX shadow (Start_I)"}
 
+MAIN_LOTS = 3                                 # at most
 EMERGENCY = Decimal(2)                        # times the teacher's distance
 WAIT = timedelta(minutes=60)
 
 
 class SensexRules(TradeRules):
-    """Start_I with two lots of every SENSEX call."""
+    """Start_I with a fixed number of lots of every SENSEX call, whatever open interest says: two, and in
+    SecondTrader three."""
 
     def always_two(self, underlying: str) -> bool:
         return underlying == "SENSEX" or super().always_two(underlying)
@@ -59,6 +61,10 @@ def trader_class(name: str, base: type) -> type:
         return base
 
     class SecondTrader(base):
+        def _even_lots(self, live, q, limit) -> tuple:
+            """The most lots of this call before money, offers and the day's limit are asked."""
+            return (MAIN_LOTS, "") if live.contract.underlying == "SENSEX" else super()._even_lots(live, q, limit)
+
         def _worst_day(self, but=None) -> Decimal:
             total = super()._worst_day(but)
             for lv in self.live.values():
