@@ -13,6 +13,19 @@ Acceptance. The build makes the same trades as the tested plan on every day. Sta
 Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed; it keeps the pinned start_ii. The containers do not use these files. Rollback: go back to the previous merge and restart the task.
 
 Next. After 10 and 20 trading days compare the two totals and worst days in the evening message. Real money needs the owner's word: teacher_trader_task.ps1 install -Strategy start_iii; Start_II is then the one on paper by itself. The paper trial of the extra lot ended with Start_I's paper run; its code still runs when Start_I is the real strategy.
+## Teacher Execution SENSEX main and shadow on paper | 28 December 2026
+
+Problem. Start_I earns nothing on SENSEX: its first stop sells and the price often comes back. The owner's order of 28 December: develop one main and one shadow strategy for SENSEX, both on paper, also in Production.
+
+Files. teacher_sensex_rules (new), teacher_daycheck, tests/test_teacher_sensex_rules.py, tests/test_teacher_sensex_paper.py. No table, no setting, no change in the trader, the reader or any order. Base a1c5ed9b (with start_iii), branch claude/teacher-sensex-stops. The SENSEX runs always start from Start_I's rules, so start_iii's one or three lots cannot reach them.
+
+Evidence (private study, two lots, after charges). 181 seen days with older open interest assumed in favour: shadow 31,294, main 74,239; with it unknown 10,086 and 29,649; the 22 days with real open interest 5,028 and 8,114. Expiry day 24 December: -4,377 and -4,280, so no gain on a day on which the calls simply fail. All these days are seen. Not proven: only new days count.
+
+Acceptance. The build makes the trades of the tested plans sx_second_two_hard and sx_start_two_hard. The real comparison does not change. A failure costs only its own run.
+
+Rollout. GitHub, then pull in Production before 17:30. The trader needs no new start and the containers do not use these files: only the evening's program does. Rollback: check out the commit before.
+
+Next. Compare the two after 20 days with SENSEX trades. No change of the rules before that, and no real SENSEX order without the owner's word.
 
 ## Teacher Execution Start_II | 27 December 2026
 
