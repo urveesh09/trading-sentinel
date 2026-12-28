@@ -8,11 +8,11 @@ what the time and the orders at Zerodha cost.
 An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
 not buy it. It gets a second replay with its own Rs 25,000 and the same rules: its paper result.
 
-While Start_II (start_ii) trades NIFTY with real money, Start_I (pinnacle_g_stretch3_sensex_guardian) trades the
-same NIFTY calls on paper in one more replay, with the same cash: its paper result.
+One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
+1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE).
 
-From 28 Dec 2026 the replay of Start_I also keeps its extra NIFTY lot on paper beside its trades
-(teacher_extra.py). It changes nothing in the replay, and no real order knows about it.
+While Start_I trades with real money, its replay from 28 Dec 2026 on also keeps its extra NIFTY lot on paper beside
+its trades (teacher_extra.py). It changes nothing in the replay, and no real order knows about it.
 
 A separate program that only reads: the trader's and the reader's databases are opened read only, the ticks are
 the recorder's checked archive, nothing is sent to Zerodha, and it does not run in market hours. It writes
@@ -49,7 +49,7 @@ from teacher_calendar import market_day
 from teacher_extra import ExtraLots
 from teacher_kite import Instruments, decode_quote
 from teacher_oi import INDEX_TOKEN
-from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, START_II, Quote, TradeRules
+from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, START_II, START_III, Quote, TradeRules
 from teacher_trader import LEDGER_DB, TRADER_DB, contract_from_json, money
 
 OUT = tr.DATA / "teacher_daycheck"
@@ -58,6 +58,9 @@ BUSY = (time(8, 30), time(15, 50))            # never on a trading day between t
 START_CASH = Decimal(25000)                   # when the day's log does not say what was free
 PRESS = re.compile(r"^button ([xkcod]) pressed by (.+) \(Telegram id \d+\)$")
 SAME_EXIT_SEC = 30                            # exits further apart than this went differently, not slower
+BESIDE = {START_II: START_III, START_III: START_II}       # the one strategy on paper beside the real one
+NAMES = {START_II: "Start_II", START_III: "Start_III"}    # what the owner calls them
+EXTRA_OF = (SENSEX_GUARDIAN,)                 # only Start_I has the paper extra lot (teacher_extra.py)
 EXTRA_FROM = date(2026, 12, 28)               # the extra lot's paper trial starts here (the owner's choice of 25 Dec 2026)
 
 
@@ -384,24 +387,29 @@ def paper_lines(res: dict, earlier: list) -> list:
     return lines
 
 
-def start_i_lines(res: dict, earlier: list) -> list:
-    """Start_I on paper beside Start_II, both at the replay's prices: the day and since it began."""
-    p = res.get("start_i")
+def beside_lines(res: dict, earlier: list) -> list:
+    """The strategy on paper beside the real one, both at the replay's prices: the day, and since the two run together
+    with each one's worst day."""
+    p = res.get("beside")
     if p is None:
         return []
+    name, real = NAMES[p["strategy"]], NAMES[res["strategy"]]
     if "failed" in p:
-        return [f"🧪 Start_I on paper: today's result could not be made ({p['failed']})."]
-    both = lambda rs: [sum((Decimal(x) for x in side), Decimal(0)) for side in
-                       ([r["start_i"]["net"] for r in rs], [r["replay_net"] for r in rs])]
-    text = lambda rs: "Start_I {}, Start_II {} at the same prices".format(*map(money, both(rs)))
+        return [f"🧪 {name} on paper: today's result could not be made ({p['failed']})."]
+    both = lambda rs: ([Decimal(r["beside"]["net"]) for r in rs], [Decimal(r["replay_net"]) for r in rs])
+    text = lambda how, rs: "{} {}, {} {}".format(*(x for n, v in zip((name, real), both(rs)) for x in (n, money(how(v)))))
     rows = p["trades"]
-    lines = [f"🧪 Start_I on paper (no real money): {len(rows)} NIFTY trade{'s' if len(rows) != 1 else ''}, "
-             f"{sum(Decimal(x['net'] or 0) > 0 for x in rows)} won. {text([res])}."]
-    before = [e for e in earlier if "trades" in e.get("start_i", {})]
+    lots = f" (lots {', '.join(str(x['lots']) for x in rows)})" if rows else ""
+    lines = [f"🧪 {name} on paper (no real money): {len(rows)} NIFTY trade{'s' if len(rows) != 1 else ''}{lots}, "
+             f"{sum(Decimal(x['net'] or 0) > 0 for x in rows)} won. {text(sum, [res])} at the same prices."]
+    before = [e for e in earlier if e["strategy"] == res["strategy"] and "trades" in e.get("beside", {})
+              and e["beside"]["strategy"] == p["strategy"]]
     if before:
-        lines.append(f"Since {min(date.fromisoformat(e['day']) for e in before):%d %b}: {text([*before, res])}.")
+        every = [*before, res]
+        lines.append(f"Since {min(date.fromisoformat(e['day']) for e in before):%d %b} ({len(every)} days): "
+                     f"{text(sum, every)}. Worst day: {text(min, every)}.")
     if p["trouble"]:
-        lines.append(f"⚠️ Start_I's paper run had {len(p['trouble'])} errors: treat its numbers with care.")
+        lines.append(f"⚠️ {name}'s paper run had {len(p['trouble'])} errors: treat its numbers with care.")
     return lines
 
 
@@ -473,7 +481,7 @@ def message(res: dict, earlier: list) -> str:
             lines.append(f"Since {since:%d %b}: {every['trades']} like-for-like trades, {costs(every)}.")
     if res["trouble"]:
         lines.append(f"⚠️ The replay had {len(res['trouble'])} errors: treat its numbers with care.")
-    return "\n".join(lines + start_i_lines(res, earlier) + paper_lines(res, earlier) + extra_lines(res, earlier))
+    return "\n".join(lines + beside_lines(res, earlier) + paper_lines(res, earlier) + extra_lines(res, earlier))
 
 
 # =============================================================================== running
@@ -487,17 +495,19 @@ def results() -> list:
 
 def check_day(d: Day, folder: Path) -> dict:
     began = _time.monotonic()
-    extra = ExtraLots() if d.strategy in (SENSEX_GUARDIAN, START_II) and d.day >= EXTRA_FROM else None
+    extra = ExtraLots() if d.strategy in EXTRA_OF and d.day >= EXTRA_FROM else None
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        res = compare(d, asyncio.run(replay(d, folder, Path(tmp), extra=None if d.strategy == START_II else extra)))
-    if d.strategy == START_II:                # Start_I trades the same calls on paper; the extra lot is Start_I's
+        res = compare(d, asyncio.run(replay(d, folder, Path(tmp), extra=extra)))
+    other = BESIDE.get(d.strategy)
+    if other:                                 # it trades the same calls on paper
         try:                                  # (a failure here never costs the day its real comparison)
             with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-                res["start_i"] = paper_result(asyncio.run(replay(
-                    dataclasses.replace(d, strategy=SENSEX_GUARDIAN), folder, Path(tmp), extra=extra)))
+                res["beside"] = paper_result(asyncio.run(replay(
+                    dataclasses.replace(d, strategy=other), folder, Path(tmp))))
         except Exception as exc:              # noqa: BLE001
-            print(f"{d.day}: Start_I's paper run failed: {type(exc).__name__}: {exc}", flush=True)
-            res["start_i"], extra = {"failed": type(exc).__name__}, None
+            print(f"{d.day}: the paper run of {NAMES[other]} failed: {type(exc).__name__}: {exc}", flush=True)
+            res["beside"] = {"failed": type(exc).__name__}
+        res["beside"]["strategy"] = other
     if extra is not None:
         res["extra"] = extra.result()
     indices = day_rules(d).for_day(d.day).paper_only
