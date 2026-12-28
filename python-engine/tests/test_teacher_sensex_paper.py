@@ -245,17 +245,17 @@ def test_the_evening_check_trades_it_on_paper_beside_the_real_comparison(tmp_pat
     assert "NIFTY" in row["real"]["what"] and row["replay"] and res["trouble"] == []
     p = res["paper"]
     one, = p["trades"]
-    assert p["rule"] == "second_two" and "SENSEX 79000 PE" in one["what"] and (one["qty"], one["lots"]) == (40, 2)
+    assert p["rule"] == "second_three" and "SENSEX 79000 PE" in one["what"] and (one["qty"], one["lots"]) == (60, 3)
     assert D(one["buy"]) in (97, 98) and D(p["net"]) == D(one["net"]) < 0 and p["trouble"] == []
     assert p["not_bought"] == {f"{CH}:1": "not part of the paper run"}
     assert json.loads((dc.OUT / f"{T0.date()}.json").read_text(encoding="utf-8")) == res
     text = dc.message(res, [])
     assert "🧪 SENSEX main (second chance) on paper (no real money): 1 trade, 0 won, -₹" in text
-    assert "• SENSEX 79000 PE" in text and "2 lots: -₹" in text
+    assert "• SENSEX 79000 PE" in text and "3 lots: -₹" in text
     assert "Since" not in text and "Real -₹2,165.12 on 1 trade" in text
     won = {**one, "net": "500.00"}
     earlier = [{**res, "day": "2026-12-17", "rows": [], "paper": {**p, "trades": [won, won], "net": "1000.00"}},
-               {**res, "day": "2026-12-16", "rows": [], "paper": {"failed": "ValueError", "rule": "second_two"}},
+               {**res, "day": "2026-12-16", "rows": [], "paper": {"failed": "ValueError", "rule": "second_three"}},
                {k: v for k, v in res.items() if k != "paper"} | {"day": "2026-12-15", "rows": []}]
     total = tr.money(D(1000) + D(one["net"]))
     assert f"Since 17 Dec: 3 trades, 2 won, {total}, worst day {tr.money(D(one['net']))}." in dc.message(res, earlier)
@@ -279,7 +279,7 @@ def test_a_failed_paper_run_keeps_the_real_comparison(tmp_path, quiet, paper, mo
         return await real(*a, **kw)
     monkeypatch.setattr(dc, "replay", broken)
     res = dc.check_day(dc.load_day(T0.date(), reader, trader, CH), archive(tmp_path / "ticks"))
-    assert len(res["rows"]) == 1 and res["paper"] == {"failed": "ValueError", "rule": "second_two"}
+    assert len(res["rows"]) == 1 and res["paper"] == {"failed": "ValueError", "rule": "second_three"}
     assert "could not be made (ValueError)" in dc.message(res, []) and "SENSEX main (second chance) failed: ValueError" in capsys.readouterr().out
 
 

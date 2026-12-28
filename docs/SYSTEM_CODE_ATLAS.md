@@ -3092,9 +3092,9 @@ Related tests: `python-engine/tests/test_teacher_room.py`
 
 ## `python-engine/teacher_sensex_rules.py`
 
-Teacher Execution: the two SENSEX strategies. BOTH ON PAPER ONLY (the owner's choice of 28 Dec 2026). The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them: * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the first of: twice the teacher's distance below the buy (the emergency stop); back at the buy plus costs; 60 minutes after the touch. * SHADOW: Start_I as it is, so that only the exit is different. Both: two lots of every call, one when the day's limit does not allow two. The limit counts open trades at their stops (MAIN: at their emergency stops), and no stop stands lower than the limit allows (h
+Teacher Execution: the two SENSEX strategies. BOTH ON PAPER ONLY (the owner's choice of 28 Dec 2026). The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them: * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the first of: twice the teacher's distance below the buy (the emergency stop); back at the buy plus costs; 60 minutes after the touch. * SHADOW: Start_I as it is, so that only the exit is different. Lots of every call: MAIN three, SHADOW two; fewer when the day's limit, the money or the offers do not cover them. The limit counts open trades at their stops (MAIN: at their emergency stops), and no st
 
-Top-level declarations: `SensexRules` (line 34), `rules_for` (line 41), `emergency` (line 46), `check` (line 50), `trader_class` (line 55), `trade_class` (line 85)
+Top-level declarations: `SensexRules` (line 35), `rules_for` (line 43), `emergency` (line 48), `check` (line 52), `trader_class` (line 57), `trade_class` (line 91)
 
 Engine dependencies: `teacher_trade`
 

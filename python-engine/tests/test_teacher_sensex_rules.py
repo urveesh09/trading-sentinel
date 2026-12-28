@@ -1,5 +1,5 @@
 """The two SENSEX strategies of 28 Dec 2026, on paper in the evening check: the main one (second chance) and its shadow
-(Start_I), both with two lots inside the day's limit."""
+(Start_I): three and two lots inside the day's limit."""
 import asyncio
 import json
 import tempfile
@@ -126,7 +126,7 @@ def test_only_the_two_names_exist():
             make()
 
 
-# ============================================================================= two lots inside the day's limit
+# ============================================================================= the lots inside the day's limit
 def test_the_rules_of_second():
     r = sx.rules_for(RULES)
     assert r.hard_day_loss and not RULES.hard_day_loss and r.always_two("SENSEX") and r.most_lots("SENSEX") == 2
@@ -143,10 +143,10 @@ def limited(counted, open_trades=(), name=sx.MAIN):
     return x
 
 
-def lots(x, entry=250, sl=200, t1=300):
+def lots(x, entry=250, sl=200, t1=300, most=2):
     live = SimpleNamespace(contract=SimpleNamespace(underlying="SENSEX", lot_size=20, exchange="BFO"),
                            levels=CallLevels(D(entry), D(entry), (D(t1),), D(sl)))
-    return x._lots_in_day_limit(live, None, 40, D(entry))
+    return x._lots_in_day_limit(live, None, 20 * most, D(entry))
 
 
 def test_two_lots_only_when_the_limit_holds_at_the_emergency_stop():
@@ -154,6 +154,16 @@ def test_two_lots_only_when_the_limit_holds_at_the_emergency_stop():
     assert lots(limited(-700)) == 2 and lots(limited(-1000)) == 1     # Start_I's own stop would still allow 2
     assert lots(limited(-4900)) == 0
     assert lots(limited(-1000, name=sx.SHADOW)) == 2                  # it does sell there
+
+
+def test_main_buys_three_when_the_limit_holds_there_too():
+    live = SimpleNamespace(contract=SimpleNamespace(underlying="SENSEX"))
+    assert limited(0)._even_lots(live, None, D(100)) == (3, "") and limited(0, name=sx.SHADOW)._even_lots(live, None, D(100)) == (2, "")
+    live.contract.underlying = "NIFTY"
+    assert limited(0)._even_lots(live, None, D(100))[0] == 2
+    near = dict(entry=100, sl=62, t1=120, most=3)                     # 3 lots x 20 x 76 points = 4,560 and costs
+    assert [lots(limited(n), **near) for n in (0, -500, -2000)] == [3, 2, 1]
+    assert lots(limited(0), most=3) == 2                              # 3 lots x 20 x 100 points would be 6,000
 
 
 def test_an_open_trade_counts_at_its_emergency_stop_until_it_is_there_or_locked():
@@ -189,7 +199,7 @@ def test_main_and_shadow_are_replayed_and_told(day, strategy):
     main, shadow = res["paper"], res["shadow"]
     (a,), (b,) = main["trades"], shadow["trades"]
     assert (main["rule"], shadow["rule"]) == (sx.MAIN, sx.SHADOW) and main["trouble"] == shadow["trouble"] == []
-    assert (a["buy"], a["bought_at"], a["lots"]) == (b["buy"], b["bought_at"], b["lots"]) and a["lots"] == 2
+    assert (a["buy"], a["bought_at"], a["lots"]) == (b["buy"], b["bought_at"], b["lots"] + 1) and a["lots"] == 3
     assert (a["why"], b["why"]) == ("second_back", "stop") and D(main["net"]) > 0 > D(shadow["net"])
     assert json.loads((dc.OUT / f"{T0.date()}.json").read_text(encoding="utf-8")) == res
     m = lambda v: tr.money(D(v))
