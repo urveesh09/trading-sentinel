@@ -1,8 +1,6 @@
 """Start_II (start_ii, 27 Dec 2026): Start_I with other NIFTY rules on real money (two lots on every call, no open
-interest exit, 5 points of room to T1), and Start_I on paper beside it in the evening check."""
+interest exit, 5 points of room to T1). What trades on paper beside it: test_teacher_start_iii.py."""
 import dataclasses
-import json
-from datetime import date
 from decimal import Decimal as D
 
 import pytest
@@ -10,12 +8,11 @@ import pytest
 import teacher_daycheck as dc
 import teacher_trader as tr
 from teacher_broker import side_charges
-from teacher_trade import (BUY, CANCELLED, CLOSED, OPEN, SELL, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, START_II, STRATEGIES,
-                           WAITING, CallLevels, Quote, TeacherTrade, TradeRules)
+from teacher_trade import (BUY, CANCELLED, CLOSED, OPEN, SELL, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, START_II, START_III,
+                           STRATEGIES, WAITING, CallLevels, Quote, TeacherTrade, TradeRules)
 from tests.test_teacher_close_cash_lots import called
 from tests.test_teacher_day_terms import MODES
-from tests.test_teacher_daycheck import CH, DAY, at, ledgers, quiet, ticks, write_archive  # noqa: F401
-from tests.test_teacher_extra import a_day, go
+from tests.test_teacher_daycheck import CH, DAY, at, ledgers
 from tests.test_teacher_trader import EXP, T0, FakeKite, World, _kb, depth_tick, run
 
 env = lambda name, **kw: TradeRules.from_env({"TE_STRATEGY": name, **kw}.get)
@@ -31,7 +28,7 @@ def test_it_is_start_i_but_for_three_nifty_rules():
     assert (TWO.max_day_loss, TWO.max_open, TWO.nifty_room, TWO.sensex_paper, TWO.lots) == (5000, 2, "on", True, 1)
     assert env(START_II, TE_SECOND_LOT="off").most_lots("NIFTY") == 1
     assert TWO.for_day(SENSEX_PAPER_FROM).paper_only == ("SENSEX",)
-    for name in set(STRATEGIES) - {START_II}:
+    for name in set(STRATEGIES) - {START_II, START_III}:
         r = env(name)
         assert (r.nifty_two, r.nifty_min_room, r.nifty_oi_exit) == (False, None, True) and r.room("NIFTY") == r.min_room
     for bad in ({"nifty_two": True}, {"nifty_min_room": D(-1)}, {"strategy": START_II, "lots": 2}):
@@ -197,51 +194,6 @@ def test_the_day_limit_and_a_restart_are_as_before(tmp_path, mode):
         await w.poll()
         assert f"{CH}:2" not in w.trader.live
     run(play())
-
-
-# ============================================================================= the evening check
-def test_start_i_trades_the_same_calls_on_paper(tmp_path, quiet, monkeypatch):  # noqa: F811
-    d, folder = go(tmp_path, a_day([98, 104, 109, 110, 100]))
-    alone = dc.check_day(d, folder)
-    d.strategy = START_II
-    res = dc.check_day(d, folder)
-    row, = res["rows"]
-    assert row["replay"]["lots"] == 2 and res["strategy"] == START_II
-    one, = res["start_i"]["trades"]
-    assert one == alone["rows"][0]["replay"] and one["lots"] == 1 and "extra" not in res and "start_i" not in alone
-    text = dc.message(res, [])
-    m = lambda x: dc.money(D(x))
-    assert (f"🧪 Start_I on paper (no real money): 1 NIFTY trade, 1 won. Start_I {m(one['net'])}, "
-            f"Start_II {m(row['replay']['net'])} at the same prices.") in text
-    assert "Since" not in text and "Start_I" not in dc.message(alone, [])
-    text = dc.message(res, [{**res, "day": "2026-12-18"}, {**alone, "day": "2026-12-17"},
-                            {**res, "day": "2026-12-16", "start_i": {"failed": "X"}}])
-    assert f"Since 18 Dec: Start_I {m(2 * D(one['net']))}, Start_II {m(2 * D(row['replay']['net']))} at the same prices." in text
-    assert json.loads((dc.OUT / f"{DAY}.json").read_text(encoding="utf-8")) == res
-
-
-def test_the_extra_lot_stays_with_start_i(tmp_path, quiet, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(dc, "EXTRA_FROM", DAY)
-    d, folder = go(tmp_path, a_day([98, 104, 109, 110, 100]))
-    alone = dc.check_day(d, folder)
-    d.strategy = START_II
-    res = dc.check_day(d, folder)
-    assert res["extra"] == alone["extra"] and res["extra"]["trades"][0]["normal_lots"] == 1
-
-
-def test_a_failed_paper_run_never_costs_the_day_its_comparison(tmp_path, quiet, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(dc, "EXTRA_FROM", DAY)
-    d, folder = go(tmp_path, a_day([98, 70]))
-    d.strategy, good = START_II, dc.replay
-
-    async def bad(day, *a, **k):
-        if day.strategy == SENSEX_GUARDIAN:
-            raise RuntimeError("x")
-        return await good(day, *a, **k)
-    monkeypatch.setattr(dc, "replay", bad)
-    res = dc.check_day(d, folder)
-    assert res["rows"][0]["replay"]["net"] and res["start_i"] == {"failed": "RuntimeError"} and "extra" not in res
-    assert "Start_I on paper: today's result could not be made (RuntimeError)." in dc.message(res, [])
 
 
 def test_the_strategy_is_read_back_from_the_log(tmp_path):

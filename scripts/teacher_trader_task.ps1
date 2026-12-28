@@ -8,11 +8,13 @@
 # pinnacle_g_stretch3_sensex_guardian (Start_I) is the same with extra SENSEX exits. start_ii (Start_II)
 # is Start_I with other NIFTY rules. Back to Start_I: install -Strategy pinnacle_g_stretch3_sensex_guardian,
 # also before going to code older than 28 Dec 2026, which does not know start_ii.
+# start_iii (Start_III) is Start_II with 1 or 3 NIFTY lots. The evening check trades it on paper beside Start_II, and
+# Start_II beside it when start_iii is installed here. Back to Start_II: install -Strategy start_ii.
 # Runs as the logged-in user, with no window and no stored password. The log is
 # python-engine\data\teacher_trader.log. Keep the PC awake during market hours.
 param(
     [ValidateSet("install", "remove", "status", "restart", "check")][string]$Do = "status",
-    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g", "pinnacle_g_stretch3", "pinnacle_g_stretch3_sensex_guardian", "start_ii")][string]$Strategy
+    [ValidateSet("classic", "gsafe_smarter", "pinnacle_g", "pinnacle_g_stretch3", "pinnacle_g_stretch3_sensex_guardian", "start_ii", "start_iii")][string]$Strategy
 )
 $ErrorActionPreference = "Stop"
 $Name = "Teacher Trader"

@@ -85,6 +85,7 @@ ZERO_HERO = -1002614416699
 CANCEL_WORDS = re.compile(r"\b(ignore|avoid|cancel|skip|don'?t buy|dont buy|do not buy|no entry)\b")
 EXIT_WORDS = re.compile(r"\b(exit|book|square off|sl hit)\b")
 NOTIFY_STOP_REASONS = ("stop", "stop_raised", "profit_lock")      # target_N is also announced
+ORDER_COSTS = Decimal("47.2")               # the fixed fees of one buy and one sale order, with GST
 DAY_LIMIT_RESERVE = Decimal(100)   # hard day limit: kept free for a sale a little below its stop
 UNTAGGED_ASK_SEC = 900                    # an untagged question stays open 15 min, then "kept"
 FRESH_QUOTE_SEC = 30                      # an older price is never used to sell (paper or real)
@@ -1273,6 +1274,9 @@ class Trader:
             size = f"1 lot ({live.planned_qty})" + (f", up to {most} with OI, depth and cash," if most > 1 else "")
             if self.rules.always_two(live.contract.underlying):
                 size = f"2 lots ({2 * live.planned_qty}), 1 if the money or the offers do not cover 2,"
+            if self.rules.one_or_three(live.contract.underlying):
+                size = (f"3 lots ({3 * live.planned_qty}), 1 if T1 is less than {self.rules.nifty_close:.0%} above the "
+                        f"price, fewer if the day's loss limit, the money or the offers do not cover 3,")
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -2412,8 +2416,10 @@ class Trader:
             qty = live.planned_qty = base
             most = self.rules.most_lots(live.contract.underlying)
             if even:                          # two lots, whatever open interest says and also after a loss
-                two = self._offers(q, 2 * base, limit)
-                why_two = "" if two else "1 lot: too little offered for 2 lots"
+                most, why_two = self._even_lots(live, q, limit)                      # (start_iii: 1 or 3)
+                two = most >= 2 and self._offers(q, 2 * base, limit)
+                if most >= 2 and not two:
+                    why_two = "1 lot: too little offered for 2 lots"
             elif self.rules.second_lot and oi > 0:
                 if most < 2 * self.rules.lots:
                     why_two = f"1 lot: the limit for {live.contract.underlying}"
@@ -2464,6 +2470,9 @@ class Trader:
                 self.log(f"buy waits: {why}", live.call_id)
                 return
             q = now_q
+            if even and self.rules.one_or_three(live.contract.underlying):
+                most, why_two = self._even_lots(live, q, limit)
+                two = most >= 2
             if two and not self._offers(q, 2 * qty, limit):
                 two, why_two = False, "1 lot: too little offered for 2 lots"
         if two:                               # extra lots share the Pinnacle entry gate
@@ -2560,6 +2569,28 @@ class Trader:
             live.trade.buy_unfilled()
             live.last_unfilled = _time.monotonic()
             self.store.save(self.mode, live)
+
+    def _even_lots(self, live: Live, q: Optional[Quote], limit: Decimal) -> tuple:
+        """NIFTY lots that do not wait for open interest: (most lots, why it is only one). start_ii: two. start_iii:
+        one when T1 is near, else three if the first stops of everything open and of these three lots leave the day
+        above its loss limit, else two."""
+        if not self.rules.one_or_three(live.contract.underlying):
+            return 2, ""
+        price, t1 = (q.ask if q is not None else None) or limit, live.levels.targets[0]
+        if t1 - price < self.rules.nifty_close * price:
+            return 1, f"1 lot: T1 is less than {self.rules.nifty_close:.0%} above the price"
+        room = self.rules.max_day_loss + min(self.book.counted_net if self.book is not None else Decimal(0), Decimal(0))
+        for lv in self.live.values():
+            if lv is not live and lv.held > 0 and lv.trade.entry is not None:
+                room -= self._first_stop_loss(lv, lv.trade.entry, lv.held)
+        three = self._first_stop_loss(live, price, 3 * live.contract.lot_size) + ORDER_COSTS
+        return (3 if three <= room else 2), ""
+
+    def _first_stop_loss(self, live: Live, price: Decimal, qty: int) -> Decimal:
+        """What units bought at this price lose when their first stop sells them, a little rough: sold 2% of the
+        distance below the stop, and charges of 0.23% of the buy (the orders' fixed fees are not in it)."""
+        fall = price - self.rules.initial_stop(price, live.levels.stop)
+        return max(Decimal(0), (fall * Decimal("1.02") + price * Decimal("0.0023")) * qty)
 
     # ------------------------------------------------------------------ a day limit that counts open trades
     @staticmethod
@@ -3412,6 +3443,8 @@ def lots_text(rules: TradeRules) -> str:
     """' (...)' after '1 lot' in the start message and the check: when more lots are bought."""
     if not rules.smarter or not rules.second_lot:
         return ""
+    if rules.one_or_three("NIFTY"):
+        return f" (NIFTY 1 when T1 is less than {rules.nifty_close:.0%} above the price, else 3)"
     if rules.nifty_two:
         return " (NIFTY 2 on every call the money and the offers cover)"
     return (f" (up to {rules.max_entry_lots} with OI, depth and cash"
@@ -3440,7 +3473,7 @@ async def check(settings: TraderSettings) -> int:
           f"{'on' if settings.trading else 'OFF'}")
     rules = TradeRules.from_env(tt.read_setting)
     print(f"strategy: {rules.strategy} (TE_STRATEGY), {rules.lots} lot"
-          + (f"{', NIFTY 2 on every call the money and the offers cover' if rules.nifty_two else f', up to {rules.max_entry_lots} with OI, depth and cash'}"
+          + (f"{', ' + lots_text(rules)[2:-1] if rules.nifty_two else f', up to {rules.max_entry_lots} with OI, depth and cash'}"
              f", give-back check from {money(rules.giveback_arm)}" if rules.smarter and rules.second_lot else ""))
     if not rules.nifty_oi_exit:
         print(f"NIFTY: no open interest exit, a buy needs {rules.room('NIFTY')} points to T1")

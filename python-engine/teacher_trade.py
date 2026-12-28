@@ -71,6 +71,10 @@ changes on NIFTY calls; SENSEX is as before (on paper only):
   * two lots on every call, whatever open interest says and also after a loss; one when the money or the offers do
     not cover two (TE_SECOND_LOT=off: always one). The two entry filters of Start_I stay (index ran without OI;
     after a given-back day OI must favour the call).
+"start_iii" (28 Dec 2026, the owner's "1-or-3 lots", Start_III) is start_ii with another number of lots on NIFTY calls:
+  * one lot when T1 is less than nifty_close (8%) above the price we pay: little to win against the stop;
+  * else three lots, when the first stops of all open NIFTY and SENSEX trades and of this one still leave the day above
+    its loss limit (today's profits are not counted); else two. Fewer when the money or the offers do not cover them.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -95,7 +99,8 @@ PINNACLE_G = "pinnacle_g"
 PINNACLE_G_STRETCH3 = "pinnacle_g_stretch3"
 SENSEX_GUARDIAN = "pinnacle_g_stretch3_sensex_guardian"
 START_II = "start_ii"
-GUARDIANS = (SENSEX_GUARDIAN, START_II)                # Start_I and Start_II: the same but for the nifty_* rules
+START_III = "start_iii"
+GUARDIANS = (SENSEX_GUARDIAN, START_II, START_III)     # Start_I, II and III: the same but for the nifty_* rules
 STRETCH3 = (PINNACLE_G_STRETCH3, *GUARDIANS)           # everything Stretch 3 does applies to all
 STRATEGIES = (CLASSIC, GSAFE_SMARTER, PINNACLE_G, *STRETCH3)
 MAX_LOTS = 10          # a typo guard on TE_LOTS ("10" for "1"), not a sizing rule
@@ -218,6 +223,7 @@ class TradeRules:
     nifty_two: bool = False                    # start_ii: two lots on every NIFTY call, whatever OI says
     nifty_min_room: Optional[Decimal] = None   # start_ii: min_room of NIFTY calls; None: as any other call
     nifty_oi_exit: bool = True                 # start_ii: False, no open interest exit on NIFTY
+    nifty_close: Optional[Decimal] = None      # start_iii: 1 NIFTY lot when T1 is less than this share above the price, else 3
     early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
     step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
     step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
@@ -266,6 +272,8 @@ class TradeRules:
             raise ValueError("two lots on every NIFTY call need the start_ii rules")
         if self.nifty_min_room is not None and self.nifty_min_room < 0:
             raise ValueError("the NIFTY room must not be negative")
+        if self.nifty_close is not None and not (self.nifty_two and 0 < self.nifty_close < 1):
+            raise ValueError("one or three NIFTY lots need the start_iii rules and a share between 0 and 1")
         if not Decimal("0.2") <= self.step_floor_at <= self.step_from <= self.protect_at:
             raise ValueError("bad early step settings")
 
@@ -290,13 +298,18 @@ class TradeRules:
     def most_lots(self, underlying: str) -> int:
         """The most lots one call of this index may buy."""
         if self.always_two(underlying):
-            return 2
+            return 2 if self.nifty_close is None else 3
         most = self.max_entry_lots
         return most if self.sensex_lots is None or underlying != "SENSEX" else min(most, self.sensex_lots)
 
     def always_two(self, underlying: str) -> bool:
-        """Two lots on every call of this index, whatever open interest says (start_ii, NIFTY)?"""
+        """Two lots on every call of this index, whatever open interest says (start_ii, NIFTY)? With one_or_three
+        the number is another one, but open interest has no say either (start_iii)."""
         return self.nifty_two and self.second_lot and underlying == "NIFTY"
+
+    def one_or_three(self, underlying: str) -> bool:
+        """One lot on calls with a near first target and three on the others (start_iii, NIFTY)?"""
+        return self.nifty_close is not None and self.always_two(underlying)
 
     def room(self, underlying: str) -> Decimal:
         """How far a buy must stay from the first target and from the teacher's stop."""
@@ -328,8 +341,10 @@ class TradeRules:
         take("TE_STRATEGY", "strategy", lambda v: str(v).strip().lower())
         kw["t1_lock"] = kw["strategy"] in STRETCH3      # the owner's choice of 22 Dec 2026
         take("TE_T1_LOCK", "t1_lock", _onoff)
-        if kw["strategy"] == START_II:                  # the owner's choice of 27 Dec 2026
+        if kw["strategy"] in (START_II, START_III):     # the owner's choice of 27 Dec 2026
             kw.update(nifty_two=True, nifty_min_room=Decimal(5), nifty_oi_exit=False)
+        if kw["strategy"] == START_III:                 # ... and of 28 Dec 2026
+            kw["nifty_close"] = Decimal("0.08")
         kw["nifty_room"] = "on" if kw["strategy"] in GUARDIANS else "off"           # the owner's choice of 23 Dec 2026
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
         kw["sensex_lots"] = 1 if kw["strategy"] in GUARDIANS else None              # the owner's choice of 24 Dec 2026

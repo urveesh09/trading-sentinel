@@ -1,3 +1,19 @@
+## Teacher Execution Start_III on paper | 28 December 2026
+
+Problem. Start_II buys two NIFTY lots on every call. The study of 28 December found that calls whose first target is less than 8% above the price pay almost nothing for their risk, and the others carry the profit. The owner's order of 28 December: build the better rule, keep exactly one strategy on paper beside the real one, and give it real money only if it is definitely better than Start_II.
+
+Decision. Paper. The rule was chosen on days that were all seen before, about two thirds of its extra profit is more money at work, and since July it is hardly ahead on expiry days. Its worst day is deeper than Start_II's, which the owner accepts.
+
+Files. teacher_trade (strategy start_iii, nifty_close), teacher_trader (_even_lots, _first_stop_loss, texts), teacher_daycheck (BESIDE: one strategy on paper beside the real one), scripts/teacher_trader_task.ps1, tests/test_teacher_start_iii.py. No table and no new setting. Base 6d7d98fd, branch claude/teacher-start-iii.
+
+Evidence (private study, the trader's own code, Rs 25,000 a day, 184 days of 2025-26, all seen). Start_III 332,042 against 254,694 for Start_II: 77,348 more, give or take 22,780, and 56,305 more without its three best days; better on 93 days, worse on 54. With lots scaled so that both swing alike the lead is 25,900, give or take 18,580. Losing days 56 against 57, worst day -8,717 against -7,456, days beyond -5,000: 8 against 6. On the 66 expiry days 190,667 against 160,324, on the other 118 days 141,375 against 94,372; on the 25 expiry days since July it is only 2,884 ahead. The day limit counts booked losses only, so open trades can take a day past it; counting open trades too would cut many winners (rough estimate: 253,000 to 294,000 instead of 332,042). Limits: about 720 mixes were compared, deleted calls before 21 December are missing, older days use one-second prices, and the 8% line works only from about 7% to 9%.
+
+Acceptance. The build makes the same trades as the tested plan on every day. Start_II and SENSEX make the same trades as before. A failed paper run never costs the day its real comparison. Real orders stay with start_ii.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed; it keeps the pinned start_ii. The containers do not use these files. Rollback: go back to the previous merge and restart the task.
+
+Next. After 10 and 20 trading days compare the two totals and worst days in the evening message. Real money needs the owner's word: teacher_trader_task.ps1 install -Strategy start_iii; Start_II is then the one on paper by itself. The paper trial of the extra lot ended with Start_I's paper run; its code still runs when Start_I is the real strategy.
+
 ## Teacher Execution Start_II | 27 December 2026
 
 Problem. Start_I (pinnacle_g_stretch3_sensex_guardian) sells many NIFTY trades early on open interest that would have won, and its signs for 1, 2 or 3 lots choose no better than chance. The owner's order of 27 December: trade NIFTY with the improved rules for real from the next session and keep Start_I on paper.

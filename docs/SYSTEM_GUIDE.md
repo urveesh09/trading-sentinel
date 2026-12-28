@@ -1,3 +1,10 @@
+## Teacher Execution Start_III on paper | 28 December 2026
+
+- **What it is.** The strategy start_iii (the owner says Start_III, or "1-or-3 lots") is Start_II with another number of NIFTY lots. Everything else is Start_II: entries, first stop, profit lock, no open interest exit, 5 points of room, two open trades, the day limit, SENSEX on paper.
+- **Lots.** Decided at the price of the buy. One lot when the first target is less than 8% above it. Else three, when the first stops of everything open and of these three lots leave the day above its loss limit (losses of the day count, profits do not); else two. Fewer when the free cash or the offers do not cover them. In real mode the price just before the order decides.
+- **Where it runs.** Only in the evening check, on paper. The Teacher Trader task still pins start_ii for real orders.
+- **Evening check.** One strategy trades the same NIFTY calls on paper beside the real one, with the same cash: Start_III beside Start_II, and Start_II beside Start_III if that is ever pinned. The message shows the day, the lots, and since the two run together both totals and both worst days. This replaces Start_I's paper run and with it the paper extra lot. The result file has them under "beside".
+
 ## Teacher Execution Start_II | 27 December 2026
 
 - **What it is.** The strategy start_ii (the owner says Start_II) is Start_I (pinnacle_g_stretch3_sensex_guardian) with other NIFTY rules. The Teacher Trader task pins it; TE_MODE decides paper or real as before.

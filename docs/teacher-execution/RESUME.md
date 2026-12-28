@@ -1,3 +1,7 @@
+## Teacher Execution | Start_III on paper | 28 December 2026
+
+Branch claude/teacher-start-iii on 6d7d98fd. The strategy start_iii is Start_II with one or three NIFTY lots. It trades on paper in the evening check, in the place of Start_I; Start_II keeps the real money. See the system guide for behavior and the active plan for the evidence, the decision and what would change it.
+
 ## Teacher Execution | Start_II | 27 December 2026
 
 Branch claude/teacher-start-ii on 2c89491c. The strategy start_ii trades NIFTY with two lots on every call, no open interest exit and 5 points of room to the first target; Start_I trades the same calls on paper in the evening check. SENSEX stays on paper. See the system guide for behavior and the active plan for evidence, limits and the way back.
