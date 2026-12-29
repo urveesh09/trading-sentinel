@@ -119,8 +119,8 @@ def test_the_lock_sells_as_a_lock_and_not_with_a_second_chance():
     assert see(t, 121)[0].kind == MOVE_STOP and see(t, 110)[0].reason == "guardian" and t.touched is None
 
 
-def test_only_the_two_names_exist():
-    assert list(sx.NAMES) == [sx.MAIN, sx.SHADOW]
+def test_only_these_names_exist():
+    assert list(sx.NAMES) == [sx.MAIN, sx.SHADOW, sx.NON_EXPIRY]
     for make in (lambda: sx.trade_class("four_moves"), lambda: sx.trader_class("joined", tr.Trader)):
         with pytest.raises(ValueError):
             make()
@@ -212,7 +212,7 @@ def test_main_and_shadow_are_replayed_and_told(day, strategy):
     text = dc.message(res, [])
     assert f"🧪 Start_I_Sensex_Expiry on paper (no real money): 1 trade, 1 won, {m(main['net'])}." in text
     assert f"SENSEX shadow (Start_I) on paper (no real money): 1 trade, 0 won, {m(shadow['net'])}." in text
-    assert "Since" not in text and text.count("• SENSEX 79000 PE") == 1
+    assert "Since" not in text and text.count("• SENSEX 79000 PE") == 2          # (and Start_I_Sensex_NonExpiry's)
     old = {k: v for k, v in res.items() if k != "shadow"}             # a day of the check before these two
     earlier = [{**res, "day": "2026-12-17", "rows": []},
                {**old, "day": "2026-12-16", "rows": [], "paper": {k: v for k, v in main.items() if k != "rule"}},
@@ -233,7 +233,7 @@ def test_the_sensex_rules_are_start_is_whatever_nifty_is_traded_with(day, monkey
         return await real(x, *a, **k)
     monkeypatch.setattr(dc, "replay", look)
     dc.check_day(d, folder)
-    assert [s for s in seen if s[1]] == [(SENSEX_GUARDIAN, True, sx.MAIN), (SENSEX_GUARDIAN, True, sx.SHADOW)]
+    assert [s for s in seen if s[1]] == [(SENSEX_GUARDIAN, True, name) for name in (sx.MAIN, sx.SHADOW, sx.NON_EXPIRY)]
     assert all(s[2] is None for s in seen if not s[1])
 
 
@@ -252,7 +252,8 @@ def test_a_failure_costs_only_its_own_run(day, monkeypatch, capsys, bad, good):
     assert f"{sx.NAMES[name]} failed: RuntimeError" in capsys.readouterr().out
     text = dc.message(res, [{**res, "day": "2026-12-17", "rows": [], bad: {**res[good], "rule": name}}])
     told = "Start_I_Sensex_Expiry" if bad == "paper" else sx.NAMES[name]
-    assert f"🧪 {told} on paper: today's result could not be made (RuntimeError)." in text and text.count("Since") == 1      # (NIFTY's own line)
+    assert f"🧪 {told} on paper: today's result could not be made (RuntimeError)." in text
+    assert text.count("Since") == (1 if bad == "paper" else 2)        # (NIFTY's own line, Start_I_Sensex_NonExpiry's beside MAIN)
 
 
 def test_the_class_is_put_back_when_a_replay_breaks(day, monkeypatch):

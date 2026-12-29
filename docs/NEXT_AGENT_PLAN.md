@@ -1,3 +1,19 @@
+## Teacher Execution Start_I_Sensex_NonExpiry on paper | 30 December 2026
+
+Problem. On days that are not its expiry SENSEX has earned nothing since 10 September, so it is on paper there. The teacher's calls on these days are right less often (62% against 70 to 79% elsewhere) and the first target is small against his stop. The owner asked for a way to vet the losing calls, and then for a shadow that runs on these days only.
+
+Decision (owner, 29 December, night). A third SENSEX paper run in the evening check, only on days that are not a SENSEX expiry: Start_I_Sensex_NonExpiry. Rule, numbers and the test it must pass: teacher-execution/SENSEX_NON_EXPIRY.md. In Dev, then to Production as a shadow. No real money.
+
+Files. teacher_sensex_rules (NON_EXPIRY, left_out, NonExpiryTrader, HeldTrade), teacher_daycheck (sensex_expires, the run "non_expiry", non_expiry_lines), tests/test_teacher_sensex_non_expiry.py (new), tests/test_teacher_sensex_rules.py (three expectations). No table, no setting, no change in the trader, the reader or any order. Base 65d9e81e, branch claude/teacher-sensex-nonexpiry.
+
+Acceptance. The build trades like the tested rule on every recorded day; the two other SENSEX runs and all other results stay the same; nothing runs on a SENSEX expiry day; a failure costs only its own run; the live trader does not import the file; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production. No restart: only the evening check (task "Teacher Day Check", 17:30, a program of its own) uses these files. Rollback: revert the merge and pull.
+
+Limits. One more replay makes the evening check about a quarter longer. The rule was chosen from hundreds on days that were all seen; on the 16 recorded days since September it makes +694 against -2,776, and nothing once buys are 0.8 points worse.
+
+Next. Judge it once after 25 trades on new days (about four weeks), as written in SENSEX_NON_EXPIRY.md. Do not change its numbers before.
+
 ## Teacher Execution partner: one lot, a stop order at the teacher's SL, calls we have no slot for, not the day's first call | 29 December 2026
 
 Problem. The owner's second order of 29 December, night, on the partner's buys (below): one lot only, of NIFTY or of SENSEX; with the buy a stop order at exactly the teacher's SL; and our limit of two open trades (or our money) must not keep a call from the partner, who has no such limit. A third order the same night: the deadlines for buying are those of our own system (15:00, on the option's expiry day 14:30), and the day's first buy message is not bought for the partner; every later one is.
