@@ -14,6 +14,8 @@ Rollout. GitHub, pull in Production, restart Teacher Reader and Teacher Trader w
 
 Limits. SENSEX and NIFTY share the two slots, the free cash and the day's 5,000. A SENSEX trade can hold a slot longer than before (up to 60 minutes after its first stop). The day limit makes SENSEX smaller when NIFTY is open, never the other way round. When this PC is off, Zerodha's order works at the emergency stop, not at the first one.
 
+Status 29 December, 18:51: merged (PR 177) and deployed, Production 3a32b132, reader and trader restarted with nothing open. The first SENSEX call with real money can come on 30 December (a usual day); 31 December is the first expiry day with the later lock.
+
 Next. Compare the real trades with the two paper runs every evening. Look again after five expiry days and after 20 trading days: back to paper if the real result is below both paper runs, or on the owner's word.
 
 ## Teacher Execution one lot when the first target is near | 29 December 2026
@@ -32,7 +34,7 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothin
 
 Tried the same evening and not built: warnings before a stop (a model of the open trade, 28 lines), selling part or all on the way down and day limits that count open trades (141 forms), two trades going wrong together (75 forms; the best failed on SENSEX), other signs for one lot (661 forms, no better than chance).
 
-Status 29 December, 17:22: merged with the two changes below by PR 176 (7bdbe205 on evolve/smart-strategies). Not deployed: Production runs 0b58de17 until the owner's word.
+Status 29 December, 18:50: in Production (3a32b132) but switched off, the owner wants NIFTY as it is. TE_NIFTY_NEAR=on turns it on.
 
 Exits, tried the same evening and not built: 160 second-by-second rules, 93 facts by the minute (the whole option chain, the NIFTY future, SENSEX, yesterday's levels) for selling earlier, going on or leaving losers, and 555 locks around today's. None passes. Nearest: 1.5 times the room after the first target (room_moves 21), +7.0% on 184 days in the trader's own code, but 8 days better and 47 worse. The profit lock stays as it is, the same for one and two lots.
 
