@@ -73,7 +73,7 @@ from teacher_partner import PartnerBuys, PartnerSettings
 from teacher_partner import check as partner_check
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           EXPIRY_SECOND, STRETCH3, GUARDIANS, SENSEX_PAPER_FROM, SPECIAL_DAYS, TOUCHED,
+                           EXPIRY_SECOND, STRETCH3, GUARDIANS, SENSEX_NAME, SENSEX_PAPER_FROM, SPECIAL_DAYS, TOUCHED,
                            USUAL_SECOND, TradeRules, _d, _price,
                            depth_price, offered, sized, to_tick)
 from teacher_room import ROOM, T1, Moves, Twin
@@ -1298,7 +1298,8 @@ class Trader:
             await self.say(f"⏭ Call {what} not traded: {exc}", call_id)
             return
         if not self.rules.takes(contract.underlying, contract.expiry == self.day):
-            await self._on_paper(call_id, contract.label(), contract.underlying, " except on its expiry day")
+            await self._on_paper(call_id, contract.label(), contract.underlying,
+                                 f" except on its expiry day ({SENSEX_NAME})")
             return
         if self.entry_segments is not None and contract.exchange not in self.entry_segments:
             self.store.note_call(self.mode, call_id, f"live entry checks not passed for {contract.exchange}")
@@ -3657,7 +3658,7 @@ def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:
         only = ", only on its expiry day" if rules.sensex_expiry_from else ""
         return ", SENSEX on paper only" + (f" (real money from {back:%d %b}{only})" if back else "")
     if today.expiry_only:
-        return (", SENSEX with real money only on its expiry day, on paper on all others ("
+        return (f", SENSEX by {SENSEX_NAME}: real money only on its expiry day (Thursday), on paper on all others ("
                 + lots.format(rules.sensex_lots) + " with the second chance and the later profit lock)")
     return ((", " + lots.format(rules.sensex_lots) if rules.sensex_lots else "")
             + (" with the second chance (later profit lock on its expiry day)" if rules.sensex_second else "")

@@ -52,7 +52,7 @@ from teacher_calendar import market_day
 from teacher_extra import ExtraLots
 from teacher_kite import Instruments, decode_quote
 from teacher_oi import INDEX_TOKEN
-from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, START_II, START_III, Quote, TradeRules
+from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, SENSEX_NAME, START_II, START_III, Quote, TradeRules
 from teacher_trader import LEDGER_DB, TRADER_DB, contract_from_json, money
 
 OUT = tr.DATA / "teacher_daycheck"
@@ -311,7 +311,7 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
         rows = {}
         for key, lv in trader.live.items():
             if lv.bought_qty:
-                rows[key] = {"what": lv.instrument(), "qty": lv.bought_qty, "lots": lv.bought_qty // lv.contract.lot_size,
+                rows[key] = {"what": lv.instrument(), "expiry": lv.contract.expiry.isoformat(), "qty": lv.bought_qty, "lots": lv.bought_qty // lv.contract.lot_size,
                              "buy": str(lv.buy_value / lv.bought_qty), "sell": str(lv.sell_value / max(1, lv.sold_qty)),
                              "net": None if lv.net is None else str(lv.net), "why": lv.trade.end_reason,
                              "bought_at": lv.trade.entry_at.astimezone(IST).isoformat(),
@@ -378,6 +378,8 @@ def paper_lines(res: dict, earlier: list) -> list:
         if p is None:
             continue
         name = sx.NAMES.get(p.get("rule"), "SENSEX")
+        if p.get("rule") == sx.MAIN and not any(x.get("expiry", res["day"]) == res["day"] for x in p.get("trades", ())):
+            name = SENSEX_NAME                # (the later lock is for expiry days only: today these are its own rules)
         if "failed" in p:
             lines.append(f"🧪 {name} on paper: today's result could not be made ({p['failed']}).")
             continue
@@ -395,7 +397,7 @@ def paper_lines(res: dict, earlier: list) -> list:
         if before and all("trades" in res.get(k, {}) for k in ("paper", "shadow")):
             days = [e[key] for e in before] + [p]
             since = min(date.fromisoformat(e["day"]) for e in before)
-            lines.append(f"Since {since:%d %b}: {count([x for e in days for x in e['trades']])}, "
+            lines.append(f"Since {since:%d %b}{', expiry days without the later lock' if key == 'paper' else ''}: {count([x for e in days for x in e['trades']])}, "
                          f"{money(sum((Decimal(e['net']) for e in days), Decimal(0)))}, "
                          f"worst day {money(min(Decimal(e['net']) for e in days))}.")
         if p["trouble"]:

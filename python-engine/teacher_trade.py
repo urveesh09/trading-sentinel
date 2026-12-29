@@ -187,6 +187,7 @@ SENSEX_PAPER_FROM = date(2026, 12, 28)
 SENSEX_REAL_FROM = date(2026, 12, 30)
 # ... from this day only for an option that expires that day, on paper on all others (the owner's choice of 29 Dec 2026, night).
 SENSEX_EXPIRY_ONLY_FROM = date(2026, 12, 30)
+SENSEX_NAME = "Start_I_Sensex_Expiry"         # what the owner calls these SENSEX rules (NIFTY beside them: Start_II)
 
 
 @dataclass(frozen=True)

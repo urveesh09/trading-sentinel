@@ -208,7 +208,7 @@ def test_one_lot_after_ours_and_a_stop_order_at_the_teachers_sl(tmp_path):
         assert (r["stop_state"], r["stop_order"], r["alone"]) == ("WORKING", w.theirs.stop()["order_id"], 0)
         text, = said(w)
         assert text.startswith("bought NIFTY 26000 CE 22 Dec · 65 at ₹98.00.\n") and "Stop order at the teacher's SL ₹80.00" in text
-        assert "To sell, change that order" in text
+        assert "To sell: in Orders change that stop order to Market, or cancel it first and then sell." in text
         assert w.theirs.reads == 2                                   # two looks at their account
         # our trade goes on, is sold and booked: theirs stays, with its stop order
         for px in (104, 109, 98, 90):
@@ -1911,7 +1911,8 @@ def test_only_a_limit_buy_the_announced_sale_and_their_cancel_can_leave():
 # ============================================================================= settings, login file, check
 def test_the_settings():
     of = lambda **kw: tp.PartnerSettings.from_env(kw.get)
-    assert of() == tp.PartnerSettings("off", "NRML") and of().text() == ""
+    assert of() == tp.PartnerSettings("on", "NRML") == of(TE_PARTNER_BUYS="on") and tp.PartnerSettings().mode == "off"
+    assert of(TE_PARTNER_BUYS="off") == tp.PartnerSettings("off") and of(TE_PARTNER_BUYS="off").text() == ""
     assert of(TE_PARTNER_BUYS=" ON ") == tp.PartnerSettings("on") and "one lot of each real money call" in of(TE_PARTNER_BUYS="on").text()
     assert "stop order at the teacher's SL" in of(TE_PARTNER_BUYS="on").text() and "no order is sent" in of(TE_PARTNER_BUYS="trial").text()
     assert of(TE_PARTNER_BUYS="trial").mode == "trial" and of(TE_PARTNER_BUYS="on", TE_PARTNER_PRODUCT="mis").product == "MIS"

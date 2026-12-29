@@ -12,13 +12,17 @@ Files. teacher_partner, teacher_trader (hooks for refused calls, prices, posts, 
 
 Acceptance. As below, and: stop order at the SL for every buy of theirs or a loud message; never two; never a sale beyond the holding; the calls passed over are bought by the same rules; our own trades are the same order for order; no buy of theirs at or after 15:00 (14:30 on the option's expiry day); the day's first call never.
 
-Rollout and way back. With the slice below: TE_PARTNER_BUYS=trial first, off is the way back. Orders already at Zerodha stay there when it is switched off or this PC is off; the partner looks after them in their app.
+Release order (owner, 29 December, 22:00): into Production now; the SENSEX rules are called Start_I_Sensex_Expiry (SENSEX_NAME), real money on Thursday, paper on the rest; the partner part works from 30 December. So TE_PARTNER_BUYS is on when it is not set (real mode only), and no setting in Production is edited. Real means: the option expires on the day of the call. That is Thursday; in a week whose expiry a holiday moves, it is that other day.
+
+Rollout and way back. With the slice below. TE_PARTNER_BUYS=off in Production's python-engine/.env and a restart of the Teacher Trader is the way back (trial: everything but the orders). Orders already at Zerodha stay there when it is switched off or this PC is off; the partner looks after them in their app.
 
 Limits. The stop order is a day order: after the close there is none, and a position kept overnight has none on the next day (the group is told at 15:15). The teacher's later words on the SL are told and not carried out. A stop order the partner cancels is not placed again. A limit stop can be passed by a jump; the group is told when it was reached and is not sold. No order was ever sent from here for the partner, so whether Zerodha takes one from our address is not known.
 
 Status 29 December, night: built and tested in Dev, committed locally, not pushed, not in Production. All 1,772 Teacher tests pass (2 skipped as before). 86 deliberate breaks: 81 caught at once, 5 by tests added for them. 1,200 random partner days on the final code without a fault. The 20 trades of 23, 24 and 28 December are Production's. Found on the way: a refusal of the stop order for another reason with the words "trigger price" would have sold the lot; now only a price at the SL counts, or Zerodha's own words when there is no price. Read-only check with TE_PARTNER_BUYS=trial: partner ready.
 
-Next. The owner's word on the release, with the slice below; the order address (family rule or an address of the partner's own); some days on trial; then on, and the first real buy and stop order looked at together.
+The partner's Kite app is in the owner's developer account and the family rule should hold (system guide, 21 October), so the owner's registered address should serve both. How the partner sells, from their own orders: 1,022 stop orders became the sale (682 at a limit, 340 at the market); a stop order cancelled first and then sold directly went through 6 of 6 times; a direct sale beside a waiting stop order was refused 6 of 6 times. The buy message says so.
+
+Next. 30 December: the partner logs in before 9:10; look at the first real buy and its stop order together (one lot, NRML, trigger at the teacher's SL); if Zerodha refuses the address the group reads it. 31 December: the first SENSEX expiry day by Start_I_Sensex_Expiry.
 
 ## Teacher Execution SENSEX real only on its expiry day, and the same buy for the partner | 29 December 2026
 

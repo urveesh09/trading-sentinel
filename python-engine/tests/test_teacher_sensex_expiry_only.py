@@ -19,7 +19,7 @@ from tests.test_teacher_trader import (CALL, CH, EXP, T0, TOKEN, _never_more_sel
 
 env = lambda name=START_II, **kw: TradeRules.from_env({"TE_STRATEGY": name, **kw}.get)
 TODAY, LATER = T0.date(), date(2026, 12, 24)
-SAY = "SENSEX is on paper only except on its expiry day, no real order"
+SAY = "SENSEX is on paper only except on its expiry day (Start_I_Sensex_Expiry), no real order"
 
 
 def call(expiry="21 DEC ", strike=79000):
@@ -121,7 +121,7 @@ def test_a_call_of_a_later_expiry_leaves_everything_to_nifty(tmp_path, rules, mo
             said = [x for x in w.texts() if SAY in x]
             assert len(said) == 3 and "🧪 Call SENSEX 79100 PE 24 Dec" in said[1] and "evening's check" in said[1]
             notes = w.store.call_notes(mode)
-            assert [notes[f"{CH}:{m}"] for m in (1, 2, 3)] == ["SENSEX is on paper only except on its expiry day"] * 3
+            assert [notes[f"{CH}:{m}"] for m in (1, 2, 3)] == ["SENSEX is on paper only except on its expiry day (Start_I_Sensex_Expiry)"] * 3
         for mid, strike in ((4, 26000), (5, 26100)):                 # both slots are free for NIFTY
             w.post(mid, CALL.replace("26000", str(strike)))
             await w.poll()
@@ -255,4 +255,5 @@ def test_the_evening_check_follows_the_same_rule_and_keeps_both_paper_runs(tmp_p
     assert bool(in_replay) == real and res["trouble"] == []
     assert len(res["paper"]["trades"]) == len(res["shadow"]["trades"]) == 1
     text = dc.message(res, [])
-    assert "SENSEX without the later lock on paper" in text and "SENSEX shadow (Start_I) on paper" in text
+    name = "Start_I_Sensex_Expiry" + (" without its later lock" if real else "")      # (no later lock on the other days anyway)
+    assert f"🧪 {name} on paper (no real money): 1 trade" in text and "SENSEX shadow (Start_I) on paper" in text

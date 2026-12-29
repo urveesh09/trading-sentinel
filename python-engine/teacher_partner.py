@@ -1,6 +1,7 @@
 """Teacher Execution: one lot of the teacher's calls for the partner, in the partner's own Zerodha account.
 
-TE_PARTNER_BUYS: off (default), trial (everything except the orders: the group reads what would have been bought) or on.
+TE_PARTNER_BUYS: on (default since 30 Dec 2026, the owner's word), trial (everything except the orders: the group reads
+what would have been bought) or off. Only the trader in real mode uses it.
 
 One lot, always. Bought is
   * what the owner's account has really bought (never a call on paper, never in paper mode), with a limit order at our own
@@ -93,7 +94,7 @@ class PartnerSettings:
     def from_env(cls, get: Callable[[str], Optional[str]]) -> "PartnerSettings":
         """Never raises: a mistake here must not keep our own trader from starting."""
         mode, product = ((get(name) or "").strip() for name in ("TE_PARTNER_BUYS", "TE_PARTNER_PRODUCT"))
-        mode, product = mode.lower() or OFF, product.upper() or "NRML"
+        mode, product = mode.lower() or ON, product.upper() or "NRML"
         if mode not in (OFF, TRIAL, ON):
             return cls(trouble="TE_PARTNER_BUYS must be off, trial or on")
         if product not in ("NRML", "MIS"):
@@ -763,8 +764,8 @@ class PartnerBuys:
             s.alarmed = True
             await self._say(f"{text}NO STOP ORDER yet at the teacher's SL {stop}: {why}. Trying again.", live.call_id, "⚠️")
         else:
-            await self._say(f"{text}Stop order at the teacher's SL {stop}. To sell, change that order: Zerodha refuses a "
-                            f"second one beside it.", live.call_id)
+            await self._say(f"{text}Stop order at the teacher's SL {stop}. To sell: in Orders change that stop "
+                            f"order to Market, or cancel it first and then sell. Zerodha refuses a direct sale beside it.", live.call_id)
 
     async def _look_up(self, live, qty: int) -> None:
         """A buy whose outcome is not known: found by its tag (a rest still working is cancelled), never sent again."""

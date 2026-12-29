@@ -25,10 +25,10 @@ from datetime import datetime, timedelta
 from decimal import Decimal
 from typing import Optional
 
-from teacher_trade import CLOSED, IST, Quote, TeacherTrade, TradeRules, _price, sized
+from teacher_trade import CLOSED, IST, SENSEX_NAME, Quote, TeacherTrade, TradeRules, _price, sized
 
 MAIN, SHADOW = "second_three", "start_i_two"
-NAMES = {MAIN: "SENSEX without the later lock", SHADOW: "SENSEX shadow (Start_I)"}
+NAMES = {MAIN: f"{SENSEX_NAME} without its later lock", SHADOW: "SENSEX shadow (Start_I)"}
 
 MAIN_LOTS = 3                                 # at most
 EMERGENCY = Decimal(2)                        # times the teacher's distance

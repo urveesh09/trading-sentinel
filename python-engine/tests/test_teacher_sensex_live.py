@@ -69,7 +69,7 @@ def test_the_numbers_and_their_day():
 def test_what_it_says_about_itself():
     say = lambda r, day: tr.sensex_terms(r, day, "SENSEX at most {}")
     assert say(LIVE, date(2026, 12, 29)) == ", SENSEX on paper only (real money from 30 Dec, only on its expiry day)"
-    real = (", SENSEX with real money only on its expiry day, on paper on all others (SENSEX at most 3 with the second chance "
+    real = (", SENSEX by Start_I_Sensex_Expiry: real money only on its expiry day (Thursday), on paper on all others (SENSEX at most 3 with the second chance "
             "and the later profit lock)")
     assert say(LIVE, SENSEX_REAL_FROM) == say(LIVE.for_day(SENSEX_REAL_FROM), SENSEX_REAL_FROM) == real
     assert say(env(TE_SENSEX_PAPER="on"), SENSEX_REAL_FROM) == ", SENSEX on paper only"
@@ -667,7 +667,7 @@ def test_the_replay_trades_it_and_both_paper_runs_stay(real_day):
     assert (s["buy"], s["sell"], s["sold_at"]) == (main["buy"], main["sell"], main["sold_at"])
     assert any(x["what"].startswith("SENSEX") for x in res["beside"]["trades"])
     text = dc.message(res, [])
-    assert "🧪 SENSEX without the later lock on paper (no real money): 1 trade, 1 won" in text
+    assert "🧪 Start_I_Sensex_Expiry on paper (no real money): 1 trade, 1 won" in text
     assert "🧪 SENSEX shadow (Start_I) on paper (no real money): 1 trade, 0 won" in text
     assert f"🧪 Start_III on paper (no real money): {len(res['beside']['trades'])} trades (lots" in text
 
