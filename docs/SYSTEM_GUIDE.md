@@ -142,11 +142,22 @@ A second profit lock for NIFTY options. Setting TE_NIFTY_ROOM: off, watch or on.
 
 SENSEX options are not affected.
 
+## Teacher Execution deleted call that we hold | 29 December 2026
+
+When the teacher deletes the post of a call we hold, the trader acts at once on the price of that moment. Paper and real, NIFTY and SENSEX, every strategy, also in the evening check. Switch: TE_DELETE_EXITS, on unless set to off (off: the trade carries on by the rules).
+
+- **Not in profit** (last price or best bid at or below the buy plus the costs of both orders and one tick): sold at once, reason "the teacher deleted the call". The slot is free before the next message is read. A sale that does not fill is tried again every 5 s, as any other.
+- **In profit:** the stop goes up to the buy plus costs and one tick (at Zerodha too) and the trade carries on by the usual rules. A stop that already stands higher stays.
+- **Decided once.** Without a fresh price it is decided at the next one, also after a restart. A price at the stop, and the 15:15 exit, keep their own rule and reason.
+- **A buy under way.** What fills after the deletion is dealt with at its first price; nothing filled ends the call.
+- **A sale can end under the buy plus costs** when the price jumps over the stop. Not a guarantee of no loss.
+- An edit of a held call still changes nothing.
+
 ## Teacher Execution deleted calls | 23 December 2026
 
 When the teacher deletes the post of a call we have not bought, the call ends at once ("the teacher deleted this call") and its slot is free before the next message is read. Paper and real, every strategy. Switch: TE_DELETE_CANCELS, on unless set to off.
 
-- **Bought trades** carry on by the rules, as before. A deletion never sells.
+- **Bought trades:** see the next section (29 December). Before it they carried on by the rules.
 - **A buy under way.** The deletion is noted at once, so a buy still in its account checks sends no order. If the order was already out, the trader waits for its result: anything filled is an ordinary trade with its stop, nothing filled ends the call with no second attempt. With an unclear order the call ends only once Zerodha shows that nothing filled.
 - **Restart.** A waiting call whose post is marked deleted in the reader's ledger cannot buy and ends at the first clock tick. A call deleted before the trader read it is not traded and is named in the day report.
 - **Corrected calls.** Deleting the original post also ends an unbought corrected option and closes an open correction question.

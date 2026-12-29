@@ -1,3 +1,19 @@
+## Teacher Execution deleted call that we hold | 29 December 2026
+
+Problem. On 29 December the teacher deleted a NIFTY call that we held at a loss. The trade carried on to its stop and kept its slot, so the next call, posted 24 seconds later, was refused.
+
+Decision (owner, 29 December). Held and not in profit: sell at once and free the slot. In profit: stop to the buy plus costs. Both from one border, so there is no gap between the two.
+
+Evidence. Thin, and no replay can add to it: the older history lacks deleted posts. Since 21 December seven calls were deleted, four of them bought, all four lost, three were sold before the deletion. In the half hour after a deletion the price rose three times, fell twice and stood still once. The gain is mainly the free slot, not a better price.
+
+Files. teacher_trade (on_deleted, orphan in the snapshot), teacher_trader (delete_exits, _deleted_held, texts), tests/test_teacher_deleted_held.py. No table, no change of an existing setting; new setting TE_DELETE_EXITS, on by default. Base 0b58de17, branch claude/teacher-deleted-exit.
+
+Acceptance. The day of 29 December in paper and real: the losing trade is sold and the next call gets the slot. Never a lower stop, never more sold than held, never a second buy. Partial fills, unclear orders, failed sales, restarts and missing prices end the same way. With the switch off nothing changes.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed. The containers do not use these files. Rollback: TE_DELETE_EXITS=off and restart the task.
+
+Next. Write down every deletion of a held call: price at the deletion, price at the old stop, the call that got the slot. Look again after ten of them. Edits of held calls are an open question for the owner.
+
 ## Teacher Execution Start_III on paper | 28 December 2026
 
 Problem. Start_II buys two NIFTY lots on every call. The study of 28 December found that calls whose first target is less than 8% above the price pay almost nothing for their risk, and the others carry the profit. The owner's order of 28 December: build the better rule, keep exactly one strategy on paper beside the real one, and give it real money only if it is definitely better than Start_II.

@@ -517,6 +517,7 @@ class TeacherTrade:
         self.history: list = []
         self.chased = False             # gsafe_smarter: bought above the band, up to the halfway cap
         self.cost = Decimal(0)          # gsafe_smarter: round-trip costs per unit, set at the fill
+        self.orphan = False             # TE_DELETE_EXITS: the teacher deleted the post, not dealt with yet
         r, lv = rules, levels
         self.band_low = to_tick(max(lv.entry_low, lv.stop + self.min_room), r.tick, up=True)
         self.band_high = to_tick(min(lv.entry_high + r.entry_above, lv.targets[0] - self.min_room), r.tick)
@@ -530,7 +531,8 @@ class TeacherTrade:
         if self.state == WAITING:
             return self._waiting(q)
         if self.state == OPEN:
-            return self._open_smarter(q, oi) if self.rules.smarter else self._open(q)
+            return ((self.on_deleted(q) if self.orphan else [])
+                    or (self._open_smarter(q, oi) if self.rules.smarter else self._open(q)))
         return []                       # BUYING / SELLING wait for the fill; ended trades ignore quotes
 
     def bought(self, price, at: datetime, cost=None, least_stop=None) -> list:
@@ -598,6 +600,24 @@ class TeacherTrade:
             return self._sell(reason)
         return []                       # an order is out, or the trade has ended
 
+    def on_deleted(self, q: Quote) -> list:
+        """The teacher deleted the post of a call we hold (the owner's rule of 29 Dec 2026): sold at once
+        when that would not earn anything after costs, else the stop goes up to where it would. Decided
+        once, at the first usable price; a price at the stop or the square-off time is left to the rules."""
+        self.orphan = True
+        ltp, bid = _price(q.ltp), _price(q.bid)
+        if (self.state != OPEN or ltp is None or bid is None or ltp <= self.stop
+                or q.at.astimezone(IST).time() >= self.rules.square_off):
+            return []
+        safe = to_tick(self.entry + self.cost + self.rules.tick, self.rules.tick, up=True)
+        self.orphan = False
+        if min(ltp, bid) <= safe:
+            return self._sell("teacher_deleted")
+        if safe <= self.stop:
+            return []                   # the profit is held already
+        self.stop, self.stop_reason = safe, "break_even"
+        return self._emit(Action(MOVE_STOP, safe, "break_even"))
+
     def stop_waiting(self, reason: str) -> list:
         """Cancel a not-yet-bought entry (daily loss limit reached)."""
         return self._cancel(reason) if self.state == WAITING else []
@@ -621,6 +641,8 @@ class TeacherTrade:
         out.update({k: None if getattr(self, k) is None else getattr(self, k).isoformat() for k in self._SNAP_TIME})
         out.update({k: str(getattr(self, k)) for k in self._SNAP_EXTRA})
         out["chased"] = self.chased
+        if self.orphan:
+            out["orphan"] = True
         if self.room:
             out["move"] = None if self.move is None else str(self.move)
         if self.t1_lock:
@@ -643,6 +665,7 @@ class TeacherTrade:
             if snap.get(k) is not None:
                 setattr(self, k, _d(snap[k]))
         self.chased = bool(snap.get("chased", False))
+        self.orphan = bool(snap.get("orphan", False))
         self.move = None if snap.get("move") is None else _d(snap["move"])
         for k in self._SNAP_OLD:
             setattr(self, k, None if snap.get(k) is None else _d(snap[k]))

@@ -1,3 +1,7 @@
+## Teacher Execution | Deleted call that we hold | 29 December 2026
+
+Branch claude/teacher-deleted-exit on 0b58de17. A held call whose post the teacher deletes is sold at once unless it is in profit; then its stop goes to the buy plus costs (TE_DELETE_EXITS, on by default). See the system guide for behavior and the active plan for evidence and limits.
+
 ## Teacher Execution | Start_III on paper | 28 December 2026
 
 Branch claude/teacher-start-iii on 6d7d98fd. The strategy start_iii is Start_II with one or three NIFTY lots. It trades on paper in the evening check, in the place of Start_I; Start_II keeps the real money. See the system guide for behavior and the active plan for the evidence, the decision and what would change it.
