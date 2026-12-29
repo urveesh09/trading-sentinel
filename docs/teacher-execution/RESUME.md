@@ -1,3 +1,7 @@
+## Teacher Execution | SENSEX with real money again | 29 December 2026
+
+Branch claude/teacher-near-target on 1969afbd. From 30 December start_ii trades SENSEX with real money: second chance, up to three lots inside the day's limit, a later profit lock on the option's expiry day (TE_SENSEX_SECOND; back to paper with TE_SENSEX_PAPER=on). TE_NIFTY_NEAR is off by default. See the system guide for behavior and the active plan for evidence, limits and the way back.
+
 ## Teacher Execution | One lot when the first target is near | 29 December 2026
 
 Branch claude/teacher-near-target on 86822d2c (it holds the two changes below too). Start_II buys one NIFTY lot instead of two when the first target is less than 8% above the price (TE_NIFTY_NEAR, on by default). See the system guide for behavior and the active plan for evidence, limits and the way back.

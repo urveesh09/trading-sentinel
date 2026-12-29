@@ -131,7 +131,13 @@ def test_the_rules_of_second():
     r = sx.rules_for(RULES)
     assert r.hard_day_loss and not RULES.hard_day_loss and r.always_two("SENSEX") and r.most_lots("SENSEX") == 2
     assert r.always_two("NIFTY") == RULES.always_two("NIFTY") and r.for_day(T0.date()).always_two("SENSEX")
-    assert {k: v for k, v in vars(r).items() if k != "hard_day_loss"} == {k: v for k, v in vars(RULES).items() if k != "hard_day_loss"}
+    own = {"hard_day_loss", "sensex_lots"}
+    assert {k: v for k, v in vars(r).items() if k not in own} == {k: v for k, v in vars(RULES).items() if k not in own}
+    live = sx.rules_for(TradeRules.from_env({"TE_STRATEGY": START_II, "TE_SENSEX_PAPER": "off"}.get))       # whatever the real trader does
+    assert (live.sensex_second, live.sensex_lots, live.sensex_real_from) == (False, 2, None) and not live.takes("SENSEX") == live.paper_side
+    assert live.for_day(teacher_trade.SENSEX_REAL_FROM).paper_only == ("SENSEX",)
+    live = sx.rules_for(TradeRules.from_env({"TE_STRATEGY": START_II}.get))
+    assert live.sensex_real_from is None and live.for_day(teacher_trade.SENSEX_REAL_FROM).paper_only == ("SENSEX",)
 
 
 def limited(counted, open_trades=(), name=sx.MAIN):
@@ -145,7 +151,7 @@ def limited(counted, open_trades=(), name=sx.MAIN):
 
 def lots(x, entry=250, sl=200, t1=300, most=2):
     live = SimpleNamespace(contract=SimpleNamespace(underlying="SENSEX", lot_size=20, exchange="BFO"),
-                           levels=CallLevels(D(entry), D(entry), (D(t1),), D(sl)))
+                           levels=CallLevels(D(entry), D(entry), (D(t1),), D(sl)), trade=SimpleNamespace(second=None))
     return x._lots_in_day_limit(live, None, 20 * most, D(entry))
 
 
@@ -204,7 +210,7 @@ def test_main_and_shadow_are_replayed_and_told(day, strategy):
     assert json.loads((dc.OUT / f"{T0.date()}.json").read_text(encoding="utf-8")) == res
     m = lambda v: tr.money(D(v))
     text = dc.message(res, [])
-    assert f"SENSEX main (second chance) on paper (no real money): 1 trade, 1 won, {m(main['net'])}." in text
+    assert f"SENSEX without the later lock on paper (no real money): 1 trade, 1 won, {m(main['net'])}." in text
     assert f"SENSEX shadow (Start_I) on paper (no real money): 1 trade, 0 won, {m(shadow['net'])}." in text
     assert "Since" not in text and text.count("• SENSEX 79000 PE") == 1
     old = {k: v for k, v in res.items() if k != "shadow"}             # a day of the check before these two

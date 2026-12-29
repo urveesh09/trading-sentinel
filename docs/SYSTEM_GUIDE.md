@@ -1,3 +1,17 @@
+## Teacher Execution SENSEX with real money | 29 December 2026
+
+With start_ii and start_iii (setting TE_SENSEX_SECOND, on by default with them). SENSEX calls get real orders again from 30 December 2026 (SENSEX_REAL_FROM in teacher_trade.py; the choice goes by date, so a check of 28 or 29 December still treats them as paper). TE_SENSEX_PAPER=on puts SENSEX back on paper on every day, off trades it on every day. Start_I and TE_SENSEX_SECOND=off keep it on paper.
+
+- **Lots.** Up to three (TE_SENSEX_LOTS), whatever open interest says; fewer when the day's limit, the free cash or the offers inside the buy limit do not cover them.
+- **Two stops.** The first stop is the usual one (the teacher's, 5 or 10 points higher on wide calls). Touching it does not sell: it starts a wait. The trade's own stop, and so the stop order at Zerodha, is the emergency stop from the buy on: twice the teacher's distance below the buy, on the option's expiry day 1.5 times.
+- **After the touch** it is sold at the first of: the emergency stop; back at the buy plus costs (second_back); the end of the wait, 60 minutes or 40 on the expiry day (second_late); an open interest exit, 15:15 or the teacher's word as always. The group gets one message at the touch.
+- **Profit lock.** On other days as before: from 80% of the way to the first target, or from 20 points of gain holding half. On the option's own expiry day later: from 1.7 of the way, or from 30 points holding 70%. Once a lock stands there is no second chance.
+- **The day's limit** counts open trades for SENSEX only. At the buy, the emergency stop of this trade and the stops of all other open trades (NIFTY too) must leave the day above -5,000; more than one lot is taken only when the full emergency stop fits. Once a second the open trades are counted at the price of now: at the limit SENSEX is sold. An open NIFTY trade goes on by its own stop, and the day is stopped only when nothing else is open or the booked loss reaches the limit. NIFTY's own size, stops and entries never look at SENSEX.
+- **A stop order Zerodha refuses.** If it does not take one as far away as the emergency stop, the trade gets no second chance: the first stop sells and its order is placed there.
+- **Deleted calls.** The rule for a deleted call we hold works on every open trade, NIFTY or SENSEX, also below the first stop and during the wait: not in profit after costs, sold at once; in profit, the stop goes to the buy plus costs and there is no second chance below it. A call not bought yet ends.
+- **Evening check.** The real SENSEX trades are compared with their replay like NIFTY's. Beside them two SENSEX strategies stay on paper with their own money: "SENSEX without the later lock" (the main of 28 December) and "SENSEX shadow (Start_I)".
+- **When this PC is off** the order at Zerodha is the only stop, at the emergency level; the wait and the way back at the buy need the trader.
+
 ## Teacher Execution Start_III on paper | 28 December 2026
 
 - **What it is.** The strategy start_iii (the owner says Start_III, or "1-or-3 lots") is Start_II with another number of NIFTY lots. Everything else is Start_II: entries, first stop, profit lock, no open interest exit, 5 points of room, two open trades, the day limit, SENSEX on paper.
@@ -11,12 +25,12 @@
 - **Shadow (start_i_two).** Start_I as it is, so that only the exit is different.
 - **Lots.** Main buys up to three, the shadow two; fewer when the day's 5,000 limit, the money or the offers do not cover them. teacher_trader._even_lots gives the number, SecondTrader overrides it. The limit counts open trades at their stops (main: at their emergency stops) and no stop stands lower than it allows. This uses hard_day_loss, which is off in the live trader. Everything else is Start_I's, whatever strategy trades NIFTY.
 - **Evening check.** They replace the one-lot Start_I SENSEX paper run. The day's file has them as paper (main) and shadow, each with its rule. The message tells each one's trades and result, and since they run together the sum and the worst day. A failure costs only its own run.
-- **Not for real money.** TE_SENSEX_PAPER=off would trade Start_I with one lot, not the second chance: the live trader does not know it.
+- **Since 29 December** the live trader has its own copy of the main with a later lock on the expiry day (first section). These two stay on paper beside it.
 
 ## Teacher Execution Start_II | 27 December 2026
 
 - **What it is.** The strategy start_ii (the owner says Start_II) is Start_I (pinnacle_g_stretch3_sensex_guardian) with other NIFTY rules. The Teacher Trader task pins it; TE_MODE decides paper or real as before.
-- **NIFTY.** Two lots, also after a loss and whatever open interest says; one lot when the first target is near (since 29 December, see above), and when the free cash or the offers inside the buy limit do not cover two; TE_SECOND_LOT=off makes it always one. A buy needs 5 points to the first target and to the teacher's stop, so a call with a nearer first target is left out ("no room to buy"). There is no open interest exit: a trade ends by its stop, the profit lock, 15:15 or the teacher's word.
+- **NIFTY.** Two lots, also after a loss and whatever open interest says; one lot when the first target is near (only with TE_NIFTY_NEAR=on), and when the free cash or the offers inside the buy limit do not cover two; TE_SECOND_LOT=off makes it always one. A buy needs 5 points to the first target and to the teacher's stop, so a call with a nearer first target is left out ("no room to buy"). There is no open interest exit: a trade ends by its stop, the profit lock, 15:15 or the teacher's word.
 - **As in Start_I.** First stop, profit lock, buy zone, waiting time, the filter "index ran without OI", the check after a day gave back half, two open trades, the day limit of 5,000, the buying hours, and SENSEX on paper only with its own rules.
 - **Evening check.** The replay follows Start_II. One more replay lets Start_I trade the same NIFTY calls on paper with the same cash, and the message shows both results at the same prices, for the day and since the start. The paper extra lot stays with Start_I. A failure there never costs the real comparison.
 
@@ -144,7 +158,7 @@ SENSEX options are not affected.
 
 ## Teacher Execution Start_II: one lot when the first target is near | 29 December 2026
 
-Start_II buys one NIFTY lot instead of two when the first target is less than 8% above the price it pays. Everything else is as before: the buy itself, the stop, the lock, the day limit. Switch: TE_NIFTY_NEAR, on unless set to off (off: two lots on those calls too).
+Start_II buys one NIFTY lot instead of two when the first target is less than 8% above the price it pays. Everything else is as before: the buy itself, the stop, the lock, the day limit. Switch: TE_NIFTY_NEAR=on. Off by default since the evening of 29 December, before it was ever deployed: the owner wants NIFTY as it is.
 
 - **Decided at the price of the buy.** The ask decides, or the order's limit when there is no price. In real mode the price just before the order decides again, up and down. Exactly 8% is far enough.
 - **Only NIFTY and only Start_II.** Start_III has had the same line since 28 December and no switch. Start_I and both SENSEX paper strategies do not have it. TE_SECOND_LOT=off still means one lot always.

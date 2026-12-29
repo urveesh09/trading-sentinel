@@ -1,6 +1,6 @@
-"""Start_II (start_ii, 27 Dec 2026): Start_I with other NIFTY rules on real money (two lots, one when T1 is less than 8%
-above the price since 29 Dec 2026, no open interest exit, 5 points of room to T1). What trades on paper beside it:
-test_teacher_start_iii.py."""
+"""Start_II (start_ii, 27 Dec 2026): Start_I with other NIFTY rules on real money (two lots; one when T1 is less than 8%
+above the price only with TE_NIFTY_NEAR=on; no open interest exit, 5 points of room to T1). Its SENSEX rules:
+test_teacher_sensex_live.py. What trades on paper beside it: test_teacher_start_iii.py."""
 import dataclasses
 from decimal import Decimal as D
 
@@ -18,16 +18,16 @@ from tests.test_teacher_daycheck import CH, DAY, at, ledgers
 from tests.test_teacher_trader import EXP, T0, FakeKite, World, _kb, depth_tick, run
 
 env = lambda name, **kw: TradeRules.from_env({"TE_STRATEGY": name, **kw}.get)
-ONE, TWO, OLD = env(SENSEX_GUARDIAN), env(START_II), env(START_II, TE_NIFTY_NEAR="off")
+ONE, TWO, OLD = env(SENSEX_GUARDIAN), env(START_II, TE_NIFTY_NEAR="on"), env(START_II)      # OLD: as it trades
 
 
 # ============================================================================= the settings
-def test_it_is_start_i_but_for_four_nifty_rules():
+def test_it_is_start_i_but_for_its_nifty_and_sensex_rules():
     assert START_II == "start_ii" and START_II in STRATEGIES and TWO.smarter and TWO.pinnacle and TWO.stretch3
     assert dataclasses.replace(TWO, strategy=SENSEX_GUARDIAN, nifty_two=False, nifty_min_room=None, nifty_oi_exit=True,
-                               nifty_close=None) == ONE
+                               nifty_close=None, sensex_second=False, sensex_lots=1, sensex_real_from=None) == ONE
     assert (TWO.nifty_two, TWO.nifty_min_room, TWO.nifty_oi_exit) == (True, 5, False)
-    assert (TWO.most_lots("NIFTY"), TWO.most_lots("SENSEX"), TWO.room("NIFTY"), TWO.room("SENSEX")) == (2, 1, 5, 2)
+    assert (TWO.most_lots("NIFTY"), TWO.most_lots("SENSEX"), TWO.room("NIFTY"), TWO.room("SENSEX")) == (2, 3, 5, 2)
     assert (TWO.max_day_loss, TWO.max_open, TWO.nifty_room, TWO.sensex_paper, TWO.lots) == (5000, 2, "on", True, 1)
     assert env(START_II, TE_SECOND_LOT="off").most_lots("NIFTY") == 1
     assert TWO.for_day(SENSEX_PAPER_FROM).paper_only == ("SENSEX",)
@@ -46,8 +46,8 @@ def test_the_near_target_rule_and_its_switch():
     assert dataclasses.replace(TWO, nifty_close=None) == OLD
     paper = rules_for(TWO)                                                          # the SENSEX paper runs: never there
     assert paper.always_two("SENSEX") and not paper.near_one("SENSEX") and not rules_for(env(START_III)).one_or_three("SENSEX")
-    assert env(START_II, TE_NIFTY_NEAR="on") == env(START_II, TE_NIFTY_NEAR="") == TWO
-    assert not env(START_II, TE_SECOND_LOT="off").near_one("NIFTY")                 # one lot always: nothing to decide
+    assert env(START_II, TE_NIFTY_NEAR="off") == env(START_II, TE_NIFTY_NEAR="") == OLD
+    assert not env(START_II, TE_NIFTY_NEAR="on", TE_SECOND_LOT="off").near_one("NIFTY")                 # one lot always: nothing to decide
     for name in GUARDIANS[:1] + (START_III,):                                       # the switch is Start_II's alone
         assert env(name, TE_NIFTY_NEAR="off") == env(name)
     with pytest.raises(ValueError):

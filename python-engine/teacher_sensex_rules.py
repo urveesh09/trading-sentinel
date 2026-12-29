@@ -1,6 +1,8 @@
-"""Teacher Execution: the two SENSEX strategies. BOTH ON PAPER ONLY (the owner's choice of 28 Dec 2026).
+"""Teacher Execution: the two SENSEX strategies of 28 Dec 2026. BOTH ON PAPER ONLY.
 
-The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them:
+From 30 Dec 2026 SENSEX trades real money by teacher_trade's TE_SENSEX_SECOND: MAIN with a later profit lock on the
+option's expiry day. These two stay on paper beside it: MAIN shows what the later lock changes, SHADOW what the second
+chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them:
 
   * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the
     first of: twice the teacher's distance below the buy (the emergency stop); back at the buy plus costs; 60 minutes
@@ -9,10 +11,11 @@ The evening check (teacher_daycheck) replays the day's SENSEX calls with each of
 
 Lots of every call: MAIN three, SHADOW two; fewer when the day's limit, the money or the offers do not cover them.
 The limit counts open trades at their stops (MAIN: at their emergency stops), and no stop stands lower than the limit
-allows (hard_day_loss, off in the live trader). Everything else (the moment of the buy, the open interest exit, the guardian, the lock, 15:15) is
+allows (hard_day_loss). Everything else (the moment of the buy, the open interest exit, the guardian, the lock, 15:15) is
 Start_I's, whatever NIFTY is traded with.
 
-The live trader does not use this file and no order knows about it. What was tested, and against what: plans
+The live trader does not use this file and no order knows about it. MAIN is written here on its own, so the tests can
+hold the live trader's rules against it. What was tested, and against what: plans
 sx_second_three_hard and sx_start_two_hard, docs/teacher-execution/INHERITANCE.md.
 """
 from __future__ import annotations
@@ -25,7 +28,7 @@ from typing import Optional
 from teacher_trade import CLOSED, IST, Quote, TeacherTrade, TradeRules, _price, sized
 
 MAIN, SHADOW = "second_three", "start_i_two"
-NAMES = {MAIN: "SENSEX main (second chance)", SHADOW: "SENSEX shadow (Start_I)"}
+NAMES = {MAIN: "SENSEX without the later lock", SHADOW: "SENSEX shadow (Start_I)"}
 
 MAIN_LOTS = 3                                 # at most
 EMERGENCY = Decimal(2)                        # times the teacher's distance
@@ -41,8 +44,9 @@ class SensexRules(TradeRules):
 
 
 def rules_for(rules: TradeRules) -> TradeRules:
-    """rules: Start_I's. The same for MAIN and SHADOW."""
-    return SensexRules(**{**{f.name: getattr(rules, f.name) for f in fields(TradeRules)}, "hard_day_loss": True})
+    """rules: Start_I's. The same for MAIN and SHADOW; on paper whatever the real trader does with SENSEX."""
+    return SensexRules(**{**{f.name: getattr(rules, f.name) for f in fields(TradeRules)}, "hard_day_loss": True,
+                          "sensex_second": False, "sensex_lots": 2, "sensex_paper": True, "sensex_real_from": None})
 
 
 def emergency(entry: Decimal, teacher_stop: Decimal, tick: Decimal) -> Decimal:
