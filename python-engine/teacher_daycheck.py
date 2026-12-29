@@ -5,8 +5,8 @@ the day's recorded messages at the time they really arrived, the owner's button 
 prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is
 what the time and the orders at Zerodha cost.
 
-An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
-not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
+An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER; from 30 Dec 2026 on days that are not its expiry) is
+not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
 strategy and by its shadow (teacher_sensex_rules.py), both on paper.
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
@@ -52,7 +52,7 @@ from teacher_calendar import market_day
 from teacher_extra import ExtraLots
 from teacher_kite import Instruments, decode_quote
 from teacher_oi import INDEX_TOKEN
-from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, START_II, START_III, Quote, TradeRules
+from teacher_trade import ACTIVE, IST, SENSEX_GUARDIAN, SENSEX_NAME, START_II, START_III, Quote, TradeRules
 from teacher_trader import LEDGER_DB, TRADER_DB, contract_from_json, money
 
 OUT = tr.DATA / "teacher_daycheck"
@@ -311,7 +311,7 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
         rows = {}
         for key, lv in trader.live.items():
             if lv.bought_qty:
-                rows[key] = {"what": lv.instrument(), "qty": lv.bought_qty, "lots": lv.bought_qty // lv.contract.lot_size,
+                rows[key] = {"what": lv.instrument(), "expiry": lv.contract.expiry.isoformat(), "qty": lv.bought_qty, "lots": lv.bought_qty // lv.contract.lot_size,
                              "buy": str(lv.buy_value / lv.bought_qty), "sell": str(lv.sell_value / max(1, lv.sold_qty)),
                              "net": None if lv.net is None else str(lv.net), "why": lv.trade.end_reason,
                              "bought_at": lv.trade.entry_at.astimezone(IST).isoformat(),
@@ -378,6 +378,8 @@ def paper_lines(res: dict, earlier: list) -> list:
         if p is None:
             continue
         name = sx.NAMES.get(p.get("rule"), "SENSEX")
+        if p.get("rule") == sx.MAIN and not any(x.get("expiry", res["day"]) == res["day"] for x in p.get("trades", ())):
+            name = SENSEX_NAME                # (the later lock is for expiry days only: today these are its own rules)
         if "failed" in p:
             lines.append(f"🧪 {name} on paper: today's result could not be made ({p['failed']}).")
             continue
@@ -395,7 +397,7 @@ def paper_lines(res: dict, earlier: list) -> list:
         if before and all("trades" in res.get(k, {}) for k in ("paper", "shadow")):
             days = [e[key] for e in before] + [p]
             since = min(date.fromisoformat(e["day"]) for e in before)
-            lines.append(f"Since {since:%d %b}: {count([x for e in days for x in e['trades']])}, "
+            lines.append(f"Since {since:%d %b}{', expiry days without the later lock' if key == 'paper' else ''}: {count([x for e in days for x in e['trades']])}, "
                          f"{money(sum((Decimal(e['net']) for e in days), Decimal(0)))}, "
                          f"worst day {money(min(Decimal(e['net']) for e in days))}.")
         if p["trouble"]:
@@ -528,7 +530,7 @@ def check_day(d: Day, folder: Path) -> dict:
     if extra is not None:
         res["extra"] = extra.result()
     rules = day_rules(d).for_day(d.day)
-    if "SENSEX" in rules.paper_only or rules.sensex_second and rules.takes("SENSEX"):       # (beside the real trades too)
+    if "SENSEX" in rules.paper_only or rules.sensex_second:       # (on every day, beside the real trades too)
         res["paper"], res["shadow"] = (sensex_run(d, folder, name) for name in (sx.MAIN, sx.SHADOW))
     res["seconds"] = round(_time.monotonic() - began)
     save(res)

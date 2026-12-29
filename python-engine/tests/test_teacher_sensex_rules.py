@@ -210,7 +210,7 @@ def test_main_and_shadow_are_replayed_and_told(day, strategy):
     assert json.loads((dc.OUT / f"{T0.date()}.json").read_text(encoding="utf-8")) == res
     m = lambda v: tr.money(D(v))
     text = dc.message(res, [])
-    assert f"SENSEX without the later lock on paper (no real money): 1 trade, 1 won, {m(main['net'])}." in text
+    assert f"🧪 Start_I_Sensex_Expiry on paper (no real money): 1 trade, 1 won, {m(main['net'])}." in text
     assert f"SENSEX shadow (Start_I) on paper (no real money): 1 trade, 0 won, {m(shadow['net'])}." in text
     assert "Since" not in text and text.count("• SENSEX 79000 PE") == 1
     old = {k: v for k, v in res.items() if k != "shadow"}             # a day of the check before these two
@@ -219,8 +219,8 @@ def test_main_and_shadow_are_replayed_and_told(day, strategy):
                {**res, "day": "2026-12-15", "rows": [], "shadow": {"failed": "X", "rule": sx.SHADOW}},
                {**res, "day": "2026-12-14", "rows": [], "paper": {**main, "rule": "an older one"}}]
     text = dc.message(res, earlier)
-    for r, won in ((main, 2), (shadow, 0)):
-        assert f"Since 17 Dec: 2 trades, {won} won, {m(2 * D(r['net']))}, worst day {m(r['net'])}." in text
+    for r, won, days in ((main, 2, ", expiry days without the later lock"), (shadow, 0, "")):
+        assert f"Since 17 Dec{days}: 2 trades, {won} won, {m(2 * D(r['net']))}, worst day {m(r['net'])}." in text
     assert "SENSEX on paper (no real money)" in dc.message({**old, "paper": earlier[1]["paper"]}, [])
 
 
@@ -251,7 +251,8 @@ def test_a_failure_costs_only_its_own_run(day, monkeypatch, capsys, bad, good):
     assert res[bad] == {"failed": "RuntimeError", "rule": name} and res[good]["trades"] and res["rows"]
     assert f"{sx.NAMES[name]} failed: RuntimeError" in capsys.readouterr().out
     text = dc.message(res, [{**res, "day": "2026-12-17", "rows": [], bad: {**res[good], "rule": name}}])
-    assert f"{sx.NAMES[name]} on paper: today's result could not be made (RuntimeError)." in text and text.count("Since") == 1      # (NIFTY's own line)
+    told = "Start_I_Sensex_Expiry" if bad == "paper" else sx.NAMES[name]
+    assert f"🧪 {told} on paper: today's result could not be made (RuntimeError)." in text and text.count("Since") == 1      # (NIFTY's own line)
 
 
 def test_the_class_is_put_back_when_a_replay_breaks(day, monkeypatch):

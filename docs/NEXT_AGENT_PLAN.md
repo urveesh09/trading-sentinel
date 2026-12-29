@@ -1,3 +1,51 @@
+## Teacher Execution partner: one lot, a stop order at the teacher's SL, calls we have no slot for, not the day's first call | 29 December 2026
+
+Problem. The owner's second order of 29 December, night, on the partner's buys (below): one lot only, of NIFTY or of SENSEX; with the buy a stop order at exactly the teacher's SL; and our limit of two open trades (or our money) must not keep a call from the partner, who has no such limit. A third order the same night: the deadlines for buying are those of our own system (15:00, on the option's expiry day 14:30), and the day's first buy message is not bought for the partner; every later one is.
+
+Decision. Always one lot (TE_PARTNER_LOTS is gone). After the buy fills a stop order (SL, sell, that lot, product as the buy) is placed at the SL of the call, not at our own raised or emergency stops, and it is not moved: the partner does that. A call our account passes over for a reason of its own (both slots taken, an open trade in that option, no money, an own holding, too little left of the day's limit) is watched for the partner alone by the same entry rules. Still not bought: calls on paper, calls the rules refuse, and everything once our day is stopped by its loss limit. The first call is the teacher's first buy post of that day in the reader's record (Ledger.day_calls), whatever became of it: any index, on paper for us, not readable, edited or deleted. A correction of it is still the first call; the same option said again is the second. Our own account trades the first call as always.
+
+Evidence for a real stop order: of the partner's 1,465 completed sales 1,022 began as a stop order (moved up, changed to a sale, or reached); with a stop order waiting all six direct sales were refused by Zerodha. So the message says: sell by changing that order.
+
+Contracts. The connection can send a limit buy, one sell order exactly as announced beforehand (permit: option, quantity, prices), and the cancel of its own orders; never a change. The sell gate of our own broker stays in front (never more than that call's buy still holds). When the price is already at or below the SL, the order goes out as the exchange would have released it: a limit sell at the stop order's own limit. Every three seconds the watch looks at the stop orders: sold, gone, refused (placed again), reached and not sold, or no longer covered by a holding: then it is cancelled, so it can never sell what they do not have. A restart takes everything up again from tt_partner.
+
+Files. teacher_partner, teacher_trader (hooks for refused calls, prices, posts, feed, one loop; refuses_entry), tests test_teacher_partner.py. Table tt_partner has more columns (never released before).
+
+Acceptance. As below, and: stop order at the SL for every buy of theirs or a loud message; never two; never a sale beyond the holding; the calls passed over are bought by the same rules; our own trades are the same order for order; no buy of theirs at or after 15:00 (14:30 on the option's expiry day); the day's first call never.
+
+Release order (owner, 29 December, 22:00): into Production now; the SENSEX rules are called Start_I_Sensex_Expiry (SENSEX_NAME), real money on Thursday, paper on the rest; the partner part works from 30 December. So TE_PARTNER_BUYS is on when it is not set (real mode only), and no setting in Production is edited. Real means: the option expires on the day of the call. That is Thursday; in a week whose expiry a holiday moves, it is that other day.
+
+Rollout and way back. With the slice below. TE_PARTNER_BUYS=off in Production's python-engine/.env and a restart of the Teacher Trader is the way back (trial: everything but the orders). Orders already at Zerodha stay there when it is switched off or this PC is off; the partner looks after them in their app.
+
+Limits. The stop order is a day order: after the close there is none, and a position kept overnight has none on the next day (the group is told at 15:15). The teacher's later words on the SL are told and not carried out. A stop order the partner cancels is not placed again. A limit stop can be passed by a jump; the group is told when it was reached and is not sold. No order was ever sent from here for the partner, so whether Zerodha takes one from our address is not known.
+
+Status 29 December, night: built and tested in Dev, committed locally, not pushed, not in Production. All 1,772 Teacher tests pass (2 skipped as before). 86 deliberate breaks: 81 caught at once, 5 by tests added for them. 1,200 random partner days on the final code without a fault. The 20 trades of 23, 24 and 28 December are Production's. Found on the way: a refusal of the stop order for another reason with the words "trigger price" would have sold the lot; now only a price at the SL counts, or Zerodha's own words when there is no price. Read-only check with TE_PARTNER_BUYS=trial: partner ready.
+
+The partner's Kite app is in the owner's developer account and the family rule should hold (system guide, 21 October), so the owner's registered address should serve both. How the partner sells, from their own orders: 1,022 stop orders became the sale (682 at a limit, 340 at the market); a stop order cancelled first and then sold directly went through 6 of 6 times; a direct sale beside a waiting stop order was refused 6 of 6 times. The buy message says so.
+
+Next. 30 December: the partner logs in before 9:10; look at the first real buy and its stop order together (one lot, NRML, trigger at the teacher's SL); if Zerodha refuses the address the group reads it. 31 December: the first SENSEX expiry day by Start_I_Sensex_Expiry.
+
+## Teacher Execution SENSEX real only on its expiry day, and the same buy for the partner | 29 December 2026
+
+Problem. (A) On days that are not its expiry SENSEX has earned nothing since 10 September in any of 33,400 tested forms. (B) The partner wants the same buys as the owner's account, in their own Zerodha account.
+
+Decision (owner, 29 December, night). (A) SENSEX trades real money only when the option expires that day; on all other days it is on paper. (B) When the owner's account has really bought a call, the same option is bought for the partner, only if the partner has no open position in it and has the money. Buying only: the partner sells. Both in Dev; Production only on the owner's word.
+
+(A) Contract. Decided per call by the option's own expiry (the instrument list), the same test that picks the expiry-day exits. Not known: paper. A SENSEX call on paper takes no slot, no money and no place in the day's limit. TE_SENSEX_PAPER=on (always paper) and off (always real) still hold on every day. The evening's two paper runs cover SENSEX on both kinds of day.
+
+(B) Contract (lots, stop order and which calls: replaced by the slice above). New module teacher_partner, setting TE_PARTNER_BUYS: off (default), trial (all checks, no order, says what it would have bought), on. It starts only from a real fill of ours, in its own task: our stop order and our trades never wait for it and no error in it reaches them. The connection it uses can send nothing but a LIMIT buy, and can cancel only its own buy. At most one order per call, ever, written down before it is sent; after a restart it is looked up, never sent again. Same lots as ours, fewer when their money or the offers cover fewer, never above our own buy limit, and only while our trade is open and fresh (60 seconds). Any holding or working order of theirs in that option, in any product, stops it; so does anything that cannot be read. Product NRML, as all of the partner's own orders.
+
+Files. teacher_trade (expiry_only, takes, for_day, SENSEX_EXPIRY_ONLY_FROM), teacher_trader (new_call, _about_paper, _buy, texts, check, partner hook, Runtime), teacher_daycheck (paper runs on both kinds of day), teacher_partner (new), table tt_partner (new, own), tests test_teacher_sensex_expiry_only.py and test_teacher_partner.py.
+
+Acceptance. Our own trades are the same with and without the partner part, order for order; no sale, stop or change can leave through the partner's connection; held in any product, too little money, no login, wrong account, refused address, lost reply, restart, deleted call, closed trade and paper calls are all tested; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing open and the market closed. (B) starts with trial for some days, then on. Before on: the partner agrees and logs in each morning; an order address (static IP) registered at Zerodha for the partner's app, own one or the family rule. Rollback: TE_PARTNER_BUYS=off; TE_SENSEX_PAPER=on or off; restart the Teacher Trader.
+
+Limits. NRML is not squared off by Zerodha at the close. A buy the partner makes by hand in the very second or two in which ours leaves is not seen in time: they can end up with both.
+
+Status 29 December, night: built and tested in Dev, not pushed, not in Production. All 1,668 Teacher tests pass (164 new; 2 skipped as before); 50 deliberate breaks, 1,840 random partner days, three recorded days with the very trades of Production (20). No real order was sent for the partner, so whether Zerodha takes one from our address is not known. Reading their account found that Zerodha's `cash` leaves out money paid in during the day; corrected for the partner (free_money), left as it is for our own account.
+
+Next. The owner's word on the release; SENSEX_EXPIRY_ONLY_FROM becomes the first day it runs if that is after 30 December; trial, then on; the owner decides whether our own account should count money paid in during the day.
+
 ## Teacher Execution SENSEX with real money again | 29 December 2026
 
 Problem. SENSEX was on paper from 28 December because Start_I earns nothing there. The study of 29 December found that the second chance keeps too little of the good trades on the option's own expiry day: the lock takes over too early. The owner's order of 29 December, evening: build the better rule, take it to Production, trade SENSEX with real money from 30 December, make the deleted-call rule hold for whatever is open, and leave NIFTY as it is.
@@ -6,6 +54,8 @@ Decision. SENSEX real from 30 December (SENSEX_REAL_FROM) with start_ii and star
 
 Evidence (private study, the trader's own code, all days seen before the rule was chosen, so not proven). Expiry days, 108 day runs on 68 days: +48,704 with the paper main, +146,005 with the new rule; 46 of 413 wins become losses; worst day -4,939 against -4,970. Our own recordings are thin: nine expiry days +4,019 against +7,407, but the last five (26 November to 24 December) +5,906 against +353. With both indices on one wallet, two slots and one limit (25 recorded days from 17 November to 24 December, Rs 28,000 where NIFTY had calls): NIFTY 72,309 against 71,684 alone, SENSEX +696 in all (expiry days -725, others +1,420).
 
+Correction, 29 December, night. The long history has no SENSEX open interest, so the open interest exit never fired in it and its level is not a live level. On 27 SENSEX days with real seconds and real open interest (10 September to 24 December, Production's code, one wallet with NIFTY) the rule made +15,738 on 13 expiry days and +954 on 14 other days; the open interest exit made 90% of the lost money and the second chance was used in 4 of 146 trades. The later lock was still better than the old one on expiry days (+13,910 +/- 9,497 on 31 days).
+
 Files. teacher_trade (SecondChance, sensex_second, sensex_real_from, TeacherTrade.watched/touched/first_stop_only, action TOUCHED, TE_NIFTY_NEAR default), teacher_trader (_limited, _even_lots, _lots_in_day_limit, _hard_day_stop, _stop, _place_cover, texts), teacher_daycheck and teacher_sensex_rules (paper runs stay beside the real trades), tests/test_teacher_sensex_live.py (new) and four adapted ones. No table; the saved trade has two more fields, older ones load. New setting TE_SENSEX_SECOND; TE_SENSEX_PAPER and TE_SENSEX_LOTS have new defaults with start_ii and start_iii. Base 1969afbd, branch claude/teacher-near-target.
 
 Acceptance. The live code makes the very trades of the frozen plan sx_late_expiry_hard on every day; NIFTY the very trades of Production; Zerodha's stop order stands at the emergency stop from the buy on; a restart in the wait changes nothing; a stop order Zerodha refuses never leaves the trade without one.
@@ -13,6 +63,8 @@ Acceptance. The live code makes the very trades of the frozen plan sx_late_expir
 Rollout. GitHub, pull in Production, restart Teacher Reader and Teacher Trader with nothing open and the market closed. No table, no container. Rollback: TE_SENSEX_PAPER=on (SENSEX on paper again) and restart the Teacher Trader; the code before is 0b58de17.
 
 Limits. SENSEX and NIFTY share the two slots, the free cash and the day's 5,000. A SENSEX trade can hold a slot longer than before (up to 60 minutes after its first stop). The day limit makes SENSEX smaller when NIFTY is open, never the other way round. When this PC is off, Zerodha's order works at the emergency stop, not at the first one.
+
+Status 29 December, 18:51: merged (PR 177) and deployed, Production 3a32b132, reader and trader restarted with nothing open. The first SENSEX call with real money can come on 30 December (a usual day); 31 December is the first expiry day with the later lock.
 
 Next. Compare the real trades with the two paper runs every evening. Look again after five expiry days and after 20 trading days: back to paper if the real result is below both paper runs, or on the owner's word.
 
@@ -32,7 +84,7 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothin
 
 Tried the same evening and not built: warnings before a stop (a model of the open trade, 28 lines), selling part or all on the way down and day limits that count open trades (141 forms), two trades going wrong together (75 forms; the best failed on SENSEX), other signs for one lot (661 forms, no better than chance).
 
-Status 29 December, 17:22: merged with the two changes below by PR 176 (7bdbe205 on evolve/smart-strategies). Not deployed: Production runs 0b58de17 until the owner's word.
+Status 29 December, 18:50: in Production (3a32b132) but switched off, the owner wants NIFTY as it is. TE_NIFTY_NEAR=on turns it on.
 
 Exits, tried the same evening and not built: 160 second-by-second rules, 93 facts by the minute (the whole option chain, the NIFTY future, SENSEX, yesterday's levels) for selling earlier, going on or leaving losers, and 555 locks around today's. None passes. Nearest: 1.5 times the room after the first target (room_moves 21), +7.0% on 184 days in the trader's own code, but 8 days better and 47 worse. The profit lock stays as it is, the same for one and two lots.
 

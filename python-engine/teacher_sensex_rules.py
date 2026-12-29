@@ -1,8 +1,8 @@
 """Teacher Execution: the two SENSEX strategies of 28 Dec 2026. BOTH ON PAPER ONLY.
 
-From 30 Dec 2026 SENSEX trades real money by teacher_trade's TE_SENSEX_SECOND: MAIN with a later profit lock on the
-option's expiry day. These two stay on paper beside it: MAIN shows what the later lock changes, SHADOW what the second
-chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them:
+From 30 Dec 2026 SENSEX trades real money on the option's expiry day only, by teacher_trade's TE_SENSEX_SECOND: MAIN
+with a later profit lock. These two stay on paper on every day. On expiry days MAIN shows what the later lock changes, on
+the others it is what the live trader would have done; SHADOW shows what the second chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them:
 
   * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the
     first of: twice the teacher's distance below the buy (the emergency stop); back at the buy plus costs; 60 minutes
@@ -25,10 +25,10 @@ from datetime import datetime, timedelta
 from decimal import Decimal
 from typing import Optional
 
-from teacher_trade import CLOSED, IST, Quote, TeacherTrade, TradeRules, _price, sized
+from teacher_trade import CLOSED, IST, SENSEX_NAME, Quote, TeacherTrade, TradeRules, _price, sized
 
 MAIN, SHADOW = "second_three", "start_i_two"
-NAMES = {MAIN: "SENSEX without the later lock", SHADOW: "SENSEX shadow (Start_I)"}
+NAMES = {MAIN: f"{SENSEX_NAME} without its later lock", SHADOW: "SENSEX shadow (Start_I)"}
 
 MAIN_LOTS = 3                                 # at most
 EMERGENCY = Decimal(2)                        # times the teacher's distance

@@ -36,18 +36,18 @@ def test_who_trades_it_and_from_when():
         r = env(name)
         assert (r.sensex_second, r.sensex_lots, r.most_lots("SENSEX"), r.always_two("SENSEX")) == (True, 3, 3, True)
         for day, real in ((date(2026, 12, 24), True), (SENSEX_PAPER_FROM, False), (date(2026, 12, 29), False),
-                          (SENSEX_REAL_FROM, True), (date(2027, 3, 1), True)):
-            assert r.for_day(day).takes("SENSEX") == real and r.for_day(day).takes("NIFTY")
-            assert not env(name, TE_SENSEX_PAPER="on").for_day(day).takes("SENSEX") or day < SENSEX_PAPER_FROM
+                          (SENSEX_REAL_FROM, True), (date(2027, 3, 1), True)):           # (from the 30th only options expiring that day)
+            assert r.for_day(day).takes("SENSEX", True) == real and r.for_day(day).takes("NIFTY")
+            assert not env(name, TE_SENSEX_PAPER="on").for_day(day).takes("SENSEX", True) or day < SENSEX_PAPER_FROM
             assert env(name, TE_SENSEX_PAPER="off").for_day(day).takes("SENSEX")
         assert r.for_day(SENSEX_REAL_FROM).most_lots("NIFTY") == r.most_lots("NIFTY") and not r.hard_day_loss
         off = env(name, TE_SENSEX_SECOND="off")              # without the second chance it stays on paper, as it was
         assert (off.sensex_second, off.sensex_lots, off.always_two("SENSEX")) == (False, 1, False)
-        assert not off.for_day(date(2027, 3, 1)).takes("SENSEX")
+        assert not off.for_day(date(2027, 3, 1)).takes("SENSEX", True)
         assert env(name, TE_SENSEX_LOTS="2").most_lots("SENSEX") == 2
         assert env(name, TE_SECOND_LOT="off").most_lots("SENSEX") == 1 and not env(name, TE_SECOND_LOT="off").always_two("SENSEX")
     one = env(SENSEX_GUARDIAN)
-    assert not one.sensex_second and not one.for_day(date(2027, 3, 1)).takes("SENSEX") and one.sensex_lots == 1
+    assert not one.sensex_second and not one.for_day(date(2027, 3, 1)).takes("SENSEX", True) and one.sensex_lots == 1
     for name in set(STRATEGIES) - set(GUARDIANS):
         assert not env(name).sensex_second
         with pytest.raises(ValueError):
@@ -68,10 +68,12 @@ def test_the_numbers_and_their_day():
 
 def test_what_it_says_about_itself():
     say = lambda r, day: tr.sensex_terms(r, day, "SENSEX at most {}")
-    assert say(LIVE, date(2026, 12, 29)) == ", SENSEX on paper only (real money from 30 Dec)"
-    real = ", SENSEX at most 3 with the second chance (later profit lock on its expiry day)"
+    assert say(LIVE, date(2026, 12, 29)) == ", SENSEX on paper only (real money from 30 Dec, only on its expiry day)"
+    real = (", SENSEX by Start_I_Sensex_Expiry: real money only on its expiry day (Thursday), on paper on all others (SENSEX at most 3 with the second chance "
+            "and the later profit lock)")
     assert say(LIVE, SENSEX_REAL_FROM) == say(LIVE.for_day(SENSEX_REAL_FROM), SENSEX_REAL_FROM) == real
     assert say(env(TE_SENSEX_PAPER="on"), SENSEX_REAL_FROM) == ", SENSEX on paper only"
+    assert say(env(TE_SENSEX_PAPER="off"), SENSEX_REAL_FROM) == ", SENSEX at most 3 with the second chance (later profit lock on its expiry day)"
 
 
 # ============================================================================= the trade by itself
@@ -665,7 +667,7 @@ def test_the_replay_trades_it_and_both_paper_runs_stay(real_day):
     assert (s["buy"], s["sell"], s["sold_at"]) == (main["buy"], main["sell"], main["sold_at"])
     assert any(x["what"].startswith("SENSEX") for x in res["beside"]["trades"])
     text = dc.message(res, [])
-    assert "🧪 SENSEX without the later lock on paper (no real money): 1 trade, 1 won" in text
+    assert "🧪 Start_I_Sensex_Expiry on paper (no real money): 1 trade, 1 won" in text
     assert "🧪 SENSEX shadow (Start_I) on paper (no real money): 1 trade, 0 won" in text
     assert f"🧪 Start_III on paper (no real money): {len(res['beside']['trades'])} trades (lots" in text
 
