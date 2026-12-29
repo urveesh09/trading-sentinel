@@ -1312,7 +1312,9 @@ class Trader:
             most = self.rules.most_lots(live.contract.underlying)
             size = f"1 lot ({live.planned_qty})" + (f", up to {most} with OI, depth and cash," if most > 1 else "")
             if self.rules.always_two(live.contract.underlying):
-                size = f"2 lots ({2 * live.planned_qty}), 1 if the money or the offers do not cover 2,"
+                near = (f"T1 is less than {self.rules.nifty_close:.0%} above the price or "
+                        if self.rules.near_one(live.contract.underlying) else "")
+                size = f"2 lots ({2 * live.planned_qty}), 1 if {near}the money or the offers do not cover 2,"
             if self.rules.one_or_three(live.contract.underlying):
                 size = (f"3 lots ({3 * live.planned_qty}), 1 if T1 is less than {self.rules.nifty_close:.0%} above the "
                         f"price, fewer if the day's loss limit, the money or the offers do not cover 3,")
@@ -2455,7 +2457,7 @@ class Trader:
             qty = live.planned_qty = base
             most = self.rules.most_lots(live.contract.underlying)
             if even:                          # two lots, whatever open interest says and also after a loss
-                most, why_two = self._even_lots(live, q, limit)                      # (start_iii: 1 or 3)
+                most, why_two = self._even_lots(live, q, limit)      # (T1 near: 1; else start_iii: 3)
                 two = most >= 2 and self._offers(q, 2 * base, limit)
                 if most >= 2 and not two:
                     why_two = "1 lot: too little offered for 2 lots"
@@ -2509,7 +2511,7 @@ class Trader:
                 self.log(f"buy waits: {why}", live.call_id)
                 return
             q = now_q
-            if even and self.rules.one_or_three(live.contract.underlying):
+            if even and self.rules.near_one(live.contract.underlying):
                 most, why_two = self._even_lots(live, q, limit)
                 two = most >= 2
             if two and not self._offers(q, 2 * qty, limit):
@@ -2610,14 +2612,16 @@ class Trader:
             self.store.save(self.mode, live)
 
     def _even_lots(self, live: Live, q: Optional[Quote], limit: Decimal) -> tuple:
-        """NIFTY lots that do not wait for open interest: (most lots, why it is only one). start_ii: two. start_iii:
-        one when T1 is near, else three if the first stops of everything open and of these three lots leave the day
+        """NIFTY lots that do not wait for open interest: (most lots, why it is only one). One when T1 is near. Else
+        start_ii: two; start_iii: three if the first stops of everything open and of these three lots leave the day
         above its loss limit, else two."""
-        if not self.rules.one_or_three(live.contract.underlying):
+        if not self.rules.near_one(live.contract.underlying):
             return 2, ""
         price, t1 = (q.ask if q is not None else None) or limit, live.levels.targets[0]
         if t1 - price < self.rules.nifty_close * price:
             return 1, f"1 lot: T1 is less than {self.rules.nifty_close:.0%} above the price"
+        if not self.rules.one_or_three(live.contract.underlying):
+            return 2, ""
         room = self.rules.max_day_loss + min(self.book.counted_net if self.book is not None else Decimal(0), Decimal(0))
         for lv in self.live.values():
             if lv is not live and lv.held > 0 and lv.trade.entry is not None:
@@ -3482,8 +3486,9 @@ def lots_text(rules: TradeRules) -> str:
     """' (...)' after '1 lot' in the start message and the check: when more lots are bought."""
     if not rules.smarter or not rules.second_lot:
         return ""
-    if rules.one_or_three("NIFTY"):
-        return f" (NIFTY 1 when T1 is less than {rules.nifty_close:.0%} above the price, else 3)"
+    if rules.near_one("NIFTY"):
+        return (f" (NIFTY 1 when T1 is less than {rules.nifty_close:.0%} above the price, "
+                f"else {rules.most_lots('NIFTY')})")
     if rules.nifty_two:
         return " (NIFTY 2 on every call the money and the offers cover)"
     return (f" (up to {rules.max_entry_lots} with OI, depth and cash"

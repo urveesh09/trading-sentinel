@@ -24,7 +24,7 @@ TWO, THREE = env(START_II), env(START_III)
 # ============================================================================= the settings
 def test_it_is_start_ii_but_for_the_number_of_lots():
     assert START_III == "start_iii" and START_III in STRATEGIES and THREE.nifty_close == D("0.08")
-    assert dataclasses.replace(THREE, strategy=START_II, nifty_close=None) == TWO
+    assert dataclasses.replace(THREE, strategy=START_II, nifty_three=False) == TWO
     assert (THREE.most_lots("NIFTY"), THREE.most_lots("SENSEX"), THREE.room("NIFTY"), THREE.room("SENSEX")) == (3, 1, 5, 2)
     assert (THREE.max_day_loss, THREE.max_open, THREE.nifty_oi_exit, THREE.sensex_paper) == (5000, 2, False, True)
     assert THREE.for_day(SENSEX_PAPER_FROM).paper_only == ("SENSEX",)
@@ -32,9 +32,10 @@ def test_it_is_start_ii_but_for_the_number_of_lots():
     off = env(START_III, TE_SECOND_LOT="off")
     assert off.most_lots("NIFTY") == 1 and not off.one_or_three("NIFTY")
     for name in set(STRATEGIES) - {START_III}:
-        assert env(name).nifty_close is None and not env(name).one_or_three("NIFTY")
+        assert (env(name).nifty_close is None) == (name != START_II) and not env(name).one_or_three("NIFTY")
     for bad in ({"nifty_close": D("0.08")}, {"strategy": START_III, "nifty_two": True, "nifty_close": D(0)},
-                {"strategy": START_III, "nifty_two": True, "nifty_close": D(1)}):
+                {"strategy": START_III, "nifty_two": True, "nifty_close": D(1)},
+                {"strategy": START_III, "nifty_two": True, "nifty_three": True}):
         with pytest.raises(ValueError):
             TradeRules(**bad)
 

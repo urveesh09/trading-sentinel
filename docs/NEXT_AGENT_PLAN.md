@@ -1,3 +1,21 @@
+## Teacher Execution one lot when the first target is near | 29 December 2026
+
+Problem. After a good start on 29 December ended in a loss, the owner wants smaller big losses without giving up profit. On calls whose first target is less than 8% above the price, Start_II's second lot earned nothing in the history and still doubled the loss.
+
+Decision (owner, 29 December). Start_II buys one lot on those calls, two on the others.
+
+Evidence (private study, the trader's own code, Rs 25,000 a day, 184 days of 2025-26, all seen). 254,465 against 254,696; average loss 2,048 against 2,270; money lost beyond 2,000 a day 47,305 against 53,296; deepest fall 12,963 against 15,899; worst day the same (-7,456). Lines from 5 to 9% keep 97 to 103% of the profit, 10% keeps 87%. None of 400 random choices of as many calls did as well. It would not have helped on 29 December itself: it does not stop such days, it makes bad stretches shallower.
+
+Files. teacher_trade (nifty_close for start_ii, nifty_three, near_one, TE_NIFTY_NEAR), teacher_trader (_even_lots, second look before the order, texts), tests/test_teacher_start_ii.py, tests/test_teacher_start_iii.py. No table. New setting TE_NIFTY_NEAR, on by default. Base 86822d2c, branch claude/teacher-near-target.
+
+Acceptance. The build makes the very trades of the tested plan on every day. Start_III, and Start_II with the switch off, trade as before. SENSEX unchanged. Paper and real decide alike.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed. The branch holds the deleted-call rule and the spelling fix too, so the Teacher Reader needs a new start with it. The containers do not use these files. Rollback: TE_NIFTY_NEAR=off and restart the Teacher Trader.
+
+Tried the same evening and not built: warnings before a stop (a model of the open trade, 28 lines), selling part or all on the way down and day limits that count open trades (141 forms), two trades going wrong together (75 forms; the best failed on SENSEX), other signs for one lot (661 forms, no better than chance).
+
+Next. Judge on new days against two lots always. Open for the owner: an account stop over days (on paper after a fall of 10,000 from the best).
+
 ## Teacher Execution misspelled calls | 29 December 2026
 
 Problem. On 29 December the teacher wrote "Targe" for "Target" in three calls (25400 PE at 09:17, 25250 CE at 09:28, 25300 CE at 09:33). The reader did not know the word, held all three and said nothing until the evening message. On 24 December a SENSEX call was held for the words "price of", "target prices" and "or higher".

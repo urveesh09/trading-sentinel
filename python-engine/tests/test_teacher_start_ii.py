@@ -1,5 +1,6 @@
-"""Start_II (start_ii, 27 Dec 2026): Start_I with other NIFTY rules on real money (two lots on every call, no open
-interest exit, 5 points of room to T1). What trades on paper beside it: test_teacher_start_iii.py."""
+"""Start_II (start_ii, 27 Dec 2026): Start_I with other NIFTY rules on real money (two lots, one when T1 is less than 8%
+above the price since 29 Dec 2026, no open interest exit, 5 points of room to T1). What trades on paper beside it:
+test_teacher_start_iii.py."""
 import dataclasses
 from decimal import Decimal as D
 
@@ -8,21 +9,23 @@ import pytest
 import teacher_daycheck as dc
 import teacher_trader as tr
 from teacher_broker import side_charges
-from teacher_trade import (BUY, CANCELLED, CLOSED, OPEN, SELL, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, START_II, START_III,
-                           STRATEGIES, WAITING, CallLevels, Quote, TeacherTrade, TradeRules)
+from teacher_sensex_rules import rules_for
+from teacher_trade import (BUY, CANCELLED, CLOSED, GUARDIANS, OPEN, SELL, SENSEX_GUARDIAN, SENSEX_PAPER_FROM, START_II,
+                           START_III, STRATEGIES, WAITING, CallLevels, Quote, TeacherTrade, TradeRules)
 from tests.test_teacher_close_cash_lots import called
 from tests.test_teacher_day_terms import MODES
 from tests.test_teacher_daycheck import CH, DAY, at, ledgers
 from tests.test_teacher_trader import EXP, T0, FakeKite, World, _kb, depth_tick, run
 
 env = lambda name, **kw: TradeRules.from_env({"TE_STRATEGY": name, **kw}.get)
-ONE, TWO = env(SENSEX_GUARDIAN), env(START_II)
+ONE, TWO, OLD = env(SENSEX_GUARDIAN), env(START_II), env(START_II, TE_NIFTY_NEAR="off")
 
 
 # ============================================================================= the settings
-def test_it_is_start_i_but_for_three_nifty_rules():
+def test_it_is_start_i_but_for_four_nifty_rules():
     assert START_II == "start_ii" and START_II in STRATEGIES and TWO.smarter and TWO.pinnacle and TWO.stretch3
-    assert dataclasses.replace(TWO, strategy=SENSEX_GUARDIAN, nifty_two=False, nifty_min_room=None, nifty_oi_exit=True) == ONE
+    assert dataclasses.replace(TWO, strategy=SENSEX_GUARDIAN, nifty_two=False, nifty_min_room=None, nifty_oi_exit=True,
+                               nifty_close=None) == ONE
     assert (TWO.nifty_two, TWO.nifty_min_room, TWO.nifty_oi_exit) == (True, 5, False)
     assert (TWO.most_lots("NIFTY"), TWO.most_lots("SENSEX"), TWO.room("NIFTY"), TWO.room("SENSEX")) == (2, 1, 5, 2)
     assert (TWO.max_day_loss, TWO.max_open, TWO.nifty_room, TWO.sensex_paper, TWO.lots) == (5000, 2, "on", True, 1)
@@ -37,8 +40,27 @@ def test_it_is_start_i_but_for_three_nifty_rules():
     assert tr.TraderSettings.from_env({"TE_STRATEGY": START_II}.get).paper_wallet == 25000
 
 
+def test_the_near_target_rule_and_its_switch():
+    assert TWO.nifty_close == D("0.08") and TWO.near_one("NIFTY") and not TWO.near_one("SENSEX") and not TWO.one_or_three("NIFTY")
+    assert OLD.nifty_close is None and not OLD.near_one("NIFTY") and OLD.most_lots("NIFTY") == 2
+    assert dataclasses.replace(TWO, nifty_close=None) == OLD
+    paper = rules_for(TWO)                                                          # the SENSEX paper runs: never there
+    assert paper.always_two("SENSEX") and not paper.near_one("SENSEX") and not rules_for(env(START_III)).one_or_three("SENSEX")
+    assert env(START_II, TE_NIFTY_NEAR="on") == env(START_II, TE_NIFTY_NEAR="") == TWO
+    assert not env(START_II, TE_SECOND_LOT="off").near_one("NIFTY")                 # one lot always: nothing to decide
+    for name in GUARDIANS[:1] + (START_III,):                                       # the switch is Start_II's alone
+        assert env(name, TE_NIFTY_NEAR="off") == env(name)
+    with pytest.raises(ValueError):
+        env(START_II, TE_NIFTY_NEAR="maybe")
+    for bad in ({"nifty_close": D("0.08")}, {"strategy": START_II, "nifty_two": True, "nifty_close": D(0)},
+                {"strategy": START_II, "nifty_two": True, "nifty_close": D(1)}):
+        with pytest.raises(ValueError):
+            TradeRules(**bad)
+
+
 def test_what_it_says_about_itself():
-    assert tr.lots_text(TWO) == " (NIFTY 2 on every call the money and the offers cover)"
+    assert tr.lots_text(TWO) == " (NIFTY 1 when T1 is less than 8% above the price, else 2)"
+    assert tr.lots_text(OLD) == " (NIFTY 2 on every call the money and the offers cover)"
     assert tr.lots_text(ONE) == " (up to 3 with OI, depth and cash, 2 after a loss if the index moves our way)"
     assert tr.lots_text(TradeRules()) == tr.lots_text(env(START_II, TE_SECOND_LOT="off")) == ""
 
@@ -130,7 +152,8 @@ def test_two_lots_on_every_call(tmp_path, mode, case):
         live = await called(w, **args)
         assert live.bought_qty == 65 * lots
         watch, = [t for t in w.texts() if "Watching for entry" in t]
-        assert ("2 lots (130), 1 if the money or the offers do not cover 2," in watch) == (rules is TWO)
+        assert ("2 lots (130), 1 if T1 is less than 8% above the price or the money or the offers do not cover 2," in watch
+                ) == (rules is TWO)
         if mode == "real":
             assert fake.position == 65 * lots and len([p for p in fake.placed if p["side"] == "BUY"]) == (lots > 0)
         if not lots:
@@ -145,6 +168,87 @@ def test_two_lots_on_every_call(tmp_path, mode, case):
         await depth_tick(w, 97, bids=[(400, 97)], asks=[(400, 98)], secs=0)
         assert live.trade.state == CLOSED and live.sold_qty == 65 * lots and fake.position == 0
     run(play())
+
+
+NEAR = "BUY NIFTY 26000 CE 22 DEC @95 TARGET {}/130 SL 80"      # bought at 98: 8% above it is 105.84
+CLOSE = {                              # (arguments, T1, rules, the day so far, lots, words in the message)
+    "near": (dict(), D("105.8"), TWO, 0, 1, "(1 lot: T1 is less than 8% above the price)"),
+    "just far enough": (dict(), D("105.85"), TWO, 0, 2, "(2 lots)"),
+    "near, after a loss, OI against": (dict(loss=True, oi=-1, path=lambda b: b), D("105.8"), TWO, -4000, 1, "(1 lot: T1 is less"),
+    "near and thin": (dict(n=129), D("105.8"), TWO, 0, 1, "(1 lot: T1 is less"),
+    "far and thin": (dict(n=129), D("105.85"), TWO, 0, 1, "(1 lot: too little offered for 2 lots)"),
+    "far, near the day's limit": (dict(loss=True), 110, TWO, -4999, 2, "(2 lots)"),       # Start_III's third lot only
+    "near, index ran without OI": (dict(oi=0), D("105.8"), TWO, 0, 0, None),
+    "near, switched off": (dict(), D("105.8"), OLD, 0, 2, "(2 lots)"),
+}
+
+
+@MODES
+@pytest.mark.parametrize("case", CLOSE)
+def test_one_lot_when_the_first_target_is_near(tmp_path, monkeypatch, mode, case):
+    args, t1, rules, net, lots, words = CLOSE[case]
+    fake = FakeKite(cash=60000.0)
+    w = World(tmp_path, mode=mode, rules=rules, wallet=D(60000), broker=_kb(fake) if mode == "real" else None)
+    monkeypatch.setattr("tests.test_teacher_close_cash_lots.CALL", NEAR.format(t1))
+
+    async def play():
+        w.trader.ensure_day(w.now.date())
+        w.trader.book.day_net = D(net)
+        live = await called(w, **args)
+        assert live.bought_qty == 65 * lots
+        if mode == "real":
+            assert fake.position == 65 * lots and len([p for p in fake.placed if p["side"] == "BUY"]) == (lots > 0)
+        if not lots:
+            assert live.trade.end_reason == "index_ran_without_oi"
+            return
+        assert live.trade.state == OPEN and live.planned_qty == 65 * lots
+        if mode == "real":
+            assert fake.orders_[live.stop_order]["quantity"] == 65 * lots
+        bought, = [t for t in w.texts() if "✅ Bought" in t]
+        assert words in bought
+        w.now = T0.replace(hour=15, minute=15)
+        await depth_tick(w, 97, bids=[(400, 97)], asks=[(400, 98)], secs=0)
+        assert live.trade.state == CLOSED and live.sold_qty == 65 * lots and fake.position == 0
+    run(play())
+
+
+def test_exactly_eight_percent_is_far_enough(tmp_path):
+    w = World(tmp_path, mode="paper", rules=TWO, wallet=D(60000))
+
+    async def play():
+        live = await called(w)                                     # T1 110, the ask at 98
+        at = lambda ask: Quote(w.now, D(90), D(90), D(ask), None, None, None)
+        lots = lambda ask, limit=D(90): w.trader._even_lots(live, at(ask) if ask else None, limit)
+        assert D(110) / D("1.08") > D("101.85")
+        assert lots("101.85") == (2, "") and lots("101.90")[0] == 1       # the ask decides, not the last price or the bid
+        assert lots(None, D("101.90"))[0] == 1 and lots(None) == (2, "")  # no price now: the limit of the order
+        live.levels = dataclasses.replace(live.levels, targets=(D(108), D(130)))
+        assert lots("100") == (2, "") and lots("100.05")[0] == 1
+    run(play())
+
+
+def test_the_price_of_the_order_decides_near_or_not(tmp_path, monkeypatch):
+    """Real: the account checks take time. The lots follow the price just before the order, up and down."""
+    monkeypatch.setattr("tests.test_teacher_close_cash_lots.CALL", NEAR.format(106))
+    for before, now, lots in ((98, 99, 1), (99, 98, 2), (98, 98, 2), (99, 99, 1)):
+        (tmp_path / f"{before}-{now}").mkdir()
+        fake = FakeKite(cash=60000.0)
+        w = World(tmp_path / f"{before}-{now}", mode="real", rules=TWO, wallet=D(60000), broker=_kb(fake))
+
+        async def play():
+            slow = w.trader.broker.funds
+
+            async def funds(contract):
+                w.feed.latest[contract.token] = Quote(w.now, D(now), D(now) - 1, D(now), None, ((400, D(now) - 1),),
+                                                      ((400, D(now)),))
+                return await slow(contract)
+            w.trader.broker.funds = funds
+            monkeypatch.setattr("tests.test_teacher_close_cash_lots.depth_tick",
+                                lambda w, *a, **k: depth_tick(w, before, bids=[(400, before - 1)], asks=[(400, before)], secs=0))
+            live = await called(w)
+            assert live.bought_qty == 65 * lots == fake.position, (before, now)
+            assert ("T1 is less than 8%" in [t for t in w.texts() if "✅ Bought" in t][0]) == (lots == 1)
+        run(play())
 
 
 NEED = lambda lots: D(100) * 65 * lots + side_charges("NFO", "BUY", D(100) * 65 * lots) + 50

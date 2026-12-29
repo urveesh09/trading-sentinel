@@ -1,3 +1,7 @@
+## Teacher Execution | One lot when the first target is near | 29 December 2026
+
+Branch claude/teacher-near-target on 86822d2c (it holds the two changes below too). Start_II buys one NIFTY lot instead of two when the first target is less than 8% above the price (TE_NIFTY_NEAR, on by default). See the system guide for behavior and the active plan for evidence, limits and the way back.
+
 ## Teacher Execution | Misspelled calls | 29 December 2026
 
 Branch claude/teacher-deleted-exit on 2fc4c91d. "Targe" and other one-letter slips in "target" and "stop loss" are read when the post is then a full call (teacher_parser). See the system guide for behavior and the active plan for evidence and open wishes.
