@@ -1,3 +1,10 @@
+## Teacher Execution Start_I_Sensex_NonExpiry on paper | 30 December 2026
+
+- **What it is.** The third SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY), on paper only. The evening check runs it on days on which no SENSEX option of the recorder's list expires. The live trader does not know it.
+- **The rule.** The live trader's rules for such days with three changes: no option whose buy range ends above 250; no buy right after a SENSEX call for the other side (every call the reader has of that day counts, Ledger.day_calls); and where the profit lock would start, the stop goes to the buy plus costs and the trade is sold ten minutes later.
+- **Evening check.** The day's file has it as non_expiry. The message tells its trades, how many calls it left out and why, and since it began its sum, the sum without its best day, and what the live rules made on the same days. A failure costs only its own run.
+- **Judgement.** Once, after 25 trades: teacher-execution/SENSEX_NON_EXPIRY.md.
+
 ## Teacher Execution buys for the partner, and SENSEX real only on its expiry day | 29 December 2026
 
 **SENSEX.** The rules are called Start_I_Sensex_Expiry (SENSEX_NAME; the owner's name). With start_ii and start_iii a SENSEX call gets a real order only when its option expires on the day of the call (SENSEX_EXPIRY_ONLY_FROM, 30 December 2026). The option's own expiry in Zerodha's instrument list decides, so a moved expiry day needs no change here; an expiry that is not known counts as paper. A call on paper gets one message, no slot, no money and no share of the day's limit, and the teacher's replies to it never ask about our other trades. The evening's two SENSEX paper runs cover both kinds of day: on the others the first of them is Start_I_Sensex_Expiry itself, on expiry days it is the same without the later lock. TE_SENSEX_PAPER=on keeps SENSEX on paper on every day, off trades it with real money on every day.

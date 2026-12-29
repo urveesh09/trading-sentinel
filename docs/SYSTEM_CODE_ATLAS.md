@@ -3032,7 +3032,7 @@ Related tests: `python-engine/tests/test_teacher_calendar.py`
 
 Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER; from 30 Dec 2026 on days that are not its expiry) is not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each ti
 
-Top-level declarations: `read_only` (line 70), `Day` (line 78), `load_day` (line 89), `archive_ready` (line 138), `records` (line 145), `ListedOptions` (line 164), `Feed` (line 187), `SilentBot` (line 199), `day_rules` (line 213), `replay` (line 218), `compare` (line 329), `paper_result` (line 366), `paper_lines` (line 373), `beside_lines` (line 408), `extra_lines` (line 438), `like_for_like` (line 464), `message` (line 472), `results` (line 507), `check_day` (line 515), `sensex_run` (line 540), `save` (line 552), `busy` (line 560), `run` (line 564), `tell` (line 603), `quiet_priority` (line 617), `main` (line 626)
+Top-level declarations: `read_only` (line 71), `Day` (line 79), `load_day` (line 90), `archive_ready` (line 139), `records` (line 146), `ListedOptions` (line 165), `Feed` (line 188), `SilentBot` (line 200), `day_rules` (line 214), `replay` (line 219), `compare` (line 330), `paper_result` (line 367), `paper_lines` (line 374), `non_expiry_lines` (line 409), `beside_lines` (line 441), `extra_lines` (line 471), `like_for_like` (line 497), `message` (line 505), `results` (line 541), `check_day` (line 549), `sensex_expires` (line 576), `sensex_run` (line 582), `save` (line 594), `busy` (line 602), `run` (line 606), `tell` (line 645), `quiet_priority` (line 659), `main` (line 668)
 
 Engine dependencies: `teacher_calendar`, `teacher_extra`, `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
 
@@ -3104,9 +3104,9 @@ Related tests: `python-engine/tests/test_teacher_room.py`
 
 ## `python-engine/teacher_sensex_rules.py`
 
-Teacher Execution: the two SENSEX strategies of 28 Dec 2026. BOTH ON PAPER ONLY. From 30 Dec 2026 SENSEX trades real money on the option's expiry day only, by teacher_trade's TE_SENSEX_SECOND: MAIN with a later profit lock. These two stay on paper on every day. On expiry days MAIN shows what the later lock changes, on the others it is what the live trader would have done; SHADOW shows what the second chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them: * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the first of: twice the teacher's distance below the buy (the emergency stop); back at
+Teacher Execution: the SENSEX strategies of the evening check. ALL ON PAPER ONLY. From 30 Dec 2026 SENSEX trades real money on the option's expiry day only, by teacher_trade's TE_SENSEX_SECOND: MAIN with a later profit lock. MAIN and SHADOW (28 Dec 2026) stay on paper on every day. On expiry days MAIN shows what the later lock changes, on the others it is what the live trader would have done; SHADOW shows what the second chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them: * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the first of: twice the teacher's distance below the buy (the eme
 
-Top-level declarations: `SensexRules` (line 38), `rules_for` (line 46), `emergency` (line 52), `check` (line 56), `trader_class` (line 61), `trade_class` (line 95)
+Top-level declarations: `SensexRules` (line 54), `rules_for` (line 62), `emergency` (line 68), `left_out` (line 72), `check` (line 81), `trader_class` (line 86), `trade_class` (line 133)
 
 Engine dependencies: `teacher_trade`
 
