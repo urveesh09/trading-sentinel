@@ -927,6 +927,8 @@ class Trader:
     async def unsubscribe_if_unused(self, live: Live) -> None:
         if self.feed is None or live.contract.token in self.watched:
             return
+        if self.partner is not None and live.contract.token in self.partner.tokens():
+            return
         if not any(o.contract.token == live.contract.token
                    and (o.trade.state in ACTIVE or (o.room is not None and o.room.running))
                    for o in self.live.values()):
@@ -1130,6 +1132,7 @@ class Trader:
             if (ev["decision"] == "ENTRY_CANDIDATE" and ev["admitted"]) or repeat:
                 await self.new_call(ev["call_id"], received, age, repeat)
             return
+        self._for_partner("heard", ev, reasons, age, classify(ev["kind"], ev["text"]))
         call_id = self._current(ev["call_id"])
         live = self.live.get(call_id) if call_id else None
         if self.s.corrections and live is not None and age <= self.s.max_followup_age_sec:
@@ -1318,6 +1321,8 @@ class Trader:
             }.get(why, why.replace("_", " "))
             self.store.note_call(self.mode, call_id, detail)
             await self.say(f"⏭ Call {contract.label()} not traded: {detail}.", call_id)
+            if why in ("already_in_this_option", "max_open_trades"):
+                self._partner_alone(call_id, contract, levels, received, row["qualifier"] == "FRESH")
             return
         live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
         self.live[call_id] = live
@@ -1713,6 +1718,7 @@ class Trader:
             live.ticks.append(q)
             if live.worker is None:
                 live.worker = asyncio.create_task(self._work(live))
+        self._for_partner("tick", token, q)
 
     async def _work(self, live: Live) -> None:
         """Takes a trade's queued prices in order through the same rules as paper. Those that came
@@ -2365,7 +2371,7 @@ class Trader:
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
                                      least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
-            self._for_partner(live)
+            self._for_partner("bought", live)
             await self._opened(live, more, f"✅ Bought {live.instrument()} · {live.bought_qty} at {price:.2f} "
                                            f"(found at Zerodha after an unclear reply or a restart).")
         elif unseen:                          # never seen: it may still fill, so never buy again
@@ -2382,14 +2388,55 @@ class Trader:
             if self.book.stopped_for_the_day:
                 await self.execute(live, live.trade.stop_waiting("day_loss_limit"), None)
 
-    def _for_partner(self, live: Live) -> None:
-        """TE_PARTNER_BUYS: the partner's buy starts in a task of its own (it runs once ours waits for Zerodha)."""
+    # ------------------------------------------------------------------ the partner (TE_PARTNER_BUYS)
+    def _for_partner(self, what: str, *args) -> None:
+        """Tell teacher_partner.PartnerBuys (bought, passed_over, tick, heard). None of it waits: what takes time
+        runs there in tasks of its own."""
         if self.partner is None:
             return
         try:
-            self.partner.bought(live)
-        except Exception as exc:              # noqa: BLE001 - nothing about the partner may touch our own trade
-            self.log(f"partner buy not started: {type(exc).__name__}: {exc}", live.call_id)
+            getattr(self.partner, what)(*args)
+        except Exception as exc:              # noqa: BLE001 - nothing about the partner may touch our own trades
+            self.log(f"partner: {what} failed: {type(exc).__name__}: {exc}")
+
+    def _partner_alone(self, call_id: str, contract: Contract, levels: CallLevels, received: datetime,
+                       fresh: bool = False) -> None:
+        """Our account passes this call over for a reason of its own (slots, money): the partner may take it."""
+        if self.partner is not None:
+            self._for_partner("passed_over", self._call_for_partner(call_id, contract, levels, received), fresh)
+
+    def _call_for_partner(self, call_id: str, contract: Contract, levels: CallLevels, received: datetime) -> Live:
+        """A waiting trade of one lot by the same entry rules. Never in self.live: no slot, no money, no order of ours."""
+        trade = TeacherTrade(levels, self.rules, received, expiry=contract.expiry, underlying=contract.underlying)
+        return Live(call_id, self.day, contract, levels, trade, received, contract.lot_size)
+
+    def kept_for_partner(self, live: Live) -> tuple:
+        return contract_to_json(live.contract), levels_to_json(live.levels), live.received_at.isoformat()
+
+    def live_for_partner(self, row) -> Live:
+        """... rebuilt from what kept_for_partner saved."""
+        return self._call_for_partner(row["call_id"], contract_from_json(row["contract"]), levels_from_json(row["levels"]),
+                                      datetime.fromisoformat(row["received"]))
+
+    def refuses_entry(self, live: Live) -> str:
+        """Why the rules would not buy this call now ("": they would), without the reasons that are only our
+        account's (slots, money, its own holdings). What _buy_now asks before it looks at the account."""
+        if self.book is None or self.book.stopped_for_the_day:
+            return "the day's loss limit is reached"
+        if self.entries_halted():
+            return "the day's result is not known"
+        if not self.rules.smarter:
+            return ""
+        q, c = self.fresh_quote(live), live.contract
+        at = q.at if q is not None else self.clock()
+        oi = self.oi_signal(live, at)
+        if self.rules.pinnacle:
+            early = oi == 0 and self.oi.early_support(self._legs(live), c.option_type, at)
+            if self.index_history.entry(c.underlying, c.option_type, at, oi, early).skip:
+                return "the index moved in its direction but open interest did not confirm it"
+        if self.book.gave_back and oi <= 0:
+            return "today gave back half its best and open interest does not favour this call"
+        return ""
 
     async def _opened(self, live: Live, more: list, text: str) -> None:
         """Just bought: place the protective stop first, then post one message for both."""
@@ -2540,10 +2587,10 @@ class Trader:
             started = _time.monotonic()
             funds = await self.broker.funds(live.contract)     # (this read must show the option free too)
             if await self.broker.holds_other(live.contract):   # the last reads before the order
-                await self._give_up(live, "account_already_holds_this_option")
-                return
+                raise AlreadyHeld("read just before the order")
         except AlreadyHeld:
             await self._give_up(live, "account_already_holds_this_option")
+            self._partner_alone(live.call_id, live.contract, live.levels, live.received_at)
             return
         except Exception as exc:              # noqa: BLE001 - nothing was sent
             live.trade.buy_unfilled()
@@ -2602,6 +2649,7 @@ class Trader:
                 live.trade.buy_unfilled()
                 live.trade.stop_waiting("too_little_left_of_the_day_limit")
                 self.store.save(self.mode, live)
+                self._partner_alone(live.call_id, live.contract, live.levels, live.received_at)
                 await self.unsubscribe_if_unused(live)
                 return
         need = limit * qty + side_charges(live.contract.exchange, "BUY", limit * qty) + 50
@@ -2614,6 +2662,7 @@ class Trader:
             live.trade.buy_unfilled()
             live.trade.stop_waiting("not_enough_money")   # skipped quietly: the line above says why
             self.store.save(self.mode, live)
+            self._partner_alone(live.call_id, live.contract, live.levels, live.received_at)
             await self.unsubscribe_if_unused(live)
             return
         if self.entry_segments is not None:
@@ -2657,7 +2706,7 @@ class Trader:
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
                                      least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
-            self._for_partner(live)
+            self._for_partner("bought", live)
             extra = f" (wallet {money(self.wallet())})" if self.mode == "paper" else ""
             if why_two:
                 extra += f" ({why_two})"
@@ -3473,6 +3522,8 @@ class Runtime:
         for live in self.trader.live.values():
             if live.trade.state in ACTIVE or (live.room is not None and live.room.running):
                 await self.trader.feed.subscribe(live.contract.token)
+        for token in self.trader.partner.tokens() if self.trader.partner is not None else ():
+            await self.trader.feed.subscribe(token)
         self.feed_task = asyncio.create_task(self.trader.feed.run(self.stop))
         self.trader.log(f"Kite session ready for {now.date()} ({self.s.mode})")
         await self.refresh_access()
@@ -3571,7 +3622,8 @@ class Runtime:
                  asyncio.create_task(self.ledger_loop()),
                  asyncio.create_task(self.loop(1.0, t.clock_tick, "clock"))]
         if t.partner is not None:
-            tasks.append(asyncio.create_task(self.loop(60, lambda: t.partner.keep(now_ist()), "partner")))
+            tasks += [asyncio.create_task(self.loop(60, lambda: t.partner.keep(now_ist()), "partner")),
+                      asyncio.create_task(self.loop(3, t.partner.watch, "partner stops"))]
         try:
             await asyncio.gather(*tasks)
         finally:

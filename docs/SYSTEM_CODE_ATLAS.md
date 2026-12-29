@@ -3082,11 +3082,11 @@ Top-level declarations: `ContractRef` (line 103), `ParsedMessage` (line 114), `_
 
 ## `python-engine/teacher_partner.py`
 
-Teacher Execution: the same buy for the partner, in the partner's own Zerodha account. Buying only. TE_PARTNER_BUYS: off (default), trial (everything except the order: the group reads what would have been bought) or on. When the owner's account has really bought a call (never for a call on paper, never in paper mode), the same option is bought for the partner with a limit order at our own buy limit: as many lots as ours (at most TE_PARTNER_LOTS), fewer when their free money or the offers cover fewer. Nothing is bought when * the partner holds that option already, in any product, or an order of theirs on it is still working. Two reads of their account, a second apart, must both show it free;
+Teacher Execution: one lot of the teacher's calls for the partner, in the partner's own Zerodha account. TE_PARTNER_BUYS: off (default), trial (everything except the orders: the group reads what would have been bought) or on. One lot, always. Bought is * what the owner's account has really bought (never a call on paper, never in paper mode), with a limit order at our own buy limit, within a minute of our order; * a call the owner's account passed over for a reason of its own (no free slot, an open trade in that option, no money): it is watched here for the partner alone, by the same entry rules (TeacherTrade, Trader.refuses_entry). Nothing is bought when * it is the teacher's first buy call
 
-Top-level declarations: `rupees` (line 59), `PartnerSettings` (line 65), `Login` (line 98), `load_login` (line 108), `BuyOnlyRest` (line 137), `taken` (line 167), `bought_today` (line 187), `free_money` (line 197), `PartnerBuys` (line 216), `check` (line 512)
+Top-level declarations: `rupees` (line 81), `PartnerSettings` (line 87), `Login` (line 116), `load_login` (line 126), `PartnerRest` (line 155), `taken` (line 197), `bought_today` (line 217), `free_money` (line 227), `Stop` (line 247), `PartnerBuys` (line 265), `check` (line 958)
 
-Engine dependencies: `teacher_broker`, `teacher_kite`, `teacher_trade`
+Engine dependencies: `teacher_broker`, `teacher_kite`, `teacher_parser`, `teacher_trade`
 
 Related tests: `python-engine/tests/test_teacher_partner.py`
 
@@ -3142,7 +3142,7 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 103), `_print_line` (line 107), `TraderSettings` (line 116), `contract_to_json` (line 205), `contract_from_json` (line 211), `levels_to_json` (line 217), `levels_from_json` (line 222), `Store` (line 227), `StorePending` (line 331), `Ledger` (line 408), `Live` (line 478), `Approval` (line 643), `classify` (line 652), `money` (line 667), `Trader` (line 674), `Delivery` (line 3234), `inspect_account` (line 3309), `Runtime` (line 3338), `lots_text` (line 3588), `sensex_terms` (line 3601), `status_text` (line 3615), `check` (line 3623), `main` (line 3706)
+Top-level declarations: `now_ist` (line 103), `_print_line` (line 107), `TraderSettings` (line 116), `contract_to_json` (line 205), `contract_from_json` (line 211), `levels_to_json` (line 217), `levels_from_json` (line 222), `Store` (line 227), `StorePending` (line 331), `Ledger` (line 408), `Live` (line 478), `Approval` (line 643), `classify` (line 652), `money` (line 667), `Trader` (line 674), `Delivery` (line 3283), `inspect_account` (line 3358), `Runtime` (line 3387), `lots_text` (line 3640), `sensex_terms` (line 3653), `status_text` (line 3667), `check` (line 3675), `main` (line 3758)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_partner`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 
