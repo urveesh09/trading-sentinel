@@ -1,3 +1,15 @@
+## Teacher Execution misspelled calls | 29 December 2026
+
+Problem. On 29 December the teacher wrote "Targe" for "Target" in three calls (25400 PE at 09:17, 25250 CE at 09:28, 25300 CE at 09:33). The reader did not know the word, held all three and said nothing until the evening message. On 24 December a SENSEX call was held for the words "price of", "target prices" and "or higher".
+
+Change. teacher_parser: _fix_keywords and _read (one slip, only when the post is then a full call), three wordings in normalize. teacher_observer, database and settings are unchanged; the switch is TE_REPAIR_TARGETS. Base 2fc4c91d, branch claude/teacher-deleted-exit.
+
+Evidence. 18,034 different posts since September 2025 read by the old and the new parser: only those four calls change, each from held to a full call. Posts alone; what the three calls would have earned is not measured yet (both slots and the later calls would have gone differently).
+
+Rollout. GitHub, pull in Production, restart the Teacher Reader and the Teacher Trader with nothing open and the market closed. Rollback: TE_REPAIR_TARGETS=off and restart the Teacher Reader.
+
+Next, each only on the owner's word: a message at once when a call is held; calls marked "Risky"; the short price range ("110//15" for 110 to 115); a call without the index name.
+
 ## Teacher Execution deleted call that we hold | 29 December 2026
 
 Problem. On 29 December the teacher deleted a NIFTY call that we held at a loss. The trade carried on to its stop and kept its slot, so the next call, posted 24 seconds later, was refused.

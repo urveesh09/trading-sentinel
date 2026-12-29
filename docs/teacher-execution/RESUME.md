@@ -1,3 +1,7 @@
+## Teacher Execution | Misspelled calls | 29 December 2026
+
+Branch claude/teacher-deleted-exit on 2fc4c91d. "Targe" and other one-letter slips in "target" and "stop loss" are read when the post is then a full call (teacher_parser). See the system guide for behavior and the active plan for evidence and open wishes.
+
 ## Teacher Execution | Deleted call that we hold | 29 December 2026
 
 Branch claude/teacher-deleted-exit on 0b58de17. A held call whose post the teacher deletes is sold at once unless it is in profit; then its stop goes to the buy plus costs (TE_DELETE_EXITS, on by default). See the system guide for behavior and the active plan for evidence and limits.

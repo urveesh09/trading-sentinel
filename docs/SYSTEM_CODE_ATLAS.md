@@ -3078,7 +3078,7 @@ Engine dependencies: `teacher_trade`
 
 Teacher Execution, phase 2: read one channel post into explicit fields. Pure and deterministic: text and trading day in, ParsedMessage out. No I/O, no clock, no broker and no AI. Design rule: a post becomes a complete entry only when every field is explicit and consistent and every word in it is accounted for. Anything else carries a reason and is held, never guessed. See docs/teacher-execution/README.md for the contract this implements.
 
-Top-level declarations: `ContractRef` (line 97), `ParsedMessage` (line 108), `_s` (line 153), `normalize` (line 157), `_num` (line 181), `_Scan` (line 188), `parse_message` (line 315), `_mentions` (line 356), `corrected_contract` (line 365), `_split_merged` (line 390), `_entry` (line 417), `_resolve_expiry` (line 565)
+Top-level declarations: `ContractRef` (line 103), `ParsedMessage` (line 114), `_s` (line 161), `normalize` (line 165), `_one_slip` (line 189), `_fix_keywords` (line 201), `_num` (line 217), `_Scan` (line 224), `parse_message` (line 351), `_read` (line 366), `_mentions` (line 405), `corrected_contract` (line 414), `_split_merged` (line 439), `_entry` (line 466), `_resolve_expiry` (line 614)
 
 ## `python-engine/teacher_room.py`
 

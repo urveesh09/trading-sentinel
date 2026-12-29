@@ -142,6 +142,12 @@ A second profit lock for NIFTY options. Setting TE_NIFTY_ROOM: off, watch or on.
 
 SENSEX options are not affected.
 
+## Teacher Execution misspelled calls | 29 December 2026
+
+The reader puts a misspelled "target" or "stop loss" right (one letter missing, extra, wrong or swapped), but only when the post is then a full, valid call: contract, price, rising targets above it, stop below it, no unknown word. Any other post is read as if the word had not been touched. The words as posted are kept in the interpretation (words_fixed). Index, strike, price and every number are never guessed. Switch: TE_REPAIR_TARGETS (the one of the merged target), on unless off.
+
+"Price of", "target prices" and "or higher" behind a target are read too. "Or higher" behind a price or a stop is still held. The parser runs in the Teacher Reader and in the evening check: a release needs a new start of the Teacher Reader.
+
 ## Teacher Execution deleted call that we hold | 29 December 2026
 
 When the teacher deletes the post of a call we hold, the trader acts at once on the price of that moment. Paper and real, NIFTY and SENSEX, every strategy, also in the evening check. Switch: TE_DELETE_EXITS, on unless set to off (off: the trade carries on by the rules).
