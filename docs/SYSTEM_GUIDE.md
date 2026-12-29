@@ -16,7 +16,7 @@
 ## Teacher Execution Start_II | 27 December 2026
 
 - **What it is.** The strategy start_ii (the owner says Start_II) is Start_I (pinnacle_g_stretch3_sensex_guardian) with other NIFTY rules. The Teacher Trader task pins it; TE_MODE decides paper or real as before.
-- **NIFTY.** Two lots on every call, also after a loss and whatever open interest says; one lot when the free cash or the offers inside the buy limit do not cover two; TE_SECOND_LOT=off makes it always one. A buy needs 5 points to the first target and to the teacher's stop, so a call with a nearer first target is left out ("no room to buy"). There is no open interest exit: a trade ends by its stop, the profit lock, 15:15 or the teacher's word.
+- **NIFTY.** Two lots, also after a loss and whatever open interest says; one lot when the first target is near (since 29 December, see above), and when the free cash or the offers inside the buy limit do not cover two; TE_SECOND_LOT=off makes it always one. A buy needs 5 points to the first target and to the teacher's stop, so a call with a nearer first target is left out ("no room to buy"). There is no open interest exit: a trade ends by its stop, the profit lock, 15:15 or the teacher's word.
 - **As in Start_I.** First stop, profit lock, buy zone, waiting time, the filter "index ran without OI", the check after a day gave back half, two open trades, the day limit of 5,000, the buying hours, and SENSEX on paper only with its own rules.
 - **Evening check.** The replay follows Start_II. One more replay lets Start_I trade the same NIFTY calls on paper with the same cash, and the message shows both results at the same prices, for the day and since the start. The paper extra lot stays with Start_I. A failure there never costs the real comparison.
 
@@ -142,11 +142,37 @@ A second profit lock for NIFTY options. Setting TE_NIFTY_ROOM: off, watch or on.
 
 SENSEX options are not affected.
 
+## Teacher Execution Start_II: one lot when the first target is near | 29 December 2026
+
+Start_II buys one NIFTY lot instead of two when the first target is less than 8% above the price it pays. Everything else is as before: the buy itself, the stop, the lock, the day limit. Switch: TE_NIFTY_NEAR, on unless set to off (off: two lots on those calls too).
+
+- **Decided at the price of the buy.** The ask decides, or the order's limit when there is no price. In real mode the price just before the order decides again, up and down. Exactly 8% is far enough.
+- **Only NIFTY and only Start_II.** Start_III has had the same line since 28 December and no switch. Start_I and both SENSEX paper strategies do not have it. TE_SECOND_LOT=off still means one lot always.
+- **What the group reads.** "Watching for entry" names the rule; the buy says "1 lot: T1 is less than 8% above the price"; the start message says "NIFTY 1 when T1 is less than 8% above the price, else 2".
+- **Evening check.** The replay follows the same rule and setting. Start_III on paper beside it now differs only by its third lot.
+
+## Teacher Execution misspelled calls | 29 December 2026
+
+The reader puts a misspelled "target" or "stop loss" right (one letter missing, extra, wrong or swapped), but only when the post is then a full, valid call: contract, price, rising targets above it, stop below it, no unknown word. Any other post is read as if the word had not been touched. The words as posted are kept in the interpretation (words_fixed). Index, strike, price and every number are never guessed. Switch: TE_REPAIR_TARGETS (the one of the merged target), on unless off.
+
+"Price of", "target prices" and "or higher" behind a target are read too. "Or higher" behind a price or a stop is still held. The parser runs in the Teacher Reader and in the evening check: a release needs a new start of the Teacher Reader.
+
+## Teacher Execution deleted call that we hold | 29 December 2026
+
+When the teacher deletes the post of a call we hold, the trader acts at once on the price of that moment. Paper and real, NIFTY and SENSEX, every strategy, also in the evening check. Switch: TE_DELETE_EXITS, on unless set to off (off: the trade carries on by the rules).
+
+- **Not in profit** (last price or best bid at or below the buy plus the costs of both orders and one tick): sold at once, reason "the teacher deleted the call". The slot is free before the next message is read. A sale that does not fill is tried again every 5 s, as any other.
+- **In profit:** the stop goes up to the buy plus costs and one tick (at Zerodha too) and the trade carries on by the usual rules. A stop that already stands higher stays.
+- **Decided once.** Without a fresh price it is decided at the next one, also after a restart. A price at the stop, and the 15:15 exit, keep their own rule and reason.
+- **A buy under way.** What fills after the deletion is dealt with at its first price; nothing filled ends the call.
+- **A sale can end under the buy plus costs** when the price jumps over the stop. Not a guarantee of no loss.
+- An edit of a held call still changes nothing.
+
 ## Teacher Execution deleted calls | 23 December 2026
 
 When the teacher deletes the post of a call we have not bought, the call ends at once ("the teacher deleted this call") and its slot is free before the next message is read. Paper and real, every strategy. Switch: TE_DELETE_CANCELS, on unless set to off.
 
-- **Bought trades** carry on by the rules, as before. A deletion never sells.
+- **Bought trades:** see the next section (29 December). Before it they carried on by the rules.
 - **A buy under way.** The deletion is noted at once, so a buy still in its account checks sends no order. If the order was already out, the trader waits for its result: anything filled is an ordinary trade with its stop, nothing filled ends the call with no second attempt. With an unclear order the call ends only once Zerodha shows that nothing filled.
 - **Restart.** A waiting call whose post is marked deleted in the reader's ledger cannot buy and ends at the first clock tick. A call deleted before the trader read it is not traded and is named in the day report.
 - **Corrected calls.** Deleting the original post also ends an unbought corrected option and closes an open correction question.

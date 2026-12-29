@@ -1,3 +1,49 @@
+## Teacher Execution one lot when the first target is near | 29 December 2026
+
+Problem. After a good start on 29 December ended in a loss, the owner wants smaller big losses without giving up profit. On calls whose first target is less than 8% above the price, Start_II's second lot earned nothing in the history and still doubled the loss.
+
+Decision (owner, 29 December). Start_II buys one lot on those calls, two on the others.
+
+Evidence (private study, the trader's own code, Rs 25,000 a day, 184 days of 2025-26, all seen). 254,465 against 254,696; average loss 2,048 against 2,270; money lost beyond 2,000 a day 47,305 against 53,296; deepest fall 12,963 against 15,899; worst day the same (-7,456). Lines from 5 to 9% keep 97 to 103% of the profit, 10% keeps 87%. None of 400 random choices of as many calls did as well. It would not have helped on 29 December itself: it does not stop such days, it makes bad stretches shallower.
+
+Files. teacher_trade (nifty_close for start_ii, nifty_three, near_one, TE_NIFTY_NEAR), teacher_trader (_even_lots, second look before the order, texts), tests/test_teacher_start_ii.py, tests/test_teacher_start_iii.py. No table. New setting TE_NIFTY_NEAR, on by default. Base 86822d2c, branch claude/teacher-near-target.
+
+Acceptance. The build makes the very trades of the tested plan on every day. Start_III, and Start_II with the switch off, trade as before. SENSEX unchanged. Paper and real decide alike.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed. The branch holds the deleted-call rule and the spelling fix too, so the Teacher Reader needs a new start with it. The containers do not use these files. Rollback: TE_NIFTY_NEAR=off and restart the Teacher Trader.
+
+Tried the same evening and not built: warnings before a stop (a model of the open trade, 28 lines), selling part or all on the way down and day limits that count open trades (141 forms), two trades going wrong together (75 forms; the best failed on SENSEX), other signs for one lot (661 forms, no better than chance).
+
+Next. Judge on new days against two lots always. Open for the owner: an account stop over days (on paper after a fall of 10,000 from the best).
+
+## Teacher Execution misspelled calls | 29 December 2026
+
+Problem. On 29 December the teacher wrote "Targe" for "Target" in three calls (25400 PE at 09:17, 25250 CE at 09:28, 25300 CE at 09:33). The reader did not know the word, held all three and said nothing until the evening message. On 24 December a SENSEX call was held for the words "price of", "target prices" and "or higher".
+
+Change. teacher_parser: _fix_keywords and _read (one slip, only when the post is then a full call), three wordings in normalize. teacher_observer, database and settings are unchanged; the switch is TE_REPAIR_TARGETS. Base 2fc4c91d, branch claude/teacher-deleted-exit.
+
+Evidence. 18,034 different posts since September 2025 read by the old and the new parser: only those four calls change, each from held to a full call. Posts alone; what the three calls would have earned is not measured yet (both slots and the later calls would have gone differently).
+
+Rollout. GitHub, pull in Production, restart the Teacher Reader and the Teacher Trader with nothing open and the market closed. Rollback: TE_REPAIR_TARGETS=off and restart the Teacher Reader.
+
+Next, each only on the owner's word: a message at once when a call is held; calls marked "Risky"; the short price range ("110//15" for 110 to 115); a call without the index name.
+
+## Teacher Execution deleted call that we hold | 29 December 2026
+
+Problem. On 29 December the teacher deleted a NIFTY call that we held at a loss. The trade carried on to its stop and kept its slot, so the next call, posted 24 seconds later, was refused.
+
+Decision (owner, 29 December). Held and not in profit: sell at once and free the slot. In profit: stop to the buy plus costs. Both from one border, so there is no gap between the two.
+
+Evidence. Thin, and no replay can add to it: the older history lacks deleted posts. Since 21 December seven calls were deleted, four of them bought, all four lost, three were sold before the deletion. In the half hour after a deletion the price rose three times, fell twice and stood still once. The gain is mainly the free slot, not a better price.
+
+Files. teacher_trade (on_deleted, orphan in the snapshot), teacher_trader (delete_exits, _deleted_held, texts), tests/test_teacher_deleted_held.py. No table, no change of an existing setting; new setting TE_DELETE_EXITS, on by default. Base 0b58de17, branch claude/teacher-deleted-exit.
+
+Acceptance. The day of 29 December in paper and real: the losing trade is sold and the next call gets the slot. Never a lower stop, never more sold than held, never a second buy. Partial fills, unclear orders, failed sales, restarts and missing prices end the same way. With the switch off nothing changes.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed. The containers do not use these files. Rollback: TE_DELETE_EXITS=off and restart the task.
+
+Next. Write down every deletion of a held call: price at the deletion, price at the old stop, the call that got the slot. Look again after ten of them. Edits of held calls are an open question for the owner.
+
 ## Teacher Execution Start_III on paper | 28 December 2026
 
 Problem. Start_II buys two NIFTY lots on every call. The study of 28 December found that calls whose first target is less than 8% above the price pay almost nothing for their risk, and the others carry the profit. The owner's order of 28 December: build the better rule, keep exactly one strategy on paper beside the real one, and give it real money only if it is definitely better than Start_II.

@@ -68,11 +68,12 @@ day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trade
 changes on NIFTY calls; SENSEX is as before (on paper only):
   * no open interest exit: a trade ends by its stop, its lock, 15:15 or the teacher's word;
   * a buy needs 5 points of room to T1 and to the teacher's stop (Start_I: TE_MIN_ROOM, 2);
-  * two lots on every call, whatever open interest says and also after a loss; one when the money or the offers do
-    not cover two (TE_SECOND_LOT=off: always one). The two entry filters of Start_I stay (index ran without OI;
-    after a given-back day OI must favour the call).
+  * two lots, whatever open interest says and also after a loss; one when T1 is less than nifty_close (8%) above the
+    price we pay (29 Dec 2026, TE_NIFTY_NEAR=off: two on those too), and when the money or the offers do not cover
+    two (TE_SECOND_LOT=off: always one). The two entry filters of Start_I stay (index ran without OI; after a
+    given-back day OI must favour the call).
 "start_iii" (28 Dec 2026, the owner's "1-or-3 lots", Start_III) is start_ii with another number of lots on NIFTY calls:
-  * one lot when T1 is less than nifty_close (8%) above the price we pay: little to win against the stop;
+  * one lot when T1 is near, as Start_II, with no switch;
   * else three lots, when the first stops of all open NIFTY and SENSEX trades and of this one still leave the day above
     its loss limit (today's profits are not counted); else two. Fewer when the money or the offers do not cover them.
 "classic" keeps the rules above unchanged.
@@ -220,10 +221,11 @@ class TradeRules:
     paper_only: tuple = ()                     # ... the indices without real orders on this day (set by for_day)
     paper_side: bool = False                   # ... the evening's paper run: only those indices, nothing else
     loss_two: bool = False                     # 2 lots right after a loss when OI and the index favour the call (TE_LOSS_TWO)
-    nifty_two: bool = False                    # start_ii: two lots on every NIFTY call, whatever OI says
+    nifty_two: bool = False                    # start_ii: two lots of a NIFTY call, whatever OI says
     nifty_min_room: Optional[Decimal] = None   # start_ii: min_room of NIFTY calls; None: as any other call
     nifty_oi_exit: bool = True                 # start_ii: False, no open interest exit on NIFTY
-    nifty_close: Optional[Decimal] = None      # start_iii: 1 NIFTY lot when T1 is less than this share above the price, else 3
+    nifty_close: Optional[Decimal] = None      # start_ii and _iii: 1 NIFTY lot when T1 is less than this share above the price
+    nifty_three: bool = False                  # start_iii: ... and else three lots instead of two
     early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
     step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
     step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
@@ -269,11 +271,13 @@ class TradeRules:
         if self.sensex_lots is not None and not 1 <= self.sensex_lots <= 3:
             raise ValueError(f"TE_SENSEX_LOTS must be 1..3, got {self.sensex_lots}")
         if self.nifty_two and not self.stretch3:
-            raise ValueError("two lots on every NIFTY call need the start_ii rules")
+            raise ValueError("two lots of a NIFTY call need the start_ii rules")
         if self.nifty_min_room is not None and self.nifty_min_room < 0:
             raise ValueError("the NIFTY room must not be negative")
         if self.nifty_close is not None and not (self.nifty_two and 0 < self.nifty_close < 1):
-            raise ValueError("one or three NIFTY lots need the start_iii rules and a share between 0 and 1")
+            raise ValueError("one NIFTY lot when T1 is near needs the start_ii rules and a share between 0 and 1")
+        if self.nifty_three and self.nifty_close is None:
+            raise ValueError("three NIFTY lots need the start_iii rules")
         if not Decimal("0.2") <= self.step_floor_at <= self.step_from <= self.protect_at:
             raise ValueError("bad early step settings")
 
@@ -298,18 +302,22 @@ class TradeRules:
     def most_lots(self, underlying: str) -> int:
         """The most lots one call of this index may buy."""
         if self.always_two(underlying):
-            return 2 if self.nifty_close is None else 3
+            return 3 if self.nifty_three else 2
         most = self.max_entry_lots
         return most if self.sensex_lots is None or underlying != "SENSEX" else min(most, self.sensex_lots)
 
     def always_two(self, underlying: str) -> bool:
-        """Two lots on every call of this index, whatever open interest says (start_ii, NIFTY)? With one_or_three
-        the number is another one, but open interest has no say either (start_iii)."""
+        """Two lots of every call of this index, whatever open interest says (start_ii, NIFTY)? With near_one and
+        one_or_three the number can be another one, but open interest has no say either."""
         return self.nifty_two and self.second_lot and underlying == "NIFTY"
 
+    def near_one(self, underlying: str) -> bool:
+        """One lot on calls with a near first target (start_ii and start_iii, NIFTY only)?"""
+        return self.nifty_close is not None and underlying == "NIFTY" and self.always_two(underlying)
+
     def one_or_three(self, underlying: str) -> bool:
-        """One lot on calls with a near first target and three on the others (start_iii, NIFTY)?"""
-        return self.nifty_close is not None and self.always_two(underlying)
+        """... and three on the others (start_iii)?"""
+        return self.nifty_three and self.near_one(underlying)
 
     def room(self, underlying: str) -> Decimal:
         """How far a buy must stay from the first target and from the teacher's stop."""
@@ -343,8 +351,10 @@ class TradeRules:
         take("TE_T1_LOCK", "t1_lock", _onoff)
         if kw["strategy"] in (START_II, START_III):     # the owner's choice of 27 Dec 2026
             kw.update(nifty_two=True, nifty_min_room=Decimal(5), nifty_oi_exit=False)
-        if kw["strategy"] == START_III:                 # ... and of 28 Dec 2026
-            kw["nifty_close"] = Decimal("0.08")
+            near = _onoff(get("TE_NIFTY_NEAR") or "on")  # ... of 29 Dec 2026, and Start_III of 28 Dec 2026
+            kw["nifty_three"] = kw["strategy"] == START_III
+            if near or kw["nifty_three"]:
+                kw["nifty_close"] = Decimal("0.08")
         kw["nifty_room"] = "on" if kw["strategy"] in GUARDIANS else "off"           # the owner's choice of 23 Dec 2026
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
         kw["sensex_lots"] = 1 if kw["strategy"] in GUARDIANS else None              # the owner's choice of 24 Dec 2026
@@ -517,6 +527,7 @@ class TeacherTrade:
         self.history: list = []
         self.chased = False             # gsafe_smarter: bought above the band, up to the halfway cap
         self.cost = Decimal(0)          # gsafe_smarter: round-trip costs per unit, set at the fill
+        self.orphan = False             # TE_DELETE_EXITS: the teacher deleted the post, not dealt with yet
         r, lv = rules, levels
         self.band_low = to_tick(max(lv.entry_low, lv.stop + self.min_room), r.tick, up=True)
         self.band_high = to_tick(min(lv.entry_high + r.entry_above, lv.targets[0] - self.min_room), r.tick)
@@ -530,7 +541,8 @@ class TeacherTrade:
         if self.state == WAITING:
             return self._waiting(q)
         if self.state == OPEN:
-            return self._open_smarter(q, oi) if self.rules.smarter else self._open(q)
+            return ((self.on_deleted(q) if self.orphan else [])
+                    or (self._open_smarter(q, oi) if self.rules.smarter else self._open(q)))
         return []                       # BUYING / SELLING wait for the fill; ended trades ignore quotes
 
     def bought(self, price, at: datetime, cost=None, least_stop=None) -> list:
@@ -598,6 +610,24 @@ class TeacherTrade:
             return self._sell(reason)
         return []                       # an order is out, or the trade has ended
 
+    def on_deleted(self, q: Quote) -> list:
+        """The teacher deleted the post of a call we hold (the owner's rule of 29 Dec 2026): sold at once
+        when that would not earn anything after costs, else the stop goes up to where it would. Decided
+        once, at the first usable price; a price at the stop or the square-off time is left to the rules."""
+        self.orphan = True
+        ltp, bid = _price(q.ltp), _price(q.bid)
+        if (self.state != OPEN or ltp is None or bid is None or ltp <= self.stop
+                or q.at.astimezone(IST).time() >= self.rules.square_off):
+            return []
+        safe = to_tick(self.entry + self.cost + self.rules.tick, self.rules.tick, up=True)
+        self.orphan = False
+        if min(ltp, bid) <= safe:
+            return self._sell("teacher_deleted")
+        if safe <= self.stop:
+            return []                   # the profit is held already
+        self.stop, self.stop_reason = safe, "break_even"
+        return self._emit(Action(MOVE_STOP, safe, "break_even"))
+
     def stop_waiting(self, reason: str) -> list:
         """Cancel a not-yet-bought entry (daily loss limit reached)."""
         return self._cancel(reason) if self.state == WAITING else []
@@ -621,6 +651,8 @@ class TeacherTrade:
         out.update({k: None if getattr(self, k) is None else getattr(self, k).isoformat() for k in self._SNAP_TIME})
         out.update({k: str(getattr(self, k)) for k in self._SNAP_EXTRA})
         out["chased"] = self.chased
+        if self.orphan:
+            out["orphan"] = True
         if self.room:
             out["move"] = None if self.move is None else str(self.move)
         if self.t1_lock:
@@ -643,6 +675,7 @@ class TeacherTrade:
             if snap.get(k) is not None:
                 setattr(self, k, _d(snap[k]))
         self.chased = bool(snap.get("chased", False))
+        self.orphan = bool(snap.get("orphan", False))
         self.move = None if snap.get("move") is None else _d(snap["move"])
         for k in self._SNAP_OLD:
             setattr(self, k, None if snap.get(k) is None else _d(snap[k]))

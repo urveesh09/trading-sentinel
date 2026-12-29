@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from decimal import Decimal, InvalidOperation
 
@@ -53,7 +53,13 @@ _PHRASES = (
     (re.compile(r"\bRE\s*-?\s*ENTRY\b"), "AGAIN"),
     (re.compile(r"\bDON'?T\b|\bDO\s+NOT\b"), "DONT"),
     (re.compile(r"\bSQUARE\s*-?\s*OFF\b"), "EXIT"),
+    (re.compile(r"\bPRICE\s+OF\b"), "PRICE"),
+    (re.compile(r"\b(TARGETS?|TGTS?)\s+PRICES?\b"), "TARGET"),
 )
+# "350 or higher" is "350+" (behind a price or a stop it is held, as "+" is there)
+_OR_HIGHER = re.compile(r"(?<=\d)\s*\+*\s*\bOR\s+(?:HIGHER|ABOVE|MORE)\b")
+# Words that may be a misspelled "TARGET", or "STOPLOSS" in one word or two (see _fix_keywords)
+_MAYBE_KEYWORD = re.compile(r"(?<![A-Z])(?:STOP[ \t]*-?[ \t]*[A-Z]{2,6}|[A-Z]{5,9})(?![A-Z])")
 
 _TOKEN_RE = re.compile(rf"""
   (?P<ctr>(?:\b(?P<und>NIFTY|BANKNIFTY|FINNIFTY|MIDCPNIFTY|SENSEX|BANKEX)\s*|\b)
@@ -123,6 +129,7 @@ class ParsedMessage:
     implicit_buy: bool = False            # a full call that never says BUY
     stop_unlabeled: bool = False          # stop read from a bare number alone on the last line
     targets_posted: tuple[Decimal, ...] = ()   # as posted, when a merged later target was split
+    words_fixed: tuple[str, ...] = ()     # misspelled "target" / "stop loss" as posted, when read as the word meant
     parser_version: str = PARSER_VERSION
 
     @property
@@ -146,6 +153,7 @@ class ParsedMessage:
             "unknown_words": list(self.unknown_words), "implicit_buy": self.implicit_buy,
             "stop_unlabeled": self.stop_unlabeled,
             **({"targets_posted": [str(t) for t in self.targets_posted]} if self.targets_posted else {}),
+            **({"words_fixed": list(self.words_fixed)} if self.words_fixed else {}),
             "parser_version": self.parser_version,
         }
 
@@ -175,7 +183,35 @@ def normalize(text: str) -> str:
     folded = "".join(out).upper()
     for pattern, replacement in _PHRASES:
         folded = pattern.sub(f" {replacement} ", folded)
-    return folded
+    return _OR_HIGHER.sub("+ ", folded)
+
+
+def _one_slip(word: str, meant: str) -> bool:
+    """One letter missing, extra or wrong, or two neighbours swapped."""
+    if word == meant or abs(len(word) - len(meant)) > 1:
+        return False
+    i = 0
+    while i < min(len(word), len(meant)) and word[i] == meant[i]:
+        i += 1
+    a, b = word[i:], meant[i:]
+    return (a[1:] == b or a == b[1:] or a[1:] == b[1:]
+            or (len(a) > 1 and len(b) > 1 and a[:2] == b[1::-1] and a[2:] == b[2:]))
+
+
+def _fix_keywords(text: str) -> tuple[str, tuple[str, ...]]:
+    """Normalized text with a misspelled TARGET or STOPLOSS put right, and the words as posted."""
+    fixed: list[str] = []
+
+    def put(m: re.Match) -> str:
+        word = re.sub(r"[^A-Z]", "", m.group())
+        if word in _TARGET or word in _SL:
+            return m.group()
+        for meant in ("TARGET", "TARGETS", "STOPLOSS"):
+            if _one_slip(word, meant):
+                fixed.append(m.group())
+                return "SL" if meant == "STOPLOSS" else "TARGET"
+        return m.group()
+    return _MAYBE_KEYWORD.sub(put, text), tuple(fixed)
 
 
 def _num(raw: str) -> Decimal:
@@ -314,9 +350,22 @@ class _Scan:
 
 def parse_message(text: str, trading_day: date, *, repair_targets: bool = False) -> ParsedMessage:
     """Interpret one post. trading_day resolves an expiry written without a year.
-    repair_targets: split one merged later target ("33,4060+") when only one reading fits."""
+    repair_targets: split one merged later target ("33,4060+") when only one reading fits, and read
+    "Targe" as the word meant (real posts of 29 Dec 2026) - only when the post is then a full, valid call;
+    any other post is read as if the word had not been touched."""
+    folded = normalize(text)
+    if repair_targets:
+        spelled, words = _fix_keywords(folded)
+        if words:
+            call = _read(spelled, trading_day, True)
+            if call.kind in ENTRY_KINDS and set(call.reasons) <= {"expiry_missing"}:
+                return replace(call, words_fixed=words)
+    return _read(folded, trading_day, repair_targets)
+
+
+def _read(folded: str, trading_day: date, repair_targets: bool) -> ParsedMessage:
     scan = _Scan()
-    scan.run(normalize(text))
+    scan.run(folded)
     mentions = tuple(_mentions(scan))
     unknown = tuple(scan.unknown)
 

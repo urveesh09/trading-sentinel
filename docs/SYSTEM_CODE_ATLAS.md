@@ -3078,7 +3078,7 @@ Engine dependencies: `teacher_trade`
 
 Teacher Execution, phase 2: read one channel post into explicit fields. Pure and deterministic: text and trading day in, ParsedMessage out. No I/O, no clock, no broker and no AI. Design rule: a post becomes a complete entry only when every field is explicit and consistent and every word in it is accounted for. Anything else carries a reason and is held, never guessed. See docs/teacher-execution/README.md for the contract this implements.
 
-Top-level declarations: `ContractRef` (line 97), `ParsedMessage` (line 108), `_s` (line 153), `normalize` (line 157), `_num` (line 181), `_Scan` (line 188), `parse_message` (line 315), `_mentions` (line 356), `corrected_contract` (line 365), `_split_merged` (line 390), `_entry` (line 417), `_resolve_expiry` (line 565)
+Top-level declarations: `ContractRef` (line 103), `ParsedMessage` (line 114), `_s` (line 161), `normalize` (line 165), `_one_slip` (line 189), `_fix_keywords` (line 201), `_num` (line 217), `_Scan` (line 224), `parse_message` (line 351), `_read` (line 366), `_mentions` (line 405), `corrected_contract` (line 414), `_split_merged` (line 439), `_entry` (line 466), `_resolve_expiry` (line 614)
 
 ## `python-engine/teacher_room.py`
 
@@ -3122,7 +3122,7 @@ Engine dependencies: `teacher_parser`
 
 Teacher Execution trade rules: the owner's buy, stop and exit rules (18 Dec 2026). Pure and deterministic: quotes in, actions out. No broker, no I/O, no clock. Paper trading (phase 3) and real orders (phase 4) both drive this one object, so the rules are written and tested once. Prices are Decimal points of premium. Owner rules * One entry and one exit per call: no averaging, no partial exit, no re-entry, and no second trade on an option that is already being traded. * Size: TE_LOTS lots (default 1). * Buy only between the called price and TE_ENTRY_ABOVE (5) above it, never lower. Above that the call is ignored at once (a wrong message, or the move is gone); below it, wait for the price to r
 
-Top-level declarations: `_d` (line 115), `to_tick` (line 125), `Amount` (line 132), `_onoff` (line 153), `_hhmm` (line 162), `TradeRules` (line 177), `CallLevels` (line 397), `Quote` (line 422), `Action` (line 437), `depth_price` (line 443), `sized` (line 460), `offered` (line 469), `_price` (line 477), `TeacherTrade` (line 484), `TeacherBook` (line 814)
+Top-level declarations: `_d` (line 116), `to_tick` (line 126), `Amount` (line 133), `_onoff` (line 154), `_hhmm` (line 163), `TradeRules` (line 178), `CallLevels` (line 407), `Quote` (line 432), `Action` (line 447), `depth_price` (line 453), `sized` (line 470), `offered` (line 479), `_price` (line 487), `TeacherTrade` (line 494), `TeacherBook` (line 847)
 
 Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests/test_teacher_trader.py`
 
@@ -3130,7 +3130,7 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 98), `_print_line` (line 102), `TraderSettings` (line 111), `contract_to_json` (line 198), `contract_from_json` (line 204), `levels_to_json` (line 210), `levels_from_json` (line 215), `Store` (line 220), `StorePending` (line 324), `Ledger` (line 401), `Live` (line 471), `Approval` (line 627), `classify` (line 636), `money` (line 651), `Trader` (line 658), `Delivery` (line 3098), `inspect_account` (line 3173), `Runtime` (line 3202), `lots_text` (line 3442), `sensex_terms` (line 3454), `status_text` (line 3462), `check` (line 3470), `main` (line 3546)
+Top-level declarations: `now_ist` (line 98), `_print_line` (line 102), `TraderSettings` (line 111), `contract_to_json` (line 200), `contract_from_json` (line 206), `levels_to_json` (line 212), `levels_from_json` (line 217), `Store` (line 222), `StorePending` (line 326), `Ledger` (line 403), `Live` (line 473), `Approval` (line 633), `classify` (line 642), `money` (line 657), `Trader` (line 664), `Delivery` (line 3141), `inspect_account` (line 3216), `Runtime` (line 3245), `lots_text` (line 3485), `sensex_terms` (line 3498), `status_text` (line 3506), `check` (line 3514), `main` (line 3591)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 
