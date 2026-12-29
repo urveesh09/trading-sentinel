@@ -371,7 +371,7 @@ def paper_result(r: dict) -> dict:
 
 
 def paper_lines(res: dict, earlier: list) -> list:
-    """The SENSEX main strategy and its shadow, both on paper: the day and since they began, for the evening's message."""
+    """The two SENSEX strategies on paper: the day and since they began, for the evening's message."""
     lines = []
     for key in ("paper", "shadow"):
         p = res.get(key)
@@ -416,7 +416,8 @@ def beside_lines(res: dict, earlier: list) -> list:
     text = lambda how, rs: "{} {}, {} {}".format(*(x for n, v in zip((name, real), both(rs)) for x in (n, money(how(v)))))
     rows = p["trades"]
     lots = f" (lots {', '.join(str(x['lots']) for x in rows)})" if rows else ""
-    lines = [f"🧪 {name} on paper (no real money): {len(rows)} NIFTY trade{'s' if len(rows) != 1 else ''}{lots}, "
+    nifty = "NIFTY " if all(x["what"].startswith("NIFTY") for x in rows) else ""     # (SENSEX trades by the same rules)
+    lines = [f"🧪 {name} on paper (no real money): {len(rows)} {nifty}trade{'s' if len(rows) != 1 else ''}{lots}, "
              f"{sum(Decimal(x['net'] or 0) > 0 for x in rows)} won. {text(sum, [res])} at the same prices."]
     before = [e for e in earlier if e["strategy"] == res["strategy"] and "trades" in e.get("beside", {})
               and e["beside"]["strategy"] == p["strategy"]]
@@ -526,8 +527,8 @@ def check_day(d: Day, folder: Path) -> dict:
         res["beside"]["strategy"] = other
     if extra is not None:
         res["extra"] = extra.result()
-    indices = day_rules(d).for_day(d.day).paper_only
-    if "SENSEX" in indices:
+    rules = day_rules(d).for_day(d.day)
+    if "SENSEX" in rules.paper_only or rules.sensex_second and rules.takes("SENSEX"):       # (beside the real trades too)
         res["paper"], res["shadow"] = (sensex_run(d, folder, name) for name in (sx.MAIN, sx.SHADOW))
     res["seconds"] = round(_time.monotonic() - began)
     save(res)

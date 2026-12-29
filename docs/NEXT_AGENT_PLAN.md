@@ -1,3 +1,21 @@
+## Teacher Execution SENSEX with real money again | 29 December 2026
+
+Problem. SENSEX was on paper from 28 December because Start_I earns nothing there. The study of 29 December found that the second chance keeps too little of the good trades on the option's own expiry day: the lock takes over too early. The owner's order of 29 December, evening: build the better rule, take it to Production, trade SENSEX with real money from 30 December, make the deleted-call rule hold for whatever is open, and leave NIFTY as it is.
+
+Decision. SENSEX real from 30 December (SENSEX_REAL_FROM) with start_ii and start_iii: second chance, up to three lots inside the day's limit; on the option's expiry day a later lock (from 1.7 of the way to T1, or from 30 points holding 70%), a nearer emergency stop (1.5 times the teacher's distance) and a shorter wait (40 minutes). On other days the paper main as it was. TE_NIFTY_NEAR is off by default from now on ("NIFTY as it is"); the owner may turn it on.
+
+Evidence (private study, the trader's own code, all days seen before the rule was chosen, so not proven). Expiry days, 108 day runs on 68 days: +48,704 with the paper main, +146,005 with the new rule; 46 of 413 wins become losses; worst day -4,939 against -4,970. Our own recordings are thin: nine expiry days +4,019 against +7,407, but the last five (26 November to 24 December) +5,906 against +353. With both indices on one wallet, two slots and one limit (25 recorded days from 17 November to 24 December, Rs 28,000 where NIFTY had calls): NIFTY 72,309 against 71,684 alone, SENSEX +696 in all (expiry days -725, others +1,420).
+
+Files. teacher_trade (SecondChance, sensex_second, sensex_real_from, TeacherTrade.watched/touched/first_stop_only, action TOUCHED, TE_NIFTY_NEAR default), teacher_trader (_limited, _even_lots, _lots_in_day_limit, _hard_day_stop, _stop, _place_cover, texts), teacher_daycheck and teacher_sensex_rules (paper runs stay beside the real trades), tests/test_teacher_sensex_live.py (new) and four adapted ones. No table; the saved trade has two more fields, older ones load. New setting TE_SENSEX_SECOND; TE_SENSEX_PAPER and TE_SENSEX_LOTS have new defaults with start_ii and start_iii. Base 1969afbd, branch claude/teacher-near-target.
+
+Acceptance. The live code makes the very trades of the frozen plan sx_late_expiry_hard on every day; NIFTY the very trades of Production; Zerodha's stop order stands at the emergency stop from the buy on; a restart in the wait changes nothing; a stop order Zerodha refuses never leaves the trade without one.
+
+Rollout. GitHub, pull in Production, restart Teacher Reader and Teacher Trader with nothing open and the market closed. No table, no container. Rollback: TE_SENSEX_PAPER=on (SENSEX on paper again) and restart the Teacher Trader; the code before is 0b58de17.
+
+Limits. SENSEX and NIFTY share the two slots, the free cash and the day's 5,000. A SENSEX trade can hold a slot longer than before (up to 60 minutes after its first stop). The day limit makes SENSEX smaller when NIFTY is open, never the other way round. When this PC is off, Zerodha's order works at the emergency stop, not at the first one.
+
+Next. Compare the real trades with the two paper runs every evening. Look again after five expiry days and after 20 trading days: back to paper if the real result is below both paper runs, or on the owner's word.
+
 ## Teacher Execution one lot when the first target is near | 29 December 2026
 
 Problem. After a good start on 29 December ended in a loss, the owner wants smaller big losses without giving up profit. On calls whose first target is less than 8% above the price, Start_II's second lot earned nothing in the history and still doubled the loss.
@@ -13,6 +31,10 @@ Acceptance. The build makes the very trades of the tested plan on every day. Sta
 Rollout. GitHub, pull in Production, restart the Teacher Trader task with nothing open and the market closed. The branch holds the deleted-call rule and the spelling fix too, so the Teacher Reader needs a new start with it. The containers do not use these files. Rollback: TE_NIFTY_NEAR=off and restart the Teacher Trader.
 
 Tried the same evening and not built: warnings before a stop (a model of the open trade, 28 lines), selling part or all on the way down and day limits that count open trades (141 forms), two trades going wrong together (75 forms; the best failed on SENSEX), other signs for one lot (661 forms, no better than chance).
+
+Status 29 December, 17:22: merged with the two changes below by PR 176 (7bdbe205 on evolve/smart-strategies). Not deployed: Production runs 0b58de17 until the owner's word.
+
+Exits, tried the same evening and not built: 160 second-by-second rules, 93 facts by the minute (the whole option chain, the NIFTY future, SENSEX, yesterday's levels) for selling earlier, going on or leaving losers, and 555 locks around today's. None passes. Nearest: 1.5 times the room after the first target (room_moves 21), +7.0% on 184 days in the trader's own code, but 8 days better and 47 worse. The profit lock stays as it is, the same for one and two lots.
 
 Next. Judge on new days against two lots always. Open for the owner: an account stop over days (on paper after a fall of 10,000 from the best).
 
