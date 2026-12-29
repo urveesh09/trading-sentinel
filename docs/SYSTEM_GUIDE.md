@@ -1,6 +1,23 @@
+## Teacher Execution buys for the partner, and SENSEX real only on its expiry day | 29 December 2026
+
+**SENSEX.** With start_ii and start_iii a SENSEX call gets a real order only when its option expires on the day of the call (SENSEX_EXPIRY_ONLY_FROM, 30 December 2026). The option's own expiry in Zerodha's instrument list decides, so a moved expiry day needs no change here; an expiry that is not known counts as paper. A call on paper gets one message, no slot, no money and no share of the day's limit, and the teacher's replies to it never ask about our other trades. The evening's two SENSEX paper runs cover both kinds of day. TE_SENSEX_PAPER=on keeps SENSEX on paper on every day, off trades it with real money on every day.
+
+**The partner** (teacher_partner.py, TE_PARTNER_BUYS: off by default, trial, on). When our account has really bought a call, the same option is bought in the partner's own Zerodha account.
+
+- **When.** Only after a real fill of ours; never for a call on paper and never in paper mode. It runs in its own task after our stop order is on its way; our trades never wait for it and no error in it reaches them.
+- **How many.** As many lots as ours (TE_PARTNER_LOTS caps it), fewer when their free money or the offers cover fewer. Free money is their own cash less what is bound today, with charges and Rs 50 left over. Money they pay in during the day counts (Zerodha's `cash` leaves it out, so it is added, never above the live balance); today's profits do not.
+- **Not when** they hold the option in any product or have an order working on it (two reads, a second apart, must show it free); when anything cannot be read for sure; when our trade has ended, the teacher deleted the call or said to get out, it is too late in the day, the price left the call's range, or 60 seconds have passed since our order. The group reads the reason.
+- **The order** is a limit buy at our own buy limit, product NRML (every order of the partner is NRML, so their usual sale closes it; TE_PARTNER_PRODUCT). A rest that does not fill in five seconds is cancelled.
+- **Buying only.** No stop order, sale or change. BuyOnlyRest, the only connection to that account, refuses everything except a tagged limit buy and the cancel of such a buy.
+- **Once.** One order for each call, written to table tt_partner before it is sent. After a lost reply or a restart it is looked up by its tag for up to ten minutes and never sent again; no other partner buy starts meanwhile.
+- **Login.** The partner's own Kite login of the day, made on Sentinel's page and kept by the engine; it is only read. Without it the group is told once, from 9:10.
+- **Order address.** PARTNER_KITE_ORDER_PROXY_URL in Production's .env, else the owner's route. Zerodha takes orders only from an address registered for the partner's app.
+- **Not covered.** If the partner buys the same option by hand in the very second or two in which ours leaves, they can end up with both.
+- **trial** does everything except the order and says what it would have bought.
+
 ## Teacher Execution SENSEX with real money | 29 December 2026
 
-With start_ii and start_iii (setting TE_SENSEX_SECOND, on by default with them). SENSEX calls get real orders again from 30 December 2026 (SENSEX_REAL_FROM in teacher_trade.py; the choice goes by date, so a check of 28 or 29 December still treats them as paper). TE_SENSEX_PAPER=on puts SENSEX back on paper on every day, off trades it on every day. Start_I and TE_SENSEX_SECOND=off keep it on paper.
+With start_ii and start_iii (setting TE_SENSEX_SECOND, on by default with them). SENSEX calls get real orders again from 30 December 2026 (SENSEX_REAL_FROM in teacher_trade.py; the choice goes by date, so a check of 28 or 29 December still treats them as paper). TE_SENSEX_PAPER=on puts SENSEX back on paper on every day, off trades it on every day. (Since the change above: only options that expire that day.) Start_I and TE_SENSEX_SECOND=off keep it on paper.
 
 - **Lots.** Up to three (TE_SENSEX_LOTS), whatever open interest says; fewer when the day's limit, the free cash or the offers inside the buy limit do not cover them.
 - **Two stops.** The first stop is the usual one (the teacher's, 5 or 10 points higher on wide calls). Touching it does not sell: it starts a wait. The trade's own stop, and so the stop order at Zerodha, is the emergency stop from the buy on: twice the teacher's distance below the buy, on the option's expiry day 1.5 times.

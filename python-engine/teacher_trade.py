@@ -77,7 +77,8 @@ changes on NIFTY calls, and with its own rules for SENSEX (TE_SENSEX_SECOND, bel
   * else three lots, when the first stops of all open NIFTY and SENSEX trades and of this one still leave the day above
     its loss limit (today's profits are not counted); else two. Fewer when the money or the offers do not cover them.
 TE_SENSEX_SECOND (29 Dec 2026; on by default with start_ii and start_iii, SENSEX options only), the SENSEX rules for
-real money from 30 Dec 2026 (SENSEX_REAL_FROM; TE_SENSEX_PAPER=on puts SENSEX back on paper):
+real money from 30 Dec 2026 (SENSEX_REAL_FROM), only for an option that expires on the day of the call
+(SENSEX_EXPIRY_ONLY_FROM; the others are on paper). TE_SENSEX_PAPER=on: always on paper, off: always real:
   * the second chance: touching the first stop does not sell. From then on the trade is sold at the first of: the
     emergency stop (twice the teacher's distance below the buy); back at the buy plus costs; 60 minutes after the
     touch. The stop of the trade, and Zerodha's stop order, is the emergency stop from the start; the first is watched;
@@ -184,6 +185,8 @@ SPECIAL_DAYS = {
 SENSEX_PAPER_FROM = date(2026, 12, 28)
 # ... and from this day it does again with start_ii and start_iii, by the rules of TE_SENSEX_SECOND (the owner's choice of 29 Dec 2026).
 SENSEX_REAL_FROM = date(2026, 12, 30)
+# ... from this day only for an option that expires that day, on paper on all others (the owner's choice of 29 Dec 2026, night).
+SENSEX_EXPIRY_ONLY_FROM = date(2026, 12, 30)
 
 
 @dataclass(frozen=True)
@@ -251,7 +254,9 @@ class TradeRules:
     sensex_second: bool = False                # SENSEX by the rules of the second chance (TE_SENSEX_SECOND)
     sensex_paper: bool = False                 # SENSEX is traded on paper only (TE_SENSEX_PAPER) ...
     sensex_real_from: Optional[date] = None    # ... until this day
+    sensex_expiry_from: Optional[date] = None  # ... and from this day real only when the option expires that day
     paper_only: tuple = ()                     # ... the indices without real orders on this day (set by for_day)
+    expiry_only: tuple = ()                    # ... those with real orders only for options that expire on this day
     paper_side: bool = False                   # ... the evening's paper run: only those indices, nothing else
     loss_two: bool = False                     # 2 lots right after a loss when OI and the index favour the call (TE_LOSS_TWO)
     nifty_two: bool = False                    # start_ii: two lots of a NIFTY call, whatever OI says
@@ -360,17 +365,21 @@ class TradeRules:
         """How far a buy must stay from the first target and from the teacher's stop."""
         return self.nifty_min_room if self.nifty_min_room is not None and underlying == "NIFTY" else self.min_room
 
-    def takes(self, underlying: str) -> bool:
-        """May calls of this index be bought here? An index on paper only never gets a real order."""
-        return (underlying in self.paper_only) == self.paper_side
+    def takes(self, underlying: str, expires_today: bool = False) -> bool:
+        """May calls of this index be bought here? An index on paper only never gets a real order, one of expiry_only
+        only for an option that expires on the day of the call (expires_today; not known counts as no)."""
+        paper = underlying in self.paper_only or underlying in self.expiry_only and not expires_today
+        return paper == self.paper_side
 
     def for_day(self, day: date) -> "TradeRules":
         """These rules with the owner's own terms for that one day, if there are any (SPECIAL_DAYS), and with the
         indices that are on paper only that day."""
         terms = dict(SPECIAL_DAYS.get(day) or {}) if self.strategy in GUARDIANS else {}
-        if self.sensex_paper and day >= SENSEX_PAPER_FROM \
-                and (self.sensex_real_from is None or day < self.sensex_real_from):
-            terms["paper_only"] = ("SENSEX",)
+        if self.sensex_paper and day >= SENSEX_PAPER_FROM:
+            if self.sensex_real_from is None or day < self.sensex_real_from:
+                terms["paper_only"] = ("SENSEX",)
+            elif self.sensex_expiry_from is not None and day >= self.sensex_expiry_from:
+                terms["expiry_only"] = ("SENSEX",)
         return replace(self, **terms) if terms else self
 
     @classmethod
@@ -402,9 +411,9 @@ class TradeRules:
         take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
         kw["sensex_paper"] = kw["strategy"] in GUARDIANS                            # the owner's choice of 24 Dec 2026
         if kw["sensex_second"]:                                                     # the owner's choice of 29 Dec 2026
-            kw["sensex_real_from"] = SENSEX_REAL_FROM
+            kw["sensex_real_from"], kw["sensex_expiry_from"] = SENSEX_REAL_FROM, SENSEX_EXPIRY_ONLY_FROM
         if (get("TE_SENSEX_PAPER") or "").strip():                                  # said by hand: it holds on every day
-            kw["sensex_paper"], kw["sensex_real_from"] = _onoff(get("TE_SENSEX_PAPER")), None
+            kw.update(sensex_paper=_onoff(get("TE_SENSEX_PAPER")), sensex_real_from=None, sensex_expiry_from=None)
         kw["loss_two"] = kw["strategy"] in GUARDIANS                                # the owner's choice of 24 Dec 2026
         take("TE_LOSS_TWO", "loss_two", _onoff)
         take("TE_SECOND_LOT", "second_lot", _onoff)
@@ -981,7 +990,7 @@ class TeacherBook:
         """Returns (trade, None) or (None, reason)."""
         if key in self.trades:
             return None, "already_traded"
-        if not self.rules.takes(underlying):
+        if not self.rules.takes(underlying, received_at.astimezone(IST).date() == expiry):
             return None, "paper_only"
         if self.stopped_for_the_day:
             return None, "day_loss_limit"
@@ -1002,7 +1011,7 @@ class TeacherBook:
         order of the old call was ever sent."""
         if key in self.trades:
             return None, "already_traded"
-        if not self.rules.takes(underlying):
+        if not self.rules.takes(underlying, received_at.astimezone(IST).date() == expiry):
             return None, "paper_only"
         if self.stopped_for_the_day:
             return None, "day_loss_limit"

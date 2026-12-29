@@ -1,3 +1,7 @@
+## Teacher Execution | SENSEX real only on its expiry day, and the same buy for the partner | 29 December 2026
+
+Branch claude/teacher-near-target on f6716c9f, in Dev only. A SENSEX call gets a real order only when its option expires that day. TE_PARTNER_BUYS (off, trial, on; off by default) buys what our real money bought in the partner's own account too, buying only (teacher_partner.py). See the system guide for behavior and the active plan for limits and the way back.
+
 ## Teacher Execution | SENSEX with real money again | 29 December 2026
 
 Branch claude/teacher-near-target on 1969afbd. From 30 December start_ii trades SENSEX with real money: second chance, up to three lots inside the day's limit, a later profit lock on the option's expiry day (TE_SENSEX_SECOND; back to paper with TE_SENSEX_PAPER=on). TE_NIFTY_NEAR is off by default. See the system guide for behavior and the active plan for evidence, limits and the way back.

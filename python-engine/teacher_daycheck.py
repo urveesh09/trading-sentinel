@@ -5,8 +5,8 @@ the day's recorded messages at the time they really arrived, the owner's button 
 prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is
 what the time and the orders at Zerodha cost.
 
-An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER) is not in that comparison: the real trader does
-not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
+An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER; from 30 Dec 2026 on days that are not its expiry) is
+not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
 strategy and by its shadow (teacher_sensex_rules.py), both on paper.
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
@@ -528,7 +528,7 @@ def check_day(d: Day, folder: Path) -> dict:
     if extra is not None:
         res["extra"] = extra.result()
     rules = day_rules(d).for_day(d.day)
-    if "SENSEX" in rules.paper_only or rules.sensex_second and rules.takes("SENSEX"):       # (beside the real trades too)
+    if "SENSEX" in rules.paper_only or rules.sensex_second:       # (on every day, beside the real trades too)
         res["paper"], res["shadow"] = (sensex_run(d, folder, name) for name in (sx.MAIN, sx.SHADOW))
     res["seconds"] = round(_time.monotonic() - began)
     save(res)

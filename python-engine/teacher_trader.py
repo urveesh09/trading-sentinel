@@ -69,6 +69,8 @@ from teacher_broker import (PAISA, AlreadyHeld, BrokerError, Fill, KiteBroker, P
 from teacher_kite import Contract, Instruments, KiteError, KiteRest, TickFeed, load_config
 from teacher_observer import CALL_SOURCE_DELETED, CORRECTION
 from teacher_parser import CANCEL, ENTRY_KINDS, EXIT, STOP_CHANGE, UNCLEAR, normalize
+from teacher_partner import PartnerBuys, PartnerSettings
+from teacher_partner import check as partner_check
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
                            EXPIRY_SECOND, STRETCH3, GUARDIANS, SENSEX_PAPER_FROM, SPECIAL_DAYS, TOUCHED,
@@ -512,6 +514,7 @@ class Live:
     room: Optional[Twin] = None               # ... the lock not in use, followed beside this trade
     room_broken: bool = False                 # ... it failed once: not followed any more
     room_freed: bool = False                  # ... ended after the trade: its price is not needed any more
+    sent_at: Optional[float] = None           # when the last buy order left (monotonic; None after a restart)
     sale: dict = field(default_factory=dict)  # real: how its sale is going (Trader._note_sale); not saved
     sell_ids: list = field(default_factory=list)   # ... the orders that sold it (counted ones)
     worker: Optional[asyncio.Task] = None     # real: looks at them, one at a time (Trader._work)
@@ -696,6 +699,7 @@ class Trader:
         self.sending_fills: set[int] = set()
         self.delivery = None  # Runtime owns the worker. Inline delivery in standalone replays.
         self.entry_segments = None  # Runtime starts real mode with no verified segments.
+        self.partner = None                       # real: teacher_partner.PartnerBuys, the same buy for the partner
         self.buying: Optional[str] = None         # real: the call whose buy is under way (one at a time)
         self.index_history = IndexHistory()
         self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
@@ -1149,7 +1153,7 @@ class Trader:
         intent = classify(ev["kind"], ev["text"])
         text = (ev["text"] or ev["kind"] or "")[:120]
         tagged_to = self._current(self.ledger.link(ev["reply_to"])) if ev["reply_to"] is not None else None
-        if self._about_paper(tagged_to or call_id):
+        if await self._about_paper(tagged_to or call_id):
             return                            # never a question about our real trades
         if tagged_to is not None and tagged_to in self.live:
             target = self.live[tagged_to]
@@ -1217,12 +1221,32 @@ class Trader:
             what = f"It is in profit and the stop {money(t.stop)} already holds some of it: it carries on."
         await self.say(f"🗑 The teacher deleted the call {live.label()}. {what}", live.call_id)
 
-    def _about_paper(self, call_id: Optional[str]) -> bool:
-        """Is this a call we do not hold, on an index that is on paper only?"""
-        if call_id is None or call_id in self.live or not self.rules.paper_only:
+    async def _about_paper(self, call_id: Optional[str]) -> bool:
+        """Is this a call we do not hold, one that is on paper only?"""
+        if call_id is None or call_id in self.live or not (self.rules.paper_only or self.rules.expiry_only):
             return False
         row = self.ledger.call(call_id.split("/", 1)[0])
-        return row is not None and not self.rules.takes(row["underlying"])
+        return row is not None and not self.rules.takes(row["underlying"], await self._expires_today(row))
+
+    async def _expires_today(self, row) -> bool:
+        """Is today the expiry day of the option this call names? Not known (no Kite login, not listed): no."""
+        if row["underlying"] not in self.rules.expiry_only:
+            return False                      # (nobody asks)
+        if row["expiry"]:
+            return date.fromisoformat(row["expiry"]) == self.day
+        try:
+            c = await self.instruments.resolve(row["underlying"], int(row["strike"]), row["option_type"], None, self.day)
+        except Exception as exc:              # noqa: BLE001
+            self.log(f"expiry of {row['underlying']} {row['strike']} {row['option_type']} unknown: {type(exc).__name__}")
+            return False
+        return c.expiry == self.day
+
+    async def _on_paper(self, call_id: str, what: str, underlying: str, why: str = "") -> None:
+        """This call gets no real order (in the evening's paper run: it is not part of it)."""
+        self.store.note_call(self.mode, call_id, "not part of the paper run" if self.rules.paper_side else
+                             f"{underlying} is on paper only{why}")
+        await self.say(f"🧪 Call {what}: {underlying} is on paper only{why}, no real order. "
+                       f"Its paper result comes with this evening's check.", call_id)
 
     async def new_call(self, call_id: str, received: datetime, age: float, repeat: bool) -> None:
         row = self.ledger.call(call_id)
@@ -1251,11 +1275,8 @@ class Trader:
             self.store.note_call(self.mode, call_id, f"market closed ({why})")
             await self.say(f"⏭ Call {what} not traded: the market is closed today ({why}).", call_id)
             return
-        if not self.rules.takes(row["underlying"]):
-            self.store.note_call(self.mode, call_id, "not part of the paper run" if self.rules.paper_side else
-                                 f"{row['underlying']} is on paper only")
-            await self.say(f"🧪 Call {what}: {row['underlying']} is on paper only, no real order. "
-                           f"Its paper result comes with this evening's check.", call_id)
+        if not (self.rules.takes(row["underlying"]) or self.rules.takes(row["underlying"], True)):
+            await self._on_paper(call_id, what, row["underlying"])    # whatever its expiry
             return
         if not self.s.trading:
             self.store.note_call(self.mode, call_id, "trading is switched off")
@@ -1272,6 +1293,9 @@ class Trader:
         except (LookupError, ValueError, KiteError, TypeError) as exc:
             self.store.note_call(self.mode, call_id, str(exc)[:150])
             await self.say(f"⏭ Call {what} not traded: {exc}", call_id)
+            return
+        if not self.rules.takes(contract.underlying, contract.expiry == self.day):
+            await self._on_paper(call_id, contract.label(), contract.underlying, " except on its expiry day")
             return
         if self.entry_segments is not None and contract.exchange not in self.entry_segments:
             self.store.note_call(self.mode, call_id, f"live entry checks not passed for {contract.exchange}")
@@ -2341,6 +2365,7 @@ class Trader:
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
                                      least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
+            self._for_partner(live)
             await self._opened(live, more, f"✅ Bought {live.instrument()} · {live.bought_qty} at {price:.2f} "
                                            f"(found at Zerodha after an unclear reply or a restart).")
         elif unseen:                          # never seen: it may still fill, so never buy again
@@ -2356,6 +2381,15 @@ class Trader:
             self.store.save(self.mode, live)
             if self.book.stopped_for_the_day:
                 await self.execute(live, live.trade.stop_waiting("day_loss_limit"), None)
+
+    def _for_partner(self, live: Live) -> None:
+        """TE_PARTNER_BUYS: the partner's buy starts in a task of its own (it runs once ours waits for Zerodha)."""
+        if self.partner is None:
+            return
+        try:
+            self.partner.bought(live)
+        except Exception as exc:              # noqa: BLE001 - nothing about the partner may touch our own trade
+            self.log(f"partner buy not started: {type(exc).__name__}: {exc}", live.call_id)
 
     async def _opened(self, live: Live, more: list, text: str) -> None:
         """Just bought: place the protective stop first, then post one message for both."""
@@ -2402,7 +2436,7 @@ class Trader:
         await self.execute(live, live.trade.stop_waiting(reason), None)
 
     async def _buy(self, live: Live, a, q: Optional[Quote]) -> None:
-        if not self.rules.takes(live.contract.underlying):
+        if not self.rules.takes(live.contract.underlying, live.contract.expiry == self.clock().date()):
             await self._give_up(live, "paper_only")     # whatever way the call came in: no order leaves
             return
         if self.mode != "real":
@@ -2597,6 +2631,7 @@ class Trader:
             return
         live.buy_attempts += 1
         self.store.save(self.mode, live)       # the attempt number is saved before the order leaves
+        live.sent_at = _time.monotonic()
         try:
             fill = await self.broker.buy(live.contract, qty, limit,
                                          sized(q, qty) if (q is not None and self.rules.smarter) else q,
@@ -2622,6 +2657,7 @@ class Trader:
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
                                      least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
+            self._for_partner(live)
             extra = f" (wallet {money(self.wallet())})" if self.mode == "paper" else ""
             if why_two:
                 extra += f" ({why_two})"
@@ -3302,7 +3338,7 @@ async def inspect_account(rest: KiteRest, product: str):
 class Runtime:
     """Wires the trader to Kite, the bot and the clock, and keeps them going all day."""
 
-    def __init__(self, settings: TraderSettings, rules: TradeRules):
+    def __init__(self, settings: TraderSettings, rules: TradeRules, partner: PartnerSettings = PartnerSettings()):
         if settings.mode == "paper":              # everything is on paper then: SENSEX is traded as well
             rules = replace(rules, sensex_paper=False)
         self.s, self.rules = settings, rules
@@ -3315,6 +3351,9 @@ class Runtime:
             self.trader.entry_segments = frozenset()
         if settings.mode == "paper":
             self.trader.broker = PaperBroker(self.trader.wallet)
+        self.partner_says = partner.text() if settings.mode == "real" else ""
+        if settings.mode == "real" and partner.mode != "off":      # (they get what our real money buys)
+            self.trader.partner = PartnerBuys(self.trader, partner)
         self.rest: Optional[KiteRest] = None
         self.cfg = None                           # the Kite login in use
         self.login_next = 0.0
@@ -3523,20 +3562,27 @@ class Runtime:
                     + (" today only, open trades counted" if rules.hard_day_loss else "")
                     + (f", with {money(rules.outside_net)} from your own trade." if rules.outside_net else ".")
                     + (" Roomier NIFTY profit lock: ON." if self.rules.smarter and self.rules.nifty_room == "on" else "")
-                    + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else ""))
+                    + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else "")
+                    + (f" {self.partner_says}" if self.partner_says else ""))
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
                  asyncio.create_task(self.loop(60, lambda: self.calendar_note(now_ist()), "calendar")),
                  asyncio.create_task(self.loop(3, self.renew_login, "login")),
                  asyncio.create_task(t.delivery.run()),
                  asyncio.create_task(self.ledger_loop()),
                  asyncio.create_task(self.loop(1.0, t.clock_tick, "clock"))]
+        if t.partner is not None:
+            tasks.append(asyncio.create_task(self.loop(60, lambda: t.partner.keep(now_ist()), "partner")))
         try:
             await asyncio.gather(*tasks)
         finally:
             for task in tasks:
                 task.cancel()
             await asyncio.gather(*tasks, return_exceptions=True)
-            await self.close_session()
+            try:
+                if t.partner is not None:
+                    await t.partner.close()
+            finally:
+                await self.close_session()
 
 
 def lots_text(rules: TradeRules) -> str:
@@ -3554,9 +3600,13 @@ def lots_text(rules: TradeRules) -> str:
 
 def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:
     """', ...' for the start message and the check: how SENSEX is traded on this day."""
-    back = rules.sensex_real_from
-    if rules.for_day(day).paper_only:
-        return ", SENSEX on paper only" + (f" (real money from {back:%d %b})" if back else "")
+    back, today = rules.sensex_real_from, rules.for_day(day)
+    if today.paper_only:
+        only = ", only on its expiry day" if rules.sensex_expiry_from else ""
+        return ", SENSEX on paper only" + (f" (real money from {back:%d %b}{only})" if back else "")
+    if today.expiry_only:
+        return (", SENSEX with real money only on its expiry day, on paper on all others ("
+                + lots.format(rules.sensex_lots) + " with the second chance and the later profit lock)")
     return ((", " + lots.format(rules.sensex_lots) if rules.sensex_lots else "")
             + (" with the second chance (later profit lock on its expiry day)" if rules.sensex_second else "")
             + (f" (on paper only from {SENSEX_PAPER_FROM:%d %b})" if rules.sensex_paper and day < SENSEX_PAPER_FROM else ""))
@@ -3636,6 +3686,8 @@ async def check(settings: TraderSettings) -> int:
         problems += 1
     finally:
         await rest.close()
+    for line in await partner_check(PartnerSettings.from_env(tt.read_setting), now_ist()):
+        print(line)
     token, chat = tt.read_setting("TEACHER_BOT_TOKEN"), tt.read_setting("TEACHER_CHAT_ID")
     print(f"Teacher group: {'set' if token and chat else 'NOT SET (notices only in the log)'}")
     if settings.owner_ids:
@@ -3668,7 +3720,7 @@ def main(argv=None) -> int:
         return asyncio.run(check(settings))
     from teacher_userclient import single_instance
     with single_instance(DATA / "teacher_trader"):
-        asyncio.run(Runtime(settings, rules).run())
+        asyncio.run(Runtime(settings, rules, PartnerSettings.from_env(tt.read_setting)).run())
     return 0
 
 

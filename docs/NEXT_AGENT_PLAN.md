@@ -1,3 +1,25 @@
+## Teacher Execution SENSEX real only on its expiry day, and the same buy for the partner | 29 December 2026
+
+Problem. (A) On days that are not its expiry SENSEX has earned nothing since 10 September in any of 33,400 tested forms. (B) The partner wants the same buys as the owner's account, in their own Zerodha account.
+
+Decision (owner, 29 December, night). (A) SENSEX trades real money only when the option expires that day; on all other days it is on paper. (B) When the owner's account has really bought a call, the same option is bought for the partner, only if the partner has no open position in it and has the money. Buying only: the partner sells. Both in Dev; Production only on the owner's word.
+
+(A) Contract. Decided per call by the option's own expiry (the instrument list), the same test that picks the expiry-day exits. Not known: paper. A SENSEX call on paper takes no slot, no money and no place in the day's limit. TE_SENSEX_PAPER=on (always paper) and off (always real) still hold on every day. The evening's two paper runs cover SENSEX on both kinds of day.
+
+(B) Contract. New module teacher_partner, setting TE_PARTNER_BUYS: off (default), trial (all checks, no order, says what it would have bought), on. It starts only from a real fill of ours, in its own task: our stop order and our trades never wait for it and no error in it reaches them. The connection it uses can send nothing but a LIMIT buy, and can cancel only its own buy. At most one order per call, ever, written down before it is sent; after a restart it is looked up, never sent again. Same lots as ours, fewer when their money or the offers cover fewer, never above our own buy limit, and only while our trade is open and fresh (60 seconds). Any holding or working order of theirs in that option, in any product, stops it; so does anything that cannot be read. Product NRML, as all of the partner's own orders.
+
+Files. teacher_trade (expiry_only, takes, for_day, SENSEX_EXPIRY_ONLY_FROM), teacher_trader (new_call, _about_paper, _buy, texts, check, partner hook, Runtime), teacher_daycheck (paper runs on both kinds of day), teacher_partner (new), table tt_partner (new, own), tests test_teacher_sensex_expiry_only.py and test_teacher_partner.py.
+
+Acceptance. Our own trades are the same with and without the partner part, order for order; no sale, stop or change can leave through the partner's connection; held in any product, too little money, no login, wrong account, refused address, lost reply, restart, deleted call, closed trade and paper calls are all tested; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing open and the market closed. (B) starts with trial for some days, then on. Before on: the partner agrees and logs in each morning; an order address (static IP) registered at Zerodha for the partner's app, own one or the family rule. Rollback: TE_PARTNER_BUYS=off; TE_SENSEX_PAPER=on or off; restart the Teacher Trader.
+
+Limits. The partner's position has no stop order from us. NRML is not squared off by Zerodha at the close. The partner's own rule of at most two lots is not known to this code (TE_PARTNER_LOTS caps it). A buy the partner makes by hand in the very second or two in which ours leaves is not seen in time: they can end up with both.
+
+Status 29 December, night: built and tested in Dev, not pushed, not in Production. All 1,668 Teacher tests pass (164 new; 2 skipped as before); 50 deliberate breaks, 1,840 random partner days, three recorded days with the very trades of Production (20). No real order was sent for the partner, so whether Zerodha takes one from our address is not known. Reading their account found that Zerodha's `cash` leaves out money paid in during the day; corrected for the partner (free_money), left as it is for our own account.
+
+Next. The owner's word on the release; SENSEX_EXPIRY_ONLY_FROM becomes the first day it runs if that is after 30 December; trial, then on; the owner decides whether our own account should count money paid in during the day.
+
 ## Teacher Execution SENSEX with real money again | 29 December 2026
 
 Problem. SENSEX was on paper from 28 December because Start_I earns nothing there. The study of 29 December found that the second chance keeps too little of the good trades on the option's own expiry day: the lock takes over too early. The owner's order of 29 December, evening: build the better rule, take it to Production, trade SENSEX with real money from 30 December, make the deleted-call rule hold for whatever is open, and leave NIFTY as it is.
