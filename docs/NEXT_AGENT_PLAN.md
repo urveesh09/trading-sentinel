@@ -14,7 +14,7 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing ope
 
 Limits. Measured on days that were all seen before: +5,717 on 97,695 (two lots, 97 days, orders 3 s after the post) and +7,144 on 99,131 (8 s); 53 days better, 7 worse; no win became a loss. On the 14 days with own ticks -846, because an earlier and better sale led to one later call being left out. Losing days do not get smaller.
 
-Status 30 December: built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass in five parts (82 new; 2 skipped as before); 24 deliberate breaks are all caught, the unbroken copy passes. On the 97 days all 318 trades equal the tested plan, with the setting off all 320 equal Production.
+Status 30 December: in Production since 19:05 (PR 186, 464c9ce1). Built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass in five parts (82 new; 2 skipped as before); 24 deliberate breaks are all caught, the unbroken copy passes. On the 97 days all 318 trades equal the tested plan, with the setting off all 320 equal Production.
 
 Next. Judge both rules of 30 December after 20 trades with a line "wide lock: about". No number changes before.
 
