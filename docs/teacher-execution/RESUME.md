@@ -1,3 +1,7 @@
+## Teacher Execution | SENSEX real for the partner on every day | 30 December 2026
+
+Branch claude/teacher-partner-sensex on f4c21ae7. A SENSEX call that is on paper for us (every day but its expiry) is now watched and bought for the partner alone: one lot, a stop order at the teacher's SL, their other limits as before, also not the day's first call. Our own account is unchanged. See the system guide and the active plan.
+
 ## Teacher Execution | Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
 
 A fifth SENSEX run of the evening check, on days that are not a SENSEX expiry: the calls of Start_I_Sensex_NonExpiry_30 as there, and the ones it leaves out once they rose 15 points and came back 5. No real order. Rule, numbers and judgement: SENSEX_NON_EXPIRY.md.

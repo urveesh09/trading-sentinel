@@ -1300,6 +1300,7 @@ class Trader:
         if not self.rules.takes(contract.underlying, contract.expiry == self.day):
             await self._on_paper(call_id, contract.label(), contract.underlying,
                                  f" except on its expiry day ({SENSEX_NAME})")
+            self._partner_alone(call_id, contract, levels, received, row["qualifier"] == "FRESH")     # for them it is real
             return
         if self.entry_segments is not None and contract.exchange not in self.entry_segments:
             self.store.note_call(self.mode, call_id, f"live entry checks not passed for {contract.exchange}")
@@ -2402,7 +2403,8 @@ class Trader:
 
     def _partner_alone(self, call_id: str, contract: Contract, levels: CallLevels, received: datetime,
                        fresh: bool = False) -> None:
-        """Our account passes this call over for a reason of its own (slots, money): the partner may take it."""
+        """Our account passes this call over for a reason of its own (slots, money, on paper for us): the partner may
+        take it."""
         if self.partner is not None:
             self._for_partner("passed_over", self._call_for_partner(call_id, contract, levels, received), fresh)
 

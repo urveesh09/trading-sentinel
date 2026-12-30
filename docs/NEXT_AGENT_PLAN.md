@@ -1,3 +1,19 @@
+## Teacher Execution SENSEX with real money for the partner on every day | 30 December 2026
+
+Problem. The partner got only what is real in our account, so on days that are not its expiry SENSEX was on paper for them too. On 30 December the first three calls were the day's first call and two SENSEX calls: nothing was bought for them.
+
+Decision (owner, 30 December, 09:30). SENSEX stays on paper for us; for the partner NIFTY and SENSEX are both real. At once, in market hours. The day's first call stays left out for them (not mentioned, so not changed).
+
+Files. teacher_trader (new_call: a SENSEX call that is on paper for us goes to _partner_alone), teacher_partner (wording), tests/test_teacher_partner.py. No table, no setting, no change in our own trades. Base f4c21ae7, branch claude/teacher-partner-sensex.
+
+Acceptance. One lot of 20 on BFO, once, with the stop order at the teacher's SL; no order, slot or money of ours; the partner's other limits hold (first call, deadlines, deleted, exit, SL touched, money, holding, trial, off); watched on after a restart; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader (teacher_trader_task.ps1 restart) with nothing open of ours. Rollback: revert the merge, pull, restart; or TE_PARTNER_BUYS=off for no partner buys at all.
+
+Limits. SENSEX on these days earned nothing with our own exits since 10 September; the partner sells by their own judgement. Calls posted before the restart are not bought afterwards. With TE_SENSEX_PAPER=on the partner gets no SENSEX.
+
+Next. Look at the first real buy for the partner and its stop order together.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
 
 Problem. Start_I_Sensex_NonExpiry and its thirty-minute form leave out the calls whose buy range ends above 250 and those right after a call for the other side (class 2). Bought like the others these calls lose as much as they win. Bought only after they have proved themselves, most of the losing ones never get bought.
