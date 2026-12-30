@@ -1,3 +1,12 @@
+## Teacher Execution Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
+
+- **What it is.** The fifth SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY_BOTH), on paper only, in the evening check on days that are not a SENSEX expiry. The live trader does not know it. It trades both classes of the teacher's SENSEX calls from one wallet, with one day limit and two slots.
+- **Class 1.** The calls Start_I_Sensex_NonExpiry buys, exactly as Start_I_Sensex_NonExpiry_30 trades them.
+- **Class 2** (PullbackTrade). The calls those two leave out. The price of the call is only noted, from 9:45 on. The bid has to rise 15 above it within 15 minutes; a second later the price is the top; the buy is a limit order 5 below the top, within 3 minutes. A last price at the call's first stop ends the wait. Neither open interest nor the index is asked. One lot, two after the first class 2 buy of the day, fewer when money, offers or the day's limit do not cover them. The stop is the call's first one, at least 5 under the buy and at most 15% of it. From 25 points of gain it keeps 30% of the best gain; sold 60 above the buy or after 30 minutes.
+- **Slots** (TwoClassBook). A class 2 call that waits takes no slot. It needs one at the moment of its buy; when both are taken, or that option is already held or awaited, it is not bought.
+- **Evening check.** The day's file has it as non_expiry_both; a class 2 trade has "class": 2. The message tells its trades, since it began its sum beside Start_I_Sensex_NonExpiry_30's, and how many of the 25 class 2 buys are done. A failure costs only its own run.
+- **Judgement.** Once, after 25 buys of class 2: teacher-execution/SENSEX_NON_EXPIRY.md.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
 
 - **What it is.** The fourth SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY_30), on paper only, in the evening check on days that are not a SENSEX expiry. The live trader does not know it.

@@ -1,3 +1,7 @@
+## Teacher Execution | Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
+
+A fifth SENSEX run of the evening check, on days that are not a SENSEX expiry: the calls of Start_I_Sensex_NonExpiry_30 as there, and the ones it leaves out once they rose 15 points and came back 5. No real order. Rule, numbers and judgement: SENSEX_NON_EXPIRY.md.
+
 ## Teacher Execution | Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
 
 A fourth SENSEX run of the evening check, on days that are not a SENSEX expiry: the calls of Start_I_Sensex_NonExpiry, held thirty minutes with a quarter of the best gain kept. No real order. Rule, numbers and judgement: SENSEX_NON_EXPIRY.md.

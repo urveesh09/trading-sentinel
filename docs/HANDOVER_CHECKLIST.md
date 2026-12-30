@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher Start_I_Sensex_NonExpiry_Both on paper (30 Dec; teacher_sensex_rules.NON_EXPIRY_BOTH, evening check only, not on a SENSEX expiry): built on fa304b80. All 1,868 Teacher tests pass (41 new; 2 skipped as before); 34 deliberate breaks: 33 caught at once, one by a test added for it. The built class 2 decides like the frozen rule on all 211 class 2 calls of 71 days (the same 65 buys, the same sales). Recorded days through the evening check's own replay: the same 6 class 2 trades, class 1 as Start_I_Sensex_NonExpiry_30 on 7 of 8 days, on the eighth one trade sold earlier by the shared day limit.
+- [ ] Release on the owner's word of 30 December, morning (paper only): merge, pull in Production, no restart. First seen on 30 December, 17:30: a line that starts with "Start_I_Sensex_NonExpiry_Both on paper"; on 31 December (SENSEX expiry) none.
+- [ ] Judge Start_I_Sensex_NonExpiry_Both once after 25 buys of class 2. Its numbers stay as they are until then.
 - [x] Teacher Start_I_Sensex_NonExpiry_30 on paper (30 Dec; teacher_sensex_rules.NON_EXPIRY_30, evening check only, not on a SENSEX expiry): built on ce0c125a. All 1,827 Teacher tests pass (2 skipped as before); 12 deliberate breaks: 11 caught at once, one by a test added for it; the unbroken copy passes. 80 recorded days through the build: the 35 trades of the tested rule, 34 sold within five seconds of it and one after six; Start_I_Sensex_NonExpiry the same on all 80 days.
 - [x] Released on the owner's word of 30 December, morning: PR 180, merge 548219c1, pulled in Production at 07:28, no restart.
 - [ ] First seen on 30 December, 17:30: a line that starts with "Start_I_Sensex_NonExpiry_30 on paper"; on 31 December (SENSEX expiry) none.
