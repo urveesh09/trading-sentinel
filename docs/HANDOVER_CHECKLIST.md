@@ -1,7 +1,8 @@
 <!-- CQ01 -->
 
 - [x] Teacher Start_I_Sensex_NonExpiry at any price (30 Dec, the owner's word; paper only, evening check): the limit of 250 is gone for this run, _30 and _Both keep it. Built in Dev on c8d3ce4f, branch claude/teacher-sensex-any-price. 2,151 Teacher tests pass (3 new; 2 skipped as before); 14 deliberate breaks: 12 caught at once, one by a test added for it, one showed a needless condition that was taken out. On 80 recorded days _30 trades as before on all 80; the run's 99 trades are all of the tested rule.
-- [ ] Release: merge, pull in Production, no restart. First seen on Friday 1 January, 17:30: Start_I_Sensex_NonExpiry must not say "over 250"; Start_I_Sensex_NonExpiry_30 may.
+- [x] Released on 30 December in the evening: PR 187 (a6051671), pulled in Production, no restart needed (the evening check starts fresh each day).
+- [ ] First seen on Friday 1 January, 17:30: Start_I_Sensex_NonExpiry must not say "over 250"; Start_I_Sensex_NonExpiry_30 may.
 - [ ] Judge it once after 25 trades from 1 January on (docs/teacher-execution/SENSEX_NON_EXPIRY.md). 30 December does not count.
 - [x] Teacher NIFTY lock for days that are not expiry days (30 Dec, TE_OTHER_DAYS_LOCK, on by default): built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass (82 new; 2 skipped as before); 24 deliberate breaks caught; on 97 days all 318 trades equal the tested plan, switched off all 320 equal Production.
 - [x] Released on 30 December at 19:05: PR 186 (464c9ce1), pulled in Production, only the Teacher Trader restarted, nothing was open. The check says "real ready" and names the rule. Way back: TE_OTHER_DAYS_LOCK=off and a restart.

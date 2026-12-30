@@ -1,6 +1,6 @@
 ## Teacher Execution | Start_I_Sensex_NonExpiry at any price | 30 December 2026
 
-Branch claude/teacher-sensex-any-price on c8d3ce4f, for Production the same evening on the owner's word. The paper run Start_I_Sensex_NonExpiry buys options above 250 too; Start_I_Sensex_NonExpiry_30 and _Both keep the limit. No real order. Reason, numbers and judgement: SENSEX_NON_EXPIRY.md.
+Branch claude/teacher-sensex-any-price on c8d3ce4f, in Production since 30 December, evening (PR 187) on the owner's word. The paper run Start_I_Sensex_NonExpiry buys options above 250 too; Start_I_Sensex_NonExpiry_30 and _Both keep the limit. No real order. Reason, numbers and judgement: SENSEX_NON_EXPIRY.md.
 
 ## Teacher Execution | NIFTY lock for days that are not expiry days | 30 December 2026
 
