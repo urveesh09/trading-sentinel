@@ -68,7 +68,7 @@ PRESS = re.compile(r"^button ([xkcod]) pressed by (.+) \(Telegram id \d+\)$")
 SAME_EXIT_SEC = 30                            # exits further apart than this went differently, not slower
 BESIDE = {START_II: START_III, START_III: START_II}       # the one strategy on paper beside the real one
 NAMES = {START_II: "Start_II", START_III: "Start_III"}    # what the owner calls them
-OLD_LOCK = "_old_lock"                        # the same strategy without the close-T1 lock, as it was until 30 Dec 2026
+OLD_LOCK = "_old_lock"                        # the same strategy with the NIFTY lock as it was until 30 Dec 2026
 NAMES |= {k + OLD_LOCK: v + "_Old_Lock" for k, v in NAMES.items()}
 EXTRA_OF = (SENSEX_GUARDIAN,)                 # only Start_I has the paper extra lot (teacher_extra.py)
 EXTRA_FROM = date(2026, 12, 28)               # the extra lot's paper trial starts here (the owner's choice of 25 Dec 2026)
@@ -92,6 +92,7 @@ class Day:
     trades: list                              # the real trades of the day (tt_trades rows)
     sales: dict                               # call id -> how its sale went (tt_sales)
     close_t1: Optional[bool] = None           # was the close-T1 lock on? None: as the settings say
+    keep_t1: Optional[bool] = None            # ... and TE_OTHER_DAYS_LOCK?
 
 
 def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB,
@@ -114,11 +115,11 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
     if not any(time(9, 15) <= at.time() < time(15, 30) for at, _, _ in today) and not trades:
         return None
     first = min([datetime.fromisoformat(t["received_at"]) for t in trades] or [datetime.combine(day, time(15), IST)])
-    strategy = close_t1 = None
+    strategy = close_t1 = keep_t1 = None
     for at, _, text in lines:                 # the last start before the day's first trade
         m = re.search(r"Strategy (\w+):", text) if "Trader started in" in text else None
         if m and (strategy is None or at <= first):
-            strategy, close_t1 = m[1], tr.CLOSER in text
+            strategy, close_t1, keep_t1 = m[1], tr.CLOSER in text, tr.KEEPER in text
     if strategy is None:
         raise ValueError(f"no trader start found in the log for {day}")
     cash = next((Decimal(m[1]) for _, _, text in today if (m := re.search(r"^prebuy .* free=([\d.]+)$", text))),
@@ -140,7 +141,7 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
                                                                   (day - timedelta(days=1)).isoformat()))]
     events = [e for e in events if e.receipt_time.astimezone(IST).date() == day
               and time(8, 55) <= e.receipt_time.astimezone(IST).time() < time(15, 35)]
-    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1)
+    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1, keep_t1)
 
 
 def archive_ready(folder: Path) -> bool:
@@ -220,7 +221,8 @@ class SilentBot:
 
 def day_rules(d: Day, setting=tt.read_setting) -> TradeRules:
     """The settings the trader had, whatever it traded with."""
-    known = {"TE_STRATEGY": d.strategy} | ({} if d.close_t1 is None else {"TE_CLOSE_T1_LOCK": "on" if d.close_t1 else "off"})
+    known = {"TE_STRATEGY": d.strategy} | {name: "on" if was else "off" for name, was in (
+        ("TE_CLOSE_T1_LOCK", d.close_t1), ("TE_OTHER_DAYS_LOCK", d.keep_t1)) if was is not None}
     return TradeRules.from_env(lambda name: known[name] if name in known else setting(name))
 
 
@@ -577,8 +579,9 @@ def check_day(d: Day, folder: Path) -> dict:
     other = BESIDE.get(d.strategy)
     if other:                                 # it trades the same calls on paper
         res["beside"] = beside_run(dataclasses.replace(d, strategy=other), folder, other)
-        if day_rules(d).close_t1 is not None:           # ... and so does the strategy with the lock it had before
-            res["old_lock"] = beside_run(dataclasses.replace(d, close_t1=False), folder, d.strategy + OLD_LOCK)
+        now = day_rules(d)                    # ... and so does the strategy with the lock it had before 30 Dec 2026
+        if now.close_t1 is not None or now.keep_t1 is not None:
+            res["old_lock"] = beside_run(dataclasses.replace(d, close_t1=False, keep_t1=False), folder, d.strategy + OLD_LOCK)
     if extra is not None:
         res["extra"] = extra.result()
     rules = day_rules(d).for_day(d.day)
