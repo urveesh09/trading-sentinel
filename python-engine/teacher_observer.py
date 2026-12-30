@@ -117,6 +117,7 @@ class TeacherPolicy:
     entry_window: tuple[time, time] | None = (time(9, 15), time(15, 30))  # None: any time (testing)
     allowed_authors: frozenset[str] | None = None   # None: the channel alone identifies the source
     repair_targets: bool = False                     # split one merged later target (TE_REPAIR_TARGETS)
+    read_all: bool = False                           # read untidy calls too, not only the tidy ones (TE_READ_ALL)
     store_text: bool = False                         # keep only a hash unless told otherwise
 
     def __post_init__(self) -> None:
@@ -262,7 +263,7 @@ class TeacherObserver:
 
     def _post(self, db, ev: ChannelEvent, event_id: int, via_edit: bool) -> Outcome:
         day = ev.source_time.astimezone(IST).date()
-        parsed = parse_message(ev.text, day, repair_targets=self.policy.repair_targets)
+        parsed = parse_message(ev.text, day, repair_targets=self.policy.repair_targets, read_all=self.policy.read_all)
         corrected = self._corrects(db, ev, day)
         if corrected is not None:
             self._set_link(db, ev.message_id, corrected)
@@ -358,7 +359,7 @@ class TeacherObserver:
 
     def _edit_call(self, db, ev, event_id, call) -> Outcome:
         day = date.fromisoformat(call["trading_day"])
-        parsed = parse_message(ev.text, day, repair_targets=self.policy.repair_targets)
+        parsed = parse_message(ev.text, day, repair_targets=self.policy.repair_targets, read_all=self.policy.read_all)
         if parsed.kind in ENTRY_KINDS and self._call_values(parsed) == self._row_values(call):
             return Outcome(PROCESSED, NO_ACTION, parsed.kind, ("edit_no_change",), call["call_id"], parsed=parsed)
         reasons = ["edited_after_receipt"]

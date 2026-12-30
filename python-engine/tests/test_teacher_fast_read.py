@@ -14,6 +14,7 @@ import teacher_userclient as reader
 
 CHANNEL = -CH - 1000000000000 if CH < -1000000000000 else 77
 FULL, DIFF = functions.channels.GetFullChannelRequest, functions.updates.GetChannelDifferenceRequest
+PAST = functions.messages.GetHistoryRequest
 UTC0 = T0.astimezone(timezone.utc).replace(microsecond=0)
 
 
@@ -33,12 +34,17 @@ class Telegram:
 
     def __init__(self, *answers, pts=100):
         self.answers, self.pts, self.asked, self.open, self.most = list(answers), pts, [], 0, 0
+        self.past, self.past_asked = [], []      # what the channel holds, for the read of missing posts
 
     async def answer(self, request):
         self.open += 1
         self.most = max(self.most, self.open)
         await asyncio.sleep(0)
         self.open -= 1
+        if isinstance(request, PAST):
+            self.past_asked.append(request.limit)
+            rows = sorted(self.past, key=lambda m: -m.id)[:request.limit]
+            return types.messages.ChannelMessages(pts=self.pts, count=len(self.past), messages=rows, topics=[], chats=[], users=[])
         self.asked.append(request)
         if isinstance(request, FULL):
             return SimpleNamespace(full_chat=SimpleNamespace(pts=self.pts))
@@ -151,7 +157,7 @@ def test_what_is_not_plainly_the_next_post_is_left_to_push(tmp_path, fast, rows)
         assert await follow(Telegram(diff(105, *rows)), watch, fast, reads=2) is None
         assert seen(w) == [] and watch.latest_id == 1
         await watch.handle(reader.message_to_event(chat_id(), post(2), "new", fast.now[0]))    # push fills the gap
-        assert seen(w) == [(2, "new")]
+        assert seen(w) == [(2, "new")] and 2 not in watch.missing
     run(go())
 
 
@@ -161,6 +167,43 @@ def test_an_old_post_is_never_made_new(tmp_path, fast):
         fast.now[0] = UTC0 + timedelta(seconds=40)
         await follow(Telegram(diff(105, post(2))), watch, fast, reads=2)
         assert seen(w) == []
+    run(go())
+
+
+def test_a_gap_in_the_fast_read_is_filled_by_one_read_of_the_past(tmp_path, fast):
+    """2 was deleted, 3 and 4 came with nobody pushing them: taken in order, one request, six seconds apart at most."""
+    async def go():
+        w, watch = watching(tmp_path)
+        tg = Telegram(diff(101), diff(104, post(3, "95"), post(4)), diff(105, post(5, "101")))
+        tg.past = [post(1, "x"), post(3, "95"), post(4)]
+        assert await follow(tg, watch, fast, reads=8) is None
+        assert seen(w) == [(3, "new"), (4, "new"), (5, "new")] and not watch.missing
+        assert len(w.obs.actions()) == 1 and tg.past_asked == [reader.FEW + 3] and tg.most == 1
+    run(go())
+
+
+def test_too_much_at_once_is_read_from_the_past(tmp_path, fast):
+    async def go():
+        w, watch = watching(tmp_path)
+        tg = Telegram(types.updates.ChannelDifferenceTooLong(
+            dialog=types.Dialog(peer=types.PeerChannel(CHANNEL), top_message=9, read_inbox_max_id=0, read_outbox_max_id=0,
+                                unread_count=0, unread_mentions_count=0, unread_reactions_count=0,
+                                unread_poll_votes_count=0, notify_settings=types.PeerNotifySettings(), pts=900),
+            messages=[], chats=[], users=[], final=True))
+        tg.past = [post(1, "x"), post(2), post(3, "95")]
+        assert await follow(tg, watch, fast, reads=3) is None
+        assert seen(w) == [(2, "new"), (3, "new")] and len(w.obs.actions()) == 1 and len(tg.past_asked) == 1
+    run(go())
+
+
+def test_a_post_that_stays_missing_is_asked_for_every_six_seconds_and_no_faster(tmp_path, fast):
+    async def go():
+        w, watch = watching(tmp_path)
+        edited = post(2, edit_date=UTC0)
+        tg = Telegram(diff(102, edited))
+        tg.past = [post(1, "x"), edited]
+        assert await follow(tg, watch, fast, reads=12) is None                  # 24 seconds, one look every two
+        assert watch.missing == {2} and seen(w) == [] and 3 <= len(tg.past_asked) <= 5
     run(go())
 
 

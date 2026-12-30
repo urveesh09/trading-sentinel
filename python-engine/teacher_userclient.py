@@ -39,6 +39,7 @@ ENGINE_DIR = Path(__file__).resolve().parent
 DEFAULT_SESSION = ENGINE_DIR / "data" / "teacher_partner"        # Telethon adds ".session"
 DEFAULT_DB = ENGINE_DIR / "data" / "teacher_execution.db"
 BACKFILL = 30            # recent messages re-read on every start (gap recovery)
+FEW, PAGE = 10, 100      # posts one backup read asks for: the newest few, or as many as are missing (one request)
 NOTIFY_PREFIX = "📨 Teacher reader (signal only)\n"
 HISTORY_INTERVAL = 6.0
 FAST_INTERVAL = 2.0      # TE_FAST_READ: seconds between two reads of the open channel (see fast_posts)
@@ -79,6 +80,14 @@ class Watcher:
         self.observer = observer
         self.notify = notify            # async callable(text) or None
         self.latest_id = 0
+        self.missing: set[int] = set()  # message numbers that went by and that neither push nor a read brought yet
+
+    def noted(self, mid: int, source: str = "push") -> None:
+        """This number is here. Push that jumps ahead leaves the numbers between for the next read (check_latest)."""
+        if source in ("push", "read") and 0 < self.latest_id < mid - 1:
+            self.missing.update(range(max(self.latest_id + 1, mid - PAGE), mid))
+        self.latest_id = max(self.latest_id, mid)
+        self.missing.discard(mid)
 
     async def handle(self, event: to.ChannelEvent | None, quiet: bool = False, source: str = "push") -> to.Outcome | None:
         if event is None:
@@ -87,7 +96,7 @@ class Watcher:
         outcome = self.observer.process(event)
         if outcome.status == to.IGNORED_SOURCE:
             return outcome
-        self.latest_id = max(self.latest_id, event.message_id)
+        self.noted(event.message_id, source)
         age = (event.receipt_time - event.source_time).total_seconds()
         elapsed = (asyncio.get_running_loop().time() - started) * 1000
         tt.log(f"msg {event.message_id} {event.kind}: {outcome.status} {outcome.decision} "
@@ -114,32 +123,64 @@ class Watcher:
 
 async def check_latest(client, entity, chat_id: int, watcher: Watcher, since: datetime,
                        now=lambda: datetime.now(timezone.utc)) -> None:
-    """One read on the existing connection. Only accelerate an unambiguous new post.
+    """One read of everything push has not brought yet: the numbers that are missing and what came after them.
 
-    No synthetic edits, reordering of missing predecessors, or replay of startup history.
-    Push and this read share the same observer transaction and message key.
+    30 Dec 2026: push was silent for 15 minutes. This read then asked for the newest post alone and took it
+    only when it was the very next number, so 15 posts, two calls among them, never arrived. Now it asks for
+    the newest few and for every number that went by. What it gets is complete down to its oldest post, so a
+    number that is not in it does not exist (deleted, or a service post). Oldest first, through the same
+    gates as push: a post that is too old is recorded as too late, never bought. One edited in its first
+    seconds is left to push, which has its first text, and is recorded as an edit when push does not bring it.
+    Push and this read share the same observer transaction and message key: the second one is a duplicate.
     """
-    before = watcher.latest_id
-    if not before:
+    asked = watcher.latest_id
+    if not asked:
         return
-    rows = await client.get_messages(entity, limit=1, min_id=before)
-    if rows:
-        await take_new(rows, chat_id, watcher, since, now(), "history")
+    low = min(watcher.missing | {asked + 1})
+    many = min(PAGE, max(watcher.missing | {asked}) - low + 1 + FEW)
+    # (Telethon asks Telegram for the newest `limit` posts and drops those up to min_id by itself)
+    rows = sorted((m for m in await client.get_messages(entity, limit=many, min_id=low - 1) if m.id >= low), key=lambda m: m.id)
+    received, limit = now(), watcher.observer.policy.max_signal_age_sec
+    there = {m.id for m in rows}
+    if len(rows) >= many and rows[0].id > low:           # more of them than it asked for: the older ones next time
+        if many == PAGE:                      # (but never further back than one page)
+            tt.log(f"channel read: more than {PAGE} posts behind, starting at {rows[0].id}")
+            watcher.missing -= set(range(low, rows[0].id))
+        else:
+            watcher.missing.update(range(max(low, rows[0].id - PAGE + 2 * FEW), rows[0].id))
+        low = rows[0].id
+    top = max(there | {asked})
+    watcher.missing -= {m for m in watcher.missing if low <= m <= top and m not in there}
+    for msg in rows:
+        if msg.id <= watcher.latest_id and msg.id not in watcher.missing:
+            continue                          # push was first
+        if getattr(msg, "chat_id", None) not in (chat_id, None):
+            continue
+        if getattr(msg, "date", None) is None or getattr(msg, "action", None) is not None:
+            watcher.noted(msg.id, "history")  # nothing to read
+            continue
+        late = (received - _aware(msg.date)).total_seconds() > limit
+        if _aware(msg.date) < since and not late or msg.edit_date is not None and not late:
+            watcher.missing.add(msg.id)
+            continue
+        kind = "new" if msg.edit_date is None else "edit"
+        await watcher.handle(message_to_event(chat_id, msg, kind, received), source="history")
 
 
 async def take_new(rows, chat_id: int, watcher: Watcher, since: datetime, received: datetime, source: str) -> int:
-    """New posts from a read, oldest first, each only if it is the very next one after the last known.
-    The first that is not (a gap), or that is edited, old or from before the start, is left to push with
-    everything after it. Returns how many were taken."""
+    """New posts from the fast read, oldest first, each only if it is the very next one after the last known.
+    The first that is not (a gap), or that is edited, old or from before the start, is noted as missing with
+    everything after it: push or check_latest brings them. Returns how many were taken."""
     taken = 0
-    for msg in sorted(rows, key=lambda m: m.id):
+    rows = [m for m in sorted(rows, key=lambda m: m.id) if getattr(m, "chat_id", chat_id) in (chat_id, None)]
+    for at, msg in enumerate(rows):
         if msg.id <= watcher.latest_id:
             continue                          # push was first
-        if (msg.id != watcher.latest_id + 1 or getattr(msg, "date", None) is None or msg.edit_date is not None
-                or _aware(msg.date) < since or getattr(msg, "chat_id", None) != chat_id):
-            break
-        event = message_to_event(chat_id, msg, "new", received)
+        plain = (msg.id == watcher.latest_id + 1 and getattr(msg, "date", None) is not None and msg.edit_date is None
+                 and _aware(msg.date) >= since and getattr(msg, "chat_id", None) == chat_id)
+        event = message_to_event(chat_id, msg, "new", received) if plain else None
         if event is None or (received - event.source_time).total_seconds() > watcher.observer.policy.max_signal_age_sec:
+            watcher.missing.update(range(max(watcher.latest_id + 1, rows[-1].id - PAGE), rows[-1].id + 1))
             break
         await watcher.handle(event, source=source)
         taken += 1
@@ -166,6 +207,7 @@ async def fast_posts(client, entity, chat_id, watcher, since, now=lambda: dateti
     channel, Read = utils.get_input_channel(entity), functions.updates.GetChannelDifferenceRequest
     pts, wait, failures, refused, saw = None, FAST_INTERVAL, 0, 0, False
     reads, taken, slowest = 0, 0, 0.0
+    filled = now() - timedelta(seconds=HISTORY_INTERVAL)
     clock = asyncio.get_running_loop().time
 
     def summary() -> str:
@@ -186,10 +228,14 @@ async def fast_posts(client, entity, chat_id, watcher, since, now=lambda: dateti
                                      limit=100, force=False))
             took = clock() - began
             if isinstance(diff, types.updates.ChannelDifferenceTooLong):
-                pts = diff.dialog.pts         # (too much at once: push has it)
+                pts = diff.dialog.pts         # (too much at once: the read below has it)
+                watcher.missing.add(watcher.latest_id + 1)
             else:
                 pts = diff.pts
                 taken += await take_new(getattr(diff, "new_messages", ()), chat_id, watcher, since, now(), "read")
+            if watcher.missing and now() - filled >= timedelta(seconds=HISTORY_INTERVAL):
+                filled = now()                # numbers that neither push nor this read brought
+                await check_latest(client, entity, chat_id, watcher, since, now)
         except errors.FloodError as exc:
             return f"Telegram asked to wait {getattr(exc, 'seconds', None) or '?'} s"
         except Exception as exc:              # noqa: BLE001 - push still works
@@ -366,6 +412,7 @@ async def cmd_run(session: Path, observer: to.TeacherObserver, chat_id: int, not
         # the original post's, so replaying it as "new" would be a false conflict.
         kind = "edit" if msg.edit_date is not None else "new"
         await watcher.handle(message_to_event(chat_id, msg, kind, now), quiet=True, source="startup")
+    watcher.missing.clear()                   # (that list was complete)
 
     @client.on(events.NewMessage(chats=[chat_id]))
     async def on_new(ev):
@@ -499,7 +546,8 @@ def _dispatch(args, session: Path) -> int:
         enabled_underlyings=frozenset(u.strip().upper() for u in args.underlyings.split(",") if u.strip()))
     if args.any_time:
         policy = replace(policy, entry_window=None)
-    policy = replace(policy, repair_targets=tt.onoff(tt.read_setting("TE_REPAIR_TARGETS") or "on"))
+    policy = replace(policy, repair_targets=tt.onoff(tt.read_setting("TE_REPAIR_TARGETS") or "on"),
+                     read_all=tt.onoff(tt.read_setting("TE_READ_ALL") or "on"))
     if args.store_text:
         policy = replace(policy, store_text=True)
     Path(args.db).parent.mkdir(parents=True, exist_ok=True)

@@ -25,7 +25,7 @@ import struct
 import subprocess
 from collections import deque
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 from typing import Callable, Dict, Optional
@@ -384,12 +384,16 @@ class Contract:
         return f"{self.underlying} {self.strike} {self.option_type} {self.expiry:%d %b}"
 
 
+NEAR_TAG = timedelta(days=6)              # a weekly tag is never further from the expiry it means
+
+
 class Instruments:
     """Today's option lists, fetched once a day and kept in data/ (outside git)."""
 
     def __init__(self, rest_factory: Callable[[], KiteRest], cache_dir: Path):
         self.rest_factory, self.cache_dir = rest_factory, cache_dir
         self._rows: Dict[tuple, list] = {}
+        self.near_tag = False                 # TE_READ_ALL, see resolve
 
     async def _load(self, exchange: str, day: date) -> list:
         key = (exchange, day)
@@ -438,7 +442,9 @@ class Instruments:
 
     async def resolve(self, underlying: str, strike: int, option_type: str, expiry: Optional[date],
                       day: date) -> Contract:
-        """The exact listed option. expiry None = the nearest listed expiry on or after today."""
+        """The exact listed option. expiry None = the nearest listed expiry on or after today. near_tag: a date
+        that is no expiry of this index (the other index's tag, or a day moved by a holiday) means the nearest
+        expiry when no other listed one is closer to that date; else the call is refused as before."""
         if underlying not in SEGMENT_OF:
             raise LookupError(f"{underlying} options are not supported")
         exchange, segment = SEGMENT_OF[underlying]
@@ -452,7 +458,10 @@ class Instruments:
         if expiry is None:
             expiry = expiries[0]
         elif expiry not in expiries:
-            raise LookupError(f"expiry {expiry:%d %b} is not listed for {underlying}")
+            if not (self.near_tag and expiry >= day and min(expiries, key=lambda e: abs(e - expiry)) == expiries[0]
+                    and abs(expiries[0] - expiry) <= NEAR_TAG):
+                raise LookupError(f"expiry {expiry:%d %b} is not listed for {underlying}")
+            expiry = expiries[0]
         match = [r for r in rows if r.get("expiry") == expiry.isoformat()
                  and Decimal(r.get("strike") or "0") == Decimal(strike)]
         if len(match) != 1:

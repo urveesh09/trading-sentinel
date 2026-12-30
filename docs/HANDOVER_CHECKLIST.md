@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher reads untidy calls, and fetches posts that push never brought (30 Dec, TE_READ_ALL, on by default): built in Dev on a6051671, branch claude/teacher-parser. No earlier reading changed on 25,200 posts, 1,154 more calls read, 32 left unread. 139 older days as Production trades: +191,548 instead of +131,564. 2,268 Teacher tests pass (2 skipped as before); 56 deliberate breaks caught.
+- [ ] Release on the owner's word: merge, pull in Production, restart the Teacher Reader and the Teacher Trader with nothing open. The start message must say "Untidy calls are read too." Way back: TE_READ_ALL=off and restart both.
+- [ ] First week after it: look at every message with "Read as:" and at "via=history" lines in the reader's log.
 - [x] Teacher Start_I_Sensex_NonExpiry at any price (30 Dec, the owner's word; paper only, evening check): the limit of 250 is gone for this run, _30 and _Both keep it. Built in Dev on c8d3ce4f, branch claude/teacher-sensex-any-price. 2,151 Teacher tests pass (3 new; 2 skipped as before); 14 deliberate breaks: 12 caught at once, one by a test added for it, one showed a needless condition that was taken out. On 80 recorded days _30 trades as before on all 80; the run's 99 trades are all of the tested rule.
 - [ ] Release: merge, pull in Production, no restart. First seen on Friday 1 January, 17:30: Start_I_Sensex_NonExpiry must not say "over 250"; Start_I_Sensex_NonExpiry_30 may.
 - [ ] Judge it once after 25 trades from 1 January on (docs/teacher-execution/SENSEX_NON_EXPIRY.md). 30 December does not count.

@@ -28,7 +28,7 @@ def test_single_admission_if_history_and_push_race(tmp_path, push_first):
 
     async def scenario():
         async def get(entity, **opts):
-            assert opts == dict(limit=1, min_id=1)
+            assert opts == dict(limit=reader.FEW, min_id=1)
             if push_first:
                 await watch.handle(event)
             return [msg]
@@ -46,20 +46,20 @@ def test_single_admission_if_history_and_push_race(tmp_path, push_first):
     run(scenario())
 
 
-@pytest.mark.parametrize("kwargs", [
-    {"edit_date": T0}, {"chat_id": CH+1}, {"id": 4}, {"action": True},
-    {"date": T0-timedelta(seconds=1)}, {"id": 1},
-])
-def test_recent_read_does_not_invent_original_or_skip_a_gap(tmp_path, kwargs):
+@pytest.mark.parametrize("kwargs", [{"edit_date": T0}, {"chat_id": CH+1}, {"date": T0-timedelta(seconds=1)}, {"id": 1}])
+def test_recent_read_leaves_to_push_what_is_not_the_original_post(tmp_path, kwargs):
     w = World(tmp_path)
     watch = reader.Watcher(w.obs)
     watch.latest_id = 1
     client = SimpleNamespace(get_messages=AsyncMock(return_value=[message(**kwargs)]))
     run(reader.check_latest(client, None, CH, watch, T0, lambda: T0 + timedelta(seconds=1)))
     assert w.ledger.max_event() == 0 and watch.latest_id == 1
+    run(watch.handle(reader.message_to_event(CH, message(), "new", T0 + timedelta(seconds=2))))      # push has it
+    assert len(w.obs.actions()) == 1 and not watch.missing
 
 
 def test_history_never_refreshes_a_stale_time(tmp_path):
+    """A call that only the read brings, 36 s after it was posted: on record as too late, never bought."""
     w = World(tmp_path)
     notices = AsyncMock()
     watch = reader.Watcher(w.obs, notices)
@@ -67,9 +67,9 @@ def test_history_never_refreshes_a_stale_time(tmp_path):
     client = SimpleNamespace(get_messages=AsyncMock(return_value=[message()]))
     now = T0 + timedelta(seconds=36)
     run(reader.check_latest(client, None, CH, watch, T0, lambda: now))
-    assert w.ledger.max_event() == 0
-    run(watch.handle(reader.message_to_event(CH, message(), "new", now)))
     assert not w.obs.actions() and "36.0s" in notices.await_args.args[0]
+    run(watch.handle(reader.message_to_event(CH, message(), "new", now)))
+    assert not w.obs.actions() and w.ledger.max_event() == 1 and notices.await_count == 1
 
 
 def test_real_frame_does_not_wait_for_receipt(tmp_path):

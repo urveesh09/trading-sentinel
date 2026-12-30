@@ -1,3 +1,7 @@
+## Teacher Execution | Untidy calls are read, missing posts are fetched | 30 December 2026
+
+Branch claude/teacher-parser on a6051671. Waiting for the owner's word for Production. A second reading for calls that are written untidily (TE_READ_ALL, on by default) and a backup read that fetches every number push did not bring. Restart the Teacher Reader and the Teacher Trader after the pull. Study: docs/research/simulation/teacher-parser-20261230 (local only). See the system guide and the active plan.
+
 ## Teacher Execution | Start_I_Sensex_NonExpiry at any price | 30 December 2026
 
 Branch claude/teacher-sensex-any-price on c8d3ce4f, for Production the same evening on the owner's word. The paper run Start_I_Sensex_NonExpiry buys options above 250 too; Start_I_Sensex_NonExpiry_30 and _Both keep the limit. No real order. Reason, numbers and judgement: SENSEX_NON_EXPIRY.md.

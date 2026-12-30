@@ -1,3 +1,23 @@
+## Teacher Execution reads untidy calls, and fetches posts that push never brought | 30 December 2026
+
+Problem. On 30 December two SENSEX calls were held because of one unknown word each. Over all 25,200 posts since September 2025 the reader left 1,458 posts that look like a call unread, most of them in a style the teacher used until August. Apart from that, 15 posts between 09:28 and 09:39 never reached us at all, two calls among them: push was silent, and the read beside it took a post only when it was the very next number.
+
+Decision (owner, 30 December, evening: "improve the parser to parse all messages, not just of today but all till today"). A second, more patient reading for posts the first one cannot finish, and a backup read that fetches every missing number.
+
+Contract. teacher_parser: parse_message(read_all), _second_reading, ParsedMessage.read_as; the first reading is unchanged. It never makes up a stop, a price or CE/PE; words that may turn a call round, set a condition or mark it as old keep it held. teacher_observer.TeacherPolicy.read_all, setting TE_READ_ALL, on by default in reader, trader and evening check. teacher_kite.Instruments.near_tag: an expiry tag that is no expiry of that index means the nearest expiry, when no other listed one is closer. teacher_userclient.check_latest and Watcher.missing: the missing numbers are asked for with the same one request every six seconds.
+
+Files. teacher_parser, teacher_observer, teacher_userclient, teacher_telegram, teacher_kite, teacher_trader, teacher_daycheck, tests/test_teacher_read_all.py (new), expectations in five older tests.
+
+Acceptance. No call that was read before is read differently on any of the 25,200 posts; every number of the newly read calls is checked against the text by a second program; typing slips put into good calls are read right or held; the money result of the newly read calls on older days; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. GitHub, pull in Production, restart the Teacher Reader and the Teacher Trader with nothing open and the market closed. The trader's start message must say "Untidy calls are read too." Rollback: TE_READ_ALL=off and restart both; the backup read goes back only by reverting the merge.
+
+Limits. The money figures come from older days: one-second candles, posts in their last edited form, deleted ones missing. 744 of the 1,154 newly read calls are not in them (no price of the option, a day without prices, or another index). Since September only 7 newly read calls were bought in the test, so the recent money effect is small and open. A digit that is wrong in a strike, a price or a stop and still gives a possible call is read as written, as before. 32 posts stay unread: a stop above the price (7), CE/PE missing (7), recaps and adverts, an impossible strike or index, no stop. The text of the two calls lost on 30 December is not known.
+
+Status 30 December: built in Dev on a6051671, branch claude/teacher-parser, not in Production. On 25,200 posts: no earlier reading changed, 1,154 more calls read (since September 50), 228 read and not traded, 45 other markets, 32 left. Typing slips in 762 good calls (42,162 tries): a slip in a letter is read right in 82% (before 47%) and otherwise held; wrong stops from a lost digit fall from 5.7% to 3.5% of the slips in a number. Whole days as Production trades (139 days with newly read calls, 25,000 a day, 3 s): +191,548 instead of +131,564, 54 days better, 27 worse, without the best day +47,590; newly read calls bought 146, won 115, 283 a lot, NIFTY 348 a lot against 144 for the ones read before; SENSEX about zero difference. With unknown open interest counted in favour: +261,524 instead of +182,222. Worst day -6,162 (before -6,790); in July and August it got deeper, -4,596 instead of -1,628. All 1,515 live messages since 18 December: only the two held calls and two reasons differ. 2,268 Teacher tests pass in nine parts (2 skipped as before; two that measure real seconds failed once under load and pass alone); 56 deliberate breaks: 47 caught at once, nine by tests added for them.
+
+Next. After the release: look at every message with "Read as:" for a week. Posts that are read and not traded: no stop loss given ("SL zero hero"), to be held overnight, other markets.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry at any price | 30 December 2026
 
 Problem. Start_I_Sensex_NonExpiry left out options whose buy range ended above 250. That number does not hold up: 275 in its place cuts the simulated profit by three quarters, picked blind a limit is worse than none, and on 22 of 62 days it leaves out every call. On 30 December all six readable calls were above it and the run bought nothing.
