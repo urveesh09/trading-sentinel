@@ -1,3 +1,21 @@
+## Teacher Execution closer NIFTY lock when the first target is close | 30 December 2026
+
+Problem. On 30 December a NIFTY trade with T1 6 points away gained 16 points and was sold 4.5 points up: after T1 the roomier lock stays 14 normal movements behind, there more than twice the whole way to T1.
+
+Decision (owner, 30 December). Develop the 60 second version in Dev, let open interest decide how it behaves, and if that is not better develop the original. Open interest did not make it better, so the original is built: T1 less than 7 points above our price, after T1 the stop follows the best bid by at most that distance until 20 points are gained, then the roomier lock as before. In the evening of the same day: release it as the main NIFTY strategy and put the current one on paper beside it.
+
+Evidence. The trader's own code on 108 days that have such a trade (Start_II, 25,000 a day): 224,734 instead of 214,591, 33 trades better, 3 worse, no win lost, worst day the same. The 60 second version loses 1,953 there. 468 ways to let open interest decide it: none reaches the original, also when its one very bad trade is left out; chosen blind they lose 3,201.
+
+Contract. TradeRules.close_t1 (7) and close_t1_until (20); TeacherTrade.close_t1 and _room_stop. Setting TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii, only while TE_NIFTY_ROOM is on. NIFTY only. Entries, lots, first stop, start of the lock, room before T1 and everything of SENSEX and of the partner are unchanged. teacher_room.Twin of kind "wide" follows the roomier lock beside these trades (tt_room, no new table); the others keep the earlier lock beside them. The strategy as it was runs on paper for the whole day as Start_II_Old_Lock: one more replay in the evening check (teacher_daycheck.beside_run, result key "old_lock") with the same cash and TE_CLOSE_T1_LOCK off. Start_III stays on paper too and has the new lock, so it still differs from Start_II only by its lots. Day.close_t1 is read from the trader's start message (teacher_trader.CLOSER), so a day is always replayed with the lock it was traded with.
+
+Acceptance. The build gives the tested rule trade by trade on all 108 days, and Production's trades when switched off, both again on top of PR 184; random paths match a second writing of the rule across restarts; the paper run of a day equals the replay of that day with the old lock; all Teacher tests pass.
+
+Rollout. The owner's word came on 30 December after the market closed: GitHub, pull in Production, restart the Teacher Trader with nothing open. Rollback: TE_CLOSE_T1_LOCK=off and a restart, or revert the merge.
+
+Limits. The borders 7 and 20 were chosen on days already seen. One big run that dips by more than the way to T1 before 20 points would cost about 8,000 with two lots. About three trades a month change. The stop order moves more often: on 4 of 154 trades more than Zerodha's 25 changes (1 before); then the trader places a new one, as it did.
+
+Next. From 31 December the evening check has a line "Start_II_Old_Lock on paper". Compare both locks once after 10 trades with a line "wide lock: about" in the evening report. Whether the paper run goes on after that is the owner's choice.
+
 ## Teacher Execution Start_I_Sensex_Expiry with smaller losses | 30 December 2026
 
 Problem. With the profit steps the biggest losers of SENSEX expiry days are near calls with two or three lots and a first stop 32 to 70 points away. After the third SENSEX call of a day nearly half of those lose Rs 1,500 or more, before that one in five.

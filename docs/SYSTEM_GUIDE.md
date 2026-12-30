@@ -1,3 +1,11 @@
+## Teacher Execution closer NIFTY lock when the first target is close | 30 December 2026
+
+- **What it is.** Setting TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii, only while the roomier NIFTY lock (TE_NIFTY_ROOM) is on. It is for NIFTY buys whose first target is less than 7 points above our own price.
+- **What it does.** Up to T1 nothing changes. From T1 the stop follows the best bid by at most the distance from our price to T1 (never closer than 1.50), instead of 14 normal movements. Once 20 points are gained the roomier lock goes on as before. The stop never moves down, and what T1 and T2 hold stays.
+- **In the report.** The roomier lock is followed beside these trades without orders. The evening report says "wide lock: about ..., the close-T1 lock made ... more" and gives the total since the start. Other trades are still compared with the earlier lock.
+- **The old lock on paper.** On days traded with this lock the evening check replays the day once more without it, with the same cash, as Start_II_Old_Lock (teacher_daycheck.beside_run, result key "old_lock"): "Start_II_Old_Lock on paper (no real money): ...", and since when both run. Start_III on paper has the new lock like the real strategy. Which lock a day had is read from the trader's start message (teacher_trader.CLOSER), not from today's setting: never change that sentence in one place only.
+- **Start message and read-only check.** "Roomier NIFTY profit lock: ON, closer when T1 is under 7 points away."
+
 ## Teacher Execution Start_I_Sensex_Expiry with profit steps | 30 December 2026
 
 TE_SENSEX_STEPS, on by default with start_ii and start_iii; off brings the rules of 29 December back. Numbers: teacher_trade.EXPIRY_STEPS.

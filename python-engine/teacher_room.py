@@ -17,7 +17,8 @@ from teacher_trade import (CLOSED, OPEN, SELL, CallLevels, Quote, TeacherTrade, 
 
 STEP, SPAN = timedelta(seconds=5), timedelta(seconds=300)
 LOCK_REASONS = ("protected", "crossed_on_raise")          # the real trade was sold by its lock
-ROOM, T1 = "room", "t1"                                   # which lock the twin follows
+ROOM, T1, WIDE = "room", "t1", "wide"                     # which lock the twin follows (WIDE: the roomier one beside
+#                                                           a trade under the lock for a close first target)
 
 
 class Moves:
@@ -55,8 +56,8 @@ class Twin:
     def __init__(self, kind: str, levels: CallLevels, rules: TradeRules, received_at: datetime, *, expiry,
                  movement: Callable):
         self.kind = kind
-        self.trade = TeacherTrade(levels, replace(rules, nifty_room="on" if kind == ROOM else "off"), received_at,
-                                  expiry=expiry, underlying="NIFTY")
+        rules = replace(rules, nifty_room="off" if kind == T1 else "on", close_t1=None if kind == WIDE else rules.close_t1)
+        self.trade = TeacherTrade(levels, rules, received_at, expiry=expiry, underlying="NIFTY")
         self.trade.movement = movement
         self.last_bid: Optional[Decimal] = None
         self.leave_at: Optional[datetime] = None           # the teacher's exit came after the real sale
