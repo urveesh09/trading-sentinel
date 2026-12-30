@@ -152,7 +152,7 @@ def test_it_is_replayed_and_told_beside_the_others(tmp_path, quiet, paper, strat
     assert json.loads((dc.OUT / f"{T0.date()}.json").read_text(encoding="utf-8")) == res
     text, net = dc.message(res, []), tr.money(D(p["net"]))
     assert f"🧪 Start_I_Sensex_NonExpiry on paper (no real money): 1 trade, 0 won, {net}." in text
-    assert "left out" not in text and text.count("• SENSEX 79000 PE") == 2
+    assert "left out" not in text and text.count("• SENSEX 79000 PE") == 3
 
 
 def test_a_rise_is_held_for_ten_minutes(tmp_path, quiet, paper, monkeypatch):  # noqa: F811
@@ -205,7 +205,7 @@ def test_since_it_began_beside_the_live_rules(tmp_path, quiet, paper):  # noqa: 
     assert (f"Since 17 Dec (2 days): 2 trades, 1 won, {m(900 + D(p['net']))}, without its best day {m(p['net'])}. "
             f"Start_I_Sensex_Expiry's rules on the same days: {m(2 * D(res['paper']['net']))}.") in text
     line = [x for x in dc.message(res, earlier[1:]).splitlines() if "without its best day" in x]
-    assert not line
+    assert len(line) == 1 and "Start_I_Sensex_NonExpiry's rules" in line[0]        # (Start_I_Sensex_NonExpiry_30's own)
 
 
 def test_a_failure_costs_only_its_own_run(tmp_path, quiet, paper, monkeypatch, capsys):  # noqa: F811
@@ -229,8 +229,8 @@ def test_errors_of_the_run_are_told(tmp_path, quiet, paper):  # noqa: F811
 
 
 def test_the_others_are_as_they_were():
-    assert list(sx.NAMES) == [sx.MAIN, sx.SHADOW, NEW] and sx.NAMES[NEW] == "Start_I_Sensex_NonExpiry"
+    assert list(sx.NAMES) == [sx.MAIN, sx.SHADOW, NEW, sx.NON_EXPIRY_30] and sx.NAMES[NEW] == "Start_I_Sensex_NonExpiry"
     assert sx.trader_class(NEW, tr.Trader).__mro__[1].__name__ == sx.trader_class(sx.MAIN, tr.Trader).__name__ == "SecondTrader"
-    assert "new_call" not in vars(sx.trader_class(sx.MAIN, tr.Trader)) and (sx.DEAR, sx.HOLD) == (250, timedelta(minutes=10))
+    assert "new_call" not in vars(sx.trader_class(sx.MAIN, tr.Trader)) and (sx.DEAR, sx.HOLD[NEW], sx.KEEP[NEW]) == (250, timedelta(minutes=10), 0)
     a, b = held(sx.MAIN), held(None)
     assert (a.lock_at, a.guard_arm) == (b.lock_at, b.guard_arm)

@@ -1,3 +1,19 @@
+## Teacher Execution Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
+
+Problem. Start_I_Sensex_NonExpiry sells ten minutes after a trade is in good profit. About a third of the teacher's SENSEX calls run 60 points or more, and most of that comes later. No fact known before a call sorts these out, so the change is in the hold.
+
+Decision (owner, 30 December, morning). Build it and put it in Production at once, on paper. It is a run of its own and not merged: Start_I_Sensex_Expiry trades real money, and Start_I_Sensex_NonExpiry is being judged with fixed numbers and buys the same calls, so the two together show what the longer hold alone does.
+
+Files. teacher_sensex_rules (NON_EXPIRY_30, HOLD, KEEP, HeldTrade._keep), teacher_daycheck (the run "non_expiry_30", _non_expiry), tests/test_teacher_sensex_non_expiry_30.py (new), four expectations in two test files. No table, no setting, no change in the trader, the reader or any order. Base ce0c125a, branch claude/teacher-near-target.
+
+Acceptance. The build trades like the tested rule on the recorded days; Start_I_Sensex_NonExpiry and all other results stay the same; nothing runs on a SENSEX expiry day; a failure costs only its own run; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, no restart: only the evening check uses these files. Rollback: revert the merge and pull.
+
+Limits. One more replay in the evening check. All days had been seen when the rule was chosen; two trades make more than its whole profit since September.
+
+Next. Judge both runs once after 25 trades. Do not change their numbers before.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry on paper | 30 December 2026
 
 Problem. On days that are not its expiry SENSEX has earned nothing since 10 September, so it is on paper there. The teacher's calls on these days are right less often (62% against 70 to 79% elsewhere) and the first target is small against his stop. The owner asked for a way to vet the losing calls, and then for a shadow that runs on these days only.
@@ -34,7 +50,7 @@ Rollout and way back. With the slice below. TE_PARTNER_BUYS=off in Production's 
 
 Limits. The stop order is a day order: after the close there is none, and a position kept overnight has none on the next day (the group is told at 15:15). The teacher's later words on the SL are told and not carried out. A stop order the partner cancels is not placed again. A limit stop can be passed by a jump; the group is told when it was reached and is not sold. No order was ever sent from here for the partner, so whether Zerodha takes one from our address is not known.
 
-Status 29 December, night: built and tested in Dev, committed locally, not pushed, not in Production. All 1,772 Teacher tests pass (2 skipped as before). 86 deliberate breaks: 81 caught at once, 5 by tests added for them. 1,200 random partner days on the final code without a fault. The 20 trades of 23, 24 and 28 December are Production's. Found on the way: a refusal of the stop order for another reason with the words "trigger price" would have sold the lot; now only a price at the SL counts, or Zerodha's own words when there is no price. Read-only check with TE_PARTNER_BUYS=trial: partner ready.
+Status 29 December, 22:15: released (PR 178, Production 65d9e81e); Teacher Trader restarted with nothing open, the reader and the containers untouched; the start message and the read-only check say what they should (partner ready). All 1,772 Teacher tests pass (2 skipped as before). 86 deliberate breaks: 81 caught at once, 5 by tests added for them. 1,200 random partner days on the final code without a fault. The 20 trades of 23, 24 and 28 December are Production's. Found on the way: a refusal of the stop order for another reason with the words "trigger price" would have sold the lot; now only a price at the SL counts, or Zerodha's own words when there is no price. Read-only check with TE_PARTNER_BUYS=trial: partner ready.
 
 The partner's Kite app is in the owner's developer account and the family rule should hold (system guide, 21 October), so the owner's registered address should serve both. How the partner sells, from their own orders: 1,022 stop orders became the sale (682 at a limit, 340 at the market); a stop order cancelled first and then sold directly went through 6 of 6 times; a direct sale beside a waiting stop order was refused 6 of 6 times. The buy message says so.
 
@@ -58,9 +74,9 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing ope
 
 Limits. NRML is not squared off by Zerodha at the close. A buy the partner makes by hand in the very second or two in which ours leaves is not seen in time: they can end up with both.
 
-Status 29 December, night: built and tested in Dev, not pushed, not in Production. All 1,668 Teacher tests pass (164 new; 2 skipped as before); 50 deliberate breaks, 1,840 random partner days, three recorded days with the very trades of Production (20). No real order was sent for the partner, so whether Zerodha takes one from our address is not known. Reading their account found that Zerodha's `cash` leaves out money paid in during the day; corrected for the partner (free_money), left as it is for our own account.
+Status 29 December, 22:15: released with the slice above (PR 178, Production 65d9e81e). All 1,668 Teacher tests pass (164 new; 2 skipped as before); 50 deliberate breaks, 1,840 random partner days, three recorded days with the very trades of Production (20). No real order was sent for the partner, so whether Zerodha takes one from our address is not known. Reading their account found that Zerodha's `cash` leaves out money paid in during the day; corrected for the partner (free_money), left as it is for our own account.
 
-Next. The owner's word on the release; SENSEX_EXPIRY_ONLY_FROM becomes the first day it runs if that is after 30 December; trial, then on; the owner decides whether our own account should count money paid in during the day.
+Next. The owner decides whether our own account should count money paid in during the day.
 
 ## Teacher Execution SENSEX with real money again | 29 December 2026
 
