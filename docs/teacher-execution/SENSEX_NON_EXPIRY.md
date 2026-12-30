@@ -26,3 +26,16 @@ So on recent days it loses less by trading less; it has not shown a profit. It s
 ## When it is judged
 
 Once, after 25 of its trades on new days. It passes only if, with buys 0.8 points worse, it is above zero, above zero without its best day, and above the live rules on the same days (the run "paper"). The three numbers (250, ten minutes, the start of the lock) are not changed before that. Passing makes it a candidate for real money; the owner decides.
+
+## Start_I_Sensex_NonExpiry_30 (30 December 2026, paper only)
+
+The same calls, bought and left out alike, with a longer hold. From the same moment (80% of the way to the first target, at most 20 points) the trade is held for thirty minutes. Until then the stop is the higher of the buy plus costs and the buy plus a quarter of the best gain, and it never falls. A run of its own in the evening check (teacher_sensex_rules.NON_EXPIRY_30).
+
+| Trader's own code | Trades | Thirty minutes | Ten minutes |
+|---|---|---|---|
+| Before 10 September (open interest not known) | 16 | +21,754 | +16,655 |
+| Since 10 September | 19 | +8,111 | +694 |
+
+Not proven: all days had been seen when it was chosen, and two trades make more than its whole profit since September. Every hold from 20 to 60 minutes was above zero in the study.
+
+Judged once, after 25 trades on new days. It passes only if, with buys 0.8 points worse, it is above zero, above zero without its best day, and above Start_I_Sensex_NonExpiry on the same days. Its two numbers (thirty minutes, a quarter) are not changed before that. The owner decides about real money.

@@ -1,3 +1,10 @@
+## Teacher Execution Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
+
+- **What it is.** The fourth SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY_30), on paper only, in the evening check on days that are not a SENSEX expiry. The live trader does not know it.
+- **The rule.** Start_I_Sensex_NonExpiry with a longer hold: the same calls are bought and left out. From the moment at which the lock would start it holds for thirty minutes (HOLD), and the stop is the higher of the buy plus costs and the buy plus a quarter of the best gain (KEEP); it never falls. Then the trade is sold.
+- **Evening check.** The day's file has it as non_expiry_30. The message tells its trades and, since it began, its sum, the sum without its best day, and what Start_I_Sensex_NonExpiry made on the same days. A failure costs only its own run.
+- **Judgement.** Once, after 25 trades, beside Start_I_Sensex_NonExpiry: teacher-execution/SENSEX_NON_EXPIRY.md.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry on paper | 30 December 2026
 
 - **What it is.** The third SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY), on paper only. The evening check runs it on days on which no SENSEX option of the recorder's list expires. The live trader does not know it.

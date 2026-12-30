@@ -7,8 +7,8 @@ what the time and the orders at Zerodha cost.
 
 An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER; from 30 Dec 2026 on days that are not its expiry) is
 not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
-strategy and by its shadow (teacher_sensex_rules.py), both on paper. On days that are not a SENSEX expiry once more, by
-Start_I_Sensex_NonExpiry, on paper too.
+strategy and by its shadow (teacher_sensex_rules.py), both on paper. On days that are not a SENSEX expiry twice more, by
+Start_I_Sensex_NonExpiry and by Start_I_Sensex_NonExpiry_30 (the same calls, held longer), on paper too.
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
 1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE).
@@ -407,12 +407,18 @@ def paper_lines(res: dict, earlier: list) -> list:
 
 
 def non_expiry_lines(res: dict, earlier: list) -> list:
-    """Start_I_Sensex_NonExpiry on paper: the day, the calls it left out, and since it began beside what the live
-    trader's own rules for such days (the run "paper") made on the same days."""
-    p = res.get("non_expiry")
+    """The two runs for days that are not a SENSEX expiry: Start_I_Sensex_NonExpiry beside the live trader's own rules for
+    such days (the run "paper"), and Start_I_Sensex_NonExpiry_30, which holds the same calls longer, beside it."""
+    return (_non_expiry(res, earlier, "non_expiry", sx.NON_EXPIRY, "paper", sx.MAIN, SENSEX_NAME)
+            + _non_expiry(res, earlier, "non_expiry_30", sx.NON_EXPIRY_30, "non_expiry", sx.NON_EXPIRY, sx.NAMES[sx.NON_EXPIRY]))
+
+
+def _non_expiry(res: dict, earlier: list, key: str, rule: str, beside: str, its_rule: str, its_name: str) -> list:
+    """One of them: the day, the calls it left out, and since it began beside the other run on the same days."""
+    p = res.get(key)
     if p is None:
         return []
-    name = sx.NAMES[sx.NON_EXPIRY]
+    name = sx.NAMES[rule]
     if "failed" in p:
         return [f"🧪 {name} on paper: today's result could not be made ({p['failed']})."]
     won = lambda rows: sum(Decimal(x["net"] or 0) > 0 for x in rows)
@@ -421,17 +427,16 @@ def non_expiry_lines(res: dict, earlier: list) -> list:
     lines = [f"🧪 {name} on paper (no real money): " + (f"{count(rows)}, {money(Decimal(p['net']))}." if rows else "no trades today.")]
     lines += [f"• {x['what']}, {x['lots']} lot{'s' if x['lots'] != 1 else ''}: {money(Decimal(x['net'] or 0))}." for x in rows]
     skipped = [f"{why.count(w)} {w}" for w in (sx.TOO_DEAR, sx.TURNED) if w in why]
-    if skipped:
+    if skipped and rule == sx.NON_EXPIRY:     # (the other one leaves out the same calls)
         lines.append(f"Calls it left out: {', '.join(skipped)}.")
-    both = lambda e: all("trades" in e.get(k, {}) and e[k].get("rule") == rule
-                         for k, rule in (("non_expiry", sx.NON_EXPIRY), ("paper", sx.MAIN)))
+    both = lambda e: all("trades" in e.get(k, {}) and e[k].get("rule") == r for k, r in ((key, rule), (beside, its_rule)))
     before = [e for e in earlier if both(e)]
     if before and both(res):
         days = [*before, res]
-        nets, usual = ([Decimal(e[k]["net"]) for e in days] for k in ("non_expiry", "paper"))
+        nets, usual = ([Decimal(e[k]["net"]) for e in days] for k in (key, beside))
         lines.append(f"Since {min(date.fromisoformat(e['day']) for e in before):%d %b} ({len(days)} days): "
-                     f"{count([x for e in days for x in e['non_expiry']['trades']])}, {money(sum(nets, Decimal(0)))}, without its "
-                     f"best day {money(sum(nets, Decimal(0)) - max(nets))}. {SENSEX_NAME}'s rules on the same days: "
+                     f"{count([x for e in days for x in e[key]['trades']])}, {money(sum(nets, Decimal(0)))}, without its "
+                     f"best day {money(sum(nets, Decimal(0)) - max(nets))}. {its_name}'s rules on the same days: "
                      f"{money(sum(usual, Decimal(0)))}.")
     if p["trouble"]:
         lines.append(f"⚠️ This paper run had {len(p['trouble'])} errors: treat its numbers with care.")
@@ -567,7 +572,7 @@ def check_day(d: Day, folder: Path) -> dict:
     if "SENSEX" in rules.paper_only or rules.sensex_second:       # (on every day, beside the real trades too)
         res["paper"], res["shadow"] = (sensex_run(d, folder, name) for name in (sx.MAIN, sx.SHADOW))
         if not sensex_expires(folder, d.day):
-            res["non_expiry"] = sensex_run(d, folder, sx.NON_EXPIRY)
+            res["non_expiry"], res["non_expiry_30"] = (sensex_run(d, folder, name) for name in (sx.NON_EXPIRY, sx.NON_EXPIRY_30))
     res["seconds"] = round(_time.monotonic() - began)
     save(res)
     return res

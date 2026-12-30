@@ -3032,7 +3032,7 @@ Related tests: `python-engine/tests/test_teacher_calendar.py`
 
 Teacher Execution: each evening, the day's real trades beside a replay of the same day. The replay is the trader itself (teacher_trader.Trader in paper mode, the same strategy and settings) fed with the day's recorded messages at the time they really arrived, the owner's button presses, and the tick recorder's prices. It buys at the ask and sells at the bid of the moment it decides. The difference to the real prices is what the time and the orders at Zerodha cost. An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER; from 30 Dec 2026 on days that are not its expiry) is not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each ti
 
-Top-level declarations: `read_only` (line 71), `Day` (line 79), `load_day` (line 90), `archive_ready` (line 139), `records` (line 146), `ListedOptions` (line 165), `Feed` (line 188), `SilentBot` (line 200), `day_rules` (line 214), `replay` (line 219), `compare` (line 330), `paper_result` (line 367), `paper_lines` (line 374), `non_expiry_lines` (line 409), `beside_lines` (line 441), `extra_lines` (line 471), `like_for_like` (line 497), `message` (line 505), `results` (line 541), `check_day` (line 549), `sensex_expires` (line 576), `sensex_run` (line 582), `save` (line 594), `busy` (line 602), `run` (line 606), `tell` (line 645), `quiet_priority` (line 659), `main` (line 668)
+Top-level declarations: `read_only` (line 71), `Day` (line 79), `load_day` (line 90), `archive_ready` (line 139), `records` (line 146), `ListedOptions` (line 165), `Feed` (line 188), `SilentBot` (line 200), `day_rules` (line 214), `replay` (line 219), `compare` (line 330), `paper_result` (line 367), `paper_lines` (line 374), `non_expiry_lines` (line 409), `_non_expiry` (line 416), `beside_lines` (line 446), `extra_lines` (line 476), `like_for_like` (line 502), `message` (line 510), `results` (line 546), `check_day` (line 554), `sensex_expires` (line 581), `sensex_run` (line 587), `save` (line 599), `busy` (line 607), `run` (line 611), `tell` (line 650), `quiet_priority` (line 664), `main` (line 673)
 
 Engine dependencies: `teacher_calendar`, `teacher_extra`, `teacher_kite`, `teacher_oi`, `teacher_trade`, `teacher_trader`, `teacher_userclient`
 
@@ -3106,7 +3106,7 @@ Related tests: `python-engine/tests/test_teacher_room.py`
 
 Teacher Execution: the SENSEX strategies of the evening check. ALL ON PAPER ONLY. From 30 Dec 2026 SENSEX trades real money on the option's expiry day only, by teacher_trade's TE_SENSEX_SECOND: MAIN with a later profit lock. MAIN and SHADOW (28 Dec 2026) stay on paper on every day. On expiry days MAIN shows what the later lock changes, on the others it is what the live trader would have done; SHADOW shows what the second chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them: * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the first of: twice the teacher's distance below the buy (the eme
 
-Top-level declarations: `SensexRules` (line 54), `rules_for` (line 62), `emergency` (line 68), `left_out` (line 72), `check` (line 81), `trader_class` (line 86), `trade_class` (line 133)
+Top-level declarations: `SensexRules` (line 60), `rules_for` (line 68), `emergency` (line 74), `left_out` (line 78), `check` (line 87), `trader_class` (line 92), `trade_class` (line 139)
 
 Engine dependencies: `teacher_trade`
 

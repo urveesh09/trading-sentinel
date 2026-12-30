@@ -1,3 +1,19 @@
+## Teacher Execution Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
+
+Problem. Start_I_Sensex_NonExpiry sells ten minutes after a trade is in good profit. About a third of the teacher's SENSEX calls run 60 points or more, and most of that comes later. No fact known before a call sorts these out, so the change is in the hold.
+
+Decision (owner, 30 December, morning). Build it and put it in Production at once, on paper. It is a run of its own and not merged: Start_I_Sensex_Expiry trades real money, and Start_I_Sensex_NonExpiry is being judged with fixed numbers and buys the same calls, so the two together show what the longer hold alone does.
+
+Files. teacher_sensex_rules (NON_EXPIRY_30, HOLD, KEEP, HeldTrade._keep), teacher_daycheck (the run "non_expiry_30", _non_expiry), tests/test_teacher_sensex_non_expiry_30.py (new), four expectations in two test files. No table, no setting, no change in the trader, the reader or any order. Base ce0c125a, branch claude/teacher-near-target.
+
+Acceptance. The build trades like the tested rule on the recorded days; Start_I_Sensex_NonExpiry and all other results stay the same; nothing runs on a SENSEX expiry day; a failure costs only its own run; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, no restart: only the evening check uses these files. Rollback: revert the merge and pull.
+
+Limits. One more replay in the evening check. All days had been seen when the rule was chosen; two trades make more than its whole profit since September.
+
+Next. Judge both runs once after 25 trades. Do not change their numbers before.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry on paper | 30 December 2026
 
 Problem. On days that are not its expiry SENSEX has earned nothing since 10 September, so it is on paper there. The teacher's calls on these days are right less often (62% against 70 to 79% elsewhere) and the first target is small against his stop. The owner asked for a way to vet the losing calls, and then for a shadow that runs on these days only.

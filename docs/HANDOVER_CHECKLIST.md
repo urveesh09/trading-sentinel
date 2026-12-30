@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher Start_I_Sensex_NonExpiry_30 on paper (30 Dec; teacher_sensex_rules.NON_EXPIRY_30, evening check only, not on a SENSEX expiry): built on ce0c125a. All 1,827 Teacher tests pass (2 skipped as before); 12 deliberate breaks: 11 caught at once, one by a test added for it; the unbroken copy passes. 80 recorded days through the build: the 35 trades of the tested rule, 34 sold within five seconds of it and one after six; Start_I_Sensex_NonExpiry the same on all 80 days.
+- [ ] Release on the owner's word of 30 December, morning: merge, pull in Production, no restart. First seen on 30 December, 17:30: a line that starts with "Start_I_Sensex_NonExpiry_30 on paper"; on 31 December (SENSEX expiry) none.
+- [ ] Judge Start_I_Sensex_NonExpiry_30 beside Start_I_Sensex_NonExpiry once after 25 trades. The numbers of both stay as they are until then.
 - [x] Teacher Start_I_Sensex_NonExpiry on paper (30 Dec; teacher_sensex_rules.NON_EXPIRY, only in the evening check, only on days that are not a SENSEX expiry): built in Dev on 65d9e81e. All 1,810 Teacher tests pass (38 new; 2 skipped as before); 35 deliberate breaks: 33 caught, one showed a needless line that was taken out, one by a test added for it; the unbroken copy passes. 80 recorded days through the build: the very 35 trades of the tested rule and the same calls left out.
 - [ ] Release on the owner's word of 29 December, night: merge, pull in Production, no restart. First seen on 30 December, 17:30: the evening message must have a line that starts with "Start_I_Sensex_NonExpiry on paper"; on 31 December (SENSEX expiry) none.
 - [ ] Judge Start_I_Sensex_NonExpiry once after 25 trades (docs/teacher-execution/SENSEX_NON_EXPIRY.md). Its numbers stay as they are until then.
