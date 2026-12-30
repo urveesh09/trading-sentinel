@@ -1,3 +1,15 @@
+## Teacher Execution Start_I_Sensex_Expiry with profit steps | 30 December 2026
+
+Built in Dev, not in Production. TE_SENSEX_STEPS, on by default with start_ii and start_iii; off brings the rules of 29 December back. Numbers: teacher_trade.EXPIRY_STEPS.
+
+- **Which calls.** SENSEX options that expire on the day of the call, the only ones with real money. SENSEX on other days, NIFTY, the partner's buys and all paper runs of the evening check are unchanged.
+- **Two kinds, by the price about to be paid** (TeacherTrade.choose; decided again just before a real order). Near: T1 at most 20% above the price. Far: all others.
+- **Near.** Up to three lots. Only the first stop, sold when it is touched: no second chance. From 25 points of gain (best bid) the stop holds 20% of the best gain, from 50 points 50%, from 100 points 80%, never below the buy plus costs (end reason profit_step). Zerodha's stop order moves with it.
+- **Far.** One lot, with the second chance and the later profit lock of the expiry day.
+- **No open interest exit** on either kind. The entry filters stay: the index ran without open interest, and after a given-back day only calls that open interest favours.
+- **A loss limit of their own.** Rs 3,500 a day for these trades alone, the open ones counted at their stops, inside the day's limit of Rs 5,000 for everything. Whichever leaves less decides the number of lots and how low a stop may stand (Trader._day_room). At the limit SENSEX ends for the day and NIFTY goes on (TeacherBook.steps_halted, sensex_loss_limit). After a restart it follows from the day's booked trades.
+- **Restart.** The kind is saved with the trade. A trade saved before this change has no kind and ends by the rules it was bought with.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
 
 - **What it is.** The fifth SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY_BOTH), on paper only, in the evening check on days that are not a SENSEX expiry. The live trader does not know it. It trades both classes of the teacher's SENSEX calls from one wallet, with one day limit and two slots.
@@ -23,7 +35,7 @@
 
 ## Teacher Execution buys for the partner, and SENSEX real only on its expiry day | 29 December 2026
 
-**SENSEX.** The rules are called Start_I_Sensex_Expiry (SENSEX_NAME; the owner's name). With start_ii and start_iii a SENSEX call gets a real order only when its option expires on the day of the call (SENSEX_EXPIRY_ONLY_FROM, 30 December 2026). The option's own expiry in Zerodha's instrument list decides, so a moved expiry day needs no change here; an expiry that is not known counts as paper. A call on paper gets one message, no slot, no money and no share of the day's limit, and the teacher's replies to it never ask about our other trades. The evening's two SENSEX paper runs cover both kinds of day: on the others the first of them is Start_I_Sensex_Expiry itself, on expiry days it is the same without the later lock. TE_SENSEX_PAPER=on keeps SENSEX on paper on every day, off trades it with real money on every day.
+**SENSEX.** The rules are called Start_I_Sensex_Expiry (SENSEX_NAME; the owner's name). With start_ii and start_iii a SENSEX call gets a real order only when its option expires on the day of the call (SENSEX_EXPIRY_ONLY_FROM, 30 December 2026). The option's own expiry in Zerodha's instrument list decides, so a moved expiry day needs no change here; an expiry that is not known counts as paper. A call on paper gets one message, no slot, no money and no share of the day's limit, and the teacher's replies to it never ask about our other trades. The evening's two SENSEX paper runs cover both kinds of day: on the others the first of them is Start_I_Sensex_Expiry itself, on expiry days it trades by those same rules of other days, beside the real trades with the expiry day's own. TE_SENSEX_PAPER=on keeps SENSEX on paper on every day, off trades it with real money on every day.
 
 **The partner** (teacher_partner.py, TE_PARTNER_BUYS: on unless set to trial or off, in real mode only). The teacher's calls are bought in the partner's own Zerodha account too: always one lot, NIFTY or SENSEX, with a stop order at the teacher's SL. The partner sells.
 
@@ -45,7 +57,7 @@
 
 ## Teacher Execution SENSEX with real money | 29 December 2026
 
-With start_ii and start_iii (setting TE_SENSEX_SECOND, on by default with them). SENSEX calls get real orders again from 30 December 2026 (SENSEX_REAL_FROM in teacher_trade.py; the choice goes by date, so a check of 28 or 29 December still treats them as paper). TE_SENSEX_PAPER=on puts SENSEX back on paper on every day, off trades it on every day. (Since the change above: only options that expire that day.) Start_I and TE_SENSEX_SECOND=off keep it on paper.
+With start_ii and start_iii (setting TE_SENSEX_SECOND, on by default with them). On the option's expiry day TE_SENSEX_STEPS changes these rules (first section). SENSEX calls get real orders again from 30 December 2026 (SENSEX_REAL_FROM in teacher_trade.py; the choice goes by date, so a check of 28 or 29 December still treats them as paper). TE_SENSEX_PAPER=on puts SENSEX back on paper on every day, off trades it on every day. (Since the change above: only options that expire that day.) Start_I and TE_SENSEX_SECOND=off keep it on paper.
 
 - **Lots.** Up to three (TE_SENSEX_LOTS), whatever open interest says; fewer when the day's limit, the free cash or the offers inside the buy limit do not cover them.
 - **Two stops.** The first stop is the usual one (the teacher's, 5 or 10 points higher on wide calls). Touching it does not sell: it starts a wait. The trade's own stop, and so the stop order at Zerodha, is the emergency stop from the buy on: twice the teacher's distance below the buy, on the option's expiry day 1.5 times.
@@ -54,7 +66,7 @@ With start_ii and start_iii (setting TE_SENSEX_SECOND, on by default with them).
 - **The day's limit** counts open trades for SENSEX only. At the buy, the emergency stop of this trade and the stops of all other open trades (NIFTY too) must leave the day above -5,000; more than one lot is taken only when the full emergency stop fits. Once a second the open trades are counted at the price of now: at the limit SENSEX is sold. An open NIFTY trade goes on by its own stop, and the day is stopped only when nothing else is open or the booked loss reaches the limit. NIFTY's own size, stops and entries never look at SENSEX.
 - **A stop order Zerodha refuses.** If it does not take one as far away as the emergency stop, the trade gets no second chance: the first stop sells and its order is placed there.
 - **Deleted calls.** The rule for a deleted call we hold works on every open trade, NIFTY or SENSEX, also below the first stop and during the wait: not in profit after costs, sold at once; in profit, the stop goes to the buy plus costs and there is no second chance below it. A call not bought yet ends.
-- **Evening check.** The real SENSEX trades are compared with their replay like NIFTY's. Beside them two SENSEX strategies stay on paper with their own money: "SENSEX without the later lock" (the main of 28 December) and "SENSEX shadow (Start_I)".
+- **Evening check.** The real SENSEX trades are compared with their replay like NIFTY's. Beside them two SENSEX strategies stay on paper with their own money: "Start_I_Sensex_Expiry by its rules of other days" on expiry days (the main of 28 December) and "SENSEX shadow (Start_I)".
 - **When this PC is off** the order at Zerodha is the only stop, at the emergency level; the wait and the way back at the buy need the trader.
 
 ## Teacher Execution Start_III on paper | 28 December 2026

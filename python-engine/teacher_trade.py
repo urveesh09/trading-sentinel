@@ -86,6 +86,13 @@ real money from 30 Dec 2026 (SENSEX_REAL_FROM), only for an option that expires 
     money or the offers do not cover them; no stop stands lower than that limit allows;
   * on the option's own expiry day the profit lock starts later: at 1.7 of the way to T1, or from 30 points of gain
     holding 70% of it; there the emergency stop is 1.5 times the distance and the wait 40 minutes.
+TE_SENSEX_STEPS (30 Dec 2026; on by default with TE_SENSEX_SECOND) changes the calls on the option's own expiry day once
+more (EXPIRY_STEPS; off brings the rules above back). The price about to be paid decides which of two kinds a call is:
+  * near, T1 at most 20% above the price: up to three lots, only the first stop and no second chance. From 25 points of
+    gain the stop holds 20% of the best gain, from 50 half of it, from 100 80%, never below the buy plus costs;
+  * far, all others: one lot, with the second chance and the later profit lock of the expiry day;
+  * no open interest exit on either;
+  * these trades have a loss limit of their own, Rs 3,500 a day with the open ones at their stops, inside TE_MAX_DAY_LOSS.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -210,6 +217,26 @@ EXPIRY_SECOND = SecondChance(Decimal("1.5"), timedelta(minutes=40), Decimal("1.7
 
 
 @dataclass(frozen=True)
+class ExpirySteps:
+    """TE_SENSEX_STEPS: how a SENSEX call is traded on its option's own expiry day."""
+    near: Decimal                              # T1 at most this share above the price paid: a near call, else a far one
+    steps: tuple                               # near: (points of gain, share of the best gain held from there), rising
+    near_lots: int                             # at most
+    far_lots: int
+    day_limit: Decimal                         # rupees, net of costs: the loss limit of these trades alone
+
+    def __post_init__(self):
+        rising = all(a[0] < b[0] and a[1] < b[1] for a, b in zip(self.steps, self.steps[1:]))
+        if not 0 < self.near < 1 or not self.steps or not rising or self.steps[0][0] <= 0 or self.steps[0][1] <= 0 \
+                or self.steps[-1][1] >= 1 or min(self.near_lots, self.far_lots) < 1 or self.day_limit <= 0:
+            raise ValueError("bad SENSEX expiry step settings")
+
+
+EXPIRY_STEPS = ExpirySteps(Decimal("0.20"), ((Decimal(25), Decimal("0.2")), (Decimal(50), Decimal("0.5")),
+                                             (Decimal(100), Decimal("0.8"))), 3, 1, Decimal(3500))
+
+
+@dataclass(frozen=True)
 class TradeRules:
     strategy: str = CLASSIC                    # TradeRules.from_env defaults to GSAFE_SMARTER
     second_lot: bool = True                    # gsafe_smarter: a second lot when OI favours the call
@@ -253,6 +280,7 @@ class TradeRules:
     outside_net: Decimal = Decimal(0)          # the owner's own trades of that day, counted in the limit (rounded down)
     sensex_lots: Optional[int] = None          # most lots of a SENSEX call (TE_SENSEX_LOTS); None: as any other call
     sensex_second: bool = False                # SENSEX by the rules of the second chance (TE_SENSEX_SECOND)
+    sensex_steps: bool = False                 # ... and on the option's expiry day by EXPIRY_STEPS (TE_SENSEX_STEPS)
     sensex_paper: bool = False                 # SENSEX is traded on paper only (TE_SENSEX_PAPER) ...
     sensex_real_from: Optional[date] = None    # ... until this day
     sensex_expiry_from: Optional[date] = None  # ... and from this day real only when the option expires that day
@@ -311,6 +339,8 @@ class TradeRules:
             raise ValueError(f"TE_SENSEX_LOTS must be 1..3, got {self.sensex_lots}")
         if self.sensex_second and self.strategy not in GUARDIANS:
             raise ValueError("TE_SENSEX_SECOND needs one of the strategies " + ", ".join(GUARDIANS))
+        if self.sensex_steps and not self.sensex_second:
+            raise ValueError("TE_SENSEX_STEPS needs TE_SENSEX_SECOND")
         if self.nifty_two and not self.stretch3:
             raise ValueError("two lots of a NIFTY call need the start_ii rules")
         if self.nifty_min_room is not None and self.nifty_min_room < 0:
@@ -407,6 +437,8 @@ class TradeRules:
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
         kw["sensex_second"] = kw["strategy"] in (START_II, START_III)               # the owner's choice of 29 Dec 2026
         take("TE_SENSEX_SECOND", "sensex_second", _onoff)
+        kw["sensex_steps"] = kw["sensex_second"]                                    # the owner's choice of 30 Dec 2026
+        take("TE_SENSEX_STEPS", "sensex_steps", _onoff)
         # one lot: the owner's choice of 24 Dec 2026; up to three with the second chance: of 29 Dec 2026
         kw["sensex_lots"] = (3 if kw["sensex_second"] else 1) if kw["strategy"] in GUARDIANS else None
         take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
@@ -562,8 +594,12 @@ class TeacherTrade:
         self.move: Optional[Decimal] = None          # ... as measured when the lock started
         self.guardian = rules.strategy in GUARDIANS and underlying == "SENSEX"
         self.second: Optional[SecondChance] = None   # TE_SENSEX_SECOND, by the day of the call
+        self.expiry_steps: Optional[ExpirySteps] = None      # TE_SENSEX_STEPS, on the option's own expiry day
+        self.near: Optional[bool] = None             # ... a near call or a far one; None until the buy (choose)
         if self.guardian and rules.sensex_second:
-            self.second = EXPIRY_SECOND if received_at.astimezone(IST).date() == expiry else USUAL_SECOND
+            today = received_at.astimezone(IST).date() == expiry
+            self.second = EXPIRY_SECOND if today else USUAL_SECOND
+            self.expiry_steps = EXPIRY_STEPS if today and rules.sensex_steps else None
         self.watched: Optional[Decimal] = None       # ... the first stop: touching it starts the wait, no order there
         self.touched: Optional[datetime] = None      # ... when it was touched
         own = self.second
@@ -618,7 +654,19 @@ class TeacherTrade:
         self._start(price, cost)
         return self._first_stop(price, least_stop)
 
+    def choose(self, price: Decimal) -> None:
+        """TE_SENSEX_STEPS: a near call or a far one, by the price about to be paid. Its lots and its exit follow."""
+        if self.expiry_steps is not None:
+            self.near = self.levels.targets[0] - price <= self.expiry_steps.near * price
+            self.second = None if self.near else EXPIRY_SECOND
+
+    def deepest_stop(self, price: Decimal) -> Decimal:
+        """Where a buy at this price is sold at the latest, before the day's limit."""
+        return self.emergency(price) if self.second else self.rules.initial_stop(price, self.levels.stop)
+
     def _first_stop(self, price: Decimal, least) -> list:
+        if self.near is None:                  # (a buy found at Zerodha that was never decided here)
+            self.choose(price)
         tick = self.rules.tick
         self.stop = to_tick(self.rules.initial_stop(price, self.levels.stop), tick)
         self.stop_reason = "stop" if self.stop == self.levels.stop else "stop_raised"
@@ -741,6 +789,8 @@ class TeacherTrade:
         if self.second:
             out["watched"] = None if self.watched is None else str(self.watched)
             out["touched"] = None if self.touched is None else self.touched.isoformat()
+        if self.expiry_steps:
+            out["near"] = self.near
         if self.room:
             out["move"] = None if self.move is None else str(self.move)
         if self.t1_lock:
@@ -767,6 +817,12 @@ class TeacherTrade:
         self.move = None if snap.get("move") is None else _d(snap["move"])
         self.watched = None if snap.get("watched") is None else _d(snap["watched"])
         self.touched = None if snap.get("touched") is None else datetime.fromisoformat(snap["touched"])
+        if self.expiry_steps is not None:
+            if "near" in snap:
+                self.near = snap["near"]
+                self.second = None if self.near else EXPIRY_SECOND
+            elif self.state not in (WAITING, CANCELLED):
+                self.expiry_steps = None        # bought by the rules before TE_SENSEX_STEPS: it ends by them
         for k in self._SNAP_OLD:
             setattr(self, k, None if snap.get(k) is None else _d(snap[k]))
         if self.state in (OPEN, SELLING) and (self.entry is None or self.stop is None):
@@ -868,11 +924,17 @@ class TeacherTrade:
         drop = gap * r.oi_exit_at
         if self.guardian:
             drop = min(drop, r.guard_oi_exit)
-        if self.oi_exit and bid <= e - drop and oi < 0:
+        if self.oi_exit and self.expiry_steps is None and bid <= e - drop and oi < 0:
             return self._sell("oi_exit")
         floor = self.floor
         new, why = self.stop, self.stop_reason
-        if self.peak - e >= gap * self.lock_at and self.peak > floor:
+        if self.near:
+            held = [keep for at, keep in self.expiry_steps.steps if self.peak - e >= at]
+            if held:
+                cand = max(floor, e + (self.peak - e) * held[-1])
+                if cand > new:
+                    new, why = cand, "profit_step"
+        elif self.peak - e >= gap * self.lock_at and self.peak > floor:
             cand = max(floor, self.peak - gap * r.protect_trail)
             if self.t1_lock:
                 self._follow_old(to_tick(cand, r.tick), ltp, bid)
@@ -962,6 +1024,8 @@ class TeacherBook:
         self.last_loss = False          # the latest booked result was a loss (no second lot then)
         self.peak_net = Decimal(0)      # the day's best booked result so far
         self.gave_back = False          # latched: the day fell to giveback_keep of a peak >= giveback_arm
+        self.steps_nets: dict = {}      # call key -> booked result, of the trades of TE_SENSEX_STEPS only
+        self.steps_halted = False       # latched: the trades of TE_SENSEX_STEPS reached their own loss limit
 
     @property
     def stopped_for_the_day(self) -> bool:
@@ -976,8 +1040,25 @@ class TeacherBook:
         """Stop new trades for the rest of the day (the loss limit was reached earlier)."""
         self.halted = True
 
-    def _add_result(self, net_rupees) -> None:
+    def steps_net(self) -> Decimal:
+        """The booked results of the trades with a loss limit of their own (TE_SENSEX_STEPS)."""
+        return sum(self.steps_nets.values(), Decimal(0))
+
+    def _steps_over(self, underlying: str, expires_today: bool) -> bool:
+        return self.steps_halted and underlying == "SENSEX" and expires_today
+
+    def over_for(self, trade: "TeacherTrade") -> Optional[str]:
+        """Why this trade must not buy any more today: the day's loss limit, or that of TE_SENSEX_STEPS."""
+        if self.stopped_for_the_day:
+            return "day_loss_limit"
+        return "sensex_loss_limit" if self.steps_halted and trade.expiry_steps is not None else None
+
+    def _add_result(self, net_rupees, key=None) -> None:
         net = _d(net_rupees)
+        steps = self.trades[key][1].expiry_steps if key in self.trades else None
+        if steps is not None:
+            self.steps_nets[key] = net
+            self.steps_halted = self.steps_halted or self.steps_net() <= -steps.day_limit
         self.day_net += net
         if self.counted_net <= -self.rules.max_day_loss:
             self.halted = True
@@ -995,6 +1076,8 @@ class TeacherBook:
             return None, "paper_only"
         if self.stopped_for_the_day:
             return None, "day_loss_limit"
+        if self._steps_over(underlying, received_at.astimezone(IST).date() == expiry):
+            return None, "sensex_loss_limit"
         live = [(c, t) for c, t in self.trades.values() if t.state in ACTIVE]
         if any(c == contract for c, _ in live):
             return None, "already_in_this_option"
@@ -1016,6 +1099,8 @@ class TeacherBook:
             return None, "paper_only"
         if self.stopped_for_the_day:
             return None, "day_loss_limit"
+        if self._steps_over(underlying, received_at.astimezone(IST).date() == expiry):
+            return None, "sensex_loss_limit"
         old = self.trades[old_key][1] if old_key in self.trades else None
         if old is None or old.state != WAITING:
             return None, "not_waiting"
@@ -1039,7 +1124,7 @@ class TeacherBook:
         self.trades[key] = (contract, trade)
         if net_rupees is not None:
             self.recorded.add(key)
-            self._add_result(net_rupees)
+            self._add_result(net_rupees, key)
 
     def reopen(self, key, net_rupees) -> None:
         """A closed trade holds again (a buy order filled after it closed): its result is taken
@@ -1047,6 +1132,7 @@ class TeacherBook:
         if key not in self.recorded:
             raise ValueError("no recorded result to take back")
         self.recorded.discard(key)
+        self.steps_nets.pop(key, None)
         self.day_net -= _d(net_rupees)
 
     def record_result(self, key, net_rupees) -> list:
@@ -1057,17 +1143,17 @@ class TeacherBook:
         if key in self.recorded:
             raise ValueError("result already recorded")
         self.recorded.add(key)
-        self._add_result(net_rupees)
+        self._add_result(net_rupees, key)
         return self.cancel_waiting()
 
     def cancel_waiting(self) -> list:
         """Once stopped for the day, cancel every entry still waiting to buy (also the ones
-        put back after a restart); returns [(key, actions)] for those."""
-        if not self.stopped_for_the_day:
-            return []
+        put back after a restart); returns [(key, actions)] for those. Once only the trades of
+        TE_SENSEX_STEPS are at their own limit, only theirs."""
         out = []
         for k, (_, trade) in self.trades.items():
-            acts = trade.stop_waiting("day_loss_limit")
+            why = self.over_for(trade)
+            acts = trade.stop_waiting(why) if why else []
             if acts:
                 out.append((k, acts))
         return out

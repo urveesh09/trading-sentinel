@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher Start_I_Sensex_Expiry with profit steps (30 Dec, the owner's word: the main SENSEX expiry strategy in Dev, Production later; TE_SENSEX_STEPS, on by default): built on f354b503. All 1,955 Teacher tests pass (73 new; 2 skipped as before); 47 deliberate breaks caught, 7 of them by tests added for them. 348 of 350 study trades end the same in the built code, two differ by rounding.
+- [ ] Release on the owner's word only: merge, pull in Production, restart the Teacher Trader with nothing open and the market closed. The start message must say "profit steps +25 keeps 20%". Way back: TE_SENSEX_STEPS=off and a restart.
+- [ ] After each SENSEX expiry day compare it with the rules of 29 December; judge after five and ten new days. No number changes before.
 - [x] Teacher partner buys directly at the teacher's price (30 Dec, the owner's word of 09:37): every call is watched for them on its own, no wait for our buy and none of our filters. Built on b6ffc735. All 1,882 Teacher tests pass (2 skipped as before; one stopwatch test missed its time beside five other runs and passes alone, 3 of 3). 11 deliberate breaks: 8 caught at once, 3 by tests added for them; the unbroken copy passes.
 - [ ] Release at once: merge, pull in Production, restart the Teacher Trader with nothing open of ours. The start message must say "as soon as the price is in the teacher's range".
 - [ ] Ask the owner: must the partner's buys go on once our own day is stopped by its loss limit? Until then they stop too.
