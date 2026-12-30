@@ -143,7 +143,7 @@ def test_a_call_expiring_today_is_bought_with_the_expiry_days_exits(tmp_path, ru
         await w.poll()
         await price(w, 98, STOKEN)
         lv = w.live(1)
-        assert lv.trade.state == OPEN and lv.held > 0 and lv.trade.second is EXPIRY_SECOND
+        assert lv.trade.state == OPEN and lv.held > 0 and lv.trade.near and lv.trade.second is None       # (T1 is near: TE_SENSEX_STEPS)
         assert not any("on paper only" in x for x in w.texts())
         assert not w.fake or [o["side"] for o in w.fake.placed] == ["BUY", "SELL"]     # the buy and its stop order
     run(go())
@@ -255,5 +255,5 @@ def test_the_evening_check_follows_the_same_rule_and_keeps_both_paper_runs(tmp_p
     assert bool(in_replay) == real and res["trouble"] == []
     assert len(res["paper"]["trades"]) == len(res["shadow"]["trades"]) == 1
     text = dc.message(res, [])
-    name = "Start_I_Sensex_Expiry" + (" without its later lock" if real else "")      # (no later lock on the other days anyway)
+    name = "Start_I_Sensex_Expiry" + (" by its rules of other days" if real else "")      # (no later lock on the other days anyway)
     assert f"🧪 {name} on paper (no real money): 1 trade" in text and "SENSEX shadow (Start_I) on paper" in text

@@ -1,6 +1,14 @@
 ## Teacher Execution | Closer NIFTY lock when the first target is close | 30 December 2026
 
-Branch claude/teacher-close-lock on f354b503, Dev only. When T1 is less than 7 points above our price, the stop follows the best bid after T1 by at most that distance until 20 points are gained; then the roomier lock as before (TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii). Open interest and a 60 second rule were tried for it and are not in the code. See the system guide and the active plan.
+Branch claude/teacher-close-lock, on top of PR 184, for Production the same evening on the owner's word. When T1 is less than 7 points above our price, the stop follows the best bid after T1 by at most that distance until 20 points are gained; then the roomier lock as before (TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii). Open interest and a 60 second rule were tried for it and are not in the code. The strategy with the lock before runs on paper beside it in the evening check (Start_II_Old_Lock); Start_III stays on paper too. TE_CLOSE_T1_LOCK=off and a restart is the way back. See the system guide and the active plan.
+
+## Teacher Execution | SENSEX expiry days: two rules against big losses | 30 December 2026
+
+Branch claude/teacher-near-target, for Production the same evening on the owner's word. On top of the profit steps below: a near call after more than three SENSEX calls that day with its first stop more than 28 points away is one lot; a near call that was 30 points down is sold when it is back at the buy price. No new setting; TE_SENSEX_STEPS=off is the way back for both. See the system guide and the active plan.
+
+## Teacher Execution | SENSEX expiry days by profit steps | 30 December 2026
+
+Branch claude/teacher-near-target on f354b503, Dev only. Start_I_Sensex_Expiry now trades near calls (T1 at most 20% above the price) with up to three lots, the first stop and profit steps at 25, 50 and 100 points; far calls with one lot and the second chance; no open interest exit; a loss limit of its own of Rs 3,500 a day. TE_SENSEX_STEPS=off is the way back. See the system guide and the active plan.
 
 ## Teacher Execution | The partner buys directly at the teacher's price | 30 December 2026
 

@@ -12,7 +12,9 @@ paper too: by Start_I_Sensex_NonExpiry, by Start_I_Sensex_NonExpiry_30 (the same
 Start_I_Sensex_NonExpiry_Both (those calls the same way, and the ones it leaves out once they have proved themselves).
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
-1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE).
+1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE). From 31 Dec 2026 on the
+strategy as it was before the close-T1 lock (TE_CLOSE_T1_LOCK) does so too, in a replay of its own: Start_II_Old_Lock. Which
+lock a day was traded with is read from the trader's own start message, so an earlier day is replayed with the lock it had.
 
 While Start_I trades with real money, its replay from 28 Dec 2026 on also keeps its extra NIFTY lot on paper beside
 its trades (teacher_extra.py). It changes nothing in the replay, and no real order knows about it.
@@ -66,6 +68,8 @@ PRESS = re.compile(r"^button ([xkcod]) pressed by (.+) \(Telegram id \d+\)$")
 SAME_EXIT_SEC = 30                            # exits further apart than this went differently, not slower
 BESIDE = {START_II: START_III, START_III: START_II}       # the one strategy on paper beside the real one
 NAMES = {START_II: "Start_II", START_III: "Start_III"}    # what the owner calls them
+OLD_LOCK = "_old_lock"                        # the same strategy without the close-T1 lock, as it was until 30 Dec 2026
+NAMES |= {k + OLD_LOCK: v + "_Old_Lock" for k, v in NAMES.items()}
 EXTRA_OF = (SENSEX_GUARDIAN,)                 # only Start_I has the paper extra lot (teacher_extra.py)
 EXTRA_FROM = date(2026, 12, 28)               # the extra lot's paper trial starts here (the owner's choice of 25 Dec 2026)
 
@@ -87,6 +91,7 @@ class Day:
     presses: list                             # (time, button, call id)
     trades: list                              # the real trades of the day (tt_trades rows)
     sales: dict                               # call id -> how its sale went (tt_sales)
+    close_t1: Optional[bool] = None           # was the close-T1 lock on? None: as the settings say
 
 
 def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB,
@@ -109,11 +114,11 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
     if not any(time(9, 15) <= at.time() < time(15, 30) for at, _, _ in today) and not trades:
         return None
     first = min([datetime.fromisoformat(t["received_at"]) for t in trades] or [datetime.combine(day, time(15), IST)])
-    strategy = None
+    strategy = close_t1 = None
     for at, _, text in lines:                 # the last start before the day's first trade
         m = re.search(r"Strategy (\w+):", text) if "Trader started in" in text else None
         if m and (strategy is None or at <= first):
-            strategy = m[1]
+            strategy, close_t1 = m[1], tr.CLOSER in text
     if strategy is None:
         raise ValueError(f"no trader start found in the log for {day}")
     cash = next((Decimal(m[1]) for _, _, text in today if (m := re.search(r"^prebuy .* free=([\d.]+)$", text))),
@@ -135,7 +140,7 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
                                                                   (day - timedelta(days=1)).isoformat()))]
     events = [e for e in events if e.receipt_time.astimezone(IST).date() == day
               and time(8, 55) <= e.receipt_time.astimezone(IST).time() < time(15, 35)]
-    return Day(day, channel_id, strategy, cash, events, presses, trades, sales)
+    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1)
 
 
 def archive_ready(folder: Path) -> bool:
@@ -215,7 +220,8 @@ class SilentBot:
 
 def day_rules(d: Day, setting=tt.read_setting) -> TradeRules:
     """The settings the trader had, whatever it traded with."""
-    return TradeRules.from_env(lambda name: d.strategy if name == "TE_STRATEGY" else setting(name))
+    known = {"TE_STRATEGY": d.strategy} | ({} if d.close_t1 is None else {"TE_CLOSE_T1_LOCK": "on" if d.close_t1 else "off"})
+    return TradeRules.from_env(lambda name: known[name] if name in known else setting(name))
 
 
 async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks=None, paper_side: bool = False,
@@ -384,7 +390,7 @@ def paper_lines(res: dict, earlier: list) -> list:
             continue
         name = sx.NAMES.get(p.get("rule"), "SENSEX")
         if p.get("rule") == sx.MAIN and not any(x.get("expiry", res["day"]) == res["day"] for x in p.get("trades", ())):
-            name = SENSEX_NAME                # (the later lock is for expiry days only: today these are its own rules)
+            name = SENSEX_NAME                # (today these are its own rules: the others are for expiry days only)
         if "failed" in p:
             lines.append(f"🧪 {name} on paper: today's result could not be made ({p['failed']}).")
             continue
@@ -402,7 +408,7 @@ def paper_lines(res: dict, earlier: list) -> list:
         if before and all("trades" in res.get(k, {}) for k in ("paper", "shadow")):
             days = [e[key] for e in before] + [p]
             since = min(date.fromisoformat(e["day"]) for e in before)
-            lines.append(f"Since {since:%d %b}{', expiry days without the later lock' if key == 'paper' else ''}: {count([x for e in days for x in e['trades']])}, "
+            lines.append(f"Since {since:%d %b}{', expiry days by the rules of other days' if key == 'paper' else ''}: {count([x for e in days for x in e['trades']])}, "
                          f"{money(sum((Decimal(e['net']) for e in days), Decimal(0)))}, "
                          f"worst day {money(min(Decimal(e['net']) for e in days))}.")
         if p["trouble"]:
@@ -455,24 +461,24 @@ def _non_expiry(res: dict, earlier: list, key: str, rule: str, beside: str, its_
     return lines
 
 
-def beside_lines(res: dict, earlier: list) -> list:
-    """The strategy on paper beside the real one, both at the replay's prices: the day, and since the two run together
-    with each one's worst day."""
-    p = res.get("beside")
+def beside_lines(res: dict, earlier: list, key: str = "beside") -> list:
+    """A strategy on paper beside the real one, both at the replay's prices: the day, and since the two run together
+    with each one's worst day. key: "beside" (BESIDE) or "old_lock" (the real one's own rules with the lock before)."""
+    p = res.get(key)
     if p is None:
         return []
     name, real = NAMES[p["strategy"]], NAMES[res["strategy"]]
     if "failed" in p:
         return [f"🧪 {name} on paper: today's result could not be made ({p['failed']})."]
-    both = lambda rs: ([Decimal(r["beside"]["net"]) for r in rs], [Decimal(r["replay_net"]) for r in rs])
+    both = lambda rs: ([Decimal(r[key]["net"]) for r in rs], [Decimal(r["replay_net"]) for r in rs])
     text = lambda how, rs: "{} {}, {} {}".format(*(x for n, v in zip((name, real), both(rs)) for x in (n, money(how(v)))))
     rows = p["trades"]
     lots = f" (lots {', '.join(str(x['lots']) for x in rows)})" if rows else ""
     nifty = "NIFTY " if all(x["what"].startswith("NIFTY") for x in rows) else ""     # (SENSEX trades by the same rules)
     lines = [f"🧪 {name} on paper (no real money): {len(rows)} {nifty}trade{'s' if len(rows) != 1 else ''}{lots}, "
              f"{sum(Decimal(x['net'] or 0) > 0 for x in rows)} won. {text(sum, [res])} at the same prices."]
-    before = [e for e in earlier if e["strategy"] == res["strategy"] and "trades" in e.get("beside", {})
-              and e["beside"]["strategy"] == p["strategy"]]
+    before = [e for e in earlier if e["strategy"] == res["strategy"] and "trades" in e.get(key, {})
+              and e[key]["strategy"] == p["strategy"]]
     if before:
         every = [*before, res]
         lines.append(f"Since {min(date.fromisoformat(e['day']) for e in before):%d %b} ({len(every)} days): "
@@ -550,8 +556,8 @@ def message(res: dict, earlier: list) -> str:
             lines.append(f"Since {since:%d %b}: {every['trades']} like-for-like trades, {costs(every)}.")
     if res["trouble"]:
         lines.append(f"⚠️ The replay had {len(res['trouble'])} errors: treat its numbers with care.")
-    return "\n".join(lines + beside_lines(res, earlier) + paper_lines(res, earlier) + non_expiry_lines(res, earlier)
-                     + extra_lines(res, earlier))
+    return "\n".join(lines + beside_lines(res, earlier, "old_lock") + beside_lines(res, earlier) + paper_lines(res, earlier)
+                     + non_expiry_lines(res, earlier) + extra_lines(res, earlier))
 
 
 # =============================================================================== running
@@ -570,14 +576,9 @@ def check_day(d: Day, folder: Path) -> dict:
         res = compare(d, asyncio.run(replay(d, folder, Path(tmp), extra=extra)))
     other = BESIDE.get(d.strategy)
     if other:                                 # it trades the same calls on paper
-        try:                                  # (a failure here never costs the day its real comparison)
-            with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-                res["beside"] = paper_result(asyncio.run(replay(
-                    dataclasses.replace(d, strategy=other), folder, Path(tmp))))
-        except Exception as exc:              # noqa: BLE001
-            print(f"{d.day}: the paper run of {NAMES[other]} failed: {type(exc).__name__}: {exc}", flush=True)
-            res["beside"] = {"failed": type(exc).__name__}
-        res["beside"]["strategy"] = other
+        res["beside"] = beside_run(dataclasses.replace(d, strategy=other), folder, other)
+        if day_rules(d).close_t1 is not None:           # ... and so does the strategy with the lock it had before
+            res["old_lock"] = beside_run(dataclasses.replace(d, close_t1=False), folder, d.strategy + OLD_LOCK)
     if extra is not None:
         res["extra"] = extra.result()
     rules = day_rules(d).for_day(d.day)
@@ -589,6 +590,17 @@ def check_day(d: Day, folder: Path) -> dict:
     res["seconds"] = round(_time.monotonic() - began)
     save(res)
     return res
+
+
+def beside_run(d: Day, folder: Path, name: str) -> dict:
+    """The day's calls on paper with the real strategy's cash, under this name (NAMES)."""
+    try:                                      # (a failure here never costs the day its real comparison)
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            res = paper_result(asyncio.run(replay(d, folder, Path(tmp))))
+    except Exception as exc:                  # noqa: BLE001
+        print(f"{d.day}: the paper run of {NAMES[name]} failed: {type(exc).__name__}: {exc}", flush=True)
+        res = {"failed": type(exc).__name__}
+    return {**res, "strategy": name}
 
 
 def sensex_expires(folder: Path, day: date) -> bool:
