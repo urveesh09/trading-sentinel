@@ -1297,10 +1297,10 @@ class Trader:
             self.store.note_call(self.mode, call_id, str(exc)[:150])
             await self.say(f"⏭ Call {what} not traded: {exc}", call_id)
             return
+        self._partner_call(call_id, contract, levels, received, row["qualifier"] == "FRESH")     # whatever we do with it
         if not self.rules.takes(contract.underlying, contract.expiry == self.day):
             await self._on_paper(call_id, contract.label(), contract.underlying,
                                  f" except on its expiry day ({SENSEX_NAME})")
-            self._partner_alone(call_id, contract, levels, received, row["qualifier"] == "FRESH")     # for them it is real
             return
         if self.entry_segments is not None and contract.exchange not in self.entry_segments:
             self.store.note_call(self.mode, call_id, f"live entry checks not passed for {contract.exchange}")
@@ -1323,8 +1323,6 @@ class Trader:
             }.get(why, why.replace("_", " "))
             self.store.note_call(self.mode, call_id, detail)
             await self.say(f"⏭ Call {contract.label()} not traded: {detail}.", call_id)
-            if why in ("already_in_this_option", "max_open_trades"):
-                self._partner_alone(call_id, contract, levels, received, row["qualifier"] == "FRESH")
             return
         live = Live(call_id, self.day, contract, levels, trade, received, self.rules.lots * contract.lot_size)
         self.live[call_id] = live
@@ -1559,6 +1557,7 @@ class Trader:
         if self.bot is not None and mid:
             await self.bot.edit(mid, f"✏️ {said}")
         if new is not None:
+            self._partner_call(new.call_id, new.contract, new.levels, new.received_at)
             await self._announce_watch(new, "Corrected call")
             await self.unsubscribe_if_unused(live)
         return said[:190]
@@ -2373,7 +2372,6 @@ class Trader:
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
                                      least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
-            self._for_partner("bought", live)
             await self._opened(live, more, f"✅ Bought {live.instrument()} · {live.bought_qty} at {price:.2f} "
                                            f"(found at Zerodha after an unclear reply or a restart).")
         elif unseen:                          # never seen: it may still fill, so never buy again
@@ -2392,7 +2390,7 @@ class Trader:
 
     # ------------------------------------------------------------------ the partner (TE_PARTNER_BUYS)
     def _for_partner(self, what: str, *args) -> None:
-        """Tell teacher_partner.PartnerBuys (bought, passed_over, tick, heard). None of it waits: what takes time
+        """Tell teacher_partner.PartnerBuys (called, tick, heard). None of it waits: what takes time
         runs there in tasks of its own."""
         if self.partner is None:
             return
@@ -2401,15 +2399,15 @@ class Trader:
         except Exception as exc:              # noqa: BLE001 - nothing about the partner may touch our own trades
             self.log(f"partner: {what} failed: {type(exc).__name__}: {exc}")
 
-    def _partner_alone(self, call_id: str, contract: Contract, levels: CallLevels, received: datetime,
-                       fresh: bool = False) -> None:
-        """Our account passes this call over for a reason of its own (slots, money, on paper for us): the partner may
-        take it."""
+    def _partner_call(self, call_id: str, contract: Contract, levels: CallLevels, received: datetime,
+                      fresh: bool = False) -> None:
+        """A call of the teacher, for the partner: watched for them on its own, whatever our account does with it."""
         if self.partner is not None:
-            self._for_partner("passed_over", self._call_for_partner(call_id, contract, levels, received), fresh)
+            self._for_partner("called", self._call_for_partner(call_id, contract, levels, received), fresh)
 
     def _call_for_partner(self, call_id: str, contract: Contract, levels: CallLevels, received: datetime) -> Live:
-        """A waiting trade of one lot by the same entry rules. Never in self.live: no slot, no money, no order of ours."""
+        """A waiting trade of one lot, bought in the same price range. Never in self.live: no slot, no money, no order
+        of ours."""
         trade = TeacherTrade(levels, self.rules, received, expiry=contract.expiry, underlying=contract.underlying)
         return Live(call_id, self.day, contract, levels, trade, received, contract.lot_size)
 
@@ -2420,26 +2418,6 @@ class Trader:
         """... rebuilt from what kept_for_partner saved."""
         return self._call_for_partner(row["call_id"], contract_from_json(row["contract"]), levels_from_json(row["levels"]),
                                       datetime.fromisoformat(row["received"]))
-
-    def refuses_entry(self, live: Live) -> str:
-        """Why the rules would not buy this call now ("": they would), without the reasons that are only our
-        account's (slots, money, its own holdings). What _buy_now asks before it looks at the account."""
-        if self.book is None or self.book.stopped_for_the_day:
-            return "the day's loss limit is reached"
-        if self.entries_halted():
-            return "the day's result is not known"
-        if not self.rules.smarter:
-            return ""
-        q, c = self.fresh_quote(live), live.contract
-        at = q.at if q is not None else self.clock()
-        oi = self.oi_signal(live, at)
-        if self.rules.pinnacle:
-            early = oi == 0 and self.oi.early_support(self._legs(live), c.option_type, at)
-            if self.index_history.entry(c.underlying, c.option_type, at, oi, early).skip:
-                return "the index moved in its direction but open interest did not confirm it"
-        if self.book.gave_back and oi <= 0:
-            return "today gave back half its best and open interest does not favour this call"
-        return ""
 
     async def _opened(self, live: Live, more: list, text: str) -> None:
         """Just bought: place the protective stop first, then post one message for both."""
@@ -2593,7 +2571,6 @@ class Trader:
                 raise AlreadyHeld("read just before the order")
         except AlreadyHeld:
             await self._give_up(live, "account_already_holds_this_option")
-            self._partner_alone(live.call_id, live.contract, live.levels, live.received_at)
             return
         except Exception as exc:              # noqa: BLE001 - nothing was sent
             live.trade.buy_unfilled()
@@ -2652,7 +2629,6 @@ class Trader:
                 live.trade.buy_unfilled()
                 live.trade.stop_waiting("too_little_left_of_the_day_limit")
                 self.store.save(self.mode, live)
-                self._partner_alone(live.call_id, live.contract, live.levels, live.received_at)
                 await self.unsubscribe_if_unused(live)
                 return
         need = limit * qty + side_charges(live.contract.exchange, "BUY", limit * qty) + 50
@@ -2665,7 +2641,6 @@ class Trader:
             live.trade.buy_unfilled()
             live.trade.stop_waiting("not_enough_money")   # skipped quietly: the line above says why
             self.store.save(self.mode, live)
-            self._partner_alone(live.call_id, live.contract, live.levels, live.received_at)
             await self.unsubscribe_if_unused(live)
             return
         if self.entry_segments is not None:
@@ -2709,7 +2684,6 @@ class Trader:
             more = live.trade.bought(price, self.clock(), cost=self._cost(live, price),
                                      least_stop=self._least_stop(live, price, live.held))
             self.store.save(self.mode, live)
-            self._for_partner("bought", live)
             extra = f" (wallet {money(self.wallet())})" if self.mode == "paper" else ""
             if why_two:
                 extra += f" ({why_two})"

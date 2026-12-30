@@ -22,7 +22,7 @@ import teacher_trader as tr
 from teacher_trade import BUYING, CLOSED, IST, OPEN, START_II, WAITING, TradeRules
 from tests.test_teacher_deleted_call import delete
 from tests.test_teacher_sensex_paper import GO
-from tests.test_teacher_trader import (CALL, CALL2, CH, LOT, SYM, SYM2, T0, TOKEN, TOKEN2, FakeKite, TwoKite, World, _kb,  # noqa: F401
+from tests.test_teacher_trader import (CALL, CALL2, CH, LOT, SYM, SYM2, T0, OWNER_ID, TOKEN, TOKEN2, FakeKite, TwoKite, World, _kb,  # noqa: F401
                                        _never_more_sell_orders_than_held, contract, run)
 
 RULES = TradeRules.from_env({"TE_STRATEGY": START_II}.get)
@@ -156,6 +156,14 @@ async def settle(w):
     raise AssertionError("the partner's task does not end")
 
 
+async def again(w, px=98, token=TOKEN, times=1):
+    """Later prices, after the pause that follows a try which sent nothing."""
+    for _ in range(times):
+        w.t.extra += 3
+        await price(w, px, token)
+        await settle(w)
+
+
 async def buy_ours(w, px=98, mid=1, text=CALL, token=TOKEN):
     w.post(mid, text)
     await w.poll()
@@ -168,8 +176,9 @@ def row(w, mid=1):
     return None if r is None else dict(r)
 
 
-def said(w):
-    return [x.split("Partner: ", 1)[1] for x in w.texts() if "Partner: " in x]
+def said(w, watched=False):
+    """What the group reads about them. watched: with the line that a call is watched for them, as every call is."""
+    return [x.split("Partner: ", 1)[1] for x in w.texts() if "Partner: " in x and (watched or "is watched for them" not in x)]
 
 
 def buys(w):
@@ -205,7 +214,7 @@ def test_one_lot_after_ours_and_a_stop_order_at_the_teachers_sl(tmp_path):
             exchange="NFO", tradingsymbol=SYM, side="SELL", order_type="SL", quantity=65, product="NRML", trigger_price=D(80), price=D(76))
         r = row(w)
         assert (r["state"], r["qty"], r["filled"], D(r["value"]), r["limit_price"]) == ("BOUGHT", 65, 65, 98 * 65, "100.00")
-        assert (r["stop_state"], r["stop_order"], r["alone"]) == ("WORKING", w.theirs.stop()["order_id"], 0)
+        assert (r["stop_state"], r["stop_order"], r["alone"]) == ("WORKING", w.theirs.stop()["order_id"], 1)
         text, = said(w)
         assert text.startswith("bought NIFTY 26000 CE 22 Dec · 65 at ₹98.00.\n") and "Stop order at the teacher's SL ₹80.00" in text
         assert "To sell: in Orders change that stop order to Market, or cancel it first and then sell." in text
@@ -260,7 +269,8 @@ def test_sensex_on_paper_for_us_is_real_for_them(tmp_path, monkeypatch):
         w.post(1, PAPER)
         await w.poll()
         await settle(w)
-        assert list(w.trader.partner.alone) == [f"{CH}:1"] and "is watched for them all the same, one lot" in said(w)[0]
+        assert list(w.trader.partner.alone) == [f"{CH}:1"]
+        assert said(w, True) == ["SENSEX 79000 PE 24 Dec is watched for them, one lot. It is bought as soon as the price is between ₹95.00 and ₹100.00 (higher up to halfway to T1)."]
         assert not w.theirs.placed and any("SENSEX is on paper only except on its expiry day" in x for x in w.texts())
         await price(w, 98, 777)
         await settle(w)
@@ -512,10 +522,9 @@ def test_two_calls_at_once_with_a_slow_zerodha(tmp_path):
     run(go())
 
 
-@pytest.mark.parametrize("offers,px,qty,words", [(65, 98, 65, "bought"), (500, 101, 0, "outside 95.00 to 100.00"),
-                                                 (64, 98, 0, "too few units"), (500, 80, 0, "teacher's stop")])
-def test_the_price_and_the_offers_of_the_last_moment_decide(tmp_path, offers, px, qty, words):
-    """They change while the account is read for the second time."""
+@pytest.mark.parametrize("offers,px,there", [(65, 98, 1), (500, 101, 0), (64, 98, 0), (500, 80, 0)])
+def test_the_price_and_the_offers_of_the_last_moment_decide(tmp_path, offers, px, there):
+    """They change while the account is read for the second time. Nothing is sent, and the next price in the range buys."""
     w = place(tmp_path, Theirs())
 
     def look(theirs):
@@ -527,7 +536,13 @@ def test_the_price_and_the_offers_of_the_last_moment_decide(tmp_path, offers, px
     async def go():
         await buy_ours(w)
         await settle(w)
-        assert [o["quantity"] for o in buys(w)] == ([qty] if qty else []) and words in said(w)[0]
+        assert [o["quantity"] for o in buys(w)] == [65] * there and row(w)["state"] == ("BOUGHT" if there else "WATCHING")
+        assert len(said(w)) == there
+        await price(w, 98)                                           # at once: the price settles first
+        await settle(w)
+        assert len(buys(w)) == there
+        await again(w)
+        assert len(buys(w)) == 1 and row(w)["state"] == "BOUGHT"
     run(go())
 
 
@@ -542,16 +557,16 @@ def test_an_average_inside_the_limit_is_not_enough(tmp_path):
         w.t.hook = hook
         await buy_ours(w)
         await settle(w)
-        assert not w.theirs.placed and "too few units were on offer" in said(w)[0]
+        assert not w.theirs.placed and row(w)["state"] == "WATCHING" and not said(w)
     run(go())
 
 
 @pytest.mark.parametrize("why", ["closed", "deleted", "exit", "late", "ran", "fell", "stale", "thin"])
 def test_the_moment_has_passed(tmp_path, why):
-    """Something happens between our buy and theirs: nothing is sent, and the group reads why."""
+    """Something happens while their account is read: nothing is sent. Over is over and the group reads why; a price that only
+    left the range may come back."""
     w = place(tmp_path, Theirs())
-    words = dict(closed="our own trade has ended", deleted="the teacher deleted", exit="said to get out", late="too late in the day",
-                 ran="outside 95.00 to 100.00", fell="teacher's stop", stale="no fresh price", thin="too few units")[why]
+    words = dict(closed="touched the teacher's stop", deleted="the teacher deleted", exit="said to get out", late="too late in the day").get(why)
 
     async def go():
         done = []
@@ -578,23 +593,24 @@ def test_the_moment_has_passed(tmp_path, why):
         w.t.hook = hook
         await buy_ours(w)
         await settle(w)
-        assert done and not w.theirs.placed and row(w)["state"] == "NOT_BOUGHT" and words in said(w)[0]
-        assert w.t.extra < 75                                        # it gives up a minute after our order
+        assert done and not w.theirs.placed and row(w)["state"] == ("NOT_BOUGHT" if words else "WATCHING")
+        assert words in said(w)[-1] if words else not said(w)
+        await again(w)
+        assert len(buys(w)) == (words is None)
     run(go())
 
 
-def test_a_price_that_comes_back_in_time_is_taken(tmp_path):
+def test_a_price_that_comes_back_is_taken(tmp_path):
     w = place(tmp_path, Theirs())
 
     async def go():
-        async def hook(clock):
-            q = w.feed.latest[TOKEN]
-            px = D(103) if clock.extra < 20 else D(99)
-            w.feed.latest[TOKEN] = dataclasses.replace(q, ltp=px, ask=px, asks=((500, px),))
-        w.t.hook = hook
-        await buy_ours(w)
-        await settle(w)
-        assert len(buys(w)) == 1 and buys(w)[0]["price"] == 100
+        w.post(1, CALL)
+        await w.poll()
+        for px in (94, 104, 103):                                    # below the call, then more than halfway to T1
+            await again(w, px)
+        assert not w.theirs.placed and not w.theirs.reads
+        await again(w, 95)
+        assert len(buys(w)) == 1 and buys(w)[0]["price"] == 100 and len(sells(w)) == 1
     run(go())
 
 
@@ -615,6 +631,7 @@ def test_their_login(tmp_path, how):
     async def go():
         await buy_ours(w)
         await settle(w)
+        await again(w)                                               # (a refused login shows at the read, the next try logs in)
         assert len(buys(w)) == (how == "renewed") and w.live().trade.state == OPEN
         words = dict(none="has not logged in", other="another account's", refused="no longer accepts their", renewed="bought NIFTY")
         assert words[how] in said(w)[0]
@@ -751,8 +768,10 @@ def test_no_other_buy_while_one_is_unclear(tmp_path):
         assert w.trader.partner.unclear
         await buy_ours(w, mid=2, text=CALL2, token=TOKEN2)
         await settle(w)
-        assert len(w.theirs.placed) == 1 and "an earlier buy for them is still unclear" in " ".join(said(w))
-        assert row(w, 2)["state"] == "NOT_BOUGHT"
+        assert len(w.theirs.placed) == 1 and row(w, 2)["state"] == "WATCHING"
+        assert not w.trader.partner.unclear and "never showed in their order list" in said(w)[-1]
+        await again(w, token=TOKEN2)
+        assert len(w.theirs.placed) == 2                             # the first is known now
     run(go())
 
 
@@ -765,12 +784,14 @@ def test_one_order_a_call_whatever_happens(tmp_path):
         await settle(w)
         w.theirs.stop()["status"] = "CANCELLED"
         await w.theirs.by_hand("SELL", 65)                           # they sold it: our trade is still open
-        for _ in range(3):
-            w.trader.partner.bought(w.live())
-        desk(w)
-        w.trader.partner.bought(w.live())
-        await settle(w)
-        assert len(buys(w)) == len(sells(w)) == 1 and len(said(w)) == 1
+        lv = w.live()
+        for new_run in (False, False, True):
+            if new_run:
+                desk(w)
+                await w.trader.partner.keep(w.now)
+            w.trader._partner_call(lv.call_id, lv.contract, lv.levels, lv.received_at, fresh=True)
+            await again(w)
+        assert len(buys(w)) == len(sells(w)) == 1 and len([x for x in said(w) if x.startswith("bought")]) == 1
     run(go())
 
 
@@ -805,36 +826,22 @@ def test_a_restart_in_the_middle(tmp_path, stopped_at):
             w.store.db.execute("UPDATE tt_partner SET day='2026-12-18'")
         n, before = len(w.theirs.placed), len(said(w))
         desk(w)
-        w.trader.partner.bought(w.live())                            # (the trade is known already: no new turn)
         await w.trader.partner.keep(w.now)
         await settle(w)
         assert len(buys(w)) == n == (0 if stopped_at == "before" else 1) and len(sells(w)) == (stopped_at == "sent")
-        state, words = dict(before=("NOT_BOUGHT", "started again before the order"), sent=("BOUGHT", "bought NIFTY 26000 CE 22 Dec · 65"),
+        state, words = dict(before=("WATCHING", ""), sent=("BOUGHT", "bought NIFTY 26000 CE 22 Dec · 65"),
                             sent_lost=("UNCLEAR", "never showed"), yesterday=("UNCLEAR", "never showed"))[stopped_at]
-        assert row(w)["state"] == state and any(words in x for x in said(w)[before:])
+        assert row(w)["state"] == state and (any(words in x for x in said(w)[before:]) or stopped_at == "before")
         assert not w.trader.partner.unclear and not w.trader.partner.left
         await w.trader.partner.keep(w.now)
         await watch(w, 3)
         assert len(buys(w)) == n and len(sells(w)) == (stopped_at == "sent")
+        await again(w)
+        assert len(buys(w)) == 1 and (stopped_at != "before" or row(w)["state"] == "BOUGHT")       # watched on, and once
     run(go())
 
 
-def test_an_old_buy_of_ours_found_after_a_restart_is_not_followed(tmp_path):
-    w = place(tmp_path, Theirs())
-
-    async def go():
-        await buy_ours(w)
-        await settle(w)
-        w.store.db.execute("DELETE FROM tt_partner")
-        w.live().sent_at = None                                      # as every trade after a restart
-        w.trader.partner.bought(w.live())
-        await settle(w)
-        assert len(buys(w)) == 1 and row(w) is None
-    run(go())
-
-
-@pytest.mark.parametrize("late,there", [(0, 1), (61, 0)])
-def test_a_buy_of_ours_whose_reply_was_lost_counts_once_it_is_found(tmp_path, late, there):
+def test_a_buy_of_ours_whose_reply_was_lost_does_not_hold_theirs_up(tmp_path):
     w = place(tmp_path, Theirs())
 
     async def go():
@@ -842,14 +849,14 @@ def test_a_buy_of_ours_whose_reply_was_lost_counts_once_it_is_found(tmp_path, la
         await w.poll()
         w.fake.ambiguous_next_place, w.fake.hide_orders = True, 30
         await price(w, 98)
-        assert w.live().needs_recovery and row(w) is None and not w.theirs.reads            # not known yet: nothing over there
-        w.t.extra += late
+        assert w.live().needs_recovery                               # ours is not known yet
+        await settle(w)
+        assert len(buys(w)) == 1 and row(w)["state"] == "BOUGHT"
         w.live().next_retry = 0
         w.fake.hide_orders = 0
         await w.clock(1)
-        assert w.live().trade.state == OPEN and w.live().held == 130
         await settle(w)
-        assert len(buys(w)) == there and row(w)["state"] == ("BOUGHT" if there else "NOT_BOUGHT")
+        assert w.live().trade.state == OPEN and w.live().held == 130 and len(buys(w)) == 1
     run(go())
 
 
@@ -921,7 +928,7 @@ def test_a_call_beyond_our_two_slots_is_bought_for_them(tmp_path):
     async def go():
         await three(w)
         assert f"{CH}:3" not in w.trader.live and any("all 2 slots are in use" in x for x in w.texts())
-        assert said(w)[-1] == "NIFTY 26200 CE 22 Dec is watched for them all the same, one lot." and TOKEN3 in w.feed.tokens
+        assert said(w, True)[-1].startswith("NIFTY 26200 CE 22 Dec is watched for them, one lot.") and TOKEN3 in w.feed.tokens
         assert len(buys(w)) == 2 and row(w, 3)["state"] == "WATCHING"
         await price(w, 104, TOKEN3)                                  # above the range: wait
         await settle(w)
@@ -942,13 +949,13 @@ def test_a_call_beyond_our_two_slots_is_bought_for_them(tmp_path):
 
 
 @pytest.mark.parametrize("why", ["stop", "wait", "wait_no_price", "late", "deleted", "deleted_while_read", "stop_while_read", "cancel", "exit_while_read",
-                                 "corrected", "day_stopped", "no_oi", "gave_back", "result_unknown"])
+                                 "corrected", "day_stopped"])
 def test_a_call_for_them_alone_ends_by_the_same_rules(tmp_path, why):
     w = place(tmp_path, Theirs())
     words = dict(stop="touched the teacher's stop", wait="the price never came", wait_no_price="the price never came", late="too late in the day",
                  deleted="the teacher deleted the call", deleted_while_read="the teacher deleted the call", stop_while_read="touched the teacher's stop",
                  cancel="the teacher said", exit_while_read="the teacher said", corrected="the teacher now names NIFTY 26300 CE",
-                 day_stopped="loss limit is reached", no_oi="open interest did not confirm", gave_back="gave back half", result_unknown="result is not known")[why]
+                 day_stopped="our day's loss limit is reached")[why]
 
     async def go():
         await three(w)
@@ -991,14 +998,7 @@ def test_a_call_for_them_alone_ends_by_the_same_rules(tmp_path, why):
             await settle(w)
             assert done
         else:
-            if why == "day_stopped":
-                w.trader.book.halt()
-            elif why == "no_oi":
-                w.trader.index_history.entry = lambda *a: type("No", (), dict(skip=True, single=True, reason="x"))()
-            elif why == "gave_back":
-                w.trader.book.gave_back, w.trader.oi_signal = True, lambda *_: 0
-            else:
-                w.store.put("unpriced_real", w.now.date().isoformat())
+            w.trader.book.halt()
             await price(w, 98, TOKEN3)
         await settle(w)
         assert len(w.theirs.placed) == n and row(w, 3)["state"] == "NOT_BOUGHT" and words in said(w)[-1] and "not bought for them" in said(w)[-1]
@@ -1011,27 +1011,101 @@ def test_a_call_for_them_alone_ends_by_the_same_rules(tmp_path, why):
     run(go())
 
 
-@pytest.mark.parametrize("why", ["money", "held", "day_limit"])
-def test_a_call_our_account_cannot_take_itself(tmp_path, monkeypatch, why):
+@pytest.mark.parametrize("why", ["money", "held", "day_limit", "no_oi", "gave_back", "result_unknown", "not_checked"])
+def test_what_stops_our_buy_does_not_stop_theirs(tmp_path, monkeypatch, why):
+    """Our money, our holding, our filters: the call is bought for them at the same price all the same."""
     w = place(tmp_path, Theirs())
     if why == "money":
         w.fake.cash = 500.0
     elif why == "held":
         w.fake.pos = {SYM: 65}
-    else:
+    elif why == "day_limit":
         monkeypatch.setattr(w.trader, "_limited", lambda live: True)
         monkeypatch.setattr(w.trader, "_lots_in_day_limit", lambda *a: 0)
+    elif why == "no_oi":
+        w.trader.index_history.entry = lambda *a: type("No", (), dict(skip=True, single=True, reason="x"))()
+    elif why == "not_checked":
+        w.trader.entry_segments = frozenset()
 
     async def go():
         w.post(1, CALL)
         await w.poll()
+        if why == "gave_back":
+            w.trader.book.gave_back, w.trader.oi_signal = True, lambda *_: 0
+        elif why == "result_unknown":
+            w.store.put("unpriced_real", w.now.date().isoformat())
         await price(w, 98)
         await settle(w)
-        assert not w.fake.placed and w.live().trade.state == "CANCELLED" and TOKEN in w.feed.tokens
-        assert "is watched for them all the same" in said(w)[0]
-        await price(w, 98)
+        assert not w.fake.placed and (why == "not_checked" or w.live().trade.state == "CANCELLED")
+        assert [o["quantity"] for o in buys(w)] == [65] and len(sells(w)) == 1 and "bought NIFTY 26000 CE" in said(w)[-1]
+        await again(w)
+        assert not w.fake.placed and len(buys(w)) == 1
+    run(go())
+
+
+def test_the_option_the_owner_chose_after_a_correction_is_bought_for_them(tmp_path):
+    w = place(tmp_path, Theirs(), rules=RULES)
+    w.trader.s = dataclasses.replace(w.trader.s, corrections=True)
+
+    async def go():
+        w.post(1, CALL)
+        await w.poll()
+        w.post(2, "sorry 26100 CE", reply_to=1)
+        await w.poll()
         await settle(w)
-        assert not w.fake.placed and [o["quantity"] for o in buys(w)] == [65] and len(sells(w)) == 1 and "bought NIFTY 26000 CE" in said(w)[-1]
+        assert not w.trader.partner.alone and "the teacher now names NIFTY 26100 CE" in said(w)[-1]
+        await w.trader.on_press(w.button("Use 26100 CE"), "Owner", OWNER_ID)
+        await settle(w)
+        assert list(w.trader.partner.alone) == [f"{CH}:1/c"]
+        await price(w, 98, TOKEN2)
+        await settle(w)
+        assert [o["tradingsymbol"] for o in buys(w)] == [SYM2] and row(w, "1/c")["state"] == "BOUGHT"
+    run(go())
+
+
+@pytest.mark.parametrize("px,words", [(80, "touched the teacher's stop first"), (98, None)])
+def test_a_price_in_the_very_moment_of_the_call(tmp_path, px, words):
+    """It comes before the watch has said hello: decided once, told once."""
+    w = place(tmp_path, Theirs())
+
+    async def go():
+        w.trader.ensure_day(w.now.date())
+        lv = w.trader._call_for_partner(f"{CH}:1", contract(), teacher_trade.CallLevels(D(95), D(95), (D(110), D(130)), D(80)), w.now)
+        w.trader.partner.called(lv)
+        await price(w, px)
+        await settle(w)
+        assert len(buys(w)) == (words is None) and len(said(w)) == 1 and (words or "bought NIFTY") in said(w)[0]
+    run(go())
+
+
+def test_a_call_that_is_over_before_it_begins_is_not_watched(tmp_path):
+    w = place(tmp_path, Theirs())
+
+    async def go():
+        w.trader.ensure_day(w.now.date())
+        w.trader.book.halt()
+        w.post(1, CALL)
+        await w.poll()
+        await settle(w)
+        assert said(w, True) == ["NIFTY 26000 CE 22 Dec not bought for them, our day's loss limit is reached."] and not w.trader.partner.alone
+    run(go())
+
+
+def test_a_corrected_call_is_theirs_too_but_never_a_second_lot(tmp_path):
+    w = place(tmp_path, Theirs())
+
+    async def go():
+        await buy_ours(w)
+        await settle(w)
+        assert row(w)["state"] == "BOUGHT"
+        lv = w.live()
+        other = contract(strike=26300, tradingsymbol=SYM3, token=TOKEN3)
+        w.trader._partner_call(f"{CH}:1/c", other, lv.levels, lv.received_at)            # the first form is in their account
+        assert not w.trader.partner.alone and not w.store.db.execute("SELECT 1 FROM tt_partner WHERE call_id=?", (f"{CH}:1/c",)).fetchone()
+        w.store.db.execute("UPDATE tt_partner SET state='NOT_BOUGHT'")
+        w.trader._partner_call(f"{CH}:1/c", other, lv.levels, lv.received_at)            # it never was
+        assert list(w.trader.partner.alone) == [f"{CH}:1/c"]
+        await settle(w)
     run(go())
 
 
@@ -1042,10 +1116,10 @@ def test_the_same_option_called_again_while_we_hold_it(tmp_path, theirs_sold):
     async def go():
         w.post(1, CALL)
         await w.poll()
-        w.post(2, CALL)                                              # ours still waits: they get it with ours, once
+        w.post(2, CALL)                                              # still waiting: one watch, one buy
         await w.poll()
         await settle(w)
-        assert not w.trader.partner.alone and not said(w)
+        assert list(w.trader.partner.alone) == [f"{CH}:1"] and row(w, 2) is None and not said(w)
         await price(w, 98)
         await settle(w)
         if theirs_sold:
@@ -1147,32 +1221,6 @@ def test_the_teacher_speaks_about_a_call_only_they_are_in(tmp_path):
     run(go())
 
 
-def test_what_refuses_a_buy_is_the_same_for_both(tmp_path):
-    """refuses_entry says no exactly when our own buy ends for a reason that is not our account's."""
-    def go(name, prepare):
-        w = place(tmp_path, Theirs(), name=name)
-
-        async def ours():
-            w.post(1, CALL)
-            await w.poll()
-            prepare(w)
-            w.feed.latest[TOKEN] = q = tr.Quote(w.now, D(98), D(97), D(98), 1, ((500, D(97)),), ((500, D(98)),))
-            says = w.trader.refuses_entry(w.live())
-            await w.trader.on_quote(TOKEN, q)
-            await settle(w)
-            return bool(says), not w.fake.placed
-        return run(ours())
-    no = type("No", (), dict(skip=True, single=True, reason="x"))()
-
-    def give(w):
-        w.trader.book.gave_back, w.trader.oi_signal = True, lambda *_: 0
-    cases = dict(good=(lambda w: None, False), halted=(lambda w: w.trader.book.halt(), True), skip=(lambda w: setattr(w.trader.index_history, "entry", lambda *a: no), True),
-                 gave=(give, True), back_with_oi=(lambda w: setattr(w.trader.book, "gave_back", True), False),
-                 unknown=(lambda w: w.store.put("unpriced_real", w.now.date().isoformat()), True))
-    for name, (prepare, no_buy) in cases.items():
-        assert go(name, prepare) == (no_buy, no_buy), name
-
-
 # ============================================================================= the day's first call, the deadlines
 LEFT_OUT = "not bought for them, the teacher's first call of the day is left out for them."
 
@@ -1186,10 +1234,11 @@ def test_the_first_call_of_the_day_is_ours_alone(tmp_path):
         assert w.live().held == 130 and not w.theirs.placed and not w.theirs.reads
         assert said(w) == [f"NIFTY 26000 CE 22 Dec {LEFT_OUT}"] and row(w)["state"] == "NOT_BOUGHT"
         desk(w)                                                      # a restart changes nothing
-        w.trader.partner.bought(w.live())
+        await w.trader.partner.keep(w.now)
+        await again(w)
         await buy_ours(w, mid=2, text=CALL2, token=TOKEN2)
         await settle(w)
-        assert [o["tradingsymbol"] for o in buys(w)] == [SYM2] and row(w)["state"] == "NOT_BOUGHT" and len(said(w)) == 2
+        assert [o["tradingsymbol"] for o in buys(w)] == [SYM2] and row(w)["state"] == "NOT_BOUGHT" and said(w)[-1].startswith("bought NIFTY 26100")
         # the next day begins again
         w.now = datetime(2026, 12, 22, 10, 0, tzinfo=IST)
         assert w.trader.partner._first_call(w.now.date()) is None
@@ -1231,7 +1280,7 @@ def test_what_counts_as_the_first_call(tmp_path, monkeypatch, before):
         await price(w, 98)
         await settle(w)
         counts = before not in ("chatter", "yesterday")
-        assert w.live(2).held > 0 and len(buys(w)) == counts and any(LEFT_OUT in x for x in said(w)) != counts
+        assert w.live(2).held > 0 and len(buys(w)) == counts and (f"NIFTY26000 {LEFT_OUT}" in said(w)[-1].replace(" CE 22 Dec", "").replace("NIFTY ", "NIFTY")) != counts
     run(go())
 
 
@@ -1294,6 +1343,7 @@ def test_the_deadlines_are_ours(tmp_path, alone, expiry_day, at, there):
             await settle(w)
             assert w.trader.partner.alone and not w.fake.placed
             w.now = start
+            w.t.extra += 3
             await price(w, 98)
         else:                                                        # ours is in; the clock moves on while they are read
             async def hook(clock):
