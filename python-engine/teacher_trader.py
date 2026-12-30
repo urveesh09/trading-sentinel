@@ -73,8 +73,8 @@ from teacher_partner import PartnerBuys, PartnerSettings
 from teacher_partner import check as partner_check
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           EXPIRY_SECOND, EXPIRY_STEPS, STRETCH3, GUARDIANS, SENSEX_NAME, SENSEX_PAPER_FROM, SPECIAL_DAYS, TOUCHED,
-                           USUAL_SECOND, TradeRules, _d, _price,
+                           EXPIRY_SECOND, EXPIRY_STEPS, FELL, STRETCH3, GUARDIANS, SENSEX_NAME, SENSEX_PAPER_FROM,
+                           SPECIAL_DAYS, TOUCHED, USUAL_SECOND, TradeRules, _d, _price,
                            depth_price, offered, sized, to_tick)
 from teacher_room import ROOM, T1, Moves, Twin
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
@@ -88,7 +88,8 @@ ZERO_HERO = -1002614416699
 CANCEL_WORDS = re.compile(r"\b(ignore|avoid|cancel|skip|don'?t buy|dont buy|do not buy|no entry)\b")
 EXIT_WORDS = re.compile(r"\b(exit|book|square off|sl hit)\b")
 SECOND_REASONS = {"second_back": "back at the buy after the first stop was touched",      # TE_SENSEX_SECOND
-                  "second_late": "not back at the buy in time after the first stop was touched"}
+                  "second_late": "not back at the buy in time after the first stop was touched",
+                  "back_from_fall": f"back at the buy price after a fall of {EXPIRY_STEPS.fell} points"}      # TE_SENSEX_STEPS
 NOTIFY_STOP_REASONS = ("stop", "stop_raised", "profit_lock")      # target_N is also announced
 ORDER_COSTS = Decimal("47.2")               # the fixed fees of one buy and one sale order, with GST
 DAY_LIMIT_RESERVE = Decimal(100)   # hard day limit: kept free for a sale a little below its stop
@@ -505,6 +506,7 @@ class Live:
     version: int = 0                          # +1 at every order action: a Zerodha read from before is stale
     fix: Optional[dict] = None                # the teacher named another option: see Trader.propose
     deleted: bool = False                     # TE_DELETE_CANCELS: the teacher deleted the post of this call
+    before: Optional[int] = None              # TE_SENSEX_STEPS: SENSEX calls posted before it that day (Trader._late)
     last_px: Optional[Decimal] = None         # the last sell-side price seen (bid, else last traded)
     last_px_at: Optional[datetime] = None
     px_saved_at: Optional[datetime] = None
@@ -1365,8 +1367,9 @@ class Trader:
                         f"not cover {most},")
             s = trade.expiry_steps
             if s is not None and min(most, s.near_lots) > 1 and self.rules.always_two(live.contract.underlying):
+                late = f" and the stop at most {s.far_stop} points away" if self._late(live) else ""
                 size = (f"{min(most, s.near_lots)} lots ({min(most, s.near_lots) * live.planned_qty}) if T1 is at most {s.near:.0%} "
-                        f"above the price, else {s.far_lots}; fewer if the day's loss limit, the money or the offers do not cover them,")
+                        f"above the price{late}, else {s.far_lots}; fewer if the day's loss limit, the money or the offers do not cover them,")
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -2464,6 +2467,10 @@ class Trader:
             elif a.kind == TOUCHED:
                 self.store.save(self.mode, live)
                 t = live.trade
+                if a.reason == FELL:
+                    await self.say(f"⏳ {live.label()}: {t.expiry_steps.fell} points under the buy price {money(t.entry)}. It is sold as "
+                                   f"soon as it is back there, or at its stop {money(t.stop)}.", live.call_id)
+                    continue
                 until = min((t.touched + t.second.wait).astimezone(IST).time(), t.rules.square_off)
                 await self.say(f"⏳ {live.label()}: the first stop {money(t.watched)} was touched, no sale yet. It is sold "
                                f"back at the buy plus costs, at the emergency stop {money(t.stop)}, or at {until:%H:%M}.",
@@ -2721,9 +2728,13 @@ class Trader:
             steps = live.trade.expiry_steps if self.rules.sensex_steps else None
             if steps is None:
                 return most, ""
-            if live.trade.near:
-                return min(most, steps.near_lots), ""
-            return min(most, steps.far_lots), f"{steps.far_lots} lot: T1 is more than {steps.near:.0%} above the price"
+            if not live.trade.near:
+                return min(most, steps.far_lots), f"{steps.far_lots} lot: T1 is more than {steps.near:.0%} above the price"
+            price = (q.ask if q is not None else None) or limit
+            if price - live.trade.deepest_stop(price) > steps.far_stop and self._late(live):
+                return min(most, steps.far_lots), (f"{steps.far_lots} lot: a late call (more than {steps.late_after} SENSEX calls "
+                                                   f"before it) with its stop more than {steps.far_stop} points away")
+            return min(most, steps.near_lots), ""
         if not self.rules.near_one(live.contract.underlying):
             return 2, ""
         price, t1 = (q.ask if q is not None else None) or limit, live.levels.targets[0]
@@ -2737,6 +2748,18 @@ class Trader:
                 room -= self._first_stop_loss(lv, lv.trade.entry, lv.held)
         three = self._first_stop_loss(live, price, 3 * live.contract.lot_size) + ORDER_COSTS
         return (3 if three <= room else 2), ""
+
+    def _late(self, live: Live) -> bool:
+        """TE_SENSEX_STEPS: had the teacher posted more than late_after SENSEX calls before this one that day, bought or not?
+        When the reader's ledger cannot be read: yes, the careful answer (asked again at the next price)."""
+        if live.before is None:
+            mine = int(live.call_id.split("/", 1)[0].rsplit(":", 1)[1])
+            try:
+                live.before = sum(c["message_id"] < mine and c["what"].startswith("SENSEX") for c in self.ledger.day_calls(live.day))
+            except sqlite3.Error as exc:
+                self.log(f"earlier calls of the day could not be read: {type(exc).__name__}: {exc}", live.call_id)
+                return True
+        return live.before > EXPIRY_STEPS.late_after
 
     def _first_stop_loss(self, live: Live, price: Decimal, qty: int) -> Decimal:
         """What units bought at this price lose when their first stop sells them, a little rough: sold 2% of the
@@ -3698,7 +3721,9 @@ def steps_text() -> str:
     """TE_SENSEX_STEPS in a few words, for the start message and the check."""
     s = EXPIRY_STEPS
     return (f" when T1 is at most {s.near:.0%} above the price, else {s.far_lots}; profit steps "
-            + ", ".join(f"+{at} keeps {keep:.0%}" for at, keep in s.steps) + f"; own loss limit {money(s.day_limit)} a day")
+            + ", ".join(f"+{at} keeps {keep:.0%}" for at, keep in s.steps)
+            + f"; {s.far_lots} lot after more than {s.late_after} SENSEX calls that day when the stop is over {s.far_stop} points away; "
+            + f"once {s.fell} points down sold back at the buy price; own loss limit {money(s.day_limit)} a day")
 
 
 def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:

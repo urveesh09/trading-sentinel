@@ -89,7 +89,9 @@ real money from 30 Dec 2026 (SENSEX_REAL_FROM), only for an option that expires 
 TE_SENSEX_STEPS (30 Dec 2026; on by default with TE_SENSEX_SECOND) changes the calls on the option's own expiry day once
 more (EXPIRY_STEPS; off brings the rules above back). The price about to be paid decides which of two kinds a call is:
   * near, T1 at most 20% above the price: up to three lots, only the first stop and no second chance. From 25 points of
-    gain the stop holds 20% of the best gain, from 50 half of it, from 100 80%, never below the buy plus costs;
+    gain the stop holds 20% of the best gain, from 50 half of it, from 100 80%, never below the buy plus costs. One lot
+    only after more than three SENSEX calls of the teacher that day with the first stop more than 28 points away. Once
+    the bid was 30 points under the buy, the trade is sold as soon as it is back at the buy price;
   * far, all others: one lot, with the second chance and the later profit lock of the expiry day;
   * no open interest exit on either;
   * these trades have a loss limit of their own, Rs 3,500 a day with the open ones at their stops, inside TE_MAX_DAY_LOSS.
@@ -128,7 +130,8 @@ WAITING, BUYING, OPEN, SELLING, CLOSED, CANCELLED = (
 ACTIVE = frozenset({WAITING, BUYING, OPEN, SELLING})
 
 BUY, SET_STOP, MOVE_STOP, SELL, CANCEL = "BUY", "SET_STOP", "MOVE_STOP", "SELL", "CANCEL"
-TOUCHED = "TOUCHED"    # TE_SENSEX_SECOND: the first stop was touched; no order, only to be saved and told
+TOUCHED = "TOUCHED"    # TE_SENSEX_SECOND: the first stop was touched (TE_SENSEX_STEPS: it fell far, FELL); no order, only
+FELL = "fell_far"      # ... to be saved and told
 
 
 def _d(value) -> Decimal:
@@ -222,18 +225,22 @@ class ExpirySteps:
     near: Decimal                              # T1 at most this share above the price paid: a near call, else a far one
     steps: tuple                               # near: (points of gain, share of the best gain held from there), rising
     near_lots: int                             # at most
-    far_lots: int
+    far_lots: int                              # ... also of a near call that is late and has its stop far away:
+    late_after: int                            # ... more SENSEX calls than this before it that day
+    far_stop: Decimal                          # ... and the first stop more points than this below the price
+    fell: Decimal                              # near: once the bid was this many points down, it is sold back at the buy
     day_limit: Decimal                         # rupees, net of costs: the loss limit of these trades alone
 
     def __post_init__(self):
         rising = all(a[0] < b[0] and a[1] < b[1] for a, b in zip(self.steps, self.steps[1:]))
         if not 0 < self.near < 1 or not self.steps or not rising or self.steps[0][0] <= 0 or self.steps[0][1] <= 0 \
-                or self.steps[-1][1] >= 1 or min(self.near_lots, self.far_lots) < 1 or self.day_limit <= 0:
+                or self.steps[-1][1] >= 1 or min(self.near_lots, self.far_lots) < 1 or self.late_after < 0 \
+                or min(self.far_stop, self.fell, self.day_limit) <= 0:
             raise ValueError("bad SENSEX expiry step settings")
 
 
 EXPIRY_STEPS = ExpirySteps(Decimal("0.20"), ((Decimal(25), Decimal("0.2")), (Decimal(50), Decimal("0.5")),
-                                             (Decimal(100), Decimal("0.8"))), 3, 1, Decimal(3500))
+                                             (Decimal(100), Decimal("0.8"))), 3, 1, 3, Decimal(28), Decimal(30), Decimal(3500))
 
 
 @dataclass(frozen=True)
@@ -596,6 +603,7 @@ class TeacherTrade:
         self.second: Optional[SecondChance] = None   # TE_SENSEX_SECOND, by the day of the call
         self.expiry_steps: Optional[ExpirySteps] = None      # TE_SENSEX_STEPS, on the option's own expiry day
         self.near: Optional[bool] = None             # ... a near call or a far one; None until the buy (choose)
+        self.fell = False                            # ... near: its bid was once EXPIRY_STEPS.fell under the buy
         if self.guardian and rules.sensex_second:
             today = received_at.astimezone(IST).date() == expiry
             self.second = EXPIRY_SECOND if today else USUAL_SECOND
@@ -703,6 +711,7 @@ class TeacherTrade:
         self.cost = Decimal(0) if cost is None else max(Decimal(0), _d(cost))
         if self.rules.smarter:
             self.peak = price           # the best bid seen since the fill (starts at the fill)
+            self.fell = False
             self.old_stop = self.old_exit = self.move = None
 
     def late_fill(self, price, at: datetime, cost=None, least_stop=None) -> list:
@@ -790,7 +799,7 @@ class TeacherTrade:
             out["watched"] = None if self.watched is None else str(self.watched)
             out["touched"] = None if self.touched is None else self.touched.isoformat()
         if self.expiry_steps:
-            out["near"] = self.near
+            out["near"], out["fell"] = self.near, self.fell
         if self.room:
             out["move"] = None if self.move is None else str(self.move)
         if self.t1_lock:
@@ -817,6 +826,7 @@ class TeacherTrade:
         self.move = None if snap.get("move") is None else _d(snap["move"])
         self.watched = None if snap.get("watched") is None else _d(snap["watched"])
         self.touched = None if snap.get("touched") is None else datetime.fromisoformat(snap["touched"])
+        self.fell = bool(snap.get("fell", False))
         if self.expiry_steps is not None:
             if "near" in snap:
                 self.near = snap["near"]
@@ -926,6 +936,12 @@ class TeacherTrade:
             drop = min(drop, r.guard_oi_exit)
         if self.oi_exit and self.expiry_steps is None and bid <= e - drop and oi < 0:
             return self._sell("oi_exit")
+        if self.near:
+            if self.fell and bid >= e:
+                return self._sell("back_from_fall")
+            if not self.fell and max(bid + self.expiry_steps.fell, ltp) <= e:    # (ltp: not a hole in the order book)
+                self.fell = True
+                return self._emit(Action(TOUCHED, None, FELL))
         floor = self.floor
         new, why = self.stop, self.stop_reason
         if self.near:

@@ -1,8 +1,10 @@
 """SENSEX on its option's expiry day by profit steps (TE_SENSEX_STEPS, 30 December 2026): near calls and far ones, the steps,
-no open interest exit, a loss limit of their own. NIFTY, SENSEX on other days and the paper runs stay as they were."""
+no open interest exit, a loss limit of their own, and the two rules against big losses (one lot on late calls with a far stop, out at
+the buy after a deep fall). NIFTY, SENSEX on other days and the paper runs stay as they were."""
 import dataclasses
 import json
 import random
+import sqlite3
 from datetime import timedelta
 from decimal import Decimal as D
 from types import SimpleNamespace
@@ -13,9 +15,10 @@ import teacher_sensex_rules as sx
 import teacher_trade
 import teacher_trader as tr
 from teacher_broker import Fill
-from teacher_trade import (CANCELLED, CLOSED, EXPIRY_SECOND, EXPIRY_STEPS, MOVE_STOP, OPEN, SENSEX_GUARDIAN, SENSEX_REAL_FROM,
+from teacher_trade import (CANCELLED, CLOSED, EXPIRY_SECOND, EXPIRY_STEPS, FELL, MOVE_STOP, OPEN, SENSEX_GUARDIAN, SENSEX_REAL_FROM,
                            START_II, START_III, STRATEGIES, TOUCHED, USUAL_SECOND, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade)
 from tests.test_teacher_day_terms import MODES
+from tests.test_teacher_deleted_call import delete
 from tests.test_teacher_sensex_live import (SENSEX, STOKEN, THURSDAY, TODAY, again, at_zerodha, bought, env, held, path, price,
                                             see, world)
 from tests.test_teacher_trader import (CALL, T0, TOKEN, _never_more_sell_orders_than_held,  # noqa: F401 (a fixture)
@@ -23,6 +26,7 @@ from tests.test_teacher_trader import (CALL, T0, TOKEN, _never_more_sell_orders_
 
 LIVE, OLD = env(), env(TE_SENSEX_STEPS="off")
 FAR = "BUY SENSEX 79000 PE 24 DEC @100 TARGET 125/150 SL 85"          # T1 is 25% above the price
+WIDE = "BUY SENSEX 79000 PE 24 DEC @250 TARGET 300/340 SL 200"          # its first stop is 210: 40 away
 OTHER = SENSEX.replace("79000", "79100")
 trade = lambda **kw: held(TODAY, **{"rules": LIVE, "entry": 250, "sl": 216, "t1": 300, **kw})
 
@@ -33,7 +37,7 @@ def day(tmp_path, mode, **kw):
 
 # ============================================================================= the setting
 def test_who_has_it_and_its_numbers():
-    assert dataclasses.astuple(EXPIRY_STEPS) == (D("0.2"), ((25, D("0.2")), (50, D("0.5")), (100, D("0.8"))), 3, 1, 3500)
+    assert dataclasses.astuple(EXPIRY_STEPS) == (D("0.2"), ((25, D("0.2")), (50, D("0.5")), (100, D("0.8"))), 3, 1, 3, 28, 30, 3500)
     for name in (START_II, START_III):
         assert env(name).sensex_steps and not env(name, TE_SENSEX_STEPS="off").sensex_steps
         assert not env(name, TE_SENSEX_SECOND="off").sensex_steps
@@ -45,7 +49,7 @@ def test_who_has_it_and_its_numbers():
         assert not env(name).sensex_steps
     for bad in (dict(near=D(0)), dict(near=D(1)), dict(steps=()), dict(steps=((D(50), D("0.5")), (D(25), D("0.6")))),
                 dict(steps=((D(25), D("0.5")), (D(50), D("0.5")))), dict(steps=((D(0), D("0.5")),)), dict(steps=((D(25), D(0)),)),
-                dict(steps=((D(25), D(1)),)), dict(near_lots=0), dict(far_lots=0), dict(day_limit=D(0))):
+                dict(steps=((D(25), D(1)),)), dict(near_lots=0), dict(far_lots=0), dict(day_limit=D(0)), dict(late_after=-1), dict(far_stop=D(0)), dict(fell=D(0))):
         with pytest.raises(ValueError):
             dataclasses.replace(EXPIRY_STEPS, **bad)
 
@@ -65,7 +69,8 @@ def test_what_it_says_about_itself():
     say = tr.sensex_terms(LIVE, SENSEX_REAL_FROM, "SENSEX at most {}")
     assert say.startswith(", SENSEX by Start_I_Sensex_Expiry: real money only on its expiry day (Thursday), on paper on all others (SENSEX at "
                           "most 3 when T1 is at most 20% above the price, else 1; profit steps +25 keeps 20%, +50 keeps 50%, +100 keeps 80%")
-    assert "own loss limit ₹3,500" in say and "later profit lock" not in say
+    assert ("; 1 lot after more than 3 SENSEX calls that day when the stop is over 28 points away; once 30 points down sold back at the buy "
+            "price; own loss limit ₹3,500") in say and "later profit lock" not in say
     assert "(profit steps on its expiry day)" in tr.sensex_terms(env(TE_SENSEX_PAPER="off"), SENSEX_REAL_FROM, "SENSEX at most {}")
 
 
@@ -121,14 +126,76 @@ def test_a_far_call_has_the_second_chance_and_the_later_lock():
     assert (act.price, act.reason) == (121, "guardian") and see(t, 168, minutes=3)[0].reason == "protected"
 
 
+def test_once_far_down_it_is_sold_back_at_the_buy():
+    t = trade(sl=200)                                                              # its first stop is 210
+    assert t.stop == 210 and see(t, "220.05") == [] and not t.fell
+    act, = see(t, 220, minutes=2)
+    assert (act.kind, act.price, act.reason) == (TOUCHED, None, FELL) and t.fell and t.state == OPEN and t.stop == 210
+    assert see(t, 215, minutes=3) == [] and see(t, "249.95", minutes=4) == [] and see(t, 251, bid="249.95", minutes=5) == []
+    act, = see(t, 250, minutes=6)
+    assert (act.kind, act.reason) == ("SELL", "back_from_fall")
+    t = trade(sl=200)
+    see(t, 218)
+    assert see(t, 290, minutes=2)[0].reason == "back_from_fall"                    # (over the first step at once: sold, no new stop)
+    t = trade(sl=200)
+    see(t, 218)
+    assert see(t, 210, minutes=2)[0].reason == "stop_raised"                       # or at its stop
+    assert see(trade(sl=200), 205)[0].reason == "stop_raised"                      # through both at once
+
+
+def test_the_bid_tells_the_fall_but_a_hole_in_the_order_book_does_not():
+    t = trade(sl=200)
+    assert see(t, 262, bid=200) == see(t, "250.05", bid=200) == [] and not t.fell and see(t, 262, minutes=2) == [] and t.state == OPEN
+    assert see(t, 215, bid=None, minutes=3)[0].reason == FELL
+    t = trade(sl=200)
+    assert t.on_quote(Quote(T0 + timedelta(minutes=1), D(215), None, D(216))) == [] and not t.fell      # no bid at all
+    assert see(t, 240, bid=220)[0].reason == FELL
+
+
+def test_a_fall_before_a_gain_only_and_never_on_the_others():
+    t = trade(sl=200)
+    see(t, 276)
+    assert t.stop == D("255.2") and see(t, 255, minutes=2)[0].reason == "profit_step"      # it cannot fall far any more
+    far = trade(entry=100, sl=40, t1=140)
+    assert see(far, 65) == [] and see(far, 101, minutes=2) == [] and not far.fell          # a far call
+    for t in (trade(sl=200, rules=OLD), held(THURSDAY, rules=LIVE, entry=250, sl=200, t1=300), held(TODAY, underlying="NIFTY", entry=250, sl=200, t1=300)):
+        see(t, 219)
+        assert not t.fell and "fell" not in t.snapshot() and all(a.reason != "back_from_fall" for a in see(t, 250, minutes=2))
+
+
+def test_a_fall_is_forgotten_by_a_new_fill_only():
+    t = trade(sl=200)
+    see(t, 219)
+    new = twin(t)
+    assert new.fell and new.snapshot() == t.snapshot() and see(new, 250, minutes=3)[0].reason == "back_from_fall"
+    assert not twin(t, drop=("fell",)).fell                                        # saved before this rule
+    new.sold(D(250), T0)
+    new.late_fill(D(240), T0, cost=D(1))
+    assert not new.fell and see(new, 241, minutes=4) == []
+
+
+def test_a_sale_that_failed_is_tried_again_at_the_buy():
+    t = trade(sl=200)
+    see(t, 219)
+    assert see(t, 250, minutes=2)[0].reason == "back_from_fall"
+    t.sell_failed()
+    assert see(t, 248, minutes=3) == [] and see(t, 251, minutes=4)[0].reason == "back_from_fall"
+
+
 def near_by_hand(entry, sl, cost, prices):
     """The near call again in plain floats: (end, minute)."""
+    fell = False
     dist = entry - sl
     stop, why, peak = sl + (10 if dist >= 30 else 5 if dist > 20 else 0), "stop" if dist <= 20 else "stop_raised", entry
     for minute, ltp, bid, _ in prices:
         if ltp <= stop + 1e-9:
             return why, minute
         peak = max(peak, bid)
+        if fell and bid >= entry:
+            return "back_from_fall", minute
+        if not fell and bid <= entry - 30 and ltp <= entry:
+            fell = True
+            continue
         gain = peak - entry
         keep = .8 if gain >= 100 - 1e-9 else .5 if gain >= 50 - 1e-9 else .2 if gain >= 25 - 1e-9 else None
         if keep:
@@ -144,7 +211,7 @@ def test_it_is_the_rule_written_a_second_time():
     rng, ends = random.Random(11), {}
     for _ in range(3000):
         entry = rng.choice([100, 250, 400])
-        sl, t1, cost = entry - rng.choice([8, 15, 25, 35]), entry + entry * rng.choice([4, 10, 20]) // 100, rng.choice([1, 2, 4])
+        sl, t1, cost = entry - rng.choice([8, 15, 25, 35, 50, 70]), entry + entry * rng.choice([4, 10, 20]) // 100, rng.choice([1, 2, 4])
         prices, t, end = path(rng, entry), trade(entry=entry, sl=sl, t1=t1, cost=cost), (None, None)
         prices = [(m, ltp - 60 if rng.random() < .2 and ltp > entry + 24 else ltp, bid, oi) for m, ltp, bid, oi in prices]     # an old last price
         for minute, ltp, bid, oi in prices:
@@ -154,7 +221,7 @@ def test_it_is_the_rule_written_a_second_time():
                 break
         assert t.near and end == near_by_hand(entry, sl, cost, prices), (entry, sl, t1, cost)
         ends[end[0]] = ends.get(end[0], 0) + 1
-    assert min(ends.get(k, 0) for k in ("stop", "stop_raised", "profit_step", "crossed_on_raise")) >= 5, ends
+    assert min(ends.get(k, 0) for k in ("stop", "stop_raised", "profit_step", "crossed_on_raise", "back_from_fall")) >= 5, ends
 
 
 # ----------------------------------------------------------------------------- restarts
@@ -300,6 +367,145 @@ def test_the_price_of_the_order_decides_the_kind(tmp_path):
             live = await bought(w, SENSEX.replace("@250", "@248-250"), 1, first)
             assert live.trade.near is near and live.held == lots
         run(go())
+
+
+# ----------------------------------------------------------------------------- the two rules against big losses
+def earlier(w, n, first=1, text="BUY SENSEX 79300 PE 24 DEC @250 TARGET 251/252 SL 216"):
+    """n calls before, none of them bought: no room to the first target."""
+    for i in range(n):
+        w.post(first + i, text)
+
+
+@MODES
+@pytest.mark.parametrize("before,text,lots", [(3, WIDE, 3), (4, WIDE, 1), (9, WIDE, 1), (4, SENSEX, 3), (4, WIDE.replace("SL 200", "SL 212"), 3),
+                                              (4, WIDE.replace("SL 200", "SL 211"), 1)])
+def test_a_late_call_with_a_far_stop_is_one_lot(tmp_path, mode, before, text, lots):
+    w = day(tmp_path, mode)
+
+    async def go():
+        earlier(w, before)
+        live = await bought(w, text, 20)
+        assert live.trade.near and live.held == 20 * lots and live.before == before
+        at_zerodha(w, live)
+        why = "(1 lot: a late call (more than 3 SENSEX calls before it) with its stop more than 28 points away)"
+        assert any(why in x for x in w.texts()) == (lots == 1)
+        assert any("above the price and the stop at most 28 points away, else 1; fewer" in x for x in w.texts()) == (before > 3)
+    run(go())
+
+
+def test_which_calls_count_as_earlier(tmp_path):
+    w = day(tmp_path, "paper")
+
+    async def go():
+        earlier(w, 2)
+        earlier(w, 5, 3, CALL.replace("26000", "26300").replace("TARGET", "target"))       # NIFTY
+        w.post(8, "good morning, sensex looks weak")
+        earlier(w, 1, 9)
+        await w.poll()
+        delete(w, 9)                                                               # deleted, but he had posted it
+        w.post(20, WIDE)
+        await w.poll()
+        earlier(w, 5, 21)                                                          # these come after it
+        await w.poll()
+        live = w.live(20)
+        assert live.before == 3 and not w.trader._late(live)
+        live.before = None                                                         # (as after a restart)
+        assert not w.trader._late(live) and live.before == 3
+        w.live(20).before = 4
+        assert w.trader._late(live)
+    run(go())
+
+
+@MODES
+def test_a_restart_counts_them_again(tmp_path, mode):
+    w = day(tmp_path, mode)
+
+    async def go():
+        earlier(w, 4)
+        w.post(20, WIDE)
+        await w.poll()
+        again(w)
+        assert w.live(20).before is None
+        await price(w, 250)
+        assert w.live(20).held == 20 and w.live(20).before == 4
+    run(go())
+
+
+def test_a_corrected_call_keeps_its_place_in_the_day(tmp_path):
+    w = day(tmp_path, "paper")
+
+    async def go():
+        earlier(w, 4)
+        w.post(20, WIDE)
+        await w.poll()
+        live = w.live(20)
+        live.call_id, live.before = live.call_id + "/c", None
+        assert w.trader._late(live) and live.before == 4
+    run(go())
+
+
+def test_when_the_calls_cannot_be_counted_it_is_one_lot(tmp_path, monkeypatch):
+    for n, (text, held_) in enumerate(((WIDE, 20), (SENSEX, 60))):
+        (tmp_path / str(n)).mkdir()
+        w = day(tmp_path / str(n), "paper")
+
+        def broken(day):
+            raise sqlite3.OperationalError("database is locked")
+
+        async def go():
+            w.trader.ledger.day_calls = broken
+            live = await bought(w, text)
+            assert live.held == held_ and live.before is None
+        run(go())
+
+
+def test_the_price_of_the_order_decides_whether_the_stop_is_far(tmp_path):
+    """Real: the checks take time. The stop is 26 points away at the first price and 30 at the one before the order, or the other way round."""
+    for n, (first, last, lots) in enumerate(((246, 250, 20), (250, 246, 60))):
+        (tmp_path / str(n)).mkdir()
+        w = day(tmp_path / str(n), "real", rules=env(TE_ENTRY_ABOVE="5"))
+        real = w.trader.broker.funds
+
+        async def funds(c):
+            w.feed.latest[STOKEN] = Quote(w.now, D(last), D(last) - 1, D(last), 1000, ((500, D(last) - 1),), ((500, D(last)),))
+            return await real(c)
+        w.trader.broker.funds = funds
+
+        async def go():
+            earlier(w, 4)
+            live = await bought(w, "BUY SENSEX 79000 PE 24 DEC @245-250 TARGET 290/340 SL 210", 20, first)
+            assert live.trade.near and live.held == lots
+        run(go())
+
+
+@MODES
+def test_back_at_the_buy_after_a_deep_fall(tmp_path, mode):
+    w = day(tmp_path, mode)
+
+    async def go():
+        live = await bought(w, WIDE)
+        e = live.trade.entry
+        assert live.held == 60 and live.trade.stop == 210
+        await price(w, float(e) - 32)                                              # (the bid is 1 lower)
+        assert live.trade.fell and live.trade.state == OPEN
+        await price(w, float(e) - 34)
+        told = [x for x in w.texts() if "30 points under the buy price" in x]
+        assert len(told) == 1 and "sold as soon as it is back there, or at its stop ₹210.00" in told[0]
+        at_zerodha(w, live)
+        again(w)                                                                   # a restart
+        live = w.live()
+        assert live.trade.fell
+        await price(w, float(e) + .5)
+        assert live.trade.state == OPEN                                            # the bid is not there yet
+        _reset_timers(w)
+        await w.clock(1)
+        at_zerodha(w, live)
+        await price(w, float(e) + 1)
+        assert (live.trade.end_reason, live.held) == ("back_from_fall", 0) and -600 < live.net < 0
+        assert any("Exit back at the buy price after a fall of 30 points" in x for x in w.texts())
+        assert "back at the buy price after a fall of 30 points" in w.trader.report_text(TODAY)
+        assert not w.fake or not w.fake.working()
+    run(go())
 
 
 # ----------------------------------------------------------------------------- the two loss limits
@@ -468,7 +674,7 @@ def test_random_days(tmp_path, seed):
             act = rng.random()
             if act < .2:
                 n += 1
-                w.post(n, rng.choice([SENSEX.replace("79000", str(79000 + 100 * rng.randint(0, 3))),
+                w.post(n, rng.choice([rng.choice([SENSEX, WIDE]).replace("79000", str(79000 + 100 * rng.randint(0, 3))),
                                       CALL.replace("26000", str(26000 + 100 * rng.randint(0, 3)))]))
                 await w.poll()
             elif act < .27:
@@ -485,7 +691,10 @@ def test_random_days(tmp_path, seed):
                     if lv.bought_qty and not before.get(lv.call_id) and lv.trade.expiry_steps and lv.held:      # just bought
                         assert w.trader.book.steps_net() + sum(min(D(0), w.trader._net_at(x, x.trade.stop))
                                                                for x in w.trader._steps_open()) >= -3500
-                        assert lv.held <= (60 if lv.trade.near else 20)
+                        late = sum(x["what"].startswith("SENSEX") and x["message_id"] < int(lv.call_id.split(":")[1])
+                                   for x in w.ledger.day_calls(TODAY)) > 3
+                        careful = late and lv.trade.entry - lv.trade.rules.initial_stop(lv.trade.entry, lv.trade.levels.stop) > 28
+                        assert lv.held <= (60 if lv.trade.near and not careful else 20)
             for lv in w.trader.live.values():
                 t = lv.trade
                 if t.state == OPEN and t.near:

@@ -1,10 +1,12 @@
 ## Teacher Execution Start_I_Sensex_Expiry with profit steps | 30 December 2026
 
-Built in Dev, not in Production. TE_SENSEX_STEPS, on by default with start_ii and start_iii; off brings the rules of 29 December back. Numbers: teacher_trade.EXPIRY_STEPS.
+TE_SENSEX_STEPS, on by default with start_ii and start_iii; off brings the rules of 29 December back. Numbers: teacher_trade.EXPIRY_STEPS.
 
 - **Which calls.** SENSEX options that expire on the day of the call, the only ones with real money. SENSEX on other days, NIFTY, the partner's buys and all paper runs of the evening check are unchanged.
 - **Two kinds, by the price about to be paid** (TeacherTrade.choose; decided again just before a real order). Near: T1 at most 20% above the price. Far: all others.
 - **Near.** Up to three lots. Only the first stop, sold when it is touched: no second chance. From 25 points of gain (best bid) the stop holds 20% of the best gain, from 50 points 50%, from 100 points 80%, never below the buy plus costs (end reason profit_step). Zerodha's stop order moves with it.
+- **Near, late and with a far stop: one lot.** When the teacher had posted more than three SENSEX calls before this one that day (bought or not, deleted ones too, from the reader's ledger: Trader._late) and the first stop is more than 28 points below the price about to be paid. When the ledger cannot be read the call counts as late.
+- **Near, after a deep fall: out at the buy.** Once the bid was 30 points under the buy (and the last price not above the buy, so a hole in the order book does not count), the trade is sold as soon as the bid is back at the buy price (end reason back_from_fall), or at its stop. The group is told once; the mark is saved with the trade.
 - **Far.** One lot, with the second chance and the later profit lock of the expiry day.
 - **No open interest exit** on either kind. The entry filters stay: the index ran without open interest, and after a given-back day only calls that open interest favours.
 - **A loss limit of their own.** Rs 3,500 a day for these trades alone, the open ones counted at their stops, inside the day's limit of Rs 5,000 for everything. Whichever leaves less decides the number of lots and how low a stop may stand (Trader._day_room). At the limit SENSEX ends for the day and NIFTY goes on (TeacherBook.steps_halted, sensex_loss_limit). After a restart it follows from the day's booked trades.
