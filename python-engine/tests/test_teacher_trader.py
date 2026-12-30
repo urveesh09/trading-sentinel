@@ -319,6 +319,8 @@ class FakeKite:
         self.overnight = 0                  # carried in from an earlier day (the position's overnight_quantity)
         self.reject_modify = False          # Zerodha refuses to modify an order
         self.over = 0                       # the most that working sell orders ever exceeded the holding
+        self.keeps_size = 0                 # the next n changes of an order's quantity are accepted and never happen
+        self.size_lag = 0                   # >0: a new quantity shows only after this many reads of the order
         self.late_reject = 0                # >0: stop orders show "VALIDATION PENDING" for this many reads,
                                             # then Zerodha rejects them (as the exchange does a moment later)
         self.t = 0                          # Zerodha's clock: one second per event (fills are time-ordered)
@@ -407,13 +409,21 @@ class FakeKite:
             if o["order_type"] == "SL" and o["status"] == "TRIGGER PENDING":
                 self._fill(o, o["quantity"], price)
 
-    async def modify(self, oid, price, trigger_price=None, order_type="SL"):
+    async def modify(self, oid, price, trigger_price=None, order_type="SL", quantity=None):
         o = self.orders_[oid]
         if self.reject_modify:
             raise tk.KiteError("Maximum allowed order modifications exceeded", certainty="REJECTED")
         if o["status"] in tk.DONE_STATUSES:
             raise tk.KiteError("Order cannot be modified", certainty="REJECTED")
         o["price"], o["trigger_price"] = float(price), trigger_price
+        if quantity is not None:
+            assert quantity > o["filled_quantity"]
+            if self.keeps_size:
+                self.keeps_size -= 1
+            elif self.size_lag:
+                o["_size"] = [self.size_lag, quantity]
+            else:
+                o["quantity"], o["pending_quantity"] = quantity, quantity - o["filled_quantity"]
         self._check()
 
     async def cancel(self, oid):
@@ -424,6 +434,11 @@ class FakeKite:
         self._check()
 
     def _read(self, o):
+        if o.get("_size") and o["status"] not in tk.DONE_STATUSES:
+            o["_size"][0] -= 1
+            if o["_size"][0] <= 0:
+                o["quantity"] = o.pop("_size")[1]
+                o["pending_quantity"] = o["quantity"] - o["filled_quantity"]
         if o.get("_reads"):
             o["_reads"] -= 1
             if not o["_reads"]:

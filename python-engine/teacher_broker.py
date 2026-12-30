@@ -25,6 +25,8 @@ Both take the same calls from the trader:
                                   after that (or the sell broke off with an error after the stop was
                                   cancelled), a stop order is placed again for what Zerodha still
                                   holds (never more: no stop order on a position that is already gone)
+  sell_part(...)                  sell only some of the units and keep the rest: Zerodha's stop order is first made
+                                  smaller (it covers what stays the whole time), then the others are sold as in sell
   recover_buy(...)                after an unclear buy or a restart mid-buy: what this call's buys
                                   filled; not concluded while Zerodha holds more than the order list
                                   explains, or while an unclear order is not in the list yet
@@ -527,6 +529,11 @@ class PaperBroker:
         fill.add(qty, price)
         return fill
 
+    async def sell_part(self, c: Contract, qty: int, keep: int, quote_fn: Callable[[], Optional[Quote]], call_id: str,
+                        counted, stop_order: Optional[str] = None, stop: Optional[Decimal] = None, round_no: int = 0,
+                        known=()) -> Fill:
+        return await self.sell(c, qty, quote_fn, call_id, counted, round_no)
+
 
 # ----------------------------------------------------------------------------- real
 @dataclass(frozen=True)
@@ -540,6 +547,7 @@ class RealSettings:
     stop_limit_gap: Decimal = Decimal("0.05")  # the stop order's limit: 5% below its trigger (min 1)
     poll_sec: float = 0.4
     settle_sec: float = 10.0           # time for a cancel to settle
+    shrink_sec: float = 2.0            # time for a stop order to be shown smaller (then it is cancelled and placed again)
     read_gap_sec: float = 1.0          # before a buy: two reads this far apart must show the option free
     early_read_sec: float = 10.0       # ... the first may be the routine 5 s read, if it is at most this old
 
@@ -1301,6 +1309,11 @@ class KiteBroker:
         (a lagging, partial or empty answer: two stale answers can agree on 0). call_id: at
         most what that call's own orders still hold (never what someone else bought: see
         ownership)."""
+        read = await self._sure_read(c, known, call_id)
+        return None if read is None else read[0]
+
+    async def _sure_read(self, c: Contract, known=(), call_id: Optional[str] = None) -> Optional[tuple]:
+        """held_sure, with the order list it was read from: (held, orders)."""
         try:
             orders, positions = await self.snapshot()
         except Exception:                 # noqa: BLE001
@@ -1316,7 +1329,7 @@ class KiteBroker:
             if who is None:
                 return None
             pos = min(pos, max(0, who[0].get(tag_prefix(call_id), 0)))
-        return pos
+        return pos, orders
 
     async def _sell_into(self, fill: Fill, c: Contract, qty: int, quote_fn, call_id: str, counted,
                          round_no: int, stops=(), known=()) -> None:
@@ -1366,6 +1379,10 @@ class KiteBroker:
         if now < fill.left:
             fill.notes.append(f"Zerodha shows {now} held, expected {fill.left}")
             fill.left = max(0, now)
+        await self._sell_ladder(fill, c, quote_fn, call_id)
+
+    async def _sell_ladder(self, fill: Fill, c: Contract, quote_fn, call_id: str) -> None:
+        """Limit sells for fill.left at the bid, each priced lower than the one before."""
         for attempt in range(1, self.s.sell_attempts + 1):
             if fill.left <= 0:
                 break
@@ -1395,6 +1412,108 @@ class KiteBroker:
             fill.add(got, avg, oid)
             fill.steps.append([f"order {attempt} done", self.mono()])
             fill.left -= got
+
+    # ---------------------------------------------------------------- sell some, keep the rest
+    async def sell_part(self, c: Contract, qty: int, keep: int, quote_fn: Callable[[], Optional[Quote]], call_id: str,
+                        counted, stop_order: Optional[str] = None, stop: Optional[Decimal] = None, round_no: int = 0,
+                        known=()) -> Fill:
+        """Sell qty of the qty + keep units the trade holds. Zerodha's stop order is made smaller first, so it covers what
+        stays the whole time and the units to sell are free to be sold (two sell orders for the same units would sell the
+        account short). When Zerodha does not make it smaller, it is cancelled, and placed again after the sale for all that is
+        still held (at `stop`). Whatever is unclear, nothing is touched and fill.left says so: the trader tries again.
+
+        A stop order that has triggered meanwhile is left alone; what finished orders sold is in the fill (it can be more than
+        qty). fill.left: units of qty still to sell. fill.stop_cancelled: fill.stop_order is the stop order now (or None)."""
+        fill = Fill(left=qty)
+        try:
+            await self._sell_part_into(fill, c, qty, keep, quote_fn, call_id, counted, stop_order, stop, known)
+        except Exception as exc:              # noqa: BLE001
+            if not fill.stop_cancelled:
+                raise                         # Zerodha's stop order still protects what stays
+            fill.notes.append(f"the sell broke off ({type(exc).__name__}: {exc})")
+        fill.left = max(0, fill.left)
+        if fill.stop_cancelled:               # one again for all that is still held
+            left, fill.left = fill.left, keep + fill.left
+            await self._protect_again(fill, c, call_id, round_no, stop, set(known) | set(fill.filled_ids))
+            fill.left = left
+        return fill
+
+    async def _sell_part_into(self, fill: Fill, c: Contract, qty: int, keep: int, quote_fn, call_id: str, counted,
+                              stop_order: Optional[str], stop: Decimal, known=()) -> None:
+        read = await self._sure_read(c, known, call_id)
+        if self.unclear(c.tradingsymbol):
+            fill.notes.append("an earlier order's reply was lost and it is not in Zerodha's order list yet: "
+                              "nothing touched until it shows")
+            return
+        if read is None or read[0] != qty + keep:   # sold meanwhile? That is counted first, then what is left is worked out again
+            await self._settle_tagged(call_id, "SX", counted, cancel=False, into=fill)
+            fill.left = qty - fill.qty
+            fill.notes.append(f"{fill.qty} already sold by an earlier order" if fill.qty else
+                              "Zerodha's position and order list disagree (or cannot be read): nothing touched" if read is None
+                              else f"Zerodha shows {read[0]} held, expected {qty + keep}: nothing touched")
+            return
+        if self._price(quote_fn) is None:
+            fill.notes.append("no live price: nothing sold, Zerodha's stop order left in place")
+            return
+        fill.steps.append(["checked", self.mono()])
+        prefix, stops, selling = tag_prefix(call_id), {}, False
+        for o in read[1]:
+            if str((o or {}).get("tag") or "").startswith(prefix) and not self._done(o):
+                if str(o["tag"])[len(prefix):len(prefix) + 1] == "S":
+                    stops[str(o["order_id"])] = o
+                else:
+                    selling = True
+        if selling:                           # an earlier try still working: it ends first, then all is looked at again
+            await self._settle_tagged(call_id, "X", set(counted) | set(fill.ids), into=fill)
+            fill.left = qty - fill.qty
+            fill.notes.append("an earlier sell order was still working: cancelled first")
+            return
+        if stop_order and stop_order not in stops and stop_order not in counted:
+            st = await self._state(stop_order)     # (the list leaves it out)
+            if self._done(st):
+                fill.notes.append("Zerodha's stop order has just finished: looked at first")
+                return
+            stops[stop_order] = st
+        if len(stops) > 1 or any(int(o.get("filled_quantity") or 0) or str(o.get("status") or "").upper() == "OPEN"
+                                 for o in stops.values()):
+            fill.notes.append("Zerodha's stop order is selling, or there are two of them: nothing touched")
+            return
+        for oid, o in stops.items():
+            if _pending(o) > keep and not await self._shrink_stop(c, oid, keep, stop):
+                fill.notes.append("Zerodha did not make the stop order smaller: cancelled, and placed again after the sale")
+                fill.stop_cancelled = True    # set before: a cancel that ends unclear counts as done
+                fill.cap, fill.cap_from = qty + keep, 0
+                got, avg = self._filled(await self._cancel_and_settle(oid))
+                fill.add(got, avg, oid)
+                fill.left = qty - fill.qty
+        fill.steps.append(["stop smaller", self.mono()])
+        await self._sell_ladder(fill, c, quote_fn, call_id)
+
+    async def _shrink_stop(self, c: Contract, order_id: str, keep: int, stop: Decimal) -> bool:
+        """Zerodha's stop order for only `keep` units, at this stop. True once Zerodha's own state shows it waiting with no
+        more than that. False: refused, not shown in time, or the order is no longer waiting."""
+        refused = False
+        try:
+            await self.rest.modify(order_id, price=self._stop_limit(c, stop), trigger_price=stop, quantity=keep)
+        except KiteError as exc:
+            self.log(f"stop order {order_id} not made smaller: {exc}")
+            refused = exc.certainty != "AMBIGUOUS"
+        waited, early = 0.0, EARLY_READS
+        while True:
+            seen = self._heard(order_id)
+            try:
+                st = await self._state(order_id)
+            except KiteError:
+                st = {}
+            if self._done(st):
+                return False
+            if str(st.get("status") or "").upper() == "TRIGGER PENDING" and _pending(st) <= keep:
+                return True
+            if refused or waited >= self.s.shrink_sec:
+                return False
+            nap = await self._nap(order_id, seen, early)
+            early -= nap < self.s.poll_sec
+            waited += nap
 
     async def _protect_again(self, fill: Fill, c: Contract, call_id: str, round_no: int, restop: Decimal,
                              known=()) -> None:

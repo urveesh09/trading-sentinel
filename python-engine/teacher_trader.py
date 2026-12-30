@@ -73,7 +73,7 @@ from teacher_partner import PartnerBuys, PartnerSettings
 from teacher_partner import check as partner_check
 from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, CLOSED, IST, MOVE_STOP, OPEN, SELL,
                            SELLING, SET_STOP, WAITING, CallLevels, Quote, TeacherBook, TeacherTrade,
-                           EXPIRY_SECOND, EXPIRY_STEPS, FELL, STRETCH3, GUARDIANS, SENSEX_NAME, SENSEX_PAPER_FROM,
+                           EXPIRY_SECOND, EXPIRY_STEPS, FELL, MORE_LOTS, SELL_PART, STRETCH3, GUARDIANS, SENSEX_NAME, SENSEX_PAPER_FROM,
                            SPECIAL_DAYS, TOUCHED, USUAL_SECOND, TradeRules, _d, _price,
                            depth_price, offered, sized, to_tick)
 from teacher_room import ROOM, T1, WIDE, Moves, Twin
@@ -522,11 +522,29 @@ class Live:
     sale: dict = field(default_factory=dict)  # real: how its sale is going (Trader._note_sale); not saved
     sell_ids: list = field(default_factory=list)   # ... the orders that sold it (counted ones)
     worker: Optional[asyncio.Task] = None     # real: looks at them, one at a time (Trader._work)
+    next_part: float = 0.0                    # TE_SENSEX_FIVE: earliest time to try the sale of the lots above three again
     lock: asyncio.Lock = field(default_factory=asyncio.Lock)
+
+    def __post_init__(self):
+        self._sync_part()
 
     @property
     def held(self) -> int:
         return self.bought_qty - self.sold_qty
+
+    @property
+    def usual_qty(self) -> int:
+        """TE_SENSEX_FIVE: the units of the usual three lots."""
+        return EXPIRY_STEPS.near_lots * self.contract.lot_size
+
+    @property
+    def part(self) -> int:
+        """TE_SENSEX_FIVE: units held above the usual three lots. They have a stop of their own (TeacherTrade.part_stop)."""
+        return max(0, self.held - self.usual_qty) if self.trade.expiry_steps is not None else 0
+
+    def _sync_part(self) -> None:
+        self.trade.part = self.part > 0
+        self.trade.part_due = self.trade.part_due and self.trade.part
 
     @property
     def paused(self) -> bool:
@@ -554,6 +572,7 @@ class Live:
         self.counted.update(fill.ids)
         self.bought_qty += fill.qty
         self.buy_value += fill.value
+        self._sync_part()
 
     def absorb_sell(self, fill: Fill) -> None:
         self.sell_orders += self._new_orders(fill)
@@ -561,6 +580,7 @@ class Live:
         self.sell_ids += fill.filled_ids
         self.sold_qty += fill.qty
         self.sell_value += fill.value
+        self._sync_part()
 
     def instrument(self) -> str:
         c = self.contract
@@ -637,7 +657,10 @@ class Live:
             reason = SECOND_REASONS[self.trade.end_reason]
         elif self.trade.end_reason == "break_even" and self.trade.stop is not None:
             reason = f"teacher had deleted the call, stop at the buy plus costs triggered (SL {money(self.trade.stop)})"
-        return (f"{'🟢' if self.net >= 0 else '🔴'} Sold {self.instrument()} · {self.sold_qty} at {exit_price:.2f}"
+        part, rest = self.trade.part_qty, self.sold_qty - self.trade.part_qty
+        two = (f" on average: {part} earlier at {self.trade.part_exit:.2f}, {rest} now at "
+               f"{(self.sell_value - self.trade.part_exit * part) / rest:.2f}" if part and rest > 0 else "")
+        return (f"{'🟢' if self.net >= 0 else '🔴'} Sold {self.instrument()} · {self.sold_qty} at {exit_price:.2f}{two}"
                 f"{' (estimate)' if estimated else ''}\n"
                 f"Avg buy {money(self.buy_value / self.bought_qty)} · Exit {reason}\n"
                 f"Net {result} {money(self.net)} after {money(charges)} costs.")
@@ -1106,13 +1129,13 @@ class Trader:
         total = side_charges(ex, "BUY", price * qty) + side_charges(ex, "SELL", (price + 5) * qty)
         return to_tick(total / qty, live.contract.tick, up=True)
 
-    def _sell_quote(self, live: Live) -> Optional[Quote]:
+    def _sell_quote(self, live: Live, qty: Optional[int] = None) -> Optional[Quote]:
         """Paper, gsafe_smarter: a sale of more than the top bid holds is priced over the bid levels
-        it takes (the lowest shown level for any rest)."""
+        it takes (the lowest shown level for any rest). qty: only so many are sold, not all that is held."""
         q = self.fresh_quote(live)
         if q is None or self.mode != "paper" or not self.rules.smarter or not q.bids:
             return q
-        px = depth_price(q.bids, live.held)
+        px = depth_price(q.bids, qty or live.held)
         if px is None:
             shown = [p for n, p in q.bids if n and p and n > 0 and p > 0]
             px = min(shown) if shown else None
@@ -1372,6 +1395,8 @@ class Trader:
                 late = f" and the stop at most {s.far_stop} points away" if self._late(live) else ""
                 size = (f"{min(most, s.near_lots)} lots ({min(most, s.near_lots) * live.planned_qty}) if T1 is at most {s.near:.0%} "
                         f"above the price{late}, else {s.far_lots}; fewer if the day's loss limit, the money or the offers do not cover them,")
+                if self._may_buy_more(most):
+                    size = size.replace("; fewer if", f"; up to {MORE_LOTS.most} if today's SENSEX profit pays for them; fewer if")
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -1781,6 +1806,10 @@ class Trader:
             return move
         if [a.kind for a in actions] == [MOVE_STOP]:
             return actions[0]                 # sent once the queue is empty (or replaced by a later one)
+        if any(a.kind == SELL_PART for a in actions):      # the other lots go on: their stop move is still to be sent
+            move = next((a for a in actions if a.kind == MOVE_STOP), move)
+            await self.execute(live, [a for a in actions if a.kind != MOVE_STOP], seen)
+            return move
         await self.execute(live, actions, seen)
         return None
 
@@ -1863,6 +1892,9 @@ class Trader:
                     await self.execute(live, live.trade.teacher_exit("teacher_deleted"), None)
                 elif live.trade.state in (WAITING, OPEN):
                     await self.execute(live, live.trade.on_quote(Quote(now, None, None, None)), None)
+                    if live.trade.part_due and live.trade.state == OPEN and _time.monotonic() >= live.next_part:
+                        live.version += 1     # the lots above three are still to be sold: again every 5 s
+                        await self._sell_part(live)
         try:
             await self._hard_day_stop()
         except Exception as exc:              # noqa: BLE001 - never stops the clock (Zerodha's stops keep working)
@@ -2260,7 +2292,10 @@ class Trader:
     async def _book_found(self, live: Live, bought: Fill, sold: Fill, why: Optional[str] = None) -> None:
         """An open trade's orders that finished without the trader seeing it."""
         live.absorb_buy(bought)
+        part, due = live.part, live.trade.part_due
         live.absorb_sell(sold)
+        if due:
+            self._note_part(live, part, sold)
         live.version += 1
         if live.held <= 0:
             live.trade.teacher_exit(why or live.retry_exit or live.trade.stop_reason or "stop")   # OPEN -> SELLING
@@ -2445,6 +2480,9 @@ class Trader:
                      f"{live.trade.second.wait.total_seconds() / 60:.0f} min to come back to the buy price")
         if live.trade.near:
             text += "\nProfit steps: " + ", ".join(f"from +{at} keeps {keep:.0%}" for at, keep in live.trade.expiry_steps.steps)
+        if live.part:
+            text += (f"\nThe {live.part} above {live.usual_qty}: from +{MORE_LOTS.arm} their own stop {MORE_LOTS.behind} points behind "
+                     f"the best price")
         if live.trade.stop_reason == "day_limit_stop":
             _, limit, whose = self._day_room(live)
             text += f"\nStop placed closer so {whose or 'the day'} stays within {money(limit)}"
@@ -2466,6 +2504,8 @@ class Trader:
                 await self._stop(live, a)
             elif a.kind == SELL:
                 await self._sell(live, a)
+            elif a.kind == SELL_PART:
+                await self._sell_part(live)
             elif a.kind == TOUCHED:
                 self.store.save(self.mode, live)
                 t = live.trade
@@ -2632,13 +2672,17 @@ class Trader:
                 if self.rules.stretch3 and most >= 3 and not after_loss:      # after a loss: 2 at most
                     # Three requires actual depth within the limit. A cheap top level
                     # can hide an unfillable third lot in the average ask.
-                    value = limit * 3 * qty
-                    need3 = value + side_charges(live.contract.exchange, "BUY", value) + 50
-                    if funds >= need3 and q.asks and self._offers(q, 3 * qty, limit):
-                        count = 3
+                    for n in range(3, most + 1):
+                        value = limit * n * qty
+                        need3 = value + side_charges(live.contract.exchange, "BUY", value) + 50
+                        if not (funds >= need3 and q.asks and self._offers(q, n * qty, limit)):
+                            break
+                        count = n
                 qty = live.planned_qty = count * qty
                 why_two = f"{count} lots" if even else f"{count} lots: OI favours it" + (
                     ", and after a loss the index moves our way" if after_loss else "")
+                if count > EXPIRY_STEPS.near_lots:
+                    why_two += ": today's SENSEX profit pays for more than 3"
             else:
                 why_two = "1 lot: not enough money for 2"
         if self._limited(live):               # the stop itself must keep the day inside its limit
@@ -2736,7 +2780,10 @@ class Trader:
             if price - live.trade.deepest_stop(price) > steps.far_stop and self._late(live):
                 return min(most, steps.far_lots), (f"{steps.far_lots} lot: a late call (more than {steps.late_after} SENSEX calls "
                                                    f"before it) with its stop more than {steps.far_stop} points away")
-            return min(most, steps.near_lots), ""
+            usual = min(most, steps.near_lots)
+            if self._may_buy_more(most):
+                return MORE_LOTS.lots(price - live.trade.deepest_stop(price), live.contract.lot_size, usual, self._steps_earned()), ""
+            return usual, ""
         if not self.rules.near_one(live.contract.underlying):
             return 2, ""
         price, t1 = (q.ask if q is not None else None) or limit, live.levels.targets[0]
@@ -2750,6 +2797,21 @@ class Trader:
                 room -= self._first_stop_loss(lv, lv.trade.entry, lv.held)
         three = self._first_stop_loss(live, price, 3 * live.contract.lot_size) + ORDER_COSTS
         return (3 if three <= room else 2), ""
+
+    def _may_buy_more(self, most: int) -> bool:
+        """TE_SENSEX_FIVE: may a near call buy more than the usual three lots at all? Not when the owner allows fewer."""
+        return self.rules.sensex_five and most >= EXPIRY_STEPS.near_lots
+
+    def _steps_earned(self) -> Decimal:
+        """What the trades of TE_SENSEX_STEPS have made today: the booked ones, and what is already sold of one that goes on
+        (less all it paid to buy and sell so far)."""
+        total = self.book.steps_net() if self.book is not None else Decimal(0)
+        for lv in self._steps_open():
+            if lv.sold_qty:
+                ex = lv.contract.exchange
+                total += (lv.sell_value - lv.buy_value / lv.bought_qty * lv.sold_qty - side_charges(ex, "BUY", lv.buy_value, lv.buy_orders)
+                          - side_charges(ex, "SELL", lv.sell_value, lv.sell_orders))
+        return total
 
     def _late(self, live: Live) -> bool:
         """TE_SENSEX_STEPS: had the teacher posted more than late_after SENSEX calls before this one that day, bought or not?
@@ -3016,6 +3078,57 @@ class Trader:
             return
         await self.after_sell(live, a.reason)
 
+    def _note_part(self, live: Live, before: int, fill: Fill) -> None:
+        """Units above three were sold at their own stop (before: how many there were). Not when the whole trade was sold."""
+        gone = before - live.part
+        if gone > 0 and fill.qty and live.held >= live.usual_qty:
+            live.trade.part_sold(gone, fill.price, self.clock())
+
+    async def _sell_part(self, live: Live) -> None:
+        """TE_SENSEX_FIVE: the lots above three reached their own stop: sold at once at the market bid, the others go on. Tried
+        again every 5 s (clock_tick) until they are sold; the trade's own exits sell everything, these lots too."""
+        qty, keep, stop = live.part, live.usual_qty, live.trade.part_stop
+        self.store.save(self.mode, live)      # that they are to be sold is saved before any order is touched
+        if qty <= 0:
+            return
+        live.next_part = _time.monotonic() + 5
+        began, q = _time.monotonic(), self._sell_quote(live, qty)
+        try:
+            fill = await self.broker.sell_part(live.contract, qty, keep, lambda: self._sell_quote(live, qty), live.call_id,
+                                               live.counted, live.stop_order, live.trade.stop, live.sell_rounds, known=live.counted)
+        except Exception as exc:              # noqa: BLE001 - still held: tried again
+            live.sell_rounds += 1
+            live.next_part = _time.monotonic() + 5
+            self.store.save(self.mode, live)
+            await self.alert_once(f"part:{live.call_id}", f"Sale of {qty} of {live.label()} at their own stop failed ({exc}). "
+                                  f"Retrying every 5 s; check Zerodha.", every_sec=120)
+            return
+        live.sell_rounds += 1
+        live.next_part = _time.monotonic() + 5
+        live.absorb_sell(fill)
+        self._note_part(live, qty, fill)
+        for n in fill.notes:
+            self.log(n, live.call_id)
+        if fill.stop_cancelled:
+            live.stop_order = fill.stop_order          # the old stop order is gone: this is the new one (or None)
+        self.log(f"part sale msg={live.call_id.split(':')[-1]} stop={stop} bid={None if q is None else q.bid} sold={fill.qty} "
+                 f"price={fill.price} left={live.part} total_ms={(_time.monotonic() - began) * 1000:.0f} "
+                 f"steps={[[what, round((at - began) * 1000)] for what, at in fill.steps]}", live.call_id)
+        if live.held <= 0:                    # (its stop order sold everything meanwhile)
+            live.trade.teacher_exit(live.trade.stop_reason or "stop")        # OPEN -> SELLING
+            await self.after_sell(live, "found at Zerodha")
+            return
+        self.store.save(self.mode, live)
+        guard, kind = (await self._stop_guard(live)) if self.mode == "real" else ("", "")
+        if fill.qty:
+            await self.fill_notice(live, live.partial_sale(fill) + (
+                f" {live.part} more to sell at their own stop: again in 5 s.{guard}" if live.part else
+                f"\nThese were the lots above 3, at their own stop{'' if stop is None else f' {money(stop)}'}. The others go on, "
+                f"stop {money(live.trade.stop)}.{guard}"))
+        if live.part and not fill.qty:
+            await self.alert_once(f"part:{live.call_id}:{kind}", f"{live.label()}: {live.part} to sell at their own stop, not sold yet "
+                                  f"({'; '.join(fill.notes)[:200] or 'not filled'}). Again every 5 s; check Zerodha.{guard}", every_sec=120)
+
     async def _stop_guard(self, live: Live) -> tuple:
         """What Zerodha says about the stop order right now: (text for the group, kind)."""
         if not live.stop_order:
@@ -3127,6 +3240,9 @@ class Trader:
                     "decided": sale["at"].isoformat() if sale else None, "bid": text(sale.get("bid")),
                     "ltp": text(sale.get("ltp")), "took_ms": took, "steps": steps,
                     "zerodha": {i: when.get(i) for i in ids}, "booked": self.clock().isoformat()}
+            if live.trade.part_qty:
+                data["part"] = {"qty": live.trade.part_qty, "price": str(live.trade.part_exit.quantize(Decimal("0.0001"))),
+                                "at": live.trade.part_at.isoformat()}
             self.store.save_sale(self.mode, live, data)
             self.log(f"sale msg={live.call_id.split(':')[-1]} by={by} reason={data['reason']} stop={data['stop']} "
                      f"bid={data['bid']} price={data['price']} decided={sale['at'].time().isoformat('milliseconds') if sale else None} "
@@ -3273,6 +3389,9 @@ class Trader:
                 entry = money(snap["entry"]) if snap.get("entry") is not None else "?"
                 exit_px = money(snap["exit"]) if snap.get("exit") is not None else "?"
                 lines.append(f"• {what} × {r['sold_qty']}: {entry} → {exit_px} ({reason}) {money(r['net'])}")
+                if snap.get("part_qty"):
+                    lines.append(f"   {snap['part_qty']} of them were the lots above 3, sold earlier at {money(snap['part_exit'])} "
+                                 f"by their own stop")
                 if snap.get("old_exit") is not None and snap.get("exit") is not None:
                     gain = (_d(snap["exit"]) - _d(snap["old_exit"])) * int(r["sold_qty"])
                     old.append(gain)
@@ -3735,6 +3854,13 @@ def steps_text() -> str:
             + f"once {s.fell} points down sold back at the buy price; own loss limit {money(s.day_limit)} a day")
 
 
+def five_text() -> str:
+    """TE_SENSEX_FIVE in a few words, for the same two places."""
+    m, usual = MORE_LOTS, EXPIRY_STEPS.near_lots
+    return (f"; {usual + 1} or {m.most} lots when today's SENSEX profit covers what they can lose more and the trade loses at most "
+            f"{money(m.risk)} at its first stop, those above {usual} sold {m.behind} points behind the best price from +{m.arm}")
+
+
 def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:
     """', ...' for the start message and the check: how SENSEX is traded on this day."""
     back, today = rules.sensex_real_from, rules.for_day(day)
@@ -3743,7 +3869,7 @@ def sensex_terms(rules: TradeRules, day: date, lots: str) -> str:
         return ", SENSEX on paper only" + (f" (real money from {back:%d %b}{only})" if back else "")
     if today.expiry_only:
         return (f", SENSEX by {SENSEX_NAME}: real money only on its expiry day (Thursday), on paper on all others ("
-                + lots.format(rules.sensex_lots) + (steps_text() if rules.sensex_steps else
+                + lots.format(rules.sensex_lots) + (steps_text() + (five_text() if rules.sensex_five else "") if rules.sensex_steps else
                                                     " with the second chance and the later profit lock") + ")")
     return ((", " + lots.format(rules.sensex_lots) if rules.sensex_lots else "")
             + (f" with the second chance ({'profit steps' if rules.sensex_steps else 'later profit lock'} on its expiry day)"
@@ -3808,6 +3934,7 @@ async def check(settings: TraderSettings) -> int:
     print("SENSEX on its expiry day (TE_SENSEX_STEPS): " + (
         f"up to {EXPIRY_STEPS.near_lots} lots{steps_text()}; no open interest exit; the second chance only on the far calls"
         if rules.sensex_steps else "off"))
+    print("SENSEX with more lots (TE_SENSEX_FIVE): " + (f"on{five_text()}" if rules.sensex_five else "off"))
     if settings.mode == "paper":
         print(f"paper starting balance: {money(settings.paper_wallet)}")
     try:

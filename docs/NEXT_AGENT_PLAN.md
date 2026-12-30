@@ -1,3 +1,26 @@
+## Teacher Execution Start_I_Sensex_Expiry with four or five lots | 30 December 2026
+
+Problem. On its expiry day SENSEX is the strategy's best earner, but a near call buys three lots at most, also when the day has already earned enough to pay for more. Plain five lots earn more and lose more: worst trade -4,389 instead of -2,874.
+
+Decision (owner, 30 December, evening: "this one section develop and immediately put in production in live strategy"). Near calls on the option's own expiry day only:
+1. five lots, else four, when what the trade loses at its first stop is at most Rs 2,700 and the SENSEX result already made that day covers what the lots above three can lose more. Otherwise three, or one, as before;
+2. from 25 points of gain the lots above three have a stop of their own: 8 points behind the best price, never below the buy plus costs. At it, or once the price jumped below it, they are sold at once at the market bid;
+3. the other three lots go on by the rules of today, and nothing else changes.
+
+Contract. teacher_trade.MoreLots and MORE_LOTS (5 lots, 2,700, 15 a lot for costs, 25, 8), TradeRules.sensex_five, setting TE_SENSEX_FIVE (on by default with TE_SENSEX_STEPS; off: three lots at most). New action SELL_PART: the trade stays open. One stop order at Zerodha covers every lot held; for the part sale it is first made smaller, down to the three lots that stay, and only then the others are sold (never more sell orders working than held). If it cannot be made smaller it is cancelled and placed again after the sale. The own stop is watched by the trader; with the PC off the common stop order at Zerodha protects all lots. The trade's snapshot gets part_due, part_qty, part_exit, part_at; no table, no migration. The partner still gets one lot. Paper runs and NIFTY are unchanged.
+
+Files. teacher_trade, teacher_trader, teacher_broker, teacher_kite, teacher_sensex_rules, teacher_daycheck, tests/test_teacher_sensex_five.py (new).
+
+Acceptance. Every study trade through the built code gives the tested money; random paths match a second writing of the rule across restarts; faults at Zerodha (refused, late, lost replies, stop order sold meanwhile) never sell more than held and never leave lots without a stop for good; with the setting off everything is as before; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing open and the market closed. Rollback: TE_SENSEX_FIVE=off and a restart, or revert the merge.
+
+Limits. Chosen on 68 expiry days that were all seen before: 194,985 instead of 170,110, worst trade -2,874, worst day -3,435. Blind on held-back days the gain was 6%, not 15%. 51 trades with extra lots in 68 days.
+
+Status 30 December: built in Dev on a6051671, branch claude/teacher-sensex-five-lots; release the same evening. 2,258 Teacher tests pass in eleven parts (107 new; 2 skipped as before). 49 deliberate breaks: 36 caught at once; the rest led to sharper tests and to two needless steps being taken out, after that all are caught. All 403 study trades give the study's lots, 401 the same end; the two others are the known half-tick roundings on one lot. The whole trader on the 15 recorded expiry days, SENSEX alone: 57,740 instead of 48,525; switched off it trades exactly as Production on all 15. No real order was placed for the test: the part sale at Zerodha is first seen for real on the first trade with four or five lots.
+
+Next. Check the first expiry day (31 December) trade by trade: lots, the size of the stop order after a part sale, both prices. Judge after 5 and 10 new expiry days. No number changes before.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry at any price | 30 December 2026
 
 Problem. Start_I_Sensex_NonExpiry left out options whose buy range ended above 250. That number does not hold up: 275 in its place cuts the simulated profit by three quarters, picked blind a limit is worse than none, and on 22 of 62 days it leaves out every call. On 30 December all six readable calls were above it and the run bought nothing.

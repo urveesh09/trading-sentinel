@@ -97,13 +97,18 @@ real money from 30 Dec 2026 (SENSEX_REAL_FROM), only for an option that expires 
     holding 70% of it; there the emergency stop is 1.5 times the distance and the wait 40 minutes.
 TE_SENSEX_STEPS (30 Dec 2026; on by default with TE_SENSEX_SECOND) changes the calls on the option's own expiry day once
 more (EXPIRY_STEPS; off brings the rules above back). The price about to be paid decides which of two kinds a call is:
-  * near, T1 at most 20% above the price: up to three lots, only the first stop and no second chance. From 25 points of
+  * near, T1 at most 20% above the price: up to three lots (TE_SENSEX_FIVE: five), only the first stop and no second chance. From 25 points of
     gain the stop holds 20% of the best gain, from 50 half of it, from 100 80%, never below the buy plus costs. One lot
     only after more than three SENSEX calls of the teacher that day with the first stop more than 28 points away. Once
     the bid was 30 points under the buy, the trade is sold as soon as it is back at the buy price;
   * far, all others: one lot, with the second chance and the later profit lock of the expiry day;
   * no open interest exit on either;
   * these trades have a loss limit of their own, Rs 3,500 a day with the open ones at their stops, inside TE_MAX_DAY_LOSS.
+TE_SENSEX_FIVE (30 Dec 2026; on by default with TE_SENSEX_STEPS) adds lots to the near calls (MORE_LOTS; off: three at most):
+  * five lots, else four, when the trade loses at most Rs 2,700 at its first stop and the SENSEX result already made that day
+    covers what the lots above three can lose more. Otherwise three, as before;
+  * from 25 points of gain the lots above three have a stop of their own, 8 points behind the best bid and never below the buy
+    plus costs. At it, or once the price jumped below it, they are sold at once and the other three go on by the steps.
 "classic" keeps the rules above unchanged.
 
 Recommendations built in (each a setting)
@@ -141,6 +146,7 @@ ACTIVE = frozenset({WAITING, BUYING, OPEN, SELLING})
 BUY, SET_STOP, MOVE_STOP, SELL, CANCEL = "BUY", "SET_STOP", "MOVE_STOP", "SELL", "CANCEL"
 TOUCHED = "TOUCHED"    # TE_SENSEX_SECOND: the first stop was touched (TE_SENSEX_STEPS: it fell far, FELL); no order, only
 FELL = "fell_far"      # ... to be saved and told
+SELL_PART = "SELL_PART"    # TE_SENSEX_FIVE: only the lots above the usual three are sold; the trade stays OPEN
 
 
 def _d(value) -> Decimal:
@@ -253,6 +259,33 @@ EXPIRY_STEPS = ExpirySteps(Decimal("0.20"), ((Decimal(25), Decimal("0.2")), (Dec
 
 
 @dataclass(frozen=True)
+class MoreLots:
+    """TE_SENSEX_FIVE: lots above EXPIRY_STEPS.near_lots for a near call, and how those are sold."""
+    most: int                                  # lots
+    risk: Decimal                              # rupees: the most the whole trade may lose at its first stop with them
+    fees: Decimal                              # ... with this much for costs, a lot
+    arm: Decimal                               # from this many points of gain (best bid) they have a stop of their own ...
+    behind: Decimal                            # ... this many points behind the best bid
+
+    def __post_init__(self):
+        if self.most < 1 or min(self.risk, self.arm, self.behind) <= 0 or self.fees < 0 or self.behind >= self.arm:
+            raise ValueError("bad settings of the lots above three")
+
+    def lots(self, fall: Decimal, lot: int, usual: int, earned: Decimal) -> int:
+        """How many lots to buy instead of the usual ones. fall: points from the price down to the first stop; lot: units in
+        a lot; earned: what these trades have already made today, in rupees."""
+        def lose(n):
+            return (fall * lot + self.fees) * n
+        for n in range(self.most, usual, -1):
+            if lose(n) <= self.risk and earned >= lose(n) - lose(usual):
+                return n
+        return usual
+
+
+MORE_LOTS = MoreLots(5, Decimal(2700), Decimal(15), Decimal(25), Decimal(8))
+
+
+@dataclass(frozen=True)
 class TradeRules:
     strategy: str = CLASSIC                    # TradeRules.from_env defaults to GSAFE_SMARTER
     second_lot: bool = True                    # gsafe_smarter: a second lot when OI favours the call
@@ -302,6 +335,7 @@ class TradeRules:
     sensex_lots: Optional[int] = None          # most lots of a SENSEX call (TE_SENSEX_LOTS); None: as any other call
     sensex_second: bool = False                # SENSEX by the rules of the second chance (TE_SENSEX_SECOND)
     sensex_steps: bool = False                 # ... and on the option's expiry day by EXPIRY_STEPS (TE_SENSEX_STEPS)
+    sensex_five: bool = False                  # ... there with four or five lots when the day pays for them (TE_SENSEX_FIVE)
     sensex_paper: bool = False                 # SENSEX is traded on paper only (TE_SENSEX_PAPER) ...
     sensex_real_from: Optional[date] = None    # ... until this day
     sensex_expiry_from: Optional[date] = None  # ... and from this day real only when the option expires that day
@@ -366,6 +400,8 @@ class TradeRules:
             raise ValueError("TE_SENSEX_SECOND needs one of the strategies " + ", ".join(GUARDIANS))
         if self.sensex_steps and not self.sensex_second:
             raise ValueError("TE_SENSEX_STEPS needs TE_SENSEX_SECOND")
+        if self.sensex_five and not self.sensex_steps:
+            raise ValueError("TE_SENSEX_FIVE needs TE_SENSEX_STEPS")
         if self.nifty_two and not self.stretch3:
             raise ValueError("two lots of a NIFTY call need the start_ii rules")
         if self.nifty_min_room is not None and self.nifty_min_room < 0:
@@ -470,6 +506,8 @@ class TradeRules:
         take("TE_SENSEX_SECOND", "sensex_second", _onoff)
         kw["sensex_steps"] = kw["sensex_second"]                                    # the owner's choice of 30 Dec 2026
         take("TE_SENSEX_STEPS", "sensex_steps", _onoff)
+        kw["sensex_five"] = kw["sensex_steps"]                                      # the owner's choice of 30 Dec 2026
+        take("TE_SENSEX_FIVE", "sensex_five", _onoff)
         # one lot: the owner's choice of 24 Dec 2026; up to three with the second chance: of 29 Dec 2026
         kw["sensex_lots"] = (3 if kw["sensex_second"] else 1) if kw["strategy"] in GUARDIANS else None
         take("TE_SENSEX_LOTS", "sensex_lots", lambda v: int(str(v).strip()))
@@ -628,6 +666,9 @@ class TeacherTrade:
         self.expiry_steps: Optional[ExpirySteps] = None      # TE_SENSEX_STEPS, on the option's own expiry day
         self.near: Optional[bool] = None             # ... a near call or a far one; None until the buy (choose)
         self.fell = False                            # ... near: its bid was once EXPIRY_STEPS.fell under the buy
+        self.part = False                            # TE_SENSEX_FIVE: it holds lots above the usual three (kept by the trader)
+        self.part_due = False                        # ... they reached their own stop: to be sold, until they are
+        self.part_qty, self.part_exit, self.part_at = 0, None, None      # ... units sold that way, their price, and when
         if self.guardian and rules.sensex_second:
             today = received_at.astimezone(IST).date() == expiry
             self.second = EXPIRY_SECOND if today else USUAL_SECOND
@@ -671,8 +712,9 @@ class TeacherTrade:
         if self.state == WAITING:
             return self._waiting(q)
         if self.state == OPEN:
-            return ((self.on_deleted(q) if self.orphan else [])
+            acts = ((self.on_deleted(q) if self.orphan else [])
                     or (self._open_smarter(q, oi) if self.rules.smarter else self._open(q)))
+            return self._part_hit(_price(q.ltp)) + acts
         return []                       # BUYING / SELLING wait for the fill; ended trades ignore quotes
 
     def bought(self, price, at: datetime, cost=None, least_stop=None) -> list:
@@ -735,8 +777,31 @@ class TeacherTrade:
         self.cost = Decimal(0) if cost is None else max(Decimal(0), _d(cost))
         if self.rules.smarter:
             self.peak = price           # the best bid seen since the fill (starts at the fill)
-            self.fell = False
+            self.fell = self.part_due = False
+            self.part_qty, self.part_exit, self.part_at = 0, None, None
             self.old_stop = self.old_exit = self.move = None
+
+    @property
+    def part_stop(self) -> Optional[Decimal]:
+        """TE_SENSEX_FIVE: the own stop of the lots above three; None: there are none, or they still share the common stop.
+        It hangs on the best bid alone, so it never falls and a restart finds it again."""
+        if not self.part or not self.near or self.peak is None or self.peak - self.entry < MORE_LOTS.arm:
+            return None
+        return to_tick(max(self.floor, self.peak - MORE_LOTS.behind), self.rules.tick)
+
+    def _part_hit(self, ltp: Optional[Decimal]) -> list:
+        """The lots above three at this last price, after the rest of the trade was looked at (it goes first)."""
+        stop = self.part_stop
+        if self.state != OPEN or self.part_due or stop is None or ltp is None or ltp > stop:
+            return []
+        self.part_due = True
+        return self._emit(Action(SELL_PART, stop, "own_stop"))
+
+    def part_sold(self, qty: int, price, at: datetime) -> None:
+        """This many of the lots above three are sold, at this price (told again for the rest if it took more than one try)."""
+        price = _d(price)
+        self.part_exit = price if not self.part_qty else (self.part_exit * self.part_qty + price * qty) / (self.part_qty + qty)
+        self.part_qty, self.part_at = self.part_qty + qty, at
 
     def late_fill(self, price, at: datetime, cost=None, least_stop=None) -> list:
         """A buy order filled after the trade had stopped waiting for it, or after it had
@@ -824,6 +889,10 @@ class TeacherTrade:
             out["touched"] = None if self.touched is None else self.touched.isoformat()
         if self.expiry_steps:
             out["near"], out["fell"] = self.near, self.fell
+            if self.part_due:
+                out["part_due"] = True
+            if self.part_qty:
+                out.update(part_qty=self.part_qty, part_exit=str(self.part_exit), part_at=self.part_at.isoformat())
         if self.room:
             out["move"] = None if self.move is None else str(self.move)
         if self.t1_lock:
@@ -850,7 +919,10 @@ class TeacherTrade:
         self.move = None if snap.get("move") is None else _d(snap["move"])
         self.watched = None if snap.get("watched") is None else _d(snap["watched"])
         self.touched = None if snap.get("touched") is None else datetime.fromisoformat(snap["touched"])
-        self.fell = bool(snap.get("fell", False))
+        self.fell, self.part_due = bool(snap.get("fell", False)), bool(snap.get("part_due", False))
+        self.part_qty = int(snap.get("part_qty") or 0)
+        self.part_exit = None if snap.get("part_exit") is None else _d(snap["part_exit"])
+        self.part_at = None if snap.get("part_at") is None else datetime.fromisoformat(snap["part_at"])
         if self.expiry_steps is not None:
             if "near" in snap:
                 self.near = snap["near"]

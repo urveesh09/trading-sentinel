@@ -33,10 +33,10 @@ class SlowKite(FakeKite):
         await asyncio.sleep(self.lag)
         return await super().place(**kw)
 
-    async def modify(self, oid, price, trigger_price=None, order_type="SL"):
+    async def modify(self, oid, price, trigger_price=None, order_type="SL", quantity=None):
         await asyncio.sleep(self.lag)
         self.modified.append(trigger_price)
-        await super().modify(oid, price, trigger_price, order_type)
+        await super().modify(oid, price, trigger_price, order_type, quantity)
 
     async def orders(self):
         self.reads.append(time.monotonic())
