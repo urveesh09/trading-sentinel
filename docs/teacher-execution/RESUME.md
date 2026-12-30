@@ -1,3 +1,7 @@
+## Teacher Execution | Closer NIFTY lock when the first target is close | 30 December 2026
+
+Branch claude/teacher-close-lock on f354b503, Dev only. When T1 is less than 7 points above our price, the stop follows the best bid after T1 by at most that distance until 20 points are gained; then the roomier lock as before (TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii). Open interest and a 60 second rule were tried for it and are not in the code. See the system guide and the active plan.
+
 ## Teacher Execution | The partner buys directly at the teacher's price | 30 December 2026
 
 Branch claude/teacher-partner-direct on b6ffc735. Every NIFTY and SENSEX call is watched for the partner on its own and bought as soon as the price is in the teacher's range, whatever our own account does with it. Still not the day's first call, our deadlines, a stop order at the teacher's SL, one lot. See the system guide and the active plan.

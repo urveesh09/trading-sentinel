@@ -3096,7 +3096,7 @@ Declared tables: `tt_partner`
 
 The roomier NIFTY lock beside the current one (TE_NIFTY_ROOM, 23 Dec 2026). Moves how much the option's best bid normally moves in 5 seconds, from the prices since the call. Twin the same trade under the lock that is not in use: same buy, same prices, no orders. It is fed from the price stream and never touches the real trade. When the real trade was sold by its lock the twin watches on until it would have sold too, at the latest at the square-off time.
 
-Top-level declarations: `Moves` (line 23), `Twin` (line 54)
+Top-level declarations: `Moves` (line 24), `Twin` (line 55)
 
 Engine dependencies: `teacher_trade`
 
@@ -3134,7 +3134,7 @@ Engine dependencies: `teacher_parser`
 
 Teacher Execution trade rules: the owner's buy, stop and exit rules (18 Dec 2026). Pure and deterministic: quotes in, actions out. No broker, no I/O, no clock. Paper trading (phase 3) and real orders (phase 4) both drive this one object, so the rules are written and tested once. Prices are Decimal points of premium. Owner rules * One entry and one exit per call: no averaging, no partial exit, no re-entry, and no second trade on an option that is already being traded. * Size: TE_LOTS lots (default 1). * Buy only between the called price and TE_ENTRY_ABOVE (5) above it, never lower. Above that the call is ignored at once (a wrong message, or the move is gone); below it, wait for the price to r
 
-Top-level declarations: `_d` (line 127), `to_tick` (line 137), `Amount` (line 144), `_onoff` (line 165), `_hhmm` (line 174), `SecondChance` (line 194), `TradeRules` (line 213), `CallLevels` (line 461), `Quote` (line 486), `Action` (line 501), `depth_price` (line 507), `sized` (line 524), `offered` (line 533), `_price` (line 541), `TeacherTrade` (line 548), `TeacherBook` (line 951)
+Top-level declarations: `_d` (line 131), `to_tick` (line 141), `Amount` (line 148), `_onoff` (line 169), `_hhmm` (line 178), `SecondChance` (line 198), `TradeRules` (line 217), `CallLevels` (line 472), `Quote` (line 497), `Action` (line 512), `depth_price` (line 518), `sized` (line 535), `offered` (line 544), `_price` (line 552), `TeacherTrade` (line 559), `TeacherBook` (line 971)
 
 Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests/test_teacher_trader.py`
 
@@ -3142,7 +3142,7 @@ Related tests: `python-engine/tests/test_teacher_trade.py`, `python-engine/tests
 
 Teacher Execution trader: trades the teacher's admitted calls by the owner's rules. TE_MODE=paper (default) live Kite prices, fills simulated at the ask / bid, a wallet that starts at TE_PAPER_WALLET (Rs 15,000) and carries over day to day. The wallet is worked out from the saved trades (start + every trade's money in and out), so a restart at any point can never pay or charge a fill twice. TE_MODE=real real orders on the owner's Zerodha account (product MIS, limit orders only, a stop-loss order at Zerodha as a safety net). The money for a buy is the own free cash Zerodha shows that day (Sentinel's "no extra margin" rule). It reads the calls the watch-only reader admitted (data/teacher_execu
 
-Top-level declarations: `now_ist` (line 103), `_print_line` (line 107), `TraderSettings` (line 116), `contract_to_json` (line 205), `contract_from_json` (line 211), `levels_to_json` (line 217), `levels_from_json` (line 222), `Store` (line 227), `StorePending` (line 331), `Ledger` (line 408), `Live` (line 478), `Approval` (line 643), `classify` (line 652), `money` (line 667), `Trader` (line 674), `Delivery` (line 3260), `inspect_account` (line 3335), `Runtime` (line 3364), `lots_text` (line 3617), `sensex_terms` (line 3630), `status_text` (line 3644), `check` (line 3652), `main` (line 3735)
+Top-level declarations: `now_ist` (line 103), `_print_line` (line 107), `TraderSettings` (line 116), `contract_to_json` (line 205), `contract_from_json` (line 211), `levels_to_json` (line 217), `levels_from_json` (line 222), `Store` (line 227), `StorePending` (line 331), `Ledger` (line 408), `Live` (line 478), `Approval` (line 643), `classify` (line 652), `money` (line 667), `Trader` (line 674), `Delivery` (line 3262), `inspect_account` (line 3337), `Runtime` (line 3366), `lots_text` (line 3621), `sensex_terms` (line 3634), `status_text` (line 3648), `check` (line 3656), `main` (line 3743)
 
 Engine dependencies: `teacher_bot`, `teacher_broker`, `teacher_kite`, `teacher_observer`, `teacher_oi`, `teacher_parser`, `teacher_partner`, `teacher_room`, `teacher_trade`, `teacher_userclient`
 

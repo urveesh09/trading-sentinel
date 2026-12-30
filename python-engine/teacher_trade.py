@@ -64,6 +64,10 @@ day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trade
   * from T1 it holds at least fill + 75% of D and follows by 14 times the option's normal 5-second movement
     (never closer than the trail above; 1% of the fill stands in for the movement when it is not known yet);
   * from T2 it also holds the middle between T1 and T2.
+TE_CLOSE_T1_LOCK (30 Dec 2026; on by default with start_ii and start_iii, only while TE_NIFTY_ROOM is on) is for NIFTY
+buys whose T1 is less than close_t1 (7) points above our price: from T1 until the best bid has gained close_t1_until (20)
+points, the stop follows the best bid by at most D. From there on it is the roomier lock again, so a big run keeps its
+room; what was reached stays, no stop moves down. The roomier lock is followed beside those trades for the report.
 "start_ii" (27 Dec 2026, the owner calls it Start_II) is pinnacle_g_stretch3_sensex_guardian (Start_I) with three
 changes on NIFTY calls, and with its own rules for SENSEX (TE_SENSEX_SECOND, below):
   * no open interest exit: a trade ends by its stop, its lock, 15:15 or the teacher's word;
@@ -225,6 +229,8 @@ class TradeRules:
     room_d: tuple = (Decimal(10), Decimal(20))       # ... those borders of D
     room_hold: Decimal = Decimal("0.75")       # ... share of D held once T1 is reached
     room_moves: Decimal = Decimal(14)          # ... trail after T1, in normal 5-second movements
+    close_t1: Optional[Decimal] = None         # ... T1 less than this many points above our price: after T1 the trail is
+    close_t1_until: Decimal = Decimal(20)      # ... at most D, until this many points are gained (TE_CLOSE_T1_LOCK)
     floor_min: Decimal = Decimal(2)            # ... the trail never goes below fill + max(this, costs + tick)
     oi_exit_at: Decimal = Decimal(1)           # ... the OI exit needs the bid this many D below the fill
     guard_arm: Decimal = Decimal(20)           # SENSEX guardian: points gained (best bid) that start the lock
@@ -305,6 +311,8 @@ class TradeRules:
         if min(self.room_gaps) <= 0 or not 0 < self.room_d[0] <= self.room_d[1] or not 0 < self.room_hold < 1 \
                 or self.room_moves <= 0:
             raise ValueError("bad roomier NIFTY lock settings")
+        if self.close_t1 is not None and not 0 < self.close_t1 <= self.close_t1_until:
+            raise ValueError("bad settings of the lock for a close first target")
         if self.guard_arm <= 0 or not 0 < self.guard_keep < 1 or self.guard_oi_exit <= 0:
             raise ValueError("bad SENSEX guardian settings")
         if self.sensex_lots is not None and not 1 <= self.sensex_lots <= 3:
@@ -405,6 +413,9 @@ class TradeRules:
                 kw["nifty_close"] = Decimal("0.08")
         kw["nifty_room"] = "on" if kw["strategy"] in GUARDIANS else "off"           # the owner's choice of 23 Dec 2026
         take("TE_NIFTY_ROOM", "nifty_room", lambda v: str(v).strip().lower())
+        close = get("TE_CLOSE_T1_LOCK")                 # Start_II and Start_III: the owner's idea of 30 Dec 2026
+        if _onoff(close) if close is not None and str(close).strip() else kw["strategy"] in (START_II, START_III):
+            kw["close_t1"] = Decimal(7)
         kw["sensex_second"] = kw["strategy"] in (START_II, START_III)               # the owner's choice of 29 Dec 2026
         take("TE_SENSEX_SECOND", "sensex_second", _onoff)
         # one lot: the owner's choice of 24 Dec 2026; up to three with the second chance: of 29 Dec 2026
@@ -909,6 +920,12 @@ class TeacherTrade:
         """gsafe_smarter: the lowest price at which a lock, or the second chance, may sell (above costs)."""
         return self.entry + max(self.rules.floor_min, self.cost + self.rules.tick)
 
+    @property
+    def close_t1(self) -> bool:
+        """TE_CLOSE_T1_LOCK: the first target is close to our price, so the trail after it is shorter."""
+        near = self.rules.close_t1
+        return self.room and near is not None and self.entry is not None and self.levels.targets[0] - self.entry < near
+
     def _room_stop(self, gap: Decimal, at: datetime) -> Decimal:
         """TE_NIFTY_ROOM: where the roomier lock stands for the best bid so far (gap is D)."""
         r, targets = self.rules, self.levels.targets
@@ -922,7 +939,10 @@ class TeacherTrade:
         second = targets[1] if len(targets) > 1 else targets[0] + gap
         if self.peak >= second:
             hold = max(hold, (targets[0] + second) / 2)
-        return max(hold, self.peak - max(near, r.room_moves * self.move))
+        wide = max(near, r.room_moves * self.move)
+        if self.close_t1 and self.peak - self.entry < r.close_t1_until:
+            wide = min(wide, max(gap, near))
+        return max(hold, self.peak - wide)
 
     def _follow_old(self, stop: Decimal, ltp: Decimal, bid: Decimal) -> None:
         """Where the 10% trail would stand, and the first bid at which it would have sold."""

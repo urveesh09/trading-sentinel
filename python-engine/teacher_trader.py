@@ -76,7 +76,7 @@ from teacher_trade import (ACTIVE, BUY, BUYING, CANCEL as A_CANCEL, CANCELLED, C
                            EXPIRY_SECOND, STRETCH3, GUARDIANS, SENSEX_NAME, SENSEX_PAPER_FROM, SPECIAL_DAYS, TOUCHED,
                            USUAL_SECOND, TradeRules, _d, _price,
                            depth_price, offered, sized, to_tick)
-from teacher_room import ROOM, T1, Moves, Twin
+from teacher_room import ROOM, T1, WIDE, Moves, Twin
 from teacher_oi import INDEX_TOKEN, STRIKE_STEP, WATCH_STRIKES, IndexHistory, OiBoard
 
 ENGINE_DIR = Path(__file__).resolve().parent
@@ -987,7 +987,7 @@ class Trader:
                 if live.room is None or live.room.entry_at != t.entry_at:      # (a late fill starts again)
                     if t.state == CLOSED:
                         continue
-                    live.room = self._twin(live, T1 if self.rules.nifty_room == "on" else ROOM)
+                    live.room = self._twin(live, WIDE if t.close_t1 else T1 if self.rules.nifty_room == "on" else ROOM)
                     live.room.start(t.entry, t.entry_at, t.cost)
                     live.room.trade.orphan = t.orphan
                     live.room_freed = False
@@ -3218,13 +3218,15 @@ class Trader:
         if w["kind"] == ROOM:
             word = f"{money(abs(diff))} {'more' if diff > 0 else 'less'}" if diff else "the same"
             return [f"   roomier lock, recording only: about {money(w['exit'])}, {word}{gap}"]
-        word = f"the roomier lock made {money(abs(diff))} {'less' if diff > 0 else 'more'}" if diff else "the same"
-        return [f"   earlier lock: about {money(w['exit'])}, {word}{gap}"]
+        ours, other = ("close-T1", "wide") if w["kind"] == WIDE else ("roomier", "earlier")
+        word = f"the {ours} lock made {money(abs(diff))} {'less' if diff > 0 else 'more'}" if diff else "the same"
+        return [f"   {other} lock: about {money(w['exit'])}, {word}{gap}"]
 
     def _room_total(self, day: date) -> list:
         out = []
         for kind, sign, name in ((ROOM, 1, "Roomier NIFTY lock, recording only"),
-                                 (T1, -1, "Roomier NIFTY lock against the earlier one")):
+                                 (T1, -1, "Roomier NIFTY lock against the earlier one"),
+                                 (WIDE, -1, "Close-T1 NIFTY lock against the wide one")):
             done = [(d, sign * x) for d, x in self.store.room_results(self.mode, kind, day)]
             today = [x for d, x in done if d == day.isoformat()]
             if not today:
@@ -3589,7 +3591,9 @@ class Runtime:
                     + f", max {rules.max_open} trades, day loss limit {money(rules.max_day_loss)}"
                     + (" today only, open trades counted" if rules.hard_day_loss else "")
                     + (f", with {money(rules.outside_net)} from your own trade." if rules.outside_net else ".")
-                    + (" Roomier NIFTY profit lock: ON." if self.rules.smarter and self.rules.nifty_room == "on" else "")
+                    + (" Roomier NIFTY profit lock: ON" + (f", closer when T1 is under {self.rules.close_t1} points away."
+                                                           if self.rules.close_t1 is not None else ".")
+                       if self.rules.smarter and self.rules.nifty_room == "on" else "")
                     + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else "")
                     + (f" {self.partner_says}" if self.partner_says else ""))
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
@@ -3681,6 +3685,10 @@ async def check(settings: TraderSettings) -> int:
         print(f"NIFTY trail: {'held near T1, then half of D (at least 1.50 wide)' if rules.smarter and rules.t1_lock else '10% of D'}")
     print("roomier NIFTY lock (TE_NIFTY_ROOM): " + {"off": "off", "watch": "recorded beside each trade, never trades",
                                                    "on": "ON, it sells real trades"}[rules.nifty_room if rules.smarter else "off"])
+    if rules.smarter and rules.nifty_room == "on":
+        print("NIFTY lock for a close first target (TE_CLOSE_T1_LOCK): " + ("off" if rules.close_t1 is None else
+              f"ON, T1 under {rules.close_t1} points above the buy: after T1 it follows by at most that distance until "
+              f"{rules.close_t1_until} points are gained"))
     if rules.strategy in GUARDIANS:
         print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "
               f"OI exit at most {rules.guard_oi_exit} points below the fill")

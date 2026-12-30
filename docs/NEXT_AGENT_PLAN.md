@@ -1,3 +1,21 @@
+## Teacher Execution closer NIFTY lock when the first target is close | 30 December 2026
+
+Problem. On 30 December a NIFTY trade with T1 6 points away gained 16 points and was sold 4.5 points up: after T1 the roomier lock stays 14 normal movements behind, there more than twice the whole way to T1.
+
+Decision (owner, 30 December). Develop the 60 second version in Dev, let open interest decide how it behaves, and if that is not better develop the original. Open interest did not make it better, so the original is built: T1 less than 7 points above our price, after T1 the stop follows the best bid by at most that distance until 20 points are gained, then the roomier lock as before.
+
+Evidence. The trader's own code on 108 days that have such a trade (Start_II, 25,000 a day): 224,734 instead of 214,591, 33 trades better, 3 worse, no win lost, worst day the same. The 60 second version loses 1,953 there. 468 ways to let open interest decide it: none reaches the original, also when its one very bad trade is left out; chosen blind they lose 3,201.
+
+Contract. TradeRules.close_t1 (7) and close_t1_until (20); TeacherTrade.close_t1 and _room_stop. Setting TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii, only while TE_NIFTY_ROOM is on. NIFTY only. Entries, lots, first stop, start of the lock, room before T1 and everything of SENSEX and of the partner are unchanged. teacher_room.Twin of kind "wide" follows the roomier lock beside these trades (tt_room, no new table); the others keep the earlier lock beside them.
+
+Acceptance. The build gives the tested rule trade by trade on all 108 days, and Production's trades when switched off; random paths match a second writing of the rule across restarts; all Teacher tests pass.
+
+Rollout. Not released. On the owner's word: GitHub, pull in Production, restart the Teacher Trader with nothing open. Rollback: TE_CLOSE_T1_LOCK=off and a restart, or revert the merge.
+
+Limits. The borders 7 and 20 were chosen on days already seen. One big run that dips by more than the way to T1 before 20 points would cost about 8,000 with two lots. About three trades a month change. The stop order moves more often: on 4 of 154 trades more than Zerodha's 25 changes (1 before); then the trader places a new one, as it did.
+
+Next. After 10 trades with a line "wide lock: about" in the evening report, compare both locks once.
+
 ## Teacher Execution partner buys directly at the teacher's price | 30 December 2026
 
 Problem. The partner's buy followed ours: a NIFTY call was bought for them only after our account had really bought it, and calls our filters refuse (index moved without open interest, a day that gave back its profit) were refused for them too.

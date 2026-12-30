@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher closer NIFTY lock when the first target is close (30 Dec, TE_CLOSE_T1_LOCK): built in Dev on f354b503, branch claude/teacher-close-lock. All 1,957 Teacher tests pass (75 new; 2 skipped as before). 15 deliberate breaks were all caught. On 108 replayed days the build gives the tested rule trade by trade, and switched off the trades of Production.
+- [ ] Release only on the owner's word: merge, pull in Production, restart the Teacher Trader with nothing open. The start message must say "closer when T1 is under 7 points away".
+- [ ] After 10 trades with "wide lock: about" in the evening report: compare both locks once.
 - [x] Teacher partner buys directly at the teacher's price (30 Dec, the owner's word of 09:37): every call is watched for them on its own, no wait for our buy and none of our filters. Built on b6ffc735. All 1,882 Teacher tests pass (2 skipped as before; one stopwatch test missed its time beside five other runs and passes alone, 3 of 3). 11 deliberate breaks: 8 caught at once, 3 by tests added for them; the unbroken copy passes.
 - [ ] Release at once: merge, pull in Production, restart the Teacher Trader with nothing open of ours. The start message must say "as soon as the price is in the teacher's range".
 - [ ] Ask the owner: must the partner's buys go on once our own day is stopped by its loss limit? Until then they stop too.
