@@ -1,3 +1,21 @@
+## Teacher Execution partner buys directly at the teacher's price | 30 December 2026
+
+Problem. The partner's buy followed ours: a NIFTY call was bought for them only after our account had really bought it, and calls our filters refuse (index moved without open interest, a day that gave back its profit) were refused for them too.
+
+Decision (owner, 30 December, 09:37). Our strategies of waiting are not for the partner: the moment the teacher's price is reached, one lot is bought for them, with the stop order at his SL.
+
+Contract. Trader.new_call hands every resolved call to the partner before our own checks (_partner_call), and a corrected one when it is chosen. PartnerBuys.called watches it by itself; PartnerBuys.bought, refuses_entry and the 60 second window after our buy are gone. Kept: not the day's first call (told at once now), deadlines 15:00 and 14:30, two reads of their account, their money, one buy a call, the end by the SL, an hour, a deletion or an exit post, and no buy once our day is stopped by its loss limit (asked of the owner on 30 December, no answer yet).
+
+Files. teacher_partner, teacher_trader, tests/test_teacher_partner.py. No table, no setting. Base b6ffc735, branch claude/teacher-partner-direct.
+
+Acceptance. Bought at the price range whatever our account does (money, holding, day limit, open interest, give-back, unknown result, failed account check, lost reply, SENSEX on paper); a price that comes back is taken; never two lots on one call or on a corrected one; our own trades the same; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing open of ours. Rollback: revert the merge, pull, restart; or TE_PARTNER_BUYS=off.
+
+Limits. The partner now also gets the calls our filters would have refused. Two or three seconds between the price and the order. Calls posted before the restart are not taken up.
+
+Next. Look at the first real buy for the partner and its stop order together.
+
 ## Teacher Execution SENSEX with real money for the partner on every day | 30 December 2026
 
 Problem. The partner got only what is real in our account, so on days that are not its expiry SENSEX was on paper for them too. On 30 December the first three calls were the day's first call and two SENSEX calls: nothing was bought for them.
@@ -12,7 +30,7 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader (teacher_trader_
 
 Limits. SENSEX on these days earned nothing with our own exits since 10 September; the partner sells by their own judgement. Calls posted before the restart are not bought afterwards. With TE_SENSEX_PAPER=on the partner gets no SENSEX.
 
-Next. Look at the first real buy for the partner and its stop order together.
+Status 30 December, 09:37: released (PR 182, Production b6ffc735), Teacher Trader restarted with nothing open. Replaced in part by the slice above.
 
 ## Teacher Execution Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
 
