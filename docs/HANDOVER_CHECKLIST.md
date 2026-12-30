@@ -1,7 +1,12 @@
 <!-- CQ01 -->
 
+- [x] Teacher Start_I_Sensex_Expiry with four or five lots (30 Dec, the owner's word; TE_SENSEX_FIVE, on by default with TE_SENSEX_STEPS): built in Dev on a6051671, branch claude/teacher-sensex-five-lots. 2,258 Teacher tests pass (107 new; 2 skipped as before); 49 deliberate breaks are caught. 403 study trades through the built code: all lots right, 401 the same end, two known half-tick roundings. On 15 recorded expiry days 57,740 instead of 48,525; switched off exactly Production.
+- [ ] Release on the owner's word of 30 December, evening: merge, pull in Production, restart only the Teacher Trader with nothing open. The check must say "SENSEX with more lots (TE_SENSEX_FIVE): on".
+- [ ] First real trade with four or five lots: the stop order at Zerodha covers all lots after the buy and three after the part sale; both prices are in the messages.
+- [ ] Judge it after 5 and after 10 new expiry days. Way back: TE_SENSEX_FIVE=off and a restart.
 - [x] Teacher Start_I_Sensex_NonExpiry at any price (30 Dec, the owner's word; paper only, evening check): the limit of 250 is gone for this run, _30 and _Both keep it. Built in Dev on c8d3ce4f, branch claude/teacher-sensex-any-price. 2,151 Teacher tests pass (3 new; 2 skipped as before); 14 deliberate breaks: 12 caught at once, one by a test added for it, one showed a needless condition that was taken out. On 80 recorded days _30 trades as before on all 80; the run's 99 trades are all of the tested rule.
-- [ ] Release: merge, pull in Production, no restart. First seen on Friday 1 January, 17:30: Start_I_Sensex_NonExpiry must not say "over 250"; Start_I_Sensex_NonExpiry_30 may.
+- [x] Released on 30 December in the evening: PR 187 (a6051671), pulled in Production, no restart needed (the evening check starts fresh each day).
+- [ ] First seen on Friday 1 January, 17:30: Start_I_Sensex_NonExpiry must not say "over 250"; Start_I_Sensex_NonExpiry_30 may.
 - [ ] Judge it once after 25 trades from 1 January on (docs/teacher-execution/SENSEX_NON_EXPIRY.md). 30 December does not count.
 - [x] Teacher NIFTY lock for days that are not expiry days (30 Dec, TE_OTHER_DAYS_LOCK, on by default): built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass (82 new; 2 skipped as before); 24 deliberate breaks caught; on 97 days all 318 trades equal the tested plan, switched off all 320 equal Production.
 - [x] Released on 30 December at 19:05: PR 186 (464c9ce1), pulled in Production, only the Teacher Trader restarted, nothing was open. The check says "real ready" and names the rule. Way back: TE_OTHER_DAYS_LOCK=off and a restart.

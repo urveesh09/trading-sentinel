@@ -1,6 +1,10 @@
+## Teacher Execution | Start_I_Sensex_Expiry with four or five lots | 30 December 2026
+
+Branch claude/teacher-sensex-five-lots on a6051671 (PR 187), for Production the same evening on the owner's word. Near SENSEX calls on the option's expiry day buy four or five lots instead of three when that day's SENSEX profit pays for what they can lose more and the trade loses at most Rs 2,700 at its first stop. From 25 points of gain the lots above three have their own stop, 8 points behind the best price, and are sold at once when it is reached or jumped over; the other three go on as before. TE_SENSEX_FIVE=off and a restart is the way back to three. See the system guide and the active plan.
+
 ## Teacher Execution | Start_I_Sensex_NonExpiry at any price | 30 December 2026
 
-Branch claude/teacher-sensex-any-price on c8d3ce4f, for Production the same evening on the owner's word. The paper run Start_I_Sensex_NonExpiry buys options above 250 too; Start_I_Sensex_NonExpiry_30 and _Both keep the limit. No real order. Reason, numbers and judgement: SENSEX_NON_EXPIRY.md.
+Branch claude/teacher-sensex-any-price on c8d3ce4f, in Production since 30 December, evening (PR 187) on the owner's word. The paper run Start_I_Sensex_NonExpiry buys options above 250 too; Start_I_Sensex_NonExpiry_30 and _Both keep the limit. No real order. Reason, numbers and judgement: SENSEX_NON_EXPIRY.md.
 
 ## Teacher Execution | NIFTY lock for days that are not expiry days | 30 December 2026
 

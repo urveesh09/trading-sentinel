@@ -330,6 +330,8 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
                              "sold_at": lv.trade.exit_at.astimezone(IST).isoformat() if lv.trade.exit_at else None}
                 if isinstance(lv.trade, sx.PullbackTrade):
                     rows[key]["class"] = 2
+                if lv.trade.part_qty:         # TE_SENSEX_FIVE: the lots above three, sold before the others
+                    rows[key]["part"] = {"qty": lv.trade.part_qty, "price": str(lv.trade.part_exit), "at": lv.trade.part_at.astimezone(IST).isoformat()}
         left = {k: lv.trade.end_reason for k, lv in trader.live.items() if not lv.bought_qty} | {
             k: v for k, v in store.call_notes("paper").items() if k not in trader.live}
         return {"trades": rows, "not_bought": left, "prices_used": used, "trouble": trouble[:20]}

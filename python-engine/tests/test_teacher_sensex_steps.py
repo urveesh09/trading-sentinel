@@ -41,7 +41,7 @@ def test_who_has_it_and_its_numbers():
     for name in (START_II, START_III):
         assert env(name).sensex_steps and not env(name, TE_SENSEX_STEPS="off").sensex_steps
         assert not env(name, TE_SENSEX_SECOND="off").sensex_steps
-        assert dataclasses.replace(env(name), sensex_steps=False) == env(name, TE_SENSEX_STEPS="off")      # nothing else changes
+        assert dataclasses.replace(env(name), sensex_steps=False, sensex_five=False) == env(name, TE_SENSEX_STEPS="off")      # nothing else changes
         assert not sx.rules_for(env(name)).sensex_steps                                                    # the paper runs
         with pytest.raises(ValueError):
             env(name, TE_SENSEX_SECOND="off", TE_SENSEX_STEPS="on")
@@ -306,7 +306,8 @@ def test_a_near_call_from_the_buy_to_the_steps(tmp_path, mode):
         assert t.near and live.held == 60 and t.stop == 226
         at_zerodha(w, live)
         said = w.texts()
-        assert any("3 lots (60) if T1 is at most 20% above the price, else 1; fewer if the day's loss limit" in x for x in said)
+        assert any("3 lots (60) if T1 is at most 20% above the price, else 1; up to 5 if today's SENSEX profit pays for them; "
+                   "fewer if the day's loss limit" in x for x in said)
         assert any("Profit steps: from +25 keeps 20%, from +50 keeps 50%, from +100 keeps 80%" in x and "a touch does not sell" not in x
                    for x in said)
         await price(w, float(e) + 53)                                              # (the bid is 1 lower)
@@ -389,7 +390,7 @@ def test_a_late_call_with_a_far_stop_is_one_lot(tmp_path, mode, before, text, lo
         at_zerodha(w, live)
         why = "(1 lot: a late call (more than 3 SENSEX calls before it) with its stop more than 28 points away)"
         assert any(why in x for x in w.texts()) == (lots == 1)
-        assert any("above the price and the stop at most 28 points away, else 1; fewer" in x for x in w.texts()) == (before > 3)
+        assert any("above the price and the stop at most 28 points away, else 1; up to 5" in x for x in w.texts()) == (before > 3)
     run(go())
 
 
