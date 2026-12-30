@@ -19,8 +19,13 @@ the others it is what the live trader would have done; SHADOW shows what the sec
   * NON_EXPIRY_30, the owner's choice of 30 Dec 2026 too: NON_EXPIRY with a longer hold, for the few calls that run far.
     It buys the same calls; from the same moment it holds for thirty minutes, and the stop also keeps a quarter of the
     best gain. Not proven either (two trades made its recent profit): judged beside NON_EXPIRY, after 25 trades.
+  * NON_EXPIRY_BOTH, 30 Dec 2026: NON_EXPIRY_30, and the calls it leaves out are not lost but have to prove themselves first
+    (PullbackTrade, with every number of it). His calls are then bought in two classes from one wallet: class 1 as in
+    NON_EXPIRY_30; class 2 once the option rose 15 above the price of the call and came back 5 from there. Class 2 asks
+    neither the index nor open interest, takes a slot only when it buys, and has one lot, two after the day's first.
+    Found on days that were all seen, not proven: judged after 25 buys of class 2 on new days, with these very numbers.
 
-Lots of every call: MAIN, NON_EXPIRY and NON_EXPIRY_30 three, SHADOW two; fewer when the day's limit, the money or the offers do not cover them.
+Lots of every call: MAIN, NON_EXPIRY, NON_EXPIRY_30 and class 1 three, SHADOW two; fewer when the day's limit, the money or the offers do not cover them.
 The limit counts open trades at their stops (MAIN: at their emergency stops), and no stop stands lower than the limit
 allows (hard_day_loss). Everything else (the moment of the buy, the open interest exit, the guardian, the lock, 15:15) is
 Start_I's, whatever NIFTY is traded with.
@@ -34,25 +39,27 @@ from __future__ import annotations
 
 import re
 from dataclasses import fields
-from datetime import datetime, timedelta
+from datetime import datetime, time, timedelta
 from decimal import Decimal
 from typing import Optional
 
-from teacher_trade import (CLOSED, IST, MOVE_STOP, OPEN, SENSEX_NAME, Action, Quote, TeacherTrade, TradeRules, _d, _price,
-                           sized, to_tick)
+from teacher_trade import (ACTIVE, BUY, BUYING, CLOSED, IST, MOVE_STOP, OPEN, SENSEX_NAME, SET_STOP, WAITING, Action, Quote,
+                           TeacherBook, TeacherTrade, TradeRules, _d, _price, sized, to_tick)
 
-MAIN, SHADOW, NON_EXPIRY, NON_EXPIRY_30 = "second_three", "start_i_two", "non_expiry", "non_expiry_30"
+MAIN, SHADOW, NON_EXPIRY, NON_EXPIRY_30, NON_EXPIRY_BOTH = ("second_three", "start_i_two", "non_expiry", "non_expiry_30",
+                                                             "non_expiry_both")
 NAMES = {MAIN: f"{SENSEX_NAME} without its later lock", SHADOW: "SENSEX shadow (Start_I)",
-         NON_EXPIRY: "Start_I_Sensex_NonExpiry", NON_EXPIRY_30: "Start_I_Sensex_NonExpiry_30"}
+         NON_EXPIRY: "Start_I_Sensex_NonExpiry", NON_EXPIRY_30: "Start_I_Sensex_NonExpiry_30",
+         NON_EXPIRY_BOTH: "Start_I_Sensex_NonExpiry_Both"}
 
 MAIN_LOTS = 3                                 # at most
 EMERGENCY = Decimal(2)                        # times the teacher's distance
 WAIT = timedelta(minutes=60)
-DEAR = Decimal(250)                           # both NON_EXPIRY runs: no option whose buy range ends above this
+DEAR = Decimal(250)                           # the NON_EXPIRY runs: an option whose buy range ends above this is class 2
 HOLD = {NON_EXPIRY: timedelta(minutes=10),    # sold this long after the lock would have started
-        NON_EXPIRY_30: timedelta(minutes=30)}
+        NON_EXPIRY_30: timedelta(minutes=30), NON_EXPIRY_BOTH: timedelta(minutes=30)}
 KEEP = {NON_EXPIRY: Decimal(0),               # the share of the best gain the stop keeps meanwhile
-        NON_EXPIRY_30: Decimal("0.25")}
+        NON_EXPIRY_30: Decimal("0.25"), NON_EXPIRY_BOTH: Decimal("0.25")}
 TOO_DEAR, TURNED = "over 250", "right after a call for the other side"
 SIDE = re.compile(r"^SENSEX (?:\d+ )?(CE|PE)\b")
 
@@ -76,12 +83,141 @@ def emergency(entry: Decimal, teacher_stop: Decimal, tick: Decimal) -> Decimal:
 
 
 def left_out(row, calls: list) -> Optional[str]:
-    """Both NON_EXPIRY runs: why this call is not bought, or None. row: the call as the reader has it. calls: every call the
+    """The NON_EXPIRY runs: why this call is class 2 (NON_EXPIRY and NON_EXPIRY_30 do not buy it), or None. row: the call as the reader has it. calls: every call the
     reader has of that day so far (Ledger.day_calls), whatever became of it."""
     if row["entry_high"] is not None and _d(row["entry_high"]) > DEAR:
         return TOO_DEAR
     sides = [m[1] for c in calls if c["message_id"] < row["origin_message_id"] and (m := SIDE.match(c["what"]))]
     return TURNED if sides and sides[-1] != row["option_type"] else None
+
+
+class PullbackTrade(TeacherTrade):
+    """A class 2 call. It is not bought when it comes. The price at which it would have been is only noted; from then on:
+
+      * the bid has to rise RISE above it within PROOF;
+      * one second later the option's price is the top, and the buy is a limit order: BACK below the top (SLACK above
+        that at most), once the last price came that far and THROUGH further, within PULL;
+      * a last price at the first stop of the call before that, and nothing is bought. Neither before START.
+
+    Held: the stop is the call's first one, at least NEAR below the buy and at most FAR of it. From ARM of gain it keeps
+    KEPT of the best gain. Sold at TARGET above the buy or after LONGEST. No open interest exit and no second chance."""
+    START = time(9, 45)
+    RISE, PROOF = Decimal(15), timedelta(minutes=15)
+    BACK, THROUGH, SLACK, PULL = Decimal(5), Decimal("0.5"), Decimal("0.8"), timedelta(minutes=3)
+    NEAR, FAR = Decimal(5), Decimal("0.15")
+    ARM, KEPT, TARGET, LONGEST = Decimal(25), Decimal("0.3"), Decimal(60), timedelta(minutes=30)
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.called: Optional[Decimal] = None            # what the call would have cost ...
+        self.called_at: Optional[datetime] = None        # ... and when
+        self.call_stop: Optional[Decimal] = None         # its first stop then
+        self.proved_at: Optional[datetime] = None
+        self.top: Optional[Decimal] = None               # the price a second after the proof ...
+        self.top_at: Optional[datetime] = None           # ... and when
+
+    def _waiting(self, q: Quote) -> list:
+        if self.called is None:
+            return self._note_call(q)
+        ltp, bid, ask = _price(q.ltp), _price(q.bid), _price(q.ask)
+        if ltp is not None and ltp <= self.call_stop:
+            return self._cancel("stop_hit_before_entry")
+        reason = self.rules.entry_cutoff_reason(q.at, self.expiry)
+        if reason:
+            return self._cancel(reason)
+        if self.top is None:
+            if self.proved_at is None:
+                if q.at - self.called_at > self.PROOF:
+                    return self._cancel("no_rise_of_15")
+                if bid is not None and bid >= self.called + self.RISE:
+                    self.proved_at = q.at
+            elif q.at - self.proved_at >= timedelta(seconds=1) and ltp is not None and bid is not None:
+                self.top, self.top_at, self.chased = max(ltp, bid), q.at, False
+                self.band_low = self.rules.tick
+                self.band_high = to_tick(self.top - self.BACK + self.SLACK, self.rules.tick)
+            return []
+        if q.at - self.top_at > self.PULL:
+            return self._cancel("did_not_come_back_5")
+        if ltp is None or ltp > self.top - self.BACK - self.THROUGH or ask is None or ask > self.band_high:
+            return []
+        self.state = BUYING
+        return self._emit(Action(BUY, self.band_high, f"came back from {self.top}"))
+
+    def _note_call(self, q: Quote) -> list:
+        """Start_I's own wait for a price inside the call's range, without the buy."""
+        acts = super()._waiting(q)
+        if self.state != BUYING:
+            return acts
+        self.history.pop()
+        self.state, self.called, self.called_at = WAITING, _price(q.ask), q.at
+        self.call_stop = to_tick(self.rules.initial_stop(self.called, self.levels.stop), self.rules.tick)
+        return self._cancel("before_9_45") if q.at.astimezone(IST).time() < self.START else []
+
+    def own_stop(self, price: Decimal) -> Decimal:
+        """The first stop of a buy at this price, before the day's limit."""
+        return to_tick(max(min(self.call_stop, price - self.NEAR), price * (1 - self.FAR)), self.rules.tick)
+
+    def _first_stop(self, price: Decimal, least) -> list:
+        self.stop, self.stop_reason = self.own_stop(price), "stop"
+        if least is not None:
+            least = min(to_tick(_d(least), self.rules.tick, up=True), to_tick(price - self.rules.tick, self.rules.tick))
+            if least > self.stop:
+                self.stop, self.stop_reason = least, "day_limit_stop"
+        return self._emit(Action(SET_STOP, self.stop, self.stop_reason))
+
+    def _open_smarter(self, q: Quote, oi: int) -> list:
+        if q.at.astimezone(IST).time() >= self.rules.square_off:
+            return self._sell("square_off")
+        ltp, bid = _price(q.ltp), _price(q.bid)
+        if ltp is None:
+            return []
+        if ltp <= self.stop:
+            return self._sell(self.stop_reason)
+        if bid is None:
+            return []
+        self.peak = max(self.peak, bid)
+        while self.targets_hit < len(self.levels.targets) and self.peak >= self.levels.targets[self.targets_hit]:
+            self.targets_hit += 1                        # for the reports only
+        if bid >= self.entry + self.TARGET:
+            return self._sell("rose_60")
+        acts, gain = [], self.peak - self.entry
+        if gain >= self.ARM:
+            keep = to_tick(max(self.floor, self.entry + gain * self.KEPT), self.rules.tick, up=True)
+            if min(ltp, bid) <= max(keep, self.stop):
+                return self._sell("kept_30")
+            if keep > self.stop:
+                self.stop, self.stop_reason = keep, "kept_30"
+                acts = self._emit(Action(MOVE_STOP, keep, "kept_30"))
+        if q.at - self.entry_at >= self.LONGEST:
+            return self._sell("thirty_minutes")
+        return acts
+
+
+class TwoClassBook(TeacherBook):
+    """The day's book of NON_EXPIRY_BOTH. A call of class 2 waits outside it: it needs a slot only when it buys."""
+
+    def __init__(self, rules: TradeRules):
+        super().__init__(rules)
+        self.second: set = set()                         # the class 2 calls of the day
+
+    def admit(self, key, contract, levels, received_at, *, expiry, underlying=""):
+        if key not in self.second:
+            return super().admit(key, contract, levels, received_at, expiry=expiry, underlying=underlying)
+        if not self.rules.takes(underlying, received_at.astimezone(IST).date() == expiry):
+            return None, "paper_only"
+        if self.stopped_for_the_day:
+            return None, "day_loss_limit"
+        return PullbackTrade(levels, self.rules, received_at, expiry=expiry, underlying=underlying), None
+
+    def take_slot(self, key, contract, trade: PullbackTrade) -> Optional[str]:
+        """Class 2 is about to buy: None, and it is in the book, or why it cannot."""
+        live = [c for k, (c, t) in self.trades.items() if t.state in ACTIVE and k != key]
+        if contract in live:
+            return "already_in_this_option"
+        if len(live) >= self.rules.max_open:
+            return "max_open_trades"
+        self.trades[key] = (contract, trade)
+        return None
 
 
 def check(name: str) -> None:
@@ -133,12 +269,72 @@ def trader_class(name: str, base: type) -> type:
                     return
             await super().new_call(call_id, received, age, repeat)
 
-    return NonExpiryTrader
+    if name != NON_EXPIRY_BOTH:
+        return NonExpiryTrader
+
+    def second(live) -> bool:
+        return isinstance(live.trade, PullbackTrade)
+
+    class BothTrader(SecondTrader):
+        def ensure_day(self, today) -> None:
+            new = self.day != today
+            super().ensure_day(today)
+            if new:
+                book = TwoClassBook(self.rules)
+                book.__dict__.update(vars(self.book))
+                self.book = book
+
+        async def new_call(self, call_id, received, age, repeat) -> None:
+            row = self.ledger.call(call_id)
+            if (row is not None and row["underlying"] == "SENSEX" and self.book is not None
+                    and left_out(row, self.ledger.day_calls(self.day))):
+                self.book.second.add(call_id)
+            await super().new_call(call_id, received, age, repeat)
+
+        async def _replace_with_fresh(self, call_id, contract, levels, received) -> bool:
+            """Each class waits by itself: no call takes the place of one of the other class."""
+            waiting = next((lv for lv in self.live.values() if lv.trade.state in ACTIVE
+                            and lv.contract.tradingsymbol == contract.tradingsymbol), None)
+            if call_id in self.book.second or waiting is not None and second(waiting):
+                return False
+            return await super()._replace_with_fresh(call_id, contract, levels, received)
+
+        def oi_signal(self, live, at) -> int:
+            """Class 2 is bought on its proof: neither open interest nor the index is asked (as if it favoured the call)."""
+            return 1 if second(live) else super().oi_signal(live, at)
+
+        async def _buy(self, live, a, q) -> None:
+            if not second(live):
+                return await super()._buy(live, a, q)
+            why = self.book.take_slot(live.call_id, live.contract.tradingsymbol, live.trade)
+            if why:
+                return await self._give_up(live, why)
+            await super()._buy(live, a, q)
+            if not live.bought_qty:
+                self.book.trades.pop(live.call_id, None)               # (nothing bought: the slot is free again)
+
+        def _even_lots(self, live, q, limit) -> tuple:
+            if not second(live):
+                return super()._even_lots(live, q, limit)
+            earlier = any(second(lv) and lv.bought_qty and lv.day == self.day for lv in self.live.values() if lv is not live)
+            return (2, "") if earlier else (1, "1 lot: the first of class 2 today")
+
+        def _lots_in_day_limit(self, live, q, qty, limit) -> int:
+            if not second(live):
+                return super()._lots_in_day_limit(live, q, qty, limit)
+            lot = live.contract.lot_size
+            for lots in range(qty // lot, 0, -1):
+                price = (sized(q, lots * lot).ask if q is not None else None) or limit
+                if self._least_stop(live, price, lots * lot) <= live.trade.own_stop(price):
+                    return lots
+            return 0
+
+    return BothTrader
 
 
 def trade_class(name: str, base: type = TeacherTrade) -> type:
     """MAIN: a trade with the second chance on SENSEX options. SHADOW: Start_I's own. The NON_EXPIRY
-    runs: MAIN's, held above the buy for HOLD in place of the lock."""
+    runs: MAIN's, held above the buy for HOLD in place of the lock (NON_EXPIRY_BOTH: its class 1; class 2 is PullbackTrade)."""
     check(name)
     if name == SHADOW:
         return base

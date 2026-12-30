@@ -39,3 +39,29 @@ The same calls, bought and left out alike, with a longer hold. From the same mom
 Not proven: all days had been seen when it was chosen, and two trades make more than its whole profit since September. Every hold from 20 to 60 minutes was above zero in the study.
 
 Judged once, after 25 trades on new days. It passes only if, with buys 0.8 points worse, it is above zero, above zero without its best day, and above Start_I_Sensex_NonExpiry on the same days. Its two numbers (thirty minutes, a quarter) are not changed before that. The owner decides about real money.
+
+## Start_I_Sensex_NonExpiry_Both (30 December 2026, paper only)
+
+Both classes of his calls in one wallet, with one day limit and two slots (teacher_sensex_rules.NON_EXPIRY_BOTH).
+
+Class 1 is what Start_I_Sensex_NonExpiry buys, traded as in Start_I_Sensex_NonExpiry_30. Class 2 is what these two leave out (range above 250, or right after a call for the other side), and is bought only after proof:
+
+1. The price at which the call would have been bought is noted, from 9:45 on. Nothing is bought.
+2. The bid has to rise 15 above that price within 15 minutes. One second later the price is the top.
+3. The buy is a limit order 5 below the top, within 3 minutes. If the option touches the call's first stop before that, it is not bought.
+4. One lot; two after the first class 2 buy of the day.
+5. The stop is the call's first one, at least 5 points under the buy and at most 15% of it. From 25 points of gain it keeps 30% of the best gain. Sold 60 points above the buy, or after 30 minutes.
+
+| Study, one wallet, days that are not an expiry | Class 1 alone | Both classes | Worst day alone / both |
+|---|---|---|---|
+| Before 10 September (47 days) | +23,059 | +44,673 | -591 / -1,100 |
+| Since 10 September (15 days) | +8,038 | +19,398 | -1,851 / -621 |
+| Nine more days | +23 | +2,221 | -5 / -5 |
+
+Class 2 with one lot: 65 buys, 86% won, +23,450; bought at once, as the calls came, the same calls make -59 and lose six times as much. The proof keeps two thirds of them out.
+
+Not proven: all days had been seen, and the rule was chosen from very many. Calls with made-up times do not earn with it (-140), so it lives from his calls. Expect about half. With all neighbours of its numbers the result stays above zero.
+
+Not better, tested on the same days: the earlier profit lock (12 back from 20) in place of the 30% or on top of it, two lots from the first buy on, more than two trades at once.
+
+Judged once, after 25 buys of class 2 on new days (about five weeks). It passes only if class 2, with buys 0.8 points worse, is above zero and above zero without its best day, and the run is above Start_I_Sensex_NonExpiry_30 on the same days. Its numbers are not changed before that. The owner decides about real money.

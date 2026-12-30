@@ -1,3 +1,19 @@
+## Teacher Execution Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
+
+Problem. Start_I_Sensex_NonExpiry and its thirty-minute form leave out the calls whose buy range ends above 250 and those right after a call for the other side (class 2). Bought like the others these calls lose as much as they win. Bought only after they have proved themselves, most of the losing ones never get bought.
+
+Decision (owner, 30 December, morning). One final strategy for both classes, whatever is best; built in Dev, and in Production as a paper run if I find it right. The best by the tests is one wallet with class 1 as in Start_I_Sensex_NonExpiry_30 and class 2 by proof and pullback. Tried and not better: the earlier profit lock on top of class 2 (66,381 against 66,292), that lock alone, two lots from the first buy on (deeper worst days), more than two trades at once (the very same trades; on expiry days three small trades more in nine days). So two slots stay.
+
+Files. teacher_sensex_rules (NON_EXPIRY_BOTH, PullbackTrade, TwoClassBook, BothTrader), teacher_daycheck (the run "non_expiry_both", the count of class 2, "class" in a trade's row), tests/test_teacher_sensex_non_expiry_both.py (new), expectations in two test files. No table, no setting, no change in the trader, the reader or any order. Base fa304b80, branch claude/teacher-near-target.
+
+Acceptance. The built class 2 decides like the frozen rule on every recorded call; class 1 trades like Start_I_Sensex_NonExpiry_30 but for the shared wallet and day limit; the other runs stay the same; nothing runs on a SENSEX expiry day; a failure costs only its own run; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, no restart: only the evening check uses these files. Rollback: revert the merge and pull.
+
+Limits. One more replay (about ten seconds) in the evening check. All days had been seen when the rule was chosen, from very many tries; expect about half of what the study shows. Class 2 buys about once a day.
+
+Next. Judge once after 25 buys of class 2. Do not change its numbers before.
+
 ## Teacher Execution Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
 
 Problem. Start_I_Sensex_NonExpiry sells ten minutes after a trade is in good profit. About a third of the teacher's SENSEX calls run 60 points or more, and most of that comes later. No fact known before a call sorts these out, so the change is in the hold.
