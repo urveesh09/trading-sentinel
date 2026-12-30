@@ -1,3 +1,11 @@
+## Teacher Execution | SENSEX expiry days: two rules against big losses | 30 December 2026
+
+Branch claude/teacher-near-target, for Production the same evening on the owner's word. On top of the profit steps below: a near call after more than three SENSEX calls that day with its first stop more than 28 points away is one lot; a near call that was 30 points down is sold when it is back at the buy price. No new setting; TE_SENSEX_STEPS=off is the way back for both. See the system guide and the active plan.
+
+## Teacher Execution | SENSEX expiry days by profit steps | 30 December 2026
+
+Branch claude/teacher-near-target on f354b503, Dev only. Start_I_Sensex_Expiry now trades near calls (T1 at most 20% above the price) with up to three lots, the first stop and profit steps at 25, 50 and 100 points; far calls with one lot and the second chance; no open interest exit; a loss limit of its own of Rs 3,500 a day. TE_SENSEX_STEPS=off is the way back. See the system guide and the active plan.
+
 ## Teacher Execution | The partner buys directly at the teacher's price | 30 December 2026
 
 Branch claude/teacher-partner-direct on b6ffc735. Every NIFTY and SENSEX call is watched for the partner on its own and bought as soon as the price is in the teacher's range, whatever our own account does with it. Still not the day's first call, our deadlines, a stop order at the teacher's SL, one lot. See the system guide and the active plan.

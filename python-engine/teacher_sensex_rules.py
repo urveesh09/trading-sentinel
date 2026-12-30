@@ -1,8 +1,8 @@
 """Teacher Execution: the SENSEX strategies of the evening check. ALL ON PAPER ONLY.
 
-From 30 Dec 2026 SENSEX trades real money on the option's expiry day only, by teacher_trade's TE_SENSEX_SECOND: MAIN
-with a later profit lock. MAIN and SHADOW (28 Dec 2026) stay on paper on every day. On expiry days MAIN shows what the later lock changes, on
-the others it is what the live trader would have done; SHADOW shows what the second chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them:
+From 30 Dec 2026 SENSEX trades real money on the option's expiry day only, by teacher_trade's TE_SENSEX_SECOND and
+TE_SENSEX_STEPS. MAIN and SHADOW (28 Dec 2026) stay on paper on every day. On expiry days MAIN shows what that day's own rules change,
+on the others it is what the live trader would have done; SHADOW shows what the second chance does. The evening check (teacher_daycheck) replays the day's SENSEX calls with each of them:
 
   * MAIN, second chance: Start_I's first stop, but touching it does not sell. From then on the trade is sold at the
     first of: twice the teacher's distance below the buy (the emergency stop); back at the buy plus costs; 60 minutes
@@ -48,7 +48,7 @@ from teacher_trade import (ACTIVE, BUY, BUYING, CLOSED, IST, MOVE_STOP, OPEN, SE
 
 MAIN, SHADOW, NON_EXPIRY, NON_EXPIRY_30, NON_EXPIRY_BOTH = ("second_three", "start_i_two", "non_expiry", "non_expiry_30",
                                                              "non_expiry_both")
-NAMES = {MAIN: f"{SENSEX_NAME} without its later lock", SHADOW: "SENSEX shadow (Start_I)",
+NAMES = {MAIN: f"{SENSEX_NAME} by its rules of other days", SHADOW: "SENSEX shadow (Start_I)",
          NON_EXPIRY: "Start_I_Sensex_NonExpiry", NON_EXPIRY_30: "Start_I_Sensex_NonExpiry_30",
          NON_EXPIRY_BOTH: "Start_I_Sensex_NonExpiry_Both"}
 
@@ -75,7 +75,7 @@ class SensexRules(TradeRules):
 def rules_for(rules: TradeRules) -> TradeRules:
     """rules: Start_I's. The same for all of NAMES; on paper whatever the real trader does with SENSEX."""
     return SensexRules(**{**{f.name: getattr(rules, f.name) for f in fields(TradeRules)}, "hard_day_loss": True,
-                          "sensex_second": False, "sensex_lots": 2, "sensex_paper": True, "sensex_real_from": None})
+                          "sensex_second": False, "sensex_steps": False, "sensex_lots": 2, "sensex_paper": True, "sensex_real_from": None})
 
 
 def emergency(entry: Decimal, teacher_stop: Decimal, tick: Decimal) -> Decimal:

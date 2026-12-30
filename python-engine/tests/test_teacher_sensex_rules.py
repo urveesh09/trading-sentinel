@@ -151,7 +151,7 @@ def limited(counted, open_trades=(), name=sx.MAIN):
 
 def lots(x, entry=250, sl=200, t1=300, most=2):
     live = SimpleNamespace(contract=SimpleNamespace(underlying="SENSEX", lot_size=20, exchange="BFO"),
-                           levels=CallLevels(D(entry), D(entry), (D(t1),), D(sl)), trade=SimpleNamespace(second=None))
+                           levels=CallLevels(D(entry), D(entry), (D(t1),), D(sl)), trade=SimpleNamespace(second=None, expiry_steps=None))
     return x._lots_in_day_limit(live, None, 20 * most, D(entry))
 
 
@@ -219,7 +219,7 @@ def test_main_and_shadow_are_replayed_and_told(day, strategy):
                {**res, "day": "2026-12-15", "rows": [], "shadow": {"failed": "X", "rule": sx.SHADOW}},
                {**res, "day": "2026-12-14", "rows": [], "paper": {**main, "rule": "an older one"}}]
     text = dc.message(res, earlier)
-    for r, won, days in ((main, 2, ", expiry days without the later lock"), (shadow, 0, "")):
+    for r, won, days in ((main, 2, ", expiry days by the rules of other days"), (shadow, 0, "")):
         assert f"Since 17 Dec{days}: 2 trades, {won} won, {m(2 * D(r['net']))}, worst day {m(r['net'])}." in text
     assert "SENSEX on paper (no real money)" in dc.message({**old, "paper": earlier[1]["paper"]}, [])
 

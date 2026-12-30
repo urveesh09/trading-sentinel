@@ -258,7 +258,7 @@ def test_the_evening_check_trades_it_on_paper_beside_the_real_comparison(tmp_pat
                {**res, "day": "2026-12-16", "rows": [], "paper": {"failed": "ValueError", "rule": "second_three"}},
                {k: v for k, v in res.items() if k != "paper"} | {"day": "2026-12-15", "rows": []}]
     total = tr.money(D(1000) + D(one["net"]))
-    assert f"Since 17 Dec, expiry days without the later lock: 3 trades, 2 won, {total}, worst day {tr.money(D(one['net']))}." in dc.message(res, earlier)
+    assert f"Since 17 Dec, expiry days by the rules of other days: 3 trades, 2 won, {total}, worst day {tr.money(D(one['net']))}." in dc.message(res, earlier)
     assert "🧪 Start_I_Sensex_Expiry on paper (no real money): no trades today." in dc.message({**res, "paper": {**p, "trades": [], "net": "0"}}, [])
 
 
@@ -280,7 +280,7 @@ def test_a_failed_paper_run_keeps_the_real_comparison(tmp_path, quiet, paper, mo
     monkeypatch.setattr(dc, "replay", broken)
     res = dc.check_day(dc.load_day(T0.date(), reader, trader, CH), archive(tmp_path / "ticks"))
     assert len(res["rows"]) == 1 and res["paper"] == {"failed": "ValueError", "rule": "second_three"}
-    assert "could not be made (ValueError)" in dc.message(res, []) and "Start_I_Sensex_Expiry without its later lock failed: ValueError" in capsys.readouterr().out
+    assert "could not be made (ValueError)" in dc.message(res, []) and "Start_I_Sensex_Expiry by its rules of other days failed: ValueError" in capsys.readouterr().out
 
 
 def test_the_setting_can_put_it_back(tmp_path, quiet, paper, monkeypatch):  # noqa: F811

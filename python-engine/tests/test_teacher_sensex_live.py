@@ -1,5 +1,6 @@
 """SENSEX with real money again from 30 December 2026 by the rules of TE_SENSEX_SECOND: the second chance, up to three lots
-inside the day's limit, a later profit lock on the option's expiry day; NIFTY goes on as before. Paper and real."""
+inside the day's limit, a later profit lock on the option's expiry day; NIFTY goes on as before. Paper and real.
+The profit steps of 30 December (TE_SENSEX_STEPS) are off here: test_teacher_sensex_steps.py."""
 import dataclasses
 import math
 import random
@@ -23,7 +24,7 @@ from tests.test_teacher_trader import (CALL, CH, EXP, T0, TOKEN, TwoKite, _kb,  
                                        _never_more_sell_orders_than_held, _reset_timers, contract, run)
 
 env = lambda name=START_II, **kw: TradeRules.from_env({"TE_STRATEGY": name, **kw}.get)
-LIVE = env()
+LIVE = env(TE_SENSEX_STEPS="off")
 SENSEX = "BUY SENSEX 79000 PE 24 DEC @250 TARGET 300/340 SL 216"
 THURSDAY, TODAY = date(2026, 12, 24), T0.date()              # the option's expiry: another day, or the day of the call
 GO = type("Go", (), dict(skip=False, single=False, reason="test"))()
@@ -73,7 +74,7 @@ def test_what_it_says_about_itself():
             "and the later profit lock)")
     assert say(LIVE, SENSEX_REAL_FROM) == say(LIVE.for_day(SENSEX_REAL_FROM), SENSEX_REAL_FROM) == real
     assert say(env(TE_SENSEX_PAPER="on"), SENSEX_REAL_FROM) == ", SENSEX on paper only"
-    assert say(env(TE_SENSEX_PAPER="off"), SENSEX_REAL_FROM) == ", SENSEX at most 3 with the second chance (later profit lock on its expiry day)"
+    assert say(env(TE_SENSEX_PAPER="off", TE_SENSEX_STEPS="off"), SENSEX_REAL_FROM) == ", SENSEX at most 3 with the second chance (later profit lock on its expiry day)"
 
 
 # ============================================================================= the trade by itself

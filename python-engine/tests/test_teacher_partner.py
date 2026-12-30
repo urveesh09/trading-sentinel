@@ -1394,7 +1394,7 @@ def test_the_stop_is_the_teachers_whatever_ours_does(tmp_path, sl, limit):
 def test_sensex_too_and_never_our_emergency_stop(tmp_path, monkeypatch):
     monkeypatch.setattr(teacher_trade, "SENSEX_REAL_FROM", T0.date())
     monkeypatch.setattr(teacher_trade, "SENSEX_EXPIRY_ONLY_FROM", T0.date())
-    w = place(tmp_path, Theirs(), rules=TradeRules.from_env({"TE_STRATEGY": START_II}.get))
+    w = place(tmp_path, Theirs(), rules=TradeRules.from_env({"TE_STRATEGY": START_II, "TE_SENSEX_STEPS": "off"}.get))
 
     class Options:
         async def resolve(self, u, strike, kind, expiry, day):

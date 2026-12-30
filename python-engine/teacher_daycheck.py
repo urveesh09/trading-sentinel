@@ -384,7 +384,7 @@ def paper_lines(res: dict, earlier: list) -> list:
             continue
         name = sx.NAMES.get(p.get("rule"), "SENSEX")
         if p.get("rule") == sx.MAIN and not any(x.get("expiry", res["day"]) == res["day"] for x in p.get("trades", ())):
-            name = SENSEX_NAME                # (the later lock is for expiry days only: today these are its own rules)
+            name = SENSEX_NAME                # (today these are its own rules: the others are for expiry days only)
         if "failed" in p:
             lines.append(f"🧪 {name} on paper: today's result could not be made ({p['failed']}).")
             continue
@@ -402,7 +402,7 @@ def paper_lines(res: dict, earlier: list) -> list:
         if before and all("trades" in res.get(k, {}) for k in ("paper", "shadow")):
             days = [e[key] for e in before] + [p]
             since = min(date.fromisoformat(e["day"]) for e in before)
-            lines.append(f"Since {since:%d %b}{', expiry days without the later lock' if key == 'paper' else ''}: {count([x for e in days for x in e['trades']])}, "
+            lines.append(f"Since {since:%d %b}{', expiry days by the rules of other days' if key == 'paper' else ''}: {count([x for e in days for x in e['trades']])}, "
                          f"{money(sum((Decimal(e['net']) for e in days), Decimal(0)))}, "
                          f"worst day {money(min(Decimal(e['net']) for e in days))}.")
         if p["trouble"]:

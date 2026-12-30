@@ -25,7 +25,7 @@ ONE, TWO, OLD = env(SENSEX_GUARDIAN), env(START_II, TE_NIFTY_NEAR="on"), env(STA
 def test_it_is_start_i_but_for_its_nifty_and_sensex_rules():
     assert START_II == "start_ii" and START_II in STRATEGIES and TWO.smarter and TWO.pinnacle and TWO.stretch3
     assert dataclasses.replace(TWO, strategy=SENSEX_GUARDIAN, nifty_two=False, nifty_min_room=None, nifty_oi_exit=True,
-                               nifty_close=None, sensex_second=False, sensex_lots=1, sensex_real_from=None,
+                               nifty_close=None, sensex_second=False, sensex_steps=False, sensex_lots=1, sensex_real_from=None,
                                sensex_expiry_from=None) == ONE
     assert (TWO.nifty_two, TWO.nifty_min_room, TWO.nifty_oi_exit) == (True, 5, False)
     assert (TWO.most_lots("NIFTY"), TWO.most_lots("SENSEX"), TWO.room("NIFTY"), TWO.room("SENSEX")) == (2, 3, 5, 2)

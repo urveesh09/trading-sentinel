@@ -1,3 +1,43 @@
+## Teacher Execution Start_I_Sensex_Expiry with smaller losses | 30 December 2026
+
+Problem. With the profit steps the biggest losers of SENSEX expiry days are near calls with two or three lots and a first stop 32 to 70 points away. After the third SENSEX call of a day nearly half of those lose Rs 1,500 or more, before that one in five.
+
+Decision (owner, 30 December, afternoon: "the best strategy we have for Expiry of Sensex ... ensure is there in Dev and directly release that in production"). Build the frozen rule E-guard on top of the profit steps in Dev, test it, then release both to Production after the market closes, for real money on the expiry day of 31 December.
+
+Contract. Only the trades of TE_SENSEX_STEPS. (1) A near call gets one lot instead of three when the teacher had posted more than three SENSEX calls before it that day (bought or not, deleted ones too, as the reader has them) and its first stop is more than 28 points below the price about to be paid. When the reader's ledger cannot be read, the call counts as late. (2) A near call whose bid was once 30 points under the buy is sold as soon as the bid is back at the buy price; told once in the group, kept over a restart. A bid that low while the last price is above the buy does not count (a hole in the order book). Everything else stays: far calls, steps, first stop, the Rs 3,500 limit, NIFTY, the partner's buys, all paper runs. No new setting: TE_SENSEX_STEPS=off brings the rules of 29 December back.
+
+Files. teacher_trade (ExpirySteps, TeacherTrade), teacher_trader (lots, texts), tests/test_teacher_sensex_steps.py. No table and no environment change; two values more in a saved SENSEX expiry trade.
+
+Acceptance. Every near trade of the study ends in the built code as in the study; the count of earlier calls is the study's on the recorded days; a restart loses neither rule; with the setting off nothing changes; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing open and the market closed. The start message must say "profit steps +25 keeps 20%" and "30 points down". Rollback: TE_SENSEX_STEPS=off and a restart, or revert the merge.
+
+Limits. Found on the same 68 expiry days it was measured on, all seen: expect a deepest fall about a quarter smaller and up to a tenth less profit. The second rule rests on about eleven trades. The worst day stays near Rs 3,400. New expiry days decide.
+
+Status 30 December: built in Dev on c64e0a8e, branch claude/teacher-near-target. All 1,980 Teacher tests pass (25 new; 2 skipped as before); 37 deliberate breaks of the new lines and the 47 of the morning are all caught, the unbroken copy passes. 403 of 405 trades of the study end in the built code as in the study (the other two differ by rounding at a border, as before), and the lots follow the rule on every near call. The 15 expiry days since 10 September through the whole trader, SENSEX alone with Rs 28,000: 48,525 with both rules, 60,399 with the profit steps alone, 26,219 with the rules of 29 December; losses 25,595 against 35,640; trades losing Rs 1,500 or more 2 against 9; deepest fall 3,378 against 6,199 and 4,679. So on the newest days the rules cost a fifth of the profit (five big winners came late in the day); on the 53 older days of the study they did not. Commands: pytest on tests/test_teacher_*.py in eight parts; the atlas check. Limits: paper prices and a stand-in for Zerodha, no real order was placed. Release: this evening through GitHub; the pull request and the start message in Production are the proof.
+
+Next. In the evening of each SENSEX expiry day compare the four rules of the private study teacher-expiry-loss-20261230 (oneday.py); judge after five and ten new days. The numbers stay as they are until then.
+
+## Teacher Execution Start_I_Sensex_Expiry with profit steps | 30 December 2026
+
+Problem. On SENSEX expiry days the lock sells the few big moves early, the open interest exit costs money, and calls whose first target is far above the price earned nothing.
+
+Decision (owner, 30 December, morning). Build the frozen rule E-steps in Dev as the main SENSEX expiry strategy. Dev holds the newest strategy; Production follows later, on the owner's word only.
+
+Contract. Only a SENSEX option that expires on the day of the call, with TE_SENSEX_SECOND. At the buy the call is near (T1 at most 20% above the price) or far. Near: up to three lots, only the first stop, no second chance; from 25 points of gain the stop holds 20% of the best gain, from 50 half, from 100 80%, never below the buy plus costs. Far: one lot with the second chance and the later lock as before. Neither has the open interest exit. These trades have a loss limit of their own, Rs 3,500 a day, inside the day's limit of all trades. TE_SENSEX_STEPS=off brings the rules of 29 December back. Kept as they are: the two entry filters, the block after a given-back day, slots, deadlines, NIFTY, the partner's buys, all paper runs, SENSEX on other days.
+
+Files. teacher_trade (ExpirySteps, TeacherTrade, TeacherBook), teacher_trader (lots, day limit, texts, check), teacher_sensex_rules (paper runs stay without it), teacher_daycheck (one label), tests/test_teacher_sensex_steps.py (new), expectations in older tests. No table; the setting TE_SENSEX_STEPS, on by default with start_ii and start_iii.
+
+Acceptance. Every call of the study decides in the built code as in the study; the five recorded expiry days through the evening replay agree with it; with the setting off every old test passes unchanged; a trade opened before the change ends by the rules it was opened with; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. Dev only. Later GitHub, pull in Production, restart the Teacher Trader with nothing open. Rollback: TE_SENSEX_STEPS=off and a restart, or revert the merge.
+
+Limits. Chosen on the same 68 expiry days it was measured on; new expiry days decide.
+
+Status 30 December: built in Dev on f354b503, committed on claude/teacher-near-target, not pushed, not in Production. All 1,955 Teacher tests pass (73 new; 2 skipped as before); 47 deliberate breaks: 40 caught at once, 7 by tests added for them. The built trade ends like the study on 348 of 350 trades; the other two differ by rounding at a border. The 15 expiry days since 10 September through the whole trader, SENSEX alone with Rs 28,000: 60,399 with the steps, 26,219 with the rules of 29 December, worst day -3,399 against -4,679.
+
+Next. Released together with the section above (the owner's word of 30 December, afternoon). Then compare each new expiry day with the old rules (private study teacher-expiry-class-20261230, oneday.py) and judge after five and ten. The numbers stay as they are until then.
+
 ## Teacher Execution partner buys directly at the teacher's price | 30 December 2026
 
 Problem. The partner's buy followed ours: a NIFTY call was bought for them only after our account had really bought it, and calls our filters refuse (index moved without open interest, a day that gave back its profit) were refused for them too.
