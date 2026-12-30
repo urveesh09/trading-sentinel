@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher SENSEX with real money for the partner on every day (30 Dec, the owner's word of 09:30; ours stays on paper outside its expiry day): built on f4c21ae7. All 1,879 Teacher tests pass (12 new; 2 skipped as before; one stopwatch test missed its time while three runs shared the PC and passes alone, 3 of 3). Without the new line in new_call 11 of the new tests fail.
+- [ ] Release at once: merge, pull in Production, restart the Teacher Trader with nothing open of ours. The start message must say "one lot of each NIFTY and SENSEX call is bought for them with real money".
+- [ ] Look at the first real buy for the partner and its stop order together (SENSEX: BFO, 20 units, NRML, trigger at the teacher's SL).
 - [x] Teacher Start_I_Sensex_NonExpiry_Both on paper (30 Dec; teacher_sensex_rules.NON_EXPIRY_BOTH, evening check only, not on a SENSEX expiry): built on fa304b80. All 1,868 Teacher tests pass (41 new; 2 skipped as before); 34 deliberate breaks: 33 caught at once, one by a test added for it. The built class 2 decides like the frozen rule on all 211 class 2 calls of 71 days (the same 65 buys, the same sales). Recorded days through the evening check's own replay: the same 6 class 2 trades, class 1 as Start_I_Sensex_NonExpiry_30 on 7 of 8 days, on the eighth one trade sold earlier by the shared day limit.
 - [ ] Release on the owner's word of 30 December, morning (paper only): merge, pull in Production, no restart. First seen on 30 December, 17:30: a line that starts with "Start_I_Sensex_NonExpiry_Both on paper"; on 31 December (SENSEX expiry) none.
 - [ ] Judge Start_I_Sensex_NonExpiry_Both once after 25 buys of class 2. Its numbers stay as they are until then.

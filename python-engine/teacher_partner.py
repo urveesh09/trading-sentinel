@@ -4,10 +4,11 @@ TE_PARTNER_BUYS: on (default since 30 Dec 2026, the owner's word), trial (everyt
 what would have been bought) or off. Only the trader in real mode uses it.
 
 One lot, always. Bought is
-  * what the owner's account has really bought (never a call on paper, never in paper mode), with a limit order at our own
-    buy limit, within a minute of our order;
+  * what the owner's account has really bought (never in paper mode), with a limit order at our own buy limit, within a
+    minute of our order;
   * a call the owner's account passed over for a reason of its own (no free slot, an open trade in that option, no
-    money): it is watched here for the partner alone, by the same entry rules (TeacherTrade, Trader.refuses_entry).
+    money, SENSEX on the days it is on paper for us: the owner's word of 30 Dec 2026): it is watched here for the partner
+    alone, by the same entry rules (TeacherTrade, Trader.refuses_entry).
 Nothing is bought when
   * it is the teacher's first buy call of the day (the owner's rule of 29 Dec 2026, for the partner only);
   * the partner holds that option already, in any product, or an order of theirs on it is still working. Two reads of
@@ -107,9 +108,9 @@ class PartnerSettings:
             return f"Partner buys are OFF, bad setting: {self.trouble}."
         if self.mode == OFF:
             return ""
-        return ("Partner: one lot of each real money call is bought for them too" if self.mode == ON else
-                "Partner on trial, no order is sent: one lot of each real money call would be bought for them") + \
-            " from the teacher's second call of the day on, also when our two slots or our money do not allow it, with a stop order at the teacher's SL. They sell themselves."
+        return ("Partner: one lot of each NIFTY and SENSEX call is bought for them with real money" if self.mode == ON else
+                "Partner on trial, no order is sent: one lot of each NIFTY and SENSEX call would be bought for them") + \
+            " from the teacher's second call of the day on, also when SENSEX is on paper for us or our two slots or our money do not allow it, with a stop order at the teacher's SL. They sell themselves."
 
 
 # =============================================================================== their login and connection
@@ -488,7 +489,8 @@ class PartnerBuys:
         self.trader.store.put("partner_told", f"{now.date().isoformat()}|{'missing' if why else 'ready'}")
         await self._say(f"nothing can be bought for them now, {why}." if why else
                         "their Kite login is ready. " + ("From the teacher's second call of the day on, one lot of each "
-                                                         "real money call is bought for them, with a stop order at the "
+                                                         "NIFTY and SENSEX call is bought for them with real money, "
+                                                         "also when SENSEX is on paper for us, with a stop order at the "
                                                          "teacher's SL. They sell themselves."
                                                          if self.s.mode == ON else "On trial: no order is sent."))
 

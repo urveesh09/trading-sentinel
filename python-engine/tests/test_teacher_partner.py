@@ -235,22 +235,110 @@ def test_only_what_real_money_bought(tmp_path, monkeypatch, mode, partner, there
     assert tr.Runtime(tr.TraderSettings(mode=mode), RULES).trader.partner is None            # off unless it is said
 
 
-def test_a_call_on_paper_is_not_bought_for_them(tmp_path, monkeypatch):
-    monkeypatch.setattr(teacher_trade, "SENSEX_PAPER_FROM", T0.date() - timedelta(days=5))
-    monkeypatch.setattr(teacher_trade, "SENSEX_REAL_FROM", T0.date())
-    monkeypatch.setattr(teacher_trade, "SENSEX_EXPIRY_ONLY_FROM", T0.date())
-    w = place(tmp_path, Theirs(), rules=TradeRules.from_env({"TE_STRATEGY": START_II}.get))
+PAPER = "BUY SENSEX 79000 PE 24 DEC @95 TARGET 110/130 SL 80"                                # on paper for us on 21 Dec
+
+
+def sensex_on_paper(tmp_path, monkeypatch, theirs=None, **kw):
+    """A day on which SENSEX is on paper for us, as on every day but its expiry since 30 Dec 2026."""
+    for name in ("SENSEX_PAPER_FROM", "SENSEX_REAL_FROM", "SENSEX_EXPIRY_ONLY_FROM"):
+        monkeypatch.setattr(teacher_trade, name, T0.date())
+    w = place(tmp_path, theirs or Theirs(), rules=TradeRules.from_env({"TE_STRATEGY": START_II}.get), **kw)
 
     class Options:
         async def resolve(self, u, strike, kind, expiry, day):
-            return contract(underlying=u, strike=strike, option_type=kind, expiry=expiry, tradingsymbol=f"{u}{strike}")
+            more = {} if u == "NIFTY" else dict(exchange="BFO", token=777, lot_size=20)
+            return contract(underlying=u, strike=strike, option_type=kind, expiry=expiry, tradingsymbol=f"{u}{strike}", **more)
     w.trader.instruments = Options()
+    return w
+
+
+def test_sensex_on_paper_for_us_is_real_for_them(tmp_path, monkeypatch):
+    """The owner's word of 30 Dec 2026: one lot, the stop order at the teacher's SL, and nothing at all in our account."""
+    w = sensex_on_paper(tmp_path, monkeypatch)
 
     async def go():
-        w.post(1, "BUY SENSEX 79000 PE 24 DEC @95 TARGET 110/130 SL 80")                     # on paper that day
+        w.post(1, PAPER)
         await w.poll()
         await settle(w)
-        assert not w.theirs.placed and not w.theirs.reads and not said(w) and row(w, 1) is None and not w.trader.partner.alone
+        assert list(w.trader.partner.alone) == [f"{CH}:1"] and "is watched for them all the same, one lot" in said(w)[0]
+        assert not w.theirs.placed and any("SENSEX is on paper only except on its expiry day" in x for x in w.texts())
+        await price(w, 98, 777)
+        await settle(w)
+        b, s = w.theirs.placed
+        assert (b["side"], b["exchange"], b["tradingsymbol"], b["quantity"], b["product"]) == ("BUY", "BFO", "SENSEX79000", 20, "NRML")
+        assert (s["side"], s["exchange"], s["quantity"], s["trigger_price"]) == ("SELL", "BFO", 20, D(80))
+        assert row(w, 1)["state"] == "BOUGHT" and not w.trader.partner.alone
+        await price(w, 99, 777)
+        await settle(w)
+        assert len(w.theirs.placed) == 2                             # once, whatever the price does
+        assert not w.fake.placed and not w.trader.live and not w.trader.book.trades           # ours: no order, no slot
+    run(go())
+
+
+@pytest.mark.parametrize("what", ["first", "trial", "off", "deleted", "exit", "late", "stop", "poor", "held"])
+def test_sensex_on_paper_for_us_is_not_bought_for_them_when(tmp_path, monkeypatch, what):
+    held = dict(tradingsymbol="SENSEX79000", exchange="BFO", product="NRML", quantity=20, overnight_quantity=0, average_price=90.0)
+    w = sensex_on_paper(tmp_path, monkeypatch, Theirs(cash=500.0 if what == "poor" else 100000.0, rows=[held] if what == "held" else ()),
+                        first=what == "first", mode=what if what in ("trial", "off") else "on")
+
+    async def go():
+        if what == "late":
+            w.now = w.now.replace(hour=14, minute=59, second=30)
+        w.post(1, PAPER)
+        await w.poll()
+        await settle(w)
+        if what == "deleted":
+            delete(w, 1)
+            await w.poll()
+        if what == "exit":
+            w.post(2, "Exit now", reply_to=1)
+            await w.poll()
+        if what == "late":
+            w.now = w.now.replace(hour=15, minute=0, second=0)
+        if what == "stop":
+            await price(w, 80, 777)
+        await price(w, 98, 777)
+        await settle(w)
+        assert not w.theirs.placed and not w.fake.placed and not w.trader.partner.alone
+        words = dict(first=LEFT_OUT, trial="on trial, no order sent", deleted="the teacher deleted the call", exit="the teacher said",
+                     late="it is too late in the day", stop="the price touched the teacher's stop first", poor="not enough free money",
+                     held="they already hold this option").get(what)
+        assert (words is None and not said(w)) or words in said(w)[-1]
+    run(go())
+
+
+def test_sensex_for_them_and_nifty_for_both_side_by_side(tmp_path, monkeypatch):
+    w = sensex_on_paper(tmp_path, monkeypatch)
+
+    async def go():
+        w.post(1, PAPER)
+        w.post(2, CALL)
+        await w.poll()
+        await settle(w)
+        await price(w, 98)
+        await settle(w)
+        await price(w, 98, 777)
+        await settle(w)
+        assert sorted(o["quantity"] for o in w.theirs.placed if o["side"] == "BUY") == [20, LOT] and len(sells(w)) == 2
+        assert {o["exchange"] for o in w.fake.placed} == {"NFO"} and w.live(2).held == 130
+    run(go())
+
+
+def test_sensex_for_them_is_watched_on_after_a_restart(tmp_path, monkeypatch):
+    w = sensex_on_paper(tmp_path, monkeypatch)
+
+    async def go():
+        w.post(1, PAPER)
+        await w.poll()
+        await settle(w)
+        desk(w, "on")                                                # a new run on the same tables
+        assert not w.trader.partner.alone
+        await w.trader.partner.keep(w.now)
+        await settle(w)
+        assert list(w.trader.partner.alone) == [f"{CH}:1"]
+        await price(w, 98, 777)
+        await settle(w)
+        assert len(buys(w)) == 1 and w.theirs.placed[0]["quantity"] == 20 and not w.fake.placed
     run(go())
 
 
@@ -1913,7 +2001,7 @@ def test_the_settings():
     of = lambda **kw: tp.PartnerSettings.from_env(kw.get)
     assert of() == tp.PartnerSettings("on", "NRML") == of(TE_PARTNER_BUYS="on") and tp.PartnerSettings().mode == "off"
     assert of(TE_PARTNER_BUYS="off") == tp.PartnerSettings("off") and of(TE_PARTNER_BUYS="off").text() == ""
-    assert of(TE_PARTNER_BUYS=" ON ") == tp.PartnerSettings("on") and "one lot of each real money call" in of(TE_PARTNER_BUYS="on").text()
+    assert of(TE_PARTNER_BUYS=" ON ") == tp.PartnerSettings("on") and "one lot of each NIFTY and SENSEX call" in of(TE_PARTNER_BUYS="on").text()
     assert "stop order at the teacher's SL" in of(TE_PARTNER_BUYS="on").text() and "no order is sent" in of(TE_PARTNER_BUYS="trial").text()
     assert of(TE_PARTNER_BUYS="trial").mode == "trial" and of(TE_PARTNER_BUYS="on", TE_PARTNER_PRODUCT="mis").product == "MIS"
     for bad in (dict(TE_PARTNER_BUYS="yes please"), dict(TE_PARTNER_BUYS="on", TE_PARTNER_PRODUCT="CNC")):
