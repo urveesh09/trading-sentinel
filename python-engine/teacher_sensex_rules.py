@@ -9,16 +9,16 @@ on the others it is what the live trader would have done; SHADOW shows what the 
     after the touch.
   * SHADOW: Start_I as it is, so that only the exit is different.
 
-  * NON_EXPIRY, the owner's choice of 30 Dec 2026: only on days that are not a SENSEX expiry. MAIN with three changes,
+  * NON_EXPIRY, the owner's choice of 30 Dec 2026: only on days that are not a SENSEX expiry. MAIN with two changes,
     so that what differs from MAIN is theirs alone:
-      1. no buy when the top of the teacher's buy range is above 250;
-      2. no buy when his last SENSEX call that day, bought or not, was the other side (CE after PE, PE after CE);
-      3. at the profit at which MAIN's lock would start (80% of the way to T1, at most 20 points) the stop goes to the
+      1. no buy when his last SENSEX call that day, bought or not, was the other side (CE after PE, PE after CE);
+      2. at the profit at which MAIN's lock would start (80% of the way to T1, at most 20 points) the stop goes to the
          buy plus costs, there is no other lock, and ten minutes later the trade is sold.
-    Tested on days that were all seen before, not proven: 25 trades on new days decide, with these very numbers.
+    It buys at any price: on 30 Dec 2026 it still left out options whose range ended above 250, a number that did not
+    hold up. Tested on days that were all seen before, not proven: 25 trades on new days decide, with these very numbers.
   * NON_EXPIRY_30, the owner's choice of 30 Dec 2026 too: NON_EXPIRY with a longer hold, for the few calls that run far.
-    It buys the same calls; from the same moment it holds for thirty minutes, and the stop also keeps a quarter of the
-    best gain. Not proven either (two trades made its recent profit): judged beside NON_EXPIRY, after 25 trades.
+    It also leaves out options whose buy range ends above 250; from the same moment it holds for thirty minutes, and the
+    stop also keeps a quarter of the best gain. Not proven either (two trades made its recent profit): judged beside NON_EXPIRY, after 25 trades.
   * NON_EXPIRY_BOTH, 30 Dec 2026: NON_EXPIRY_30, and the calls it leaves out are not lost but have to prove themselves first
     (PullbackTrade, with every number of it). His calls are then bought in two classes from one wallet: class 1 as in
     NON_EXPIRY_30; class 2 once the option rose 15 above the price of the call and came back 5 from there. Class 2 asks
@@ -55,7 +55,8 @@ NAMES = {MAIN: f"{SENSEX_NAME} by its rules of other days", SHADOW: "SENSEX shad
 MAIN_LOTS = 3                                 # at most
 EMERGENCY = Decimal(2)                        # times the teacher's distance
 WAIT = timedelta(minutes=60)
-DEAR = Decimal(250)                           # the NON_EXPIRY runs: an option whose buy range ends above this is class 2
+DEAR = Decimal(250)                           # NON_EXPIRY_30 and _BOTH: an option whose buy range ends above this is class 2
+TOP = {NON_EXPIRY: None, NON_EXPIRY_30: DEAR, NON_EXPIRY_BOTH: DEAR}      # (None: any price)
 HOLD = {NON_EXPIRY: timedelta(minutes=10),    # sold this long after the lock would have started
         NON_EXPIRY_30: timedelta(minutes=30), NON_EXPIRY_BOTH: timedelta(minutes=30)}
 KEEP = {NON_EXPIRY: Decimal(0),               # the share of the best gain the stop keeps meanwhile
@@ -82,10 +83,11 @@ def emergency(entry: Decimal, teacher_stop: Decimal, tick: Decimal) -> Decimal:
     return max(tick, entry - EMERGENCY * (entry - teacher_stop))
 
 
-def left_out(row, calls: list) -> Optional[str]:
-    """The NON_EXPIRY runs: why this call is class 2 (NON_EXPIRY and NON_EXPIRY_30 do not buy it), or None. row: the call as the reader has it. calls: every call the
-    reader has of that day so far (Ledger.day_calls), whatever became of it."""
-    if row["entry_high"] is not None and _d(row["entry_high"]) > DEAR:
+def left_out(name: str, row, calls: list) -> Optional[str]:
+    """Why this NON_EXPIRY run does not buy the call (NON_EXPIRY_BOTH: why it is class 2), or None. row: the call as the reader
+    has it. calls: every call the reader has of that day so far (Ledger.day_calls), whatever became of it."""
+    top = TOP[name]
+    if top is not None and row["entry_high"] is not None and _d(row["entry_high"]) > top:
         return TOO_DEAR
     sides = [m[1] for c in calls if c["message_id"] < row["origin_message_id"] and (m := SIDE.match(c["what"]))]
     return TURNED if sides and sides[-1] != row["option_type"] else None
@@ -263,7 +265,7 @@ def trader_class(name: str, base: type) -> type:
         async def new_call(self, call_id, received, age, repeat) -> None:
             row = self.ledger.call(call_id)
             if row is not None and row["underlying"] == "SENSEX":
-                why = left_out(row, self.ledger.day_calls(self.day))
+                why = left_out(name, row, self.ledger.day_calls(self.day))
                 if why:
                     self.store.note_call(self.mode, call_id, why)
                     return
@@ -287,7 +289,7 @@ def trader_class(name: str, base: type) -> type:
         async def new_call(self, call_id, received, age, repeat) -> None:
             row = self.ledger.call(call_id)
             if (row is not None and row["underlying"] == "SENSEX" and self.book is not None
-                    and left_out(row, self.ledger.day_calls(self.day))):
+                    and left_out(name, row, self.ledger.day_calls(self.day))):
                 self.book.second.add(call_id)
             await super().new_call(call_id, received, age, repeat)
 

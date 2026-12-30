@@ -1,3 +1,23 @@
+## Teacher Execution Start_I_Sensex_NonExpiry at any price | 30 December 2026
+
+Problem. Start_I_Sensex_NonExpiry left out options whose buy range ended above 250. That number does not hold up: 275 in its place cuts the simulated profit by three quarters, picked blind a limit is worse than none, and on 22 of 62 days it leaves out every call. On 30 December all six readable calls were above it and the run bought nothing.
+
+Decision (owner, 30 December, evening: "Do it and put it in production"). The limit goes, for this paper run only. The other changes of the run stay: no buy right after a call for the other side, and ten more minutes above the buy in place of the lock. Start_I_Sensex_NonExpiry_30 and Start_I_Sensex_NonExpiry_Both keep the limit of 250, so the evening shows both side by side.
+
+Contract. teacher_sensex_rules.TOP: the highest price of each run (None: any); left_out takes the run's name. The day's file marks the run with any_price, and a day without the mark (30 December) is not counted with the new ones. Start_I_Sensex_NonExpiry_30 now tells itself which calls it left out. No real order, no setting, no table; the live trader does not import this file.
+
+Files. teacher_sensex_rules, teacher_daycheck, tests/test_teacher_sensex_non_expiry.py, tests/test_teacher_sensex_non_expiry_30.py.
+
+Acceptance. The build trades the tested rule on the recorded days; Start_I_Sensex_NonExpiry_30 trades exactly as before; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. GitHub, pull in Production, no restart (the evening check starts fresh each day). Rollback: revert the merge.
+
+Limits. All days had been seen. Since 10 September the trader's own code makes +9,335 in 43 trades instead of +694 in 19, but only 16 of the 43 won and without the best day it is +1,533. Days get bigger both ways: worst day -4,592 instead of -1,789. With deleted losing calls put back it is about zero since September.
+
+Status 30 December: built in Dev on c8d3ce4f, branch claude/teacher-sensex-any-price. 2,151 Teacher tests pass in five parts (3 new; 2 skipped as before); after the last tidying the 99 tests of the three runs pass again. 14 deliberate breaks: 12 caught at once, one by a test added for it, one showed a needless condition that was taken out. On 80 recorded days Start_I_Sensex_NonExpiry_30 is unchanged on all 80; Start_I_Sensex_NonExpiry makes 99 trades, all of the tested rule. The tested rule has 67 more: 66 on days before 10 September without open interest, where the trader refuses the buy, one with both slots taken.
+
+Next. First seen on the next day that is not a SENSEX expiry (Friday 1 January). Judge after 25 trades from then on. No number changes before.
+
 ## Teacher Execution NIFTY lock for days that are not expiry days | 30 December 2026
 
 Problem. On days that are not the option's expiry day a NIFTY buy whose first target is less than 7 points away loses money over the year (144 calls, -6,605 a lot), and after the first target the lock gives back a quarter of the way.
@@ -14,7 +34,7 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing ope
 
 Limits. Measured on days that were all seen before: +5,717 on 97,695 (two lots, 97 days, orders 3 s after the post) and +7,144 on 99,131 (8 s); 53 days better, 7 worse; no win became a loss. On the 14 days with own ticks -846, because an earlier and better sale led to one later call being left out. Losing days do not get smaller.
 
-Status 30 December: built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass in five parts (82 new; 2 skipped as before); 24 deliberate breaks are all caught, the unbroken copy passes. On the 97 days all 318 trades equal the tested plan, with the setting off all 320 equal Production.
+Status 30 December: in Production since 19:05 (PR 186, 464c9ce1). Built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass in five parts (82 new; 2 skipped as before); 24 deliberate breaks are all caught, the unbroken copy passes. On the 97 days all 318 trades equal the tested plan, with the setting off all 320 equal Production.
 
 Next. Judge both rules of 30 December after 20 trades with a line "wide lock: about". No number changes before.
 
