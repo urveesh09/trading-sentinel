@@ -1,4 +1,4 @@
-"""Start_I_Sensex_NonExpiry_30 (30 Dec 2026), on paper in the evening check: the calls of Start_I_Sensex_NonExpiry, held thirty
+"""Start_I_Sensex_NonExpiry_30 (30 Dec 2026), on paper in the evening check: the calls of Start_I_Sensex_NonExpiry up to 250, held thirty
 minutes above the buy with a stop that keeps a quarter of the best gain."""
 from datetime import timedelta
 from decimal import Decimal as D
@@ -98,13 +98,14 @@ def test_a_far_run_is_held_and_told_beside_the_ten_minute_run(tmp_path, quiet, p
     assert f"Start_I_Sensex_Expiry's rules on the same days: {m('paper')}." in text
 
 
-def test_it_leaves_out_the_same_calls_and_says_so_once(tmp_path, quiet, paper):  # noqa: F811
+def test_it_also_leaves_out_what_is_over_250_and_says_so(tmp_path, quiet, paper):  # noqa: F811
     other = SENSEX.replace("PE", "CE").replace("79000", "79300")
     dear = SENSEX.replace("@95", "@300").replace("110/130", "330/350").replace("SL 80", "SL 260").replace("79000", "78000")
     res = dc.check_day(*made(tmp_path, ((1, "new", CALL, None), (2, "new", other, None), (3, "new", SENSEX, None), (4, "new", dear, None))))
     a, b = res["non_expiry_30"], res["non_expiry"]
-    assert not a["trades"] and a["not_bought"] == b["not_bought"] and a["not_bought"][f"{CH}:3"] == sx.TURNED
-    assert dc.message(res, []).count("Calls it left out") == 1
+    assert not a["trades"] and a["not_bought"][f"{CH}:3"] == b["not_bought"][f"{CH}:3"] == sx.TURNED
+    assert a["not_bought"][f"{CH}:4"] == sx.TOO_DEAR != b["not_bought"].get(f"{CH}:4")
+    assert dc.message(res, []).count("Calls it left out") == 2
 
 
 def test_not_on_a_sensex_expiry_day(tmp_path, quiet, paper):  # noqa: F811

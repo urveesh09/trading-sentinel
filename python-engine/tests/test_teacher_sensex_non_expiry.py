@@ -1,5 +1,6 @@
-"""Start_I_Sensex_NonExpiry (30 Dec 2026), on paper in the evening check on days that are not a SENSEX expiry: no option over
-250, no buy right after a call for the other side, and ten minutes above the buy in place of the profit lock."""
+"""Start_I_Sensex_NonExpiry (30 Dec 2026), on paper in the evening check on days that are not a SENSEX expiry: no buy right
+after a call for the other side, and ten minutes above the buy in place of the profit lock. At any price: until 30 Dec it left
+out options over 250, as Start_I_Sensex_NonExpiry_30 and _Both still do."""
 import json
 from datetime import timedelta
 from decimal import Decimal as D
@@ -114,7 +115,14 @@ def said(*texts):
 
 @pytest.mark.parametrize("high,out", [("250", None), ("250.05", sx.TOO_DEAR), ("310", sx.TOO_DEAR), ("30", None), (None, None)])
 def test_the_top_of_the_range_over_250(high, out):
-    assert sx.left_out(call(9, high=high), []) == out
+    """Only the two longer runs ask it."""
+    assert [sx.left_out(n, call(9, high=high), []) for n in (sx.NON_EXPIRY_30, sx.NON_EXPIRY_BOTH, NEW)] == [out, out, None]
+
+
+def test_a_dear_call_for_the_other_side_is_still_left_out():
+    calls = said("SENSEX 79000 PE @300")                               # (and a dear call counts as his last one)
+    assert sx.left_out(NEW, call(9, high="310"), calls) == sx.left_out(NEW, call(9), calls) == sx.TURNED
+    assert sx.left_out(sx.NON_EXPIRY_30, call(9, high="310"), calls) == sx.TOO_DEAR
 
 
 @pytest.mark.parametrize("before,out", [
@@ -123,12 +131,12 @@ def test_the_top_of_the_range_over_250(high, out):
     (("SENSEX 79000 CE @95", "NIFTY 26000 PE @95", "unreadable call"), None),       # only SENSEX, and only what names a side
     (("SENSEX PE @95",), sx.TURNED), (("SENSEX 79000 @95",), None)])
 def test_right_after_a_call_for_the_other_side(before, out):
-    assert sx.left_out(call(9), said(*before)) == out
+    assert {sx.left_out(n, call(9), said(*before)) for n in (NEW, sx.NON_EXPIRY_30, sx.NON_EXPIRY_BOTH)} == {out}
 
 
 def test_its_own_post_and_later_ones_do_not_count():
     calls = said("SENSEX 79000 CE @95", "SENSEX 79100 CE @95", "SENSEX 79200 PE @95")
-    assert sx.left_out(call(2), calls) is None and sx.left_out(call(4), calls) == sx.TURNED
+    assert sx.left_out(NEW, call(2), calls) is None and sx.left_out(NEW, call(4), calls) == sx.TURNED
 
 
 # ============================================================================= the evening check
@@ -147,7 +155,7 @@ def test_it_is_replayed_and_told_beside_the_others(tmp_path, quiet, paper, strat
     res = dc.check_day(*made(tmp_path, POSTS, strategy))
     p = res["non_expiry"]
     (a,), (b,) = p["trades"], res["paper"]["trades"]
-    assert p["rule"] == NEW and p["trouble"] == [] and {**a, "why": 0} == {**b, "why": 0} and a["lots"] == 3
+    assert p["rule"] == NEW and p["any_price"] is True and p["trouble"] == [] and {**a, "why": 0} == {**b, "why": 0} and a["lots"] == 3
     assert teacher_trade.TeacherTrade is TeacherTrade
     assert json.loads((dc.OUT / f"{T0.date()}.json").read_text(encoding="utf-8")) == res
     text, net = dc.message(res, []), tr.money(D(p["net"]))
@@ -171,12 +179,40 @@ def test_the_calls_it_leaves_out_are_told_and_the_others_still_trade_them(tmp_pa
     other = SENSEX.replace("PE", "CE").replace("79000", "79300")
     dear = SENSEX.replace("@95", "@300").replace("110/130", "330/350").replace("SL 80", "SL 260").replace("79000", "78000")
     res = dc.check_day(*made(tmp_path, ((1, "new", CALL, None), (2, "new", other, None), (3, "new", SENSEX, None), (4, "new", dear, None))))
-    p = res["non_expiry"]
-    assert not p["trades"] and [p["not_bought"][f"{CH}:{n}"] for n in (3, 4)] == [sx.TURNED, sx.TOO_DEAR]
+    p, longer = res["non_expiry"], res["non_expiry_30"]
+    assert not p["trades"] and p["not_bought"][f"{CH}:3"] == sx.TURNED and sx.TOO_DEAR not in str(p)
+    assert [longer["not_bought"][f"{CH}:{n}"] for n in (3, 4)] == [sx.TURNED, sx.TOO_DEAR]
     assert [x["what"] for x in res["paper"]["trades"]] and sx.TURNED not in str(res["paper"]) and sx.TOO_DEAR not in str(res["shadow"])
-    text = dc.message(res, [])
-    assert "Start_I_Sensex_NonExpiry on paper (no real money): no trades today." in text
-    assert "Calls it left out: 1 over 250, 1 right after a call for the other side." in text
+    said_ = dc.message(res, []).splitlines()
+    first = said_.index("🧪 Start_I_Sensex_NonExpiry on paper (no real money): no trades today.")
+    assert said_[first + 1] == "Calls it left out: 1 right after a call for the other side."
+    assert said_[first + 2:first + 4] == ["🧪 Start_I_Sensex_NonExpiry_30 on paper (no real money): no trades today.",
+                                          "Calls it left out: 1 over 250, 1 right after a call for the other side."]
+
+
+def test_a_call_over_250_is_bought_and_only_the_longer_runs_leave_it_out(tmp_path, quiet, paper, monkeypatch):  # noqa: F811
+    real = dc.records
+    dear = [(int(at(t).timestamp()) * 10**9, STOKEN, packet(STOKEN, px)) for t, px in
+            (("09:59:00", 300), ("10:00:04", 300), ("10:00:30", 322), ("10:05:00", 340), ("10:10:31", 336), ("10:20:00", 250))]
+    monkeypatch.setattr(dc, "records", lambda *a: sorted([*(x for x in real(*a) if x[1] != STOKEN), *dear], key=lambda x: x[0]))
+    post = SENSEX.replace("@95", "@300").replace("110/130", "330/350").replace("SL 80", "SL 260")
+    res = dc.check_day(*made(tmp_path, ((1, "new", CALL, None), (2, "new", post, None))))
+    a, = res["non_expiry"]["trades"]
+    assert (D(a["buy"]), D(a["sell"]), a["why"]) == (300, 336, "hold_over") and not res["non_expiry"]["trouble"]
+    longer, both = res["non_expiry_30"], res["non_expiry_both"]
+    assert not longer["trades"] and longer["not_bought"][f"{CH}:2"] == sx.TOO_DEAR
+    assert not both["trades"] and both["not_bought"][f"{CH}:2"] == "did_not_come_back_5"       # (class 2: it waits for its proof)
+    assert all("any_price" not in res[k] for k in ("paper", "shadow", "non_expiry_30", "non_expiry_both"))
+
+
+def test_the_days_with_the_limit_of_250_are_not_counted(tmp_path, quiet, paper):  # noqa: F811
+    res = dc.check_day(*made(tmp_path, POSTS))
+    old = {**{k: v for k, v in res["non_expiry"].items() if k != "any_price"}, "trades": [], "net": "0"}
+    before = {**res, "day": "2026-12-16", "rows": [], "non_expiry": old}
+    after = {**res, "day": "2026-12-17", "rows": []}
+    since = lambda earlier: [x[:22] for x in dc.message(res, earlier).splitlines() if "without its best day" in x]
+    assert since([before]) == ["Since 16 Dec (2 days):"]                    # Start_I_Sensex_NonExpiry_Both's only
+    assert since([after, before]) == ["Since 17 Dec (2 days):", "Since 17 Dec (2 days):", "Since 16 Dec (3 days):"]
 
 
 def test_a_nifty_call_is_not_one_it_left_out(tmp_path, quiet, paper):  # noqa: F811
@@ -231,6 +267,7 @@ def test_errors_of_the_run_are_told(tmp_path, quiet, paper):  # noqa: F811
 def test_the_others_are_as_they_were():
     assert list(sx.NAMES) == [sx.MAIN, sx.SHADOW, NEW, sx.NON_EXPIRY_30, sx.NON_EXPIRY_BOTH] and sx.NAMES[NEW] == "Start_I_Sensex_NonExpiry"
     assert sx.trader_class(NEW, tr.Trader).__mro__[1].__name__ == sx.trader_class(sx.MAIN, tr.Trader).__name__ == "SecondTrader"
-    assert "new_call" not in vars(sx.trader_class(sx.MAIN, tr.Trader)) and (sx.DEAR, sx.HOLD[NEW], sx.KEEP[NEW]) == (250, timedelta(minutes=10), 0)
+    assert "new_call" not in vars(sx.trader_class(sx.MAIN, tr.Trader)) and (sx.HOLD[NEW], sx.KEEP[NEW]) == (timedelta(minutes=10), 0)
+    assert sx.TOP == {NEW: None, sx.NON_EXPIRY_30: 250, sx.NON_EXPIRY_BOTH: 250}
     a, b = held(sx.MAIN), held(None)
     assert (a.lock_at, a.guard_arm) == (b.lock_at, b.guard_arm)

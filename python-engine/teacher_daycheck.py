@@ -8,8 +8,9 @@ what the time and the orders at Zerodha cost.
 An index on paper only (SENSEX from 28 Dec 2026, TE_SENSEX_PAPER; from 30 Dec 2026 on days that are not its expiry) is
 not in that comparison: the real trader does not buy it. The day's SENSEX calls are replayed twice more, each time with their own Rs 25,000: by the SENSEX main
 strategy and by its shadow (teacher_sensex_rules.py), both on paper. On days that are not a SENSEX expiry three times more, on
-paper too: by Start_I_Sensex_NonExpiry, by Start_I_Sensex_NonExpiry_30 (the same calls, held longer) and by
-Start_I_Sensex_NonExpiry_Both (those calls the same way, and the ones it leaves out once they have proved themselves).
+paper too: by Start_I_Sensex_NonExpiry (from 31 Dec 2026 on at any price), by Start_I_Sensex_NonExpiry_30 (no option over
+250, held longer) and by Start_I_Sensex_NonExpiry_Both (the calls of _30 the same way, and the ones it leaves out once they
+have proved themselves).
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
 1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE). From 31 Dec 2026 on the
@@ -420,8 +421,8 @@ def paper_lines(res: dict, earlier: list) -> list:
 
 def non_expiry_lines(res: dict, earlier: list) -> list:
     """The runs for days that are not a SENSEX expiry: Start_I_Sensex_NonExpiry beside the live trader's own rules for
-    such days (the run "paper"), Start_I_Sensex_NonExpiry_30, which holds the same calls longer, beside it, and
-    Start_I_Sensex_NonExpiry_Both, which also buys the calls these two leave out (class 2), beside that one."""
+    such days (the run "paper"), Start_I_Sensex_NonExpiry_30, which holds longer and buys nothing over 250, beside it, and
+    Start_I_Sensex_NonExpiry_Both, which also buys the calls that one leaves out (class 2), beside that one."""
     return (_non_expiry(res, earlier, "non_expiry", sx.NON_EXPIRY, "paper", sx.MAIN, SENSEX_NAME)
             + _non_expiry(res, earlier, "non_expiry_30", sx.NON_EXPIRY_30, "non_expiry", sx.NON_EXPIRY, sx.NAMES[sx.NON_EXPIRY])
             + _non_expiry(res, earlier, "non_expiry_both", sx.NON_EXPIRY_BOTH, "non_expiry_30", sx.NON_EXPIRY_30,
@@ -443,9 +444,11 @@ def _non_expiry(res: dict, earlier: list, key: str, rule: str, beside: str, its_
     lines += [f"• {x['what']}, {x['lots']} lot{'s' if x['lots'] != 1 else ''}{' (class 2)' if 'class' in x else ''}: "
               f"{money(Decimal(x['net'] or 0))}." for x in rows]
     skipped = [f"{why.count(w)} {w}" for w in (sx.TOO_DEAR, sx.TURNED) if w in why]
-    if skipped and rule == sx.NON_EXPIRY:     # (NonExpiry_30 leaves out the same calls, the third run buys some of them)
+    if skipped:                               # (NonExpiry_Both leaves none out for these reasons: they are its class 2)
         lines.append(f"Calls it left out: {', '.join(skipped)}.")
-    both = lambda e: all("trades" in e.get(k, {}) and e[k].get("rule") == r for k, r in ((key, rule), (beside, its_rule)))
+    # A day of Start_I_Sensex_NonExpiry that still left out options over 250 (30 Dec 2026) is not counted with the others.
+    same = lambda x, r: "trades" in x and x.get("rule") == r and (r != sx.NON_EXPIRY or x.get("any_price", False))
+    both = lambda e: all(same(e.get(k, {}), r) for k, r in ((key, rule), (beside, its_rule)))
     before = [e for e in earlier if both(e)]
     if before and both(res):
         days = [*before, res]
@@ -618,6 +621,8 @@ def sensex_run(d: Day, folder: Path, name: str) -> dict:
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
             res = paper_result(asyncio.run(replay(dataclasses.replace(d, strategy=SENSEX_GUARDIAN), folder, Path(tmp),
                                                   paper_side=True, sensex=name)))
+        if name == sx.NON_EXPIRY:
+            res["any_price"] = True           # (so its days before this rule stay apart: _non_expiry)
     except Exception as exc:                  # noqa: BLE001
         print(f"{d.day}: the paper run of {sx.NAMES[name]} failed: {type(exc).__name__}: {exc}", flush=True)
         res = {"failed": type(exc).__name__}

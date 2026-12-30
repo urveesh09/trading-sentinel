@@ -1,3 +1,7 @@
+## Teacher Execution | Start_I_Sensex_NonExpiry at any price | 30 December 2026
+
+Branch claude/teacher-sensex-any-price on c8d3ce4f, for Production the same evening on the owner's word. The paper run Start_I_Sensex_NonExpiry buys options above 250 too; Start_I_Sensex_NonExpiry_30 and _Both keep the limit. No real order. Reason, numbers and judgement: SENSEX_NON_EXPIRY.md.
+
 ## Teacher Execution | NIFTY lock for days that are not expiry days | 30 December 2026
 
 Branch claude/teacher-nifty-days on 0ea2fefe (PR 185), in Production since 30 December 19:05 (PR 186) on the owner's word. Not on the option's expiry day, once T1 is reached: T1 itself is held when it is less than 7 points above our price, else 85% of the way when the buy was before 10:00 (TE_OTHER_DAYS_LOCK, on by default with start_ii and start_iii). Start_III on paper has it too; Start_II_Old_Lock stays without it. See the system guide and the active plan.

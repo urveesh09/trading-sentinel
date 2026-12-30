@@ -4,13 +4,28 @@ SENSEX calls on days that are not a SENSEX expiry. No real order: it is a third 
 
 ## The rule
 
-The live trader's own rules for such days (second chance, up to three lots inside the day's limit, open interest exit) with three changes:
+The live trader's own rules for such days (second chance, up to three lots inside the day's limit, open interest exit) with two changes:
 
-1. No buy when the top of the teacher's buy range is above 250.
-2. No buy when his last SENSEX call of that day was for the other side. Every call he posted counts, bought or not, deleted or not.
-3. When the profit lock would start (80% of the way to the first target, at most 20 points) the stop goes to the buy plus costs. There is no other lock. Ten minutes later the trade is sold.
+1. No buy when his last SENSEX call of that day was for the other side. Every call he posted counts, bought or not, deleted or not.
+2. When the profit lock would start (80% of the way to the first target, at most 20 points) the stop goes to the buy plus costs. There is no other lock. Ten minutes later the trade is sold.
 
-## What is known
+It buys at any price. On 30 December 2026, its first day, it still left out options whose buy range ended above 250; that day (no trades) is not counted.
+
+## Why the limit of 250 went (30 December 2026, evening, the owner's word)
+
+The number was fitted too closely. With the plain exit a limit of 250 makes +15,294 on 71 days, 275 makes +3,580, 300 makes +16,518 and no limit +14,051; picked blind, a limit is worse than none. On 22 of 62 days every call is above it.
+
+| Trader's own code | Days | At any price | With the limit of 250 |
+|---|---|---|---|
+| Before 10 September (open interest not known) | 64 | +20,728, 56 trades | +16,655, 16 trades |
+| Since 10 September | 16 | +9,335, 43 trades, 16 won | +694, 19 trades |
+| ... with buys 0.8 points worse | 16 | +7,943 | +22 |
+| ... and without the best day | 16 | +381 | -2,715 |
+| Worst day of all | 80 | -4,592 | -1,789 |
+
+Not proven: all days had been seen. Rules without a limit did about as well as rules with one when picked on some days and counted on the others, not clearly better. With deleted losing calls put back the run is about zero since September. The gain is that it trades on most days, so it can be judged.
+
+## What was known with the limit of 250
 
 Private study, all days seen before, so nothing is proven. The build makes the trades of the tested rule: 35 of 35, 33 with the same lots and the same second of the sale. One differs because the stop looks at the last price, as a real stop order does, and not at the bid; one has a lot less inside the day's limit.
 
@@ -25,11 +40,11 @@ So on recent days it loses less by trading less; it has not shown a profit. It s
 
 ## When it is judged
 
-Once, after 25 of its trades on new days. It passes only if, with buys 0.8 points worse, it is above zero, above zero without its best day, and above the live rules on the same days (the run "paper"). The three numbers (250, ten minutes, the start of the lock) are not changed before that. Passing makes it a candidate for real money; the owner decides.
+Once, after 25 of its trades on new days. It passes only if, with buys 0.8 points worse, it is above zero, above zero without its best day, and above the live rules on the same days (the run "paper"). Counted from 1 January 2027 on. Its two numbers (ten minutes, the start of the lock) are not changed before that. Passing makes it a candidate for real money; the owner decides.
 
 ## Start_I_Sensex_NonExpiry_30 (30 December 2026, paper only)
 
-The same calls, bought and left out alike, with a longer hold. From the same moment (80% of the way to the first target, at most 20 points) the trade is held for thirty minutes. Until then the stop is the higher of the buy plus costs and the buy plus a quarter of the best gain, and it never falls. A run of its own in the evening check (teacher_sensex_rules.NON_EXPIRY_30).
+The same rule with a longer hold, and still no buy when the top of the teacher's buy range is above 250. From the same moment (80% of the way to the first target, at most 20 points) the trade is held for thirty minutes. Until then the stop is the higher of the buy plus costs and the buy plus a quarter of the best gain, and it never falls. A run of its own in the evening check (teacher_sensex_rules.NON_EXPIRY_30).
 
 | Trader's own code | Trades | Thirty minutes | Ten minutes |
 |---|---|---|---|
@@ -44,7 +59,7 @@ Judged once, after 25 trades on new days. It passes only if, with buys 0.8 point
 
 Both classes of his calls in one wallet, with one day limit and two slots (teacher_sensex_rules.NON_EXPIRY_BOTH).
 
-Class 1 is what Start_I_Sensex_NonExpiry buys, traded as in Start_I_Sensex_NonExpiry_30. Class 2 is what these two leave out (range above 250, or right after a call for the other side), and is bought only after proof:
+Class 1 is what Start_I_Sensex_NonExpiry_30 buys, traded as there. Class 2 is what that one leaves out (range above 250, or right after a call for the other side), and is bought only after proof:
 
 1. The price at which the call would have been bought is noted, from 9:45 on. Nothing is bought.
 2. The bid has to rise 15 above that price within 15 minutes. One second later the price is the top.

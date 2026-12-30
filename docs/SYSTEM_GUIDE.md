@@ -1,3 +1,10 @@
+## Teacher Execution Start_I_Sensex_NonExpiry at any price | 30 December 2026
+
+- **What changed.** This paper run of the evening check no longer leaves out options whose buy range ends above 250 (teacher_sensex_rules.TOP: None). It still leaves out a call right after a call for the other side and holds ten more minutes above the buy. Start_I_Sensex_NonExpiry_30 and Start_I_Sensex_NonExpiry_Both keep the limit.
+- **Counting.** Its result in the day's file has "any_price": true. "Since it began" and the comparison with Start_I_Sensex_NonExpiry_30 count only days with that mark, so 30 December, traded with the limit, is not in them.
+- **Evening message.** Both Start_I_Sensex_NonExpiry and Start_I_Sensex_NonExpiry_30 say which calls they left out.
+- **Real money.** None. The live trader does not use this file.
+
 ## Teacher Execution NIFTY lock for days that are not expiry days | 30 December 2026
 
 - **What it is.** Setting TE_OTHER_DAYS_LOCK, on by default with start_ii and start_iii, only while the roomier NIFTY lock (TE_NIFTY_ROOM) is on. NIFTY only, and never on the option's own expiry day.
@@ -32,8 +39,8 @@ TE_SENSEX_STEPS, on by default with start_ii and start_iii; off brings the rules
 ## Teacher Execution Start_I_Sensex_NonExpiry_Both on paper | 30 December 2026
 
 - **What it is.** The fifth SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY_BOTH), on paper only, in the evening check on days that are not a SENSEX expiry. The live trader does not know it. It trades both classes of the teacher's SENSEX calls from one wallet, with one day limit and two slots.
-- **Class 1.** The calls Start_I_Sensex_NonExpiry buys, exactly as Start_I_Sensex_NonExpiry_30 trades them.
-- **Class 2** (PullbackTrade). The calls those two leave out. The price of the call is only noted, from 9:45 on. The bid has to rise 15 above it within 15 minutes; a second later the price is the top; the buy is a limit order 5 below the top, within 3 minutes. A last price at the call's first stop ends the wait. Neither open interest nor the index is asked. One lot, two after the first class 2 buy of the day, fewer when money, offers or the day's limit do not cover them. The stop is the call's first one, at least 5 under the buy and at most 15% of it. From 25 points of gain it keeps 30% of the best gain; sold 60 above the buy or after 30 minutes.
+- **Class 1.** The calls Start_I_Sensex_NonExpiry_30 buys, exactly as it trades them.
+- **Class 2** (PullbackTrade). The calls that one leaves out. The price of the call is only noted, from 9:45 on. The bid has to rise 15 above it within 15 minutes; a second later the price is the top; the buy is a limit order 5 below the top, within 3 minutes. A last price at the call's first stop ends the wait. Neither open interest nor the index is asked. One lot, two after the first class 2 buy of the day, fewer when money, offers or the day's limit do not cover them. The stop is the call's first one, at least 5 under the buy and at most 15% of it. From 25 points of gain it keeps 30% of the best gain; sold 60 above the buy or after 30 minutes.
 - **Slots** (TwoClassBook). A class 2 call that waits takes no slot. It needs one at the moment of its buy; when both are taken, or that option is already held or awaited, it is not bought.
 - **Evening check.** The day's file has it as non_expiry_both; a class 2 trade has "class": 2. The message tells its trades, since it began its sum beside Start_I_Sensex_NonExpiry_30's, and how many of the 25 class 2 buys are done. A failure costs only its own run.
 - **Judgement.** Once, after 25 buys of class 2: teacher-execution/SENSEX_NON_EXPIRY.md.
@@ -41,14 +48,14 @@ TE_SENSEX_STEPS, on by default with start_ii and start_iii; off brings the rules
 ## Teacher Execution Start_I_Sensex_NonExpiry_30 on paper | 30 December 2026
 
 - **What it is.** The fourth SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY_30), on paper only, in the evening check on days that are not a SENSEX expiry. The live trader does not know it.
-- **The rule.** Start_I_Sensex_NonExpiry with a longer hold: the same calls are bought and left out. From the moment at which the lock would start it holds for thirty minutes (HOLD), and the stop is the higher of the buy plus costs and the buy plus a quarter of the best gain (KEEP); it never falls. Then the trade is sold.
+- **The rule.** Start_I_Sensex_NonExpiry with a longer hold, and no option whose buy range ends above 250. From the moment at which the lock would start it holds for thirty minutes (HOLD), and the stop is the higher of the buy plus costs and the buy plus a quarter of the best gain (KEEP); it never falls. Then the trade is sold.
 - **Evening check.** The day's file has it as non_expiry_30. The message tells its trades and, since it began, its sum, the sum without its best day, and what Start_I_Sensex_NonExpiry made on the same days. A failure costs only its own run.
 - **Judgement.** Once, after 25 trades, beside Start_I_Sensex_NonExpiry: teacher-execution/SENSEX_NON_EXPIRY.md.
 
 ## Teacher Execution Start_I_Sensex_NonExpiry on paper | 30 December 2026
 
 - **What it is.** The third SENSEX strategy of teacher_sensex_rules.py (NON_EXPIRY), on paper only. The evening check runs it on days on which no SENSEX option of the recorder's list expires. The live trader does not know it.
-- **The rule.** The live trader's rules for such days with three changes: no option whose buy range ends above 250; no buy right after a SENSEX call for the other side (every call the reader has of that day counts, Ledger.day_calls); and where the profit lock would start, the stop goes to the buy plus costs and the trade is sold ten minutes later.
+- **The rule.** The live trader's rules for such days with these changes: no option whose buy range ends above 250 (only on 30 December 2026; at any price since, see above); no buy right after a SENSEX call for the other side (every call the reader has of that day counts, Ledger.day_calls); and where the profit lock would start, the stop goes to the buy plus costs and the trade is sold ten minutes later.
 - **Evening check.** The day's file has it as non_expiry. The message tells its trades, how many calls it left out and why, and since it began its sum, the sum without its best day, and what the live rules made on the same days. A failure costs only its own run.
 - **Judgement.** Once, after 25 trades: teacher-execution/SENSEX_NON_EXPIRY.md.
 
