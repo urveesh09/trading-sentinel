@@ -3,19 +3,18 @@
 TE_PARTNER_BUYS: on (default since 30 Dec 2026, the owner's word), trial (everything except the orders: the group reads
 what would have been bought) or off. Only the trader in real mode uses it.
 
-One lot, always. Bought is
-  * what the owner's account has really bought (never a call on paper, never in paper mode), with a limit order at our own
-    buy limit, within a minute of our order;
-  * a call the owner's account passed over for a reason of its own (no free slot, an open trade in that option, no
-    money): it is watched here for the partner alone, by the same entry rules (TeacherTrade, Trader.refuses_entry).
-Nothing is bought when
+One lot, always. Every NIFTY and SENSEX call is watched here for the partner on its own from the moment it is posted, and
+bought as soon as the price is in the call's range (TeacherTrade: the teacher's price to 5 above it, higher up to halfway
+to T1), with a limit order (the owner's word of 30 Dec 2026). What our own account does with the call plays no part: no
+wait for our buy, none of our filters (open interest, the index, a day that gave back its profit), no slots, no money of
+ours, and SENSEX also on the days it is on paper for us. In real mode only. Nothing is bought when
   * it is the teacher's first buy call of the day (the owner's rule of 29 Dec 2026, for the partner only);
   * the partner holds that option already, in any product, or an order of theirs on it is still working. Two reads of
     their account, a second apart, must both show it free;
   * their free money does not cover the lot, or anything about their account cannot be read for sure;
   * the call is over: our own trade has ended, the teacher deleted it or said to get out, it is too late in the day
     (our own deadlines: 15:00, on the option's expiry day 14:30), the price left the call's range or touched the teacher's
-    stop, or our day is stopped by its loss limit.
+    stop, no price came into the range for an hour, or our day is stopped by its loss limit.
 
 With the buy goes one stop order at exactly the teacher's SL. It is not moved from here: the partner sells, by changing
 that order (Zerodha refuses a second sell order beside it). The order is watched, and cancelled once they no longer hold
@@ -49,13 +48,12 @@ from teacher_broker import (TRADER_TAG, BrokerError, Fill, KiteBroker, MemoryPen
 from teacher_kite import (DONE_STATUSES, PRODUCTION_DIR, TOKEN_CONTAINER, Contract, KiteConfig, KiteError, KiteRest,
                           broker_quantity, own_uncommitted_cash, read_env_file)
 from teacher_parser import STOP_CHANGE
-from teacher_trade import ACTIVE, BUY, BUYING, IST, OPEN, WAITING, Quote, offered, sized
+from teacher_trade import ACTIVE, BUY, BUYING, CANCELLED, IST, WAITING, Quote, offered, sized
 
 SESSION_PATH = "/data/partner_kite_session.json"
 OFF, TRIAL, ON = "off", "trial", "on"
-WINDOW_SEC = 60                               # their buy leaves within this time of ours, or never
 GAP_SEC = 1.0                                 # between the two reads of their account
-SETTLE_SEC = 3                                # a call watched for them alone: the pause after a try that sent nothing
+SETTLE_SEC = 3                                # the pause after a try that sent nothing
 LOOK_UP_SEC = 600                             # an unclear buy is looked for this long
 LOST_STOP_SEC = 30                            # a stop order whose reply was lost and that never showed: placed again
 STOP_ROUNDS = 10                              # rounds of trying to place a stop order (three tries each)
@@ -67,7 +65,7 @@ EVENING, CLOSE = clock_time(15, 15), clock_time(15, 30)
 # LTP for sells"), as in the partner's own order list
 ABOVE_THE_PRICE = re.compile(r"trigger price\b.*\blower than the (?:LTP|last traded price)", re.I | re.S)
 
-# tt_partner.state. WATCHING: a call for them alone, nothing sent
+# tt_partner.state. WATCHING: a call that is watched for them, nothing sent
 WATCHING, CHECKING, SENT, BOUGHT = "WATCHING", "CHECKING", "SENT", "BOUGHT"
 NOT_BOUGHT, TRIED, UNCLEAR = "NOT_BOUGHT", "TRIAL", "UNCLEAR"
 # tt_partner.stop_state ("": no stop order wanted, or it is over)
@@ -107,9 +105,9 @@ class PartnerSettings:
             return f"Partner buys are OFF, bad setting: {self.trouble}."
         if self.mode == OFF:
             return ""
-        return ("Partner: one lot of each real money call is bought for them too" if self.mode == ON else
-                "Partner on trial, no order is sent: one lot of each real money call would be bought for them") + \
-            " from the teacher's second call of the day on, also when our two slots or our money do not allow it, with a stop order at the teacher's SL. They sell themselves."
+        return ("Partner: one lot of each NIFTY and SENSEX call is bought for them with real money" if self.mode == ON else
+                "Partner on trial, no order is sent: one lot of each NIFTY and SENSEX call would be bought for them") + \
+            " as soon as the price is in the teacher's range, from the teacher's second call of the day on, whatever our own account does with it, with a stop order at the teacher's SL. They sell themselves."
 
 
 # =============================================================================== their login and connection
@@ -277,7 +275,7 @@ class PartnerBuys:
         self.day = None                       # the day self.pending is about
         self.pending = MemoryPending()        # what was seen in their order list (a restart goes by tt_partner)
         self.unclear: set = set()             # calls whose buy has no known outcome yet: no other buy meanwhile
-        self.alone: dict = {}                 # call_id -> Live: watched for them only (not one of the trader's)
+        self.alone: dict = {}                 # call_id -> Live: watched for them (never one of the trader's own)
         self.stops: dict = {}                 # call_id -> Stop
         left = self.db.execute("SELECT * FROM tt_partner WHERE state IN (?,?,?) OR stop_state<>''",
                                (WATCHING, CHECKING, SENT)).fetchall()
@@ -289,39 +287,26 @@ class PartnerBuys:
                 self.unclear.add(r["call_id"])
 
     # ------------------------------------------------------------------ what the trader calls (none of it waits)
-    def bought(self, live) -> None:
-        """The owner's account has just bought this call with real money."""
-        if self.s.mode == OFF or self.trader.mode != "real" or live.sent_at is None:
-            return                            # (sent_at None: an order from before a restart, found late)
-        if self._left_out(live):
-            return
-        if self._new(live, CHECKING, alone=False):
-            self._start(self._run(live, self._buy))
-
-    def passed_over(self, live, fresh: bool = False) -> None:
-        """The owner's account does not take this call for a reason of its own. live: a waiting trade on it, made for the
-        partner only. fresh: an explicit fresh call, it takes the place of one still waiting on that option."""
+    def called(self, live, fresh: bool = False) -> None:
+        """A call of the teacher. live: a waiting trade on it, made for the partner only. fresh: an explicit fresh call,
+        it takes the place of one still waiting on that option."""
         if self.s.mode == OFF or self.trader.mode != "real":
             return
-        if self._left_out(live):
+        if self._left_out(live) or self._bought_before(live):
             return
-        sym, first = live.contract.tradingsymbol, self._first_call(live.day)
-        if any(lv.contract.tradingsymbol == sym and lv.trade.state in (WAITING, BUYING) and self._origin(lv.call_id) != first
-               for lv in self.trader.live.values()):
-            return                            # our own trade still waits for this option: they get it with ours
-        old = next((lv for lv in self.alone.values() if lv.contract.tradingsymbol == sym), None)
+        old = next((lv for lv in self.alone.values() if lv.contract.tradingsymbol == live.contract.tradingsymbol), None)
         if old is not None:
             if not fresh or old.trade.state != WAITING:
                 return
             self.alone.pop(old.call_id)
             self._save(old.call_id, NOT_BOUGHT, note="the teacher's fresh call on this option took its place")
-        if not self._new(live, WATCHING, alone=True):
+        if not self._new(live, WATCHING):
             return
         self.alone[live.call_id] = live
         self._start(self._begin(live))
 
     def tick(self, token: int, q: Quote) -> None:
-        """A price, for the calls watched for them alone."""
+        """A price, for the calls watched for them."""
         for live in list(self.alone.values()):
             if live.contract.token != token:
                 continue
@@ -437,10 +422,16 @@ class PartnerBuys:
         """The teacher's first buy call of the day is not bought for them; every later one is."""
         if self._origin(live.call_id) != self._first_call(live.day):
             return False
-        if self._new(live, NOT_BOUGHT, alone=False):
+        if self._new(live, NOT_BOUGHT):
             self._save(live.call_id, note=FIRST_CALL)
             self._start(self._say(f"{live.instrument()} not bought for them, {FIRST_CALL}.", live.call_id))
         return True
+
+    def _bought_before(self, live) -> bool:
+        """A corrected call whose first form was bought for them (or may have been): not a second lot by itself."""
+        origin = self._origin(live.call_id)
+        return any(r["call_id"] != live.call_id and self._origin(r["call_id"]) == origin for r in self.db.execute(
+            "SELECT call_id FROM tt_partner WHERE day=? AND state IN (?,?,?)", (live.day.isoformat(), SENT, BOUGHT, UNCLEAR)))
 
     # ------------------------------------------------------------------ helpers
     def _now(self) -> str:
@@ -451,12 +442,12 @@ class PartnerBuys:
         self.tasks.add(task)
         task.add_done_callback(self.tasks.discard)
 
-    def _new(self, live, state: str, alone: bool) -> bool:
+    def _new(self, live, state: str) -> bool:
         """False: this call had its turn."""
         now, kept = self._now(), self.trader.kept_for_partner(live)
         return self.db.execute(
             "INSERT OR IGNORE INTO tt_partner(call_id,day,what,contract,levels,received,alone,state,at,updated)"
-            " VALUES(?,?,?,?,?,?,?,?,?,?)", (live.call_id, live.day.isoformat(), live.instrument(), *kept, int(alone), state,
+            " VALUES(?,?,?,?,?,?,?,?,?,?)", (live.call_id, live.day.isoformat(), live.instrument(), *kept, 1, state,
                                              now, now)).rowcount == 1
 
     def _save(self, call_id: str, state: Optional[str] = None, **kw) -> None:
@@ -470,7 +461,7 @@ class PartnerBuys:
         await self.trader.say(f"{sign} Partner: {text}", call_id)
 
     async def _release(self, live) -> None:
-        """No longer watched for them alone."""
+        """No longer watched for them."""
         if self.alone.pop(live.call_id, None) is not None:
             await self.trader.unsubscribe_if_unused(live)
 
@@ -488,7 +479,8 @@ class PartnerBuys:
         self.trader.store.put("partner_told", f"{now.date().isoformat()}|{'missing' if why else 'ready'}")
         await self._say(f"nothing can be bought for them now, {why}." if why else
                         "their Kite login is ready. " + ("From the teacher's second call of the day on, one lot of each "
-                                                         "real money call is bought for them, with a stop order at the "
+                                                         "NIFTY and SENSEX call is bought for them with real money as "
+                                                         "soon as the price is in his range, with a stop order at the "
                                                          "teacher's SL. They sell themselves."
                                                          if self.s.mode == ON else "On trial: no order is sent."))
 
@@ -505,7 +497,6 @@ class PartnerBuys:
             if live.trade.state == WAITING:
                 self.alone[call_id] = live
                 await self.trader.subscribe(live)
-                await self.trader.watch_legs(live)
         elif r["state"] == SENT:
             if not today:
                 await self._lost(call_id, r["what"])
@@ -565,26 +556,30 @@ class PartnerBuys:
         why = taken(orders, positions, c)
         return why, free_money(margins, positions, orders)
 
-    # ------------------------------------------------------------------ a call for them alone
+    # ------------------------------------------------------------------ a call watched for them
     async def _begin(self, live) -> None:
         try:
-            if live.trade.state != WAITING:
-                return await self._not(live, live.trade.end_reason.replace("_", " "))
+            if live.call_id not in self.alone:
+                return                        # a price has ended it already
+            t = live.trade
+            over = (t.end_reason or "").replace("_", " ") if t.state == CANCELLED else self._over(live)
+            if over:
+                return await self._not(live, over)
             await self.trader.subscribe(live)
-            await self.trader.watch_legs(live)
-            await self._say(f"{live.instrument()} is watched for them all the same, one lot.", live.call_id)
+            await self._say(f"{live.instrument()} is watched for them, one lot. It is bought as soon as the price is between "
+                            f"{rupees(t.band_low)} and {rupees(t.band_high)} (higher up to halfway to T1).", live.call_id)
         except Exception as exc:              # noqa: BLE001 - it ends here, never in our own trades
             self.trader.log(f"partner: the watch did not start well: {type(exc).__name__}: {exc}", live.call_id)
 
     def _acts(self, live, actions: list) -> None:
-        """What the entry rules of a call watched for them alone said."""
+        """What the price range of a watched call said."""
         for a in actions:
             if a.kind != BUY:
                 self._end_watch(live, a.reason)
             elif self.mono() < live.next_retry:
                 live.trade.buy_unfilled()     # just tried: the price settles first
             else:
-                self._start(self._run(live, self._buy_alone))
+                self._start(self._run(live, self._buy))
 
     def _end_watch(self, live, reason: str) -> None:
         self.alone.pop(live.call_id, None)    # (at once: no further price)
@@ -608,7 +603,7 @@ class PartnerBuys:
         elif stop is not None:
             self._start(self._say(f"{words} They hold {stop.live.instrument()}. Selling is up to them.", stop.live.call_id))
 
-    async def _buy_alone(self, live) -> None:
+    async def _buy(self, live) -> None:
         over = self._over(live)
         if not over:
             done, why = await self._attempt(live)
@@ -625,18 +620,16 @@ class PartnerBuys:
     # ------------------------------------------------------------------ one buy
     def _over(self, live) -> str:
         """Why nothing may be bought on this call any more ("": it may)."""
-        t, alone = live.trade, live.call_id in self.alone
-        if alone and live.retry_exit:
+        if live.retry_exit:
             return "the price touched the teacher's stop first" if live.retry_exit == "stop_hit_before_entry" else live.retry_exit
-        if not alone and (t.state != OPEN or live.held <= 0 or live.retry_exit):
-            return "our own trade has ended already"
-        if t.orphan or live.deleted or self.trader._post_deleted(live.call_id):
+        if live.trade.orphan or live.deleted or self.trader._post_deleted(live.call_id):
             return "the teacher deleted the call"
         if any(a.call_id == live.call_id for a in self.trader.approvals.values()):
             return "the teacher said to get out"
         if self.trader.rules.entry_cutoff_reason(self.trader.clock(), live.contract.expiry):
             return "it is too late in the day for a new buy"
-        return self.trader.refuses_entry(live) if alone else ""
+        book = self.trader.book
+        return "our day's loss limit is reached" if book is None or book.stopped_for_the_day else ""
 
     def _price(self, live) -> tuple:
         """(the newest price, "") when a buy by the rules of the call is possible at it, else (None, why)."""
@@ -667,21 +660,6 @@ class PartnerBuys:
                                 live.call_id, "⚠️")
                 self._start(self._look_up(live, r["qty"]))
             # (BOUGHT: its stop order is in self.stops, the watch goes on with it)
-
-    async def _buy(self, live) -> None:
-        """The owner's account has it: within a minute of our order, or not at all."""
-        why = "there was no time left"
-        while True:
-            over = self._over(live)
-            if over or self._late(live):
-                return await self._not(live, over or why)
-            done, why = await self._attempt(live)
-            if done:
-                return
-            await self.sleep(.5)
-
-    def _late(self, live) -> bool:
-        return live.call_id not in self.alone and self.mono() >= live.sent_at + WINDOW_SEC
 
     async def _attempt(self, live) -> tuple:
         """(True, "") when this call has had its turn, bought or not; (False, why) when nothing was sent and a later
@@ -726,8 +704,8 @@ class PartnerBuys:
             if room is not None and room < lot:
                 return False, "too few units were on offer"
             over = self._over(live)
-            if over or self._late(live):
-                return False, over or why or "there was no time left"
+            if over:
+                return False, over
             await self._send(live, q, lot, limit)
             return True, ""
 

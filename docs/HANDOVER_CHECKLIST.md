@@ -1,5 +1,11 @@
 <!-- CQ01 -->
 
+- [x] Teacher partner buys directly at the teacher's price (30 Dec, the owner's word of 09:37): every call is watched for them on its own, no wait for our buy and none of our filters. Built on b6ffc735. All 1,882 Teacher tests pass (2 skipped as before; one stopwatch test missed its time beside five other runs and passes alone, 3 of 3). 11 deliberate breaks: 8 caught at once, 3 by tests added for them; the unbroken copy passes.
+- [ ] Release at once: merge, pull in Production, restart the Teacher Trader with nothing open of ours. The start message must say "as soon as the price is in the teacher's range".
+- [ ] Ask the owner: must the partner's buys go on once our own day is stopped by its loss limit? Until then they stop too.
+- [x] Teacher SENSEX with real money for the partner on every day (30 Dec, the owner's word of 09:30; ours stays on paper outside its expiry day): built on f4c21ae7. All 1,879 Teacher tests pass (12 new; 2 skipped as before; one stopwatch test missed its time while three runs shared the PC and passes alone, 3 of 3). Without the new line in new_call 11 of the new tests fail.
+- [x] Released 30 December, 09:37 (PR 182, Production b6ffc735); trader restarted with nothing open, the start message said what it should.
+- [ ] Look at the first real buy for the partner and its stop order together (SENSEX: BFO, 20 units, NRML, trigger at the teacher's SL).
 - [x] Teacher Start_I_Sensex_NonExpiry_Both on paper (30 Dec; teacher_sensex_rules.NON_EXPIRY_BOTH, evening check only, not on a SENSEX expiry): built on fa304b80. All 1,868 Teacher tests pass (41 new; 2 skipped as before); 34 deliberate breaks: 33 caught at once, one by a test added for it. The built class 2 decides like the frozen rule on all 211 class 2 calls of 71 days (the same 65 buys, the same sales). Recorded days through the evening check's own replay: the same 6 class 2 trades, class 1 as Start_I_Sensex_NonExpiry_30 on 7 of 8 days, on the eighth one trade sold earlier by the shared day limit.
 - [x] Released on the owner's word of 30 December, morning (paper only): PR 181, merge f4c21ae7, pulled in Production at 08:53, no restart.
 - [ ] First seen on 30 December, 17:30: a line that starts with "Start_I_Sensex_NonExpiry_Both on paper"; on 31 December (SENSEX expiry) none.
