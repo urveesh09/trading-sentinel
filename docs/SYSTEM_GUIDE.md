@@ -1,8 +1,17 @@
+## Teacher Execution NIFTY lock for days that are not expiry days | 30 December 2026
+
+- **What it is.** Setting TE_OTHER_DAYS_LOCK, on by default with start_ii and start_iii, only while the roomier NIFTY lock (TE_NIFTY_ROOM) is on. NIFTY only, and never on the option's own expiry day.
+- **The rule, once the best bid has reached T1.** T1 less than 7 points above our price: the stop holds T1 itself. Otherwise, when the buy was before 10:00: the stop holds 85% of the way to T1 (all other trades: 75%). The room behind the best bid is the same as before, so a big run is not cut.
+- **Together with TE_CLOSE_T1_LOCK.** Both can apply to one trade; the higher stop counts, and no stop moves down.
+- **Beside it.** Every trade that one of the two rules changes is also followed with the lock as it was before 30 December (tt_room, kind "wide"). The evening report says "New NIFTY lock against the wide one".
+- **Evening check.** Start_III on paper has the rule too. Start_II_Old_Lock is the strategy without both rules. The start message ("Not on expiry day: ...") tells which days had it.
+- **Off.** TE_OTHER_DAYS_LOCK=off and a restart.
+
 ## Teacher Execution closer NIFTY lock when the first target is close | 30 December 2026
 
 - **What it is.** Setting TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii, only while the roomier NIFTY lock (TE_NIFTY_ROOM) is on. It is for NIFTY buys whose first target is less than 7 points above our own price.
 - **What it does.** Up to T1 nothing changes. From T1 the stop follows the best bid by at most the distance from our price to T1 (never closer than 1.50), instead of 14 normal movements. Once 20 points are gained the roomier lock goes on as before. The stop never moves down, and what T1 and T2 hold stays.
-- **In the report.** The roomier lock is followed beside these trades without orders. The evening report says "wide lock: about ..., the close-T1 lock made ... more" and gives the total since the start. Other trades are still compared with the earlier lock.
+- **In the report.** The roomier lock is followed beside these trades without orders. The evening report says "wide lock: about ..., the new lock made ... more" and gives the total since the start. Other trades are still compared with the earlier lock.
 - **The old lock on paper.** On days traded with this lock the evening check replays the day once more without it, with the same cash, as Start_II_Old_Lock (teacher_daycheck.beside_run, result key "old_lock"): "Start_II_Old_Lock on paper (no real money): ...", and since when both run. Start_III on paper has the new lock like the real strategy. Which lock a day had is read from the trader's start message (teacher_trader.CLOSER), not from today's setting: never change that sentence in one place only.
 - **Start message and read-only check.** "Roomier NIFTY profit lock: ON, closer when T1 is under 7 points away."
 

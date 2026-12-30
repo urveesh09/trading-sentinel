@@ -195,8 +195,8 @@ def test_it_sells_and_todays_lock_is_followed_beside_it(tmp_path, real):
         assert got["kind"] == WIDE and got["locked"] == 1
         made = live.sell_value - live.room.exit * live.sold_qty
         text = w.trader.report_text(w.now.date())
-        assert f"wide lock: about {tr.money(live.room.exit)}, the close-T1 lock made {tr.money(made)} more" in text
-        assert f"Close-T1 NIFTY lock against the wide one, before charges: {tr.money(made)} today." in text
+        assert f"wide lock: about {tr.money(live.room.exit)}, the new lock made {tr.money(made)} more" in text
+        assert f"New NIFTY lock against the wide one, before charges: {tr.money(made)} today." in text
         assert "Roomier NIFTY lock against" not in text
     run(go())
 

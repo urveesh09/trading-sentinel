@@ -100,6 +100,7 @@ UNCLEAR_ASK_SEC = 90                      # an order unclear this long: ask the 
 MISMATCH_ALERT_SEC = 15                   # position and order list disagreeing this long: tell the owner
 OLD_ZERO_READS = 2                        # real: consistent "nothing held" reads (a minute apart) to book an old day
 CLOSER = "closer when T1 is under"         # in the start message: the close-T1 lock is on (the evening check reads it)
+KEEPER = "Not on expiry day:"              # ... and so is TE_OTHER_DAYS_LOCK
 
 
 def now_ist() -> datetime:
@@ -995,7 +996,7 @@ class Trader:
                 if live.room is None or live.room.entry_at != t.entry_at:      # (a late fill starts again)
                     if t.state == CLOSED:
                         continue
-                    live.room = self._twin(live, WIDE if t.close_t1 else T1 if self.rules.nifty_room == "on" else ROOM)
+                    live.room = self._twin(live, WIDE if t.close_t1 or t.kept else T1 if self.rules.nifty_room == "on" else ROOM)
                     live.room.start(t.entry, t.entry_at, t.cost)
                     live.room.trade.orphan = t.orphan
                     live.room_freed = False
@@ -3309,7 +3310,7 @@ class Trader:
         if w["kind"] == ROOM:
             word = f"{money(abs(diff))} {'more' if diff > 0 else 'less'}" if diff else "the same"
             return [f"   roomier lock, recording only: about {money(w['exit'])}, {word}{gap}"]
-        ours, other = ("close-T1", "wide") if w["kind"] == WIDE else ("roomier", "earlier")
+        ours, other = ("new", "wide") if w["kind"] == WIDE else ("roomier", "earlier")
         word = f"the {ours} lock made {money(abs(diff))} {'less' if diff > 0 else 'more'}" if diff else "the same"
         return [f"   {other} lock: about {money(w['exit'])}, {word}{gap}"]
 
@@ -3317,7 +3318,7 @@ class Trader:
         out = []
         for kind, sign, name in ((ROOM, 1, "Roomier NIFTY lock, recording only"),
                                  (T1, -1, "Roomier NIFTY lock against the earlier one"),
-                                 (WIDE, -1, "Close-T1 NIFTY lock against the wide one")):
+                                 (WIDE, -1, "New NIFTY lock against the wide one")):
             done = [(d, sign * x) for d, x in self.store.room_results(self.mode, kind, day)]
             today = [x for d, x in done if d == day.isoformat()]
             if not today:
@@ -3684,6 +3685,9 @@ class Runtime:
                     + (f", with {money(rules.outside_net)} from your own trade." if rules.outside_net else ".")
                     + (" Roomier NIFTY profit lock: ON" + (f", {CLOSER} {self.rules.close_t1} points away."
                                                            if self.rules.close_t1 is not None else ".")
+                       + (f" {KEEPER} T1 itself is kept when it is under {self.rules.keep_t1} points away, else "
+                          f"{self.rules.keep_early:.0%} of the way for a buy before {self.rules.early_buy:%H:%M}."
+                          if self.rules.keep_t1 is not None else "")
                        if self.rules.smarter and self.rules.nifty_room == "on" else "")
                     + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else "")
                     + (f" {self.partner_says}" if self.partner_says else ""))
@@ -3791,6 +3795,9 @@ async def check(settings: TraderSettings) -> int:
         print("NIFTY lock for a close first target (TE_CLOSE_T1_LOCK): " + ("off" if rules.close_t1 is None else
               f"ON, T1 under {rules.close_t1} points above the buy: after T1 it follows by at most that distance until "
               f"{rules.close_t1_until} points are gained"))
+        print("NIFTY lock when it is not expiry day (TE_OTHER_DAYS_LOCK): " + ("off" if rules.keep_t1 is None else
+              f"ON, once T1 is reached the stop holds T1 itself when it is under {rules.keep_t1} points above the buy, "
+              f"else {rules.keep_early:.0%} of the way for a buy before {rules.early_buy:%H:%M} (usual: {rules.room_hold:.0%})"))
     if rules.strategy in GUARDIANS:
         print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "
               f"OI exit at most {rules.guard_oi_exit} points below the fill")

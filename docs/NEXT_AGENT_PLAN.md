@@ -1,3 +1,23 @@
+## Teacher Execution NIFTY lock for days that are not expiry days | 30 December 2026
+
+Problem. On days that are not the option's expiry day a NIFTY buy whose first target is less than 7 points away loses money over the year (144 calls, -6,605 a lot), and after the first target the lock gives back a quarter of the way.
+
+Decision (owner, 30 December, evening: "directly implement it in our current running strategy and put it in production in the shadows as well as the main strategy for nifty"). Two rules, only for NIFTY and never on the option's expiry day, once T1 is reached: T1 less than 7 points above our price: the stop holds T1 itself. Otherwise, bought before 10:00: it holds 85% of the way instead of 75%. Expiry days stay as they are: 2,401 other locks brought nothing steady there.
+
+Contract. TradeRules.keep_t1 (7), keep_early (0.85), early_buy (10:00); TeacherTrade.kept and _room_stop. Setting TE_OTHER_DAYS_LOCK, on by default with start_ii and start_iii, only while TE_NIFTY_ROOM is on. The room behind the best bid, the start of the lock, entries, lots, first stops, SENSEX and the partner's buys are unchanged. teacher_room.Twin of kind "wide" now follows the lock as it was before 30 December (without this rule and without TE_CLOSE_T1_LOCK) beside every trade that one of the two changes; the report says "New NIFTY lock against the wide one". Evening check: Start_III on paper has the rule like the real strategy; Start_II_Old_Lock runs without both rules; which rules a day had is read from the start message (teacher_trader.CLOSER, KEEPER). No table, no migration.
+
+Files. teacher_trade, teacher_room, teacher_trader, teacher_daycheck, tests/test_teacher_other_days.py (new), expectations in three older tests.
+
+Acceptance. The build gives the tested rule trade by trade on the 97 days it can touch and Production's trades when switched off; random paths match a second writing of the rule across restarts; expiry days trade exactly as before; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing open and the market closed. The start message must say "Not on expiry day: T1 itself is kept". Rollback: TE_OTHER_DAYS_LOCK=off and a restart, or revert the merge.
+
+Limits. Measured on days that were all seen before: +5,717 on 97,695 (two lots, 97 days, orders 3 s after the post) and +7,144 on 99,131 (8 s); 53 days better, 7 worse; no win became a loss. On the 14 days with own ticks -846, because an earlier and better sale led to one later call being left out. Losing days do not get smaller.
+
+Status 30 December: built in Dev on 0ea2fefe, branch claude/teacher-nifty-days. 2,148 Teacher tests pass in five parts (82 new; 2 skipped as before); 24 deliberate breaks are all caught, the unbroken copy passes. On the 97 days all 318 trades equal the tested plan, with the setting off all 320 equal Production.
+
+Next. Judge both rules of 30 December after 20 trades with a line "wide lock: about". No number changes before.
+
 ## Teacher Execution closer NIFTY lock when the first target is close | 30 December 2026
 
 Problem. On 30 December a NIFTY trade with T1 6 points away gained 16 points and was sold 4.5 points up: after T1 the roomier lock stays 14 normal movements behind, there more than twice the whole way to T1.
@@ -32,7 +52,7 @@ Rollout. GitHub, pull in Production, restart the Teacher Trader with nothing ope
 
 Limits. Found on the same 68 expiry days it was measured on, all seen: expect a deepest fall about a quarter smaller and up to a tenth less profit. The second rule rests on about eleven trades. The worst day stays near Rs 3,400. New expiry days decide.
 
-Status 30 December: built in Dev on c64e0a8e, branch claude/teacher-near-target. All 1,980 Teacher tests pass (25 new; 2 skipped as before); 37 deliberate breaks of the new lines and the 47 of the morning are all caught, the unbroken copy passes. 403 of 405 trades of the study end in the built code as in the study (the other two differ by rounding at a border, as before), and the lots follow the rule on every near call. The 15 expiry days since 10 September through the whole trader, SENSEX alone with Rs 28,000: 48,525 with both rules, 60,399 with the profit steps alone, 26,219 with the rules of 29 December; losses 25,595 against 35,640; trades losing Rs 1,500 or more 2 against 9; deepest fall 3,378 against 6,199 and 4,679. So on the newest days the rules cost a fifth of the profit (five big winners came late in the day); on the 53 older days of the study they did not. Commands: pytest on tests/test_teacher_*.py in eight parts; the atlas check. Limits: paper prices and a stand-in for Zerodha, no real order was placed. Release: this evening through GitHub; the pull request and the start message in Production are the proof.
+Status 30 December: built in Dev on c64e0a8e, branch claude/teacher-near-target. All 1,980 Teacher tests pass (25 new; 2 skipped as before); 37 deliberate breaks of the new lines and the 47 of the morning are all caught, the unbroken copy passes. 403 of 405 trades of the study end in the built code as in the study (the other two differ by rounding at a border, as before), and the lots follow the rule on every near call. The 15 expiry days since 10 September through the whole trader, SENSEX alone with Rs 28,000: 48,525 with both rules, 60,399 with the profit steps alone, 26,219 with the rules of 29 December; losses 25,595 against 35,640; trades losing Rs 1,500 or more 2 against 9; deepest fall 3,378 against 6,199 and 4,679. So on the newest days the rules cost a fifth of the profit (five big winners came late in the day); on the 53 older days of the study they did not. Commands: pytest on tests/test_teacher_*.py in eight parts; the atlas check. Limits: paper prices and a stand-in for Zerodha, no real order was placed. Released on 30 December at 16:38: PR 184 (6e3b0892), pulled in Production with --ff-only, only the Teacher Trader restarted with nothing open; its start message names both rules and the read-only check passed. No setting was changed.
 
 Next. In the evening of each SENSEX expiry day compare the four rules of the private study teacher-expiry-loss-20261230 (oneday.py); judge after five and ten new days. The numbers stay as they are until then.
 

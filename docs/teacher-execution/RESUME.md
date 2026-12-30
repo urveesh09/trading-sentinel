@@ -1,10 +1,14 @@
+## Teacher Execution | NIFTY lock for days that are not expiry days | 30 December 2026
+
+Branch claude/teacher-nifty-days on 0ea2fefe (PR 185), for Production the same evening on the owner's word. Not on the option's expiry day, once T1 is reached: T1 itself is held when it is less than 7 points above our price, else 85% of the way when the buy was before 10:00 (TE_OTHER_DAYS_LOCK, on by default with start_ii and start_iii). Start_III on paper has it too; Start_II_Old_Lock stays without it. See the system guide and the active plan.
+
 ## Teacher Execution | Closer NIFTY lock when the first target is close | 30 December 2026
 
 Branch claude/teacher-close-lock, on top of PR 184, for Production the same evening on the owner's word. When T1 is less than 7 points above our price, the stop follows the best bid after T1 by at most that distance until 20 points are gained; then the roomier lock as before (TE_CLOSE_T1_LOCK, on by default with start_ii and start_iii). Open interest and a 60 second rule were tried for it and are not in the code. The strategy with the lock before runs on paper beside it in the evening check (Start_II_Old_Lock); Start_III stays on paper too. TE_CLOSE_T1_LOCK=off and a restart is the way back. See the system guide and the active plan.
 
 ## Teacher Execution | SENSEX expiry days: two rules against big losses | 30 December 2026
 
-Branch claude/teacher-near-target, for Production the same evening on the owner's word. On top of the profit steps below: a near call after more than three SENSEX calls that day with its first stop more than 28 points away is one lot; a near call that was 30 points down is sold when it is back at the buy price. No new setting; TE_SENSEX_STEPS=off is the way back for both. See the system guide and the active plan.
+Branch claude/teacher-near-target, in Production since 30 December 16:38 (PR 184) on the owner's word, together with the profit steps below. On top of the profit steps below: a near call after more than three SENSEX calls that day with its first stop more than 28 points away is one lot; a near call that was 30 points down is sold when it is back at the buy price. No new setting; TE_SENSEX_STEPS=off is the way back for both. See the system guide and the active plan.
 
 ## Teacher Execution | SENSEX expiry days by profit steps | 30 December 2026
 

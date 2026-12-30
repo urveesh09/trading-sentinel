@@ -68,6 +68,11 @@ TE_CLOSE_T1_LOCK (30 Dec 2026; on by default with start_ii and start_iii, only w
 buys whose T1 is less than close_t1 (7) points above our price: from T1 until the best bid has gained close_t1_until (20)
 points, the stop follows the best bid by at most D. From there on it is the roomier lock again, so a big run keeps its
 room; what was reached stays, no stop moves down. The roomier lock is followed beside those trades for the report.
+TE_OTHER_DAYS_LOCK (30 Dec 2026; on by default with start_ii and start_iii, only while TE_NIFTY_ROOM is on) is for NIFTY
+buys on days that are not the option's own expiry day. Once T1 is reached the stop holds more than 75% of D:
+  * T1 less than keep_t1 (7) points above our price: T1 itself;
+  * otherwise, bought before early_buy (10:00): keep_early (85%) of D.
+The rest of the lock, its room included, stays as it is, and so does every trade on an expiry day.
 "start_ii" (27 Dec 2026, the owner calls it Start_II) is pinnacle_g_stretch3_sensex_guardian (Start_I) with three
 changes on NIFTY calls, and with its own rules for SENSEX (TE_SENSEX_SECOND, below):
   * no open interest exit: a trade ends by its stop, its lock, 15:15 or the teacher's word;
@@ -265,6 +270,9 @@ class TradeRules:
     room_moves: Decimal = Decimal(14)          # ... trail after T1, in normal 5-second movements
     close_t1: Optional[Decimal] = None         # ... T1 less than this many points above our price: after T1 the trail is
     close_t1_until: Decimal = Decimal(20)      # ... at most D, until this many points are gained (TE_CLOSE_T1_LOCK)
+    keep_t1: Optional[Decimal] = None          # ... not on expiry day, T1 less than this many points above our price: the
+    keep_early: Decimal = Decimal("0.85")      # ... stop holds T1 once it is reached; else this share of D when bought
+    early_buy: time = time(10)                 # ... before this time (TE_OTHER_DAYS_LOCK)
     floor_min: Decimal = Decimal(2)            # ... the trail never goes below fill + max(this, costs + tick)
     oi_exit_at: Decimal = Decimal(1)           # ... the OI exit needs the bid this many D below the fill
     guard_arm: Decimal = Decimal(20)           # SENSEX guardian: points gained (best bid) that start the lock
@@ -343,6 +351,8 @@ class TradeRules:
             raise ValueError("bad gsafe_smarter exit settings")
         if self.nifty_room not in ("off", "watch", "on"):
             raise ValueError(f"TE_NIFTY_ROOM must be off, watch or on, got {self.nifty_room!r}")
+        if self.keep_t1 is not None and (self.keep_t1 <= 0 or not self.room_hold <= self.keep_early <= 1):
+            raise ValueError("the kept distance to T1 must be positive and the kept share between TE_NIFTY_ROOM's and 1")
         if min(self.room_gaps) <= 0 or not 0 < self.room_d[0] <= self.room_d[1] or not 0 < self.room_hold < 1 \
                 or self.room_moves <= 0:
             raise ValueError("bad roomier NIFTY lock settings")
@@ -453,6 +463,9 @@ class TradeRules:
         close = get("TE_CLOSE_T1_LOCK")                 # Start_II and Start_III: the owner's idea of 30 Dec 2026
         if _onoff(close) if close is not None and str(close).strip() else kw["strategy"] in (START_II, START_III):
             kw["close_t1"] = Decimal(7)
+        keep = get("TE_OTHER_DAYS_LOCK")                # Start_II and Start_III: the owner's choice of 30 Dec 2026
+        if _onoff(keep) if keep is not None and str(keep).strip() else kw["strategy"] in (START_II, START_III):
+            kw["keep_t1"] = Decimal(7)
         kw["sensex_second"] = kw["strategy"] in (START_II, START_III)               # the owner's choice of 29 Dec 2026
         take("TE_SENSEX_SECOND", "sensex_second", _onoff)
         kw["sensex_steps"] = kw["sensex_second"]                                    # the owner's choice of 30 Dec 2026
@@ -1004,6 +1017,19 @@ class TeacherTrade:
         near = self.rules.close_t1
         return self.room and near is not None and self.entry is not None and self.levels.targets[0] - self.entry < near
 
+    @property
+    def kept(self) -> Optional[Decimal]:
+        """TE_OTHER_DAYS_LOCK: the share of D this trade holds once T1 is reached; None: the usual one."""
+        r = self.rules
+        if not self.room or r.keep_t1 is None or self.entry is None:
+            return None
+        bought = self.entry_at.astimezone(IST)
+        if bought.date() >= self.expiry:
+            return None
+        if self.levels.targets[0] - self.entry < r.keep_t1:
+            return Decimal(1)
+        return r.keep_early if bought.time() < r.early_buy else None
+
     def _room_stop(self, gap: Decimal, at: datetime) -> Decimal:
         """TE_NIFTY_ROOM: where the roomier lock stands for the best bid so far (gap is D)."""
         r, targets = self.rules, self.levels.targets
@@ -1013,7 +1039,7 @@ class TeacherTrade:
         if self.peak < targets[0]:
             small, large = r.room_gaps
             return self.peak - (small if gap < r.room_d[0] else large if gap <= r.room_d[1] else max(near, large))
-        hold = self.entry + gap * r.room_hold
+        hold = self.entry + gap * (self.kept or r.room_hold)
         second = targets[1] if len(targets) > 1 else targets[0] + gap
         if self.peak >= second:
             hold = max(hold, (targets[0] + second) / 2)
