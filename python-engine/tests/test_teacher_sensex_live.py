@@ -521,7 +521,7 @@ def test_money_and_offers_make_it_smaller(tmp_path, mode):
     async def go(cash, n, lots):
         folder = tmp_path / f"{cash}-{n}"
         folder.mkdir()
-        w = world(folder, mode, cash=cash)
+        w = world(folder, mode, cash=cash, rules=dataclasses.replace(LIVE, wallet_part=None))
         if w.fake:
             w.fake.cash = cash
         w.post(1, SENSEX)

@@ -19,7 +19,8 @@ STEP, SPAN = timedelta(seconds=5), timedelta(seconds=300)
 LOCK_REASONS = ("protected", "crossed_on_raise")          # the real trade was sold by its lock
 ROOM, T1, WIDE = "room", "t1", "wide"                     # which lock the twin follows (WIDE: the roomier one as it was
 #                                                           before 30 Dec 2026, beside a trade that one of the two rules
-#                                                           of that day changes: TE_CLOSE_T1_LOCK, TE_OTHER_DAYS_LOCK)
+#                                                           of that day changes: TE_CLOSE_T1_LOCK, TE_OTHER_DAYS_LOCK).
+#                                                           T1 and WIDE start at 80% of the way, as they did then
 
 
 class Moves:
@@ -58,6 +59,8 @@ class Twin:
                  movement: Callable):
         self.kind = kind
         rules = replace(rules, nifty_room="off" if kind == T1 else "on")
+        if kind != ROOM:
+            rules = replace(rules, nifty_protect_at=rules.protect_at)
         if kind == WIDE:
             rules = replace(rules, close_t1=None, keep_t1=None)
         self.trade = TeacherTrade(levels, rules, received_at, expiry=expiry, underlying="NIFTY")

@@ -89,11 +89,12 @@ def test_the_old_lock_is_the_strategy_before(tmp_path, quiet):  # noqa: F811
     """The paper run of a day with the new lock is the replay of the same day had it been traded with the old one."""
     a, folder = a_real_day(tmp_path, started(START_II, True))
     now = dc.check_day(a, folder)
-    a.close_t1 = False
+    a.close_t1, a.lock_at = False, "0.8"
     before = dc.check_day(a, folder)
     assert "old_lock" not in before and "Old_Lock" not in dc.message(before, [])
     assert before["rows"][0]["replay"] == now["old_lock"]["trades"][0] and before["replay_net"] == now["old_lock"]["net"]
-    assert dc.day_rules(a, {}.get) == TradeRules.from_env({"TE_STRATEGY": START_II, "TE_CLOSE_T1_LOCK": "off", "TE_OTHER_DAYS_LOCK": "off"}.get)
+    assert dc.day_rules(a, {}.get) == TradeRules.from_env({"TE_STRATEGY": START_II, "TE_CLOSE_T1_LOCK": "off", "TE_OTHER_DAYS_LOCK": "off",
+                                                           "TE_NIFTY_LOCK_AT": "0.8", "TE_WALLET_PART": "off"}.get)
 
 
 def test_a_far_first_target_goes_the_same_way(tmp_path, quiet):  # noqa: F811

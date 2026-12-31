@@ -1,3 +1,23 @@
+## Teacher Execution NIFTY lock from 70% and two thirds of the wallet at most | 31 December 2026
+
+Problem. The NIFTY profit lock starts only when 80% of the way to T1 is gained, so a trade that turns just before it ends at its stop. And one trade could take nearly the whole wallet: two dear NIFTY lots leave nothing for the next call.
+
+Decision (owner, 31 December, afternoon). 1. The NIFTY profit lock starts at 70% of the way to T1. The owner accepts that it cuts some big winners and wanted no simulation. 2. From 1 January one trade uses at most two thirds of the wallet; the lots are reduced until it fits.
+
+Contract. TradeRules.nifty_protect_at, setting TE_NIFTY_LOCK_AT (0.7 with start_ii and start_iii, 0.8 with the others). Only the start moves: the room, what is held after T1 and T2, the floor above costs, first stops and every SENSEX trade are as before. TradeRules.wallet_part, setting TE_WALLET_PART (2/3 with start_ii and start_iii, off with the others), for NIFTY and SENSEX. The wallet is the free cash (own_uncommitted_cash: no margin, no profit of the day) plus what the other open trades of the trader cost. The cost of a trade is what the lots cost at the offers just before the order, with charges. When even one lot is more, the call is not bought (one_lot_is_too_much_of_the_wallet) and the group is told. The rule comes before the day limit, the money check stays as it is. Start_III on paper has both rules; Start_II_Old_Lock has the wallet rule and the lock of before (80%); the lock followed beside a real trade starts at 80% too; the SENSEX paper runs keep their lots. The evening check reads both rules from the trader's start message, so earlier days are replayed as they were traded. No table, no migration.
+
+Files. teacher_trade, teacher_trader, teacher_room, teacher_daycheck, teacher_sensex_rules, tests/test_teacher_lock_start_wallet.py (new), expectations in six older tests.
+
+Acceptance. Random paths match a second writing of the whole NIFTY lock across restarts; SENSEX trades are unchanged; lots at the exact limits, real and paper; days before the release replay as Production recorded them; all Teacher tests pass; deliberate breaks are caught.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader with the market closed. The start message must say "The NIFTY profit lock starts at 70% of the way to T1. 2/3 of the wallet at most in one trade." Rollback: TE_NIFTY_LOCK_AT=0.8 or TE_WALLET_PART=off and a restart, or revert the merge.
+
+Limits. Not simulated, on the owner's word: what 70% does to the profit is not known. A price that moves between the last look and the fill can put a trade a little over two thirds. Found on the way, not changed: a position carried over from the day before is taken from the free cash a second time, and the money from selling it is not counted that day (own_uncommitted_cash), so the trader may buy nothing while such a position is held.
+
+Status 31 December: built in Dev on 87f922e0, branch claude/teacher-lock70-wallet. 2,459 Teacher tests pass in nine parts (84 new; 2 skipped as before). 42 deliberate breaks: 40 caught at once, one by a sharper test, one showed a needless condition that was taken out. 23 and 24 December through the evening check: the same result, byte for byte, as with Production's code. A day trade changed by hand into an overnight position while the trader was off: after a restart no order is sent, also not at the stop or at 15:15 (test).
+
+Next. Compare Start_II with Start_II_Old_Lock in the evening message after 10 and 20 NIFTY trades. Look at every "Skipped ... of the wallet" message.
+
 ## Teacher Execution reads untidy calls, and fetches posts that push never brought | 30 December 2026
 
 Problem. On 30 December two SENSEX calls were held because of one unknown word each. Over all 25,200 posts since September 2025 the reader left 1,458 posts that look like a call unread, most of them in a style the teacher used until August. Apart from that, 15 posts between 09:28 and 09:39 never reached us at all, two calls among them: push was silent, and the read beside it took a post only when it was the very next number.

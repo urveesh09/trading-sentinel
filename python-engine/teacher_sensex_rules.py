@@ -77,7 +77,7 @@ def rules_for(rules: TradeRules) -> TradeRules:
     """rules: Start_I's. The same for all of NAMES; on paper whatever the real trader does with SENSEX."""
     return SensexRules(**{**{f.name: getattr(rules, f.name) for f in fields(TradeRules)}, "hard_day_loss": True,
                           "sensex_second": False, "sensex_steps": False, "sensex_five": False,
-                          "sensex_lots": 2, "sensex_paper": True, "sensex_real_from": None})
+                          "sensex_lots": 2, "sensex_paper": True, "sensex_real_from": None, "wallet_part": None})
 
 
 def emergency(entry: Decimal, teacher_stop: Decimal, tick: Decimal) -> Decimal:

@@ -105,6 +105,8 @@ OLD_ZERO_READS = 2                        # real: consistent "nothing held" read
 CLOSER = "closer when T1 is under"         # in the start message: the close-T1 lock is on (the evening check reads it)
 KEEPER = "Not on expiry day:"              # ... and so is TE_OTHER_DAYS_LOCK
 READS_ALL = "Untidy calls are read too."   # ... and so is TE_READ_ALL
+LOCK_FROM = "The NIFTY profit lock starts at"           # ... TE_NIFTY_LOCK_AT, when it is not the usual start
+WALLET_PART = "of the wallet at most in one trade."    # ... and TE_WALLET_PART
 
 
 def now_ist() -> datetime:
@@ -1406,6 +1408,8 @@ class Trader:
                         f"above the price{late}, else {s.far_lots}; fewer if the day's loss limit, the money or the offers do not cover them,")
                 if self._may_buy_more(most):
                     size = size.replace("; fewer if", f"; up to {MORE_LOTS.most} if today's SENSEX profit pays for them; fewer if")
+        if self.rules.wallet_part is not None:
+            size = size.rstrip(",") + f", never more than {self.rules.wallet_part} of the wallet,"
         cap = " (higher up to halfway to T1)" if self.rules.smarter else ""
         await self.say(f"📥 {head} {live.label()} T {', '.join(map(str, levels.targets))}"
                        f" SL {levels.stop}. Watching for entry, {size} between {trade.band_low} and {trade.band_high}{cap}.",
@@ -2694,6 +2698,21 @@ class Trader:
                     why_two += ": today's SENSEX profit pays for more than 3"
             else:
                 why_two = "1 lot: not enough money for 2"
+        if self.rules.wallet_part is not None and funds is not None:
+            lot, wallet = live.contract.lot_size, self._wallet_size(funds)
+            lots = self._lots_in_wallet(live, q, qty, limit, wallet)
+            one = limit * lot + side_charges(live.contract.exchange, "BUY", limit * lot) + 50
+            if not lots and funds >= one:     # (with less money than that, the check below says so)
+                await self.say(f"🚫 Skipped {live.label()}: one lot costs {money(self._outlay(live, q, lot, limit))}, more than "
+                               f"{self.rules.wallet_part} of the wallet ({money(wallet)}). {live.entry_status()}", live.call_id)
+                live.trade.buy_unfilled()
+                live.trade.stop_waiting("one_lot_is_too_much_of_the_wallet")
+                self.store.save(self.mode, live)
+                await self.unsubscribe_if_unused(live)
+                return
+            if 0 < lots * lot < qty:
+                qty = live.planned_qty = lots * lot
+                why_two = f"{lots} lot{'s' if lots > 1 else ''}: {lots + 1} would use more than {self.rules.wallet_part} of the wallet"
         if self._limited(live):               # the stop itself must keep the day inside its limit
             lots = self._lots_in_day_limit(live, q, qty, limit)
             if lots * live.contract.lot_size < qty:
@@ -2889,6 +2908,26 @@ class Trader:
         room = (self._day_room(live)[0] - DAY_LIMIT_RESERVE
                 - side_charges(ex, "BUY", value) - side_charges(ex, "SELL", value))
         return price - room / qty
+
+    # ------------------------------------------------------------------ how much of the wallet one trade may use
+    def _wallet_size(self, funds: Decimal) -> Decimal:
+        """Just before a buy: the free cash plus what the open trades cost. Zerodha's free cash leaves out a profit of the day
+        (own_uncommitted_cash), so paper does too."""
+        inside = sum((lv.buy_value / lv.bought_qty * lv.held for lv in self.live.values() if lv.held > 0), Decimal(0))
+        gained = max(Decimal(0), self.book.day_net) if self.mode == "paper" and self.book is not None else Decimal(0)
+        return funds + inside - gained
+
+    @staticmethod
+    def _outlay(live: Live, q: Optional[Quote], qty: int, limit: Decimal) -> Decimal:
+        """What buying qty takes out of the wallet at the offers of now, charges included."""
+        value = ((sized(q, qty).ask if q is not None else None) or limit) * qty
+        return value + side_charges(live.contract.exchange, "BUY", value)
+
+    def _lots_in_wallet(self, live: Live, q: Optional[Quote], qty: int, limit: Decimal, wallet: Decimal) -> int:
+        """TE_WALLET_PART: the most lots (up to qty) that take no more than that part of the wallet; 0: not even one."""
+        lot, part = live.contract.lot_size, self.rules.wallet_part
+        return next((n for n in range(qty // lot, 0, -1)
+                     if self._outlay(live, q, n * lot, limit) * part.denominator <= wallet * part.numerator), 0)
 
     def _lots_in_day_limit(self, live: Live, q: Optional[Quote], qty: int, limit: Decimal) -> int:
         """The most lots (up to qty) for which the day's limit still allows the usual stop, or one at least as
@@ -3819,6 +3858,9 @@ class Runtime:
                           f"{self.rules.keep_early:.0%} of the way for a buy before {self.rules.early_buy:%H:%M}."
                           if self.rules.keep_t1 is not None else "")
                        if self.rules.smarter and self.rules.nifty_room == "on" else "")
+                    + (f" {LOCK_FROM} {rules.nifty_protect_at:.0%} of the way to T1."
+                       if rules.smarter and rules.nifty_protect_at != rules.protect_at else "")
+                    + (f" {rules.wallet_part} {WALLET_PART}" if rules.wallet_part is not None else "")
                     + (f" {READS_ALL}" if self.s.read_all else "")
                     + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else "")
                     + (f" {self.partner_says}" if self.partner_says else ""))
@@ -3937,6 +3979,10 @@ async def check(settings: TraderSettings) -> int:
         print("NIFTY lock when it is not expiry day (TE_OTHER_DAYS_LOCK): " + ("off" if rules.keep_t1 is None else
               f"ON, once T1 is reached the stop holds T1 itself when it is under {rules.keep_t1} points above the buy, "
               f"else {rules.keep_early:.0%} of the way for a buy before {rules.early_buy:%H:%M} (usual: {rules.room_hold:.0%})"))
+    if rules.smarter:
+        print(f"NIFTY profit lock (TE_NIFTY_LOCK_AT): starts at {rules.nifty_protect_at:.0%} of the way to T1")
+    print("one trade (TE_WALLET_PART): " + ("no limit beyond the money" if rules.wallet_part is None else
+          f"at most {rules.wallet_part} of the wallet, fewer lots until it fits, no buy when one lot is more"))
     if rules.strategy in GUARDIANS:
         print(f"SENSEX guardian: from {rules.guard_arm} points of gain the stop holds {rules.guard_keep:.0%} of it; "
               f"OI exit at most {rules.guard_oi_exit} points below the fill")

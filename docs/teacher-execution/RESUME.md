@@ -1,3 +1,7 @@
+## Teacher Execution | NIFTY lock from 70%, at most two thirds of the wallet in one trade | 31 December 2026
+
+Branch claude/teacher-lock70-wallet on 87f922e0 (PR 189), for Production the same evening on the owner's word. The NIFTY profit lock starts at 70% of the way to T1 instead of 80% (TE_NIFTY_LOCK_AT), not simulated on the owner's word. One trade, NIFTY or SENSEX, uses at most two thirds of the wallet: fewer lots until it fits, no buy when one lot is more (TE_WALLET_PART). Start_III on paper has both, Start_II_Old_Lock keeps the lock from 80%. See the system guide and the active plan.
+
 ## Teacher Execution | Untidy calls are read, missing posts are fetched | 30 December 2026
 
 Branch claude/teacher-parser on a6051671. In Production since 31 December, 06:17 (PR 189, 87f922e0), on the owner's word. A second reading for calls that are written untidily (TE_READ_ALL, on by default) and a backup read that fetches every number push did not bring. Restart the Teacher Reader and the Teacher Trader after the pull. Study: docs/research/simulation/teacher-parser-20261230 (local only). See the system guide and the active plan.
