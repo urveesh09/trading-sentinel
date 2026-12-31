@@ -277,8 +277,13 @@ class KiteRest:
         return str(oid)
 
     async def modify(self, order_id: str, *, price: Decimal, trigger_price: Optional[Decimal] = None,
-                     order_type: str = "SL") -> None:
+                     order_type: str = "SL", quantity: Optional[int] = None) -> None:
+        """quantity: the order's new size; None leaves it as it is."""
+        if quantity is not None and quantity <= 0:
+            raise KiteError("refused: bad order fields", certainty="NOT_SENT")
         data = {"order_type": order_type, "price": f"{price:.2f}"}
+        if quantity is not None:
+            data["quantity"] = str(int(quantity))
         if trigger_price is not None:
             data["trigger_price"] = f"{trigger_price:.2f}"
         await self._call(self._order_client(), "PUT", f"/orders/regular/{order_id}", data=data)

@@ -8,6 +8,17 @@
 - **Missing posts.** Push that jumps ahead leaves the numbers between in Watcher.missing. The read every six seconds asks for the newest ten posts, or for as many as are missing (at most 100, always one request), and takes them oldest first through the same gates: older than 30 seconds is recorded as too late and never bought. A number that is not in the answer does not exist. An edited post is left to push and recorded as an edit when push does not bring it. The two-second read uses the same way when it sees a gap.
 - **Evening check.** The trader's start message ("Untidy calls are read too.") tells which days were read this way.
 
+## Teacher Execution Start_I_Sensex_Expiry with four or five lots | 30 December 2026
+
+TE_SENSEX_FIVE, on by default with TE_SENSEX_STEPS; off: three lots at most, everything else stays. Numbers: teacher_trade.MORE_LOTS. Only for near calls on the option's own expiry day (the section on profit steps below).
+
+- **How many.** Five, else four, when both hold: the trade loses at most Rs 2,700 at its first stop with costs, and the SENSEX result already made that day covers what the lots above three can lose more. Otherwise three, or one, as before. Money, offers and the day's limits still cut lots. The result of the day is the booked trades plus what is already sold of an open one (Trader._steps_earned).
+- **Their own stop.** From 25 points of gain (best bid) the lots above three have a stop 8 points behind the best bid, never falling, never below the buy plus costs (TeacherTrade.part_stop). Before that they share the first stop of the trade. When the last price is at it, or has jumped below it, they are sold at once at the market bid (action SELL_PART, Trader._sell_part). The other three go on by their own rules.
+- **At Zerodha.** One stop order covers every lot held. For the part sale it is first made smaller, down to the lots that stay, and only when Zerodha shows that are the others sold (KiteBroker.sell_part, _shrink_stop). When it is refused or not shown within two seconds, the order is cancelled, the others are sold and a stop order for the rest is placed again. Whatever is unclear, nothing is touched and it is tried again every 5 seconds.
+- **Who watches it.** The trader. With the PC or the internet off, the common stop order at Zerodha protects all lots, not the closer stop of the extra ones.
+- **Restart.** What was sold, and that a part sale is due, is saved with the trade.
+- **In the messages.** The buy says how many lots are above three and what their stop does; the sale gives both prices; the evening report has a line for the earlier sale. The evening check replays it ("part" in a trade of the day's file). Paper runs of the evening check never have it (teacher_sensex_rules.rules_for).
+
 ## Teacher Execution Start_I_Sensex_NonExpiry at any price | 30 December 2026
 
 - **What changed.** This paper run of the evening check no longer leaves out options whose buy range ends above 250 (teacher_sensex_rules.TOP: None). It still leaves out a call right after a call for the other side and holds ten more minutes above the buy. Start_I_Sensex_NonExpiry_30 and Start_I_Sensex_NonExpiry_Both keep the limit.

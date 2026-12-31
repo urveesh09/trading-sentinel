@@ -289,6 +289,9 @@ class Account(TwoKite):
     deepest = 0
 
     async def positions(self):
+        if self.empty_positions > 0:
+            self.empty_positions -= 1
+            return {"net": []}
         rows = (await super().positions())["net"]
         for r in rows:
             r["exchange"] = "BFO" if r["tradingsymbol"].startswith("SENSEX") else "NFO"
