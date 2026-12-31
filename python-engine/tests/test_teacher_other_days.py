@@ -226,7 +226,7 @@ def said(strategy=START_II, **setting):
         raise Said(text)
     from types import SimpleNamespace as NS
     app = object.__new__(tr.Runtime)
-    app.rules, app.s, app.partner_says = TradeRules.from_env({"TE_STRATEGY": strategy, **setting}.get), NS(mode="real"), ""
+    app.rules, app.s, app.partner_says = TradeRules.from_env({"TE_STRATEGY": strategy, **setting}.get), NS(mode="real", read_all=True), ""
     app.ensure_bot = lambda: None
     app.trader = NS(rules=app.rules, day=DAY, ensure_day=lambda day: None, say=say)
     with pytest.raises(Said) as x:

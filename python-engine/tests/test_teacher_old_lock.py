@@ -56,7 +56,7 @@ def test_the_live_traders_own_words_are_understood(tmp_path, strategy, setting, 
     async def say(text):
         raise Said(text)
     app = object.__new__(tr.Runtime)
-    app.rules, app.s, app.partner_says = TradeRules.from_env({"TE_STRATEGY": strategy, **setting}.get), SimpleNamespace(mode="real"), ""
+    app.rules, app.s, app.partner_says = TradeRules.from_env({"TE_STRATEGY": strategy, **setting}.get), SimpleNamespace(mode="real", read_all=True), ""
     app.ensure_bot = lambda: None
     app.trader = SimpleNamespace(rules=app.rules, day=DAY, ensure_day=lambda day: None, say=say)
     with pytest.raises(Said) as said:

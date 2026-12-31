@@ -94,6 +94,7 @@ class Day:
     sales: dict                               # call id -> how its sale went (tt_sales)
     close_t1: Optional[bool] = None           # was the close-T1 lock on? None: as the settings say
     keep_t1: Optional[bool] = None            # ... and TE_OTHER_DAYS_LOCK?
+    read_all: Optional[bool] = None           # ... and TE_READ_ALL?
 
 
 def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB,
@@ -116,11 +117,11 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
     if not any(time(9, 15) <= at.time() < time(15, 30) for at, _, _ in today) and not trades:
         return None
     first = min([datetime.fromisoformat(t["received_at"]) for t in trades] or [datetime.combine(day, time(15), IST)])
-    strategy = close_t1 = keep_t1 = None
+    strategy = close_t1 = keep_t1 = read_all = None
     for at, _, text in lines:                 # the last start before the day's first trade
         m = re.search(r"Strategy (\w+):", text) if "Trader started in" in text else None
         if m and (strategy is None or at <= first):
-            strategy, close_t1, keep_t1 = m[1], tr.CLOSER in text, tr.KEEPER in text
+            strategy, close_t1, keep_t1, read_all = m[1], tr.CLOSER in text, tr.KEEPER in text, tr.READS_ALL in text
     if strategy is None:
         raise ValueError(f"no trader start found in the log for {day}")
     cash = next((Decimal(m[1]) for _, _, text in today if (m := re.search(r"^prebuy .* free=([\d.]+)$", text))),
@@ -142,7 +143,7 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
                                                                   (day - timedelta(days=1)).isoformat()))]
     events = [e for e in events if e.receipt_time.astimezone(IST).date() == day
               and time(8, 55) <= e.receipt_time.astimezone(IST).time() < time(15, 35)]
-    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1, keep_t1)
+    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1, keep_t1, read_all)
 
 
 def archive_ready(folder: Path) -> bool:
@@ -233,14 +234,17 @@ async def replay(d: Day, folder: Path, tmp: Path, setting=tt.read_setting, ticks
     paper_side: only the indices that are on paper only that day, with their own START_CASH.
     extra: follows the NIFTY trades with the paper extra lot; it only looks.
     sensex: SENSEX is traded by this strategy of teacher_sensex_rules."""
-    get = lambda name: {"TE_MODE": "paper", "TE_STRATEGY": d.strategy}.get(name) or setting(name)
+    known = {"TE_MODE": "paper", "TE_STRATEGY": d.strategy} | (
+        {} if d.read_all is None else {"TE_READ_ALL": "on" if d.read_all else "off"})
+    get = lambda name: known.get(name) or setting(name)
     rules = dataclasses.replace(day_rules(d, setting), paper_side=paper_side)
     rules = sx.rules_for(rules) if sensex else rules
     cash = START_CASH if paper_side else d.cash
     settings = dataclasses.replace(tr.TraderSettings.from_env(get), owner_ids=frozenset({1}), channel_id=d.channel_id,
                                    paper_wallet=cash)
     observer = to.TeacherObserver(str(tmp / "reader.db"), to.TeacherPolicy(
-        channel_id=d.channel_id, store_text=True, repair_targets=tt.onoff(setting("TE_REPAIR_TARGETS") or "on")))
+        channel_id=d.channel_id, store_text=True, repair_targets=tt.onoff(setting("TE_REPAIR_TARGETS") or "on"),
+        read_all=settings.read_all))
     store, start = tr.Store(tmp / "trader.db"), datetime.combine(d.day, time(0), IST)
     for db in (observer.conn, store.db):
         db.execute("PRAGMA synchronous=OFF")

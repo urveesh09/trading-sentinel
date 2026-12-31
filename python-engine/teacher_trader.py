@@ -31,6 +31,9 @@ day's unbooked trade is booked at start (real: only once Zerodha shows nothing h
 Reading the teacher's instructions (each on unless set to off, 22 Dec 2026; reader and trader
 read the same .env):
   TE_REPAIR_TARGETS      the reader splits one merged later target when only one reading fits
+  TE_READ_ALL            the reader also reads calls written untidily (typing slips, unknown words, "Above ..
+                         wait for level", no index named), and an expiry tag of the other index means the
+                         nearest expiry. Off: such calls are held, as before 31 Dec 2026.
   TE_CORRECTIONS         a reply to a call (or an edit of it) naming another option pauses the call
                          while it is still waiting to buy, and an owner chooses: the named option,
                          the old one, or neither. No answer: no buy. A bought call never switches.
@@ -101,6 +104,7 @@ MISMATCH_ALERT_SEC = 15                   # position and order list disagreeing 
 OLD_ZERO_READS = 2                        # real: consistent "nothing held" reads (a minute apart) to book an old day
 CLOSER = "closer when T1 is under"         # in the start message: the close-T1 lock is on (the evening check reads it)
 KEEPER = "Not on expiry day:"              # ... and so is TE_OTHER_DAYS_LOCK
+READS_ALL = "Untidy calls are read too."   # ... and so is TE_READ_ALL
 
 
 def now_ist() -> datetime:
@@ -127,6 +131,7 @@ class TraderSettings:
     buy_attempts: int = 3                 # marketable limit buys per call before giving up
     repeat_calls: bool = True             # a new call on an option already called today (none live)
     corrections: bool = False             # the teacher names another option for a call: ask an owner
+    read_all: bool = False                # an expiry tag of the other index means the nearest expiry (TE_READ_ALL)
     fresh_replace: bool = False           # a FRESH call replaces an untouched waiting one on its option
     delete_cancels: bool = False          # a call the teacher deletes before we bought it ends, freeing its slot
     delete_exits: bool = False            # ... one we hold is sold, or in profit gets a stop at the buy plus costs
@@ -165,6 +170,7 @@ class TraderSettings:
         if get("TE_REPEAT_CALLS"):
             kw["repeat_calls"] = get("TE_REPEAT_CALLS").strip().lower() not in ("off", "0", "false", "no")
         kw["corrections"] = tt.onoff(get("TE_CORRECTIONS") or "on")
+        kw["read_all"] = tt.onoff(get("TE_READ_ALL") or "on")
         kw["fresh_replace"] = tt.onoff(get("TE_FRESH_REPLACE") or "on")
         kw["delete_cancels"] = tt.onoff(get("TE_DELETE_CANCELS") or "on")
         kw["delete_exits"] = tt.onoff(get("TE_DELETE_EXITS") or "on")
@@ -709,6 +715,8 @@ class Trader:
         self.s, self.rules, self.store, self.ledger = settings, rules, store, ledger
         self.usual = rules                        # (self.rules: the same, with that one day's own terms if any)
         self.bot, self.broker, self.instruments, self.feed = bot, broker, instruments, feed
+        if instruments is not None:
+            instruments.near_tag = settings.read_all
         self.clock = clock
         self.log_fn = log or _print_line
         self.mode = settings.mode
@@ -1267,10 +1275,11 @@ class Trader:
         """Is today the expiry day of the option this call names? Not known (no Kite login, not listed): no."""
         if row["underlying"] not in self.rules.expiry_only:
             return False                      # (nobody asks)
-        if row["expiry"]:
-            return date.fromisoformat(row["expiry"]) == self.day
+        tag = date.fromisoformat(row["expiry"]) if row["expiry"] else None
+        if tag and not self.s.read_all:
+            return tag == self.day
         try:
-            c = await self.instruments.resolve(row["underlying"], int(row["strike"]), row["option_type"], None, self.day)
+            c = await self.instruments.resolve(row["underlying"], int(row["strike"]), row["option_type"], tag, self.day)
         except Exception as exc:              # noqa: BLE001
             self.log(f"expiry of {row['underlying']} {row['strike']} {row['option_type']} unknown: {type(exc).__name__}")
             return False
@@ -3320,7 +3329,9 @@ class Trader:
                    "stale_signal": "it reached us too late", "expiry_missing": "no expiry",
                    "outside_entry_window": "posted outside market hours",
                    "duplicate_contract_open": "repeat of an earlier call on this option",
-                   "entry_via_edit": "it became a call only by an edit"}
+                   "entry_via_edit": "it became a call only by an edit",
+                   "no_stop_zero_hero": "no stop loss given (zero hero)", "overnight_call": "to be held overnight",
+                   "stop_too_far": "the stop loss lost a digit"}
 
     def calls_text(self, day: date, rows: list) -> list:
         """Every call the teacher posted that day, each once: how many were bought, and what became
@@ -3808,6 +3819,7 @@ class Runtime:
                           f"{self.rules.keep_early:.0%} of the way for a buy before {self.rules.early_buy:%H:%M}."
                           if self.rules.keep_t1 is not None else "")
                        if self.rules.smarter and self.rules.nifty_room == "on" else "")
+                    + (f" {READS_ALL}" if self.s.read_all else "")
                     + (" Today only: early NIFTY profit steps from 30% of the way to T1." if rules.early_steps else "")
                     + (f" {self.partner_says}" if self.partner_says else ""))
         tasks = [asyncio.create_task(self.loop(60, lambda: self.ensure_session(now_ist()), "session")),
@@ -3909,6 +3921,7 @@ async def check(settings: TraderSettings) -> int:
           f"trading day {calendar.next_market_day(day):%a %d %b %Y}, holidays known through {calendar.LAST_YEAR}")
     on = lambda flag: "on" if flag else "off"
     print(f"instructions: merged targets {on(tt.onoff(tt.read_setting('TE_REPAIR_TARGETS') or 'on'))} (reader), "
+          f"untidy calls {on(settings.read_all)} (reader), "
           f"corrections {on(settings.corrections)}, fresh call replaces waiting {on(settings.fresh_replace)}, "
           f"deleted call not bought ends {on(settings.delete_cancels)}, deleted call we hold is sold or gets a stop "
           f"at the buy plus costs {on(settings.delete_exits)}")

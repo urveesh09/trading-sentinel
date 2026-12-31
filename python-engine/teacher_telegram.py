@@ -109,12 +109,18 @@ def _price(value: Decimal | None) -> str:
     return "-" if value is None else format(value.normalize(), "f")
 
 
+_WHY = {"no_stop_zero_hero": "no stop loss is given (zero hero), so it is not traded",
+        "overnight_call": "it is meant to be held to another day, and we sell everything the same day",
+        "other_market": "it is not a NIFTY or SENSEX option",
+        "stop_too_far": "the stop loss lost a digit, most likely"}
+
+
 def describe(outcome: to.Outcome) -> str | None:
     """A short reply for the test chat; None when nothing should be said."""
     if outcome.status in (to.DUPLICATE, to.IGNORED_SOURCE):
         return None
     p = outcome.parsed
-    why = ", ".join(r.replace("_", " ") for r in outcome.reasons)
+    why = ", ".join(_WHY.get(r) or r.replace("_", " ") for r in outcome.reasons)
     call = ""
     if p is not None and p.kind in ENTRY_KINDS and p.has_contract:
         entry = _price(p.entry_low) if p.entry_low == p.entry_high else f"{_price(p.entry_low)}-{_price(p.entry_high)}"
@@ -124,6 +130,8 @@ def describe(outcome: to.Outcome) -> str | None:
                 f"Targets {targets} | SL {_price(p.stop)} | expiry {expiry}")
         if p.targets_posted:
             call += f"\nTargets posted as {', '.join(_price(t) for t in p.targets_posted)}: read with the missing comma"
+        if p.read_as:
+            call += f"\nRead as: {'; '.join(p.read_as)}"
     if outcome.decision == to.ENTRY_CANDIDATE:
         return f"✅ WOULD ENTER (observe only, no order)\n{call}"
     if outcome.decision == to.HOLD and outcome.reasons == (to.CORRECTION,):

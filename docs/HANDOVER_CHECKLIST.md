@@ -1,5 +1,8 @@
 <!-- CQ01 -->
 
+- [x] Teacher reads untidy calls, and fetches posts that push never brought (30 Dec, TE_READ_ALL, on by default): built in Dev on a6051671, branch claude/teacher-parser. No earlier reading changed on 25,200 posts, 1,154 more calls read, 32 left unread. 139 older days as Production trades: +191,548 instead of +131,564. 2,268 Teacher tests pass (2 skipped as before), 2,375 after the merge with PR 188; 56 deliberate breaks caught.
+- [ ] Release on the owner's word of 31 December: merge, pull in Production, restart the Teacher Reader and the Teacher Trader with nothing open. The start message must say "Untidy calls are read too." Way back: TE_READ_ALL=off and restart both.
+- [ ] First week after it: look at every message with "Read as:" and at "via=history" lines in the reader's log.
 - [x] Teacher Start_I_Sensex_Expiry with four or five lots (30 Dec, the owner's word; TE_SENSEX_FIVE, on by default with TE_SENSEX_STEPS): built in Dev on a6051671, branch claude/teacher-sensex-five-lots. 2,258 Teacher tests pass (107 new; 2 skipped as before); 49 deliberate breaks are caught. 403 study trades through the built code: all lots right, 401 the same end, two known half-tick roundings. On 15 recorded expiry days 57,740 instead of 48,525; switched off exactly Production.
 - [ ] Release on the owner's word of 30 December, evening: merge, pull in Production, restart only the Teacher Trader with nothing open. The check must say "SENSEX with more lots (TE_SENSEX_FIVE): on".
 - [ ] First real trade with four or five lots: the stop order at Zerodha covers all lots after the buy and three after the part sale; both prices are in the messages.

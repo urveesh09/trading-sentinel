@@ -1,3 +1,7 @@
+## Teacher Execution | Untidy calls are read, missing posts are fetched | 30 December 2026
+
+Branch claude/teacher-parser on a6051671. For Production on 31 December, before the market opens, on the owner's word. A second reading for calls that are written untidily (TE_READ_ALL, on by default) and a backup read that fetches every number push did not bring. Restart the Teacher Reader and the Teacher Trader after the pull. Study: docs/research/simulation/teacher-parser-20261230 (local only). See the system guide and the active plan.
+
 ## Teacher Execution | Start_I_Sensex_Expiry with four or five lots | 30 December 2026
 
 Branch claude/teacher-sensex-five-lots on a6051671 (PR 187), for Production the same evening on the owner's word. Near SENSEX calls on the option's expiry day buy four or five lots instead of three when that day's SENSEX profit pays for what they can lose more and the trade loses at most Rs 2,700 at its first stop. From 25 points of gain the lots above three have their own stop, 8 points behind the best price, and are sold at once when it is reached or jumped over; the other three go on as before. TE_SENSEX_FIVE=off and a restart is the way back to three. See the system guide and the active plan.
@@ -61,6 +65,7 @@ Branch claude/teacher-deleted-exit on 0b58de17. A held call whose post the teach
 ## Teacher Execution | Start_III on paper | 28 December 2026
 
 Branch claude/teacher-start-iii on 6d7d98fd. The strategy start_iii is Start_II with one or three NIFTY lots. It trades on paper in the evening check, in the place of Start_I; Start_II keeps the real money. See the system guide for behavior and the active plan for the evidence, the decision and what would change it.
+
 ## Teacher Execution | SENSEX main and shadow on paper | 28 December 2026
 
 Branch claude/teacher-sensex-stops on a1c5ed9b. The evening check trades the SENSEX calls on paper by two strategies (teacher_sensex_rules.py), main up to three lots, shadow two: main is the second chance, shadow is Start_I. The trader is unchanged. See the system guide for behavior and the active plan for evidence and limits.

@@ -16,6 +16,7 @@ from datetime import date
 from decimal import Decimal, InvalidOperation
 
 PARSER_VERSION = "teacher-parser-1"
+SECOND_VERSION = "teacher-parser-2"      # read by the second reading (read_all, see _second_reading)
 
 # Message kinds
 ENTRY = "ENTRY"              # a buy call
@@ -130,6 +131,7 @@ class ParsedMessage:
     stop_unlabeled: bool = False          # stop read from a bare number alone on the last line
     targets_posted: tuple[Decimal, ...] = ()   # as posted, when a merged later target was split
     words_fixed: tuple[str, ...] = ()     # misspelled "target" / "stop loss" as posted, when read as the word meant
+    read_as: tuple[str, ...] = ()         # what the second reading put right or left out, in plain words
     parser_version: str = PARSER_VERSION
 
     @property
@@ -154,6 +156,7 @@ class ParsedMessage:
             "stop_unlabeled": self.stop_unlabeled,
             **({"targets_posted": [str(t) for t in self.targets_posted]} if self.targets_posted else {}),
             **({"words_fixed": list(self.words_fixed)} if self.words_fixed else {}),
+            **({"read_as": list(self.read_as)} if self.read_as else {}),
             "parser_version": self.parser_version,
         }
 
@@ -348,12 +351,25 @@ class _Scan:
         return section, label
 
 
-def parse_message(text: str, trading_day: date, *, repair_targets: bool = False) -> ParsedMessage:
+def parse_message(text: str, trading_day: date, *, repair_targets: bool = False,
+                  read_all: bool = False) -> ParsedMessage:
     """Interpret one post. trading_day resolves an expiry written without a year.
     repair_targets: split one merged later target ("33,4060+") when only one reading fits, and read
     "Targe" as the word meant (real posts of 29 Dec 2026) - only when the post is then a full, valid call;
-    any other post is read as if the word had not been touched."""
+    any other post is read as if the word had not been touched.
+    read_all: a post that is not a full call this way is read a second time, more patiently (_second_reading)."""
     folded = normalize(text)
+    first = _first_reading(folded, trading_day, repair_targets)
+    if not read_all:
+        return first
+    if first.kind in ENTRY_KINDS and set(first.reasons) <= {"expiry_missing"}:
+        if _stop_lost_a_digit(first.entry_low, first.stop):
+            return replace(first, reasons=(*first.reasons, STOP_TOO_FAR), parser_version=SECOND_VERSION)
+        return _without_old_tag(first, trading_day)
+    return _second_reading(folded, trading_day) or _other_market(folded) or first
+
+
+def _first_reading(folded: str, trading_day: date, repair_targets: bool) -> ParsedMessage:
     if repair_targets:
         spelled, words = _fix_keywords(folded)
         if words:
@@ -632,3 +648,371 @@ def _resolve_expiry(day: int, month: int, year: int | None, trading_day: date):
     if (next_year - trading_day).days <= 70:
         return next_year, None
     return None, ("expiry_in_past" if this_year is not None else "expiry_invalid")
+
+
+# ------------------------------------------------------------------ the second reading (read_all)
+# Owner's order of 30 Dec 2026: every call must be read, not only the tidy ones. Built from all 25,200 posts
+# since September 2025. It runs only on a post the first reading could not finish, and it answers only with a
+# whole call: option, price, a target above the price and the teacher's own stop below it. It never makes up a stop, a
+# price or CE/PE. Whatever it put right or left out is listed in read_as and shown to the owner.
+_SECOND_PHRASES = (
+    # advice about size or risk: says nothing about the trade itself
+    (re.compile(r"\b(?:EVERY\s*ONE\s+)?(?:BUY|USE)\s+\d+\s*%\s*(?:OF\s+)?(?:(?:TODAY'?S?|YOUR|TOTAL)\s+)*"
+                r"(?:PROFITS?|CAPITAL)\b"), " "),
+    (re.compile(r"\bDONT\s+(?:DO\s+)?OVER\s*TRAD(?:E|ING)\b"), " "),
+    (re.compile(r"\bSAFE\s+(?:PLAYERS?|TRADERS?)\s+(?:PLEASE\s+)?(?:STAY\s+AWAY|AVOID)\b"), " "),
+    (re.compile(r"\bEDUCATION(?:AL)?\s*PURPOSES?(?:\s+ONLY)?\b"), " "),
+    # "Above 200 ... wait for level": the price to wait for is in the post, and the trader waits for it anyway
+    (re.compile(r"\bWAIT\s+FOR\s+(?:THE\s+)?(?:LEVELS?|ACTIVATION|ACTIVE|PRICE|ENTRY)\b|\b(?:NOTE\s+)?ONLY\s+ABOVE\b"), " "),
+    (re.compile(r"\bHOLD\s+(?:(?:TILL|UNTIL|FOR)\s+)?(?:TOMORROW|\d\s*(?:TO|-)\s*\d\s*DAYS?)\b"), " BTST "),
+    (re.compile(r"\bZERO\s*(?:TO|OR|2)?\s*HERO\b|\bHERO\s*(?:TO|OR)?\s*ZERO\b"), " ZEROHERO "),
+    (re.compile(r"\bTRGS?\b|\bTRGET\b"), "TARGET"),
+    (re.compile(r"\b(?:SI|S1|SLL|SSL|S\s+L|STOP)\b(?=[\s:.@-]*\d)"), "SL"),
+    (re.compile(r"\bEXP(?:RY|IRE|IRES|RIY|IERY|IREY|IRAY)\b"), "EXPIRY"),
+    (re.compile(r"(?<=\d)(\s*)DES\b"), r"\1DEC"),
+    # the option itself: "80500CEE", "80,500 CE", "80500-CE", "80500 C.E", "80500 C"
+    (re.compile(r"(?<!\d)(\d{2}),(\d{3})(?=\s*(?:CE|PE|CALL|PUT)\b)"), r"\1\2"),
+    (re.compile(r"(?<![\d.])(\d{4,6})[\s\-/.:]*([CP])\s*\.?\s*E{1,2}\b\.?"), r"\1 \2E"),
+    (re.compile(r"(?<![\d.])(\d{4,6})[\s\-/.:]+(CALL|PUT)S?\b"), r"\1 \2"),
+    (re.compile(r"(?<![\d.])(\d{5})\s*([CP])\b(?!\s*\.?\s*E)"), r"\1 \2E"),
+    # "But Sensex 80500 ce": the first word is "Buy" with a slip of the finger
+    (re.compile(r"\A\s*(?:BUT|BY|BU|UY|BUYY|BUU|BIY|BYU|VUY|NUY|GUY|HUY)\s+(?=(?:AGAIN|FRESH|NIFTY|SENSEX|\d{5})\b)"), "BUY "),
+)
+_TYPE_FIRST = re.compile(r"\b(CE|PE|CALL|PUT)\s+(\d{4,6})\b")            # "Sensex pe 80500"
+_PRICE_NEXT = re.compile(r"(\d{4,6}[ \t]*(?:CE|PE|CALL|PUT))[ \t]+(?=\d)")            # "NIFTY 20000 CE 90", no word between
+_PRICE_WORD = re.compile(r"@|\b(?:BUY|BUYING|FROM|AT|ENTRY|CMP|RANGE|BETWEEN|PRICE|ABOVE|ABV|NEAR|AROUND|APPROX|LIMIT|LTP|BELOW|MARKET)\b")
+_TYPE_AFTER = re.compile(r"\d{4,6}\s*(?:CE|PE|CALL|PUT)(?![A-Z])")
+_INDEX_NAMES = ("SENSEX", "NIFTY", "BANKNIFTY", "FINNIFTY")
+_NOT_AN_INDEX = {"FIFTY", "NINTY", "NIFTYS"}
+_LEVEL_WORDS = {"ABOVE", "ABV", "NEAR", "AROUND", "APPROX", "LIMIT", "LTP"}
+_OVERNIGHT = {"BTST", "POSITIONAL", "OVERNIGHT", "STBT"}                   # to be held to another day
+# Any of these beside a call may turn it round, set a condition we cannot check, or say it is old: held.
+_CHANGES_IT = frozenset("""
+NOT NO NEVER CANT CANNOT WONT STOPPED STAY AWAY MAT NAHI NAHIN NAI BUT OR EITHER ELSE INSTEAD EXCEPT WITHOUT
+IF UNLESS WHEN ONCE AFTER BEFORE UNTIL WHILE THEN AGAR JAB TAB BAAD PEHLE RUKO RUKKO
+BREAK BREAKS BREAKING BREAKOUT BREAKDOWN CROSS CROSSES CROSSED CROSSING SUSTAIN SUSTAINS SUSTAINED CANDLE CLOSING CLOSES
+DIP DIPS RETEST PULLBACK CORRECTION TRIGGER TRIGGERED TRIGGERS ACTIVATE ACTIVATES ACTIVATED ACTIVE PENDING
+TOMORROW KAL YESTERDAY NEXT LATER PREVIOUS LAST EARLIER OLD MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY WEEK DAY DAYS
+WAS WERE GAVE GIVEN MADE EARNED BOUGHT SOLD MISSED RESULT RESULTS PERFORMANCE PROOF RECAP TOTAL RETURN RETURNS ACCURACY
+WRONG MISTAKE GALAT TYPO SORRY CORRECT CORRECTED CHANGE CHANGED UPDATE UPDATED REPLACE REPLACED TEST TESTING
+PAPER DEMO SAMPLE EXAMPLE PRACTICE VIRTUAL LEARN LEARNING FREE JOIN LINK WHATSAPP TELEGRAM HTTP HTTPS WWW COM MEMBERS MEMBERSHIP
+SPREAD HEDGE STRADDLE STRANGLE FUT FUTURE FUTURES EQUITY SHARE SHARES STOCK STOCKS CASH AVERAGE AVERAGING ADD HALF PARTIAL
+SAFE LOSS LOSSES LOSSESS RECOVER RECOVERY COVER QUANTITY QTY
+""".split())
+_HAPPENED = _UPDATE - {"JACKPOT", "SUPER", "SUPERB", "WOW", "BOOM", "PROFIT", "PROFITS"}      # "TARGET 1 DONE"
+_SAYS_NOTHING = {"CHANCE", "RISKY", "RISK", "SURESHOT", "DOUBLE", "CAPITAL", "MORNING", "GOOD", "LOOKING", "PAID", "A", "OF", "THE"}
+_MOST_WORDS = 8                           # more words nobody asked for: an advertisement, not a call
+_OLD_TAG_DAYS, _FAR_TAG_DAYS = 10, 45     # "#4_MAY" still on the calls of 5 May; "#30_DEC" in January
+_STRIKES = {"NIFTY": (15000, 40000), "SENSEX": (62500, 125000)}            # five-digit strikes these two can have
+# read, and not for this trader
+ZERO_HERO_STOP, OVERNIGHT_CALL, OTHER_MARKET = "no_stop_zero_hero", "overnight_call", "other_market"
+STOP_TOO_FAR = "stop_too_far"             # "Sl 8" at 100: a digit is missing, and a stop is never guessed
+
+
+class _Loose(_Scan):
+    """The same walk with the wordings the first reading holds."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.overnight = self.zero_hero_stop = self.above = False
+        self.happened: list[str] = []
+
+    def _word(self, w: str, section: str | None, label: int | None):
+        if w in _LEVEL_WORDS:
+            self.above |= w in ("ABOVE", "ABV")
+            return "price", None
+        if w in _OVERNIGHT:
+            self.overnight = True
+            return section, label
+        if w in _HAPPENED:
+            self.happened.append(w)
+        if w == "ZEROHERO" and section == "sl":
+            self.zero_hero_stop = True
+        return super()._word(w, section, label)
+
+
+def _stop_lost_a_digit(low: Decimal, stop: Decimal) -> bool:
+    """None of the 3,200 calls at 50 or more has a stop under a fifth of the price."""
+    return low >= 50 and stop < low / 5
+
+
+def _plain(value: Decimal) -> str:
+    return format(value.normalize(), "f")
+
+
+def _without_old_tag(call: ParsedMessage, trading_day: date) -> ParsedMessage:
+    """A call whose tag is last month's December ("#30_DEC" in January): the nearest expiry, not next year's."""
+    e = call.expiry
+    if e is None or (e - trading_day).days <= _FAR_TAG_DAYS:
+        return call
+    try:
+        before = e.replace(year=e.year - 1)
+    except ValueError:
+        return call
+    if not 0 < (trading_day - before).days <= _OLD_TAG_DAYS:
+        return call
+    return replace(call, expiry=None, reasons=(*call.reasons, "expiry_missing"), parser_version=SECOND_VERSION,
+                   read_as=(*call.read_as, f"old date {before:%d %b} left out, nearest expiry taken"))
+
+
+def _second_reading(folded: str, trading_day: date) -> ParsedMessage | None:
+    """A whole call read with patience, or None. See the note above _SECOND_PHRASES."""
+    notes: list[str] = []
+    text, _ = _fix_keywords(folded)
+    for pattern, replacement in _SECOND_PHRASES:
+        text = pattern.sub(replacement, text)
+    if not _TYPE_AFTER.search(text):
+        text = _TYPE_FIRST.sub(r"\2 \1", text)
+    if not _PRICE_WORD.search(text):
+        text = _PRICE_NEXT.sub(r"\1 @ ", text, count=1)
+    text = _name_the_index(text, notes)
+    scan = _Loose()
+    scan.run(text)
+    if (scan.sell or scan.exit or scan.cancel or scan.wait or scan.stop_change or scan.happened
+            or scan.price_unsupported or scan.price_plus and not scan.above or scan.stray or scan.expiry_numbers or scan.labels
+            or len(scan.unknown) > _MOST_WORDS or len(set(scan.dates)) > 1 or len(scan.qualifiers) > 1):
+        return None
+    if any(w in _CHANGES_IT or w == "%" or (len(w) == 1 and w.isalpha() and not w.isascii()) for w in scan.unknown):
+        return None                           # (a letter of another script: words we cannot read)
+    option = _loose_option(scan, notes)
+    price = _loose_price(scan, notes)
+    if option is None or price is None or scan.loose_option_types:
+        return None
+    underlying, strike, option_type = option
+    low, high = price
+    kept, bare_stop = _loose_targets(scan, low, high, notes)
+    if not kept:
+        return None
+    reasons: list[str] = []
+    stop = bare_stop
+    if scan.sl_numbers:
+        stop = scan.sl_numbers[0]
+        if len(set(scan.sl_numbers)) > 1 or scan.sl_plus:
+            return None
+    if stop is not None and stop == 0 or stop is None and scan.zero_hero_stop:
+        stop = None                           # "SL ZERO HERO", "Sl 0": no stop is given
+        reasons.append(ZERO_HERO_STOP)
+    if scan.overnight:
+        reasons.append(OVERNIGHT_CALL)
+    if stop is None and not reasons or stop is not None and not 0 < stop < low:
+        return None
+    if high > ENTRY_MAX_PRICE:
+        return None
+    if stop is not None and _stop_lost_a_digit(low, stop):
+        reasons.append(STOP_TOO_FAR)
+    expiry = None
+    if scan.dates:
+        expiry, problem = _resolve_expiry(*scan.dates[0], trading_day)
+        if problem:
+            if not _old_tag(*scan.dates[0], trading_day):
+                return None
+            notes.append(f"old date {scan.dates[0][0]}.{scan.dates[0][1]:02d}. left out, nearest expiry taken")
+    if expiry is None:
+        reasons.append("expiry_missing")
+    qualifier = next(iter(scan.qualifiers), None)
+    if scan.unknown:
+        words = [w for w in dict.fromkeys(scan.unknown) if w.isalpha()]
+        if words:
+            notes.append("words left out: " + " ".join(words).lower())
+    call = ParsedMessage(
+        REENTRY if qualifier == "AGAIN" else ENTRY, tuple(reasons), qualifier=qualifier, underlying=underlying,
+        strike=strike, option_type=option_type, expiry=expiry, entry_low=low, entry_high=high,
+        targets=tuple(v for v, _ in kept), targets_open=tuple(p for _, p in kept), stop=stop,
+        mentions=(ContractRef(underlying, strike, option_type),), unknown_words=tuple(scan.unknown),
+        implicit_buy=not scan.buy, stop_unlabeled=bare_stop is not None and not scan.sl_numbers,
+        read_as=tuple(notes), parser_version=SECOND_VERSION)
+    return _without_old_tag(call, trading_day)
+
+
+_OTHER = re.compile(r"\b(NATURAL\s*GAS|CR[A-Z]{1,3}D[A-Z]?\s*OIL|GOLD|SILVER)\b|\b([A-Z]{3,})\s+\d{2,6}(?:\.\d+)?\s*(?:CE|PE|CALL|PUT)\b")
+
+
+def _other_market(folded: str) -> ParsedMessage | None:
+    """A call on a share, crude oil or gas: known for what it is, nothing for this trader."""
+    if any(re.search(rf"\b{name}\b", folded) for name in STRIKE_STEP):
+        return None
+    m, scan = _OTHER.search(folded), _Loose()
+    scan.run(folded)
+    if m is None or not (scan.target_keywords and scan.sl_keywords) or m[2] and (
+            m[2] in _BUY | _FRESH | _AGAIN | _PRICE_INTRO | _FILLER or m[2] not in scan.unknown):
+        return None
+    return ParsedMessage(UNCLEAR, (OTHER_MARKET,), unknown_words=tuple(scan.unknown), parser_version=SECOND_VERSION)
+
+
+def _name_the_index(text: str, notes: list[str]) -> str:
+    """"Snesex" is SENSEX, when the post names no index and only one name is one letter away."""
+    words = re.findall(r"[A-Z]+", text)
+    if any(w in STRIKE_STEP for w in words):
+        return text
+    for w in dict.fromkeys(words):
+        meant = [n for n in _INDEX_NAMES if w not in _NOT_AN_INDEX and _one_slip(w, n)]
+        if len(meant) == 1:
+            notes.append(f"{w.lower()} read as {meant[0]}")
+            return re.sub(rf"\b{w}\b", meant[0], text)
+    return text
+
+
+def _loose_option(scan: _Loose, notes: list[str]) -> tuple[str, int, str] | None:
+    distinct = {(c.strike, c.option_type) for c in scan.contracts}
+    named = {c.underlying for c in scan.contracts if c.underlying} | set(scan.loose_underlyings)
+    if len(distinct) != 1 or len(named) > 1:
+        return None
+    strike, option_type = next(iter(distinct))
+    if named:
+        underlying = next(iter(named))
+    else:                                     # "Buy fresh 80500 ce": only SENSEX has such a strike
+        if any(w not in _SAYS_NOTHING for w in scan.unknown):
+            return None                       # (the name of a share or of another market, most likely)
+        fits = [u for u, (a, b) in _STRIKES.items() if a <= strike <= b and strike % STRIKE_STEP[u] == 0]
+        if len(fits) != 1:
+            return None
+        underlying = fits[0]
+        notes.append(f"index not named, {underlying} by the strike")
+    if strike % STRIKE_STEP[underlying] or len(str(strike)) != 5 and underlying in _STRIKES:
+        whole = _whole_strike(underlying, strike)
+        if whole is None:
+            return None
+        notes.append(f"strike {strike} read as {whole}")
+        strike = whole
+    if underlying in _STRIKES and not _STRIKES[underlying][0] <= strike <= _STRIKES[underlying][1]:
+        return None                           # ("SENSEX 20000 CE": one of the two is wrong)
+    return underlying, strike, option_type
+
+
+def _whole_strike(underlying: str, strike: int) -> int | None:
+    """8050 with its lost digit back (80500), when only one listed strike can be meant."""
+    raw = str(strike)
+    if len(raw) != 4 or underlying not in _STRIKES:
+        return None
+    low, high = _STRIKES[underlying]
+    fits = {int(raw[:i] + d + raw[i:]) for i in range(5) for d in "0123456789"}
+    fits = {k for k in fits if low <= k <= high and k % STRIKE_STEP[underlying] == 0}
+    return next(iter(fits)) if len(fits) == 1 else None
+
+
+def _loose_price(scan: _Loose, notes: list[str]) -> tuple[Decimal, Decimal] | None:
+    if scan.price_labeled and scan.price_unlabeled:
+        return None
+    prices = scan.price_labeled or scan.price_unlabeled
+    if not 1 <= len(prices) <= 2 or any(p <= 0 for p in prices):
+        return None
+    low, high = prices[0], prices[-1]
+    a, b = str(low), str(high)
+    if low > high and a.isdigit() and b.isdigit() and len(b) < len(a):       # "210//15" is 210 to 215
+        whole = Decimal(a[:len(a) - len(b)] + b)
+        if low < whole <= low * Decimal("1.25"):
+            high = whole
+            notes.append(f"price {a}/{b} read as {a} to {whole}")
+    if low > high and high >= low * Decimal("0.8"):                          # "210/205": the higher one first
+        low, high = high, low
+    if low < high and a.isdigit() and high * Decimal("0.8") <= low * 10 <= high:      # "24//250": 240 to 250
+        low *= 10
+        notes.append(f"price {a}/{b} read as {low} to {high}")
+    return (low, high) if low <= high else None
+
+
+def _loose_targets(scan: _Loose, low: Decimal, high: Decimal, notes: list[str]):
+    """([(target, open)], stop alone on the last line or None). Targets that cannot be one (at or under the
+    price, more than ten times it, out of order) are left out; of two orders that fit equally well the one
+    with the nearer first target is taken, the careful one."""
+    raw = [(v, plus) for v, plus, _ in scan.targets]
+    lines, bare = list(scan.target_lines), None
+    if (len(raw) >= 2 and not scan.sl_keywords and raw[-1][0] < low and not raw[-1][1] and lines[-1] != lines[-2]
+            and scan.line_tokens.get(lines[-1]) == 1):
+        bare = raw.pop()[0]                   # "Target 50,60+" and "30" alone on the last line: the stop
+    limit = high * TARGET_MAX_MULTIPLE
+    parts: list[tuple[Decimal, bool]] = []
+    for i, (v, plus) in enumerate(raw):
+        split = _split_one(v, max([high, *(p for p, _ in parts)]), limit) if v > limit else None
+        if split:
+            notes.append(f"target {_plain(v)} read as {', '.join(map(str, split))}")
+            parts += [(p, plus and p == split[-1]) for p in split]
+        else:
+            parts.append((v, plus))
+    fits = [(v, plus) for v, plus in parts if high < v <= limit]
+    best: list[tuple[Decimal, bool]] = []
+    for mask in range(1, 1 << min(len(fits), 12)):
+        row = [t for i, t in enumerate(fits[:12]) if mask >> i & 1]
+        if all(x[0] < y[0] for x, y in zip(row, row[1:])) and (
+                len(row) > len(best) or len(row) == len(best) and [t[0] for t in row] < [t[0] for t in best]):
+            best = row
+    best += [t for t in fits[12:] if best and t[0] > best[-1][0]]
+    if not best or best[0][0] > high * 4:
+        return [], None
+    row, gone, at = [], [], 0
+    left = [b for b, _ in best]
+    while at < len(parts):
+        v, plus = parts[at]
+        if left and v == left[0]:
+            row.append((v, plus))
+            left.pop(0)
+            at += 1
+            continue
+        above = max([high, *(b for b, _ in row)])
+        below = left[0] if left else min(limit, above * 2) + 1
+        end = at + 1                          # a number cut in two: "28 0", "2502,80"
+        while end < len(parts) and not (left and parts[end][0] == left[0]):
+            end += 1
+        run = parts[at:end]
+        whole = _split_one(Decimal("".join(str(x) for x, _ in run)), above, below - 1, one=True) if 2 <= len(run) <= 3 and all(
+            str(x).isdigit() for x, _ in run) else None
+        meant = whole or ((m,) if (m := _one_digit(v, above, below, bool(left))) is not None else None)
+        used = run if whole else run[:1]
+        if meant:                             # "Target 120,240,260" at 200: 220, 240, 260
+            notes.append(f"target {' '.join(_plain(x) for x, _ in used)} read as {', '.join(map(_plain, meant))}")
+            row += [(m, used[-1][1] and m == meant[-1]) for m in meant]
+        else:
+            gone.append(_plain(v))
+        at += len(used)
+    if gone:
+        notes.append(f"target {', '.join(gone)} left out")
+    return row, bare
+
+
+def _one_digit(value: Decimal, above: Decimal, below: Decimal, before_another: bool) -> Decimal | None:
+    """What a target with one slip was meant to be, between the numbers around it: a key hit twice (2250: 250),
+    a lost last zero (25: 250), or the only number that is one digit away."""
+    raw = str(value)
+    if not raw.isdigit() or value == 0:
+        return None
+
+    def fits(words) -> set:
+        return {Decimal(w) for w in words if w and w[0] != "0" and above < Decimal(w) < below}
+    tries = [{raw[:i] + raw[i + 1:] for i in range(1, len(raw)) if raw[i] == raw[i - 1]}, {raw + "0"}]
+    if before_another:                        # (after the last target nothing bounds the guess)
+        tries.append({raw[:i] + d + raw[i + 1:] for i in range(len(raw)) for d in "0123456789"} | {
+            raw[:i] + raw[i + 1:] for i in range(len(raw)) if len(raw) > 2})
+    for words in tries:
+        found = fits(words)
+        if len(found) == 1:
+            return next(iter(found))
+    return None
+
+
+def _split_one(value: Decimal, above: Decimal, limit: Decimal, one: bool = False) -> tuple[Decimal, ...] | None:
+    """250280 is 250, 280: the only way to cut it into rising targets above the one before.
+    one: a single number is an answer too, and the first one."""
+    raw = str(value)
+    if not raw.isdigit():
+        return None
+    cuts = [(a,) for a in range(1, len(raw))] + [(a, b) for a in range(1, len(raw)) for b in range(a + 1, len(raw))]
+    fits = []
+    if one and raw[0] != "0" and above < value <= limit:
+        return (value,)
+    for cut in cuts:
+        words = [raw[a:b] for a, b in zip((0, *cut), (*cut, len(raw)))]
+        numbers = tuple(Decimal(w) for w in words)
+        if not any(w.startswith("0") for w in words) and numbers[-1] <= limit and all(
+                a < b for a, b in zip((above, *numbers), numbers)):
+            fits.append(numbers)
+    return fits[0] if len(fits) == 1 else None
+
+
+def _old_tag(day: int, month: int, year: int | None, trading_day: date) -> bool:
+    for y in ((year,) if year else (trading_day.year, trading_day.year - 1)):
+        try:
+            if 0 < (trading_day - date(y, month, day)).days <= _OLD_TAG_DAYS:
+                return True
+        except ValueError:
+            continue
+    return False
