@@ -259,7 +259,7 @@ def test_the_other_settings_still_hold(tmp_path, env_, lots):
 @MODES
 @pytest.mark.parametrize("cash,offered_,lots", [(25700, 500, 5), (25200, 500, 4), (20000, 500, 3), (15000, 500, 2), (99999, 99, 4), (99999, 79, 3)])
 def test_money_and_offers_still_cut_them(tmp_path, mode, cash, offered_, lots):
-    w = day(tmp_path, mode, cash=cash)
+    w = day(tmp_path, mode, cash=cash, rules=env(TE_WALLET_PART="off"))
     if w.fake:
         w.fake.cash = float(cash)
 

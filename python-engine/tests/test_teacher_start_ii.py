@@ -26,7 +26,7 @@ def test_it_is_start_i_but_for_its_nifty_and_sensex_rules():
     assert START_II == "start_ii" and START_II in STRATEGIES and TWO.smarter and TWO.pinnacle and TWO.stretch3
     assert dataclasses.replace(TWO, strategy=SENSEX_GUARDIAN, nifty_two=False, nifty_min_room=None, nifty_oi_exit=True,
                                close_t1=None, keep_t1=None, nifty_close=None, sensex_second=False, sensex_steps=False, sensex_five=False, sensex_lots=1,
-                               sensex_real_from=None, sensex_expiry_from=None) == ONE
+                               sensex_real_from=None, sensex_expiry_from=None, nifty_protect_at=D("0.8"), wallet_part=None) == ONE
     assert (TWO.nifty_two, TWO.nifty_min_room, TWO.nifty_oi_exit) == (True, 5, False)
     assert (TWO.most_lots("NIFTY"), TWO.most_lots("SENSEX"), TWO.room("NIFTY"), TWO.room("SENSEX")) == (2, 3, 5, 2)
     assert (TWO.max_day_loss, TWO.max_open, TWO.nifty_room, TWO.sensex_paper, TWO.lots) == (5000, 2, "on", True, 1)
@@ -111,9 +111,10 @@ def test_no_open_interest_exit_on_nifty_only():
 
 
 def test_the_lock_is_start_is():
+    """But for where it starts (TE_NIFTY_LOCK_AT: test_teacher_lock_start_wallet)."""
     for path in ([98, 107, 109, 104], [98, 107.5, 111, 125, 131, 118], [97, 107.2, 105, 103]):
         ends = []
-        for rules in (ONE, TWO):
+        for rules in (ONE, dataclasses.replace(TWO, nifty_protect_at=ONE.protect_at)):
             t = trade(rules)
             t.on_quote(quote(96))
             t.bought(D(96), T0, cost=D(1))
@@ -258,7 +259,7 @@ NEED = lambda lots: D(100) * 65 * lots + side_charges("NFO", "BUY", D(100) * 65 
 @pytest.mark.parametrize("cash,lots", [(60000, 2), (NEED(2) + 1, 2), (NEED(2) - 1, 1), (NEED(1) + 1, 1), (NEED(1) - 1, 0)])
 def test_the_money_decides_between_two_one_and_none(tmp_path, cash, lots):
     fake = FakeKite(cash=float(cash))
-    w = World(tmp_path, mode="real", rules=TWO, broker=_kb(fake))
+    w = World(tmp_path, mode="real", rules=dataclasses.replace(TWO, wallet_part=None), broker=_kb(fake))
 
     async def play():
         assert (await called(w)).bought_qty == 65 * lots == fake.position

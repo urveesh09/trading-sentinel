@@ -120,7 +120,7 @@ NEED = lambda lots: D(100) * 65 * lots + side_charges("NFO", "BUY", D(100) * 65 
 
 @pytest.mark.parametrize("cash,lots", [(NEED(3) + 1, 3), (NEED(3) - 1, 2), (NEED(2) - 1, 1), (NEED(1) - 1, 0)])
 def test_the_money_may_cover_fewer(tmp_path, cash, lots):
-    fake, w = world(tmp_path, cash=float(cash))
+    fake, w = world(tmp_path, cash=float(cash), rules=dataclasses.replace(THREE, wallet_part=None))
 
     async def play():
         assert (await called(w)).bought_qty == 65 * lots == fake.position

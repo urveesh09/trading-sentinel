@@ -279,4 +279,6 @@ def test_the_old_lock_runs_also_when_only_this_rule_was_on(tmp_path, quiet):  # 
     folder = write_archive(tmp_path / "ticks", a_day(BACK))
     assert "old_lock" in dc.check_day(d, folder)
     d.keep_t1 = False
+    assert "old_lock" in dc.check_day(d, folder), "the start at 70% alone is a new lock too"
+    d.lock_at = "0.8"
     assert "old_lock" not in dc.check_day(d, folder)

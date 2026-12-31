@@ -1,3 +1,10 @@
+## Teacher Execution NIFTY lock from 70% and two thirds of the wallet at most | 31 December 2026
+
+- **Start of the NIFTY lock** (TE_NIFTY_LOCK_AT, 0.7 with start_ii and start_iii, 0.8 with the others). The profit lock of a NIFTY trade starts when the best bid has gained 70% of the way to T1. From there on it is the lock of before: 2, 4 or more points behind before T1, then the rules for T1 and T2, never below the buy plus costs. SENSEX is unchanged.
+- **Share of the wallet** (TE_WALLET_PART, 2/3 with start_ii and start_iii, off with the others). Trader._lots_in_wallet, for NIFTY and SENSEX: the most lots whose cost at the offers of now, charges included, is at most that share. The wallet is the free cash plus what the other open trades cost (Trader._wallet_size); a profit of the day is not in it. One lot that is more is not bought, and the message says what it costs and how big the wallet is. The day limit and the money check still come after it.
+- **On paper.** Start_III has both rules. Start_II_Old_Lock and the lock followed beside a real trade start at 80%, as before. The SENSEX paper runs have no wallet rule.
+- **Evening check.** Both rules are read from the start message (LOCK_FROM, WALLET_PART); a day without the words had 80% and no wallet rule.
+
 ## Teacher Execution untidy calls and missing posts | 30 December 2026
 
 - **Second reading** (TE_READ_ALL, on unless set to off; reader, trader and evening check read it). Only a post the first reading cannot finish is read again (teacher_parser._second_reading). It answers only with a whole call: option, price, a target above the price, the teacher's own stop below it. Everything it put right or left out is in ParsedMessage.read_as and in the group's message as "Read as: ...".

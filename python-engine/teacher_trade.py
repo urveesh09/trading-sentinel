@@ -59,7 +59,8 @@ loss two lots, never three, when OI favours the call, the index is not weak and 
 minute and the last three (teacher_oi.IndexHistory.with_us). Otherwise one lot, as before.
 TE_NIFTY_ROOM (23 Dec 2026; NIFTY options only) is a roomier lock: off, watch or on. "on" is the default of
 pinnacle_g_stretch3_sensex_guardian: it trades in place of TE_T1_LOCK, which is followed beside each trade for the
-day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trades. It starts at the same 80% of D, then:
+day's report (teacher_room.py). "watch" is the other way round: TE_T1_LOCK trades. It starts at the same 80% of D
+(TE_NIFTY_LOCK_AT, below), then:
   * before T1 the stop follows the best bid by 2 points (D under 10), 4 (D 10 to 20) or the larger of 4 and 10% of D;
   * from T1 it holds at least fill + 75% of D and follows by 14 times the option's normal 5-second movement
     (never closer than the trail above; 1% of the fill stands in for the movement when it is not known yet);
@@ -73,6 +74,11 @@ buys on days that are not the option's own expiry day. Once T1 is reached the st
   * T1 less than keep_t1 (7) points above our price: T1 itself;
   * otherwise, bought before early_buy (10:00): keep_early (85%) of D.
 The rest of the lock, its room included, stays as it is, and so does every trade on an expiry day.
+TE_NIFTY_LOCK_AT (31 Dec 2026; 0.7 with start_ii and start_iii, 0.8 with the others) is the share of D the best bid must
+have gained before the profit lock of a NIFTY trade starts. The lock itself is unchanged, and so is every SENSEX trade.
+TE_WALLET_PART (31 Dec 2026; 2/3 with start_ii and start_iii, off with the others) is the most of the wallet one trade may
+use, NIFTY or SENSEX: fewer lots until it fits, and no buy when one lot alone is more. The wallet is the free cash plus what
+the other open trades cost.
 "start_ii" (27 Dec 2026, the owner calls it Start_II) is pinnacle_g_stretch3_sensex_guardian (Start_I) with three
 changes on NIFTY calls, and with its own rules for SENSEX (TE_SENSEX_SECOND, below):
   * no open interest exit: a trade ends by its stop, its lock, 15:15 or the teacher's word;
@@ -125,6 +131,7 @@ import os
 from dataclasses import dataclass, replace
 from datetime import date, datetime, time, timedelta, timezone
 from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal, InvalidOperation
+from fractions import Fraction
 from typing import Callable, Optional
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -194,6 +201,17 @@ def _onoff(text) -> bool:
     if raw in ("0", "off", "no", "false"):
         return False
     raise ValueError(f"expected on or off, got {text!r}")
+
+
+def _part(text) -> Optional[Fraction]:
+    """A share like 2/3 or 0.5; off: none."""
+    raw = str(text).strip().lower()
+    if raw in ("off", "none"):
+        return None
+    try:
+        return Fraction(raw)
+    except (ValueError, ZeroDivisionError) as exc:
+        raise ValueError(f"expected a share like 2/3, or off, got {text!r}") from exc
 
 
 def _hhmm(text: str) -> time:
@@ -292,6 +310,7 @@ class TradeRules:
     giveback_arm: Decimal = Decimal(1500)      # gsafe_smarter: the day's best booked result that arms ...
     giveback_keep: Decimal = Decimal("0.5")    # ... the OI check once the day falls to this share of it
     protect_at: Decimal = Decimal("0.8")       # gsafe_smarter: share of D gained that starts the trail
+    nifty_protect_at: Decimal = Decimal("0.8")  # ... the same for NIFTY (TE_NIFTY_LOCK_AT)
     protect_trail: Decimal = Decimal("0.10")   # ... trail distance, share of D
     t1_lock: bool = False                      # NIFTY: wider trail, held near T1 once reached (TE_T1_LOCK)
     t1_lock_min: Decimal = Decimal("1.5")      # ... its smallest trail distance
@@ -329,6 +348,7 @@ class TradeRules:
     square_off: time = time(15, 15)
     early_stop: time = time(14, 30)            # on the option's own expiry day
     max_open: int = 2
+    wallet_part: Optional[Fraction] = None     # the most of the wallet one trade may use (TE_WALLET_PART); None: any
     max_day_loss: Decimal = Decimal(5000)      # rupees, net of costs
     hard_day_loss: bool = False                # the limit counts open trades too: no first stop risks more than is left
     outside_net: Decimal = Decimal(0)          # the owner's own trades of that day, counted in the limit (rounded down)
@@ -348,7 +368,7 @@ class TradeRules:
     nifty_oi_exit: bool = True                 # start_ii: False, no open interest exit on NIFTY
     nifty_close: Optional[Decimal] = None      # start_ii and _iii: 1 NIFTY lot when T1 is less than this share above the price
     nifty_three: bool = False                  # start_iii: ... and else three lots instead of two
-    early_steps: bool = False                  # NIFTY: profit steps before the 80% protection starts
+    early_steps: bool = False                  # NIFTY: profit steps before the profit lock starts
     step_floor_at: Decimal = Decimal("0.3")    # ... share of D gained that lifts the stop to the floor above costs
     step_from: Decimal = Decimal("0.5")        # ... and that starts the steps of 10% of D, held two steps behind
     tick: Decimal = Decimal("0.05")
@@ -383,6 +403,10 @@ class TradeRules:
         if not 0 < self.protect_at <= 1 or not 0 < self.protect_trail < 1 or self.oi_exit_at <= 0 \
                 or self.floor_min <= 0 or self.t1_lock_min <= 0 or not 0 < self.t1_lock_trail < 1:
             raise ValueError("bad gsafe_smarter exit settings")
+        if not Decimal("0.5") <= self.nifty_protect_at <= 1 or self.nifty_protect_at * 100 % 1:
+            raise ValueError(f"TE_NIFTY_LOCK_AT must be 0.50 to 1.00, got {self.nifty_protect_at}")
+        if self.wallet_part is not None and not 0 < self.wallet_part <= 1:
+            raise ValueError(f"TE_WALLET_PART must be a share like 2/3, or off, got {self.wallet_part}")
         if self.nifty_room not in ("off", "watch", "on"):
             raise ValueError(f"TE_NIFTY_ROOM must be off, watch or on, got {self.nifty_room!r}")
         if self.keep_t1 is not None and (self.keep_t1 <= 0 or not self.room_hold <= self.keep_early <= 1):
@@ -410,7 +434,7 @@ class TradeRules:
             raise ValueError("one NIFTY lot when T1 is near needs the start_ii rules and a share between 0 and 1")
         if self.nifty_three and self.nifty_close is None:
             raise ValueError("three NIFTY lots need the start_iii rules")
-        if not Decimal("0.2") <= self.step_floor_at <= self.step_from <= self.protect_at:
+        if not Decimal("0.2") <= self.step_floor_at <= self.step_from <= min(self.protect_at, self.nifty_protect_at):
             raise ValueError("bad early step settings")
 
     @property
@@ -502,6 +526,10 @@ class TradeRules:
         keep = get("TE_OTHER_DAYS_LOCK")                # Start_II and Start_III: the owner's choice of 30 Dec 2026
         if _onoff(keep) if keep is not None and str(keep).strip() else kw["strategy"] in (START_II, START_III):
             kw["keep_t1"] = Decimal(7)
+        if kw["strategy"] in (START_II, START_III):     # the owner's two choices of 31 Dec 2026
+            kw.update(nifty_protect_at=Decimal("0.7"), wallet_part=Fraction(2, 3))
+        take("TE_NIFTY_LOCK_AT", "nifty_protect_at", _d)
+        take("TE_WALLET_PART", "wallet_part", _part)
         kw["sensex_second"] = kw["strategy"] in (START_II, START_III)               # the owner's choice of 29 Dec 2026
         take("TE_SENSEX_SECOND", "sensex_second", _onoff)
         kw["sensex_steps"] = kw["sensex_second"]                                    # the owner's choice of 30 Dec 2026
@@ -676,7 +704,7 @@ class TeacherTrade:
         self.watched: Optional[Decimal] = None       # ... the first stop: touching it starts the wait, no order there
         self.touched: Optional[datetime] = None      # ... when it was touched
         own = self.second
-        self.lock_at = own.lock_at if own else rules.protect_at
+        self.lock_at = own.lock_at if own else rules.nifty_protect_at if underlying == "NIFTY" else rules.protect_at
         self.guard_arm, self.guard_keep = (own.guard_arm, own.guard_keep) if own else (rules.guard_arm, rules.guard_keep)
         self.oi_exit = rules.nifty_oi_exit or underlying != "NIFTY"
         self.min_room = rules.room(underlying)

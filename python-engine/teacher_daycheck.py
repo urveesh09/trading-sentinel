@@ -14,8 +14,10 @@ have proved themselves).
 
 One other strategy trades the same NIFTY calls on paper in one more replay, with the same cash: Start_III (start_iii,
 1 or 3 lots) while Start_II (start_ii) trades with real money, and the other way round (BESIDE). From 31 Dec 2026 on the
-strategy as it was before the close-T1 lock (TE_CLOSE_T1_LOCK) does so too, in a replay of its own: Start_II_Old_Lock. Which
-lock a day was traded with is read from the trader's own start message, so an earlier day is replayed with the lock it had.
+strategy as it was before the close-T1 lock (TE_CLOSE_T1_LOCK) does so too, in a replay of its own: Start_II_Old_Lock, whose
+lock also starts at 80% of the way to T1 as before (TE_NIFTY_LOCK_AT). Which lock a day was traded with, and how much of the
+wallet one trade could use (TE_WALLET_PART), is read from the trader's own start message, so an earlier day is replayed with
+the rules it had.
 
 While Start_I trades with real money, its replay from 28 Dec 2026 on also keeps its extra NIFTY lot on paper beside
 its trades (teacher_extra.py). It changes nothing in the replay, and no real order knows about it.
@@ -70,6 +72,7 @@ SAME_EXIT_SEC = 30                            # exits further apart than this we
 BESIDE = {START_II: START_III, START_III: START_II}       # the one strategy on paper beside the real one
 NAMES = {START_II: "Start_II", START_III: "Start_III"}    # what the owner calls them
 OLD_LOCK = "_old_lock"                        # the same strategy with the NIFTY lock as it was until 30 Dec 2026
+USUAL_LOCK_AT = str(TradeRules().protect_at)  # where that lock starts, and every day's before 31 Dec 2026
 NAMES |= {k + OLD_LOCK: v + "_Old_Lock" for k, v in NAMES.items()}
 EXTRA_OF = (SENSEX_GUARDIAN,)                 # only Start_I has the paper extra lot (teacher_extra.py)
 EXTRA_FROM = date(2026, 12, 28)               # the extra lot's paper trial starts here (the owner's choice of 25 Dec 2026)
@@ -94,6 +97,8 @@ class Day:
     sales: dict                               # call id -> how its sale went (tt_sales)
     close_t1: Optional[bool] = None           # was the close-T1 lock on? None: as the settings say
     keep_t1: Optional[bool] = None            # ... and TE_OTHER_DAYS_LOCK?
+    lock_at: Optional[str] = None             # ... where did the NIFTY lock start (TE_NIFTY_LOCK_AT) ...
+    wallet_part: Optional[str] = None         # ... and how much of the wallet could one trade use (TE_WALLET_PART)?
     read_all: Optional[bool] = None           # ... and TE_READ_ALL?
 
 
@@ -117,11 +122,15 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
     if not any(time(9, 15) <= at.time() < time(15, 30) for at, _, _ in today) and not trades:
         return None
     first = min([datetime.fromisoformat(t["received_at"]) for t in trades] or [datetime.combine(day, time(15), IST)])
-    strategy = close_t1 = keep_t1 = read_all = None
+    strategy = close_t1 = keep_t1 = read_all = lock_at = wallet_part = None
     for at, _, text in lines:                 # the last start before the day's first trade
         m = re.search(r"Strategy (\w+):", text) if "Trader started in" in text else None
         if m and (strategy is None or at <= first):
             strategy, close_t1, keep_t1, read_all = m[1], tr.CLOSER in text, tr.KEEPER in text, tr.READS_ALL in text
+            start = re.search(re.escape(tr.LOCK_FROM) + r" (\d+)%", text)
+            part = re.search(r"([\d/]+) " + re.escape(tr.WALLET_PART), text)
+            lock_at = str(Decimal(start[1]) / 100) if start else USUAL_LOCK_AT
+            wallet_part = part[1] if part else "off"
     if strategy is None:
         raise ValueError(f"no trader start found in the log for {day}")
     cash = next((Decimal(m[1]) for _, _, text in today if (m := re.search(r"^prebuy .* free=([\d.]+)$", text))),
@@ -143,7 +152,8 @@ def load_day(day: date, ledger_db: Path = LEDGER_DB, trader_db: Path = TRADER_DB
                                                                   (day - timedelta(days=1)).isoformat()))]
     events = [e for e in events if e.receipt_time.astimezone(IST).date() == day
               and time(8, 55) <= e.receipt_time.astimezone(IST).time() < time(15, 35)]
-    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1, keep_t1, read_all)
+    return Day(day, channel_id, strategy, cash, events, presses, trades, sales, close_t1, keep_t1, read_all=read_all,
+               lock_at=lock_at, wallet_part=wallet_part)
 
 
 def archive_ready(folder: Path) -> bool:
@@ -224,7 +234,8 @@ class SilentBot:
 def day_rules(d: Day, setting=tt.read_setting) -> TradeRules:
     """The settings the trader had, whatever it traded with."""
     known = {"TE_STRATEGY": d.strategy} | {name: "on" if was else "off" for name, was in (
-        ("TE_CLOSE_T1_LOCK", d.close_t1), ("TE_OTHER_DAYS_LOCK", d.keep_t1)) if was is not None}
+        ("TE_CLOSE_T1_LOCK", d.close_t1), ("TE_OTHER_DAYS_LOCK", d.keep_t1)) if was is not None} | {
+        name: was for name, was in (("TE_NIFTY_LOCK_AT", d.lock_at), ("TE_WALLET_PART", d.wallet_part)) if was is not None}
     return TradeRules.from_env(lambda name: known[name] if name in known else setting(name))
 
 
@@ -589,8 +600,9 @@ def check_day(d: Day, folder: Path) -> dict:
     if other:                                 # it trades the same calls on paper
         res["beside"] = beside_run(dataclasses.replace(d, strategy=other), folder, other)
         now = day_rules(d)                    # ... and so does the strategy with the lock it had before 30 Dec 2026
-        if now.close_t1 is not None or now.keep_t1 is not None:
-            res["old_lock"] = beside_run(dataclasses.replace(d, close_t1=False, keep_t1=False), folder, d.strategy + OLD_LOCK)
+        if now.close_t1 is not None or now.keep_t1 is not None or now.nifty_protect_at != now.protect_at:
+            res["old_lock"] = beside_run(dataclasses.replace(d, close_t1=False, keep_t1=False, lock_at=USUAL_LOCK_AT), folder,
+                                         d.strategy + OLD_LOCK)
     if extra is not None:
         res["extra"] = extra.result()
     rules = day_rules(d).for_day(d.day)
