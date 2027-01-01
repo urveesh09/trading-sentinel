@@ -1,13 +1,15 @@
 """Teacher Execution: one lot of the teacher's calls for the partner, in the partner's own Zerodha account.
 
 TE_PARTNER_BUYS: on (default since 30 Dec 2026, the owner's word), trial (everything except the orders: the group reads
-what would have been bought) or off. Only the trader in real mode uses it.
+what would have been bought) or off. With the trader on paper (TE_MODE=paper) it is never more than trial, and their
+account is not even looked at: no login, no money check, no order, and a real order of theirs still on the books is left
+as it is (since 1 Jan 2027, the owner's word).
 
 One lot, always. Every NIFTY and SENSEX call is watched here for the partner on its own from the moment it is posted, and
 bought as soon as the price is in the call's range (TeacherTrade: the teacher's price to 5 above it, higher up to halfway
 to T1), with a limit order (the owner's word of 30 Dec 2026). What our own account does with the call plays no part: no
 wait for our buy, none of our filters (open interest, the index, a day that gave back its profit), no slots, no money of
-ours, and SENSEX also on the days it is on paper for us. In real mode only. Nothing is bought when
+ours, and SENSEX also on the days it is on paper for us. Nothing is bought when
   * it is the teacher's first buy call of the day (the owner's rule of 29 Dec 2026, for the partner only);
   * the partner holds that option already, in any product, or an order of theirs on it is still working. Two reads of
     their account, a second apart, must both show it free;
@@ -106,7 +108,7 @@ class PartnerSettings:
         if self.mode == OFF:
             return ""
         return ("Partner: one lot of each NIFTY and SENSEX call is bought for them with real money" if self.mode == ON else
-                "Partner on trial, no order is sent: one lot of each NIFTY and SENSEX call would be bought for them") + \
+                "Partner on paper, no order is sent: one lot of each NIFTY and SENSEX call would be bought for them") + \
             " as soon as the price is in the teacher's range, from the teacher's second call of the day on, whatever our own account does with it, with a stop order at the teacher's SL. They sell themselves."
 
 
@@ -265,6 +267,7 @@ class PartnerBuys:
     def __init__(self, trader, settings: PartnerSettings, *, load=load_login, connect=PartnerRest,
                  broker=KiteBroker, sleep=asyncio.sleep, mono=time.monotonic):
         self.trader, self.s = trader, settings
+        self.paper = trader.mode != "real"    # everything on paper: their account is not looked at, no order can leave
         self.load, self.connect, self.make_broker, self.sleep, self.mono = load, connect, broker, sleep, mono
         self.db = trader.store.db
         self.db.execute(SCHEMA)
@@ -279,7 +282,8 @@ class PartnerBuys:
         self.stops: dict = {}                 # call_id -> Stop
         left = self.db.execute("SELECT * FROM tt_partner WHERE state IN (?,?,?) OR stop_state<>''",
                                (WATCHING, CHECKING, SENT)).fetchall()
-        self.left = [dict(r) for r in left]   # what the run before this one did not finish
+        # what the run before this one did not finish. On paper a real order of theirs stays as it is, for the next real run
+        self.left = [dict(r) for r in left if not self.paper or r["state"] in (WATCHING, CHECKING)]
         for r in self.left:
             if r["state"] == CHECKING:        # no order was sent
                 self._save(r["call_id"], NOT_BOUGHT, note="the trader was started again before the order")
@@ -290,7 +294,7 @@ class PartnerBuys:
     def called(self, live, fresh: bool = False) -> None:
         """A call of the teacher. live: a waiting trade on it, made for the partner only. fresh: an explicit fresh call,
         it takes the place of one still waiting on that option."""
-        if self.s.mode == OFF or self.trader.mode != "real":
+        if self.s.mode == OFF:
             return
         if self._left_out(live) or self._bought_before(live):
             return
@@ -354,12 +358,15 @@ class PartnerBuys:
                 self.stops.clear()
                 await self._disconnect()
             return
-        async with self.lock:
-            rest, why = await self._session()
+        rest, why = None, ""
+        if not self.paper:
+            async with self.lock:
+                rest, why = await self._session()
         left, self.left = self.left, []
         for r in left:
             await self._take_up(r, now, rest is not None)
-        await self._tell(now, why)
+        if not self.paper:
+            await self._tell(now, why)
 
     async def watch(self) -> None:
         """Every three seconds: the calls whose time is over, and the stop orders."""
@@ -482,7 +489,7 @@ class PartnerBuys:
                                                          "NIFTY and SENSEX call is bought for them with real money as "
                                                          "soon as the price is in his range, with a stop order at the "
                                                          "teacher's SL. They sell themselves."
-                                                         if self.s.mode == ON else "On trial: no order is sent."))
+                                                         if self.s.mode == ON else "On paper: no order is sent."))
 
     async def _take_up(self, r: dict, now: datetime, ready: bool) -> None:
         """One thing the run before this one left."""
@@ -671,6 +678,8 @@ class PartnerBuys:
             await self._not(live, why)
             return True, ""
         async with self.lock:
+            if self.paper:
+                return await self._last_look(live, lot, limit)
             if self.unclear:
                 return False, "an earlier buy for them is still unclear"
             rest, trouble = await self._session()
@@ -697,24 +706,28 @@ class PartnerBuys:
             need = value + side_charges(c.exchange, "BUY", value) + RESERVE
             if need > cash:
                 return await never(f"not enough free money (one lot needs {rupees(need)})")
-            q, why = self._price(live)        # the reads took time: decide on the price of now
-            if q is None:
-                return False, why
-            room = offered(q, limit)
-            if room is not None and room < lot:
-                return False, "too few units were on offer"
-            over = self._over(live)
-            if over:
-                return False, over
-            await self._send(live, q, lot, limit)
-            return True, ""
+            return await self._last_look(live, lot, limit)     # the reads took time: decide on the price of now
+
+    async def _last_look(self, live, lot: int, limit: Decimal) -> tuple:
+        """The price, the offers and the call itself in the last moment, then the buy. The caller holds the lock."""
+        q, why = self._price(live)
+        if q is None:
+            return False, why
+        room = offered(q, limit)
+        if room is not None and room < lot:
+            return False, "too few units were on offer"
+        over = self._over(live)
+        if over:
+            return False, over
+        await self._send(live, q, lot, limit)
+        return True, ""
 
     async def _send(self, live, q: Quote, qty: int, limit: Decimal) -> None:
         """The one buy of this call. The caller holds the lock."""
-        if self.s.mode != ON:
+        if self.s.mode != ON or self.paper:
             self._save(live.call_id, TRIED, qty=qty, limit_price=str(limit), note=f"ask {q.ask}")
             await self._release(live)
-            await self._say(f"on trial, no order sent. {live.instrument()} · {qty} would have been bought at about "
+            await self._say(f"on paper, no order sent. {live.instrument()} · {qty} would have been bought at about "
                             f"{rupees(q.ask)}, with a stop order at {rupees(live.levels.stop)}.", live.call_id)
             return
         self._save(live.call_id, SENT, qty=qty, limit_price=str(limit))      # before it leaves

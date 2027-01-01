@@ -1,6 +1,10 @@
+## Teacher Execution | All on paper, the partner too | 1 January 2027
+
+Branch claude/teacher-partner-paper on 13dbe0cc (PR 190). On the owner's word Production runs with TE_MODE=paper and TE_PARTNER_BUYS=trial since 1 January 2027, 08:53. The code change makes the partner's buys run on paper beside it, without touching their account. Real money again only on the owner's word. All Teacher tests are run before the merge (8 for the partner on paper, 6 deliberate breaks all caught); release by PR on the owner's word.
+
 ## Teacher Execution | NIFTY lock from 70%, at most two thirds of the wallet in one trade | 31 December 2026
 
-Branch claude/teacher-lock70-wallet on 87f922e0 (PR 189), for Production the same evening on the owner's word. The NIFTY profit lock starts at 70% of the way to T1 instead of 80% (TE_NIFTY_LOCK_AT), not simulated on the owner's word. One trade, NIFTY or SENSEX, uses at most two thirds of the wallet: fewer lots until it fits, no buy when one lot is more (TE_WALLET_PART). Start_III on paper has both, Start_II_Old_Lock keeps the lock from 80%. See the system guide and the active plan.
+Branch claude/teacher-lock70-wallet on 87f922e0 (PR 189), in Production since 31 December, 17:15 (PR 190, 13dbe0cc), on the owner's word. The NIFTY profit lock starts at 70% of the way to T1 instead of 80% (TE_NIFTY_LOCK_AT), not simulated on the owner's word. One trade, NIFTY or SENSEX, uses at most two thirds of the wallet: fewer lots until it fits, no buy when one lot is more (TE_WALLET_PART). Start_III on paper has both, Start_II_Old_Lock keeps the lock from 80%. See the system guide and the active plan.
 
 ## Teacher Execution | Untidy calls are read, missing posts are fetched | 30 December 2026
 

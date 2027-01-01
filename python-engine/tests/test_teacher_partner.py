@@ -234,13 +234,15 @@ def test_one_lot_after_ours_and_a_stop_order_at_the_teachers_sl(tmp_path):
     run(go())
 
 
-@pytest.mark.parametrize("mode,partner,there", [("paper", "on", False), ("real", "off", False), ("real", "trial", True), ("real", "on", True)])
-def test_only_what_real_money_bought(tmp_path, monkeypatch, mode, partner, there):
+@pytest.mark.parametrize("mode,partner,there", [("paper", "on", True), ("paper", "trial", True), ("paper", "off", False), ("real", "off", False), ("real", "trial", True), ("real", "on", True)])
+def test_when_the_partner_is_there(tmp_path, monkeypatch, mode, partner, there):
     monkeypatch.setattr(tr, "TRADER_DB", tmp_path / "t.db")
     monkeypatch.setattr(tr.Ledger, "max_event", lambda self: 0)
     r = tr.Runtime(tr.TraderSettings(mode=mode), RULES, tp.PartnerSettings(partner))
     assert (r.trader.partner is not None) == there
-    assert ("Partner" in r.partner_says) == there and (partner != "trial" or "no order is sent" in r.partner_says)
+    on_paper = mode == "paper" or partner == "trial"                                         # never real beside our own paper
+    assert ("Partner" in r.partner_says) == there and (not there or ("no order is sent" in r.partner_says) == on_paper)
+    assert not there or r.trader.partner.s.mode == ("trial" if on_paper else "on")
     assert tr.Runtime(tr.TraderSettings(mode=mode), RULES).trader.partner is None            # off unless it is said
 
 
@@ -310,7 +312,7 @@ def test_sensex_on_paper_for_us_is_not_bought_for_them_when(tmp_path, monkeypatc
         await price(w, 98, 777)
         await settle(w)
         assert not w.theirs.placed and not w.fake.placed and not w.trader.partner.alone
-        words = dict(first=LEFT_OUT, trial="on trial, no order sent", deleted="the teacher deleted the call", exit="the teacher said",
+        words = dict(first=LEFT_OUT, trial="on paper, no order sent", deleted="the teacher deleted the call", exit="the teacher said",
                      late="it is too late in the day", stop="the price touched the teacher's stop first", poor="not enough free money",
                      held="they already hold this option").get(what)
         assert (words is None and not said(w)) or words in said(w)[-1]
@@ -1976,7 +1978,47 @@ def test_the_trial_sends_nothing(tmp_path):
         await buy_ours(w)
         await settle(w)
         assert not w.theirs.placed and row(w)["state"] == "TRIAL" and row(w)["qty"] == 65 and not w.trader.partner.stops
-        assert "on trial, no order sent. NIFTY 26000 CE 22 Dec · 65 would have been bought at about ₹98.00, with a stop order at ₹80.00" in said(w)[0]
+        assert "on paper, no order sent. NIFTY 26000 CE 22 Dec · 65 would have been bought at about ₹98.00, with a stop order at ₹80.00" in said(w)[0]
+    run(go())
+
+
+@pytest.mark.parametrize("mode", ["trial", "on"])
+def test_all_on_paper_never_touches_their_account(tmp_path, mode):
+    """TE_MODE=paper: the calls are bought for them on paper, without a login of theirs, and nothing reaches Zerodha."""
+    from teacher_broker import PaperBroker
+    w = World(tmp_path, mode="paper", broker=None, rules=RULES)
+    w.trader.broker = PaperBroker(w.trader.wallet)
+    w.trader.oi_signal = lambda *_: 1
+    w.trader.index_history.entry = lambda *a: GO
+    w.t, w.theirs = Clock(), Theirs()
+    real = w.ledger.day_calls
+    w.ledger.day_calls = lambda day: [dict(call_id=f"{CH}:0", message_id=0), *real(day)]
+
+    def no_login(now):
+        raise AssertionError("their login was asked for")
+    p = desk(w, mode, no_login)
+    w.store.db.execute("INSERT INTO tt_partner(call_id,day,what,contract,levels,received,alone,state,at,updated,stop_state,stop_order)"
+                       " VALUES('x','2026-12-21','NIFTY','{}','{}','',1,'BOUGHT','','','WORKING','7')")
+    p = desk(w, mode, no_login)                                      # a real order left on the books: not taken up
+
+    async def go():
+        await p.keep(w.now)
+        w.post(1, CALL)
+        await w.poll()
+        await settle(w)
+        assert not w.logins and f"{CH}:1" in p.alone
+        await price(w, 200)                                          # far above his range: not bought
+        await settle(w)
+        assert row(w)["state"] == "WATCHING"
+        await again(w, 98, times=2)
+        await p.keep(w.now)
+        await watch(w, 3)
+        assert row(w)["state"] == "TRIAL" and row(w)["qty"] == 65 and not p.alone and not p.stops
+        assert sum("on paper, no order sent. NIFTY 26000 CE 22 Dec" in x for x in said(w)) == 1
+        assert not w.logins and not w.theirs.placed and not w.theirs.reads
+        x = w.store.db.execute("SELECT state, stop_state, stop_order FROM tt_partner WHERE call_id='x'").fetchone()
+        assert tuple(x) == ("BOUGHT", "WORKING", "7")
+        assert w.live(1).held > 0                                    # our own paper trade goes on as before
     run(go())
 
 
