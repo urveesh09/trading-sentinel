@@ -1,3 +1,23 @@
+## Teacher Execution all on paper, the partner too | 1 January 2027
+
+Problem. The owner put everything of the Teacher system on paper (TE_MODE=paper, TE_PARTNER_BUYS=trial in Production's python-engine/.env, 1 January, 08:53, before the market). With TE_MODE=paper the partner part was not there at all: the trader made it in real mode only, and paper mode's price feed never told it a price. So nothing was recorded for the partner.
+
+Decision (owner, 1 January, morning). NIFTY, SENSEX and the partner's buys all on paper.
+
+Contract. With TE_MODE=paper the partner part runs as trial whatever TE_PARTNER_BUYS says (off stays off). It watches the same calls by the same rules (not the day's first call, one lot, the teacher's range) and says in the group what would have been bought. Their Zerodha account is not looked at: no login, no money check, no order. A real order of theirs that is still on the books is left as it is, for the next run in real mode. Real mode is unchanged, apart from the word "on paper" instead of "on trial".
+
+Files. teacher_partner (PartnerBuys.paper, _last_look), teacher_trader (Runtime, on_quote), tests/test_teacher_partner.py.
+
+Acceptance. In paper mode a call in the range is noted once as bought on paper, their login is never asked for and nothing is sent, also with TE_PARTNER_BUYS=on; a real order on the books is not touched; all Teacher tests pass.
+
+Rollout. GitHub, pull in Production, restart the Teacher Trader. The start message must say "Trader started in PAPER mode" and "Partner on paper, no order is sent". Back to real money only on the owner's word: TE_MODE=real (and TE_PARTNER_BUYS=on for the partner, off without them) and a restart.
+
+Limits. The partner sells by themselves, so on paper there is a buy and a stop level but no result in rupees. The evening check (17:30) compares real days only: while the trader is on paper it has nothing to compare, and its paper runs beside it (Start_III, Start_II_Old_Lock, the SENSEX runs) are not reported.
+
+Status 1 January: All Teacher tests are run before the merge (8 for the partner on paper, 6 deliberate breaks all caught); release by PR on the owner's word.
+
+Next. Decide whether the evening check should also run on paper days.
+
 ## Teacher Execution NIFTY lock from 70% and two thirds of the wallet at most | 31 December 2026
 
 Problem. The NIFTY profit lock starts only when 80% of the way to T1 is gained, so a trade that turns just before it ends at its stop. And one trade could take nearly the whole wallet: two dear NIFTY lots leave nothing for the next call.

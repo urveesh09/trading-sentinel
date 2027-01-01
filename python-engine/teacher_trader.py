@@ -741,7 +741,7 @@ class Trader:
         self.sending_fills: set[int] = set()
         self.delivery = None  # Runtime owns the worker. Inline delivery in standalone replays.
         self.entry_segments = None  # Runtime starts real mode with no verified segments.
-        self.partner = None                       # real: teacher_partner.PartnerBuys, the same buy for the partner
+        self.partner = None                       # teacher_partner.PartnerBuys, the same buy for the partner (here on paper: a trial)
         self.buying: Optional[str] = None         # real: the call whose buy is under way (one at a time)
         self.index_history = IndexHistory()
         self.oi = OiBoard()                       # gsafe_smarter: open interest of the watched chain
@@ -1863,6 +1863,7 @@ class Trader:
             return
         if not self._note_tick(token, q):
             return
+        self._for_partner("tick", token, q)
         for live in list(self.live.values()):
             if live.contract.token == token and live.trade.state in ACTIVE:
                 self._remember_price(live, q)
@@ -3640,8 +3641,10 @@ class Runtime:
             self.trader.entry_segments = frozenset()
         if settings.mode == "paper":
             self.trader.broker = PaperBroker(self.trader.wallet)
-        self.partner_says = partner.text() if settings.mode == "real" else ""
-        if settings.mode == "real" and partner.mode != "off":      # (they get what our real money buys)
+        if settings.mode == "paper" and partner.mode == "on":      # everything on paper: theirs too, no order leaves
+            partner = replace(partner, mode="trial")
+        self.partner_says = partner.text()
+        if partner.mode != "off":
             self.trader.partner = PartnerBuys(self.trader, partner)
         self.rest: Optional[KiteRest] = None
         self.cfg = None                           # the Kite login in use
